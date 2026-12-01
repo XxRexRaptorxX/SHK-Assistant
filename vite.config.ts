@@ -10,6 +10,7 @@ import { parseSiteUrl, SEO_ROOT_FILES, SEO_SECTIONS } from './src/config/seo.ts'
 import { collections } from './src/content/collections.ts'
 import { contentPlugin } from './tools/vite-plugin-content.ts'
 import { seoPlugin } from './tools/vite-plugin-seo.ts'
+import { toolAddedPlugin } from './tools/vite-plugin-tool-added.ts'
 
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), 'VITE_')
@@ -30,6 +31,7 @@ export default defineConfig(({ mode }) => {
       react(),
       tailwindcss(),
       contentPlugin({ contentDir, edition, collections }),
+      toolAddedPlugin({ toolsDir: `${contentDir}/tools`, edition }),
       seoPlugin({ contentDir, edition, collections, siteUrl: parseSiteUrl(env.VITE_SITE_URL) }),
       VitePWA({
         // Registrierung in src/main.tsx (virtual:pwa-register). Nur so setzt das Plugin

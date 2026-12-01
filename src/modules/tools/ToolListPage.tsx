@@ -14,10 +14,14 @@ import { ModuleHidden } from '../../hidden/ModuleHidden'
 import { useListVisibility, visibilityOf } from '../../hidden/visibility'
 import { ModeNotice } from '../modes/ModeNotice'
 import type { ModeEntry } from '../modes/schema'
+import { defaultToolAddedTimes, isRecentlyAdded } from './recentTools'
 
 interface ToolListPageProps {
   /** Für Tests überschreibbar */
   entries?: ToolEntry[]
+  /** Tool-id → Zeitpunkt des Hinzufügens (ms) */
+  addedTimes?: Readonly<Record<string, number>>
+  now?: number
   modes?: readonly ModeEntry[]
   hiddenIds?: ReadonlySet<string>
   initialQuery?: string
@@ -27,6 +31,8 @@ interface ToolListPageProps {
 
 export function ToolListPage({
   entries = toolEntries,
+  addedTimes = defaultToolAddedTimes,
+  now,
   modes,
   hiddenIds,
   initialQuery = '',
@@ -41,10 +47,37 @@ export function ToolListPage({
   const visible = filterTools(shown, query).filter((entry) => matchesListFilter(entry, filter))
   const searching = query.trim() !== '' || filter.categories.length + filter.tags.length > 0
   const modeHiddenCount = entries.filter((entry) => visibilityOf(entry, state) === 'mode').length
+  // Zeitpunkt einmal beim Öffnen der Seite festhalten, damit die Liste beim Tippen nicht springt
+  const [openedAt] = useState(() => Date.now())
+  const isNew = (id: string) => isRecentlyAdded(id, addedTimes, now ?? openedAt)
+  const newTools = shown.filter((entry) => isNew(entry.id))
   return (
     <>
       <h1 className={pageTitle}>{modules.tools.title}</h1>
       <ModeNotice modes={state.modes} hiddenCount={modeHiddenCount} noun="Tools" listTitle={modules.tools.title} />
+      {newTools.length > 0 && (
+        <section
+          aria-labelledby="new-tools-heading"
+          className="mt-3 rounded-2xl border-4 border-bar-stripe bg-surface/95 p-4 shadow-xl shadow-black/40"
+        >
+          <h2 id="new-tools-heading" className="flex items-center gap-2 text-lg font-bold">
+            <NewBadge />
+            {newTools.length === 1 ? 'Neues Tool' : `${newTools.length} neue Tools`} der letzten Stunde
+          </h2>
+          <ul className="mt-2 flex flex-wrap gap-2">
+            {newTools.map((entry) => (
+              <li key={entry.id}>
+                <Link
+                  to={toolPath(entry.id)}
+                  className="inline-flex min-h-12 items-center rounded-xl border-2 border-bar-stripe px-3 py-2 text-base font-semibold"
+                >
+                  {entry.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
       {!searching && <ModuleFavorites moduleTitle={modules.tools.title} />}
       {shown.length === 0 ? (
         <p className="mt-2 text-muted">
@@ -74,10 +107,22 @@ export function ToolListPage({
             <h2 className={categoryHeading}>{group.category}</h2>
             <ul className={`mt-2 ${listCard}`}>
               {group.entries.map((entry) => (
-                <li key={entry.id} className="flex items-center">
+                <li
+                  key={entry.id}
+                  data-new={isNew(entry.id) || undefined}
+                  // Neue Tools gelb umrandet, damit sie beim Prüfen schnell auffallen
+                  className={`flex items-center ${isNew(entry.id) ? 'rounded-2xl border-4 border-bar-stripe' : ''}`}
+                >
                   <Link to={toolPath(entry.id)} className="flex min-h-16 flex-1 items-center gap-3 px-4 py-3">
                     <span>
-                      <span className="block text-lg font-semibold">{entry.title}</span>
+                      <span className="block text-lg font-semibold">
+                        {isNew(entry.id) && (
+                          <span className="mr-2 align-middle">
+                            <NewBadge />
+                          </span>
+                        )}
+                        {entry.title}
+                      </span>
                       <span className="block text-base text-muted">{entry.summary}</span>
                       {/* „Ungeprüft“ unter der Beschreibung, damit rechts nur die Tags stehen */}
                       {entry.status === 'draft' && (
@@ -98,5 +143,11 @@ export function ToolListPage({
         ))}
       <ModuleHidden moduleTitle={modules.tools.title} state={state} />
     </>
+  )
+}
+
+function NewBadge() {
+  return (
+    <span className="inline-flex items-center rounded-md bg-bar-stripe px-2 py-0.5 text-sm font-bold text-black">Neu</span>
   )
 }
