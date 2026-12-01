@@ -14,7 +14,7 @@ import { ModuleHidden } from '../../hidden/ModuleHidden'
 import { useListVisibility, visibilityOf } from '../../hidden/visibility'
 import { ModeNotice } from '../modes/ModeNotice'
 import type { ModeEntry } from '../modes/schema'
-import { defaultToolAddedTimes, isRecentlyAdded } from './recentTools'
+import { defaultToolAddedTimes, isRecentlyAdded, NEW_BADGE_WINDOW_MS } from './recentTools'
 
 interface ToolListPageProps {
   /** Für Tests überschreibbar */
@@ -49,7 +49,9 @@ export function ToolListPage({
   const modeHiddenCount = entries.filter((entry) => visibilityOf(entry, state) === 'mode').length
   // Zeitpunkt einmal beim Öffnen der Seite festhalten, damit die Liste beim Tippen nicht springt
   const [openedAt] = useState(() => Date.now())
+  // Letzte Stunde: gelber Rahmen und Übersicht oben; eine Woche lang „Neu“ vor dem Namen
   const isNew = (id: string) => isRecentlyAdded(id, addedTimes, now ?? openedAt)
+  const hasNewBadge = (id: string) => isRecentlyAdded(id, addedTimes, now ?? openedAt, NEW_BADGE_WINDOW_MS)
   const newTools = shown.filter((entry) => isNew(entry.id))
   return (
     <>
@@ -57,13 +59,12 @@ export function ToolListPage({
       <ModeNotice modes={state.modes} hiddenCount={modeHiddenCount} noun="Tools" listTitle={modules.tools.title} />
       {newTools.length > 0 && (
         <section
-          aria-labelledby="new-tools-heading"
+          aria-label="Neue Tools der letzten Stunde"
           className="mt-3 rounded-2xl border-4 border-bar-stripe bg-surface/95 p-4 shadow-xl shadow-black/40"
         >
-          <h2 id="new-tools-heading" className="flex items-center gap-2 text-lg font-bold">
+          <p className="flex justify-center">
             <NewBadge />
-            {newTools.length === 1 ? 'Neues Tool' : `${newTools.length} neue Tools`} der letzten Stunde
-          </h2>
+          </p>
           <ul className="mt-2 flex flex-wrap gap-2">
             {newTools.map((entry) => (
               <li key={entry.id}>
@@ -116,7 +117,7 @@ export function ToolListPage({
                   <Link to={toolPath(entry.id)} className="flex min-h-16 flex-1 items-center gap-3 px-4 py-3">
                     <span>
                       <span className="block text-lg font-semibold">
-                        {isNew(entry.id) && (
+                        {hasNewBadge(entry.id) && (
                           <span className="mr-2 align-middle">
                             <NewBadge />
                           </span>
