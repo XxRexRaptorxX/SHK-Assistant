@@ -43,8 +43,10 @@ import {
   isWorkHoursTool,
   isWorkSafetyTool,
   isChimneySweepTool,
+  isPipeHeatLossTool,
   type ToolEntry,
 } from './schema'
+import { PipeHeatLossComparison } from './PipeHeatLoss'
 import { CableLookup } from './CableLookup'
 import { DrainageSizing } from './DrainageSizing'
 import { FactorCalculator } from './FactorCalculator'
@@ -134,6 +136,8 @@ export default function ToolPage({ entries = toolEntries }: { entries?: ToolEntr
         <WorkSafetyLookup tool={tool} entries={entries} />
       ) : isChimneySweepTool(tool) ? (
         <ChimneySweepFinder tool={tool} />
+      ) : isPipeHeatLossTool(tool) ? (
+        <PipeHeatLossComparison tool={tool} />
       ) :isHeatingCurveTool(tool) ? (
         <HeatingCurveSimulator tool={tool} />
       ) : isHeatPumpTool(tool) ? (

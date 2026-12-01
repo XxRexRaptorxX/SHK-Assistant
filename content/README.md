@@ -627,6 +627,30 @@ Thema. Unten stehen die Grundpflichten des Betriebs. Beispiel: UVV-Helfer. Felde
 Der Build prüft doppelte Schlüssel, unbekannte Quellen, Gruppen, Stücke, Fragen, Optionen und Tätigkeiten, ungenutzte
 Fragen, Stücke und Quellen, Gruppen ohne Tätigkeit und Tätigkeiten ohne Vorgaben und ohne TODO.
 
+**Wärmeverlust-Tools** (`"kind": "pipeHeatLoss"`): Rohr (Reihe und Abmessung oder eigener Außendurchmesser),
+Verlegung, Temperaturen und Oberfläche wählen; das Tool vergleicht den Wärmeverlust je Meter ohne Dämmung mit
+mehreren Dämmstärken, optional hochgerechnet auf Leitungslänge, Betriebsstunden und Wärmepreis. Beispiel: Wärmeverlust
+ungedämmt / gedämmt. Felder: `title`, `summary`, `description`, `category`, `keywords`, `related`, `closingNote`,
+`sources` (je `key`, `name`, `source`; zitiert über `ref` mit `source` und `where`) und:
+
+- `model`: alle Formeln als mathjs-Ausdrücke (natürlicher Logarithmus: `log`), je mit `text` und `ref`:
+  `insulationResistance` (da, di, lambda → R1), `surfaceResistance` (da, alpha → Ra), `heatLoss` (tM, tL, R1, Ra → q),
+  `bareHeatLoss` (da, alpha, tO, tL → q), `surfaceTemperature` (tL, q, da, alpha → tO), `radiation` (eps, sigma, tO, tL);
+  `convection` mit `horizontalLaminar`, `horizontalTurbulent`, `vertical` (dT, da), `laminarLimit` (da³ · dT in m³·K),
+  `meanMin`/`meanMax` (Gültigkeit in °C); dazu `stefanBoltzmann` mit `stefanBoltzmannRef`. Durchmesser in m,
+  Temperaturen in °C. Die Oberflächentemperatur gedämmter Rohre rechnet der Code schrittweise.
+- `inputs`: `medium` und `ambient` mit `label`, `unit`, `min`, `max`, `step`, `default`.
+- `pipeSeries` (je `key`, `label`, `ref`, `sizes` mit `label` und `outerDiameter` in mm, `defaultSize`), `defaultSeries`.
+- `bareSurfaces` und `insulationSurfaces` (je `key`, `label`, `emissivity`, optional `note`, `ref`),
+  `defaultInsulationSurface`; `insulationMaterials` (je `key`, `label`, `lambda` in W/(m·K), optional `note`, `ref`),
+  `defaultInsulation`; `defaultThicknesses` in mm.
+- `examples`: Referenzwerte aus der Quelle (Rohr, Temperaturen, `orientation`, `emissivity`, optional `thickness` und
+  `lambda`, `expected` in W/m, `tolerance` relativ). Der Build rechnet sie nach.
+- `infos`: weitere Abschnitte mit `title`, `text`, `ref`.
+
+Der Build prüft doppelte Schlüssel, unbekannte und ungenutzte Quellen, Vorauswahlen, ob alle Ausdrücke mit ihren Symbolen
+rechenbar sind, und die Beispiele.
+
 **Bezirksschornsteinfeger-Tools** (`"kind": "chimneySweepFinder"`): Adresse eintippen oder per GPS ermitteln, das
 Bundesland wird gewählt oder über OpenStreetMap (Nominatim) erkannt. Das Tool zeigt keine Schornsteinfeger an, sondern
 verlinkt die Suchportale des Bundeslands und übergibt die Adresse, wo das Portal es zulässt. Beispiel: Zuständigen

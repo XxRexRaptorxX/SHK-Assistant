@@ -103,6 +103,7 @@ describe('Tools', () => {
       'UVV-Helfer: Arbeitsschutz bei SHK-Arbeiten',
       'Verbrennungsluftversorgung',
       'Wärmepumpe: Bivalenzpunkt und Betriebsweise',
+      'Wärmeverlust ungedämmt / gedämmt',
       'Wartungsintervalle',
       'Wasserinhalt einer Rohrleitung',
       'Zuständigen Bezirksschornsteinfeger finden',

@@ -59,6 +59,7 @@ import {
   isWorkHoursTool,
   isWorkSafetyTool,
   isChimneySweepTool,
+  isPipeHeatLossTool,
   type ToolEntry,
 } from './schema'
 import { sequenceKeywords } from './sequenceTool'
@@ -71,6 +72,7 @@ import { wireColorKeywords } from './wireColorTool'
 import { flueTypeKeywords } from './flueTypeTool'
 import { workSafetyKeywords } from './workSafetyTool'
 import { chimneySweepKeywords } from './chimneySweepTool'
+import { pipeHeatLossKeywords } from './pipeHeatLossTool'
 
 /** Alle Tools der aktuellen Edition, alphabetisch */
 export const toolEntries: ToolEntry[] = [...content.tools].sort((a, b) => a.title.localeCompare(b.title, 'de'))
@@ -136,6 +138,7 @@ function toolKeywords(entry: ToolEntry): string[] {
   if (isLoadSecuringTool(entry)) return loadSecuringKeywords(entry)
   if (isWorkSafetyTool(entry)) return workSafetyKeywords(entry)
   if (isChimneySweepTool(entry)) return chimneySweepKeywords(entry)
+  if (isPipeHeatLossTool(entry)) return pipeHeatLossKeywords(entry)
   if (isHeatingCurveTool(entry)) return heatingCurveKeywords(entry)
   if (isHeatPumpTool(entry)) return heatPumpKeywords(entry)
   if (isPlacementTool(entry)) return placementKeywords(entry)

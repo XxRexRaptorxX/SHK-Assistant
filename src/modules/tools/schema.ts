@@ -17,6 +17,7 @@ import { checkFactorTool, factorToolSchema, relatedToolsSchema, type FactorTool 
 import { checkHazmatPointsTool, hazmatPointsToolSchema, type HazmatPointsTool } from './hazmatPointsTool.ts'
 import { materialListToolSchema, type MaterialListTool } from './materialListTool.ts'
 import { checkPipeMaterialTool, pipeMaterialToolSchema, type PipeMaterialTool } from './pipeMaterialTool.ts'
+import { checkPipeHeatLossTool, pipeHeatLossToolSchema, type PipeHeatLossTool } from './pipeHeatLossTool.ts'
 import { checkMetalTool, metalToolSchema, type MetalTool } from './metalTool.ts'
 import { checkGasSizingTool, gasSizingToolSchema, type GasSizingTool } from './gasSizingTool.ts'
 import { checkFlueTypeTool, flueTypeToolSchema, type FlueTypeTool } from './flueTypeTool.ts'
@@ -83,6 +84,7 @@ import { checkChimneySweepTool, chimneySweepToolSchema, type ChimneySweepTool } 
 //   Volumenstrom bzw. Rauminhalt im Verbrennungsluftverbund ausrechnen und prüfen (siehe combustionAirTool.ts).
 // - Arbeitsschutz-Tools ("kind": "workSafety"): Tätigkeiten wählen, Schutzausrüstung, Prüfliste vor Arbeitsbeginn und
 //   Vorgaben je Tätigkeit mit Fundstelle; Fragen blenden bedingte Vorgaben ein oder aus (siehe workSafetyTool.ts).
+// - Wärmeverlust-Tools ("kind": "pipeHeatLoss"): Rohrleitung ungedämmt gegen mehrere Dämmstärken (siehe pipeHeatLossTool.ts).
 // - Bezirksschornsteinfeger-Tools ("kind": "chimneySweepFinder"): Adresse oder GPS, Links zu den Suchportalen des
 //   Bundeslands mit übergebener Adresse (siehe chimneySweepTool.ts).
 
@@ -259,6 +261,7 @@ export const toolEntrySchema = z.discriminatedUnion('kind', [
   combustionAirToolSchema,
   workSafetyToolSchema,
   chimneySweepToolSchema,
+  pipeHeatLossToolSchema,
 ])
 
 export type FormulaTool = z.output<typeof formulaToolSchema>
@@ -301,6 +304,8 @@ export type ToolEntry =
   | CombustionAirTool
   | WorkSafetyTool
   | ChimneySweepTool
+  | PipeHeatLossTool
+export type { PipeHeatLossTool }
 export type { ChimneySweepTool, CombustionAirTool, FlueTypeTool, GasSizingTool, HeatingCurveTool, HeatPumpTool, MetalTool, PressureSwitchTool, WorkSafetyTool }
 export type { CableTool, DrainageSizingTool, ClassificationTool, FallProtectionTool, FactorTool, LoadSecuringTool, HazmatPointsTool, HeatingCostToolEntry, MaterialListTool, NormFinderTool, PipeMaterialTool, PlacementTool, RadiatorSurveyTool, RefrigerantTool, SensorTool, SequenceTool, SymbolTool, ValveSurveyTool, VariantTool, VentilationRiserTool, WireColorTool, WorkHoursTool }
 
@@ -321,7 +326,8 @@ export const relatedTools = (entry: ToolEntry): string[] =>
   entry.kind === 'pressureSwitch' ||
   entry.kind === 'combustionAir' ||
   entry.kind === 'workSafety' ||
-  entry.kind === 'heatingCurve'
+  entry.kind === 'heatingCurve' ||
+  entry.kind === 'pipeHeatLoss'
     ? entry.related
     : []
 export const isFactorTool = (entry: ToolEntry): entry is FactorTool => entry.kind === 'factor'
@@ -354,6 +360,7 @@ export const isPressureSwitchTool = (entry: ToolEntry): entry is PressureSwitchT
 export const isCombustionAirTool = (entry: ToolEntry): entry is CombustionAirTool => entry.kind === 'combustionAir'
 export const isWorkSafetyTool = (entry: ToolEntry): entry is WorkSafetyTool => entry.kind === 'workSafety'
 export const isChimneySweepTool = (entry: ToolEntry): entry is ChimneySweepTool => entry.kind === 'chimneySweepFinder'
+export const isPipeHeatLossTool = (entry: ToolEntry): entry is PipeHeatLossTool => entry.kind === 'pipeHeatLoss'
 export const isClassificationTool =(entry: ToolEntry): entry is ClassificationTool => entry.kind === 'classification'
 export const isFormulaTool =(entry: ToolEntry): entry is FormulaTool => entry.kind === undefined
 
@@ -545,6 +552,8 @@ export const toolCollection = defineCollection({
                                                   ? checkWorkSafetyTool(entry)
                                                 : isChimneySweepTool(entry)
                                                   ? checkChimneySweepTool(entry)
+                                                : isPipeHeatLossTool(entry)
+                                                  ? checkPipeHeatLossTool(entry)
                                                 : formulaCollection.check!(entry as FormulaEntry),
   references: (entry) => [
     ...relatedTools(entry),
