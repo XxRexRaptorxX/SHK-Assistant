@@ -44,6 +44,29 @@ export function filterFormulas(entries: readonly FormulaEntry[], query: string):
   )
 }
 
+/** Sammelgruppe für Formeln ohne Unterkategorie in einer unterteilten Kategorie */
+export const OTHER_SUBCATEGORY = 'Weitere'
+
+/**
+ * Teilt die Formeln einer Kategorie in Unterkategorien, alphabetisch, „Weitere“ zuletzt.
+ * Hat keine Formel eine Unterkategorie, kommt eine einzige Gruppe ohne Namen zurück.
+ */
+export function groupFormulasBySubcategory<T extends { subcategory?: string }>(
+  entries: readonly T[],
+): { subcategory: string | undefined; entries: T[] }[] {
+  if (entries.every((entry) => entry.subcategory === undefined)) return [{ subcategory: undefined, entries: [...entries] }]
+  const groups = new Map<string, T[]>()
+  for (const entry of entries) {
+    const subcategory = entry.subcategory ?? OTHER_SUBCATEGORY
+    groups.set(subcategory, [...(groups.get(subcategory) ?? []), entry])
+  }
+  return [...groups.entries()]
+    .sort(([a], [b]) =>
+      a === OTHER_SUBCATEGORY ? 1 : b === OTHER_SUBCATEGORY ? -1 : a.localeCompare(b, 'de'),
+    )
+    .map(([subcategory, items]) => ({ subcategory, entries: items }))
+}
+
 /** Gruppiert nach Kategorie; ohne Kategorie unter "Allgemein", diese Gruppe zuletzt */
 export function groupFormulasByCategory<T extends { category: string }>(entries: readonly T[]): { category: string; entries: T[] }[] {
   const groups = new Map<string, T[]>()

@@ -19,6 +19,7 @@ import { pageTitle } from '../components/headings'
 import { Slogan } from '../components/Slogan'
 import { listCard } from '../components/surfaces'
 import { LEGAL_PAGES } from '../modules/legal/legal'
+import { resetCategoryStates } from '../modules/formulas/collapsedGroups'
 
 function Section({ title, children }: { title: string; children: ReactNode }) {
   return (
@@ -265,6 +266,17 @@ export function SettingsPage() {
               description="Zeigt im Ergebnis eines Rechners die Formel mit den eingesetzten Zahlen. Umschalten geht auch direkt im Ergebnis. Standard: aus."
               checked={settings.showWorking}
               onChange={(showWorking) => updateSettings({ showWorking })}
+            />
+          </div>
+          <div className="mt-3">
+            <Switch
+              label="Kategorien der Formeln eingeklappt"
+              description="Zeigt in der Formelsammlung nur die Kategorien; antippen klappt eine auf, das Gerät merkt es sich. Umschalten gilt wieder für alle Kategorien. Beim Suchen und Filtern sind alle Treffer aufgeklappt. Standard: aus."
+              checked={settings.collapseFormulaCategories}
+              onChange={(collapseFormulaCategories) => {
+                updateSettings({ collapseFormulaCategories })
+                resetCategoryStates()
+              }}
             />
           </div>
         </Section>

@@ -15,6 +15,8 @@ export interface Settings {
   linearFormulas: boolean
   /** Rechner: Ergebnis als Rechenweg mit eingesetzten Zahlen (Standard: aus) */
   showWorking: boolean
+  /** Formelsammlung: Kategorien beim Öffnen eingeklappt (Standard: aus) */
+  collapseFormulaCategories: boolean
   /** Gewählte Modi (ids aus content/modes); leer = „Alles“ (Standard) */
   modes: string[]
 }
@@ -25,6 +27,7 @@ export const DEFAULT_SETTINGS: Settings = {
   shakeToReport: true,
   linearFormulas: false,
   showWorking: false,
+  collapseFormulaCategories: false,
   modes: [],
 }
 
@@ -45,6 +48,7 @@ export function parseSettings(raw: string | null): Settings {
       shakeToReport: flag('shakeToReport'),
       linearFormulas: flag('linearFormulas'),
       showWorking: flag('showWorking'),
+      collapseFormulaCategories: flag('collapseFormulaCategories'),
       modes,
     }
   } catch {
