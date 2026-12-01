@@ -40,8 +40,10 @@ const seriesSchema = z.strictObject({
   key,
   label: text,
   ref: refSchema,
-  /** Außendurchmesser in mm */
-  sizes: z.array(z.strictObject({ label: text, outerDiameter: z.number().positive() })).min(1),
+  /** Quelle der Zoll-Angaben; Pflicht, sobald eine Abmessung inch hat */
+  inchRef: refSchema.optional(),
+  /** Außendurchmesser in mm, optional die Nennweite in Zoll (z. B. 1/2") */
+  sizes: z.array(z.strictObject({ label: text, outerDiameter: z.number().positive(), inch: text.optional() })).min(1),
   defaultSize: text,
 })
 
@@ -321,6 +323,8 @@ export function checkPipeHeatLossTool(tool: PipeHeatLossTool): string[] {
   if (!tool.pipeSeries.some((series) => series.key === tool.defaultSeries)) issues.push(`defaultSeries: unbekannte Reihe "${tool.defaultSeries}"`)
   for (const series of tool.pipeSeries) {
     checkRef(series.ref, `pipeSeries (${series.key})`)
+    if (series.inchRef) checkRef(series.inchRef, `pipeSeries (${series.key}).inchRef`)
+    else if (series.sizes.some((size) => size.inch)) issues.push(`pipeSeries (${series.key}): Zoll-Angaben ohne inchRef`)
     unique(`pipeSeries (${series.key}).sizes`, series.sizes.map((size) => size.label))
     if (!series.sizes.some((size) => size.label === series.defaultSize)) {
       issues.push(`pipeSeries (${series.key}): defaultSize "${series.defaultSize}" fehlt in sizes`)

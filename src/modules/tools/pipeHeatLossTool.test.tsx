@@ -1,6 +1,6 @@
 import { renderToStaticMarkup } from 'react-dom/server'
 import { describe, expect, it } from 'vitest'
-import { PipeHeatLossComparison, readIn } from './PipeHeatLoss'
+import { PipeHeatLossComparison, readIn, readPrice } from './PipeHeatLoss'
 import {
   checkPipeHeatLossTool,
   convectionCoefficient,
@@ -104,5 +104,25 @@ describe('Wärmeverlust Rohrleitung: Anzeige', () => {
     const html = renderToStaticMarkup(<PipeHeatLossComparison tool={tool} />)
     expect(html).toContain('Einheit für Dämmstärke 1')
     expect(html).toContain('Einheit für Leitungslänge')
+  })
+
+  it('Stahlrohr: Abmessung mit Zoll-Angabe nach der Sikla-Tabelle (DIN EN 10255)', () => {
+    const steel = tool.pipeSeries.find((series) => series.key === 'stahl')!
+    const inchOf = (diameter: number) => steel.sizes.find((size) => size.outerDiameter === diameter)?.inch
+    expect(inchOf(21.3)).toBe('1/2"')
+    expect(inchOf(26.9)).toBe('3/4"')
+    expect(inchOf(42.4)).toBe('1 1/4"')
+    expect(inchOf(168.3)).toBeUndefined()
+    // Kupferrohr (DIN EN 1057) wird metrisch bezeichnet: keine Zoll-Angabe
+    expect(tool.pipeSeries.find((series) => series.key === 'kupfer')!.sizes.every((size) => !size.inch)).toBe(true)
+  })
+
+  it('Wärmepreis: €/kWh wird auf ct/kWh umgerechnet', () => {
+    expect(readPrice('12', 'ct/kWh')).toBeCloseTo(12, 9)
+    expect(readPrice('0,12', '€/kWh')).toBeCloseTo(12, 9)
+    expect(readPrice('', '€/kWh')).toBeUndefined()
+    const html = renderToStaticMarkup(<PipeHeatLossComparison tool={tool} />)
+    expect(html).toContain('Einheit für Wärmepreis')
+    expect(html).toContain('€/kWh')
   })
 })

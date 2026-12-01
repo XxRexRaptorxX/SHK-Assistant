@@ -33,6 +33,11 @@
       "key": "geg",
       "name": "GEG Anlage 8",
       "source": "Gebäudeenergiegesetz Anlage 8, https://www.gesetze-im-internet.de/geg/anlage_8.html (abgerufen am 23.10.2026, siehe Tool „Mindestdämmdicke von Rohrleitungen“)"
+    },
+    {
+      "key": "sikla",
+      "name": "Sikla, Rohre (Abmessungen und Gewichte)",
+      "source": "Sikla, „Rohre (Abmessungen und Gewichte)“, Stand 2019-10, https://www.sikla.de/fast/600/17%20Rohre%20(Abmessungen%20und%20Gewichte).pdf (abgerufen am 01.12.2026)"
     }
   ],
   "model": {
@@ -109,18 +114,19 @@
       "key": "stahl",
       "label": "Stahl",
       "ref": { "source": "klimaaktiv", "where": "Tabelle 5, S. 37 (Quelle dort: Spirax Sarco)" },
+      "inchRef": { "source": "sikla", "where": "Gewinderohr DIN EN 10255, Nennweite in Zoll je Außendurchmesser, S. 17.0" },
       "sizes": [
-        { "label": "DN 10 (17,2 mm)", "outerDiameter": 17.2 },
-        { "label": "DN 15 (21,3 mm)", "outerDiameter": 21.3 },
-        { "label": "DN 20 (26,9 mm)", "outerDiameter": 26.9 },
-        { "label": "DN 25 (33,7 mm)", "outerDiameter": 33.7 },
-        { "label": "DN 32 (42,4 mm)", "outerDiameter": 42.4 },
-        { "label": "DN 40 (48,3 mm)", "outerDiameter": 48.3 },
-        { "label": "DN 50 (60,3 mm)", "outerDiameter": 60.3 },
-        { "label": "DN 65 (76,1 mm)", "outerDiameter": 76.1 },
-        { "label": "DN 80 (88,9 mm)", "outerDiameter": 88.9 },
-        { "label": "DN 100 (114,3 mm)", "outerDiameter": 114.3 },
-        { "label": "DN 125 (139,7 mm)", "outerDiameter": 139.7 },
+        { "label": "DN 10 (17,2 mm)", "outerDiameter": 17.2, "inch": "3/8\"" },
+        { "label": "DN 15 (21,3 mm)", "outerDiameter": 21.3, "inch": "1/2\"" },
+        { "label": "DN 20 (26,9 mm)", "outerDiameter": 26.9, "inch": "3/4\"" },
+        { "label": "DN 25 (33,7 mm)", "outerDiameter": 33.7, "inch": "1\"" },
+        { "label": "DN 32 (42,4 mm)", "outerDiameter": 42.4, "inch": "1 1/4\"" },
+        { "label": "DN 40 (48,3 mm)", "outerDiameter": 48.3, "inch": "1 1/2\"" },
+        { "label": "DN 50 (60,3 mm)", "outerDiameter": 60.3, "inch": "2\"" },
+        { "label": "DN 65 (76,1 mm)", "outerDiameter": 76.1, "inch": "2 1/2\"" },
+        { "label": "DN 80 (88,9 mm)", "outerDiameter": 88.9, "inch": "3\"" },
+        { "label": "DN 100 (114,3 mm)", "outerDiameter": 114.3, "inch": "4\"" },
+        { "label": "DN 125 (139,7 mm)", "outerDiameter": 139.7, "inch": "5\"" },
         { "label": "DN 150 (168,3 mm)", "outerDiameter": 168.3 },
         { "label": "DN 200 (219,1 mm)", "outerDiameter": 219.1 },
         { "label": "DN 250 (273 mm)", "outerDiameter": 273 }

@@ -30,6 +30,16 @@ const LENGTH = 'm'
 const HOURS = 'h'
 const LAMBDA = 'W/(m*K)'
 const CUSTOM_SIZE = '__custom__'
+// Wärmepreis: mathjs kennt keine Währungen, daher eigener Umrechnungsfaktor auf ct/kWh
+const PRICE_UNITS: Record<string, number> = { 'ct/kWh': 1, '€/kWh': 100 }
+const PRICE = 'ct/kWh'
+
+/** Wärmepreis in ct/kWh aus Feld und gewählter Einheit */
+export function readPrice(input: string, unit: string): number | undefined {
+  const { value } = readPositive(input)
+  const factor = PRICE_UNITS[unit]
+  return value === undefined || factor === undefined ? undefined : value * factor
+}
 
 /** Zahl aus einem Feld: leer = undefined, error = keine gültige Zahl > 0 */
 function readPositive(input: string): { value: number | undefined; error: boolean } {
@@ -59,7 +69,7 @@ function NumberField({
   mainUnit,
   unit,
   onUnitChange,
-  fixedLabel,
+  units,
   value,
   onChange,
   placeholder,
@@ -69,8 +79,8 @@ function NumberField({
   mainUnit: string
   unit: string
   onUnitChange: (unit: string) => void
-  /** Anzeige bei Werten ohne mathjs-Einheit, z. B. „ct/kWh“ */
-  fixedLabel?: string
+  /** Eigene Einheiten-Liste statt der mathjs-Alternativen, z. B. für Preise */
+  units?: string[]
   value: string
   onChange: (value: string) => void
   placeholder?: string
@@ -80,7 +90,7 @@ function NumberField({
     <div>
       <label htmlFor={id} className="block font-semibold">
         {label}
-        <span className="sr-only"> in {fixedLabel ?? formatAnyUnit(unit)}</span>
+        <span className="sr-only"> in {formatAnyUnit(unit)}</span>
       </label>
       <div className="mt-1 flex items-center gap-2">
         <input
@@ -97,9 +107,8 @@ function NumberField({
         <UnitSelect
           id={`${id}-unit`}
           label={`Einheit für ${label}`}
-          units={fixedLabel ? [] : alternativeUnits(mainUnit)}
-          value={fixedLabel ? '' : unit}
-          fixedLabel={fixedLabel}
+          units={units ?? alternativeUnits(mainUnit)}
+          value={unit}
           onChange={onUnitChange}
         />
       </div>
@@ -158,6 +167,7 @@ export function PipeHeatLossComparison({ tool }: { tool: PipeHeatLossTool }) {
   const [hours, setHours] = useState('')
   const [hoursUnit, setHoursUnit] = useState(HOURS)
   const [price, setPrice] = useState('')
+  const [priceUnit, setPriceUnit] = useState(PRICE)
 
   const series = tool.pipeSeries.find((candidate) => candidate.key === seriesKey) ?? firstSeries
   const bareSurface = tool.bareSurfaces.find((surface) => surface.key === bareKey) ?? tool.bareSurfaces[0]!
@@ -172,7 +182,7 @@ export function PipeHeatLossComparison({ tool }: { tool: PipeHeatLossTool }) {
   const lambda = readIn(lambdaText, lambdaUnit, LAMBDA)
   const lengthM = readIn(length, lengthUnit, LENGTH)
   const hoursPerYear = readIn(hours, hoursUnit, HOURS)
-  const pricePerKwh = readPositive(price).value
+  const pricePerKwh = readPrice(price, priceUnit)
 
   const selectSeries = (key: string) => {
     const next = tool.pipeSeries.find((candidate) => candidate.key === key) ?? firstSeries
@@ -245,12 +255,13 @@ export function PipeHeatLossComparison({ tool }: { tool: PipeHeatLossTool }) {
           >
             {series.sizes.map((candidate) => (
               <option key={candidate.label} value={candidate.label}>
-                {candidate.label}
+                {candidate.inch ? `${candidate.label} – ${candidate.inch}` : candidate.label}
               </option>
             ))}
             <option value={CUSTOM_SIZE}>Eigener Durchmesser</option>
           </select>
           <Source tool={tool} refValue={series.ref} />
+          {series.inchRef && <Source tool={tool} refValue={series.inchRef} />}
         </div>
         {size === CUSTOM_SIZE && (
           <div className="mt-3">
@@ -386,10 +397,10 @@ export function PipeHeatLossComparison({ tool }: { tool: PipeHeatLossTool }) {
           <NumberField
             id={`${idPrefix}-price`}
             label="Wärmepreis"
-            mainUnit=""
-            unit=""
-            onUnitChange={() => undefined}
-            fixedLabel="ct/kWh"
+            mainUnit={PRICE}
+            unit={priceUnit}
+            onUnitChange={setPriceUnit}
+            units={Object.keys(PRICE_UNITS)}
             value={price}
             onChange={setPrice}
           />
@@ -518,8 +529,12 @@ function VariantCard({
       <div className="mt-2 h-4 w-full overflow-hidden rounded-full bg-raised" aria-hidden="true">
         <div className="h-full rounded-full bg-accent" style={{ width: `${Math.max(1, Math.min(100, share * 100))}%` }} />
       </div>
+      {variant.thickness > 0 && (
+        <p className="mt-2 inline-block rounded-lg bg-accent px-3 py-1 text-lg font-bold text-accent-ink">
+          Einsparung gegenüber ungedämmt: {formatNumber(saving * 100, 0)} %
+        </p>
+      )}
       <ul className="mt-2 space-y-0.5 text-base">
-        {variant.thickness > 0 && <li>Einsparung gegenüber ungedämmt: {formatNumber(saving * 100, 0)} %</li>}
         <li>Oberflächentemperatur: ≈ {formatNumber(result.surface, 1)} °C</li>
         {variant.thickness > 0 && <li>Außendurchmesser mit Dämmung: {formatNumber(result.outerDiameter, 1)} mm</li>}
         {total !== undefined && <li>Ganze Leitung: {watts(total)}</li>}

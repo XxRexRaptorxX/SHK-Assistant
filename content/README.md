@@ -640,7 +640,9 @@ ungedämmt / gedämmt. Felder: `title`, `summary`, `description`, `category`, `k
   `meanMin`/`meanMax` (Gültigkeit in °C); dazu `stefanBoltzmann` mit `stefanBoltzmannRef`. Durchmesser in m,
   Temperaturen in °C. Die Oberflächentemperatur gedämmter Rohre rechnet der Code schrittweise.
 - `inputs`: `medium` und `ambient` mit `label`, `unit`, `min`, `max`, `step`, `default`.
-- `pipeSeries` (je `key`, `label`, `ref`, `sizes` mit `label` und `outerDiameter` in mm, `defaultSize`), `defaultSeries`.
+- `pipeSeries` (je `key`, `label`, `ref`, `sizes` mit `label`, `outerDiameter` in mm und optional `inch` (Nennweite in
+  Zoll, steht im Auswahlfeld hinter der Abmessung; dann ist `inchRef` mit der Quelle Pflicht), `defaultSize`),
+  `defaultSeries`.
 - `bareSurfaces` und `insulationSurfaces` (je `key`, `label`, `emissivity`, optional `note`, `ref`),
   `defaultInsulationSurface`; `insulationMaterials` (je `key`, `label`, `lambda` in W/(m·K), optional `note`, `ref`),
   `defaultInsulation`; `defaultThicknesses` in mm.
