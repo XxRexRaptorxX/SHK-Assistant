@@ -26,7 +26,7 @@ describe('Abstände von Feuerstätten und Abgasanlagen', () => {
   it('meldet unbekannte Schlüssel, ungenutzte Einträge und TODO ohne Präfix', () => {
     const broken: FlueClearanceTool = {
       ...tool,
-      sources: [...tool.sources, { key: 'extra', name: 'Extra', label: 'Extra', note: '', source: 'x' }],
+      sources: [...tool.sources, { key: 'extra', name: 'Extra', label: 'Extra', edition: 'Stand 2026', source: 'x' }],
       components: [...tool.components, { key: 'unbenutzt', label: 'Unbenutzt', note: '', aliases: [] }],
       rules: [{ ...tool.rules[0]!, objects: ['gibtsNicht'], ref: { source: 'fehlt', where: 'S. 1' } }, ...tool.rules],
       todos: ['Inhalt fehlt'],

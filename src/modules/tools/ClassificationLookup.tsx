@@ -234,7 +234,7 @@ export function ClassificationLookup({
         bar={{
           key: 'regulation',
           name: 'Regelwerk',
-          options: tool.regulations.map((candidate) => ({ key: candidate.key, label: candidate.label, note: '' })),
+          options: tool.regulations.map((candidate) => ({ key: candidate.key, label: candidate.label, note: candidate.edition })),
         }}
         selected={regulation.key}
         onSelect={selectRegulation}

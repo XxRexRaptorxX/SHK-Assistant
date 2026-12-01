@@ -582,7 +582,7 @@ describe('Tools', () => {
     const start = html({})
     expect(start).toContain('aria-label="Ausführung"')
     expect(start).toContain('aria-label="Bereich"')
-    expect(start).toMatch(/aria-pressed="true"[^>]*><span[^>]*>Standard<\/span><span[^>]*>VDI 6000 Blatt 1<\/span>/)
+    expect(start).toMatch(/aria-pressed="true"[^>]*><span[^>]*>Standard<\/span><span[^>]*>VDI 6000 Blatt 1, Ausgabe 2024-07<\/span>/)
     expect(start).toMatch(/aria-pressed="true"[^>]*><span[^>]*>Sanitärgegenstände<\/span>/)
     expect(start.match(/<h2 /g)).toHaveLength(1)
     // Titel nur für Screenreader, die Leisten zeigen schon, welcher Abschnitt das ist

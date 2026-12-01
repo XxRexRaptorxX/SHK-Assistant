@@ -85,7 +85,7 @@ export function FlueClearanceLookup({
           bar={{
             key: 'regulation',
             name: 'Regelwerk',
-            options: tool.sources.map((source) => ({ key: source.key, label: source.label, note: source.note })),
+            options: tool.sources.map((source) => ({ key: source.key, label: source.label, note: source.edition })),
           }}
           selected={regulation}
           onSelect={setRegulation}

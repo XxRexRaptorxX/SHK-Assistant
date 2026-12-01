@@ -55,6 +55,13 @@ Bei `verified` sind `expression`, `result` und mindestens ein Testbeispiel Pflic
 
 ## Tools (`tools/`, Präfix `tool.`)
 
+**Fassung bei wählbaren Regelwerken und Normen (Pflicht):** Wo man ein Regelwerk oder eine Norm auswählt (z. B. MFeuV /
+Bayern, VDI 6000 / DIN 18040-2), steht klein unter der Beschriftung die Fassung, nach der das Tool gebaut wurde, damit
+Nutzer prüfen können, ob sie noch aktuell ist: "Stand TT.MM.JJJJ" bei Verordnungen, "Ausgabe JJJJ-MM" bei Normen und
+Richtlinien. In Tool-Arten mit eigener Regelwerk-Auswahl ist das das Pflichtfeld `edition` (Schema `editionSchema` in
+`src/modules/tools/edition.ts`, beginnt mit "Stand", "Ausgabe" oder "Fassung"); in Auswahlleisten von Auswahl-Tools
+(`bars`) gehört die Fassung in `note`, z. B. "VDI 6000 Blatt 1, Ausgabe 2024-07".
+
 Praktische Rechenhelfer für die Baustelle, z. B. die Länge auf einer Rohrrolle. Aufbau und Prüfung
 wie bei den Formeln (gleiche Felder, Testbeispiel Pflicht bei `verified`); sie erscheinen aber unter
 „Tools“ statt in der Formelsammlung. `category` gliedert die Tool-Liste, in dieser Reihenfolge: „Montage“ (Vorgaben für
@@ -202,7 +209,7 @@ Feuerstätten nach einer Feuerungsverordnung aus: Nennleistung eingeben, Mindest
 Volumenstrom bzw. Mindest-Rauminhalt im Verbrennungsluftverbund sehen und eigene Öffnungen oder Räume prüfen.
 Felder: `title`, `summary`, `description`, `category`, `keywords`, `related`, `closingNote`, `sources` (je `key`,
 `name`, `source`; Verweise als `ref` mit `source` und `where`, z. B. „§ 3 Abs. 2“), `power` (`label`, `unit`, `max`,
-`text`, `ref`) und `regulations`, je Regelwerk:
+`text`, `ref`) und `regulations`, je Regelwerk `key`, `label`, `edition` (Fassung, z. B. „Stand 27.09.2017“) und:
 
 - `opening`: bis `upTo` kW eine Öffnung mit mind. `single` cm² oder zwei mit je `pairEach` cm²; darüber `single` plus
   `perKwOver` cm² für jedes angefangene kW über `upTo`, auf höchstens `maxParts` Öffnungen; `text`/`ref` und `overText`/`overRef`.
@@ -529,7 +536,7 @@ Heizraum und Aufstellraum. Felder: `title`, `summary`, `description`, `category`
 
 - `quantityLabel`: Beschriftung der Eingabe, z. B. „Lagermenge“ oder „Gesamtnennleistung“; optional `fuelsLabel`
   (Überschrift der Brennstoff-Auswahl, Vorgabe „Brennstoff“).
-- `regulations`: Regelwerke als Leiste (das erste ist vorausgewählt), je `key`, `label`, optional `note` und `limits`. Je
+- `regulations`: Regelwerke als Leiste (das erste ist vorausgewählt), je `key`, `label`, `edition` (Fassung, z. B. „Stand 01.01.2013“), optional `note` und `limits`. Je
   Brennstoff ein Eintrag mit `fuel`, `unit` (`kg`, `l` oder `kW`, so wie das Regelwerk zählt), `above` (Grenze: erst bei
   mehr als dieser Menge gilt `aboveLabel`, sonst `belowLabel`), optional `scope` (steht hinter der Grenze, z. B. „je
   Gebäude oder Brandabschnitt“), `max` (`value` und `text`: Höchstmenge des Regelwerks mit Hinweis), `hint` und `source`
@@ -650,7 +657,7 @@ Abgastemperatur“. Beispiel: Abstände von Feuerstätten und Abgasanlagen zu Ba
 `description`, `category`, `keywords`, `related`, `closingNote` und:
 
 - `sources`: die wählbaren Regelwerke (z. B. MFeuV, Bayern), je `key`, `name` (Kurzname in den Fundstellen), `label`
-  und `note` (Beschriftung der Auswahl), `source`. Regeln und Hinweise gelten für das Regelwerk ihrer Fundstelle
+  (Beschriftung der Auswahl), `edition` (Fassung, klein darunter), `source`. Regeln und Hinweise gelten für das Regelwerk ihrer Fundstelle
   (`ref` mit `source`, `where`); jedes Regelwerk muss jeden Einbau abdecken.
 - `objects` (Einbauten) und `components` (Bauteile): je `key`, `label`, optional `note` und `aliases`. Bauteile ohne
   Regel zum gewählten Einbau werden nicht angeboten.

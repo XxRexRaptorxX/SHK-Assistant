@@ -18,6 +18,7 @@
     {
       "key": "mfeuv",
       "label": "Muster (MFeuV)",
+      "edition": "Stand 27.09.2017",
       "note": "Muster-Feuerungsverordnung, Stand 2007 mit Änderungen von 2016 und 2017. Die Länder übernehmen sie mit Abweichungen; verbindlich ist die Feuerungsverordnung des Bundeslands.",
       "limits": [
         { "fuel": "fest", "unit": "kW", "above": 50, "aboveLabel": "Heizraum erforderlich", "belowLabel": "Kein Heizraum nötig", "scope": "Gesamtnennleistung", "hint": "Nennleistung laut Typenschild (bzw. Zusatzschild), aller Feuerstätten zusammen, die gleichzeitig betrieben werden sollen.", "source": "MFeuV § 6 Abs. 1 Satz 1; Nennleistung: § 2 Abs. 1" },
@@ -31,7 +32,8 @@
     },
     {
       "key": "bayern",
-      "label": "Bayern (FeuV)",
+      "label": "Bayern (BayFeuV)",
+      "edition": "Stand 01.01.2013",
       "note": "Bayerische Feuerungsverordnung vom 11.11.2007, Text gilt ab 01.01.2013. Abweichend vom Muster: Verbrennungsluft bis 35 kW auch über den Rauminhalt (4 m³ je kW), Abstand der Mündung zu Fenstern und Lüftungsöffnungen im Umkreis, Abgas durch die Außenwand nur bis 11 kW Heizung, keine Vorgabe für Gasfeuerstätten mit Überdruck über 100 kW.",
       "limits": [
         { "fuel": "fest", "unit": "kW", "above": 50, "aboveLabel": "Heizraum erforderlich", "belowLabel": "Kein Heizraum nötig", "scope": "Gesamtnennleistung", "hint": "Nennleistung laut Typenschild (bzw. Zusatzschild), aller Feuerstätten zusammen, die gleichzeitig betrieben werden sollen.", "source": "BayFeuV § 6 Abs. 1 Satz 1; Nennleistung: § 2 Abs. 1" },

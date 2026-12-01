@@ -64,7 +64,7 @@ describe.each(tools.map((tool) => [tool.title, tool] as const))('Einstufungs-Too
 
   it('ist über Brennstoffe und Begriffe auffindbar', () => {
     const document = toolSearchDocuments().find((candidate) => candidate.id === tool.id)!
-    expect(document.keywords).toEqual(expect.arrayContaining([tool.fuels[0]!.name, tool.topics[0]!.label, 'Bayern (FeuV)']))
+    expect(document.keywords).toEqual(expect.arrayContaining([tool.fuels[0]!.name, tool.topics[0]!.label, 'Bayern (BayFeuV)']))
   })
 })
 

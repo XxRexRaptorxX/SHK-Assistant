@@ -2,6 +2,7 @@ import { z } from 'zod'
 // Wird auch von vite.config.ts geladen: Importe mit Dateiendung .ts.
 import { defineEntrySchema } from '../../content/schema/base.ts'
 import { topicTagsSchema } from '../../content/schema/topicTags.ts'
+import { editionSchema } from './edition.ts'
 
 // Einstufungs-Tools ("kind": "classification"): Regelwerk (z. B. Muster-Feuerungsverordnung oder ein Bundesland),
 // Brennstoff und eine Menge wählen, z. B. die Lagermenge (Brennstofflagerung) oder die Nennleistung (Heizraum).
@@ -53,6 +54,8 @@ const regulationSchema = z.strictObject({
   key,
   /** Beschriftung in der Leiste, z. B. „Muster (MFeuV)“ */
   label: z.string().trim().min(1),
+  /** Fassung, nach der das Tool gebaut wurde, klein unter der Beschriftung, z. B. „Stand 27.09.2017“ */
+  edition: editionSchema,
   /** Hinweis unter der Leiste, z. B. Stand und Abweichungen */
   note: z.string().trim().default(''),
   limits: z.array(limitSchema).min(1),

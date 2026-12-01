@@ -226,7 +226,7 @@ export function CombustionAirSizing({ tool, initial }: { tool: CombustionAirTool
         bar={{
           key: 'regulation',
           name: 'Regelwerk',
-          options: tool.regulations.map((candidate) => ({ key: candidate.key, label: candidate.label, note: candidate.note })),
+          options: tool.regulations.map((candidate) => ({ key: candidate.key, label: candidate.label, note: candidate.edition })),
         }}
         selected={regulation.key}
         onSelect={(key) => update({ regulation: key })}

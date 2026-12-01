@@ -66,6 +66,7 @@ Alle Fachinhalte werden vom Projektinhaber (SHK-Fachmann) geprüft und freigegeb
 ## Design
 - Mobile first, große Touch-Ziele (Bedienung mit Handschuhen), hoher Kontrast (Keller, Sonnenlicht), Dark Mode.
 - Jede Inhaltsseite zeigt Quelle und Prüfdatum.
+- Jede Auswahl von Regelwerken oder Normen (z. B. MFeuV / Bayern, VDI 6000 / DIN 18040-2) zeigt klein unter der Beschriftung die Fassung, nach der das Tool gebaut wurde („Stand 27.09.2017“, „Ausgabe 2011-09“), damit Nutzer prüfen können, ob sie aktuell ist. Feld `edition` mit `editionSchema` (`src/modules/tools/edition.ts`), Details in `content/README.md`.
 
 ## Arbeitsweise
 - Nach jeder Änderung `npm run build` und `npm test` ausführen und Fehler selbst beheben.

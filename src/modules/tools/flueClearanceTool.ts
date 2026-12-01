@@ -2,6 +2,7 @@ import { z } from 'zod'
 // Wird auch von vite.config.ts geladen: Importe mit Dateiendung .ts.
 import { defineEntrySchema } from '../../content/schema/base.ts'
 import { topicTagsSchema } from '../../content/schema/topicTags.ts'
+import { editionSchema } from './edition.ts'
 import { relatedToolsSchema } from './factorTool.ts'
 
 // Abstands-Tools ("kind": "flueClearances"): Was eingebaut wird (Feuerstätte, Schornstein, Abgasleitung,
@@ -17,15 +18,15 @@ const text = z.string().trim().min(1)
 const keys = z.array(key).default([])
 
 const refSchema = z.strictObject({ source: key, where: text })
-/** Regelwerk: Auswahl über label/note, Fundstellen mit name */
+/** Regelwerk: Auswahl über label/edition, Fundstellen mit name */
 const sourceSchema = z.strictObject({
   key,
   /** Kurzname in den Fundstellen, z. B. „MFeuV (Stand 2017)“ */
   name: text,
-  /** Beschriftung in der Auswahl, z. B. „Bayern“ */
+  /** Beschriftung in der Auswahl, z. B. „Bayern (BayFeuV)“ */
   label: text,
-  /** Zweite, kleine Zeile in der Auswahl, z. B. „BayFeuV“ */
-  note: z.string().trim().default(''),
+  /** Fassung, nach der das Tool gebaut wurde: zweite, kleine Zeile in der Auswahl, z. B. „Stand 01.01.2013“ */
+  edition: editionSchema,
   source: text,
 })
 
@@ -210,6 +211,6 @@ export function flueClearanceKeywords(tool: FlueClearanceTool): string[] {
   return [
     ...tool.keywords,
     ...[...tool.objects, ...tool.components].flatMap((option) => [option.label, ...option.aliases]),
-    ...tool.sources.flatMap((source) => [source.name, source.label, source.note]).filter((value) => value !== ''),
+    ...tool.sources.flatMap((source) => [source.name, source.label]),
   ]
 }
