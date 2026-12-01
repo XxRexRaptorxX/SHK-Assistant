@@ -6,7 +6,7 @@ import { formatResult, formatSignificant, parseDecimal } from '../../lib/number'
 import { alternativeUnits } from '../units/alternatives'
 import { formatAnyUnit } from '../units/labels'
 import { evaluateFormula, FormulaError, NOT_COMPUTABLE, rangeError, toMainUnit, type Quantity } from './engine'
-import { constantSubstitution, FormulaMath, quantitySubstitution, type Substitution } from './FormulaMath'
+import { constantSubstitution, FormulaMath, plainSymbol, quantitySubstitution, type Substitution } from './FormulaMath'
 import type { FormulaEntry, FormulaVariable } from './schema'
 import { fieldBase } from '../../components/surfaces'
 import { MaterialPicker } from '../materials/MaterialPicker'
@@ -160,7 +160,8 @@ export function Calculator({
   }, [formula, values, units, resultUnit])
 
   if (!result) return null
-  const resultLabel = renderSymbol(result.label ?? result.symbol)
+  // Zusatzzeichen wie ▮ nur hinter dem Namen in Listen, im Rechner das normale Zeichen
+  const resultLabel = renderSymbol(plainSymbol(result.label ?? result.symbol))
   const resultText =
     calculation.kind === 'result'
       ? // Nachkommastellen gelten für die Haupteinheit; in anderen Einheiten gültige Stellen
@@ -221,7 +222,7 @@ export function Calculator({
           return (
             <div key={variable.symbol}>
               <label htmlFor={inputId} className="block font-semibold">
-                {variable.name} <span className="font-normal text-muted">({renderSymbol(variable.label ?? variable.symbol)})</span>
+                {variable.name} <span className="font-normal text-muted">({renderSymbol(plainSymbol(variable.label ?? variable.symbol))})</span>
               </label>
               {variable.description && (
                 <p id={`${inputId}-hint`} className="text-base text-muted">
@@ -305,7 +306,7 @@ export function Calculator({
           // Rechenweg: Formel mit eingesetzten Zahlen, dahinter das Ergebnis
           <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-2xl">
             <p className="max-w-full overflow-x-auto py-1">
-              {resultLabel} = <FormulaMath formula={formula} substitutions={substitutionsFor(formula, values, units)} />{' '}
+              {resultLabel} = <FormulaMath formula={formula} substitutions={substitutionsFor(formula, values, units)} plain />{' '}
               =
             </p>
             <div className="flex items-center gap-2">

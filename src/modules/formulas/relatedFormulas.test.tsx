@@ -57,6 +57,7 @@ describe('Verwandte Formeln', () => {
     expect(html.indexOf('Verwandte Formeln')).toBeGreaterThan(html.indexOf('Rechner'))
     expect(section).toContain('href="/formeln/geometrie.kreisumfang"')
     expect(section).toContain('Kreisumfang<span class="ml-2 font-normal text-muted">U○</span>')
-    expect(html).toMatch(/A○ = <span class="mx-0\.5 inline-flex flex-col/)
+    // In der Formelzeile das normale Zeichen ohne Zusatzzeichen (A statt A○)
+    expect(html).toMatch(/>A = <span class="mx-0\.5 inline-flex flex-col/)
   })
 })

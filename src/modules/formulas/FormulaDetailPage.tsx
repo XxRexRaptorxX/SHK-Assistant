@@ -12,7 +12,7 @@ import { listCard } from '../../components/surfaces'
 import { DraftBadge } from '../../components/DraftBadge'
 import { ConvertIcon, FractionIcon, LinearIcon } from '../../components/icons'
 import { updateSettings, useSettings } from '../../settings/settings'
-import { FormulaMath, hasFractionLayout } from './FormulaMath'
+import { FormulaMath, hasFractionLayout, plainSymbol } from './FormulaMath'
 import { usePageTitle } from '../../lib/usePageTitle'
 import { ensureCustomUnits } from '../units/customUnits'
 import { Calculator } from './Calculator'
@@ -141,7 +141,7 @@ export function FormulaBody({ formula }: { formula: FormulaEntry }) {
         <dl className={`mt-3 grid grid-cols-[auto_1fr] gap-x-3 ${rearrangements.size > 0 ? 'gap-y-0.5' : 'gap-y-1'} text-base`}>
           {legend.map((item) => (
             <div key={item.key} className="contents">
-              <dt className="self-center font-mono font-semibold">{renderSymbol(item.label)}</dt>
+              <dt className="self-center font-mono font-semibold">{renderSymbol(plainSymbol(item.label))}</dt>
               {/* Gibt es Umstell-Knöpfe, sind alle Zeilen so hoch wie ein Knopf: gleichmäßiger Abstand */}
               <dd className={`flex items-center justify-between gap-2 ${rearrangements.size > 0 ? 'min-h-9' : ''}`}>
                 <span>
@@ -193,7 +193,9 @@ export function FormulaLine({ formula, resultLabel, linear: linearOverride }: {
   return (
     <div className={`mt-4 flex items-center gap-2 rounded-2xl border border-edge bg-surface py-2 pl-4 ${switchable ? 'pr-2' : 'pr-4'}`}>
       <p className={`min-w-0 flex-1 overflow-x-auto py-2 text-xl ${linear ? 'font-mono' : ''}`}>
-        {renderSymbol(resultLabel)} = {linear ? renderSymbol(formatExpression(formula)) : <FormulaMath formula={formula} />}
+        {/* Zusatzzeichen wie ▮ in V▮ nur in Listen, in der Formel das normale Zeichen */}
+        {renderSymbol(plainSymbol(resultLabel))} ={' '}
+        {linear ? renderSymbol(plainSymbol(formatExpression(formula))) : <FormulaMath formula={formula} plain />}
       </p>
       {switchable && (
         <button

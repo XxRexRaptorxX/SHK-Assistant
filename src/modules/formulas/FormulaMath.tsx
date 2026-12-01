@@ -193,21 +193,35 @@ export function renderNode(node: MathNode, labels: Labels): ReactNode {
 export function FormulaMath({
   formula,
   substitutions,
+  plain = false,
 }: {
   formula: FormulaEntry
   substitutions?: ReadonlyMap<string, Substitution>
+  /** Zusatzzeichen wie ▮ in V▮ weglassen (normales Formelzeichen, z. B. in der Liste) */
+  plain?: boolean
 }) {
-  const labels = new Map<string, string | Substitution>(symbolLabels(formula))
+  const labels = new Map<string, string | Substitution>(symbolLabels(formula, plain))
   for (const [symbol, substitution] of substitutions ?? []) labels.set(symbol, substitution)
   return <>{renderNode(math.parse(formula.expression), labels)}</>
 }
 
-function symbolLabels(formula: FormulaEntry): Map<string, string> {
+function symbolLabels(formula: FormulaEntry, plain = false): Map<string, string> {
   const labels = new Map<string, string>()
   for (const item of [...formula.variables, ...formula.constants]) {
-    if (item.label) labels.set(item.symbol, item.label)
+    if (item.label) labels.set(item.symbol, plain ? plainSymbol(item.label) : item.label)
   }
   return labels
+}
+
+/**
+ * Inoffizielle Zusatzzeichen (geometrische Formen wie ▮ ○ △ ⏢), die gleichnamige Formelzeichen
+ * in der App unterscheiden, entfernen: „V▮“ → „V“, „A○“ → „A“.
+ */
+const SHAPE_MARKERS = /[■-◿⏢]/gu
+
+export function plainSymbol(label: string): string {
+  const plain = label.replace(SHAPE_MARKERS, '').trim()
+  return plain === '' ? label : plain
 }
 
 /**

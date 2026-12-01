@@ -75,7 +75,7 @@ describe('Formelzeile', () => {
 
   it('zeigt linear die bisherige Zeile und einen Knopf zurück zum Bruch', () => {
     const html = renderToStaticMarkup(<FormulaLine formula={kreis} resultLabel="A○" linear />)
-    expect(html).toContain('A○ = π · d ^ 2 / 4')
+    expect(html).toContain('>A = π · d ^ 2 / 4')
     expect(html).toContain('aria-label="Als Bruch anzeigen"')
     expect(html).toContain('font-mono')
   })
@@ -85,8 +85,30 @@ describe('Formelzeile', () => {
     expect(hasFractionLayout(product)).toBe(false)
     for (const linear of [false, true]) {
       const html = renderToStaticMarkup(<FormulaLine formula={product} resultLabel="A○" linear={linear} />)
-      expect(html).toContain('A○ = π')
+      expect(html).toContain('>A = π')
       expect(html).not.toContain('<button')
+    }
+  })
+
+  it('zeigt in Formelzeile und Rechengrößen keine Zusatzzeichen wie ▮ oder ○', () => {
+    const marked = { ...kreis, variables: kreis.variables.map((v) => ({ ...v, label: `${v.label ?? v.symbol}▮` })) }
+    for (const linear of [false, true]) {
+      const html = renderToStaticMarkup(<FormulaLine formula={marked} resultLabel="V▮" linear={linear} />)
+      expect(html).not.toMatch(/[▮○]/u)
+      expect(html).toContain('>V = ')
+    }
+  })
+
+  it('zeigt auch im Rechner keine Zusatzzeichen', () => {
+    const marked = {
+      ...kreis,
+      result: { ...kreis.result!, label: 'A○' },
+      variables: kreis.variables.map((v) => ({ ...v, label: `${v.label ?? v.symbol}▮` })),
+    }
+    for (const showWorking of [false, true]) {
+      const html = renderToStaticMarkup(<Calculator formula={marked} showWorking={showWorking} />)
+      expect(html).not.toMatch(/[▮○]/u)
+      expect(html).toContain('A = ')
     }
   })
 

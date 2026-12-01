@@ -7,6 +7,8 @@ import { EMPTY_LIST_FILTER, ListSearchBar, listFilterOptions, matchesListFilter,
 import { usePageTitle } from '../../lib/usePageTitle'
 import { filterFormulas, formulaEntries, formulaPath, groupFormulasByCategory, rearrangedIds } from './formulas'
 import { FormulaTitle } from './FormulaTitle'
+import { FormulaMath, plainSymbol } from './FormulaMath'
+import { renderSymbol } from './SymbolText'
 import type { FormulaEntry } from './schema'
 import { categoryHeading, pageTitle } from '../../components/headings'
 import { ModuleHidden } from '../../hidden/ModuleHidden'
@@ -14,6 +16,17 @@ import { useListVisibility, visibilityOf } from '../../hidden/visibility'
 import { listCard } from '../../components/surfaces'
 import { ModeNotice } from '../modes/ModeNotice'
 import type { ModeEntry } from '../modes/schema'
+
+/** Formel grau unter dem Namen, in Bruchschreibweise wie auf der Detailseite */
+export function FormulaPreview({ entry }: { entry: FormulaEntry }) {
+  // Ohne Ausdruck (Entwurf) oder bei ausgeblendeter Formel nichts anzeigen
+  if (entry.expression === '' || entry.hideFormula || !entry.result) return null
+  return (
+    <span data-formula-preview className="mt-1 block py-0.5 text-base font-normal text-muted">
+      {renderSymbol(plainSymbol(entry.result.label ?? entry.result.symbol))} = <FormulaMath formula={entry} plain />
+    </span>
+  )
+}
 
 interface FormulaListPageProps {
   /** Für Tests überschreibbar */
@@ -83,8 +96,11 @@ export function FormulaListPage({
                       to={formulaPath(entry.id)}
                       className="flex min-h-14 items-center justify-between gap-3 px-4 py-2"
                     >
-                      <span className="font-semibold">
-                        <FormulaTitle entry={entry} />
+                      <span className="min-w-0 flex-1">
+                        <span className="block font-semibold">
+                          <FormulaTitle entry={entry} />
+                        </span>
+                        <FormulaPreview entry={entry} />
                       </span>
                       {entry.status === 'draft' && <DraftBadge variant="inline" />}
                     </Link>
