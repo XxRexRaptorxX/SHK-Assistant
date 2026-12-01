@@ -1,5 +1,8 @@
-import { useId, useState } from 'react'
+import { useId, useMemo, useState } from 'react'
+import { Link } from 'react-router'
 import { secondaryButton } from '../../components/buttons'
+import { content } from '../../content'
+import { formulaPath } from '../formulas/formulas'
 import { RichText } from '../../components/RichText'
 import { fieldBase } from '../../components/surfaces'
 import { math } from '../../lib/math'
@@ -13,6 +16,7 @@ import {
   pipeHeatLoss,
   pipeHeatLossRefText,
   pipeSizeText,
+  resolvePipeHeatLossModel,
   type PipeHeatLossRef,
   type PipeHeatLossResult,
   type PipeHeatLossTool,
@@ -144,6 +148,8 @@ interface Variant {
 /** Wärmeverlust einer Rohrleitung ohne Dämmung im Vergleich zu mehreren Dämmstärken */
 export function PipeHeatLossComparison({ tool }: { tool: PipeHeatLossTool }) {
   const idPrefix = useId()
+  // Ausdrücke der verwiesenen Formeln aus der Formelsammlung einsetzen
+  const model = useMemo(() => resolvePipeHeatLossModel(tool.model, content.formulas), [tool.model])
   const firstSeries = tool.pipeSeries.find((series) => series.key === tool.defaultSeries) ?? tool.pipeSeries[0]!
   const firstMaterial = tool.insulationMaterials.find((material) => material.key === tool.defaultInsulation) ?? tool.insulationMaterials[0]!
 
@@ -212,7 +218,7 @@ export function PipeHeatLossComparison({ tool }: { tool: PipeHeatLossTool }) {
       key: 'bare',
       label: 'Ungedämmt',
       thickness: 0,
-      result: pipeHeatLoss(tool.model, { ...base, emissivity: bareSurface.emissivity, thickness: 0 }),
+      result: pipeHeatLoss(model, { ...base, emissivity: bareSurface.emissivity, thickness: 0 }),
     })
     if (lambda !== undefined) {
       const seen = new Set<number>()
@@ -224,7 +230,7 @@ export function PipeHeatLossComparison({ tool }: { tool: PipeHeatLossTool }) {
           key: row.key,
           label: `${formatNumber(thickness, Number.isInteger(thickness) ? 0 : 1)} mm Dämmung`,
           thickness,
-          result: pipeHeatLoss(tool.model, { ...base, emissivity: insulationSurface.emissivity, thickness, lambda }),
+          result: pipeHeatLoss(model, { ...base, emissivity: insulationSurface.emissivity, thickness, lambda }),
         })
       }
     }
@@ -450,12 +456,12 @@ export function PipeHeatLossComparison({ tool }: { tool: PipeHeatLossTool }) {
           <ul className="mt-2 space-y-3">
             {(
               [
-                ['Dämmschicht', tool.model.insulationResistance],
-                ['Oberfläche', tool.model.surfaceResistance],
-                ['Wärmeverlust gedämmt', tool.model.heatLoss],
-                ['Wärmeverlust ungedämmt', tool.model.bareHeatLoss],
-                ['Oberflächentemperatur', tool.model.surfaceTemperature],
-                ['Strahlung', tool.model.radiation],
+                ['Dämmschicht', model.insulationResistance],
+                ['Oberfläche', model.surfaceResistance],
+                ['Wärmeverlust gedämmt', model.heatLoss],
+                ['Wärmeverlust ungedämmt', model.bareHeatLoss],
+                ['Oberflächentemperatur', model.surfaceTemperature],
+                ['Strahlung', model.radiation],
               ] as const
             ).map(([title, formula]) => (
               <li key={title}>
@@ -463,6 +469,11 @@ export function PipeHeatLossComparison({ tool }: { tool: PipeHeatLossTool }) {
                 <p className="font-mono text-sm">{formula.expression}</p>
                 <p className="text-sm">{formula.text}</p>
                 <Source tool={tool} refValue={formula.ref} />
+                {'formula' in formula && (
+                  <Link to={formulaPath(formula.formula)} className="mt-1 inline-flex min-h-10 items-center text-base font-semibold underline">
+                    Im Formelrechner öffnen
+                  </Link>
+                )}
               </li>
             ))}
             <li>

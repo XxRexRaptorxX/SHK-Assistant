@@ -17,7 +17,7 @@ import { checkFactorTool, factorToolSchema, relatedToolsSchema, type FactorTool 
 import { checkHazmatPointsTool, hazmatPointsToolSchema, type HazmatPointsTool } from './hazmatPointsTool.ts'
 import { materialListToolSchema, type MaterialListTool } from './materialListTool.ts'
 import { checkPipeMaterialTool, pipeMaterialToolSchema, type PipeMaterialTool } from './pipeMaterialTool.ts'
-import { checkPipeHeatLossTool, pipeHeatLossToolSchema, type PipeHeatLossTool } from './pipeHeatLossTool.ts'
+import { checkPipeHeatLossTool, pipeHeatLossFormulaIds, pipeHeatLossToolSchema, type PipeHeatLossTool } from './pipeHeatLossTool.ts'
 import { checkMetalTool, metalToolSchema, type MetalTool } from './metalTool.ts'
 import { checkGasSizingTool, gasSizingToolSchema, type GasSizingTool } from './gasSizingTool.ts'
 import { checkFlueTypeTool, flueTypeToolSchema, type FlueTypeTool } from './flueTypeTool.ts'
@@ -570,6 +570,7 @@ export const toolCollection = defineCollection({
     ...(isFactorTool(entry) && entry.figure ? [entry.figure] : []),
     ...(isFactorTool(entry) && entry.guideFigure ? [entry.guideFigure] : []),
     ...(isWorkSafetyTool(entry) ? workSafetyReferences(entry) : []),
+    ...(isPipeHeatLossTool(entry) ? pipeHeatLossFormulaIds(entry) : []),
     ...(isFormulaTool(entry)
       ? formulaCollection.references!(entry as FormulaEntry)
       : isVariantTool(entry)

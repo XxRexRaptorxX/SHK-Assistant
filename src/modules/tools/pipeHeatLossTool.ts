@@ -8,7 +8,9 @@ import { relatedToolsSchema } from './factorTool.ts'
 
 // Wärmeverlust-Tools ("kind": "pipeHeatLoss"): Rohr, Temperaturen und Oberfläche wählen, den Wärmeverlust je Meter
 // ohne Dämmung mit mehreren Dämmstärken vergleichen. Alle Formeln stehen als mathjs-Ausdrücke im Inhalt (model),
-// ebenso Rohrmaße, Emissionsgrade und Wärmeleitfähigkeiten. Der Code rechnet nur die Iteration der
+// ebenso Rohrmaße, Emissionsgrade und Wärmeleitfähigkeiten. Formeln, die es auch in der Formelsammlung gibt, verweisen
+// nur per Kennung darauf (PIPE_FORMULA_KEYS); ihr Ausdruck kommt zur Laufzeit aus content.formulas
+// (resolvePipeHeatLossModel), damit er nur an einer Stelle gepflegt wird. Der Code rechnet nur die Iteration der
 // Oberflächentemperatur: Konvektion und Strahlung hängen von ihr ab, sie selbst vom Wärmeverlust.
 
 const key = z.string().regex(/^[a-z][a-zA-Z0-9]*$/, 'key: Kleinbuchstabe, dann Buchstaben/Ziffern')
@@ -18,6 +20,8 @@ const refSchema = z.strictObject({ source: key, where: text })
 const sourceSchema = z.strictObject({ key, name: text, source: text })
 
 const formulaSchema = z.strictObject({ expression: text, text, ref: refSchema })
+/** Verweis auf eine Formel der Formelsammlung; deren Symbole müssen zu den hier genannten passen */
+const formulaRefSchema = z.strictObject({ formula: z.string().startsWith('formula.'), text, ref: refSchema })
 
 const inputSchema = z.strictObject({
   label: text,
@@ -92,14 +96,14 @@ export const pipeHeatLossToolSchema = defineEntrySchema({
   model: z.strictObject({
     stefanBoltzmann: z.number().positive(),
     stefanBoltzmannRef: refSchema,
-    /** Symbole: da, di (m), lambda (W/(m·K)) → R1 (m·K/W) */
-    insulationResistance: formulaSchema,
-    /** Symbole: da (m), alpha (W/(m²·K)) → Ra (m·K/W) */
-    surfaceResistance: formulaSchema,
-    /** Symbole: tM, tL (°C), R1, Ra (m·K/W) → q (W/m) */
-    heatLoss: formulaSchema,
-    /** Symbole: da (m), alpha, tO, tL → q (W/m) */
-    bareHeatLoss: formulaSchema,
+    /** Formel mit den Symbolen da, di (m), lambda (W/(m·K)) → R1 (m·K/W); nur im Rechenweg */
+    insulationResistance: formulaRefSchema,
+    /** Formel mit den Symbolen da (m), alpha (W/(m²·K)) → Ra (m·K/W); nur im Rechenweg */
+    surfaceResistance: formulaRefSchema,
+    /** Formel mit den Symbolen tM, tL (°C), da, di (m), lambda, alpha → q (W/m) */
+    heatLoss: formulaRefSchema,
+    /** Formel mit den Symbolen da (m), alpha, tO, tL → q (W/m) */
+    bareHeatLoss: formulaRefSchema,
     /** Symbole: tL, q, da, alpha → tO (°C) */
     surfaceTemperature: formulaSchema,
     /** Symbole: eps, sigma, tO, tL → αr (W/(m²·K)) */
@@ -134,6 +138,38 @@ export const pipeHeatLossToolSchema = defineEntrySchema({
 
 export type PipeHeatLossTool = z.output<typeof pipeHeatLossToolSchema>
 export type PipeHeatLossModel = PipeHeatLossTool['model']
+
+/** Teile des Modells, die auf die Formelsammlung verweisen */
+export const PIPE_FORMULA_KEYS = ['insulationResistance', 'surfaceResistance', 'heatLoss', 'bareHeatLoss'] as const
+type PipeFormulaKey = (typeof PIPE_FORMULA_KEYS)[number]
+
+/** Modell mit den Ausdrücken aus der Formelsammlung */
+export type ResolvedPipeHeatLossModel = Omit<PipeHeatLossModel, PipeFormulaKey> & {
+  [K in PipeFormulaKey]: PipeHeatLossModel[K] & { expression: string }
+}
+
+/** Kennungen der Formeln, auf die das Tool verweist (für die Prüfung der Verweise beim Build) */
+export const pipeHeatLossFormulaIds = (tool: PipeHeatLossTool): string[] =>
+  PIPE_FORMULA_KEYS.map((key) => tool.model[key].formula)
+
+/** Setzt die Ausdrücke der verwiesenen Formeln ein; fehlt eine, ist der Inhalt fehlerhaft */
+export function resolvePipeHeatLossModel(
+  model: PipeHeatLossModel,
+  formulas: readonly { id: string; expression: string }[],
+): ResolvedPipeHeatLossModel {
+  const resolve = (key: PipeFormulaKey) => {
+    const formula = formulas.find((candidate) => candidate.id === model[key].formula)
+    if (!formula) throw new Error(`model.${key}: Formel "${model[key].formula}" fehlt`)
+    return { ...model[key], expression: formula.expression }
+  }
+  return {
+    ...model,
+    insulationResistance: resolve('insulationResistance'),
+    surfaceResistance: resolve('surfaceResistance'),
+    heatLoss: resolve('heatLoss'),
+    bareHeatLoss: resolve('bareHeatLoss'),
+  }
+}
 export type PipeHeatLossRef = z.output<typeof refSchema>
 export type PipeOrientation = z.infer<typeof orientationSchema>
 
@@ -177,12 +213,17 @@ export function radiationCoefficient(model: PipeHeatLossModel, emissivity: numbe
 
 /** Wärmeverlust je Meter einer gedämmten Leitung bei gegebenem äußerem Wärmeübergangskoeffizienten */
 export function insulatedHeatLoss(
-  model: PipeHeatLossModel,
+  model: ResolvedPipeHeatLossModel,
   params: { di: number; da: number; lambda: number; alpha: number; medium: number; ambient: number },
 ): number {
-  const R1 = evaluateExpression(model.insulationResistance.expression, { da: params.da, di: params.di, lambda: params.lambda })
-  const Ra = evaluateExpression(model.surfaceResistance.expression, { da: params.da, alpha: params.alpha })
-  return evaluateExpression(model.heatLoss.expression, { tM: params.medium, tL: params.ambient, R1, Ra })
+  return evaluateExpression(model.heatLoss.expression, {
+    tM: params.medium,
+    tL: params.ambient,
+    da: params.da,
+    di: params.di,
+    lambda: params.lambda,
+    alpha: params.alpha,
+  })
 }
 
 export interface PipeHeatLossCase {
@@ -221,7 +262,7 @@ const MAX_ITERATIONS = 200
  * (10 K über der Raumluft wie im Rechenbeispiel der Quelle), Konvektion und Strahlung rechnen, daraus Wärmeverlust
  * und neue Oberflächentemperatur, bis sie sich nicht mehr ändert.
  */
-export function pipeHeatLoss(model: PipeHeatLossModel, input: PipeHeatLossCase): PipeHeatLossResult {
+export function pipeHeatLoss(model: ResolvedPipeHeatLossModel, input: PipeHeatLossCase): PipeHeatLossResult {
   const di = input.pipeDiameter / 1000
   const da = (input.pipeDiameter + 2 * input.thickness) / 1000
   const alphaAt = (surface: number) => {
@@ -301,12 +342,9 @@ export function checkPipeHeatLossTool(tool: PipeHeatLossTool): string[] {
     checkRef(model[name].ref, `model.${name}`)
   }
   checkRef(model.convection.ref, 'model.convection')
-  // Ausdrücke mit Beispielwerten auswerten: nur bekannte Symbole, Ergebnis eine Zahl
+  // Ausdrücke mit Beispielwerten auswerten: nur bekannte Symbole, Ergebnis eine Zahl. Die Formeln aus der
+  // Formelsammlung prüft checkPipeHeatLossFormulas (im Test), weil die Prüfung hier nur das Tool sieht.
   const probes: [string, string, Record<string, number>][] = [
-    ['insulationResistance', model.insulationResistance.expression, { da: 0.06, di: 0.02, lambda: 0.04 }],
-    ['surfaceResistance', model.surfaceResistance.expression, { da: 0.06, alpha: 8 }],
-    ['heatLoss', model.heatLoss.expression, { tM: 60, tL: 20, R1: 3, Ra: 0.6 }],
-    ['bareHeatLoss', model.bareHeatLoss.expression, { da: 0.02, alpha: 10, tO: 60, tL: 20 }],
     ['surfaceTemperature', model.surfaceTemperature.expression, { tL: 20, q: 10, da: 0.06, alpha: 8 }],
     ['radiation', model.radiation.expression, { eps: 0.9, sigma: model.stefanBoltzmann, tO: 30, tL: 20 }],
     ['convection.horizontalLaminar', model.convection.horizontalLaminar, { dT: 10, da: 0.06 }],
@@ -356,7 +394,38 @@ export function checkPipeHeatLossTool(tool: PipeHeatLossTool): string[] {
   tool.examples.forEach((example, index) => {
     checkRef(example.ref, `examples[${index}]`)
     if (example.thickness !== undefined && example.lambda === undefined) issues.push(`examples[${index}]: lambda fehlt zur Dämmdicke`)
-    if (issues.some((issue) => issue.startsWith('model.'))) return
+  })
+  for (const source of sourceKeys) if (!used.has(source)) issues.push(`sources (${source}): wird nirgends zitiert`)
+  return issues
+}
+
+/**
+ * Prüft das Tool zusammen mit der Formelsammlung: Verweise vorhanden, Symbole passend (Probe-Auswertung) und
+ * die Beispiele aus der Quelle werden nachgerechnet.
+ */
+export function checkPipeHeatLossFormulas(tool: PipeHeatLossTool, formulas: readonly { id: string; expression: string }[]): string[] {
+  let model: ResolvedPipeHeatLossModel
+  try {
+    model = resolvePipeHeatLossModel(tool.model, formulas)
+  } catch (error) {
+    return [error instanceof Error ? error.message : String(error)]
+  }
+  const issues: string[] = []
+  const probes: [PipeFormulaKey, Record<string, number>][] = [
+    ['insulationResistance', { da: 0.06, di: 0.02, lambda: 0.04 }],
+    ['surfaceResistance', { da: 0.06, alpha: 8 }],
+    ['heatLoss', { tM: 60, tL: 20, da: 0.06, di: 0.02, lambda: 0.04, alpha: 8 }],
+    ['bareHeatLoss', { da: 0.02, alpha: 10, tO: 60, tL: 20 }],
+  ]
+  for (const [name, scope] of probes) {
+    try {
+      evaluateExpression(model[name].expression, scope)
+    } catch (error) {
+      issues.push(`model.${name} (${model[name].formula}): ${error instanceof Error ? error.message : String(error)}`)
+    }
+  }
+  if (issues.length > 0) return issues
+  tool.examples.forEach((example, index) => {
     const result = pipeHeatLoss(model, {
       pipeDiameter: example.outerDiameter,
       medium: example.medium,
@@ -371,7 +440,6 @@ export function checkPipeHeatLossTool(tool: PipeHeatLossTool): string[] {
       issues.push(`examples[${index}]: ${result.heatLoss.toFixed(2)} W/m statt ${example.expected} W/m (${example.note})`)
     }
   })
-  for (const source of sourceKeys) if (!used.has(source)) issues.push(`sources (${source}): wird nirgends zitiert`)
   return issues
 }
 

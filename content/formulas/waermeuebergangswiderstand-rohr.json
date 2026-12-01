@@ -1,0 +1,57 @@
+{
+  "id": "formula.thermodynamik.waermeuebergangswiderstand-rohr",
+  "visibility": "public",
+  "status": "draft",
+  "source": "K. Kulterer, M. Penz: Leitfaden für Technische Isolierung, klimaaktiv / Österreichische Energieagentur, 2022, https://klimaaktiv.at/fileadmin/Bibliothek/Downloads/Industrie/2022_Leitfaden_technische_isolierung.pdf (abgerufen am 01.12.2026), Formel 20, S. 49, Rechenbeispiel Formel 31, S. 56.",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "title": "Wärmeübergangswiderstand außen am Rohr",
+  "description": "Berechnet den Widerstand des Wärmeübergangs von der Rohr- bzw. Dämmoberfläche an die Raumluft je Meter Rohr. Zusammen mit dem Wärmedurchlasswiderstand der Dämmung ergibt er den Gesamtwiderstand einer gedämmten Leitung.",
+  "category": "Thermodynamik",
+  "tags": [
+    "heizung",
+    "sanitaer"
+  ],
+  "variables": [
+    {
+      "symbol": "da",
+      "label": "d_a",
+      "name": "Außendurchmesser (mit Dämmung)",
+      "term": "Durchmesser",
+      "unit": "m",
+      "units": [
+        "mm",
+        "cm"
+      ],
+      "min": 0
+    },
+    {
+      "symbol": "alpha",
+      "label": "α_a",
+      "name": "Wärmeübergangskoeffizient außen",
+      "unit": "W/(m^2*K)",
+      "min": 0,
+      "description": "Summe aus Konvektion und Strahlung, in ruhender Raumluft meist einige W/(m²·K)"
+    }
+  ],
+  "constants": [],
+  "result": {
+    "symbol": "Ra",
+    "label": "R_a",
+    "name": "Wärmeübergangswiderstand je Meter Rohr",
+    "unit": "m*K/W",
+    "decimals": 4
+  },
+  "expression": "1 / (pi * da * alpha)",
+  "examples": [
+    {
+      "inputs": {
+        "da": "459.1 mm",
+        "alpha": 4.5451
+      },
+      "expected": 0.15256,
+      "tolerance": 0.002,
+      "note": "klimaaktiv, Formel 31, S. 56: 1/k = 1/0,6017 = R_1 (1,5094) + R_a, also R_a = 0,15256"
+    }
+  ]
+}

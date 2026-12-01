@@ -1,0 +1,68 @@
+{
+  "id": "formula.thermodynamik.waermedurchlasswiderstand-rohrdaemmung",
+  "visibility": "public",
+  "status": "draft",
+  "source": "K. Kulterer, M. Penz: Leitfaden für Technische Isolierung, klimaaktiv / Österreichische Energieagentur, 2022, https://klimaaktiv.at/fileadmin/Bibliothek/Downloads/Industrie/2022_Leitfaden_technische_isolierung.pdf (abgerufen am 01.12.2026), Formel 21, S. 50, Rechenbeispiel Formel 27, S. 55.",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "title": "Wärmedurchlasswiderstand einer Rohrdämmung",
+  "description": "Berechnet den Wärmedurchlasswiderstand einer einschichtigen Rohrdämmung je Meter Rohr. Anders als bei der ebenen Wand wächst er nur mit dem Logarithmus des Durchmesserverhältnisses: doppelte Dämmdicke dämmt nicht doppelt so gut.",
+  "category": "Thermodynamik",
+  "tags": [
+    "heizung",
+    "sanitaer"
+  ],
+  "variables": [
+    {
+      "symbol": "da",
+      "label": "d_a",
+      "name": "Außendurchmesser der Dämmung",
+      "term": "Durchmesser",
+      "unit": "m",
+      "units": [
+        "mm",
+        "cm"
+      ],
+      "min": 0
+    },
+    {
+      "symbol": "di",
+      "label": "d_i",
+      "name": "Innendurchmesser der Dämmung (Außendurchmesser Rohr)",
+      "term": "Durchmesser",
+      "unit": "m",
+      "units": [
+        "mm",
+        "cm"
+      ],
+      "min": 0
+    },
+    {
+      "symbol": "lambda",
+      "label": "λ",
+      "name": "Wärmeleitfähigkeit der Dämmung",
+      "unit": "W/(m*K)",
+      "min": 0
+    }
+  ],
+  "constants": [],
+  "result": {
+    "symbol": "R1",
+    "label": "R_1",
+    "name": "Wärmedurchlasswiderstand je Meter Rohr",
+    "unit": "m*K/W",
+    "decimals": 4
+  },
+  "expression": "log(da / di) / (2 * pi * lambda)",
+  "examples": [
+    {
+      "inputs": {
+        "da": "459.1 mm",
+        "di": "219.1 mm",
+        "lambda": 0.078
+      },
+      "expected": 1.5094,
+      "note": "klimaaktiv, Formel 27, S. 55 (DN 200, 120 mm Mineralwolle)"
+    }
+  ]
+}

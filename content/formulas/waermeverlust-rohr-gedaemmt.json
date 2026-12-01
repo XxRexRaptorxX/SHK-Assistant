@@ -1,0 +1,98 @@
+{
+  "id": "formula.thermodynamik.waermeverlust-rohr-gedaemmt",
+  "visibility": "public",
+  "status": "draft",
+  "source": "K. Kulterer, M. Penz: Leitfaden für Technische Isolierung, klimaaktiv / Österreichische Energieagentur, 2022, https://klimaaktiv.at/fileadmin/Bibliothek/Downloads/Industrie/2022_Leitfaden_technische_isolierung.pdf (abgerufen am 01.12.2026), Formel 18 (nach Wossog), S. 48, Rechenbeispiel Formeln 31 und 32, S. 56.",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "title": "Wärmeverlust einer gedämmten Rohrleitung",
+  "description": "Berechnet den Wärmeverlust je Meter einer gedämmten Rohrleitung aus Medium- und Raumtemperatur, Rohr- und Dämmdurchmesser, Wärmeleitfähigkeit der Dämmung und Wärmeübergang außen. Rohrwand und Wärmeübergang im Medium werden vernachlässigt.",
+  "category": "Thermodynamik",
+  "tags": [
+    "heizung",
+    "sanitaer"
+  ],
+  "variables": [
+    {
+      "symbol": "tM",
+      "label": "ϑ_M",
+      "name": "Mediumtemperatur",
+      "term": "Temperatur",
+      "unit": "K",
+      "units": [
+        "degC"
+      ]
+    },
+    {
+      "symbol": "tL",
+      "label": "ϑ_L",
+      "name": "Raumlufttemperatur",
+      "term": "Temperatur",
+      "unit": "K",
+      "units": [
+        "degC"
+      ]
+    },
+    {
+      "symbol": "da",
+      "label": "d_a",
+      "name": "Außendurchmesser der Dämmung",
+      "term": "Durchmesser",
+      "unit": "m",
+      "units": [
+        "mm",
+        "cm"
+      ],
+      "min": 0
+    },
+    {
+      "symbol": "di",
+      "label": "d_i",
+      "name": "Außendurchmesser des Rohres",
+      "term": "Durchmesser",
+      "unit": "m",
+      "units": [
+        "mm",
+        "cm"
+      ],
+      "min": 0
+    },
+    {
+      "symbol": "lambda",
+      "label": "λ",
+      "name": "Wärmeleitfähigkeit der Dämmung",
+      "unit": "W/(m*K)",
+      "min": 0
+    },
+    {
+      "symbol": "alpha",
+      "label": "α_a",
+      "name": "Wärmeübergangskoeffizient außen",
+      "unit": "W/(m^2*K)",
+      "min": 0,
+      "description": "Summe aus Konvektion und Strahlung, in ruhender Raumluft meist einige W/(m²·K)"
+    }
+  ],
+  "constants": [],
+  "result": {
+    "symbol": "q",
+    "name": "Wärmeverlust je Meter Rohr",
+    "unit": "W/m",
+    "decimals": 1
+  },
+  "expression": "pi * (tM - tL) / (log(da / di) / (2 * lambda) + 1 / (alpha * da))",
+  "examples": [
+    {
+      "inputs": {
+        "tM": "300 degC",
+        "tL": "22 degC",
+        "da": "459.1 mm",
+        "di": "219.1 mm",
+        "lambda": 0.078,
+        "alpha": 4.5451
+      },
+      "expected": 167.27,
+      "note": "klimaaktiv, Formel 32, S. 56 (DN 200, 120 mm Mineralwolle)"
+    }
+  ]
+}

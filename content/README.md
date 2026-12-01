@@ -640,12 +640,15 @@ mehreren Dämmstärken, optional hochgerechnet auf Leitungslänge, Betriebsstund
 ungedämmt / gedämmt. Felder: `title`, `summary`, `description`, `category`, `keywords`, `related`, `closingNote`,
 `sources` (je `key`, `name`, `source`; zitiert über `ref` mit `source` und `where`) und:
 
-- `model`: alle Formeln als mathjs-Ausdrücke (natürlicher Logarithmus: `log`), je mit `text` und `ref`:
-  `insulationResistance` (da, di, lambda → R1), `surfaceResistance` (da, alpha → Ra), `heatLoss` (tM, tL, R1, Ra → q),
-  `bareHeatLoss` (da, alpha, tO, tL → q), `surfaceTemperature` (tL, q, da, alpha → tO), `radiation` (eps, sigma, tO, tL);
+- `model`: die Formeln, je mit `text` und `ref`. Verweise auf die Formelsammlung (`formula` mit der Kennung, Symbole
+  müssen passen; der Rechenweg verlinkt auf den Formelrechner): `insulationResistance` (da, di, lambda → R1),
+  `surfaceResistance` (da, alpha → Ra), `heatLoss` (tM, tL, da, di, lambda, alpha → q), `bareHeatLoss` (da, alpha, tO,
+  tL → q). Als mathjs-Ausdruck (`expression`, natürlicher Logarithmus: `log`), weil nur im Tool sinnvoll:
+  `surfaceTemperature` (tL, q, da, alpha → tO), `radiation` (eps, sigma, tO, tL);
   `convection` mit `horizontalLaminar`, `horizontalTurbulent`, `vertical` (dT, da), `laminarLimit` (da³ · dT in m³·K),
   `meanMin`/`meanMax` (Gültigkeit in °C); dazu `stefanBoltzmann` mit `stefanBoltzmannRef`. Durchmesser in m,
-  Temperaturen in °C. Die Oberflächentemperatur gedämmter Rohre rechnet der Code schrittweise.
+  Temperaturen in °C. Die Oberflächentemperatur gedämmter Rohre rechnet der Code schrittweise. Ob die verwiesenen
+  Formeln da sind, zu den Symbolen passen und die `examples` ergeben, prüft der Test (`checkPipeHeatLossFormulas`).
 - `inputs`: `medium` und `ambient` mit `label`, `unit`, `min`, `max`, `step`, `default`.
 - `pipeSeries` (je `key`, `label`, `ref`, `sizes` mit `label`, `outerDiameter` in mm und optional `inch` (Nennweite in
   Zoll mit Zollzeichen ″; dann ist `inchRef` mit der Quelle Pflicht), `defaultSize` und optional `showDiameter`

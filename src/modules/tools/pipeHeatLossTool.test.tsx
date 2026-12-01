@@ -1,13 +1,20 @@
 import { renderToStaticMarkup } from 'react-dom/server'
+import { MemoryRouter } from 'react-router'
 import { describe, expect, it } from 'vitest'
 import { PipeHeatLossComparison, readIn, readPrice } from './PipeHeatLoss'
+import { content } from '../../content'
+import { evaluateFormula } from '../formulas/engine'
+import { formulaPath } from '../formulas/formulas'
 import {
+  checkPipeHeatLossFormulas,
   checkPipeHeatLossTool,
   convectionCoefficient,
   insulatedHeatLoss,
   pipeHeatLoss,
+  pipeHeatLossFormulaIds,
   pipeSizeText,
   radiationCoefficient,
+  resolvePipeHeatLossModel,
   type PipeHeatLossTool,
 } from './pipeHeatLossTool'
 import { isPipeHeatLossTool } from './schema'
@@ -16,7 +23,55 @@ import { filterTools, toolEntries } from './tools'
 const entry = toolEntries.find((candidate) => candidate.id === 'tool.waermeverlust-rohrleitung')
 if (!entry || !isPipeHeatLossTool(entry)) throw new Error('Wärmeverlust-Tool erwartet')
 const tool: PipeHeatLossTool = entry
-const { model } = tool
+const model = resolvePipeHeatLossModel(tool.model, content.formulas)
+
+/** Mit Router, weil der Rechenweg auf den Formelrechner verlinkt */
+const renderTool = () =>
+  renderToStaticMarkup(
+    <MemoryRouter>
+      <PipeHeatLossComparison tool={tool} />
+    </MemoryRouter>,
+  )
+
+describe('Wärmeverlust Rohrleitung: Formeln aus der Formelsammlung', () => {
+  it('verweist auf vier Formeln, die es gibt, und rechnet mit ihnen die Beispiele der Quelle nach', () => {
+    const ids = pipeHeatLossFormulaIds(tool)
+    expect(ids).toHaveLength(4)
+    for (const id of ids) expect(content.formulas.some((formula) => formula.id === id), id).toBe(true)
+    expect(checkPipeHeatLossFormulas(tool, content.formulas)).toEqual([])
+  })
+
+  it('meldet eine fehlende Formel und Symbole, die nicht zum Tool passen', () => {
+    expect(checkPipeHeatLossFormulas(tool, content.formulas.filter((formula) => formula.id !== tool.model.heatLoss.formula))).toEqual([
+      `model.heatLoss: Formel "${tool.model.heatLoss.formula}" fehlt`,
+    ])
+    const renamed = content.formulas.map((formula) =>
+      formula.id === tool.model.bareHeatLoss.formula ? { ...formula, expression: 'pi * d * alpha * (tO - tL)' } : formula,
+    )
+    expect(checkPipeHeatLossFormulas(tool, renamed)[0]).toMatch(/^model\.bareHeatLoss/)
+  })
+
+  it('Formelrechner und Tool liefern für das Rechenbeispiel der Quelle dasselbe (167,27 W/m)', () => {
+    const formula = content.formulas.find((candidate) => candidate.id === tool.model.heatLoss.formula)!
+    const fromCalculator = evaluateFormula(formula, {
+      tM: { value: 300, unit: 'degC' },
+      tL: { value: 22, unit: 'degC' },
+      da: { value: 459.1, unit: 'mm' },
+      di: { value: 219.1, unit: 'mm' },
+      lambda: { value: 0.078, unit: 'W/(m*K)' },
+      alpha: { value: 4.5451, unit: 'W/(m^2*K)' },
+    })
+    const fromTool = insulatedHeatLoss(model, { di: 0.2191, da: 0.4591, lambda: 0.078, alpha: 4.5451, medium: 300, ambient: 22 })
+    expect(fromCalculator).toBeCloseTo(fromTool, 6)
+    expect(fromTool).toBeCloseTo(167.27, 1)
+  })
+
+  it('verlinkt die Formeln im Rechenweg auf den Formelrechner', () => {
+    const html = renderTool()
+    expect(html).toContain(`href="${formulaPath(tool.model.heatLoss.formula)}"`)
+    expect(html.match(/Im Formelrechner öffnen/g)).toHaveLength(4)
+  })
+})
 
 describe('Wärmeverlust Rohrleitung: Inhalt', () => {
   it('ist fehlerfrei, öffentlich und als ungeprüft markiert', () => {
@@ -91,7 +146,7 @@ describe('Wärmeverlust Rohrleitung: Rechnung', () => {
 
 describe('Wärmeverlust Rohrleitung: Anzeige', () => {
   it('zeigt ungedämmt und die vorbelegten Dämmstärken', () => {
-    const html = renderToStaticMarkup(<PipeHeatLossComparison tool={tool} />)
+    const html = renderTool()
     expect(html).toContain('Ungedämmt')
     for (const thickness of tool.defaultThicknesses) expect(html).toContain(`${thickness} mm Dämmung`)
     expect(html).toContain('W/m')
@@ -102,7 +157,7 @@ describe('Wärmeverlust Rohrleitung: Anzeige', () => {
     expect(readIn('2', 'cm', 'mm')).toBeCloseTo(20, 9)
     expect(readIn('2,2', 'cm', 'mm')).toBeCloseTo(22, 9)
     expect(readIn('', 'cm', 'mm')).toBeUndefined()
-    const html = renderToStaticMarkup(<PipeHeatLossComparison tool={tool} />)
+    const html = renderTool()
     expect(html).toContain('Einheit für Dämmstärke 1')
     expect(html).toContain('Einheit für Leitungslänge')
   })
@@ -130,7 +185,7 @@ describe('Wärmeverlust Rohrleitung: Anzeige', () => {
     expect(readPrice('12', 'ct/kWh')).toBeCloseTo(12, 9)
     expect(readPrice('0,12', '€/kWh')).toBeCloseTo(12, 9)
     expect(readPrice('', '€/kWh')).toBeUndefined()
-    const html = renderToStaticMarkup(<PipeHeatLossComparison tool={tool} />)
+    const html = renderTool()
     expect(html).toContain('Einheit für Wärmepreis')
     expect(html).toContain('€/kWh')
   })

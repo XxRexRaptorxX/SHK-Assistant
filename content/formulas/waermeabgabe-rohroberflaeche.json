@@ -1,0 +1,77 @@
+{
+  "id": "formula.thermodynamik.waermeabgabe-rohroberflaeche",
+  "visibility": "public",
+  "status": "draft",
+  "source": "K. Kulterer, M. Penz: Leitfaden für Technische Isolierung, klimaaktiv / Österreichische Energieagentur, 2022, https://klimaaktiv.at/fileadmin/Bibliothek/Downloads/Industrie/2022_Leitfaden_technische_isolierung.pdf (abgerufen am 01.12.2026), Formel 11, S. 46, Werte aus dem Rechenbeispiel Formeln 30 bis 33, S. 56.",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "title": "Wärmeabgabe einer Rohroberfläche (ungedämmtes Rohr)",
+  "description": "Berechnet die Wärmeabgabe je Meter Rohr aus Oberflächen- und Raumtemperatur. Bei einem ungedämmten Rohr ist die Oberflächentemperatur näherungsweise die Mediumtemperatur.",
+  "category": "Thermodynamik",
+  "tags": [
+    "heizung",
+    "sanitaer"
+  ],
+  "variables": [
+    {
+      "symbol": "da",
+      "label": "d_a",
+      "name": "Außendurchmesser",
+      "term": "Durchmesser",
+      "unit": "m",
+      "units": [
+        "mm",
+        "cm"
+      ],
+      "min": 0
+    },
+    {
+      "symbol": "alpha",
+      "label": "α_a",
+      "name": "Wärmeübergangskoeffizient außen",
+      "unit": "W/(m^2*K)",
+      "min": 0,
+      "description": "Summe aus Konvektion und Strahlung, in ruhender Raumluft meist einige W/(m²·K)"
+    },
+    {
+      "symbol": "tO",
+      "label": "ϑ_O",
+      "name": "Oberflächentemperatur",
+      "term": "Temperatur",
+      "unit": "K",
+      "units": [
+        "degC"
+      ]
+    },
+    {
+      "symbol": "tL",
+      "label": "ϑ_L",
+      "name": "Raumlufttemperatur",
+      "term": "Temperatur",
+      "unit": "K",
+      "units": [
+        "degC"
+      ]
+    }
+  ],
+  "constants": [],
+  "result": {
+    "symbol": "q",
+    "name": "Wärmeabgabe je Meter Rohr",
+    "unit": "W/m",
+    "decimals": 1
+  },
+  "expression": "pi * da * alpha * (tO - tL)",
+  "examples": [
+    {
+      "inputs": {
+        "da": "459.1 mm",
+        "alpha": 4.5451,
+        "tO": "47.52 degC",
+        "tL": "22 degC"
+      },
+      "expected": 167.27,
+      "note": "klimaaktiv, S. 56: Oberfläche 47,52 °C und α_a = 4,5451 W/(m²·K) ergeben denselben Wärmestrom wie durch die Dämmung (167,27 W/m)"
+    }
+  ]
+}

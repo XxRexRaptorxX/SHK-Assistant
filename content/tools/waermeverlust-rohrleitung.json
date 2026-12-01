@@ -44,22 +44,22 @@
     "stefanBoltzmann": 5.67e-8,
     "stefanBoltzmannRef": { "source": "klimaaktiv", "where": "S. 47" },
     "insulationResistance": {
-      "expression": "log(da / di) / (2 * pi * lambda)",
+      "formula": "formula.thermodynamik.waermedurchlasswiderstand-rohrdaemmung",
       "text": "Wärmedurchlasswiderstand der Dämmschicht je Meter Rohr (R₁,R in m·K/W), einschichtige Dämmung.",
       "ref": { "source": "klimaaktiv", "where": "Formel 21, S. 50" }
     },
     "surfaceResistance": {
-      "expression": "1 / (pi * da * alpha)",
+      "formula": "formula.thermodynamik.waermeuebergangswiderstand-rohr",
       "text": "Widerstand des Wärmeübergangs von der Oberfläche an den Raum je Meter Rohr. Rohrwand und innerer Wärmeübergang werden vernachlässigt.",
       "ref": { "source": "klimaaktiv", "where": "Formel 20, S. 49" }
     },
     "heatLoss": {
-      "expression": "(tM - tL) / (R1 + Ra)",
-      "text": "Wärmeverlust je Meter Leitung aus der Temperaturdifferenz Medium – Raumluft und den Widerständen.",
-      "ref": { "source": "klimaaktiv", "where": "Formeln 19, 20 und 31, S. 49 und 56" }
+      "formula": "formula.thermodynamik.waermeverlust-rohr-gedaemmt",
+      "text": "Wärmeverlust je Meter Leitung aus der Temperaturdifferenz Medium – Raumluft, dem Widerstand der Dämmung und dem Wärmeübergang außen (R₁ + Rₐ).",
+      "ref": { "source": "klimaaktiv", "where": "Formel 18 (nach Wossog), S. 48; Formeln 20 und 31, S. 49 und 56" }
     },
     "bareHeatLoss": {
-      "expression": "pi * da * alpha * (tO - tL)",
+      "formula": "formula.thermodynamik.waermeabgabe-rohroberflaeche",
       "text": "Ohne Dämmung hat die Oberfläche näherungsweise die Temperatur des Mediums.",
       "ref": { "source": "klimaaktiv", "where": "Formel 11, S. 46" }
     },
