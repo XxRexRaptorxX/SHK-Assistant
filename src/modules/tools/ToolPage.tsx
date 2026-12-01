@@ -44,6 +44,7 @@ import {
   isWorkSafetyTool,
   isChimneySweepTool,
   isPipeHeatLossTool,
+  isFlueClearanceTool,
   type ToolEntry,
 } from './schema'
 import { PipeHeatLossComparison } from './PipeHeatLoss'
@@ -82,6 +83,7 @@ import { WireColorLookup } from './WireColorLookup'
 import { WorkHours } from './WorkHours'
 import { WorkSafetyLookup } from './WorkSafetyLookup'
 import { ChimneySweepFinder } from './ChimneySweepFinder'
+import { FlueClearanceLookup } from './FlueClearanceLookup'
 
 const BACK = { to: modules.tools.path, label: modules.tools.title }
 
@@ -138,6 +140,8 @@ export default function ToolPage({ entries = toolEntries }: { entries?: ToolEntr
         <ChimneySweepFinder tool={tool} />
       ) : isPipeHeatLossTool(tool) ? (
         <PipeHeatLossComparison tool={tool} />
+      ) : isFlueClearanceTool(tool) ? (
+        <FlueClearanceLookup tool={tool} />
       ) :isHeatingCurveTool(tool) ? (
         <HeatingCurveSimulator tool={tool} />
       ) : isHeatPumpTool(tool) ? (

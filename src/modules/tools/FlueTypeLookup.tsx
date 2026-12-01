@@ -39,7 +39,7 @@ function GermanyNotice({ group }: { group: FlueGroup }) {
 const resultCard = 'mt-4 rounded-2xl border-2 border-accent bg-surface p-4'
 
 /** Große Auswahlknöpfe untereinander, für lange Beschriftungen und Bedienung mit Handschuhen */
-function OptionList({
+export function OptionList({
   name,
   options,
   selected,

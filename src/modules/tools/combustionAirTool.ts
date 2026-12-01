@@ -2,6 +2,7 @@ import { z } from 'zod'
 // Wird auch von vite.config.ts geladen: Importe mit Dateiendung .ts.
 import { defineEntrySchema } from '../../content/schema/base.ts'
 import { topicTagsSchema } from '../../content/schema/topicTags.ts'
+import { editionSchema } from './edition.ts'
 import { relatedToolsSchema } from './factorTool.ts'
 
 // Verbrennungsluft-Tools ("kind": "combustionAir"): Regelwerk wählen und die Nennleistung der raumluftabhängigen
@@ -20,8 +21,8 @@ const noteSchema = z.strictObject({ title: text, text, ref: refSchema })
 const regulationSchema = z.strictObject({
   key,
   label: text,
-  /** Zweite, kleine Zeile in der Leiste, z. B. „Stand 2017“ */
-  note: z.string().trim().default(''),
+  /** Fassung, nach der das Tool gebaut wurde: zweite, kleine Zeile in der Leiste, z. B. „Stand 27.09.2017“ */
+  edition: editionSchema,
   /** Öffnung ins Freie */
   opening: z.strictObject({
     /** Bis einschließlich dieser Nennleistung (kW): eine Öffnung ≥ single oder zwei Öffnungen je ≥ pairEach */

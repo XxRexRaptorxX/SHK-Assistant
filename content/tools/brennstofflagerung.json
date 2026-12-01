@@ -17,6 +17,7 @@
     {
       "key": "mfeuv",
       "label": "Muster (MFeuV)",
+      "edition": "Stand 27.09.2017",
       "note": "Muster-Feuerungsverordnung, Stand 2007 mit Änderungen von 2016 und 2017. Die Länder übernehmen sie mit Abweichungen; verbindlich ist die Feuerungsverordnung des Bundeslands.",
       "limits": [
         { "fuel": "heizoel", "unit": "l", "above": 5000, "aboveLabel": "Brennstofflagerraum erforderlich", "belowLabel": "Noch kein Brennstofflagerraum nötig", "scope": "je Gebäude oder Brandabschnitt", "max": { "value": 100000, "text": "Das ist mehr, als ein Brennstofflagerraum fassen darf." }, "hint": "Behälter zusammen, je Gebäude oder Brandabschnitt.", "source": "MFeuV § 11 Abs. 1 Satz 1 Nr. 3 und Satz 2" },
@@ -27,7 +28,8 @@
     },
     {
       "key": "bayern",
-      "label": "Bayern (FeuV)",
+      "label": "Bayern (BayFeuV)",
+      "edition": "Stand 01.01.2013",
       "note": "Bayerische Feuerungsverordnung vom 11.11.2007, Text gilt ab 01.01.2013. Sie zählt Holzpellets in Litern und schreibt für Pelletlager weder Lüftung noch Schild vor; die Empfehlungen unten gelten trotzdem.",
       "limits": [
         { "fuel": "heizoel", "unit": "l", "above": 5000, "aboveLabel": "Brennstofflagerraum erforderlich", "belowLabel": "Noch kein Brennstofflagerraum nötig", "scope": "je Gebäude oder Brandabschnitt", "max": { "value": 100000, "text": "Das ist mehr, als ein Brennstofflagerraum fassen darf." }, "hint": "Behälter zusammen, je Gebäude oder Brandabschnitt.", "source": "BayFeuV § 11 Abs. 1 Satz 1 und 2" },
