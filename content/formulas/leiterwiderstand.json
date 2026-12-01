@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Widerstand eines Leiters bei 20 °C",
-  "description": "Berechnet den Leiterwiderstand aus spezifischem elektrischem Widerstand, Leiterlänge und Querschnitt.",
+  "description": "Berechnet den Widerstand eines Leiters bei 20 °C aus spezifischem elektrischem Widerstand, Leiterlänge und Querschnitt.\n\n**Wichtig:** Bei Hin- und Rückleiter die doppelte Leitungslänge einsetzen.\n\n**Praxis:** Widerstand von Anschluss- und Fühlerleitungen abschätzen, z. B. bei langen Leitungen zu Außenfühlern oder Pumpen.",
   "category": "Elektrotechnik",
+  "subcategory": "Ohmsches Gesetz und Widerstand",
   "tags": [
     "strom"
   ],
@@ -63,7 +64,7 @@
       "expression": "R20 * q / rho",
       "title": "Leiterlänge aus dem Widerstand",
       "decimals": 1,
-      "description": "Berechnet die Länge eines Leiters aus gemessenem Widerstand, Querschnitt und Werkstoff, z. B. um die Länge einer verlegten Leitung abzuschätzen. Der Widerstand gilt bei 20 °C."
+      "description": "Berechnet die Länge eines Leiters aus gemessenem Widerstand, Querschnitt und spezifischem elektrischem Widerstand.\n\n**Wichtig:** Der Widerstand gilt bei 20 °C.\n\n**Praxis:** Länge einer verlegten Leitung abschätzen, ohne sie freizulegen."
     }
   ]
 }

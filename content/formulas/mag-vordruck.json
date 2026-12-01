@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-18",
   "title": "Vordruck Membran-Ausdehnungsgefäß",
-  "description": "Berechnet den Vordruck eines Ausdehnungsgefäßes überschlägig aus dem statischen Druck der Wassersäule über dem Gefäß und einem Zuschlag. Der Zuschlag ist mit 0,3 bar vorbelegt und kann angepasst werden. Bei Vorlauftemperaturen über 100 °C kommt der Dampfdruck hinzu. Maßgeblich sind DIN EN 12828 und die Herstellerangaben.",
+  "description": "Berechnet den Vordruck eines Membran-Ausdehnungsgefäßes überschlägig aus der statischen Höhe über dem Gefäß, der Dichte des Heizwassers und einem Zuschlag.\n\n**Wichtig:** Der Zuschlag ist mit 0,3 bar vorbelegt und kann angepasst werden. Bei Vorlauftemperaturen über 100 °C kommt der Dampfdruck hinzu. Maßgeblich sind DIN EN 12828 und die Herstellerangaben.\n\n**Praxis:** Vordruck bei der Inbetriebnahme einstellen und bei der Wartung prüfen; Grundlage für Fülldruck und Nennvolumen des Gefäßes.",
   "category": "Heizungstechnik",
+  "subcategory": "Ausdehnung und MAG",
   "tags": [
     "heizung"
   ],

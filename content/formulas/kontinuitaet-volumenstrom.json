@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Kontinuitätsgesetz: Volumenstrom",
-  "description": "Bei stationärer Strömung ohne Zu- oder Abfluss bleibt der Volumenstrom entlang des betrachteten Strömungswegs gleich.",
+  "description": "Zeigt das Kontinuitätsgesetz: Der Volumenstrom im zweiten Querschnitt entspricht dem Volumenstrom im ersten.\n\nÄndert sich der Querschnitt, ändert sich die Geschwindigkeit, nicht der Volumenstrom (A1 · v1 = A2 · v2).\n\n**Wichtig:** Gilt für Flüssigkeiten wie Wasser; bei Luft nur näherungsweise, solange sich Druck und Temperatur wenig ändern.\n\n**Praxis:** Grundlage für Rohr- und Kanaldimensionierung: Was in einen Strang hineinfließt, fließt auch wieder heraus.",
   "category": "Hydraulik",
+  "subcategory": "Volumenstrom und Strömung",
   "tags": [
     "heizung",
     "sanitaer",

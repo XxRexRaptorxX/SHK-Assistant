@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Masse des warmen Stoffes aus Mischtemperatur",
-  "description": "Stellt die Mischtemperaturformel für zwei Mengen desselben Stoffes nach der Masse des warmen Anteils um.",
+  "description": "Berechnet, wie viel warmer Stoff nötig ist, um eine Menge kalten Stoff auf die gewünschte Mischtemperatur zu bringen, aus Masse und Temperatur des kalten Stoffes, Mischtemperatur und Temperatur des warmen Stoffes.\n\n**Wichtig:** Gilt für gleiche Stoffe ohne Wärmeverluste.\n\n**Praxis:** Mischungsverhältnis von Kalt- und Warmwasser bestimmen, z. B. wie viel Warmwasser aus dem Speicher für eine Wannenfüllung nötig ist.",
   "category": "Thermodynamik",
+  "subcategory": "Mischtemperatur",
   "tags": [
     "allgemein"
   ],

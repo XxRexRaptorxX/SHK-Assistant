@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Dynamischer Druck",
-  "description": "Berechnet den dynamischen Druck aus Dichte und Strömungsgeschwindigkeit.",
+  "description": "Berechnet den dynamischen Druck (Staudruck) eines strömenden Mediums aus Dichte und Strömungsgeschwindigkeit.\n\nDer dynamische Druck steigt mit dem Quadrat der Geschwindigkeit.\n\n**Praxis:** Grundlage für Druckverlustberechnungen in Rohr- und Luftleitungen; in der Lüftung z. B. beim Messen von Luftgeschwindigkeiten mit dem Staurohr.",
   "category": "Hydraulik",
+  "subcategory": "Druck",
   "tags": [
     "heizung",
     "sanitaer",

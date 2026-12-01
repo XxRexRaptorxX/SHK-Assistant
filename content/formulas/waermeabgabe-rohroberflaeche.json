@@ -6,8 +6,9 @@
   "verifiedBy": "",
   "verifiedAt": "",
   "title": "Wärmeabgabe einer Rohroberfläche (ungedämmtes Rohr)",
-  "description": "Berechnet die Wärmeabgabe je Meter Rohr aus Oberflächen- und Raumtemperatur. Bei einem ungedämmten Rohr ist die Oberflächentemperatur näherungsweise die Mediumtemperatur.",
+  "description": "Berechnet die Wärmeabgabe je Meter eines ungedämmten Rohrs aus Außendurchmesser, Wärmeübergangskoeffizient außen, Oberflächentemperatur und Raumlufttemperatur.\n\n**Wichtig:** Bei einem ungedämmten Rohr ist die Oberflächentemperatur näherungsweise die Mediumtemperatur.\n\n**Praxis:** Wärmeverluste ungedämmter Heizungs- und Warmwasserleitungen abschätzen, z. B. um dem Kunden den Nutzen einer Dämmung zu zeigen.",
   "category": "Thermodynamik",
+  "subcategory": "Rohrleitungen und Dämmung",
   "tags": [
     "heizung",
     "sanitaer"

@@ -6,7 +6,7 @@
   "verifiedAt": "2026-11-03",
   "source": "Wikipedia „Zustandszahl“, https://de.wikipedia.org/wiki/Zustandszahl",
   "title": "Zustandszahl",
-  "description": "Berechnet die Zustandszahl Z: das Verhältnis von Gasvolumen im Normzustand zum Volumen im Betriebszustand am Gaszähler. Damit wird das am Zähler gemessene Volumen auf den Normzustand umgerechnet.",
+  "description": "Berechnet die Zustandszahl Z aus mittlerer Gastemperatur, mittlerem Luftdruck am Aufstellort, Betriebsdruck des Gases, Wasserdampfteildruck und Kompressibilitätszahl.\n\nSie berücksichtigt, dass das Gas am Zähler eine andere Temperatur und einen anderen Druck hat als im Normzustand (273,15 K, 1013,25 mbar).\n\n**Praxis:** Das am Gaszähler gemessene Volumen auf den Normzustand umrechnen, z. B. für die Gasabrechnung und die Gasleistungsmessung mit dem Zähler.",
   "category": "Gastechnik",
   "tags": [
     "heizung",

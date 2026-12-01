@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Temperaturdifferenz",
-  "description": "Berechnet die Temperaturdifferenz zwischen höherer und niedrigerer Temperatur. Für Differenzen wird Kelvin verwendet.",
+  "description": "Berechnet die Temperaturdifferenz aus höherer und niedrigerer Temperatur.\n\n**Wichtig:** Für Differenzen wird Kelvin verwendet (eine Differenz von 10 °C sind 10 K).\n\n**Praxis:** Spreizung zwischen Vor- und Rücklauf, Übertemperaturen und Temperaturdifferenzen für Wärmemengen- und Heizlastrechnungen.",
   "category": "Thermodynamik",
+  "subcategory": "Wärmemenge und Wärmeleistung",
   "tags": [
     "allgemein"
   ],

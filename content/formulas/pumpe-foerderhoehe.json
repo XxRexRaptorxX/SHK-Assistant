@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-18",
   "title": "Förderhöhe einer Pumpe",
-  "description": "Rechnet die Druckdifferenz, die eine Pumpe aufbringen muss (z. B. der Druckverlust des ungünstigsten Strangs), in die Förderhöhe um, wie sie in Pumpenkennlinien angegeben ist. Die Dichte ist für Wasser vorbelegt; bei Frostschutzgemischen anpassen.",
+  "description": "Rechnet die Druckdifferenz, die eine Pumpe aufbringen muss, mit der Dichte der Flüssigkeit in die Förderhöhe um.\n\n**Wichtig:** Die Dichte ist für Wasser vorbelegt; bei Frostschutzgemischen anpassen.\n\n**Praxis:** Pumpenauswahl: den Druckverlust des ungünstigsten Strangs in die Förderhöhe umrechnen, wie sie in Pumpenkennlinien angegeben ist.",
   "category": "Hydraulik",
+  "subcategory": "Pumpen",
   "tags": [
     "heizung"
   ],
@@ -64,7 +65,7 @@
       "expression": "H * rho * g",
       "title": "Druckdifferenz aus der Förderhöhe",
       "decimals": 3,
-      "description": "Rechnet die Förderhöhe einer Pumpe, z. B. aus der Pumpenkennlinie, in die Druckdifferenz um. Die Dichte ist für Wasser vorbelegt; bei Frostschutzgemischen anpassen."
+      "description": "Rechnet die Förderhöhe einer Pumpe mit der Dichte der Flüssigkeit in die Druckdifferenz um.\n\n**Wichtig:** Die Dichte ist für Wasser vorbelegt; bei Frostschutzgemischen anpassen.\n\n**Praxis:** Förderhöhe aus der Pumpenkennlinie mit berechneten Druckverlusten oder gemessenen Differenzdrücken vergleichen."
     }
   ]
 }

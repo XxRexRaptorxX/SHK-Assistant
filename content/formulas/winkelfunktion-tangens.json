@@ -6,8 +6,9 @@
   "verifiedBy": "",
   "verifiedAt": "",
   "title": "Tangens: Gegenkathete aus Ankathete und Winkel",
-  "description": "Im rechtwinkligen Dreieck gilt tan α = Gegenkathete ÷ Ankathete. Berechnet die Gegenkathete a aus der Ankathete b und dem Winkel α, z. B. den Höhenunterschied einer Leitung aus Länge und Neigungswinkel.",
+  "description": "Berechnet im rechtwinkligen Dreieck die Gegenkathete a aus der Ankathete b und dem Winkel α.\n\nEs gilt tan α = Gegenkathete ÷ Ankathete.\n\n**Praxis:** Höhenunterschied einer Leitung aus waagerechter Länge und Neigungswinkel, z. B. bei Abwasser- oder Kondensatleitungen.",
   "category": "Geometrie",
+  "subcategory": "Dreieck und Winkel",
   "tags": ["allgemein"],
   "variables": [
     { "symbol": "b", "name": "Ankathete b", "term": "Rechtwinkliges Dreieck", "unit": "m", "min": 0 },

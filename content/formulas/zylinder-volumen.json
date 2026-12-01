@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Zylindervolumen",
-  "description": "Berechnet das Volumen eines Kreiszylinders, z. B. eines Speichers, aus Durchmesser und Höhe.",
+  "description": "Berechnet das Volumen eines Kreiszylinders aus Durchmesser und Höhe.\n\n**Praxis:** Inhalt von Speichern, Puffern, Behältern und Rohrabschnitten.",
   "category": "Geometrie",
+  "subcategory": "Körper",
   "tags": [
     "allgemein"
   ],
@@ -48,7 +49,7 @@
       "expression": "4 * V / (pi * d^2)",
       "title": "Höhe eines Zylinders aus dem Volumen",
       "decimals": 3,
-      "description": "Berechnet die Höhe eines Zylinders aus Volumen und Durchmesser, z. B. die Füllhöhe eines stehenden runden Behälters."
+      "description": "Berechnet die Höhe eines Zylinders aus Volumen und Durchmesser.\n\n**Praxis:** Füllhöhe eines stehenden runden Behälters für eine bestimmte Menge bestimmen."
     }
   ]
 }

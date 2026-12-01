@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Volumenänderung",
-  "description": "Berechnet die Volumenänderung aus Masse und Differenz des spezifischen Volumens.",
+  "description": "Berechnet die Volumenänderung eines Stoffes aus Masse und Differenz des spezifischen Volumens.\n\n**Wichtig:** Die spezifischen Volumen für Anfangs- und Endtemperatur aus Stoffwerttabellen nehmen.\n\n**Praxis:** Ausdehnung von Heiz- und Trinkwasser beim Erwärmen, z. B. für Ausdehnungsgefäße und Sicherheitsventile an Speichern.",
   "category": "Thermodynamik",
+  "subcategory": "Ausdehnung und Volumen",
   "tags": [
     "heizung"
   ],

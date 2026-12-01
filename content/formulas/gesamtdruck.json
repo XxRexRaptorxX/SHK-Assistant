@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Gesamtdruck",
-  "description": "Addiert statischen und dynamischen Druck zur Bestimmung des Gesamtdrucks.",
+  "description": "Berechnet den Gesamtdruck aus statischem und dynamischem Druck.\n\nBernoulli: Bei verlustfreier Strömung bleibt der Gesamtdruck gleich; was an Geschwindigkeit gewonnen wird, geht am statischen Druck verloren.\n\n**Praxis:** Druckmessungen in Rohr- und Luftleitungen auswerten, z. B. in der Lüftungstechnik bei Messungen mit dem Staurohr.",
   "category": "Hydraulik",
+  "subcategory": "Druck",
   "tags": [
     "heizung",
     "sanitaer",

@@ -22,8 +22,9 @@ falschem Präfix, Verweisen auf nicht vorhandene IDs und unregistrierten Ordnern
 | Feld          | Inhalt                                                                 |
 |---------------|------------------------------------------------------------------------|
 | `title`       | Name der Formel                                                        |
-| `description` | Kurze eigene Erklärung, wann und wofür                                  |
+| `description` | Eigene Erklärung nach dem Schema unten (Pflicht, ein Test prüft den Aufbau) |
 | `category`    | Gruppe in der Liste, z. B. „Hydraulik“ (leer = „Allgemein“)            |
+| `subcategory` | Optional: Unterkategorie in der Liste, z. B. „Pumpen“; hat eine Formel der Kategorie eine, brauchen alle eine (ein Test prüft das). Kleine Kategorien bleiben ungeteilt |
 | `tags`        | Themen-Tags wie bei den Tools (siehe dort), mindestens einer; bestimmen, in welchen Modi die Formel erscheint, und filtern die Suche |
 | `variables`   | Eingaben: `symbol`, `name`, `unit`, optional `label` (Anzeige, z. B. „ΔT“; Indizes mit Unterstrich, z. B. `p_amb` oder `ΔT_1`, keine Unicode-Indizes wie ₁), `units` (weitere wählbare Einheiten), `description`, `term` (siehe unten), `min`/`max`, `default` (Vorbelegung im Rechner, z. B. ein Faustwert), `locate` (`"altitude"`: Knopf „GPS“ neben dem Feld trägt die vom Gerät gemeldete Höhe ein, auf ganze Meter gerundet; nur bei Längeneinheiten, ohne Internet) |
 | `constants`   | Feste Werte: `symbol`, `name`, `value` mit Einheit, z. B. `"1.163 Wh/(kg*K)"` |
@@ -33,6 +34,22 @@ falschem Präfix, Verweisen auf nicht vorhandene IDs und unregistrierten Ordnern
 | `figure`      | Optional: Skizze aus `figures/`, z. B. `"figure.kreis"`; erscheint auf der Formelseite unter den Formelzeichen |
 | `hideFormula` | Optional: `true` lässt Formelzeile, Legende und die Überschrift „Rechner“ weg, z. B. bei einfachen Tools; Skizze, Eingaben und Ergebnis bleiben, der Löschen-Knopf steht dann im Ergebnisfeld |
 | `formulaBelow` | Optional: `true` setzt Formelzeile und Legende unter das Ergebnis statt über den Rechner, z. B. bei Tools, die man meist nur ausrechnet |
+
+**Aufbau der Beschreibung (`description`, Vorlage für jede Formel):** Absätze, getrennt durch eine Leerzeile (`\n\n`):
+
+1. **Was und womit:** was berechnet wird und aus welchen Größen, z. B. „Berechnet den nötigen Volumenstrom eines
+   Heizkreises aus Wärmeleistung, Dichte, spezifischer Wärmekapazität und Spreizung.“
+2. **Funktionsweise (nur wenn relevant):** ein kurzer Hinweis, wie sich die Größen verhalten, keine
+   ausgeschriebene Formel, z. B. „Affinitätsgesetz: Die Förderhöhe ändert sich mit dem Quadrat des
+   Drehzahlverhältnisses.“ Ohne Kennzeichnung (kein vorgegebenes „Stichwort:“). Fehlt, wenn es nichts zu sagen gibt.
+3. **Wichtig (nur wenn nötig):** beginnt mit `**Wichtig:** `, z. B. Gültigkeitsgrenzen, woher ein Eingabewert kommt,
+   welches Regelwerk maßgeblich ist. Fehlt der Absatz, wenn es nichts Wichtiges gibt.
+4. **Praxis:** beginnt mit `**Praxis:** `: wo die Formel in Heizung, Sanitär, Lüftung, Klima oder Kundendienst
+   angewendet wird, z. B. „Pumpenauslegung, Rohrdimensionierung und hydraulischer Abgleich …“.
+
+Dasselbe gilt für `description` einer Umstellung (`rearrangements`). Hat eine Umstellung keine eigene Beschreibung,
+erzeugt die App „Umgestellte Form von …“ und übernimmt die Absätze „Wichtig“ und „Praxis“ der Ausgangsformel.
+Keine Grenzwerte oder Normverweise ohne Quelle (siehe CLAUDE.md).
 
 In der Legende einer Formel sind Name und Einheit mit dem Lexikon verlinkt, wenn es dort einen
 Eintrag mit genau diesem Begriff oder Synonym gibt. Ist der Name genauer als der Lexikon-Begriff

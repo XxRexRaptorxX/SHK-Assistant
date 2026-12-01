@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Wärmeleitung durch eine ebene Wand",
-  "description": "Berechnet den Wärmestrom durch eine ebene Schicht aus Wärmeleitfähigkeit, Fläche, Temperaturdifferenz der beiden Oberflächen und Dicke.",
+  "description": "Berechnet den Wärmestrom durch eine ebene Schicht aus Wärmeleitfähigkeit, Fläche, Temperaturdifferenz der beiden Oberflächen und Dicke.\n\n**Wichtig:** Die Wärmeübergänge an den Oberflächen sind nicht enthalten; für innen und außen gegebene Lufttemperaturen den U-Wert verwenden.\n\n**Praxis:** Wärmestrom durch Dämmschichten, Wände oder Wärmetauscherwände bei bekannten Oberflächentemperaturen.",
   "category": "Thermodynamik",
+  "subcategory": "Wärmedurchgang durch Bauteile",
   "tags": [
     "heizung",
     "planung"

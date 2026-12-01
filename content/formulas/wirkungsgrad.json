@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Wirkungsgrad",
-  "description": "Berechnet den Wirkungsgrad als Verhältnis von abgegebener (genutzter) zu zugeführter Leistung, z. B. bei einem Wärmeerzeuger.",
+  "description": "Berechnet den Wirkungsgrad aus abgegebener (genutzter) und zugeführter Leistung.\n\nDie Differenz zwischen zugeführter und abgegebener Leistung sind die Verluste.\n\n**Wichtig:** Bei Wärmeerzeugern darauf achten, ob sich die zugeführte Leistung auf den Heizwert oder den Brennwert bezieht.\n\n**Praxis:** Wärmeerzeuger, Pumpen und Motoren bewerten, z. B. den Kesselwirkungsgrad aus Wärmeleistung und Gasbelastung.",
   "category": "Heizungstechnik",
+  "subcategory": "Wärmeerzeuger und Wärmepumpe",
   "tags": [
     "heizung"
   ],

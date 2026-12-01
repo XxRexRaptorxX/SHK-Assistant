@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Volumenstrom aus Wärmeleistung",
-  "description": "Berechnet den nötigen Volumenstrom eines Heizkreises aus Wärmeleistung, Dichte, spezifischer Wärmekapazität und Spreizung, z. B. für die Pumpenauslegung.",
+  "description": "Berechnet den nötigen Volumenstrom eines Heizkreises aus Wärmeleistung, Dichte, spezifischer Wärmekapazität und Spreizung.\n\n**Wichtig:** Bei Frostschutzgemischen Dichte und spezifische Wärmekapazität anpassen.\n\n**Praxis:** Pumpenauslegung, Rohrdimensionierung und hydraulischer Abgleich in Heizungs-, Solar- und Kühlanlagen.",
   "category": "Heizungstechnik",
+  "subcategory": "Heizflächen und Wärmetransport",
   "tags": [
     "heizung"
   ],
@@ -66,14 +67,14 @@
       "expression": "Vdot * rho * c * dT",
       "title": "Wärmeleistung aus Volumenstrom",
       "decimals": 2,
-      "description": "Berechnet die übertragene Wärmeleistung aus Volumenstrom und Spreizung, z. B. eines Heizkreises."
+      "description": "Berechnet die übertragene Wärmeleistung aus Volumenstrom, Dichte, spezifischer Wärmekapazität und Spreizung.\n\n**Praxis:** Leistung eines Heizkreises abschätzen, z. B. mit Volumenstrom und Temperaturen von Pumpe oder Wärmemengenzähler."
     },
     {
       "symbol": "dT",
       "expression": "Qdot / (Vdot * rho * c)",
       "title": "Spreizung aus Wärmeleistung und Volumenstrom",
       "decimals": 1,
-      "description": "Berechnet die Spreizung (Vorlauf – Rücklauf), die sich bei gegebener Wärmeleistung und gegebenem Volumenstrom einstellt."
+      "description": "Berechnet die Spreizung (Vorlauf – Rücklauf), die sich bei gegebener Wärmeleistung und gegebenem Volumenstrom einstellt.\n\n**Praxis:** Prüfen, ob Pumpeneinstellung und Volumenstrom zur geplanten Spreizung passen."
     }
   ]
 }

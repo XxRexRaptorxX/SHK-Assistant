@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Differenz des spezifischen Volumens",
-  "description": "Berechnet die Differenz aus dem spezifischen Volumen im Endzustand und im Anfangszustand.",
+  "description": "Berechnet die Änderung des spezifischen Volumens zwischen Anfangs- und Endzustand.\n\n**Praxis:** Zwischenschritt für die Volumenänderung beim Erwärmen, z. B. wie stark sich Heiz- oder Trinkwasser ausdehnt (siehe „Volumenänderung“).",
   "category": "Thermodynamik",
+  "subcategory": "Ausdehnung und Volumen",
   "tags": [
     "heizung"
   ],

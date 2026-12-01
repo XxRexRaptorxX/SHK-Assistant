@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Quadervolumen",
-  "description": "Berechnet das Volumen eines Quaders, z. B. eines Raums oder Behälters, aus Länge, Breite und Höhe.",
+  "description": "Berechnet das Volumen eines Quaders aus Länge, Breite und Höhe.\n\n**Praxis:** Raumvolumen für Lüftung und Heizlast; Inhalt rechteckiger Behälter wie Batterietanks.",
   "category": "Geometrie",
+  "subcategory": "Körper",
   "tags": [
     "allgemein"
   ],
@@ -56,7 +57,7 @@
       "expression": "V / (l * b)",
       "title": "Höhe eines Quaders aus dem Volumen",
       "decimals": 3,
-      "description": "Berechnet die Höhe eines Quaders aus Volumen und Grundfläche, z. B. die Füllhöhe eines rechteckigen Behälters."
+      "description": "Berechnet die Höhe eines Quaders aus Volumen, Länge und Breite.\n\n**Praxis:** Füllhöhe eines rechteckigen Behälters für eine bestimmte Menge bestimmen."
     }
   ]
 }

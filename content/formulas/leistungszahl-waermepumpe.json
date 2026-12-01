@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Leistungszahl einer Wärmepumpe",
-  "description": "Berechnet die Leistungszahl (COP) einer Wärmepumpe aus abgegebener Heizleistung und aufgenommener elektrischer Leistung.",
+  "description": "Berechnet die Leistungszahl (COP) einer Wärmepumpe aus abgegebener Heizleistung und aufgenommener elektrischer Leistung.\n\n**Wichtig:** Der COP gilt nur für einen Betriebspunkt (Quellen- und Vorlauftemperatur); für den Betrieb über ein Jahr siehe „Jahresarbeitszahl“.\n\n**Praxis:** Wärmepumpen anhand von Datenblattwerten vergleichen oder die Effizienz im Betrieb aus Momentanwerten prüfen.",
   "category": "Heizungstechnik",
+  "subcategory": "Wärmeerzeuger und Wärmepumpe",
   "tags": [
     "heizung",
     "kaelte"

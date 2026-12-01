@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Fließgeschwindigkeit im Rohr",
-  "description": "Berechnet die mittlere Fließgeschwindigkeit aus Volumenstrom und Innendurchmesser eines Rohrs.",
+  "description": "Berechnet die mittlere Fließgeschwindigkeit in einem Rohr aus Volumenstrom und Innendurchmesser.\n\nDie Geschwindigkeit sinkt mit dem Quadrat des Durchmessers: Doppelter Innendurchmesser ergibt ein Viertel der Geschwindigkeit.\n\n**Wichtig:** Maßgeblich ist der Innendurchmesser, nicht die Nennweite oder der Außendurchmesser.\n\n**Praxis:** Rohrdimensionierung in Heizung und Trinkwasser: prüfen, ob die Geschwindigkeit in einer Leitung zu Strömungsgeräuschen oder hohem Druckverlust führt.",
   "category": "Hydraulik",
+  "subcategory": "Volumenstrom und Strömung",
   "tags": [
     "heizung",
     "sanitaer"
@@ -50,7 +51,7 @@
       "expression": "sqrt(4 * Vdot / (pi * v))",
       "title": "Rohrinnendurchmesser aus Volumenstrom und Fließgeschwindigkeit",
       "decimals": 1,
-      "description": "Berechnet den nötigen Innendurchmesser eines Rohrs für einen Volumenstrom bei gewählter Fließgeschwindigkeit. Danach die nächstgrößere Nennweite wählen."
+      "description": "Berechnet den nötigen Innendurchmesser eines Rohrs aus Volumenstrom und gewählter Fließgeschwindigkeit.\n\n**Wichtig:** Danach die nächstgrößere Nennweite mit mindestens diesem Innendurchmesser wählen.\n\n**Praxis:** Rohrdimensionierung beim Planen von Heizkreisen, Anbindeleitungen und Trinkwasserleitungen."
     },
     {
       "symbol": "Vdot",

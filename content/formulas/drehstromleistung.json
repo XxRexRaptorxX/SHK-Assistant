@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Scheinleistung bei Drehstrom",
-  "description": "Berechnet die Scheinleistung eines symmetrischen Drehstromsystems aus verketteter Spannung und Leiterstrom (Verkettungsfaktor √3). Für die Wirkleistung siehe „Wirkleistung bei Drehstrom“ (mit Leistungsfaktor cos φ).",
+  "description": "Berechnet die Scheinleistung eines symmetrischen Drehstromsystems aus verketteter Spannung und Leiterstrom.\n\nDer Faktor √3 (Verkettungsfaktor) ergibt sich aus der Phasenverschiebung der drei Außenleiter.\n\n**Wichtig:** Die Scheinleistung enthält keinen Leistungsfaktor. Für die Wirkleistung siehe „Wirkleistung bei Drehstrom“ (mit cos φ).\n\n**Praxis:** Belastung von Drehstromanschlüssen und Motoren abschätzen, z. B. bei Wärmepumpen, Pumpen oder Lüftungsgeräten mit Drehstrommotor.",
   "category": "Elektrotechnik",
+  "subcategory": "Drehstrom",
   "tags": [
     "strom"
   ],

@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Wärmestrom durch ein Bauteil",
-  "description": "Berechnet den Wärmestrom durch ein Bauteil wie Wand oder Fenster aus U-Wert, Fläche und Temperaturdifferenz zwischen innen und außen.",
+  "description": "Berechnet den Wärmestrom durch ein Bauteil wie Wand oder Fenster aus U-Wert, Fläche und Temperaturdifferenz zwischen innen und außen.\n\n**Praxis:** Transmissionswärmeverluste in der Heizlastberechnung; Wärmeverluste einzelner Bauteile wie Fenster oder Außenwand vergleichen.",
   "category": "Thermodynamik",
+  "subcategory": "Wärmedurchgang durch Bauteile",
   "tags": [
     "heizung",
     "planung"

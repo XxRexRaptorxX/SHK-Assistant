@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Elektrische Leistung aus Spannung und Widerstand",
-  "description": "Berechnet die elektrische Leistung bei ohmscher Belastung aus Spannung und Widerstand.",
+  "description": "Berechnet die elektrische Leistung aus Spannung und Widerstand.\n\n**Wichtig:** Gilt für ohmsche Last (Gleichstrom oder Wechselstrom mit cos φ = 1).\n\n**Praxis:** Leistung eines Heizelements aus gemessenem Widerstand und Netzspannung abschätzen.",
   "category": "Elektrotechnik",
+  "subcategory": "Leistung und Arbeit",
   "tags": [
     "strom"
   ],
@@ -47,7 +48,7 @@
       "expression": "U^2 / P",
       "title": "Widerstand aus Leistung und Spannung",
       "decimals": 2,
-      "description": "Berechnet den Widerstand eines ohmschen Verbrauchers aus Nennleistung und Spannung, z. B. zum Prüfen eines Heizstabs mit dem Messgerät."
+      "description": "Berechnet den Widerstand eines ohmschen Verbrauchers aus Nennleistung und Spannung.\n\n**Wichtig:** Gilt für ohmsche Last.\n\n**Praxis:** Heizstab oder Heizpatrone mit dem Messgerät prüfen: Sollwiderstand berechnen und mit dem gemessenen Wert vergleichen."
     }
   ]
 }

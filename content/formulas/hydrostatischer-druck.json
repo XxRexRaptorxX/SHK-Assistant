@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Hydrostatischer Druck",
-  "description": "Berechnet den Druck einer ruhenden Flüssigkeitssäule in der Tiefe h, z. B. den statischen Druck aus der Höhe einer Heizungsanlage. Der Luftdruck an der Oberfläche ist nicht enthalten.",
+  "description": "Berechnet den Druck einer ruhenden Flüssigkeitssäule aus Dichte und Höhe der Flüssigkeitssäule.\n\nDer Druck hängt nur von der Höhe der Flüssigkeitssäule ab, nicht von Form oder Inhalt des Gefäßes.\n\n**Wichtig:** Der Luftdruck an der Oberfläche ist nicht enthalten; das Ergebnis ist ein Überdruck.\n\n**Praxis:** Statischer Druck einer Heizungsanlage aus der Gebäudehöhe, z. B. für Fülldruck und Vordruck des Ausdehnungsgefäßes, oder Druckunterschiede zwischen Geschossen in der Trinkwasserinstallation.",
   "category": "Hydraulik",
+  "subcategory": "Druck",
   "tags": [
     "heizung",
     "sanitaer"
@@ -57,7 +58,7 @@
       "expression": "p / (rho * g)",
       "title": "Höhe einer Flüssigkeitssäule aus dem Druck",
       "decimals": 2,
-      "description": "Berechnet die Höhe einer ruhenden Flüssigkeitssäule aus dem hydrostatischen Druck, z. B. die statische Höhe einer Heizungsanlage aus dem Manometerwert."
+      "description": "Berechnet die Höhe einer ruhenden Flüssigkeitssäule aus hydrostatischem Druck und Dichte.\n\n**Praxis:** Statische Höhe einer Heizungsanlage aus dem Manometerwert abschätzen, z. B. bei der Kontrolle des Fülldrucks."
     }
   ]
 }

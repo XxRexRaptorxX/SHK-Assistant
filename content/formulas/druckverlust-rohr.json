@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Druckverlust im geraden Rohr",
-  "description": "Berechnet den Druckverlust durch Rohrreibung auf einer geraden Rohrstrecke (Darcy-Weisbach). Die Rohrreibungszahl hängt von Rohrmaterial und Strömung ab und muss bekannt sein.",
+  "description": "Berechnet den Druckverlust durch Rohrreibung auf einer geraden Rohrstrecke aus Rohrreibungszahl, Rohrlänge, Innendurchmesser, Dichte und Strömungsgeschwindigkeit.\n\nDarcy-Weisbach: Die Geschwindigkeit geht im Quadrat ein. Bei gleicher Rohrreibungszahl bedeutet doppelte Geschwindigkeit etwa vierfachen Druckverlust.\n\n**Wichtig:** Die Rohrreibungszahl hängt von Rohrmaterial und Strömung (Reynolds-Zahl) ab und muss bekannt sein. Einzelwiderstände wie Bögen und Ventile sind nicht enthalten.\n\n**Praxis:** Rohrnetzberechnung in Heizung und Trinkwasser: Druckverlust einzelner Teilstrecken, z. B. für die Pumpenauslegung oder den hydraulischen Abgleich.",
   "category": "Hydraulik",
+  "subcategory": "Druckverlust und Ventile",
   "tags": [
     "heizung",
     "sanitaer"

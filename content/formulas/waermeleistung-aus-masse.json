@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Wärmeleistung beim Erwärmen",
-  "description": "Berechnet die Wärmeleistung aus Masse, spezifischer Wärmekapazität, Temperaturdifferenz und Zeit.",
+  "description": "Berechnet die Wärmeleistung zum Erwärmen einer Masse aus Masse, spezifischer Wärmekapazität, Temperaturdifferenz und Zeit.\n\n**Wichtig:** Wärmeverluste sind nicht berücksichtigt.\n\n**Praxis:** Nötige Heizleistung, um einen Speicher oder Puffer in einer bestimmten Zeit aufzuheizen, z. B. bei der Warmwasserbereitung.",
   "category": "Thermodynamik",
+  "subcategory": "Wärmemenge und Wärmeleistung",
   "tags": [
     "allgemein"
   ],
@@ -67,7 +68,7 @@
       "expression": "m * c * dT / Qdot",
       "title": "Aufheizzeit aus Wärmeleistung",
       "decimals": 0,
-      "description": "Berechnet, wie lange das Aufheizen einer Masse mit gegebener Wärmeleistung dauert, z. B. eines Speichers. Verluste sind nicht berücksichtigt."
+      "description": "Berechnet, wie lange das Aufheizen einer Masse mit gegebener Wärmeleistung dauert.\n\n**Wichtig:** Wärmeverluste sind nicht berücksichtigt.\n\n**Praxis:** Aufheizzeit eines Speichers oder Puffers abschätzen."
     },
     {
       "symbol": "dT",

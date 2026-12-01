@@ -6,8 +6,9 @@
   "verifiedBy": "",
   "verifiedAt": "",
   "title": "Wärmeverlust einer gedämmten Rohrleitung",
-  "description": "Berechnet den Wärmeverlust je Meter einer gedämmten Rohrleitung aus Medium- und Raumtemperatur, Rohr- und Dämmdurchmesser, Wärmeleitfähigkeit der Dämmung und Wärmeübergang außen. Rohrwand und Wärmeübergang im Medium werden vernachlässigt.",
+  "description": "Berechnet den Wärmeverlust je Meter einer gedämmten Rohrleitung aus Medium- und Raumtemperatur, Rohr- und Dämmdurchmesser, Wärmeleitfähigkeit der Dämmung und Wärmeübergang außen.\n\n**Wichtig:** Rohrwand und Wärmeübergang im Medium werden vernachlässigt.\n\n**Praxis:** Wärmeverluste von Heizungs-, Warmwasser- und Zirkulationsleitungen abschätzen und Dämmdicken vergleichen.",
   "category": "Thermodynamik",
+  "subcategory": "Rohrleitungen und Dämmung",
   "tags": [
     "heizung",
     "sanitaer"

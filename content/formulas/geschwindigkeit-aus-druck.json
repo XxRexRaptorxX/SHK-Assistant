@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Geschwindigkeit aus dynamischem Druck",
-  "description": "Stellt die Formel für den dynamischen Druck nach der Strömungsgeschwindigkeit um.",
+  "description": "Berechnet die Strömungsgeschwindigkeit aus dynamischem Druck und Dichte des strömenden Mediums.\n\n**Praxis:** Luftgeschwindigkeit in Lüftungskanälen aus einer Staudruckmessung bestimmen; mit dem Querschnitt ergibt sich daraus der Volumenstrom.",
   "category": "Hydraulik",
+  "subcategory": "Druck",
   "tags": [
     "heizung",
     "sanitaer"

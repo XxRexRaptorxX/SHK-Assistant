@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-18",
   "title": "Pumpe: Förderhöhe bei anderer Drehzahl",
-  "description": "Affinitätsgesetz für Kreiselpumpen: Die Förderhöhe ändert sich mit dem Quadrat des Drehzahlverhältnisses. Gilt in der gleichen Anlage (unveränderte Anlagenkennlinie).",
+  "description": "Berechnet die Förderhöhe einer Kreiselpumpe bei geänderter Drehzahl aus der Förderhöhe bei Drehzahl 1 und den beiden Drehzahlen.\n\nAffinitätsgesetz: Die Förderhöhe ändert sich mit dem Quadrat des Drehzahlverhältnisses.\n\n**Wichtig:** Gilt in der gleichen Anlage (unveränderte Anlagenkennlinie).\n\n**Praxis:** Abschätzen, wie sich eine Drehzahländerung bei drehzahlgeregelten Umwälzpumpen oder Druckerhöhungsanlagen auswirkt.",
   "category": "Hydraulik",
+  "subcategory": "Pumpen",
   "tags": [
     "heizung"
   ],
@@ -59,7 +60,7 @@
       "expression": "n1 * sqrt(H2 / H1)",
       "title": "Pumpe: Drehzahl für eine gewünschte Förderhöhe",
       "decimals": 0,
-      "description": "Affinitätsgesetz für Kreiselpumpen: Berechnet die Drehzahl, bei der die Pumpe die gewünschte Förderhöhe erreicht. Gilt in der gleichen Anlage (unveränderte Anlagenkennlinie)."
+      "description": "Berechnet die Drehzahl, bei der eine Kreiselpumpe die gewünschte Förderhöhe erreicht.\n\n**Wichtig:** Gilt in der gleichen Anlage (unveränderte Anlagenkennlinie).\n\n**Praxis:** Drehzahl einer Pumpe für einen gewünschten Betriebspunkt abschätzen."
     }
   ]
 }

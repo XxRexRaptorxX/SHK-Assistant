@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Schmelzwärme",
-  "description": "Berechnet die zum Schmelzen benötigte Wärme aus Masse und spezifischer Schmelzwärme.",
+  "description": "Berechnet die Wärme, die zum Schmelzen eines Stoffes nötig ist, aus Masse und spezifischer Schmelzwärme.\n\nWährend des Schmelzens bleibt die Temperatur gleich; die Wärme wird nur für den Phasenwechsel gebraucht.\n\n**Praxis:** Auftauen eingefrorener Leitungen, Eisspeicher bei Wärmepumpen und Latentwärmespeicher.",
   "category": "Thermodynamik",
+  "subcategory": "Schmelzen und Verdampfen",
   "tags": [
     "allgemein"
   ],

@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-18",
   "title": "Jahresarbeitszahl einer Wärmepumpe",
-  "description": "Berechnet die Jahresarbeitszahl (JAZ) aus der in einem Jahr abgegebenen Wärme und der im selben Zeitraum aufgenommenen elektrischen Energie, z. B. aus Wärmemengen- und Stromzähler. Anders als der COP gilt sie für den realen Betrieb über ein ganzes Jahr. Welche Verbraucher (z. B. Umwälzpumpen, Heizstab) im Strom enthalten sind, hängt von der Messung ab.",
+  "description": "Berechnet die Jahresarbeitszahl (JAZ) einer Wärmepumpe aus der in einem Jahr abgegebenen Wärme und der im selben Zeitraum aufgenommenen elektrischen Energie.\n\nAnders als der COP gilt sie für den realen Betrieb über ein ganzes Jahr.\n\n**Wichtig:** Welche Verbraucher (z. B. Umwälzpumpen, Heizstab) im Strom enthalten sind, hängt von der Messung ab.\n\n**Praxis:** Effizienz einer Wärmepumpe im Betrieb bewerten, z. B. aus Wärmemengen- und Stromzähler beim Kundendienst oder zur Kontrolle nach der Inbetriebnahme.",
   "category": "Heizungstechnik",
+  "subcategory": "Wärmeerzeuger und Wärmepumpe",
   "tags": [
     "heizung",
     "kaelte"
@@ -58,7 +59,7 @@
       "expression": "QH / beta",
       "title": "Strombedarf einer Wärmepumpe aus der Jahresarbeitszahl",
       "decimals": 0,
-      "description": "Schätzt die im Jahr aufgenommene elektrische Energie einer Wärmepumpe aus der benötigten Wärme und der Jahresarbeitszahl."
+      "description": "Schätzt die im Jahr aufgenommene elektrische Energie einer Wärmepumpe aus der benötigten Wärme und der Jahresarbeitszahl.\n\n**Praxis:** Stromverbrauch und Betriebskosten einer geplanten Wärmepumpe abschätzen, z. B. für die Kundenberatung."
     }
   ]
 }

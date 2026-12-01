@@ -6,7 +6,7 @@
   "verifiedAt": "2026-11-03",
   "source": "Wikipedia „Zustandszahl“, https://de.wikipedia.org/wiki/Zustandszahl; Wikipedia „Leistung (Physik)“, https://de.wikipedia.org/wiki/Leistung_(Physik)",
   "title": "Gasleistung aus der Zählermessung",
-  "description": "Berechnet die Leistung eines Gasgeräts aus dem in einer Messzeit am Zähler durchgelaufenen Volumen (Zählermethode). Je nachdem, worauf sich die Angabe des Geräts bezieht, Heizwert oder Brennwert im Normzustand einsetzen.",
+  "description": "Berechnet die Belastung (Leistung) eines Gasgeräts aus dem in einer Messzeit am Zähler gemessenen Betriebsvolumen, der Zustandszahl und dem Heiz- bzw. Brennwert im Normzustand.\n\nZählermethode: Das Betriebsvolumen wird mit der Zustandszahl auf den Normzustand umgerechnet.\n\n**Wichtig:** Je nachdem, worauf sich die Angabe des Geräts bezieht, Heizwert oder Brennwert im Normzustand einsetzen. Während der Messung dürfen keine anderen Gasgeräte am Zähler laufen.\n\n**Praxis:** Inbetriebnahme und Wartung von Gasgeräten: Belastung nach dem volumetrischen Verfahren prüfen und mit den Herstellerangaben vergleichen.",
   "category": "Gastechnik",
   "tags": [
     "heizung",
@@ -72,14 +72,14 @@
       "expression": "P * t / (Z * H)",
       "title": "Soll-Gasdurchfluss am Zähler für eine Belastung",
       "decimals": 2,
-      "description": "Berechnet das Betriebsvolumen, das der Gaszähler in der Messzeit anzeigen muss, damit das Gerät die gewünschte Belastung hat, z. B. beim Einstellen nach dem volumetrischen Verfahren. Maßgeblich sind die Angaben des Geräteherstellers."
+      "description": "Berechnet das Betriebsvolumen, das der Gaszähler in der Messzeit anzeigen muss, damit das Gerät die gewünschte Belastung hat.\n\n**Wichtig:** Maßgeblich sind die Angaben des Geräteherstellers.\n\n**Praxis:** Einstellen von Gasgeräten nach dem volumetrischen Verfahren bei Inbetriebnahme und Wartung."
     },
     {
       "symbol": "t",
       "expression": "VB * Z * H / P",
       "title": "Messzeit am Gaszähler für eine Belastung",
       "decimals": 0,
-      "description": "Berechnet, wie lange der Gaszähler für ein bestimmtes Betriebsvolumen brauchen muss, damit das Gerät die gewünschte Belastung hat. Maßgeblich sind die Angaben des Geräteherstellers."
+      "description": "Berechnet, wie lange der Gaszähler für ein bestimmtes Betriebsvolumen brauchen muss, damit das Gerät die gewünschte Belastung hat.\n\n**Wichtig:** Maßgeblich sind die Angaben des Geräteherstellers.\n\n**Praxis:** Einstellen von Gasgeräten nach dem volumetrischen Verfahren: Sollzeit für ein bestimmtes Zählervolumen ermitteln und mit der Stoppuhr vergleichen."
     }
   ]
 }

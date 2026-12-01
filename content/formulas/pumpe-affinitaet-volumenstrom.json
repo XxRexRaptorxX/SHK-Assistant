@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-18",
   "title": "Pumpe: Volumenstrom bei anderer Drehzahl",
-  "description": "Affinitätsgesetz für Kreiselpumpen: Der Volumenstrom ändert sich im gleichen Verhältnis wie die Drehzahl. Gilt in der gleichen Anlage (unveränderte Anlagenkennlinie).",
+  "description": "Berechnet den Volumenstrom einer Kreiselpumpe bei geänderter Drehzahl aus dem Volumenstrom bei Drehzahl 1 und den beiden Drehzahlen.\n\nAffinitätsgesetz: Der Volumenstrom ändert sich im gleichen Verhältnis wie die Drehzahl.\n\n**Wichtig:** Gilt in der gleichen Anlage (unveränderte Anlagenkennlinie).\n\n**Praxis:** Abschätzen, wie sich eine Drehzahländerung bei drehzahlgeregelten Umwälzpumpen auf den Volumenstrom auswirkt.",
   "category": "Hydraulik",
+  "subcategory": "Pumpen",
   "tags": [
     "heizung"
   ],
@@ -67,7 +68,7 @@
       "expression": "n1 * Vdot2 / Vdot1",
       "title": "Pumpe: Drehzahl für einen gewünschten Volumenstrom",
       "decimals": 0,
-      "description": "Affinitätsgesetz für Kreiselpumpen: Berechnet die Drehzahl, bei der die Pumpe den gewünschten Volumenstrom fördert. Gilt in der gleichen Anlage (unveränderte Anlagenkennlinie)."
+      "description": "Berechnet die Drehzahl, bei der eine Kreiselpumpe den gewünschten Volumenstrom fördert.\n\n**Wichtig:** Gilt in der gleichen Anlage (unveränderte Anlagenkennlinie).\n\n**Praxis:** Drehzahl einer Pumpe für einen gewünschten Volumenstrom abschätzen."
     }
   ]
 }

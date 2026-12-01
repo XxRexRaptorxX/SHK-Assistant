@@ -6,7 +6,7 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-26",
   "title": "Heizwert aus Brennwert",
-  "description": "Rechnet den Brennwert Hs eines Brennstoffs in den Heizwert Hi um, z. B. die kWh von der Gasrechnung (Brennwert) in Heizwert-kWh. Der Umrechnungsfaktor Hs/Hi hängt vom Brennstoff ab: über die Auswahl am Feld wählen (Erdgas 1,11 nach HeizkostenV) oder selbst eintragen.",
+  "description": "Rechnet den Brennwert Hs eines Brennstoffs mit dem Verhältnis Hs/Hi in den Heizwert Hi um.\n\nDer Heizwert enthält die Kondensationswärme des Wasserdampfs im Abgas nicht und ist deshalb kleiner als der Brennwert.\n\n**Wichtig:** Der Umrechnungsfaktor hängt vom Brennstoff ab: über die Auswahl am Feld wählen (Erdgas 1,11 nach HeizkostenV) oder selbst eintragen.\n\n**Praxis:** Die kWh von der Gasrechnung (Brennwert) in Heizwert-kWh umrechnen, z. B. für Verbrauchsvergleiche mit Heizöl oder für Kennwerte, die sich auf den Heizwert beziehen.",
   "category": "Gastechnik",
   "tags": [
     "heizung"

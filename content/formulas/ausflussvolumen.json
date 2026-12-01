@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Ausflussvolumen",
-  "description": "Berechnet das ausströmende Volumen bei konstantem Querschnitt und konstanter Geschwindigkeit über eine Zeitspanne.",
+  "description": "Berechnet das Volumen, das in einer bestimmten Zeit durch einen Querschnitt strömt, aus Strömungsquerschnitt, Strömungsgeschwindigkeit und Zeit.\n\n**Wichtig:** Gilt bei gleichbleibendem Querschnitt und gleichbleibender Geschwindigkeit.\n\n**Praxis:** Abschätzen, wie viel Wasser in einer Zeitspanne aus einer Leitung oder Öffnung läuft, z. B. beim Spülen, Entleeren oder bei einem Leck.",
   "category": "Hydraulik",
+  "subcategory": "Volumenstrom und Strömung",
   "tags": [
     "sanitaer",
     "trinkwasser"

@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-18",
   "title": "Pumpe: Leistung bei anderer Drehzahl",
-  "description": "Affinitätsgesetz für Kreiselpumpen: Die Antriebsleistung ändert sich mit der dritten Potenz des Drehzahlverhältnisses. Halbe Drehzahl braucht also nur etwa ein Achtel der Leistung. Gilt in der gleichen Anlage (unveränderte Anlagenkennlinie), Wirkungsgradänderungen bleiben unberücksichtigt.",
+  "description": "Berechnet die Antriebsleistung einer Kreiselpumpe bei geänderter Drehzahl aus der Leistung bei Drehzahl 1 und den beiden Drehzahlen.\n\nAffinitätsgesetz: Die Antriebsleistung ändert sich mit der dritten Potenz des Drehzahlverhältnisses. Halbe Drehzahl braucht also nur etwa ein Achtel der Leistung.\n\n**Wichtig:** Gilt in der gleichen Anlage (unveränderte Anlagenkennlinie); Wirkungsgradänderungen bleiben unberücksichtigt.\n\n**Praxis:** Stromeinsparung durch drehzahlgeregelte Pumpen abschätzen, z. B. für die Kundenberatung beim Pumpentausch.",
   "category": "Hydraulik",
+  "subcategory": "Pumpen",
   "tags": ["heizung"],
   "variables": [
     {

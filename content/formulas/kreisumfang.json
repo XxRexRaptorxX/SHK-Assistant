@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Kreisumfang",
-  "description": "Berechnet den Umfang eines Kreises aus dem Durchmesser.",
+  "description": "Berechnet den Umfang eines Kreises aus dem Durchmesser.\n\n**Praxis:** Rohrumfänge für Dämmung, Ummantelungen oder Dichtbänder.",
   "category": "Geometrie",
+  "subcategory": "Kreis",
   "tags": [
     "allgemein"
   ],
@@ -42,7 +43,7 @@
       "expression": "U / pi",
       "title": "Durchmesser aus dem Umfang",
       "decimals": 3,
-      "description": "Berechnet den Durchmesser aus dem Umfang, z. B. den Außendurchmesser eines Rohrs, um das ein Maßband gelegt wurde."
+      "description": "Berechnet den Durchmesser eines Kreises aus seinem Umfang.\n\n**Praxis:** Außendurchmesser eines Rohrs oder Behälters mit dem Maßband ermitteln, wenn kein Messschieber passt."
     }
   ]
 }

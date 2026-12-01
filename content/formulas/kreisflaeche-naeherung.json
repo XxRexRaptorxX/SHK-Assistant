@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Kreisfläche (Näherung)",
-  "description": "Näherungsweise Berechnung der Kreisfläche aus dem Durchmesser; verwendet den Faktor 0,785.",
+  "description": "Berechnet die Kreisfläche näherungsweise aus dem Durchmesser.\n\n0,785 ist π / 4 gerundet.\n\n**Wichtig:** Durch die Rundung weicht das Ergebnis leicht vom genauen Wert ab; für genaue Rechnungen „Kreisfläche“ nehmen.\n\n**Praxis:** Schnelles Überschlagen auf der Baustelle, z. B. von Rohr- oder Kanalquerschnitten.",
   "category": "Geometrie",
+  "subcategory": "Kreis",
   "tags": [
     "allgemein"
   ],

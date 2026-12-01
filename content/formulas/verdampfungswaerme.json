@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Verdampfungswärme",
-  "description": "Berechnet die zum Verdampfen benötigte Wärme aus Masse und spezifischer Verdampfungswärme.",
+  "description": "Berechnet die Wärme, die zum Verdampfen eines Stoffes nötig ist, aus Masse und spezifischer Verdampfungswärme.\n\nWährend des Verdampfens bleibt die Temperatur gleich; die Wärme wird nur für den Phasenwechsel gebraucht.\n\n**Praxis:** Grundlage für Brennwerttechnik (Kondensationswärme im Abgas), Kältetechnik (Verdampfer) und Dampfanlagen.",
   "category": "Thermodynamik",
+  "subcategory": "Schmelzen und Verdampfen",
   "tags": [
     "allgemein"
   ],

@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Mischtemperatur gleicher Stoffe",
-  "description": "Berechnet die Mischtemperatur zweier Mengen desselben Stoffes ohne Wärmeverluste an die Umgebung.",
+  "description": "Berechnet die Mischtemperatur zweier Mengen desselben Stoffes aus Masse und Temperatur des kalten und des warmen Anteils.\n\nDie Mischtemperatur ist der mit den Massen gewichtete Mittelwert und liegt immer zwischen beiden Temperaturen.\n\n**Wichtig:** Wärmeverluste an die Umgebung bleiben unberücksichtigt.\n\n**Praxis:** Mischwassertemperatur an Armaturen und Mischern, Mischen im Speicher oder Rücklaufbeimischung in Heizkreisen.",
   "category": "Thermodynamik",
+  "subcategory": "Mischtemperatur",
   "tags": [
     "allgemein"
   ],
@@ -85,7 +86,7 @@
       "expression": "(Tm * (mk + mw) - mk * Tk) / mw",
       "title": "Mischtemperatur: nötige Temperatur des warmen Stoffes",
       "decimals": 2,
-      "description": "Berechnet, wie warm der warme Stoff sein muss, damit sich beim Mischen mit dem kalten Stoff die gewünschte Mischtemperatur einstellt. Gilt für gleiche Stoffe ohne Wärmeverluste."
+      "description": "Berechnet, wie warm der warme Stoff sein muss, damit sich beim Mischen mit dem kalten Stoff die gewünschte Mischtemperatur einstellt.\n\n**Wichtig:** Gilt für gleiche Stoffe ohne Wärmeverluste.\n\n**Praxis:** Nötige Speicher- oder Vorlauftemperatur für eine gewünschte Mischtemperatur abschätzen."
     }
   ]
 }

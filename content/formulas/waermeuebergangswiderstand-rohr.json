@@ -6,8 +6,9 @@
   "verifiedBy": "",
   "verifiedAt": "",
   "title": "Wärmeübergangswiderstand außen am Rohr",
-  "description": "Berechnet den Widerstand des Wärmeübergangs von der Rohr- bzw. Dämmoberfläche an die Raumluft je Meter Rohr. Zusammen mit dem Wärmedurchlasswiderstand der Dämmung ergibt er den Gesamtwiderstand einer gedämmten Leitung.",
+  "description": "Berechnet den Wärmeübergangswiderstand von der Rohr- bzw. Dämmoberfläche an die Raumluft je Meter Rohr aus Außendurchmesser und Wärmeübergangskoeffizient außen.\n\n**Wichtig:** Zusammen mit dem Wärmedurchlasswiderstand der Dämmung ergibt er den Gesamtwiderstand einer gedämmten Leitung.\n\n**Praxis:** Wärmeverluste gedämmter und ungedämmter Rohrleitungen berechnen.",
   "category": "Thermodynamik",
+  "subcategory": "Rohrleitungen und Dämmung",
   "tags": [
     "heizung",
     "sanitaer"

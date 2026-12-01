@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Massenstrom aus Volumenstrom",
-  "description": "Rechnet einen Volumenstrom über die Dichte in einen Massenstrom um.",
+  "description": "Berechnet den Massenstrom aus Dichte und Volumenstrom.\n\n**Wichtig:** Die Dichte hängt von Medium und Temperatur ab, z. B. bei Frostschutzgemischen.\n\n**Praxis:** Umrechnen zwischen Pumpen- und Ventildaten (meist Volumenstrom) und Wärmeberechnungen (meist Massenstrom).",
   "category": "Hydraulik",
+  "subcategory": "Volumenstrom und Strömung",
   "tags": [
     "heizung",
     "sanitaer"

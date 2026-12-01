@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Hydraulische Leistung",
-  "description": "Berechnet die Leistung, die eine Pumpe an das Wasser abgibt, aus Druckerhöhung und Volumenstrom.",
+  "description": "Berechnet die hydraulische Leistung, die eine Pumpe an das Wasser abgibt, aus Druckerhöhung und Volumenstrom.\n\n**Wichtig:** Das ist die Nutzleistung ohne Verluste; die aufgenommene Leistung ist wegen des Wirkungsgrads höher (siehe „Antriebsleistung einer Pumpe“).\n\n**Praxis:** Pumpenauslegung in Heizungs-, Trinkwasser- und Kühlanlagen und Bewertung von Pumpen im Betriebspunkt.",
   "category": "Hydraulik",
+  "subcategory": "Pumpen",
   "tags": [
     "heizung",
     "sanitaer"

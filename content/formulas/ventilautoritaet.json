@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-18",
   "title": "Ventilautorität",
-  "description": "Berechnet die Ventilautorität eines Regelventils: Differenzdruck am voll geöffneten Ventil bei Nenndurchfluss geteilt durch den höchsten Differenzdruck am geschlossenen Ventil. Je höher, desto besser regelt das Ventil; laut Quelle wird in der Praxis mehr als 0,5 angestrebt.",
+  "description": "Berechnet die Ventilautorität eines Regelventils aus dem Differenzdruck am voll geöffneten Ventil bei Nenndurchfluss und dem höchsten Differenzdruck am geschlossenen Ventil.\n\nJe höher der Wert, desto besser regelt das Ventil.\n\n**Wichtig:** Laut Quelle wird in der Praxis mehr als 0,5 angestrebt.\n\n**Praxis:** Auslegung von Regelventilen in Heizkreisen, Lüftungs-Heizregistern und Kühlkreisen; Ursachensuche bei schlecht regelnden Ventilen.",
   "category": "Hydraulik",
+  "subcategory": "Druckverlust und Ventile",
   "tags": [
     "heizung"
   ],
@@ -59,7 +60,7 @@
       "expression": "PV * dpV0",
       "title": "Nötiger Differenzdruck am Regelventil für eine Ventilautorität",
       "decimals": 3,
-      "description": "Berechnet, welchen Differenzdruck das voll geöffnete Regelventil bei Nenndurchfluss haben muss, um eine gewünschte Ventilautorität zu erreichen. Laut Quelle wird in der Praxis mehr als 0,5 angestrebt."
+      "description": "Berechnet, welchen Differenzdruck das voll geöffnete Regelventil bei Nenndurchfluss haben muss, um eine gewünschte Ventilautorität zu erreichen.\n\n**Wichtig:** Laut Quelle wird in der Praxis mehr als 0,5 angestrebt.\n\n**Praxis:** Regelventil (kvs-Wert) passend zum verfügbaren Differenzdruck auswählen."
     }
   ]
 }

@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Längenausdehnung",
-  "description": "Berechnet, um wie viel sich ein Bauteil wie ein Rohr beim Erwärmen verlängert. Der Längenausdehnungskoeffizient hängt vom Werkstoff ab.",
+  "description": "Berechnet die Längenänderung eines Bauteils wie eines Rohrs aus Längenausdehnungskoeffizient, Ausgangslänge und Temperaturänderung.\n\n**Wichtig:** Der Längenausdehnungskoeffizient hängt vom Werkstoff ab; Kunststoffrohre dehnen sich deutlich stärker aus als Metallrohre.\n\n**Praxis:** Planung von Festpunkten, Gleitschellen, Dehnungsbögen und Kompensatoren in Heizungs-, Warmwasser- und Solarleitungen.",
   "category": "Thermodynamik",
+  "subcategory": "Ausdehnung und Volumen",
   "tags": [
     "heizung",
     "sanitaer"
@@ -65,7 +66,7 @@
       "expression": "dl / (alpha * dT)",
       "title": "Rohrlänge für eine zulässige Längenänderung",
       "decimals": 2,
-      "description": "Berechnet, welche Länge ein Rohr bei gegebener Temperaturänderung höchstens haben darf, damit die Längenänderung einen zulässigen Wert nicht übersteigt, z. B. als Abstand zwischen Festpunkten oder Kompensatoren."
+      "description": "Berechnet, welche Länge ein Rohr höchstens haben darf, damit die Längenänderung bei gegebener Temperaturänderung einen zulässigen Wert nicht übersteigt.\n\n**Wichtig:** Der Längenausdehnungskoeffizient hängt vom Werkstoff ab.\n\n**Praxis:** Abstand zwischen Festpunkten oder Kompensatoren festlegen."
     }
   ]
 }

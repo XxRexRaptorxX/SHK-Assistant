@@ -60,6 +60,9 @@ export default defineConfig(({ mode }) => {
           // Offline-first: alles, was der Build erzeugt, wird vorgecacht
           // (manifest.webmanifest trägt das Plugin selbst ein)
           globPatterns: ['**/*.{html,js,css,svg,png,webp,ico,json,woff2}'],
+          // Der gemeinsame Inhalts-Chunk (Formeln, Lexikon, Codes …) liegt über der Vorgabe von 2 MiB;
+          // ohne höhere Grenze bricht der Build ab, weil er nicht vorgecacht werden könnte
+          maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
           // Die Suchmaschinen-Seiten braucht die App nicht (sie zeigt dieselben Inhalte selbst):
           // nicht vorcachen und nicht auf die App umleiten, sonst sehen Besucher mit installiertem
           // Service Worker dort eine kaputte Seite.

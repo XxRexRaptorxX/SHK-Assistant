@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-18",
   "title": "Ausdehnungsvolumen des Heizwassers",
-  "description": "Berechnet, um wie viel sich das Wasser einer Heizungsanlage beim Aufheizen ausdehnt. Die prozentuale Ausdehnung wird für die höchste Vorlauftemperatur aus einer Tabelle abgelesen (Herstellerunterlagen bzw. DIN EN 12828). Das Ergebnis ist die Eingabe für das Nennvolumen des Ausdehnungsgefäßes.",
+  "description": "Berechnet das Ausdehnungsvolumen des Heizwassers aus dem Wasserinhalt der Anlage und der prozentualen Ausdehnung.\n\n**Wichtig:** Die prozentuale Ausdehnung wird für die höchste Vorlauftemperatur aus einer Tabelle abgelesen (Herstellerunterlagen bzw. DIN EN 12828).\n\n**Praxis:** Auslegung und Prüfung des Membran-Ausdehnungsgefäßes in geschlossenen Heizungsanlagen: Das Ergebnis ist die Eingabe für das Nennvolumen des Gefäßes.",
   "category": "Heizungstechnik",
+  "subcategory": "Ausdehnung und MAG",
   "tags": [
     "heizung"
   ],

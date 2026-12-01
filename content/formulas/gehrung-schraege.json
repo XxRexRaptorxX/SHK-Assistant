@@ -6,8 +6,9 @@
   "verifiedBy": "",
   "verifiedAt": "",
   "title": "Länge einer Schräge (Gehrung)",
-  "description": "Berechnet, wie lang eine Schräge von Anfang bis Ende sein muss, damit der Schnitt durch ein Material der Breite b genau unter dem Winkel α liegt, z. B. beim Zuschnitt von Dämmung. Der Winkel liegt zwischen Schnittfläche und Oberfläche.",
+  "description": "Berechnet die Länge einer Schräge aus der Breite bzw. Dicke des Materials und dem Schnittwinkel α.\n\n**Wichtig:** Der Winkel liegt zwischen Schnittfläche und Oberfläche.\n\n**Praxis:** Zuschnitt von Dämmung, Blechen oder Verkleidungen auf Gehrung, damit der Schnitt genau unter dem gewünschten Winkel liegt.",
   "category": "Geometrie",
+  "subcategory": "Dreieck und Winkel",
   "tags": ["allgemein"],
   "variables": [
     {

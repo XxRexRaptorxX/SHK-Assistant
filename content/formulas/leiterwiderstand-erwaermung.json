@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Leiterwiderstand nach Erwärmung",
-  "description": "Berechnet den temperaturabhängigen Widerstand relativ zum Bezugswert bei 20 °C.",
+  "description": "Berechnet den Widerstand eines Leiters nach Erwärmung aus dem Widerstand bei 20 °C, dem Temperaturbeiwert und der Temperaturdifferenz gegenüber 20 °C.\n\nBei Metallen steigt der Widerstand mit der Temperatur.\n\n**Wichtig:** Der Temperaturbeiwert hängt vom Leiterwerkstoff ab.\n\n**Praxis:** Widerstand warmer Leitungen und Wicklungen, z. B. von Motorwicklungen oder Heizleitern; Grundlagenrechnung in der Elektrotechnik.",
   "category": "Elektrotechnik",
+  "subcategory": "Ohmsches Gesetz und Widerstand",
   "tags": [
     "strom"
   ],

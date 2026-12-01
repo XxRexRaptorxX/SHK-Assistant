@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Zylindermantelfläche",
-  "description": "Berechnet die Mantelfläche eines Kreiszylinders ohne Grund- und Deckfläche, z. B. die Oberfläche eines Rohrs für die Dämmung.",
+  "description": "Berechnet die Mantelfläche eines Kreiszylinders aus Durchmesser und Höhe bzw. Länge.\n\n**Wichtig:** Grund- und Deckfläche sind nicht enthalten.\n\n**Praxis:** Oberfläche von Rohren und Speichermänteln, z. B. für Dämmung, Anstrich oder Wärmeverluste.",
   "category": "Geometrie",
+  "subcategory": "Körper",
   "tags": [
     "allgemein"
   ],

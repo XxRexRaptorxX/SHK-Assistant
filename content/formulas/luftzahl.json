@@ -6,7 +6,7 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-18",
   "title": "Luftzahl λ aus dem O₂-Gehalt",
-  "description": "Berechnet die Luftzahl (Verbrennungsluftverhältnis) näherungsweise aus dem gemessenen Sauerstoffgehalt im trockenen Abgas. λ = 1 bedeutet stöchiometrische Verbrennung, größere Werte Luftüberschuss.",
+  "description": "Berechnet die Luftzahl λ (Verbrennungsluftverhältnis) näherungsweise aus dem gemessenen O₂-Gehalt im trockenen Abgas.\n\n**Wichtig:** λ = 1 bedeutet stöchiometrische Verbrennung, größere Werte Luftüberschuss. Die Formel ist eine Näherung.\n\n**Praxis:** Abgasmessung und Brennereinstellung an Öl- und Gasfeuerungen bei Inbetriebnahme und Wartung.",
   "category": "Abgastechnik",
   "tags": [
     "heizung",
@@ -53,7 +53,7 @@
       "expression": "O2L * (1 - 1 / lambda)",
       "title": "Sauerstoffgehalt aus der Luftzahl λ",
       "decimals": 1,
-      "description": "Berechnet näherungsweise den Sauerstoffgehalt im trockenen Abgas, der sich bei einer gewünschten Luftzahl λ einstellt."
+      "description": "Berechnet näherungsweise den O₂-Gehalt im trockenen Abgas, der sich bei einer gewünschten Luftzahl λ einstellt.\n\n**Wichtig:** Die Formel ist eine Näherung.\n\n**Praxis:** Sollwert für die Abgasmessung beim Einstellen eines Brenners abschätzen."
     }
   ]
 }

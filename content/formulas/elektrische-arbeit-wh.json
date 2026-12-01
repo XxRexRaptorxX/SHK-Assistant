@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Elektrische Arbeit aus Leistung und Stunden",
-  "description": "Berechnet die elektrische Arbeit in Wattstunden aus Leistung und Zeit in Stunden.",
+  "description": "Berechnet die elektrische Arbeit aus Leistung und Betriebszeit.\n\n**Praxis:** Stromverbrauch und Betriebskosten von Pumpen, Heizstäben, Wärmepumpen oder Lüftungsgeräten abschätzen.",
   "category": "Elektrotechnik",
+  "subcategory": "Leistung und Arbeit",
   "tags": [
     "strom"
   ],
@@ -47,7 +48,7 @@
       "expression": "E / t",
       "title": "Leistung aus elektrischer Arbeit und Zeit",
       "decimals": 2,
-      "description": "Berechnet die mittlere Leistung aus der verbrauchten elektrischen Arbeit und der Zeit, z. B. aus zwei Zählerständen."
+      "description": "Berechnet die mittlere elektrische Leistung aus verbrauchter elektrischer Arbeit und Zeit.\n\n**Praxis:** Mittlere Leistungsaufnahme eines Geräts aus zwei Zählerständen und der Zeit dazwischen ermitteln."
     }
   ]
 }

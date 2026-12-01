@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-18",
   "title": "kv-Wert eines Ventils",
-  "description": "Berechnet den kv-Wert, also den Volumenstrom Wasser, der bei 1 bar Druckabfall durch das Ventil fließt. Gilt für Wasser (Dichte etwa 1000 kg/m³). Der kvs-Wert ist der kv-Wert des voll geöffneten Ventils laut Hersteller.",
+  "description": "Berechnet den kv-Wert eines Ventils aus Volumenstrom und Druckabfall am Ventil.\n\nDer kv-Wert ist der Volumenstrom Wasser in m³/h, der bei 1 bar Druckabfall durch das Ventil fließt.\n\n**Wichtig:** Gilt für Wasser (Dichte etwa 1000 kg/m³). Der kvs-Wert ist der kv-Wert des voll geöffneten Ventils laut Hersteller.\n\n**Praxis:** Auswahl von Regel-, Thermostat- und Strangregulierventilen sowie Mischern und Einstellen beim hydraulischen Abgleich.",
   "category": "Hydraulik",
+  "subcategory": "Druckverlust und Ventile",
   "tags": [
     "heizung"
   ],
@@ -69,7 +70,7 @@
       "expression": "kv * sqrt(dp / dp0)",
       "title": "Volumenstrom durch ein Ventil",
       "decimals": 3,
-      "description": "Berechnet den Volumenstrom Wasser durch ein Ventil aus kv-Wert und Druckabfall. Gilt für Wasser."
+      "description": "Berechnet den Volumenstrom Wasser durch ein Ventil aus kv-Wert und Druckabfall.\n\n**Wichtig:** Gilt für Wasser.\n\n**Praxis:** Durchfluss an Strangregulier- oder Thermostatventilen aus gemessenem Differenzdruck und eingestelltem kv-Wert bestimmen, z. B. beim hydraulischen Abgleich."
     }
   ]
 }

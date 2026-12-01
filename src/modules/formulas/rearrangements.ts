@@ -10,6 +10,15 @@ export function rearrangedId(base: Pick<FormulaEntry, 'id'>, symbol: string): st
 const usesSymbol = (expression: string, symbol: string) => new RegExp(`(^|[^A-Za-z0-9_])${symbol}([^A-Za-z0-9_]|$)`).test(expression)
 
 /**
+ * Beschreibung einer Umstellung ohne eigenen Text: ein Satz, was berechnet wird, dazu die Absätze
+ * „Wichtig“ und „Praxis“ der Ausgangsformel (Schema siehe content/README.md).
+ */
+function defaultDescription(base: FormulaEntry, targetName: string): string {
+  const notes = base.description.split(/\n\s*\n/).filter((paragraph) => /^\*\*(Wichtig|Praxis):\*\*/.test(paragraph))
+  return [`Umgestellte Form von „${base.title}“: berechnet ${targetName} aus den übrigen Größen.`, ...notes].join('\n\n')
+}
+
+/**
  * Baut aus einer Formel und einer Umstellung mit eigenem Ausdruck die umgestellte Formel:
  * Die gesuchte Variable wird zum Ergebnis, das bisherige Ergebnis zur Eingabe (an erster Stelle).
  * Metadaten, Skizze und Kategorie kommen von der Ausgangsformel, die Testbeispiele werden
@@ -24,7 +33,7 @@ export function rearrangedFormula(base: FormulaEntry, item: FormulaRearrangement
     ...base,
     id: rearrangedId(base, item.symbol),
     title: item.title ?? base.title,
-    description: item.description ?? `Umgestellte Form von „${base.title}“: berechnet ${target.name} aus den übrigen Größen.`,
+    description: item.description ?? defaultDescription(base, target.name),
     variables: [
       {
         symbol: result.symbol,

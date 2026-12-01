@@ -6,7 +6,7 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-26",
   "title": "Brennwert aus Heizwert",
-  "description": "Rechnet den Heizwert Hi eines Brennstoffs in den Brennwert Hs um, z. B. um einen heizwertbezogenen Wert mit der Gasrechnung (Brennwert) zu vergleichen. Der Umrechnungsfaktor Hs/Hi hängt vom Brennstoff ab: über die Auswahl am Feld wählen (Erdgas 1,11 nach HeizkostenV) oder selbst eintragen.",
+  "description": "Rechnet den Heizwert Hi eines Brennstoffs mit dem Verhältnis Hs/Hi in den Brennwert Hs um.\n\nDer Brennwert ist größer als der Heizwert, weil er die Kondensationswärme des Wasserdampfs im Abgas einschließt.\n\n**Wichtig:** Der Umrechnungsfaktor hängt vom Brennstoff ab: über die Auswahl am Feld wählen (Erdgas 1,11 nach HeizkostenV) oder selbst eintragen.\n\n**Praxis:** Heizwertbezogene Angaben, z. B. Wirkungsgrade oder Verbräuche, mit der Gasrechnung vergleichen, die nach Brennwert abrechnet.",
   "category": "Gastechnik",
   "tags": [
     "heizung"

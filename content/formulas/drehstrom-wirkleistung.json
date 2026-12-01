@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Wirkleistung bei Drehstrom",
-  "description": "Berechnet die Wirkleistung eines symmetrischen Drehstromsystems aus verketteter Spannung, Leiterstrom und Leistungsfaktor cos φ. Bei ohmscher Last (z. B. Heizstab) ist cos φ = 1.",
+  "description": "Berechnet die Wirkleistung eines symmetrischen Drehstromverbrauchers aus verketteter Spannung, Leiterstrom und Leistungsfaktor cos φ.\n\nDer Faktor √3 (Verkettungsfaktor) ergibt sich aus der Phasenverschiebung der drei Außenleiter.\n\n**Wichtig:** Bei ohmscher Last (z. B. Heizstab) ist cos φ = 1. Gilt nur bei gleichmäßig belasteten Außenleitern.\n\n**Praxis:** Leistung von Drehstromverbrauchern wie Heizstäben, Durchlauferhitzern, Wärmepumpen oder Pumpenmotoren aus gemessenen Strömen bestimmen.",
   "category": "Elektrotechnik",
+  "subcategory": "Drehstrom",
   "tags": [
     "strom"
   ],
@@ -70,7 +71,7 @@
       "expression": "P / (k3 * U * cosphi)",
       "title": "Leiterstrom aus der Wirkleistung bei Drehstrom",
       "decimals": 2,
-      "description": "Berechnet den Leiterstrom eines symmetrischen Drehstromverbrauchers aus Wirkleistung, verketteter Spannung und Leistungsfaktor cos φ. Bei ohmscher Last (z. B. Heizstab) ist cos φ = 1."
+      "description": "Berechnet den Leiterstrom eines symmetrischen Drehstromverbrauchers aus Wirkleistung, verketteter Spannung und Leistungsfaktor cos φ.\n\n**Wichtig:** Bei ohmscher Last (z. B. Heizstab) ist cos φ = 1.\n\n**Praxis:** Stromaufnahme von Durchlauferhitzern, Heizstäben oder Wärmepumpen abschätzen, z. B. für die Abstimmung mit dem Elektrofachbetrieb."
     }
   ]
 }

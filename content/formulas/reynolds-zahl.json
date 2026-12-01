@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Reynolds-Zahl im Rohr",
-  "description": "Berechnet die Reynolds-Zahl einer Rohrströmung. Sie zeigt, ob die Strömung laminar oder turbulent ist, und wird für die Rohrreibungszahl gebraucht.",
+  "description": "Berechnet die Reynolds-Zahl einer Rohrströmung aus mittlerer Strömungsgeschwindigkeit, Innendurchmesser und kinematischer Viskosität.\n\nSie beschreibt das Verhältnis von Trägheits- zu Zähigkeitskräften in der Strömung.\n\n**Wichtig:** Die kinematische Viskosität hängt stark von Medium und Temperatur ab.\n\n**Praxis:** Feststellen, ob eine Strömung laminar oder turbulent ist, und die Rohrreibungszahl für die Druckverlustberechnung bestimmen, z. B. bei Frostschutzgemischen in Solar- und Wärmepumpenanlagen.",
   "category": "Hydraulik",
+  "subcategory": "Volumenstrom und Strömung",
   "tags": [
     "heizung",
     "sanitaer"

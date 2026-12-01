@@ -51,6 +51,7 @@ Alle Fachinhalte werden vom Projektinhaber (SHK-Fachmann) geprüft und freigegeb
    - Formeln in `content/formulas/*.json`: Beschreibung, Variablen mit Einheit, Formel als mathjs-Ausdruck.
    - Jede Formel enthält mindestens ein Testbeispiel mit Referenzwert (vom Inhaber geliefert). Vitest prüft alle Formeln automatisch gegen ihre Testbeispiele.
    - Eingaben mit Einheit, Ergebnis mit sinnvoller Rundung und Einheit.
+   - Beschreibung immer nach dem Schema in `content/README.md`: Was und womit → optional kurzer Hinweis zur Funktionsweise (keine ausgeschriebene Formel) → optional `**Wichtig:**` → `**Praxis:**` (Anwendung in Heizung, Sanitär, Lüftung, Klima, Kundendienst).
 2. **Umrechner**: mathjs-Einheiten, SHK-typische Einheiten ergänzen (z. B. bar/mWS, kW/kcal/h). Neue Einheiten ebenfalls mit Tests.
 3. **Checklisten** (Wartung usw.): `content/checklists/`. Fortschritt lokal speichern, Druckansicht per Print-CSS.
 4. **Lexikon**: Bauteile und Begriffe im SHK-Bereich.

@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Ausflusszeit",
-  "description": "Berechnet die benötigte Zeit aus Volumen und konstantem Volumenstrom.",
+  "description": "Berechnet die Zeit, die ein Volumen bei gleichbleibendem Volumenstrom zum Durchfließen braucht, aus Volumen und Volumenstrom.\n\n**Praxis:** Füll- und Entleerzeiten von Speichern, Pufferspeichern oder Anlagen abschätzen, z. B. beim Befüllen über einen Schlauch.",
   "category": "Hydraulik",
+  "subcategory": "Volumenstrom und Strömung",
   "tags": [
     "sanitaer",
     "trinkwasser"
@@ -49,7 +50,7 @@
       "expression": "V / t",
       "title": "Volumenstrom aus Volumen und Zeit",
       "decimals": 3,
-      "description": "Berechnet den Volumenstrom aus einem gemessenen Volumen und der dafür nötigen Zeit, z. B. beim Auslitern einer Zapfstelle mit Messbecher und Stoppuhr."
+      "description": "Berechnet den Volumenstrom aus einem gemessenen Volumen und der Zeit, die dafür gebraucht wurde.\n\n**Praxis:** Auslitern von Zapfstellen und Duschen mit Messbecher und Stoppuhr, z. B. zum Prüfen von Duschköpfen oder Durchflussbegrenzern."
     },
     {
       "symbol": "V",

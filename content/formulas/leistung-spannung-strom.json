@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Elektrische Leistung aus Spannung und Strom",
-  "description": "Berechnet die elektrische Wirkleistung bei ohmscher Belastung aus Spannung und Stromstärke.",
+  "description": "Berechnet die elektrische Leistung aus Spannung und Stromstärke.\n\n**Wichtig:** Gilt für Gleichstrom und für Wechselstrom bei ohmscher Last (cos φ = 1), z. B. Heizstäbe. Bei Motoren den Leistungsfaktor berücksichtigen.\n\n**Praxis:** Leistung von Heizstäben, Begleitheizungen oder anderen ohmschen Verbrauchern aus gemessenem Strom bestimmen.",
   "category": "Elektrotechnik",
+  "subcategory": "Leistung und Arbeit",
   "tags": [
     "strom"
   ],
@@ -47,7 +48,7 @@
       "expression": "P / U",
       "title": "Stromstärke aus Leistung und Spannung",
       "decimals": 2,
-      "description": "Berechnet den Strom eines Verbrauchers aus Leistung und Spannung, z. B. eines Heizstabs am Wechselstromnetz. Gilt für Gleichstrom und ohmsche Last."
+      "description": "Berechnet den Strom eines Verbrauchers aus Leistung und Spannung.\n\n**Wichtig:** Gilt für Gleichstrom und ohmsche Last.\n\n**Praxis:** Stromaufnahme eines Heizstabs oder einer Begleitheizung am Wechselstromnetz abschätzen, z. B. für die Abstimmung mit dem Elektrofachbetrieb."
     }
   ]
 }

@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Antriebsleistung einer Pumpe",
-  "description": "Berechnet die nötige Antriebsleistung einer Pumpe aus Druckerhöhung, Volumenstrom und Wirkungsgrad.",
+  "description": "Berechnet die nötige Antriebsleistung einer Pumpe aus Druckerhöhung, Volumenstrom und Wirkungsgrad.\n\nDie Antriebsleistung ist größer als die hydraulische Leistung, weil ein Teil im Motor und in der Pumpe verloren geht.\n\n**Wichtig:** Den Wirkungsgrad für den Betriebspunkt aus Datenblatt oder Pumpenkennlinie nehmen.\n\n**Praxis:** Leistungsaufnahme und Stromverbrauch von Umwälz-, Zirkulations- und Druckerhöhungspumpen abschätzen.",
   "category": "Hydraulik",
+  "subcategory": "Pumpen",
   "tags": [
     "heizung"
   ],

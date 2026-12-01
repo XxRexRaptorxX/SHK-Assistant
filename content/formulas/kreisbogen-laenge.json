@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Kreisbogenlänge",
-  "description": "Berechnet die Länge eines Kreisbogens aus Durchmesser und Mittelpunktswinkel, z. B. die gestreckte Länge eines Rohrbogens.",
+  "description": "Berechnet die Länge eines Kreisbogens aus Durchmesser und Mittelpunktswinkel.\n\n**Wichtig:** Für die gestreckte Länge eines Rohrbogens den Durchmesser der Rohrmittellinie einsetzen, also den doppelten Biegeradius.\n\n**Praxis:** Gestreckte Länge von Rohrbögen beim Biegen, Zuschnitt gebogener Bleche und Verkleidungen.",
   "category": "Geometrie",
+  "subcategory": "Kreis",
   "tags": [
     "allgemein"
   ],

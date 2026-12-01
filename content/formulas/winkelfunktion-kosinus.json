@@ -6,8 +6,9 @@
   "verifiedBy": "",
   "verifiedAt": "",
   "title": "Kosinus: Ankathete aus Hypotenuse und Winkel",
-  "description": "Im rechtwinkligen Dreieck gilt cos α = Ankathete ÷ Hypotenuse. Berechnet die Ankathete b aus der Hypotenuse c und dem Winkel α, der an der Kathete b anliegt.",
+  "description": "Berechnet im rechtwinkligen Dreieck die Ankathete b aus der Hypotenuse c und dem Winkel α, der an der Kathete b anliegt.\n\nEs gilt cos α = Ankathete ÷ Hypotenuse.\n\n**Praxis:** Rohretagen und Schrägen: waagerechten Versatz einer schräg verlaufenden Leitung aus Länge und Winkel bestimmen.",
   "category": "Geometrie",
+  "subcategory": "Dreieck und Winkel",
   "tags": ["allgemein"],
   "variables": [
     { "symbol": "c", "name": "Hypotenuse", "term": "Rechtwinkliges Dreieck", "unit": "m", "min": 0 },

@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Wärmedurchlasswiderstand einer Schicht",
-  "description": "Berechnet den Wärmedurchlasswiderstand einer Bauteilschicht aus Dicke und Wärmeleitfähigkeit. Bei mehreren Schichten werden die Werte addiert.",
+  "description": "Berechnet den Wärmedurchlasswiderstand einer Bauteilschicht aus Dicke und Wärmeleitfähigkeit.\n\n**Wichtig:** Bei mehreren Schichten werden die Werte addiert.\n\n**Praxis:** Zwischenschritt für den U-Wert mehrschichtiger Bauteile; Dämmstoffe vergleichen.",
   "category": "Thermodynamik",
+  "subcategory": "Wärmedurchgang durch Bauteile",
   "tags": [
     "heizung",
     "planung"
@@ -50,7 +51,7 @@
       "expression": "R * lambda",
       "title": "Schichtdicke für einen Wärmedurchlasswiderstand",
       "decimals": 3,
-      "description": "Berechnet die nötige Dicke einer Schicht, z. B. einer Dämmung, für einen gewünschten Wärmedurchlasswiderstand."
+      "description": "Berechnet die nötige Dicke einer Schicht, z. B. einer Dämmung, für einen gewünschten Wärmedurchlasswiderstand.\n\n**Praxis:** Dämmstärke für einen geforderten Wärmedurchlasswiderstand bestimmen."
     }
   ]
 }

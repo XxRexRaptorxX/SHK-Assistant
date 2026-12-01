@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Massenstrom aus Wärmeleistung",
-  "description": "Berechnet den nötigen Massenstrom eines Heizkreises aus Wärmeleistung, spezifischer Wärmekapazität und Spreizung zwischen Vor- und Rücklauf.",
+  "description": "Berechnet den nötigen Massenstrom eines Heizkreises aus Wärmeleistung, spezifischer Wärmekapazität und Spreizung zwischen Vor- und Rücklauf.\n\n**Wichtig:** Je kleiner die Spreizung, desto größer der nötige Massenstrom.\n\n**Praxis:** Auslegung von Heizkreisen, Pumpen und Fußbodenheizungen sowie Voreinstellung beim hydraulischen Abgleich.",
   "category": "Heizungstechnik",
+  "subcategory": "Heizflächen und Wärmetransport",
   "tags": [
     "heizung"
   ],

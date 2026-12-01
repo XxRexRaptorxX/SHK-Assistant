@@ -6,7 +6,7 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-18",
   "title": "Abgasverlust (Siegert-Formel)",
-  "description": "Berechnet den Abgasverlust einer Öl- oder Gasfeuerung aus Abgastemperatur, Verbrennungslufttemperatur und O₂-Gehalt im Abgas. Die brennstoffabhängigen Faktoren A2 und B lassen sich je Brennstoff auswählen. Maßgeblich sind die Faktoren der 1. BImSchV in der aktuellen Fassung und die Werte des Abgasmessgeräts.",
+  "description": "Berechnet den Abgasverlust einer Öl- oder Gasfeuerung aus Abgastemperatur, Verbrennungslufttemperatur, O₂-Gehalt im Abgas und den brennstoffabhängigen Faktoren A2 und B.\n\nJe heißer das Abgas und je höher der Luftüberschuss, desto größer der Verlust.\n\n**Wichtig:** Die Faktoren A2 und B lassen sich je Brennstoff auswählen. Maßgeblich sind die Faktoren der 1. BImSchV in der aktuellen Fassung und die Werte des Abgasmessgeräts.\n\n**Praxis:** Abgasmessung an Öl- und Gasfeuerungen bei Inbetriebnahme und Wartung, zum Nachvollziehen der Messgerätewerte und zum Abschätzen, wie sich eine niedrigere Abgastemperatur auswirkt.",
   "category": "Abgastechnik",
   "tags": [
     "heizung",
@@ -97,7 +97,7 @@
       "expression": "tL + qA * K1 / (A2 / (O2L - O2) + B)",
       "title": "Abgastemperatur für einen Abgasverlust",
       "decimals": 1,
-      "description": "Berechnet, bei welcher Abgastemperatur ein bestimmter Abgasverlust erreicht wird, z. B. um abzuschätzen, wie weit eine Feuerung vom Grenzwert entfernt ist. Die Faktoren A2 und B lassen sich je Brennstoff auswählen. Maßgeblich sind die 1. BImSchV in der aktuellen Fassung und die Werte des Abgasmessgeräts."
+      "description": "Berechnet, bei welcher Abgastemperatur ein bestimmter Abgasverlust erreicht wird, aus Abgasverlust, Verbrennungslufttemperatur, O₂-Gehalt und den Brennstofffaktoren A2 und B.\n\n**Wichtig:** Die Faktoren A2 und B lassen sich je Brennstoff auswählen. Maßgeblich sind die 1. BImSchV in der aktuellen Fassung und die Werte des Abgasmessgeräts.\n\n**Praxis:** Abschätzen, wie weit eine Feuerung vom Grenzwert entfernt ist bzw. wie heiß das Abgas höchstens werden darf."
     }
   ]
 }

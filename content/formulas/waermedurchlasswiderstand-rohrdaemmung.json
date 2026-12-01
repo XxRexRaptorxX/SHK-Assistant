@@ -6,8 +6,9 @@
   "verifiedBy": "",
   "verifiedAt": "",
   "title": "Wärmedurchlasswiderstand einer Rohrdämmung",
-  "description": "Berechnet den Wärmedurchlasswiderstand einer einschichtigen Rohrdämmung je Meter Rohr. Anders als bei der ebenen Wand wächst er nur mit dem Logarithmus des Durchmesserverhältnisses: doppelte Dämmdicke dämmt nicht doppelt so gut.",
+  "description": "Berechnet den Wärmedurchlasswiderstand einer einschichtigen Rohrdämmung je Meter Rohr aus Außen- und Innendurchmesser der Dämmung und ihrer Wärmeleitfähigkeit.\n\n**Wichtig:** Anders als bei der ebenen Wand wächst der Widerstand nur mit dem Logarithmus des Durchmesserverhältnisses: Doppelte Dämmdicke dämmt nicht doppelt so gut.\n\n**Praxis:** Dämmungen von Heizungs-, Warmwasser- und Kälteleitungen vergleichen und zusammen mit dem Wärmeübergangswiderstand außen Wärmeverluste berechnen.",
   "category": "Thermodynamik",
+  "subcategory": "Rohrleitungen und Dämmung",
   "tags": [
     "heizung",
     "sanitaer"

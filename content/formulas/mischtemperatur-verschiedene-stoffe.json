@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Mischtemperatur verschiedener Stoffe",
-  "description": "Berechnet die Mischtemperatur zweier Stoffe mit unterschiedlichen spezifischen Wärmekapazitäten, ohne Wärmeverluste an die Umgebung.",
+  "description": "Berechnet die Mischtemperatur zweier Stoffe mit unterschiedlicher spezifischer Wärmekapazität aus Masse, spezifischer Wärmekapazität und Temperatur beider Stoffe.\n\nGewichtet wird mit Masse mal spezifischer Wärmekapazität: Ein Stoff mit hoher Wärmekapazität wie Wasser bestimmt die Mischtemperatur stärker.\n\n**Wichtig:** Ohne Wärmeverluste an die Umgebung und ohne Schmelzen oder Verdampfen.\n\n**Praxis:** Temperatur nach dem Mischen verschiedener Medien, z. B. Wasser und Frostschutzgemisch, oder Ausgleichstemperatur zwischen Medium und Behälterwerkstoff.",
   "category": "Thermodynamik",
+  "subcategory": "Mischtemperatur",
   "tags": [
     "allgemein"
   ],

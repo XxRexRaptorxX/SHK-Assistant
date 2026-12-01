@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Wärmemenge",
-  "description": "Berechnet die zum Erwärmen oder Abkühlen benötigte Wärmemenge bei konstanter spezifischer Wärmekapazität.",
+  "description": "Berechnet die zum Erwärmen oder Abkühlen benötigte Wärmemenge aus Masse, spezifischer Wärmekapazität und Temperaturdifferenz.\n\n**Wichtig:** Gilt bei konstanter spezifischer Wärmekapazität und ohne Schmelzen oder Verdampfen.\n\n**Praxis:** Energiebedarf für Warmwasserbereitung, Speicher- und Pufferladung und Speicherkapazität von Pufferspeichern.",
   "category": "Thermodynamik",
+  "subcategory": "Wärmemenge und Wärmeleistung",
   "tags": [
     "allgemein"
   ],

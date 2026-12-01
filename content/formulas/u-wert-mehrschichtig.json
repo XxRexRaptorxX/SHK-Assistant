@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-18",
   "title": "U-Wert eines mehrschichtigen Bauteils",
-  "description": "Berechnet den U-Wert eines Bauteils aus beliebig vielen Schichten. Zuerst den Wärmedurchlasswiderstand jeder Schicht (d / λ) berechnen und addieren, die Summe hier als R eintragen. Die Übergangswiderstände sind einzusetzen, wie sie für das Bauteil und die Richtung des Wärmestroms gelten.",
+  "description": "Berechnet den U-Wert eines Bauteils aus beliebig vielen Schichten aus den Wärmeübergangswiderständen innen und außen und der Summe der Wärmedurchlasswiderstände.\n\nDer U-Wert ist der Kehrwert aller Widerstände von innen nach außen: Je größer der Gesamtwiderstand, desto kleiner der U-Wert.\n\n**Wichtig:** Zuerst den Wärmedurchlasswiderstand jeder Schicht (d / λ) berechnen und addieren, die Summe hier als R eintragen. Die Übergangswiderstände sind einzusetzen, wie sie für das Bauteil und die Richtung des Wärmestroms gelten.\n\n**Praxis:** Heizlastberechnung, Energieberatung und Sanierungsplanung: U-Wert von Wänden, Decken und Dächern aus ihrem Schichtaufbau.",
   "category": "Thermodynamik",
+  "subcategory": "Wärmedurchgang durch Bauteile",
   "tags": [
     "heizung",
     "planung"
@@ -60,7 +61,7 @@
       "expression": "1 / U - Rsi - Rse",
       "title": "Benötigter Wärmedurchlasswiderstand für einen U-Wert",
       "decimals": 3,
-      "description": "Berechnet, welchen Wärmedurchlasswiderstand die Schichten eines Bauteils zusammen haben müssen, um einen gewünschten U-Wert zu erreichen. Die Übergangswiderstände sind einzusetzen, wie sie für das Bauteil und die Richtung des Wärmestroms gelten."
+      "description": "Berechnet, welchen Wärmedurchlasswiderstand die Schichten eines Bauteils zusammen haben müssen, um einen gewünschten U-Wert zu erreichen.\n\n**Wichtig:** Die Übergangswiderstände sind einzusetzen, wie sie für das Bauteil und die Richtung des Wärmestroms gelten.\n\n**Praxis:** Nötige Dämmung bei einer Sanierung abschätzen."
     }
   ]
 }

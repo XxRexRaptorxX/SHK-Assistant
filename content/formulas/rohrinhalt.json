@@ -6,8 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Wasserinhalt einer Rohrleitung",
-  "description": "Berechnet das Volumen in einer Rohrleitung aus Innendurchmesser und Länge, z. B. für den Anlageninhalt.",
+  "description": "Berechnet den Wasserinhalt einer Rohrleitung aus Innendurchmesser und Länge.\n\n**Wichtig:** Den Innendurchmesser einsetzen, nicht den Außendurchmesser.\n\n**Praxis:** Anlageninhalt für das Ausdehnungsgefäß, Füllmenge von Frostschutz oder Inhibitoren, Wasservolumen beim Spülen von Trinkwasserleitungen.",
   "category": "Hydraulik",
+  "subcategory": "Volumenstrom und Strömung",
   "tags": [
     "heizung",
     "sanitaer"
