@@ -12,6 +12,7 @@ import { Stepper } from './HeatingCurveSimulator'
 import {
   pipeHeatLoss,
   pipeHeatLossRefText,
+  pipeSizeText,
   type PipeHeatLossRef,
   type PipeHeatLossResult,
   type PipeHeatLossTool,
@@ -255,7 +256,7 @@ export function PipeHeatLossComparison({ tool }: { tool: PipeHeatLossTool }) {
           >
             {series.sizes.map((candidate) => (
               <option key={candidate.label} value={candidate.label}>
-                {candidate.inch ? `${candidate.label} – ${candidate.inch}` : candidate.label}
+                {pipeSizeText(series, candidate)}
               </option>
             ))}
             <option value={CUSTOM_SIZE}>Eigener Durchmesser</option>
@@ -530,7 +531,7 @@ function VariantCard({
         <div className="h-full rounded-full bg-accent" style={{ width: `${Math.max(1, Math.min(100, share * 100))}%` }} />
       </div>
       {variant.thickness > 0 && (
-        <p className="mt-2 inline-block rounded-lg bg-accent px-3 py-1 text-lg font-bold text-accent-ink">
+        <p className="mt-2 text-base font-bold text-accent">
           Einsparung gegenüber ungedämmt: {formatNumber(saving * 100, 0)} %
         </p>
       )}

@@ -6,6 +6,7 @@ import {
   convectionCoefficient,
   insulatedHeatLoss,
   pipeHeatLoss,
+  pipeSizeText,
   radiationCoefficient,
   type PipeHeatLossTool,
 } from './pipeHeatLossTool'
@@ -109,12 +110,20 @@ describe('Wärmeverlust Rohrleitung: Anzeige', () => {
   it('Stahlrohr: Abmessung mit Zoll-Angabe nach der Sikla-Tabelle (DIN EN 10255)', () => {
     const steel = tool.pipeSeries.find((series) => series.key === 'stahl')!
     const inchOf = (diameter: number) => steel.sizes.find((size) => size.outerDiameter === diameter)?.inch
-    expect(inchOf(21.3)).toBe('1/2"')
-    expect(inchOf(26.9)).toBe('3/4"')
-    expect(inchOf(42.4)).toBe('1 1/4"')
+    expect(inchOf(21.3)).toBe('1/2″')
+    expect(inchOf(26.9)).toBe('3/4″')
+    expect(inchOf(42.4)).toBe('1 1/4″')
     expect(inchOf(168.3)).toBeUndefined()
     // Kupferrohr (DIN EN 1057) wird metrisch bezeichnet: keine Zoll-Angabe
     expect(tool.pipeSeries.find((series) => series.key === 'kupfer')!.sizes.every((size) => !size.inch)).toBe(true)
+  })
+
+  it('Text im Auswahlfeld: DN, Zoll und Außendurchmesser bzw. Kupfer-Abmessung', () => {
+    const steel = tool.pipeSeries.find((series) => series.key === 'stahl')!
+    const copper = tool.pipeSeries.find((series) => series.key === 'kupfer')!
+    expect(pipeSizeText(steel, steel.sizes.find((size) => size.label === 'DN 20')!)).toBe('DN 20 · 3/4″ · Ø 26,9 mm')
+    expect(pipeSizeText(steel, steel.sizes.find((size) => size.label === 'DN 200')!)).toBe('DN 200 · Ø 219,1 mm')
+    expect(pipeSizeText(copper, copper.sizes.find((size) => size.outerDiameter === 22)!)).toBe('22 × 1 mm')
   })
 
   it('Wärmepreis: €/kWh wird auf ct/kWh umgerechnet', () => {

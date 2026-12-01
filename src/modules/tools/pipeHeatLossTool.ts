@@ -42,6 +42,8 @@ const seriesSchema = z.strictObject({
   ref: refSchema,
   /** Quelle der Zoll-Angaben; Pflicht, sobald eine Abmessung inch hat */
   inchRef: refSchema.optional(),
+  /** true: Außendurchmesser im Auswahlfeld zusätzlich anzeigen (wenn label ihn nicht enthält, z. B. „DN 20“) */
+  showDiameter: z.boolean().default(false),
   /** Außendurchmesser in mm, optional die Nennweite in Zoll (z. B. 1/2") */
   sizes: z.array(z.strictObject({ label: text, outerDiameter: z.number().positive(), inch: text.optional() })).min(1),
   defaultSize: text,
@@ -269,6 +271,14 @@ export function pipeHeatLoss(model: PipeHeatLossModel, input: PipeHeatLossCase):
     surface = damped
   }
   return finish(surface, heatLoss, coefficients)
+}
+
+export type PipeSeries = PipeHeatLossTool['pipeSeries'][number]
+
+/** Text einer Abmessung im Auswahlfeld, z. B. „DN 20 · 3/4″ · Ø 26,9 mm“ oder „22 × 1 mm“ */
+export function pipeSizeText(series: PipeSeries, size: PipeSeries['sizes'][number]): string {
+  const diameter = `Ø ${String(size.outerDiameter).replace('.', ',')} mm`
+  return [size.label, size.inch, series.showDiameter ? diameter : undefined].filter(Boolean).join(' · ')
 }
 
 export function pipeHeatLossRefText(tool: PipeHeatLossTool, ref: PipeHeatLossRef): string {

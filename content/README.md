@@ -641,8 +641,9 @@ ungedämmt / gedämmt. Felder: `title`, `summary`, `description`, `category`, `k
   Temperaturen in °C. Die Oberflächentemperatur gedämmter Rohre rechnet der Code schrittweise.
 - `inputs`: `medium` und `ambient` mit `label`, `unit`, `min`, `max`, `step`, `default`.
 - `pipeSeries` (je `key`, `label`, `ref`, `sizes` mit `label`, `outerDiameter` in mm und optional `inch` (Nennweite in
-  Zoll, steht im Auswahlfeld hinter der Abmessung; dann ist `inchRef` mit der Quelle Pflicht), `defaultSize`),
-  `defaultSeries`.
+  Zoll mit Zollzeichen ″; dann ist `inchRef` mit der Quelle Pflicht), `defaultSize` und optional `showDiameter`
+  (Außendurchmesser zusätzlich anzeigen, wenn `label` ihn nicht enthält)), `defaultSeries`. Im Auswahlfeld stehen die
+  Teile mit Mittelpunkt getrennt, z. B. „DN 20 · 3/4″ · Ø 26,9 mm“.
 - `bareSurfaces` und `insulationSurfaces` (je `key`, `label`, `emissivity`, optional `note`, `ref`),
   `defaultInsulationSurface`; `insulationMaterials` (je `key`, `label`, `lambda` in W/(m·K), optional `note`, `ref`),
   `defaultInsulation`; `defaultThicknesses` in mm.
