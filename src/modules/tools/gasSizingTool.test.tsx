@@ -213,4 +213,10 @@ describe('Gasleitung und Gasströmungswächter', () => {
     expect(html).toContain('von 2.300 Pa')
     expect(html).toMatch(/<details[^>]*><summary[^>]*>Rechengrundlage<\/summary>/)
   })
+
+  it('Rohr-Auswahl zeigt Abmessung mit Einheit und Innendurchmesser wie im Wärmeverlust-Tool', () => {
+    const html = renderToStaticMarkup(<GasSizing tool={tool} />)
+    expect(html).toContain('22 × 1 mm · dᵢ 20,0 mm')
+    expect(html).not.toContain('(di ')
+  })
 })

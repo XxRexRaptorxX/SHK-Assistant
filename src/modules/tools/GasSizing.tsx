@@ -547,7 +547,7 @@ function SectionCard({
           id={`${id}-size`}
           label={`${series.label}${series.note ? `, ${series.note}` : ''}`}
           value={row.size}
-          options={series.sizes.map((size) => ({ value: size.key, label: `${size.label} (di ${fmt(innerDiameter(size), 1)} mm)` }))}
+          options={series.sizes.map((size) => ({ value: size.key, label: `${size.label} mm · dᵢ ${fmt(innerDiameter(size), 1)} mm` }))}
           onChange={(size) => onChange({ size })}
         />
       </div>
@@ -716,7 +716,7 @@ function SectionValues({ index, result }: { index: number; result: SectionResult
       {lineType && (
         <p className={`mt-2 text-base ${overFirst ? 'font-semibold' : ''}`}>
           {result.firstChoice
-            ? `Erstauswahl (R ≤ ${fmt(lineType.firstChoiceR, 0)} Pa/m): ${result.firstChoice.label}${size && result.firstChoice.key === size.key ? ', wie gewählt.' : '.'}`
+            ? `Erstauswahl (R ≤ ${fmt(lineType.firstChoiceR, 0)} Pa/m): ${result.firstChoice.label} mm${size && result.firstChoice.key === size.key ? ', wie gewählt.' : '.'}`
             : `Keine Dimension der Reihe bleibt bei R ≤ ${fmt(lineType.firstChoiceR, 0)} Pa/m.`}
           {overFirst && ` Gewählte Dimension liegt darüber.`}
         </p>
