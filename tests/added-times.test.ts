@@ -2,8 +2,8 @@ import { execFileSync } from 'node:child_process'
 import { writeFileSync } from 'node:fs'
 import path from 'node:path'
 import { afterEach, describe, expect, it } from 'vitest'
-import { loadToolAddedTimes, parseGitAddedLog } from '../tools/tool-added-times'
-import { toolAddedPlugin } from '../tools/vite-plugin-tool-added'
+import { loadAddedTimes, parseGitAddedLog } from '../tools/added-times'
+import { addedTimesPlugin } from '../tools/vite-plugin-added-times'
 import { createTempDir } from './helpers/temp-content'
 
 let cleanup: (() => void) | undefined
@@ -40,7 +40,7 @@ describe('Zeitpunkt, zu dem ein Tool hinzugefügt wurde', () => {
     const before = Date.now()
     writeFileSync(path.join(dir.root, 'tools/neu.json'), JSON.stringify({ id: 'tool.neu' }))
 
-    const times = loadToolAddedTimes(path.join(dir.root, 'tools'))
+    const times = loadAddedTimes(path.join(dir.root, 'tools'))
     expect(times['tool.alt']).toBe(Date.parse('2020-01-01T00:00:00Z'))
     expect(times['tool.neu']).toBeGreaterThanOrEqual(before - 5_000)
   })
@@ -52,7 +52,7 @@ describe('Zeitpunkt, zu dem ein Tool hinzugefügt wurde', () => {
     const previous = process.env.GIT_CEILING_DIRECTORIES
     process.env.GIT_CEILING_DIRECTORIES = path.dirname(dir.root)
     try {
-      expect(loadToolAddedTimes(path.join(dir.root, 'tools'))).toEqual({})
+      expect(loadAddedTimes(path.join(dir.root, 'tools'))).toEqual({})
     } finally {
       if (previous === undefined) delete process.env.GIT_CEILING_DIRECTORIES
       else process.env.GIT_CEILING_DIRECTORIES = previous
@@ -60,8 +60,19 @@ describe('Zeitpunkt, zu dem ein Tool hinzugefügt wurde', () => {
   })
 
   it('liefert im public-Build keine Zeitpunkte', () => {
-    const plugin = toolAddedPlugin({ toolsDir: path.resolve('content/tools'), edition: 'public' })
+    const plugin = addedTimesPlugin({ contentDir: path.resolve('content'), dirs: ['tools', 'formulas'], edition: 'public' })
     const load = plugin.load as (id: string) => string | undefined
-    expect(load('\0virtual:tool-added')).toBe('export default {};')
+    expect(load('\0virtual:added-times')).toBe('export default {};')
+  })
+
+  it('erfasst im internen Build Tools und Formeln', { timeout: 30_000 }, () => {
+    const plugin = addedTimesPlugin({ contentDir: path.resolve('content'), dirs: ['tools', 'formulas'], edition: 'internal' })
+    const load = plugin.load as (id: string) => string | undefined
+    const times = JSON.parse(load('\0virtual:added-times')!.replace(/^export default /, '').replace(/;$/, '')) as Record<
+      string,
+      number
+    >
+    expect(Object.keys(times).some((id) => id.startsWith('tool.'))).toBe(true)
+    expect(Object.keys(times).some((id) => id.startsWith('formula.'))).toBe(true)
   })
 })

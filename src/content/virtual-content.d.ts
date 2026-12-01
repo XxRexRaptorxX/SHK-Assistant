@@ -5,9 +5,9 @@ declare module 'virtual:content' {
   export default content
 }
 
-// Vom Plugin tools/vite-plugin-tool-added.ts: Tool-id → Zeitpunkt des Hinzufügens (ms).
-// Nur in der internen Edition gefüllt.
-declare module 'virtual:tool-added' {
-  const toolAddedTimes: Readonly<Record<string, number>>
-  export default toolAddedTimes
+// Vom Plugin tools/vite-plugin-added-times.ts: id → Zeitpunkt des Hinzufügens (ms)
+// für Tools und Formeln. Nur in der internen Edition gefüllt.
+declare module 'virtual:added-times' {
+  const addedTimes: Readonly<Record<string, number>>
+  export default addedTimes
 }

@@ -16,6 +16,7 @@ import { useListVisibility, visibilityOf } from '../../hidden/visibility'
 import { listCard } from '../../components/surfaces'
 import { ModeNotice } from '../modes/ModeNotice'
 import type { ModeEntry } from '../modes/schema'
+import { defaultAddedTimes, isRecentlyAdded, recentFrame } from '../../content/recentlyAdded'
 
 /** Formel grau unter dem Namen, in Bruchschreibweise wie auf der Detailseite */
 export function FormulaPreview({ entry }: { entry: FormulaEntry }) {
@@ -31,6 +32,9 @@ export function FormulaPreview({ entry }: { entry: FormulaEntry }) {
 interface FormulaListPageProps {
   /** Für Tests überschreibbar */
   entries?: FormulaEntry[]
+  /** Formel-id → Zeitpunkt des Hinzufügens (ms) */
+  addedTimes?: Readonly<Record<string, number>>
+  now?: number
   initialQuery?: string
   hiddenIds?: ReadonlySet<string>
   modes?: readonly ModeEntry[]
@@ -40,6 +44,8 @@ interface FormulaListPageProps {
 
 export function FormulaListPage({
   entries = formulaEntries,
+  addedTimes = defaultAddedTimes,
+  now,
   initialQuery = '',
   hiddenIds,
   modes,
@@ -59,6 +65,9 @@ export function FormulaListPage({
   const listed = query.trim() === '' ? shown.filter((entry) => !rearrangedIds.has(entry.id)) : shown
   const visible = filterFormulas(listed, query).filter((entry) => matchesListFilter(entry, filter))
   const searching = query.trim() !== '' || filter.categories.length + filter.tags.length > 0
+  // Formeln der letzten Stunde gelb umrandet, damit sie beim Prüfen schnell auffallen
+  const [openedAt] = useState(() => Date.now())
+  const isNew = (id: string) => isRecentlyAdded(id, addedTimes, now ?? openedAt)
 
   return (
     <>
@@ -91,7 +100,11 @@ export function FormulaListPage({
               <h2 className={categoryHeading}>{group.category}</h2>
               <ul className={`mt-2 ${listCard}`}>
                 {group.entries.map((entry) => (
-                  <li key={entry.id}>
+                  <li
+                    key={entry.id}
+                    data-new={isNew(entry.id) || undefined}
+                    className={isNew(entry.id) ? recentFrame : undefined}
+                  >
                     <Link
                       to={formulaPath(entry.id)}
                       className="flex min-h-14 items-center justify-between gap-3 px-4 py-2"

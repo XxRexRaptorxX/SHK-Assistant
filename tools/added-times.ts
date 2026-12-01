@@ -2,8 +2,8 @@ import { execFileSync } from 'node:child_process'
 import { readdirSync, readFileSync, statSync } from 'node:fs'
 import path from 'node:path'
 
-/** Zuordnung Tool-id → Zeitpunkt (ms seit 1970), zu dem das Tool hinzugefügt wurde */
-export type ToolAddedTimes = Record<string, number>
+/** Zuordnung Eintrags-id → Zeitpunkt (ms seit 1970), zu dem der Eintrag hinzugefügt wurde */
+export type AddedTimes = Record<string, number>
 
 /**
  * Liest die Ausgabe von `git log --diff-filter=A --format=@%ct --name-only --relative`:
@@ -36,23 +36,22 @@ function runGit(cwd: string, args: string[]): string | undefined {
 }
 
 /**
- * Ermittelt, wann jedes Tool in `toolsDir` hinzugefügt wurde: aus dem Commit, der die Datei
- * angelegt hat, bei noch nicht committeten Dateien aus dem Anlegedatum der Datei.
- * Ohne git (z. B. Build aus einem Archiv) bleibt die Liste leer, damit nicht alle Tools
- * als „neu“ gelten.
+ * Ermittelt, wann jeder Eintrag (JSON-Datei mit `id`) in `dir` hinzugefügt wurde: aus dem Commit,
+ * der die Datei angelegt hat, bei noch nicht committeten Dateien aus dem Anlegedatum der Datei.
+ * Ohne git (z. B. Build aus einem Archiv) bleibt die Liste leer, damit nicht alles als „neu“ gilt.
  */
-export function loadToolAddedTimes(toolsDir: string): ToolAddedTimes {
-  const log = runGit(toolsDir, ['log', '--diff-filter=A', '--format=@%ct', '--name-only', '--relative', '--', '.'])
-  const tracked = runGit(toolsDir, ['ls-files', '--', '.'])
+export function loadAddedTimes(dir: string): AddedTimes {
+  const log = runGit(dir, ['log', '--diff-filter=A', '--format=@%ct', '--name-only', '--relative', '--', '.'])
+  const tracked = runGit(dir, ['ls-files', '--', '.'])
   if (log === undefined || tracked === undefined) return {}
 
   const addedByFile = parseGitAddedLog(log)
   const trackedFiles = new Set(tracked.split(/\r?\n/).map((line) => line.trim()))
-  const result: ToolAddedTimes = {}
+  const result: AddedTimes = {}
 
-  for (const file of readdirSync(toolsDir)) {
+  for (const file of readdirSync(dir)) {
     if (!file.endsWith('.json')) continue
-    const fullPath = path.join(toolsDir, file)
+    const fullPath = path.join(dir, file)
     let addedAt = addedByFile.get(file)
     if (addedAt === undefined && !trackedFiles.has(file)) {
       // Neu angelegt, noch nicht committet
