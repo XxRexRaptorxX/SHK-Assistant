@@ -35,6 +35,7 @@ import { checkWireColorTool, wireColorToolSchema, type WireColorTool } from './w
 import { workHoursToolSchema, type WorkHoursTool } from './workHoursTool.ts'
 import { checkWorkSafetyTool, workSafetyReferences, workSafetyToolSchema, type WorkSafetyTool } from './workSafetyTool.ts'
 import { checkChimneySweepTool, chimneySweepToolSchema, type ChimneySweepTool } from './chimneySweepTool.ts'
+import { checkFlueClearanceTool, flueClearanceToolSchema, type FlueClearanceTool } from './flueClearanceTool.ts'
 
 // Tools sind Rechenhelfer für die Praxis. Zwei Arten:
 // - Formel-Tools (ohne "kind"): Aufbau und Prüfung wie bei den Formeln.
@@ -85,6 +86,8 @@ import { checkChimneySweepTool, chimneySweepToolSchema, type ChimneySweepTool } 
 //   Vorgaben je Tätigkeit mit Fundstelle; Fragen blenden bedingte Vorgaben ein oder aus (siehe workSafetyTool.ts).
 // - Bezirksschornsteinfeger-Tools ("kind": "chimneySweepFinder"): Adresse oder GPS, Links zu den Suchportalen des
 //   Bundeslands mit übergebener Adresse (siehe chimneySweepTool.ts).
+// - Abstands-Tools ("kind": "flueClearances"): Feuerstätte bzw. Abgasanlage und angrenzendes Bauteil wählen, Abstände
+//   aus dem Regelwerk mit Bedingung und Fundstelle; Filter nach Abgastemperatur (siehe flueClearanceTool.ts).
 
 const formulaToolSchema = defineEntrySchema({
   ...formulaShape,
@@ -259,6 +262,7 @@ export const toolEntrySchema = z.discriminatedUnion('kind', [
   combustionAirToolSchema,
   workSafetyToolSchema,
   chimneySweepToolSchema,
+  flueClearanceToolSchema,
 ])
 
 export type FormulaTool = z.output<typeof formulaToolSchema>
@@ -301,6 +305,8 @@ export type ToolEntry =
   | CombustionAirTool
   | WorkSafetyTool
   | ChimneySweepTool
+  | FlueClearanceTool
+export type { FlueClearanceTool }
 export type { ChimneySweepTool, CombustionAirTool, FlueTypeTool, GasSizingTool, HeatingCurveTool, HeatPumpTool, MetalTool, PressureSwitchTool, WorkSafetyTool }
 export type { CableTool, DrainageSizingTool, ClassificationTool, FallProtectionTool, FactorTool, LoadSecuringTool, HazmatPointsTool, HeatingCostToolEntry, MaterialListTool, NormFinderTool, PipeMaterialTool, PlacementTool, RadiatorSurveyTool, RefrigerantTool, SensorTool, SequenceTool, SymbolTool, ValveSurveyTool, VariantTool, VentilationRiserTool, WireColorTool, WorkHoursTool }
 
@@ -321,7 +327,8 @@ export const relatedTools = (entry: ToolEntry): string[] =>
   entry.kind === 'pressureSwitch' ||
   entry.kind === 'combustionAir' ||
   entry.kind === 'workSafety' ||
-  entry.kind === 'heatingCurve'
+  entry.kind === 'heatingCurve' ||
+  entry.kind === 'flueClearances'
     ? entry.related
     : []
 export const isFactorTool = (entry: ToolEntry): entry is FactorTool => entry.kind === 'factor'
@@ -354,6 +361,7 @@ export const isPressureSwitchTool = (entry: ToolEntry): entry is PressureSwitchT
 export const isCombustionAirTool = (entry: ToolEntry): entry is CombustionAirTool => entry.kind === 'combustionAir'
 export const isWorkSafetyTool = (entry: ToolEntry): entry is WorkSafetyTool => entry.kind === 'workSafety'
 export const isChimneySweepTool = (entry: ToolEntry): entry is ChimneySweepTool => entry.kind === 'chimneySweepFinder'
+export const isFlueClearanceTool = (entry: ToolEntry): entry is FlueClearanceTool => entry.kind === 'flueClearances'
 export const isClassificationTool =(entry: ToolEntry): entry is ClassificationTool => entry.kind === 'classification'
 export const isFormulaTool =(entry: ToolEntry): entry is FormulaTool => entry.kind === undefined
 
@@ -545,6 +553,8 @@ export const toolCollection = defineCollection({
                                                   ? checkWorkSafetyTool(entry)
                                                 : isChimneySweepTool(entry)
                                                   ? checkChimneySweepTool(entry)
+                                                : isFlueClearanceTool(entry)
+                                                  ? checkFlueClearanceTool(entry)
                                                 : formulaCollection.check!(entry as FormulaEntry),
   references: (entry) => [
     ...relatedTools(entry),

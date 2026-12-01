@@ -43,6 +43,7 @@ import {
   isWorkHoursTool,
   isWorkSafetyTool,
   isChimneySweepTool,
+  isFlueClearanceTool,
   type ToolEntry,
 } from './schema'
 import { CableLookup } from './CableLookup'
@@ -80,6 +81,7 @@ import { WireColorLookup } from './WireColorLookup'
 import { WorkHours } from './WorkHours'
 import { WorkSafetyLookup } from './WorkSafetyLookup'
 import { ChimneySweepFinder } from './ChimneySweepFinder'
+import { FlueClearanceLookup } from './FlueClearanceLookup'
 
 const BACK = { to: modules.tools.path, label: modules.tools.title }
 
@@ -134,6 +136,8 @@ export default function ToolPage({ entries = toolEntries }: { entries?: ToolEntr
         <WorkSafetyLookup tool={tool} entries={entries} />
       ) : isChimneySweepTool(tool) ? (
         <ChimneySweepFinder tool={tool} />
+      ) : isFlueClearanceTool(tool) ? (
+        <FlueClearanceLookup tool={tool} />
       ) :isHeatingCurveTool(tool) ? (
         <HeatingCurveSimulator tool={tool} />
       ) : isHeatPumpTool(tool) ? (

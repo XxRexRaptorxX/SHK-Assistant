@@ -642,6 +642,27 @@ Bezirksschornsteinfeger finden. Felder: `title`, `summary`, `description`, `cate
 Der Build prüft, dass jedes Bundesland genau einmal vorkommt, doppelte Portal-keys, unbekannte Platzhalter, `searchUrl`
 ohne `{query}` oder ohne `query` und Bundesländer ohne Portal, zuständige Stelle und TODO.
 
+**Abstands-Tools** (`"kind": "flueClearances"`): Wählen, was eingebaut wird (Feuerstätte, Schornstein, Abgasleitung,
+Verbindungsstück …) und woran es grenzt (brennbares Bauteil, Holzbalken, Durchführung, nichtbrennbar …). Das Tool zeigt
+alle Wege aus dem Regelwerk, von denen einer genügt, jeweils mit Bedingung und Fundstelle. Einzige Logik: Ist die
+Abgastemperatur eingetragen, stehen Wege mit niedrigerer `maxFlueTemperature` unter „Gilt nicht bei dieser
+Abgastemperatur“. Beispiel: Abstände von Feuerstätten und Abgasanlagen zu Bauteilen. Felder: `title`, `summary`,
+`description`, `category`, `keywords`, `related`, `closingNote` und:
+
+- `sources`: die wählbaren Regelwerke (z. B. MFeuV, Bayern), je `key`, `name` (Kurzname in den Fundstellen), `label`
+  und `note` (Beschriftung der Auswahl), `source`. Regeln und Hinweise gelten für das Regelwerk ihrer Fundstelle
+  (`ref` mit `source`, `where`); jedes Regelwerk muss jeden Einbau abdecken.
+- `objects` (Einbauten) und `components` (Bauteile): je `key`, `label`, optional `note` und `aliases`. Bauteile ohne
+  Regel zum gewählten Einbau werden nicht angeboten.
+- `temperature`: `label`, `text` des Eingabefelds für die Abgastemperatur (°C, wählbar auch °F und K).
+- `rules`: je `objects`, `components`, `value` (Abstand wie in der Quelle), optional `condition`,
+  `maxFlueTemperature` (°C, einschließlich), `note`, und `ref`.
+- `notes`: Hinweise je `objects`/`components` (leer = alle), `text`, `ref`.
+- `todos`: fehlende Inhalte, beginnen mit „TODO: Inhalt fehlt“, bei `verified` nicht erlaubt.
+
+Der Build prüft doppelte Schlüssel, unbekannte Einbauten, Bauteile und Quellen, ungenutzte Quellen sowie Einbauten und
+Bauteile ohne Regel.
+
 **Heizkurven-Tools** (`"kind": "heatingCurve"`): Diagramm der Heizkurve mit Neigung, Niveau und Raumsoll, zuschaltbar
 Absenkbetrieb, Vorlauf höchstens/mindestens und Heizgrenze. Vergleicht mit einer Ausgangseinstellung (Vorlauf und
 geschätzte Raumtemperatur an den Vergleichspunkten) und rechnet aus einem Problem, einer Messung oder einem Wunsch-Vorlauf

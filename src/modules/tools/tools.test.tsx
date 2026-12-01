@@ -55,6 +55,7 @@ describe('Tools', () => {
     expect(toolEntries.map((entry) => entry.title)).toEqual([
       'Abgasanlagen Arten',
       'Abgaswerte je Brennerart',
+      'Abstände von Feuerstätten und Abgasanlagen zu Bauteilen',
       'Absturzsicherung: Gerüst, Seitenschutz, Netze',
       'Abwasser Belüftung von Anschlussleitungen',
       'Abwasser Dimensionierung',
