@@ -62,6 +62,7 @@ import {
   isPipeHeatLossTool,
   isFlueClearanceTool,
   isLpgInspectionTool,
+  isPipeCutTool,
   type ToolEntry,
 } from './schema'
 import { sequenceKeywords } from './sequenceTool'
@@ -77,6 +78,7 @@ import { chimneySweepKeywords } from './chimneySweepTool'
 import { pipeHeatLossKeywords } from './pipeHeatLossTool'
 import { flueClearanceKeywords } from './flueClearanceTool'
 import { lpgInspectionKeywords } from './lpgInspectionTool'
+import { pipeCutKeywords } from './pipeCutTool'
 
 /** Alle Tools der aktuellen Edition, alphabetisch */
 export const toolEntries: ToolEntry[] = [...content.tools].sort((a, b) => a.title.localeCompare(b.title, 'de'))
@@ -145,6 +147,7 @@ function toolKeywords(entry: ToolEntry): string[] {
   if (isPipeHeatLossTool(entry)) return pipeHeatLossKeywords(entry)
   if (isFlueClearanceTool(entry)) return flueClearanceKeywords(entry)
   if (isLpgInspectionTool(entry)) return lpgInspectionKeywords(entry)
+  if (isPipeCutTool(entry)) return pipeCutKeywords(entry)
   if (isHeatingCurveTool(entry)) return heatingCurveKeywords(entry)
   if (isHeatPumpTool(entry)) return heatPumpKeywords(entry)
   if (isPlacementTool(entry)) return placementKeywords(entry)

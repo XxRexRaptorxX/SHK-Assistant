@@ -93,6 +93,7 @@ describe('Tools', () => {
       'Rohrlänge einer Fußbodenheizung',
       'Rohrschellenabstand',
       'Rohrwerkstoffe',
+      'Rohrzuschnitt mit Z-Maßen',
       'Sinnbilder',
       'Solaranlage: Anlagendruck und MAG',
       'Solaranlage: Kollektorfläche und Speichergröße',

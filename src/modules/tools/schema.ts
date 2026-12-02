@@ -38,6 +38,7 @@ import { checkWorkSafetyTool, workSafetyReferences, workSafetyToolSchema, type W
 import { checkChimneySweepTool, chimneySweepToolSchema, type ChimneySweepTool } from './chimneySweepTool.ts'
 import { checkFlueClearanceTool, flueClearanceToolSchema, type FlueClearanceTool } from './flueClearanceTool.ts'
 import { checkLpgInspectionTool, lpgInspectionReferences, lpgInspectionToolSchema, type LpgInspectionTool } from './lpgInspectionTool.ts'
+import { checkPipeCutTool, pipeCutToolSchema, type PipeCutTool } from './pipeCutTool.ts'
 
 // Tools sind Rechenhelfer für die Praxis. Zwei Arten:
 // - Formel-Tools (ohne "kind"): Aufbau und Prüfung wie bei den Formeln.
@@ -93,6 +94,8 @@ import { checkLpgInspectionTool, lpgInspectionReferences, lpgInspectionToolSchem
 //   aus dem Regelwerk mit Bedingung und Fundstelle; Filter nach Abgastemperatur (siehe flueClearanceTool.ts).
 // - Flüssiggasprüfungs-Tools ("kind": "lpgInspection"): Regelwerk, Prüfanlass und eingebaute Bauteile wählen; Prüfablauf
 //   zum Abhaken, Vorgaben je Bauteil und Bestandsschutz für Altanlagen mit Fundstelle (siehe lpgInspectionTool.ts).
+// - Zuschnitt-Tools ("kind": "pipeCut"): Rohrsystem, Abmessung, Fittings an beiden Enden und Mittenmaß wählen; Rohrlänge
+//   aus den Z-Maßen der Herstellertabellen (siehe pipeCutTool.ts).
 
 const formulaToolSchema = defineEntrySchema({
   ...formulaShape,
@@ -272,6 +275,7 @@ export const toolEntrySchema = z.discriminatedUnion('kind', [
   pipeHeatLossToolSchema,
   flueClearanceToolSchema,
   lpgInspectionToolSchema,
+  pipeCutToolSchema,
 ])
 
 export type FormulaTool = z.output<typeof formulaToolSchema>
@@ -317,7 +321,8 @@ export type ToolEntry =
   | PipeHeatLossTool
   | FlueClearanceTool
   | LpgInspectionTool
-export type { FlueClearanceTool, LpgInspectionTool, PipeHeatLossTool }
+  | PipeCutTool
+export type { FlueClearanceTool, LpgInspectionTool, PipeCutTool, PipeHeatLossTool }
 export type { ChimneySweepTool, CombustionAirTool, FlueTypeTool, GasSizingTool, HeatingCurveTool, HeatPumpTool, MetalTool, PressureSwitchTool, WorkSafetyTool }
 export type { CableTool, DrainageSizingTool, ClassificationTool, FallProtectionTool, FactorTool, LoadSecuringTool, HazmatPointsTool, HeatingCostToolEntry, MaterialListTool, NormFinderTool, PipeMaterialTool, PlacementTool, RadiatorSurveyTool, RefrigerantTool, SensorTool, SequenceTool, SymbolTool, ValveSurveyTool, VariantTool, VentilationRiserTool, WireColorTool, WorkHoursTool }
 
@@ -341,7 +346,8 @@ export const relatedTools = (entry: ToolEntry): string[] =>
   entry.kind === 'heatingCurve' ||
   entry.kind === 'pipeHeatLoss' ||
   entry.kind === 'flueClearances' ||
-  entry.kind === 'lpgInspection'
+  entry.kind === 'lpgInspection' ||
+  entry.kind === 'pipeCut'
     ? entry.related
     : []
 export const isFactorTool = (entry: ToolEntry): entry is FactorTool => entry.kind === 'factor'
@@ -377,6 +383,7 @@ export const isChimneySweepTool = (entry: ToolEntry): entry is ChimneySweepTool 
 export const isPipeHeatLossTool = (entry: ToolEntry): entry is PipeHeatLossTool => entry.kind === 'pipeHeatLoss'
 export const isFlueClearanceTool = (entry: ToolEntry): entry is FlueClearanceTool => entry.kind === 'flueClearances'
 export const isLpgInspectionTool = (entry: ToolEntry): entry is LpgInspectionTool => entry.kind === 'lpgInspection'
+export const isPipeCutTool = (entry: ToolEntry): entry is PipeCutTool => entry.kind === 'pipeCut'
 export const isClassificationTool =(entry: ToolEntry): entry is ClassificationTool => entry.kind === 'classification'
 export const isFormulaTool =(entry: ToolEntry): entry is FormulaTool => entry.kind === undefined
 
@@ -574,6 +581,8 @@ export const toolCollection = defineCollection({
                                                   ? checkFlueClearanceTool(entry)
                                                 : isLpgInspectionTool(entry)
                                                   ? checkLpgInspectionTool(entry)
+                                                : isPipeCutTool(entry)
+                                                  ? checkPipeCutTool(entry)
                                                 : formulaCollection.check!(entry as FormulaEntry),
   references: (entry) => [
     ...relatedTools(entry),

@@ -691,6 +691,38 @@ Der Build prüft doppelte Schlüssel, unbekannte Quellen, Regelwerke, Anlässe, 
 Fragen und Quellen, Regelwerke ohne Anlass oder ohne Bauteil mit `always`, Angaben für Regelwerke, in denen das Bauteil
 nicht wählbar ist, und Bauteile ohne Angaben (je Regelwerk) und ohne TODO.
 
+**Zuschnitt-Tools** (`"kind": "pipeCut"`): Oben die Wahl „Maße nachschlagen“ oder „Rohrlänge berechnen“. Beispiel:
+Rohrzuschnitt mit Z-Maßen.
+
+- **Maße nachschlagen:** Z-Maß oder Einschubtiefe (L − Z) wählen, darunter je Fitting eine Kachel mit Skizze; beim
+  T-Stück sind Abzweig d2 und zweiter Durchgang d3 wählbar (auch Gewinde). Ganz unten das Feld „Alle Maße“.
+- **Rohrlänge berechnen:** Anfangselement (Mitte Bogen, Mitte T-Stück, Anschlag, Vorderkante Bogen, Vorderkante T-Stück)
+  mit Größe, Gradzahl, T-Stück und Abgang, Zwischenelement (gemessene Länge, vorbelegt cm, und ob bis zur Wand gemessen
+  wurde), Endelement. Darunter die Skizze (nur Buchstaben) mit Legende und das Ergebnis (L Länge, x Rohr, a Wandabstand,
+  Z1/Z2 Z-Maße, e1/e2 Einschubtiefen). Rohrlänge = Länge − Wandabstand − Z-Maße; an einer
+  Vorderkante wird statt des Z-Maßes die Einschubtiefe addiert. Beim T-Stück wählt man erst die
+  Größe, dann Durchgang oder Mitte; am Anfang ergibt sich daraus die Rohrgröße, am Ende stehen nur passende T-Stücke.
+
+Elemente (`ELEMENTS` in `pipeCutTool.ts`) und Skizzen (`PipeCutSketch.tsx`) stehen im Code, alle Maße im Inhalt. Felder:
+`title`, `summary`, `description`, `category`, `keywords`, `related`, `closingNote`, `todos` (wie beim Abstands-Tool) und:
+
+- `sources`: je Katalogseite `key`, `name`, `source` (Link mit Abrufdatum); Fundstellen `ref` mit `source` und `where`.
+- `systems`: je `key`, `manufacturer`, `label`, `note` (Rohr und Werkstoff), `sizeUnit` (`mm` oder `inch`), optional
+  `notice` mit `noticeRef` (z. B. Lieferstatus, Maßänderung) und `previousLabel`/`previousNote`, wenn Zeilen Z-Maße einer
+  älteren Ausführung haben (Viega: Spalte Z*, „Vorgängerversion“).
+- `fittings` je System: `key`, `type`, optional `model`, `ref` und `rows`. `type` ist `elbow` (mit `angle`), `tee`,
+  `inline` (gerades Fitting, ein Z) oder `angle` (Winkel, Wandscheibe: Z1 Pressseite, Z2 Gewindeseite). `inline` und
+  `angle` brauchen `label`, `group` (Überschrift) und `ends` (je Seite `press`, `male`, `female` oder `spigot`
+  = Einsteckende), Überbögen zusätzlich `crossover`.
+- `rows`: `d` (Abmessungen wie in der Quelle, Gewinde als „R ½“ oder „Rp ½“; T-Stück: Durchgang, Abzweig, Durchgang),
+  `z` und optional `l` in mm in gleicher Reihenfolge (`inline`: ein Wert, `l` = Gesamtlänge), `zPrevious`,
+  `extra` (`SW`, `SW1`, `SW2`, `H1`, `H2`) und `article`.
+
+Das Z-Maß endet dort, wo das eingesteckte Rohr bzw. das eingeschraubte Gewinde endet. Bei neuen `inline`-Fittings muss
+L − Z der Summe der Einschubtiefen der Pressseiten entsprechen (Test), sonst sind `ends` falsch. Der Build prüft unbekannte
+und ungenutzte Quellen, doppelte Schlüssel und Abmessungen, Bögen ohne Winkel, Pflichtfelder je Art, die Anzahl der Werte
+je Zeile, L > Z und denselben Bogen in mehreren Fittings eines Systems.
+
 **Wärmeverlust-Tools** (`"kind": "pipeHeatLoss"`): Rohr (Reihe und Abmessung oder eigener Außendurchmesser),
 Verlegung, Temperaturen und Oberfläche wählen; das Tool vergleicht den Wärmeverlust je Meter ohne Dämmung mit
 mehreren Dämmstärken, optional hochgerechnet auf Leitungslänge, Betriebsstunden und Wärmepreis. Beispiel: Wärmeverlust

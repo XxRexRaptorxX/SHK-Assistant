@@ -133,6 +133,7 @@ export function SelectionBar({
   selected,
   onSelect,
   wrap = false,
+  hideName = false,
 }: {
   /** Auch von anderen Tools genutzt: when (Sichtbarkeit) entscheidet der Aufrufer */
   bar: Omit<ChoiceBar, 'when' | 'options'> & {
@@ -143,10 +144,12 @@ export function SelectionBar({
   onSelect: (key: string) => void
   /** Bei vielen Optionen: höchstens drei nebeneinander, der Rest in der nächsten Zeile */
   wrap?: boolean
+  /** Überschrift weglassen, wenn die Schaltflächen für sich sprechen; der Name bleibt für Screenreader */
+  hideName?: boolean
 }) {
   return (
     <div className="mt-6">
-      <p className="font-semibold">{bar.name}</p>
+      {!hideName && <p className="font-semibold">{bar.name}</p>}
       <div
         role="group"
         aria-label={bar.name}
