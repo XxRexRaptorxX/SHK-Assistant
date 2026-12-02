@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest'
 import { FormulaListPage, FormulaPreview } from './FormulaListPage'
 import { formulaEntries, groupFormulasBySubcategory, OTHER_SUBCATEGORY, rearrangedIds } from './formulas'
 import type { ReactNode } from 'react'
-import { groupKey, parseCollapsedGroups } from './collapsedGroups'
+import { groupKey, parseCollapsedGroups } from '../../lib/collapsedGroups'
 
 const inRouter = (node: ReactNode) => renderToStaticMarkup(<MemoryRouter>{node}</MemoryRouter>)
 import { FormulaTitle } from './FormulaTitle'

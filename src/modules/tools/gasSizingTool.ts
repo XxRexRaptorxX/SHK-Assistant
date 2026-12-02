@@ -120,6 +120,7 @@ export const gasSizingToolSchema = defineEntrySchema({
   tags: topicTagsSchema,
   description: text,
   category: z.string().trim().default(''),
+  subcategory: z.string().trim().min(1).optional(),
   keywords: z.array(text).default([]),
   related: relatedToolsSchema,
   /** Stoffwerte des Gases, auf dem die Bemessung beruht */

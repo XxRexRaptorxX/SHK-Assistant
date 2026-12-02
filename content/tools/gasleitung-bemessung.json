@@ -10,6 +10,7 @@
   "summary": "Gasströmungswächter auswählen und den Druckverlust der Gasleitung je Teilstrecke im Tabellenverfahren nach TRGI 2018 nachrechnen.",
   "description": "Gasgeräte mit ihrer Nennbelastung eintragen: Das Tool wählt die Baugröße des Gasströmungswächters. Dann die Teilstrecken vom GS bis zum ungünstigsten Gerät anlegen. Für jede Teilstrecke rechnet das Tool Spitzenbelastung, Rohrdruckgefälle, Formteile, Armaturen und Höhenunterschied und vergleicht die Summe mit dem zulässigen Gesamtdruckverlust. Aufbau wie im DVGW-Formular „Bemessung der Leitungsanlage nach DVGW-TRGI 2018“. Das Rohrdruckgefälle wird nach den Formeln aus DVGW G 617 berechnet und nicht aus den TRGI-Tabellen abgelesen.",
   "category": "Auslegung",
+  "subcategory": "Gas, Öl und Verbrennungsluft",
   "tags": [
     "heizung",
     "planung"

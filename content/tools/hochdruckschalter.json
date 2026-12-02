@@ -10,6 +10,7 @@
   "summary": "Rechnet aus dem maximal zulässigen Druck PS den Einstellwert des Sicherheitsdruckschalters, sein Abschaltfenster und ggf. den Einstellwert des Druckbegrenzungsventils und prüft, ob die höchste Verflüssigungstemperatur darunter bleibt.",
   "description": "PS vom Typenschild der Wärmepumpe bzw. Kälteanlage eingeben und die Art der Absicherung wählen. Das Tool zeigt, wie hoch der Sicherheitsdruckschalter eingestellt wird und in welchem Bereich er abschalten darf. Mit Kältemittel und höchster Verflüssigungstemperatur prüft es zusätzlich, ob der Verdichter im normalen Betrieb unter dem Abschaltbereich bleibt.",
   "category": "Auslegung",
+  "subcategory": "Wärmepumpe und Kälte",
   "tags": ["heizung", "kaelte"],
   "keywords": [
     "Hochdruckschalter",

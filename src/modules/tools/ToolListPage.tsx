@@ -3,8 +3,10 @@ import { Link } from 'react-router'
 import { EMPTY_LIST_FILTER, ListSearchBar, listFilterOptions, matchesListFilter, type ListFilter } from '../../search/listFilter'
 import { modules } from '../../app/modules'
 import { DraftBadge } from '../../components/DraftBadge'
-import { categoryHeading, pageTitle } from '../../components/headings'
-import { listCard } from '../../components/surfaces'
+import { CollapsibleGroups } from '../../components/CollapsibleGroups'
+import { pageTitle } from '../../components/headings'
+import { toolGroups, type CollapsedGroups } from '../../lib/collapsedGroups'
+import { useSettings } from '../../settings/settings'
 import { ModuleFavorites } from '../../favorites/ModuleFavorites'
 import { usePageTitle } from '../../lib/usePageTitle'
 import { filterTools, groupToolsByCategory, toolEntries, toolPath } from './tools'
@@ -28,6 +30,10 @@ interface ToolListPageProps {
   initialQuery?: string
   initialFilter?: ListFilter
   initialFiltersOpen?: boolean
+  /** Für Tests: Kategorien eingeklappt statt Einstellung */
+  collapseCategories?: boolean
+  /** Für Tests: gemerkte Zustände statt Gerätespeicher */
+  collapsedGroups?: CollapsedGroups
 }
 
 export function ToolListPage({
@@ -39,8 +45,11 @@ export function ToolListPage({
   initialQuery = '',
   initialFilter = EMPTY_LIST_FILTER,
   initialFiltersOpen = false,
+  collapseCategories,
+  collapsedGroups,
 }: ToolListPageProps) {
   usePageTitle(modules.tools.title)
+  const settings = useSettings()
   const [query, setQuery] = useState(initialQuery)
   const [filter, setFilter] = useState<ListFilter>(initialFilter)
   const state = useListVisibility({ hiddenIds, modes })
@@ -81,41 +90,41 @@ export function ToolListPage({
           {visible.length === 0 && <p className="mt-4">Keine Tools gefunden.</p>}
         </>
       )}
-      {groupToolsByCategory(visible).map((group) => (
-          <section key={group.category} className="mt-5">
-            <h2 className={categoryHeading}>{group.category}</h2>
-            <ul className={`mt-2 ${listCard}`}>
-              {group.entries.map((entry) => (
-                <SwipeFavorite
-                  key={entry.id}
-                  id={entry.id}
-                  dataNew={isNew(entry.id)}
-                  // Neue Tools gelb umrandet, damit sie beim Prüfen schnell auffallen
-                  className={isNew(entry.id) ? recentFrame : ''}
-                  rowClassName="flex items-center"
-                >
-                  <Link to={toolPath(entry.id)} className="flex min-h-16 flex-1 items-center gap-3 px-4 py-3">
-                    <span>
-                      <span className="block text-lg font-semibold">{entry.title}</span>
-                      <span className="block text-base text-muted">{entry.summary}</span>
-                      {/* „Neu“ (links) und „Ungeprüft“ unter der Beschreibung, damit rechts nur die Tags stehen */}
-                      {(hasNewBadge(entry.id) || entry.status === 'draft') && (
-                        <span className="mt-1.5 flex flex-wrap items-center gap-2">
-                          {hasNewBadge(entry.id) && <NewBadge />}
-                          {entry.status === 'draft' && <DraftBadge variant="inline" />}
-                        </span>
-                      )}
-                    </span>
-                  </Link>
-                  {/* Rechte Spalte: die Themen-Tags untereinander, neben dem Link (jeder Tag führt zur Themen-Übersicht) */}
-                  <span className="shrink-0 py-3 pr-4">
-                    <TopicTags tags={entry.tags} stacked linked />
+      <CollapsibleGroups
+        groups={groupToolsByCategory(visible)}
+        idPrefix="tool-category"
+        store={toolGroups}
+        collapseByDefault={collapseCategories ?? settings.collapseToolCategories}
+        expandAll={searching}
+        collapsedGroups={collapsedGroups}
+        renderEntry={(entry) => (
+          <SwipeFavorite
+            id={entry.id}
+            dataNew={isNew(entry.id)}
+            // Neue Tools gelb umrandet, damit sie beim Prüfen schnell auffallen
+            className={isNew(entry.id) ? recentFrame : ''}
+            rowClassName="flex items-center"
+          >
+            <Link to={toolPath(entry.id)} className="flex min-h-16 flex-1 items-center gap-3 px-4 py-3">
+              <span>
+                <span className="block text-lg font-semibold">{entry.title}</span>
+                <span className="block text-base text-muted">{entry.summary}</span>
+                {/* „Neu“ (links) und „Ungeprüft“ unter der Beschreibung, damit rechts nur die Tags stehen */}
+                {(hasNewBadge(entry.id) || entry.status === 'draft') && (
+                  <span className="mt-1.5 flex flex-wrap items-center gap-2">
+                    {hasNewBadge(entry.id) && <NewBadge />}
+                    {entry.status === 'draft' && <DraftBadge variant="inline" />}
                   </span>
-                </SwipeFavorite>
-              ))}
-            </ul>
-          </section>
-        ))}
+                )}
+              </span>
+            </Link>
+            {/* Rechte Spalte: die Themen-Tags untereinander, neben dem Link (jeder Tag führt zur Themen-Übersicht) */}
+            <span className="shrink-0 py-3 pr-4">
+              <TopicTags tags={entry.tags} stacked linked />
+            </span>
+          </SwipeFavorite>
+        )}
+      />
       <ModuleHidden moduleTitle={modules.tools.title} state={state} />
     </>
   )

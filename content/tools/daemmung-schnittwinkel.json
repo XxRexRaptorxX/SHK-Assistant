@@ -10,6 +10,7 @@
   "summary": "Länge der Schräge aus Dämmdicke und Schnittwinkel.",
   "description": "Berechnet, wie lang die Schräge auf der Oberfläche der Dämmung sein muss, damit der Schnitt genau unter dem gewählten Winkel liegt. Der Winkel α liegt zwischen Schnittfläche und Oberfläche der Dämmung. Anfang der Schräge an der einen Kante anzeichnen, Ende im Abstand L an der gegenüberliegenden Kante, auf der Seitenfläche verbinden und entlang dieser Linie durchschneiden.",
   "category": "Montage",
+  "subcategory": "Rohre und Dämmung",
   "tags": ["heizung", "sanitaer", "kaelte"],
   "related": ["tool.rohrdaemmung"],
   "figure": "figure.daemmung-schnittwinkel",

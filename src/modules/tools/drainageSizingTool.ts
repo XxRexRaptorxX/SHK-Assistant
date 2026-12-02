@@ -191,6 +191,7 @@ export const drainageSizingToolSchema = defineEntrySchema({
   tags: topicTagsSchema,
   description: z.string().trim().min(1),
   category: z.string().trim().default(''),
+  subcategory: z.string().trim().min(1).optional(),
   keywords: z.array(z.string().trim().min(1)).default([]),
   related: relatedToolsSchema,
   /**

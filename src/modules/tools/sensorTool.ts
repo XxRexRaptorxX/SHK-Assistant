@@ -15,6 +15,7 @@ export const sensorToolSchema = defineEntrySchema({
   tags: topicTagsSchema,
   description: z.string().trim().min(1),
   category: z.string().trim().default(''),
+  subcategory: z.string().trim().min(1).optional(),
   /** Einheit der Widerstände wie in der Quelle, z. B. „Ω“ */
   resistanceUnit: z.string().trim().min(1),
   /** Hinweis zu den Werten; steht unter dem Ergebnis */

@@ -19,7 +19,7 @@ import { pageTitle } from '../components/headings'
 import { Slogan } from '../components/Slogan'
 import { listCard } from '../components/surfaces'
 import { LEGAL_PAGES } from '../modules/legal/legal'
-import { resetCategoryStates } from '../modules/formulas/collapsedGroups'
+import { formulaGroups, toolGroups } from '../lib/collapsedGroups'
 
 function Section({ title, children }: { title: string; children: ReactNode }) {
   return (
@@ -275,7 +275,18 @@ export function SettingsPage() {
               checked={settings.collapseFormulaCategories}
               onChange={(collapseFormulaCategories) => {
                 updateSettings({ collapseFormulaCategories })
-                resetCategoryStates()
+                formulaGroups.resetCategories()
+              }}
+            />
+          </div>
+          <div className="mt-3">
+            <Switch
+              label="Kategorien der Tools eingeklappt"
+              description="Wie bei den Formeln, für die Übersicht der Tools. Standard: aus."
+              checked={settings.collapseToolCategories}
+              onChange={(collapseToolCategories) => {
+                updateSettings({ collapseToolCategories })
+                toolGroups.resetCategories()
               }}
             />
           </div>

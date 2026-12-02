@@ -62,6 +62,7 @@ export const chimneySweepToolSchema = defineEntrySchema({
   tags: topicTagsSchema,
   description: z.string().trim().min(1),
   category: z.string().trim().default(''),
+  subcategory: z.string().trim().min(1).optional(),
   keywords: z.array(z.string().trim().min(1)).default([]),
   /** Hinweis beim GPS- und Adress-Abgleich: welche Daten an wen gehen */
   geocoderNote: z.string().trim().min(1),

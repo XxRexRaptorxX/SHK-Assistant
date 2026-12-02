@@ -84,6 +84,7 @@ export const normFinderToolSchema = defineEntrySchema({
   tags: topicTagsSchema,
   description: z.string().trim().min(1),
   category: z.string().trim().default(''),
+  subcategory: z.string().trim().min(1).optional(),
   /** Einschränkungen der Liste; stehen am Seitenende, damit das Menü oben schnell erreichbar bleibt */
   closingNote: z.string().trim().min(1),
   levels: z.array(levelSchema).min(1),

@@ -14,6 +14,7 @@ export const refrigerantToolSchema = defineEntrySchema({
   tags: topicTagsSchema,
   description: z.string().trim().min(1),
   category: z.string().trim().default(''),
+  subcategory: z.string().trim().min(1).optional(),
   /** Art des Drucks wie in der Quelle, z. B. „Überdruck“ */
   pressureName: z.string().trim().min(1),
   /** Einheit der Drücke zur Anzeige, z. B. „bar“ */

@@ -82,6 +82,7 @@ export const cableToolSchema = defineEntrySchema({
   tags: topicTagsSchema,
   description: z.string().trim().min(1),
   category: z.string().trim().default(''),
+  subcategory: z.string().trim().min(1).optional(),
   /** Was bei jeder Kabelart angezeigt wird, z. B. „UV-beständig“ */
   properties: z.array(propertySchema).min(1),
   cables: z.array(cableSchema).min(1),

@@ -58,6 +58,7 @@ export const wireColorToolSchema = defineEntrySchema({
   tags: topicTagsSchema,
   description: z.string().trim().min(1),
   category: z.string().trim().default(''),
+  subcategory: z.string().trim().min(1).optional(),
   systems: z
     .array(
       z.strictObject({

@@ -79,6 +79,7 @@ export const metalToolSchema = defineEntrySchema({
   tags: topicTagsSchema,
   description: z.string().trim().min(1),
   category: z.string().trim().default(''),
+  subcategory: z.string().trim().min(1).optional(),
   related: relatedToolsSchema,
   metals: z.array(metalSchema).min(2),
   pairs: z.array(pairSchema).default([]),

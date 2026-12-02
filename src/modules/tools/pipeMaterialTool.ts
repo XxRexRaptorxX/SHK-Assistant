@@ -93,6 +93,7 @@ export const pipeMaterialToolSchema = defineEntrySchema({
   tags: topicTagsSchema,
   description: z.string().trim().min(1),
   category: z.string().trim().default(''),
+  subcategory: z.string().trim().min(1).optional(),
   related: relatedToolsSchema,
   /** Verlegearten, z. B. Aufputz und Unterputz; die erste ist vorausgewählt */
   installations: z

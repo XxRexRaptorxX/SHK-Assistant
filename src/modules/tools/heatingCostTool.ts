@@ -78,6 +78,7 @@ export const heatingCostToolSchema = defineEntrySchema({
   tags: topicTagsSchema,
   description: text,
   category: z.string().trim().default(''),
+  subcategory: z.string().trim().min(1).optional(),
   keywords: z.array(text).default([]),
   /** Hinweis am Ende, z. B. dass Grundpreise und Investitionen fehlen */
   closingNote: z.string().trim().default(''),

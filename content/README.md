@@ -101,7 +101,8 @@ den Einbau, z. B. Rohrschellenabstände), „Wartung“ (Richtwerte für Messung
 „Demonstration“ (Faustwerte zum Zeigen beim Kunden), „Aufmaß“ (Mengen auf der Baustelle ermitteln),
 „Auslegung“ (Bedarf vorab abschätzen), „Planung“ (Nachschlagen beim Planen, z. B. Sinnbilder in Schemata
 oder zuständige Normen) und „Organisation“ (Büroarbeit rund um die Baustelle, z. B. Stundenzettel). Die Reihenfolge steht in `TOOL_CATEGORY_ORDER` (`src/modules/tools/tools.ts`), eine neue
-Kategorie gehört dort dazu.
+Kategorie gehört dort dazu. `subcategory` (optional, bei jeder Tool-Art) unterteilt große Kategorien wie bei den
+Formeln, z. B. „Elektro“ in „Montage“; hat ein Tool der Kategorie eine, brauchen alle eine (ein Test prüft das).
 
 Auswahl- und Faktor-Tools dürfen `related` haben: ids anderer Tools, die am Seitenende unter „Verwandte Tools“
 verlinkt sind (z. B. Abwasser Leitungsführung ↔ Abwasser Belüftung von Anschlussleitungen). Der Build prüft, dass es sie gibt;

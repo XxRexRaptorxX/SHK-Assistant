@@ -86,6 +86,7 @@ export const symbolToolSchema = defineEntrySchema({
   tags: topicTagsSchema,
   description: z.string().trim().min(1),
   category: z.string().trim().default(''),
+  subcategory: z.string().trim().min(1).optional(),
   groups: z.array(symbolGroupSchema).min(1),
 })
 

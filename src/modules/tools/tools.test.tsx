@@ -918,7 +918,7 @@ describe('Tools', () => {
         <App />
       </MemoryRouter>,
     )
-    const positions = order.map((category) => list.indexOf(`>${category}</h2>`))
+    const positions = order.map((category) => list.indexOf(`<span class="flex-1">${category}</span>`))
     expect(positions.every((position) => position > -1)).toBe(true)
     expect(positions).toEqual([...positions].sort((a, b) => a - b))
     // Neue Kategorien stehen danach, ohne Kategorie ganz am Ende
@@ -935,10 +935,10 @@ describe('Tools', () => {
       </MemoryRouter>,
     )
     expect(list).toContain('href="/tools/rollenlaenge"')
-    expect(list.indexOf('>Aufmaß</h2>')).toBeGreaterThan(-1)
-    expect(list.indexOf('>Aufmaß</h2>')).toBeLessThan(list.indexOf('href="/tools/material-zurueck"'))
-    expect(list.indexOf('href="/tools/material-zurueck"')).toBeLessThan(list.indexOf('>Auslegung</h2>'))
-    expect(list.indexOf('>Auslegung</h2>')).toBeLessThan(list.indexOf('href="/tools/fbh-rohrlaenge"'))
+    expect(list.indexOf('<span class="flex-1">Aufmaß</span>')).toBeGreaterThan(-1)
+    expect(list.indexOf('<span class="flex-1">Aufmaß</span>')).toBeLessThan(list.indexOf('href="/tools/material-zurueck"'))
+    expect(list.indexOf('href="/tools/material-zurueck"')).toBeLessThan(list.indexOf('<span class="flex-1">Auslegung</span>'))
+    expect(list.indexOf('<span class="flex-1">Auslegung</span>')).toBeLessThan(list.indexOf('href="/tools/fbh-rohrlaenge"'))
     const page = renderToStaticMarkup(
       <MemoryRouter initialEntries={['/tools/rollenlaenge']}>
         <Routes>

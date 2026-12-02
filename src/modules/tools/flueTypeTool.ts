@@ -96,6 +96,7 @@ export const flueTypeToolSchema = defineEntrySchema({
   tags: topicTagsSchema,
   description: text,
   category: z.string().trim().default(''),
+  subcategory: z.string().trim().min(1).optional(),
   related: relatedToolsSchema,
   /** Fragen in der Reihenfolge der Auswahl; es erscheint nur, was die übrigen Arten noch unterscheidet */
   questions: z.array(questionSchema).min(1),

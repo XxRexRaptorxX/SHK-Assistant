@@ -99,6 +99,7 @@ export const hazmatPointsToolSchema = defineEntrySchema({
   tags: topicTagsSchema,
   description: z.string().trim().min(1),
   category: z.string().trim().default(''),
+  subcategory: z.string().trim().min(1).optional(),
   /** Ausgabe des Regelwerks, z. B. „ADR 2025“ */
   edition: z.string().trim().min(1),
   /** Grenze der Punktsumme, bis zu der die Freistellung gilt */

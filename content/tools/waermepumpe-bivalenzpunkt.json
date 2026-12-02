@@ -10,6 +10,7 @@
   "summary": "Zeichnet Heizlast des Gebäudes und Heizleistung der Wärmepumpe über der Außentemperatur, ermittelt den Bivalenzpunkt und zeigt je Betriebsweise, wer wann heizt und welchen Anteil die Wärmepumpe deckt.",
   "description": "Norm-Heizlast, Norm-Außentemperatur und Heizgrenze eingeben, dazu die Heizleistung der Wärmepumpe aus dem Datenblatt. Der Schnittpunkt ist der Bivalenzpunkt. Je Betriebsweise siehst du, was der zweite Erzeuger leisten muss und welchen Anteil der Jahresheizarbeit die Wärmepumpe übernimmt.",
   "category": "Auslegung",
+  "subcategory": "Wärmepumpe und Kälte",
   "tags": ["heizung", "planung"],
   "keywords": [
     "Bivalenzpunkt",

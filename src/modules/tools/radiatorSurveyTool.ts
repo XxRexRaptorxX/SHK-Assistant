@@ -47,6 +47,7 @@ export const radiatorSurveyToolSchema = defineEntrySchema({
   tags: topicTagsSchema,
   description: z.string().trim().min(1),
   category: z.string().trim().default(''),
+  subcategory: z.string().trim().min(1).optional(),
   /** Hinweis am Ende des Tools, z. B. wo die Daten bleiben */
   closingNote: z.string().trim().min(1),
   /** Was am Inhalt noch fehlt; beginnt mit „TODO: Inhalt fehlt“, bei verified nicht erlaubt */

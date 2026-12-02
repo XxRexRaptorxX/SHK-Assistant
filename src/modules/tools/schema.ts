@@ -143,6 +143,7 @@ const tableToolSchema = defineEntrySchema({
   tags: topicTagsSchema,
   description: z.string().trim().min(1),
   category: z.string().trim().default(''),
+  subcategory: z.string().trim().min(1).optional(),
   /** Die eine Eingabe, nach der nachgeschlagen wird */
   input: z.strictObject({
     name: z.string().trim().min(1),
@@ -211,6 +212,7 @@ const choiceToolSchema = defineEntrySchema({
   tags: topicTagsSchema,
   description: z.string().trim().min(1),
   category: z.string().trim().default(''),
+  subcategory: z.string().trim().min(1).optional(),
   /**
    * Optionales Eingabefeld ganz oben, z. B. Fußbodenaufbau: Ist es ausgefüllt, zeigen Spalten mit
    * floorHeight beide Höhen nebeneinander (Bezug ohne und mit Aufbau)

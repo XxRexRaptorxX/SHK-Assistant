@@ -181,6 +181,7 @@ export const classificationToolSchema = defineEntrySchema({
   tags: topicTagsSchema,
   description: z.string().trim().min(1),
   category: z.string().trim().default(''),
+  subcategory: z.string().trim().min(1).optional(),
   related: z.array(z.string().startsWith('tool.')).default([]),
   /** Überschrift der Brennstoff-Auswahl, z. B. „Brennstoff der Feuerstätten“ */
   fuelsLabel: z.string().trim().default('Brennstoff'),

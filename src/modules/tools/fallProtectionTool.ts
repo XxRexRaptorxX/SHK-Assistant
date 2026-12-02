@@ -128,6 +128,7 @@ export const fallProtectionToolSchema = defineEntrySchema({
   tags: topicTagsSchema,
   description: text,
   category: z.string().trim().default(''),
+  subcategory: z.string().trim().min(1).optional(),
   keywords: z.array(text).default([]),
   /** Einschränkungen des Tools, stehen am Seitenende */
   closingNote: text,

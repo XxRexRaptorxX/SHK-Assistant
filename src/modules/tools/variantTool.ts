@@ -46,6 +46,7 @@ export const variantToolSchema = defineEntrySchema({
   tags: topicTagsSchema,
   description: z.string().trim().min(1),
   category: z.string().trim().default(''),
+  subcategory: z.string().trim().min(1).optional(),
   /** Was umgeschaltet wird, z. B. „Berechnung“ */
   name: z.string().trim().min(1),
   modes: modesSchema.optional(),

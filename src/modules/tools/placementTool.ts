@@ -158,6 +158,7 @@ export const placementToolSchema = defineEntrySchema({
   tags: topicTagsSchema,
   description: z.string().trim().min(1),
   category: z.string().trim().default(''),
+  subcategory: z.string().trim().min(1).optional(),
   /** Hinweis am Ende, z. B. dass die Herstelleranleitung vorgeht */
   closingNote: z.string().trim().min(1),
   keywords: z.array(z.string().trim().min(1)).default([]),

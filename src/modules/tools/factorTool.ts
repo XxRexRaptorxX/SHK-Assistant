@@ -145,6 +145,7 @@ export const factorToolSchema = defineEntrySchema({
   tags: topicTagsSchema,
   description: z.string().trim().min(1),
   category: z.string().trim().default(''),
+  subcategory: z.string().trim().min(1).optional(),
   related: relatedToolsSchema,
   /** Skizze aus content/figures über dem Rechner, z. B. welche Maße gemeint sind */
   figure: z.string().startsWith('figure.').optional(),

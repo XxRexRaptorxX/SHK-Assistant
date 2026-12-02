@@ -17,6 +17,8 @@ export interface Settings {
   showWorking: boolean
   /** Formelsammlung: Kategorien beim Öffnen eingeklappt (Standard: aus) */
   collapseFormulaCategories: boolean
+  /** Tools: Kategorien beim Öffnen eingeklappt (Standard: aus) */
+  collapseToolCategories: boolean
   /** Gewählte Modi (ids aus content/modes); leer = „Alles“ (Standard) */
   modes: string[]
 }
@@ -28,6 +30,7 @@ export const DEFAULT_SETTINGS: Settings = {
   linearFormulas: false,
   showWorking: false,
   collapseFormulaCategories: false,
+  collapseToolCategories: false,
   modes: [],
 }
 
@@ -49,6 +52,7 @@ export function parseSettings(raw: string | null): Settings {
       linearFormulas: flag('linearFormulas'),
       showWorking: flag('showWorking'),
       collapseFormulaCategories: flag('collapseFormulaCategories'),
+      collapseToolCategories: flag('collapseToolCategories'),
       modes,
     }
   } catch {

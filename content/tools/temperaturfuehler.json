@@ -10,6 +10,7 @@
   "summary": "Zeigt zu einem gebräuchlichen Temperaturfühler den Sollwiderstand bei einer Temperatur und umgekehrt.",
   "description": "Fühlertyp wählen, dann die Temperatur oder den gemessenen Widerstand eingeben. Das Tool zeigt den passenden Wert aus der Widerstandstabelle. Liegt die Eingabe zwischen zwei Tabellenzeilen, wird linear zwischen ihnen gerechnet.",
   "category": "Wartung",
+  "subcategory": "Heizungsregelung",
   "tags": [
     "heizung",
     "kundendienst",
