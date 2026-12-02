@@ -91,10 +91,10 @@ function GroupToggle({
 }
 
 /** Unterkategorie innerhalb einer Kategorie, kleiner als die Kategorie */
-const subgroupHeading = 'mt-2 text-lg font-bold'
+const subgroupHeading = 'px-4 text-lg font-bold'
 
 /** Halbtransparenter Block um eine Kategorie samt Unterkategorien; die Karten darin heben sich davon ab */
-const categoryBlock = 'mt-5 rounded-3xl border-2 border-brand bg-surface/50 px-3 pt-2 pb-3 backdrop-blur-sm'
+const categoryBlock = 'mt-5 rounded-3xl border-[1.5px] border-[color-mix(in_srgb,var(--brand)_75%,black)] bg-surface/50 px-3 pt-2 pb-3 backdrop-blur-sm'
 
 const slugify = (text: string) => normalizeForSearch(text).replace(/[^a-z0-9]+/g, '-')
 
@@ -182,7 +182,8 @@ export function FormulaListPage({
                     const subCollapsed = subKey !== undefined && isCollapsed(subKey, false)
                     const subPanelId = `${panelId}--${slugify(sub.subcategory ?? '')}`
                     return (
-                    <div key={sub.subcategory ?? ''}>
+                    // Überschrift und Formeln einer Unterkategorie stehen zusammen in einer Karte
+                    <div key={sub.subcategory ?? ''} className={`mt-3 ${listCard}`}>
                       {subKey !== undefined && (
                         <h3 className={subgroupHeading}>
                           <GroupToggle
@@ -196,7 +197,7 @@ export function FormulaListPage({
                           </GroupToggle>
                         </h3>
                       )}
-                      <ul id={subPanelId} hidden={subCollapsed} className={`mt-2 ${listCard}`}>
+                      <ul id={subPanelId} hidden={subCollapsed} className="divide-y divide-edge">
                         {sub.entries.map((entry) => (
                           <li
                             key={entry.id}
