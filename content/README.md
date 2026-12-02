@@ -1010,9 +1010,16 @@ jeder Wert in jedes passende Formelfeld umgerechnet werden kann.
 | `related`    | IDs verwandter Lexikon-Einträge („Siehe auch“)                |
 | `formulas`   | Optional: IDs von Formeln, die mit dem Begriff zu tun haben (Abschnitt „Formeln“) |
 | `tools`      | Optional: IDs von Tools, die mit dem Begriff zu tun haben (Abschnitt „Tools“) |
+| `converters` | Optional: IDs von Umrechnern, die mit dem Begriff zu tun haben (Abschnitt „Umrechner“), z. B. eine Einheit → Umrechner ihrer Größe |
 
 `formulas` und `tools` nur setzen, wenn der Begriff Ergebnis oder Kern der Formel bzw. des Tools ist, nicht
 bei bloßen Eingabegrößen wie Länge oder Zeit. Neue Formeln und Tools hier von Hand eintragen.
+`converters` bei Einheiten und Größen setzen, die der Umrechner umrechnet. Verweise auf interne Einträge entfallen
+im public-Build automatisch.
+
+**Stil der Erklärung (`definition`):** ganze Sätze in sachlichem, einfachem Deutsch, der Begriff beim ersten
+Vorkommen fett. „ist“ statt „beschreibt“/„bezeichnet“, keine Gedankenstriche, keine Floskeln wie „spielt eine
+wichtige Rolle“ und keine Schlusssätze, die nur das Gesagte wiederholen.
 
 Datenbestand: Der erste Bestand (724 Einträge) ist `internal` und `draft`. Die Erklärungen sind
 eigenständig formulierte Kurzbeschreibungen, Wikipedia diente als Recherche-Einstieg. Das ist keine

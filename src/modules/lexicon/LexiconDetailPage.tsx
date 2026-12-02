@@ -8,6 +8,8 @@ import type { BaseEntry } from '../../content/schema/base'
 import { FavoriteButton } from '../../favorites/FavoriteButton'
 import { RichText } from '../../components/RichText'
 import { usePageTitle } from '../../lib/usePageTitle'
+import { converterEntries, converterPath } from '../converter/converter'
+import type { ConverterEntry } from '../converter/schema'
 import { formulaEntries, formulaPath } from '../formulas/formulas'
 import { FormulaTitle } from '../formulas/FormulaTitle'
 import type { FormulaEntry } from '../formulas/schema'
@@ -22,10 +24,12 @@ export function LexiconDetailPage({
   entries = lexiconEntries,
   formulas = formulaEntries,
   tools = toolEntries,
+  converters = converterEntries,
 }: {
   entries?: LexiconEntry[]
   formulas?: FormulaEntry[]
   tools?: ToolEntry[]
+  converters?: ConverterEntry[]
 }) {
   const { slug } = useParams()
   const entry = findLexiconEntry(entries, slug)
@@ -37,6 +41,7 @@ export function LexiconDetailPage({
     .filter((candidate) => candidate !== undefined)
   const linkedFormulas = formulas.filter((formula) => entry.formulas.includes(formula.id))
   const linkedTools = tools.filter((tool) => entry.tools.includes(tool.id))
+  const linkedConverters = converters.filter((converter) => entry.converters.includes(converter.id))
 
   return (
     <ContentPage
@@ -85,6 +90,15 @@ export function LexiconDetailPage({
           path: toolPath(tool.id),
           status: tool.status,
           label: tool.title,
+        }))}
+      />
+      <LinkedEntries
+        title="Umrechner"
+        items={linkedConverters.map((converter) => ({
+          id: converter.id,
+          path: converterPath(converter.id),
+          status: converter.status,
+          label: converter.title,
         }))}
       />
     </ContentPage>

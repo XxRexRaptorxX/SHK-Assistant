@@ -5,7 +5,7 @@ import { normalizeForSearch, splitParagraphs } from '../../lib/text'
 import { filterLexicon, findLexiconEntry, lexiconEntries, lexiconPath, sortLexicon } from './lexicon'
 import { LexiconDetailPage } from './LexiconDetailPage'
 import { LexiconListPage, matchesLexiconFilter, offersCategoryFilter } from './LexiconListPage'
-import type { LexiconEntry } from './schema'
+import { lexiconCollection, type LexiconEntry } from './schema'
 import { LEXICON_CATEGORIES } from './constants'
 import { buildTermIndex, lexiconPathFor, unitNameFor } from './termLinks'
 import { TermLink } from './TermLink'
@@ -29,6 +29,7 @@ function lexiconEntry(overrides: Partial<LexiconEntry>): LexiconEntry {
     related: [],
     formulas: [],
     tools: [],
+    converters: [],
     ...overrides,
   }
 }
@@ -165,6 +166,7 @@ describe('Lexikon-Seiten', () => {
       term: 'Volumenstrom',
       formulas: ['formula.hydraulik.volumenstrom', 'formula.nur-intern'],
       tools: ['tool.solar-mag', 'tool.nur-intern'],
+      converters: ['converter.volumenstrom', 'converter.nur-intern'],
     })
     const html = renderToStaticMarkup(
       <MemoryRouter initialEntries={['/lexikon/volumenstrom']}>
@@ -177,6 +179,8 @@ describe('Lexikon-Seiten', () => {
     expect(html).toContain('href="/formeln/hydraulik.volumenstrom"')
     expect(html).toContain('Tools</h2>')
     expect(html).toContain('href="/tools/solar-mag"')
+    expect(html).toContain('Umrechner</h2>')
+    expect(html).toContain('href="/umrechner/volumenstrom"')
     expect(html).not.toContain('nur-intern')
     // Tool mit status "draft" ist auch in der Liste als ungeprüft markiert
     expect(html).toContain('Ungeprüft')
@@ -186,6 +190,21 @@ describe('Lexikon-Seiten', () => {
     const html = renderAt('/lexikon/ausdehnungsgefaess')
     expect(html).not.toContain('Formeln</h2>')
     expect(html).not.toContain('Tools</h2>')
+    expect(html).not.toContain('Umrechner</h2>')
+  })
+
+  it('entfernt im public-Build Verweise auf Einträge außerhalb der Edition', () => {
+    const entry = lexiconEntry({
+      related: ['lexicon.intern', 'lexicon.oeffentlich'],
+      formulas: ['formula.intern'],
+      tools: ['tool.intern', 'tool.oeffentlich'],
+      converters: ['converter.intern'],
+    })
+    const result = lexiconCollection.forEdition!(entry, (id) => !id.endsWith('.intern'))
+    expect(result.related).toEqual(['lexicon.oeffentlich'])
+    expect(result.formulas).toEqual([])
+    expect(result.tools).toEqual(['tool.oeffentlich'])
+    expect(result.converters).toEqual([])
   })
 
   it('meldet unbekannte Begriffe', () => {
