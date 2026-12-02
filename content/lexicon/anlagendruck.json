@@ -14,13 +14,18 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Der **Anlagendruck** ist der Druck des Wärmeträgers in einer Heizungsanlage. Er muss unter anderem aus statischer Anlagenhöhe, erforderlichem Mindestdruck am höchsten Punkt und den Grenzwerten der Komponenten abgeleitet werden. Zu niedriger Druck kann Luft- oder Versorgungsprobleme verursachen; zu hoher Druck kann das Sicherheitsventil ansprechen lassen.",
+  "definition": "Der **Anlagendruck** ist der Druck des Wärmeträgers in einer Heizungsanlage. Man leitet ihn unter anderem aus der statischen Anlagenhöhe, dem nötigen Mindestdruck am höchsten Punkt und den Grenzwerten der Bauteile ab. Ist er zu niedrig, drohen Luft- und Versorgungsprobleme; ist er zu hoch, kann das Sicherheitsventil ansprechen.",
   "related": [
     "lexicon.ausdehnungsgefaess",
     "lexicon.sicherheitsventil",
-    "lexicon.heizungswasser"
+    "lexicon.heizungswasser",
+    "lexicon.anlagenfuelldruck",
+    "lexicon.manometer"
   ],
   "tools": [
     "tool.solar-mag"
+  ],
+  "formulas": [
+    "formula.heizungstechnik.mag-vordruck"
   ]
 }

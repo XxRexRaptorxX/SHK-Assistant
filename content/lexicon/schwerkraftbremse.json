@@ -12,6 +12,9 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Bauteil, das unerwünschte Schwerkraftzirkulation in einer Leitung begrenzt, wenn keine Pumpe läuft. Es ist nicht mit jeder Bauart eines Rückschlagventils gleichzusetzen.",
-  "related": []
+  "definition": "Eine **Schwerkraftbremse** verhindert, dass sich in einer Leitung bei stehender Pumpe eine unerwünschte Schwerkraftzirkulation einstellt. Sie ist nicht mit jeder Bauart eines Rückschlagventils gleichzusetzen.",
+  "related": [
+    "lexicon.schwerkraftzirkulation",
+    "lexicon.rueckschlagventil"
+  ]
 }

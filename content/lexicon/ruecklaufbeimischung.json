@@ -11,6 +11,11 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Mischung von heißem Vorlaufwasser in den Rücklauf, die die Rücklauftemperatur erhöht und die Brennwertnutzung reduzieren kann. Sie tritt zum Beispiel an hydraulischen Weichen oder Überströmventilen auf, wenn mehr Wasser durch den Erzeugerkreis gefördert wird, als die Verbraucher abnehmen.",
-  "related": []
+  "definition": "Bei der **Rücklaufbeimischung** gelangt heißes Vorlaufwasser in den Rücklauf. Das hebt die Rücklauftemperatur und kann die Brennwertnutzung verringern. Das passiert z. B. an hydraulischen Weichen oder Überströmventilen, wenn der Erzeugerkreis mehr Wasser fördert, als die Verbraucher abnehmen.",
+  "related": [
+    "lexicon.ruecklauftemperatur",
+    "lexicon.hydraulische-weiche-und-brennwertgeraet",
+    "lexicon.ueberstroemventil",
+    "lexicon.ruecklaufanhebung"
+  ]
 }

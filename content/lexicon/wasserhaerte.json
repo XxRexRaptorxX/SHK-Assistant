@@ -15,13 +15,19 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Die **Wasserhärte** beschreibt vor allem den Gehalt an gelösten Calcium- und Magnesiumionen. Hartes Wasser kann bei Erwärmung Kalkablagerungen begünstigen, beispielsweise in Wärmeerzeugern und Warmwasserbereitern. Die Härte ist nicht mit dem pH-Wert gleichzusetzen.",
+  "definition": "Die **Wasserhärte** gibt vor allem an, wie viele Calcium- und Magnesiumionen im Wasser gelöst sind. Hartes Wasser kann beim Erwärmen Kalkablagerungen fördern, z. B. in Wärmeerzeugern und Warmwasserbereitern. Mit dem pH-Wert ist die Härte nicht gleichzusetzen.",
   "related": [
     "lexicon.kalkablagerung",
     "lexicon.enthaertungsanlage",
-    "lexicon.wasseraufbereitung"
+    "lexicon.wasseraufbereitung",
+    "lexicon.grad-deutscher-haerte",
+    "lexicon.millimol-pro-liter",
+    "lexicon.wasserenthaertung"
   ],
   "tools": [
     "tool.kalk-leistungsminderung"
+  ],
+  "converters": [
+    "converter.wasserhaerte"
   ]
 }

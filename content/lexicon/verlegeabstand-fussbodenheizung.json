@@ -13,8 +13,11 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Abstand zwischen benachbarten Rohrabschnitten einer Fußbodenheizung. Er beeinflusst Wärmeabgabe und Temperaturverteilung.",
-  "related": [],
+  "definition": "Der **Verlegeabstand der Fußbodenheizung** ist der Abstand zwischen zwei benachbarten Rohrabschnitten. Er beeinflusst Wärmeabgabe und Temperaturverteilung.",
+  "related": [
+    "lexicon.fussbodenheizung",
+    "lexicon.heizkreisverteiler"
+  ],
   "tools": [
     "tool.fbh-rohrlaenge"
   ]

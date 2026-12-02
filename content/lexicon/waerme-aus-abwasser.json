@@ -14,6 +14,10 @@
     "solar"
   ],
   "tags": ["sanitaer", "abwasser"],
-  "definition": "Nutzung von Wärme aus Abwasser über einen geeigneten Wärmeübertrager, beispielsweise zur Vorwärmung oder als Wärmequelle einer Wärmepumpe. Genutzt wird sie zum Beispiel über Duschwasser-Wärmeübertrager oder mit Wärmepumpen an Abwasserkanälen; Ablagerungen am Wärmeübertrager sind bei der Planung zu berücksichtigen.",
-  "related": []
+  "definition": "**Wärme aus Abwasser** lässt sich über einen geeigneten Wärmeübertrager nutzen, z. B. zum Vorwärmen oder als Wärmequelle einer Wärmepumpe. Beispiele sind Duschwasser-Wärmeübertrager oder Wärmepumpen an Abwasserkanälen. Bei der Planung Ablagerungen am Wärmeübertrager berücksichtigen.",
+  "related": [
+    "lexicon.waermerueckgewinnung",
+    "lexicon.waermequelle-waermepumpe",
+    "lexicon.abwasser"
+  ]
 }

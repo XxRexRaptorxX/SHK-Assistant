@@ -14,9 +14,15 @@
     "normen"
   ],
   "tags": ["planung"],
-  "definition": "Eine **Gefährdungsbeurteilung** ermittelt Gefahren bei einer Tätigkeit oder am Arbeitsplatz und legt geeignete Schutzmaßnahmen fest. SHK-Arbeiten können unter anderem elektrische, thermische, chemische, mechanische und gasbezogene Gefahren enthalten. Sie muss die tatsächliche Arbeitsaufgabe, Umgebung und verwendeten Arbeitsmittel berücksichtigen und bei Änderungen überprüft werden.",
+  "definition": "Mit der **Gefährdungsbeurteilung** ermittelt man die Gefahren einer Tätigkeit oder eines Arbeitsplatzes und legt passende Schutzmaßnahmen fest. Bei SHK-Arbeiten gibt es unter anderem elektrische, thermische, chemische, mechanische und gasbezogene Gefahren. Die Beurteilung muss die tatsächliche Arbeitsaufgabe, die Umgebung und die verwendeten Arbeitsmittel berücksichtigen und bei Änderungen überprüft werden.",
   "related": [
     "lexicon.persoenliche-schutzausruestung",
-    "lexicon.gasinstallation"
+    "lexicon.gasinstallation",
+    "lexicon.betriebssicherheitsverordnung",
+    "lexicon.sicherheitsdatenblatt"
+  ],
+  "tools": [
+    "tool.uvv-arbeiten",
+    "tool.absturzsicherung"
   ]
 }

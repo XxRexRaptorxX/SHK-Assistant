@@ -15,10 +15,13 @@
     "physik"
   ],
   "tags": ["heizung"],
-  "definition": "Ein **Wärmeträger** transportiert thermische Energie zwischen Wärmequelle, Wärmeerzeuger und Verbraucher. In Gebäuden wird meist Wasser oder ein Wasser-Glykol-Gemisch verwendet; in Kältekreisläufen übernimmt ein Kältemittel diese Funktion. Stoffeigenschaften, Frostschutz, Korrosionsverträglichkeit und zulässige Temperaturbereiche müssen passen.",
+  "definition": "Ein **Wärmeträger** transportiert Wärme zwischen Wärmequelle, Wärmeerzeuger und Verbraucher. In Gebäuden nimmt man meist Wasser oder ein Wasser-Glykol-Gemisch, in Kältekreisläufen übernimmt das Kältemittel diese Aufgabe. Stoffeigenschaften, Frostschutz, Korrosionsverträglichkeit und zulässige Temperaturbereiche müssen passen.",
   "related": [
     "lexicon.solarthermie",
     "lexicon.sole-wasser-waermepumpe",
-    "lexicon.heizungswasser"
+    "lexicon.heizungswasser",
+    "lexicon.waermetraegermedium",
+    "lexicon.sole",
+    "lexicon.frostschutzmittel"
   ]
 }

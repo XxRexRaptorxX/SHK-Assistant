@@ -16,10 +16,13 @@
     "solar"
   ],
   "tags": ["heizung", "kaelte"],
-  "definition": "Eine **Wasser-Wasser-Wärmepumpe** nutzt Grundwasser oder ein anderes geeignetes Wasser als Wärmequelle. Die relativ stabile Quellentemperatur kann günstige Betriebsbedingungen ermöglichen; Wasserqualität, Förder- und Schluckbrunnen sowie wasserrechtliche Anforderungen sind jedoch entscheidend. Verschmutzung und Ausfällungen können Wärmetauscher und hydraulische Komponenten beeinträchtigen.",
+  "definition": "Eine **Wasser-Wasser-Wärmepumpe** nutzt Grundwasser oder ein anderes geeignetes Wasser als Wärmequelle. Die recht gleichmäßige Quellentemperatur kann günstige Betriebsbedingungen schaffen. Entscheidend sind aber Wasserqualität, Förder- und Schluckbrunnen und die wasserrechtlichen Anforderungen. Verschmutzung und Ausfällungen können Wärmetauscher und hydraulische Bauteile beeinträchtigen.",
   "related": [
     "lexicon.waermepumpe",
     "lexicon.waermetauscher",
-    "lexicon.wasseraufbereitung"
+    "lexicon.wasseraufbereitung",
+    "lexicon.waermequelle-waermepumpe",
+    "lexicon.sole-wasser-waermepumpe",
+    "lexicon.luft-wasser-waermepumpe"
   ]
 }

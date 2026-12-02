@@ -15,13 +15,23 @@
     "werkstoffe"
   ],
   "tags": ["allgemein"],
-  "definition": "**Rohrdämmung** reduziert Wärmeverluste beziehungsweise unerwünschte Wärmeaufnahme und kann bei kalten Leitungen Kondensation verhindern. Dämmstoffdicke, Wärmeleitfähigkeit, Wasserdampfdiffusionswiderstand und Temperaturbeständigkeit müssen zur Anwendung passen. Bei Trinkwarmwasser, Heizungsleitungen und Kälteleitungen gelten unterschiedliche technische Ziele und Anforderungen.",
+  "definition": "Eine **Rohrdämmung** verringert Wärmeverluste bzw. unerwünschte Wärmeaufnahme und kann bei kalten Leitungen Kondensation verhindern. Dämmdicke, Wärmeleitfähigkeit, Wasserdampfdiffusionswiderstand und Temperaturbeständigkeit müssen zur Anwendung passen. Bei Trinkwarmwasser-, Heizungs- und Kälteleitungen gelten unterschiedliche technische Ziele und Anforderungen.",
   "related": [
     "lexicon.waermeleitfaehigkeit",
     "lexicon.taupunkt",
-    "lexicon.rohrleitung"
+    "lexicon.rohrleitung",
+    "lexicon.kondensationsschutz",
+    "lexicon.waermeleitstufe",
+    "lexicon.dampfsperre",
+    "lexicon.waermedaemmung"
   ],
   "tools": [
-    "tool.rohrdaemmung"
+    "tool.rohrdaemmung",
+    "tool.waermeverlust-rohrleitung",
+    "tool.daemmung-schnittwinkel"
+  ],
+  "formulas": [
+    "formula.thermodynamik.waermedurchlasswiderstand-rohrdaemmung",
+    "formula.thermodynamik.waermeverlust-rohr-gedaemmt"
   ]
 }

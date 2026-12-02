@@ -13,6 +13,9 @@
     "lueftung"
   ],
   "tags": ["lueftung"],
-  "definition": "Kennwert, der unter definierten Bedingungen beschreibt, welcher Anteil einer verfügbaren Temperatur- oder Wärmeübertragungsmöglichkeit durch Wärmerückgewinnung genutzt wird. Die genaue Definition hängt vom Prüfverfahren ab.",
-  "related": []
+  "definition": "Der **Wärmerückgewinnungsgrad** gibt unter festgelegten Bedingungen an, welcher Anteil der möglichen Temperatur- oder Wärmeübertragung durch Wärmerückgewinnung genutzt wird. Die genaue Definition hängt vom Prüfverfahren ab.",
+  "related": [
+    "lexicon.waermerueckgewinnungsgrad-lueftung",
+    "lexicon.waermerueckgewinnung"
+  ]
 }

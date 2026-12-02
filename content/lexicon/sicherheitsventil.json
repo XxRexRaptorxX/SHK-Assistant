@@ -16,10 +16,17 @@
     "normen"
   ],
   "tags": ["heizung", "sanitaer", "trinkwasser", "planung"],
-  "definition": "Ein **Sicherheitsventil** schützt ein druckbeaufschlagtes System vor unzulässigem Überdruck, indem es bei Erreichen eines festgelegten Ansprechdrucks Medium abbläst. Es darf nicht abgesperrt oder in seiner Funktion beeinträchtigt werden; Abblaseleitung und Einbau müssen den geltenden Regeln und Herstellerangaben entsprechen. Dimensionierung und Ansprechdruck richten sich nach Anlage und Wärmeerzeuger.",
+  "definition": "Ein **Sicherheitsventil** schützt ein System unter Druck vor unzulässigem Überdruck: Erreicht der Druck den festgelegten Ansprechdruck, bläst es Medium ab. Es darf weder abgesperrt noch in seiner Funktion beeinträchtigt werden; Abblaseleitung und Einbau müssen den geltenden Regeln und Herstellerangaben entsprechen. Größe und Ansprechdruck richten sich nach Anlage und Wärmeerzeuger.",
   "related": [
     "lexicon.ausdehnungsgefaess",
     "lexicon.anlagendruck",
-    "lexicon.sicherheitsgruppe"
+    "lexicon.sicherheitsgruppe",
+    "lexicon.sicherheitsventil-ansprechdruck",
+    "lexicon.sicherheitsventilauslegung",
+    "lexicon.sicherheitsventil-abblaseleitung",
+    "lexicon.kuerzel-sv"
+  ],
+  "tools": [
+    "tool.solar-mag"
   ]
 }

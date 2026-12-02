@@ -14,15 +14,20 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Eine **Pumpe** überträgt Energie auf eine Flüssigkeit, damit diese gefördert oder ihr Druck erhöht wird. In SHK-Anlagen finden sich unter anderem Kreiselpumpen für Heizungswasser und Trinkwasserzirkulation sowie spezielle Abwasserpumpen. Fördermedium, Förderhöhe, Volumenstrom, Wirkungsgrad und Betriebsbereich bestimmen die Auswahl.",
+  "definition": "Eine **Pumpe** überträgt Energie auf eine Flüssigkeit, um sie zu fördern oder ihren Druck zu erhöhen. In SHK-Anlagen arbeiten unter anderem Kreiselpumpen für Heizungswasser und Trinkwasserzirkulation sowie spezielle Abwasserpumpen. Ausgewählt wird nach Fördermedium, Förderhöhe, Volumenstrom, Wirkungsgrad und Betriebsbereich.",
   "related": [
     "lexicon.umwaelzpumpe",
     "lexicon.heizkreispumpe",
     "lexicon.hebeanlage",
-    "lexicon.volumenstrom"
+    "lexicon.volumenstrom",
+    "lexicon.pumpenkennlinie",
+    "lexicon.foerderhoehe",
+    "lexicon.pumpenwartung",
+    "lexicon.kavitation"
   ],
   "formulas": [
     "formula.hydraulik.hydraulische-leistung",
-    "formula.hydraulik.pumpe-antriebsleistung"
+    "formula.hydraulik.pumpe-antriebsleistung",
+    "formula.hydraulik.pumpe-foerderhoehe"
   ]
 }

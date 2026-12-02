@@ -11,6 +11,10 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Sicherung durch einen physischen Luftspalt zwischen Trinkwasserzufluss und nachgeschaltetem Medium, um Rückfließen zu verhindern. Er gehört zu den Sicherungseinrichtungen der Familie A nach DIN EN 1717; die Bauart AA schützt gegen alle Flüssigkeitskategorien bis 5.",
-  "related": []
+  "definition": "Der **freie Auslauf** sichert die Trinkwasserinstallation über einen Luftspalt zwischen Trinkwasserzulauf und dem nachgeschalteten Medium gegen Rückfließen. Er gehört zu den Sicherungseinrichtungen der Familie A nach DIN EN 1717. Die Bauart AA schützt gegen alle Flüssigkeitskategorien bis 5.",
+  "related": [
+    "lexicon.freier-auslauf",
+    "lexicon.fluessigkeitskategorie-trinkwasser",
+    "lexicon.systemtrenner"
+  ]
 }

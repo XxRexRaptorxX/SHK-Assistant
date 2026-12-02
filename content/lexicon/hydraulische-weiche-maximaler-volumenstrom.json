@@ -11,6 +11,14 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Vom Hersteller angegebener maximaler Volumenstrom unter definierten Bedingungen. Er beruht meist auf einer empfohlenen Strömungsgeschwindigkeit in der Weiche; maßgeblich ist der größere der Volumenströme von Erzeuger- und Verbraucherseite.",
-  "related": []
+  "definition": "Der **maximale Volumenstrom einer hydraulischen Weiche** ist der vom Hersteller angegebene Höchstwert unter festgelegten Bedingungen. Meist beruht er auf einer empfohlenen Strömungsgeschwindigkeit in der Weiche. Maßgeblich ist der größere der Volumenströme von Erzeuger- und Verbraucherseite.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-weiche-dimensionierung",
+    "lexicon.hydraulische-weiche-leistungsbereich",
+    "lexicon.stroemungsgeschwindigkeit"
+  ],
+  "formulas": [
+    "formula.heizungstechnik.volumenstrom-aus-waermeleistung"
+  ]
 }

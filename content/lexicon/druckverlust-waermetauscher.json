@@ -12,6 +12,11 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Druckabfall eines Mediums beim Durchströmen eines Wärmeübertragers. Der Wert für den Nennvolumenstrom steht im Datenblatt und ist bei der Pumpenauslegung zu berücksichtigen.",
-  "related": []
+  "definition": "Der **Druckverlust eines Wärmetauschers** entsteht, wenn ein Medium den Wärmeübertrager durchströmt. Der Wert beim Nennvolumenstrom steht im Datenblatt und muss bei der Pumpenauslegung berücksichtigt werden.",
+  "related": [
+    "lexicon.waermeuebertrager",
+    "lexicon.plattenwaermeuebertrager",
+    "lexicon.druckverlust",
+    "lexicon.waermeuebertragerauslegung"
+  ]
 }

@@ -13,6 +13,11 @@
     "lueftung"
   ],
   "tags": ["lueftung"],
-  "definition": "Bauteil, über das Zu- oder Abluft in einen Raum eingebracht oder aus ihm abgesaugt wird. Bauformen sind zum Beispiel Tellerventile, Gitter, Drall- und Schlitzauslässe; sie bestimmen Luftverteilung, Geräusch und Zugerscheinungen im Raum.",
-  "related": []
+  "definition": "Über einen **Luftauslass** wird Zu- oder Abluft in einen Raum eingebracht oder abgesaugt. Bauformen sind z. B. Tellerventile, Gitter, Drall- und Schlitzauslässe. Sie bestimmen Luftverteilung, Geräusch und Zugerscheinungen im Raum.",
+  "related": [
+    "lexicon.zuluft",
+    "lexicon.abluft",
+    "lexicon.luftkanal",
+    "lexicon.luftvolumenstrom"
+  ]
 }

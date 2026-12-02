@@ -12,8 +12,11 @@
     "normen"
   ],
   "tags": ["lueftung", "planung"],
-  "definition": "Norm zur Lüftung von Wohnungen, die unter anderem Anforderungen an Lüftungskonzepte behandelt. Aktuelle Ausgabe und Anwendungsbereich sind zu prüfen.",
-  "related": [],
+  "definition": "**DIN 1946-6** ist die Norm zur Lüftung von Wohnungen. Sie behandelt unter anderem die Anforderungen an Lüftungskonzepte. Aktuelle Ausgabe und Anwendungsbereich prüfen.",
+  "related": [
+    "lexicon.lueftungskonzept",
+    "lexicon.lueftungsanlage"
+  ],
   "tools": [
     "tool.normenfinder"
   ]

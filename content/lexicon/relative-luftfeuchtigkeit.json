@@ -16,11 +16,13 @@
     "physik"
   ],
   "tags": ["lueftung"],
-  "definition": "Die **relative Luftfeuchtigkeit** ist das Verhältnis des aktuellen Wasserdampf-Partialdrucks zum Sättigungsdampfdruck bei derselben Temperatur, angegeben in Prozent. Weil der Sättigungsdampfdruck mit der Temperatur stark variiert, kann sich die relative Feuchte auch ohne Änderung des Wasserdampfgehalts ändern. Sie beeinflusst Behaglichkeit, Kondensation und Schimmelrisiken.",
+  "definition": "Die **relative Luftfeuchtigkeit** ist das Verhältnis des aktuellen Wasserdampf-Partialdrucks zum Sättigungsdampfdruck bei derselben Temperatur, angegeben in Prozent. Weil der Sättigungsdampfdruck stark von der Temperatur abhängt, kann sich die relative Feuchte ändern, ohne dass sich der Wasserdampfgehalt ändert. Sie beeinflusst Behaglichkeit, Kondensation und Schimmelrisiko.",
   "related": [
     "lexicon.taupunkt",
     "lexicon.lueftungsanlage",
-    "lexicon.raumluftqualitaet"
+    "lexicon.raumluftqualitaet",
+    "lexicon.luftfeuchtigkeit",
+    "lexicon.partialdruck"
   ],
   "tools": [
     "tool.luftfeuchte"

@@ -13,6 +13,13 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Technische oder organisatorische Maßnahme zur Verringerung des Risikos, dass zu heißes Wasser Menschen verletzt. Die geeignete Lösung hängt von Nutzung und Regelwerk ab.",
-  "related": []
+  "definition": "Der **Verbrühungsschutz** umfasst technische oder organisatorische Maßnahmen, die verringern, dass zu heißes Wasser Menschen verletzt. Welche Lösung passt, hängt von Nutzung und Regelwerk ab.",
+  "related": [
+    "lexicon.verbruehschutz",
+    "lexicon.thermostatarmatur",
+    "lexicon.thermostatischer-mischventil"
+  ],
+  "tools": [
+    "tool.trinkwasser-temperaturen"
+  ]
 }

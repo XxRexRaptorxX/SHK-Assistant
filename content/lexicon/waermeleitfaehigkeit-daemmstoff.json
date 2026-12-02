@@ -11,8 +11,13 @@
     "werkstoffe"
   ],
   "tags": ["allgemein"],
-  "definition": "Materialkennwert, der angibt, wie gut ein Dämmstoff Wärme leitet. Ein kleinerer Wert bedeutet bei vergleichbaren Bedingungen eine bessere Dämmwirkung.",
-  "related": [],
+  "definition": "Die **Wärmeleitfähigkeit eines Dämmstoffs** gibt an, wie gut er Wärme leitet. Ein kleinerer Wert bedeutet unter vergleichbaren Bedingungen eine bessere Dämmwirkung.",
+  "related": [
+    "lexicon.waermeleitfaehigkeit",
+    "lexicon.waermeleitstufe",
+    "lexicon.waermeleitgruppe",
+    "lexicon.rohrdaemmung"
+  ],
   "tools": [
     "tool.rohrdaemmung"
   ]

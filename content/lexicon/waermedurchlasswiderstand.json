@@ -13,13 +13,15 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "**Wärmedurchlasswiderstand** R ist der Widerstand, den eine Bauteilschicht dem Wärmestrom zwischen ihren Oberflächen entgegensetzt. Er ergibt sich aus Dicke geteilt durch Wärmeleitfähigkeit (R = d / λ); bei mehreren Schichten werden die Werte addiert. Einheit m²·K/W.",
+  "definition": "Der **Wärmedurchlasswiderstand** R ist der Widerstand, den eine Bauteilschicht dem Wärmestrom zwischen ihren Oberflächen entgegensetzt. Er ist Dicke geteilt durch Wärmeleitfähigkeit (R = d / λ); bei mehreren Schichten addiert man die Werte. Einheit m²·K/W.",
   "related": [
     "lexicon.waermeleitfaehigkeit",
     "lexicon.waermedurchgangskoeffizient",
     "lexicon.waermeuebergangswiderstand"
   ],
   "formulas": [
-    "formula.thermodynamik.waermedurchlasswiderstand"
+    "formula.thermodynamik.waermedurchlasswiderstand",
+    "formula.thermodynamik.u-wert-mehrschichtig",
+    "formula.thermodynamik.waermedurchlasswiderstand-rohrdaemmung"
   ]
 }

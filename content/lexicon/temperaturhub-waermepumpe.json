@@ -12,6 +12,14 @@
     "solar"
   ],
   "tags": ["heizung", "kaelte"],
-  "definition": "Differenz zwischen der Temperatur der Wärmesenke und der Wärmequelle, die den thermodynamischen Aufwand der Wärmepumpe wesentlich beeinflusst. Je kleiner er ist, etwa durch niedrige Vorlauftemperaturen, desto höher ist die Leistungszahl.",
-  "related": []
+  "definition": "Der **Temperaturhub einer Wärmepumpe** ist der Unterschied zwischen der Temperatur der Wärmesenke und der der Wärmequelle. Er bestimmt wesentlich, wie viel Aufwand die Wärmepumpe treiben muss: Je kleiner er ist, etwa durch niedrige Vorlauftemperaturen, desto höher ist die Leistungszahl.",
+  "related": [
+    "lexicon.temperaturhub",
+    "lexicon.waermequelle-waermepumpe",
+    "lexicon.waermesenke-waermepumpe",
+    "lexicon.cop"
+  ],
+  "formulas": [
+    "formula.heizungstechnik.leistungszahl-waermepumpe"
+  ]
 }

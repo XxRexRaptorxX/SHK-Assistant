@@ -14,10 +14,12 @@
     "msr"
   ],
   "tags": ["lueftung"],
-  "definition": "Ein **CO₂-Sensor** misst die Kohlendioxidkonzentration in der Luft und wird häufig zur bedarfsgeführten Lüftungsregelung verwendet. CO₂ kann in belegten Räumen als Indikator für die Belegung und den Außenluftbedarf dienen, erfasst aber nicht alle Innenraumschadstoffe. Sensorposition, Kalibrierung und Regelstrategie beeinflussen das Ergebnis.",
+  "definition": "Ein **CO₂-Sensor** misst die Kohlendioxidkonzentration der Luft und wird häufig für die bedarfsgeführte Lüftungsregelung eingesetzt. In belegten Räumen kann CO₂ anzeigen, wie stark der Raum belegt ist und wie viel Außenluft gebraucht wird. Andere Schadstoffe der Innenraumluft erfasst er nicht. Wie gut das funktioniert, hängt von Sensorposition, Kalibrierung und Regelstrategie ab.",
   "related": [
     "lexicon.raumluftqualitaet",
     "lexicon.lueftungsanlage",
-    "lexicon.regelungstechnik"
+    "lexicon.regelungstechnik",
+    "lexicon.kohlendioxid",
+    "lexicon.sensor"
   ]
 }

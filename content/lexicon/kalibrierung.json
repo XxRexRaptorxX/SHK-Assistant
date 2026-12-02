@@ -13,6 +13,10 @@
     "msr"
   ],
   "tags": ["allgemein"],
-  "definition": "Vergleich eines Messgeräts mit einem Referenzstandard unter festgelegten Bedingungen, um dessen Anzeigeabweichung zu bestimmen. Kalibrierung ist nicht automatisch eine Justierung.",
-  "related": []
+  "definition": "Bei der **Kalibrierung** vergleicht man ein Messgerät unter festgelegten Bedingungen mit einem Referenzstandard und bestimmt so seine Anzeigeabweichung. Eine Kalibrierung ist nicht automatisch auch eine Justierung.",
+  "related": [
+    "lexicon.justierung",
+    "lexicon.messunsicherheit",
+    "lexicon.pruefmittel"
+  ]
 }

@@ -14,6 +14,12 @@
     "abwasser"
   ],
   "tags": ["sanitaer", "abwasser"],
-  "definition": "Anlage, die Abwasser sammelt und über die Rückstauebene in eine höher liegende Entwässerungsleitung fördert. Sie ist erforderlich, wenn Abwasser unterhalb der Rückstauebene anfällt und nicht mit natürlichem Gefälle abgeleitet werden kann.",
-  "related": []
+  "definition": "Eine **Abwasserhebeanlage** sammelt Abwasser und pumpt es über die Rückstauebene in eine höher liegende Entwässerungsleitung. Man braucht sie, wenn Abwasser unterhalb der Rückstauebene anfällt und nicht mit natürlichem Gefälle abfließen kann.",
+  "related": [
+    "lexicon.rueckstauebene",
+    "lexicon.abwasserhebeanlage-fuer-faekalien",
+    "lexicon.kleinhebeanlage",
+    "lexicon.hebeanlage",
+    "lexicon.rueckstausicherung"
+  ]
 }

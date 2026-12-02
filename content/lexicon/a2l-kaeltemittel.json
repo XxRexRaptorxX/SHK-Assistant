@@ -13,6 +13,10 @@
     "kaelte"
   ],
   "tags": ["kaelte"],
-  "definition": "Sicherheitsgruppe nach DIN EN 378 beziehungsweise ISO 817 für Kältemittel mit geringer Giftigkeit (A) und geringer Brennbarkeit (2L) bei niedriger Flammenausbreitungsgeschwindigkeit. Beispiele sind R32 und R1234yf; für Aufstellung, Füllmenge und Lüftung gelten besondere Anforderungen.",
-  "related": []
+  "definition": "**A2L-Kältemittel** sind Kältemittel der Sicherheitsgruppe A2L nach DIN EN 378 bzw. ISO 817: geringe Giftigkeit (A) und geringe Brennbarkeit (2L) bei niedriger Flammenausbreitungsgeschwindigkeit. Beispiele sind R32 und R1234yf. Für Aufstellung, Füllmenge und Lüftung gelten bei ihnen besondere Anforderungen.",
+  "related": [
+    "lexicon.kaeltemittel",
+    "lexicon.kaeltemittel-sicherheitsgruppe",
+    "lexicon.kaeltemittel-fuellmenge"
+  ]
 }

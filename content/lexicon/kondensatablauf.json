@@ -14,10 +14,13 @@
     "abwasser"
   ],
   "tags": ["sanitaer", "abwasser"],
-  "definition": "Der **Kondensatablauf** führt anfallendes Kondensat aus einem Gerät oder einer Anlage ab. Er muss ausreichend dimensioniert, gegen Verstopfung geschützt und entsprechend Herstellerangaben montiert sein. Je nach Gerät und Abgasführung kann ein Geruchsverschluss erforderlich sein; bei bestimmten Anlagen kann eine Neutralisation notwendig sein.",
+  "definition": "Der **Kondensatablauf** führt das anfallende Kondensat aus einem Gerät oder einer Anlage ab. Er muss ausreichend bemessen, gegen Verstopfen geschützt und nach Herstellerangaben montiert sein. Je nach Gerät und Abgasführung kann ein Geruchsverschluss nötig sein, bei bestimmten Anlagen eine Neutralisation.",
   "related": [
     "lexicon.kondensat",
     "lexicon.geruchsverschluss",
-    "lexicon.neutralisation"
+    "lexicon.neutralisation",
+    "lexicon.kondensatfalle",
+    "lexicon.kondensathebeanlage",
+    "lexicon.kondensatwanne"
   ]
 }

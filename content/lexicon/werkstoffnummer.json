@@ -13,6 +13,12 @@
     "werkstoffe"
   ],
   "tags": ["allgemein"],
-  "definition": "Standardisierte Kennnummer zur eindeutigen Identifikation eines Werkstoffs, beispielsweise einer Stahlsorte. Nach europäischer Normung beginnen Stahl-Werkstoffnummern mit 1., zum Beispiel 1.4401 für einen nichtrostenden Stahl.",
-  "related": []
+  "definition": "Die **Werkstoffnummer** ist eine genormte Kennnummer, mit der sich ein Werkstoff eindeutig bezeichnen lässt, z. B. eine Stahlsorte. Nach europäischer Normung beginnen Werkstoffnummern für Stahl mit 1., z. B. 1.4401 für einen nichtrostenden Stahl.",
+  "related": [
+    "lexicon.edelstahl",
+    "lexicon.stahlrohr"
+  ],
+  "tools": [
+    "tool.metalle"
+  ]
 }

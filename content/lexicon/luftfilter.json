@@ -14,10 +14,13 @@
     "lueftung"
   ],
   "tags": ["lueftung"],
-  "definition": "Ein **Luftfilter** entfernt Partikel aus einem Luftstrom, um Personen, Anlagen und Prozesse zu schützen. Filterklassen beschreiben definierte Abscheideleistungen nach den jeweils geltenden Klassifizierungssystemen; sie sind nicht ohne Weiteres über alte und neue Normen hinweg gleichzusetzen. Mit zunehmender Beladung steigt häufig der Druckverlust, weshalb Wartung und Filterwechsel wichtig sind.",
+  "definition": "Ein **Luftfilter** holt Partikel aus dem Luftstrom und schützt so Personen, Anlagen und Prozesse. Filterklassen beschreiben festgelegte Abscheideleistungen nach dem jeweils geltenden Klassifizierungssystem; Klassen alter und neuer Normen lassen sich nicht ohne Weiteres gleichsetzen. Mit zunehmender Beladung steigt meist der Druckverlust, deshalb sind Wartung und Filterwechsel wichtig.",
   "related": [
     "lexicon.lueftungsanlage",
     "lexicon.differenzdruck",
-    "lexicon.raumluftqualitaet"
+    "lexicon.raumluftqualitaet",
+    "lexicon.filterdruckverlust",
+    "lexicon.filterwartung",
+    "lexicon.vdi-6022"
   ]
 }

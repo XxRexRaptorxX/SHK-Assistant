@@ -13,8 +13,13 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Wasser, das zum erstmaligen Befüllen einer Heizungsanlage verwendet wird. Seine Beschaffenheit muss zu Anlagenvolumen, Werkstoffen und technischen Anforderungen passen.",
-  "related": [],
+  "definition": "**Füllwasser** ist das Wasser, mit dem eine Heizungsanlage zum ersten Mal befüllt wird. Seine Beschaffenheit muss zu Anlagenvolumen, Werkstoffen und technischen Anforderungen passen.",
+  "related": [
+    "lexicon.ergaenzungswasser",
+    "lexicon.heizungswasseraufbereitung",
+    "lexicon.vdi-2035",
+    "lexicon.heizungswasser"
+  ],
   "formulas": [
     "formula.hydraulik.rohrinhalt"
   ],

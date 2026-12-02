@@ -13,12 +13,15 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "**Wärmeübergangswiderstand** (innen Rsi, außen Rse) ist der Widerstand, den die Grenzschicht zwischen umgebender Luft und Bauteiloberfläche dem Wärmestrom entgegensetzt. Er geht zusammen mit den Widerständen der Schichten in den U-Wert ein; Einheit m²·K/W.",
+  "definition": "Der **Wärmeübergangswiderstand** (innen Rsi, außen Rse) ist der Widerstand, den die Grenzschicht zwischen Luft und Bauteiloberfläche dem Wärmestrom entgegensetzt. Er geht zusammen mit den Widerständen der Schichten in den U-Wert ein; Einheit m²·K/W.",
   "related": [
     "lexicon.waermedurchgangskoeffizient",
-    "lexicon.waermedurchlasswiderstand"
+    "lexicon.waermedurchlasswiderstand",
+    "lexicon.waermeuebergangskoeffizient"
   ],
   "formulas": [
-    "formula.thermodynamik.u-wert-einschichtig"
+    "formula.thermodynamik.u-wert-einschichtig",
+    "formula.thermodynamik.u-wert-mehrschichtig",
+    "formula.thermodynamik.waermeuebergangswiderstand-rohr"
   ]
 }

@@ -13,6 +13,9 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Bauteil, das Kondensat aus einem System ableitet und je nach Bauart den Austritt des Hauptmediums begrenzt. Er wird vor allem in Dampfanlagen eingesetzt und arbeitet je nach Bauart thermisch, mechanisch mit Schwimmer oder thermodynamisch.",
-  "related": []
+  "definition": "Ein **Kondensatableiter** leitet Kondensat aus einem System ab und begrenzt je nach Bauart, dass dabei auch das Hauptmedium austritt. Er wird vor allem in Dampfanlagen eingesetzt und arbeitet je nach Bauart thermisch, mechanisch mit Schwimmer oder thermodynamisch.",
+  "related": [
+    "lexicon.dampfkessel",
+    "lexicon.kondensat"
+  ]
 }

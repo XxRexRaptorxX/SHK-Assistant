@@ -13,8 +13,13 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Wärmeenergie, die bei einem Phasenwechsel aufgenommen oder abgegeben wird, ohne dass sich die Temperatur während des idealisierten Phasenwechsels ändern muss. Ein Beispiel ist die Kondensationswärme, die Brennwertgeräte zusätzlich nutzen; in der Thermodynamik heißt sie Umwandlungsenthalpie.",
-  "related": [],
+  "definition": "**Latente Wärme** wird bei einem Phasenwechsel aufgenommen oder abgegeben, ohne dass sich die Temperatur im idealisierten Phasenwechsel ändern muss. Ein Beispiel ist die Kondensationswärme, die Brennwertgeräte zusätzlich nutzen. In der Thermodynamik heißt sie Umwandlungsenthalpie.",
+  "related": [
+    "lexicon.sensible-waerme",
+    "lexicon.kondensationswaerme",
+    "lexicon.phasenwechsel",
+    "lexicon.verdampfungswaerme"
+  ],
   "formulas": [
     "formula.thermodynamik.schmelzwaerme",
     "formula.thermodynamik.verdampfungswaerme"

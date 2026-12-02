@@ -16,9 +16,16 @@
     "solar"
   ],
   "tags": ["heizung", "kaelte"],
-  "definition": "Eine **Luft-Wasser-Wärmepumpe** nutzt Außenluft als Wärmequelle und überträgt die gewonnene Wärme an einen wassergeführten Heizkreis oder Speicher. Bei niedrigen Außentemperaturen sinkt typischerweise die verfügbare Heizleistung beziehungsweise Effizienz; je nach Bauart ist Abtauung erforderlich. Aufstellung, Schall, Luftführung und Frostschutz des Kondensatablaufs sind wichtige Planungspunkte.",
+  "definition": "Eine **Luft-Wasser-Wärmepumpe** nutzt die Außenluft als Wärmequelle und gibt die Wärme an einen wassergeführten Heizkreis oder Speicher ab. Bei niedrigen Außentemperaturen sinken meist Heizleistung bzw. Effizienz; je nach Bauart muss abgetaut werden. Wichtige Planungspunkte sind Aufstellung, Schall, Luftführung und Frostschutz des Kondensatablaufs.",
   "related": [
     "lexicon.waermepumpe",
-    "lexicon.pufferspeicher"
+    "lexicon.pufferspeicher",
+    "lexicon.abtauung",
+    "lexicon.bivalenzpunkt",
+    "lexicon.sole-wasser-waermepumpe"
+  ],
+  "tools": [
+    "tool.aufstellung-aussengeraet",
+    "tool.waermepumpe-bivalenzpunkt"
   ]
 }

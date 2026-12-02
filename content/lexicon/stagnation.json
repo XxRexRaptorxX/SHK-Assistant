@@ -11,6 +11,11 @@
     "solar"
   ],
   "tags": ["solar"],
-  "definition": "Längere Phase ohne oder mit sehr geringem Wasseraustausch in einer Leitung. Sie kann die Wasserqualität beeinträchtigen und ist bei Planung und Betrieb zu vermeiden.",
-  "related": []
+  "definition": "**Stagnation** ist eine längere Zeit, in der in einer Leitung kein oder kaum Wasser ausgetauscht wird. Sie kann die Wasserqualität beeinträchtigen und ist bei Planung und Betrieb zu vermeiden.",
+  "related": [
+    "lexicon.trinkwasserhygiene",
+    "lexicon.legionellen",
+    "lexicon.biofilm",
+    "lexicon.zirkulationsleitung"
+  ]
 }

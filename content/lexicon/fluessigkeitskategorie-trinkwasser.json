@@ -11,6 +11,11 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Einstufung einer Flüssigkeit nach ihrem potenziellen Gesundheitsrisiko, die zur Auswahl geeigneter Sicherungseinrichtungen gegen Rückfließen dient. DIN EN 1717 unterscheidet die Kategorien 1 bis 5, von Trinkwasser (Kategorie 1) bis zu Flüssigkeiten mit Krankheitserregern (Kategorie 5).",
-  "related": []
+  "definition": "Die **Flüssigkeitskategorie** stuft eine Flüssigkeit nach ihrem möglichen Gesundheitsrisiko ein. Danach wählt man die passende Sicherungseinrichtung gegen Rückfließen aus. DIN EN 1717 unterscheidet die Kategorien 1 bis 5, von Trinkwasser (Kategorie 1) bis zu Flüssigkeiten mit Krankheitserregern (Kategorie 5).",
+  "related": [
+    "lexicon.freier-auslauf-trinkwasser",
+    "lexicon.systemtrenner",
+    "lexicon.rueckflussverhinderer",
+    "lexicon.sicherheitsarmatur"
+  ]
 }

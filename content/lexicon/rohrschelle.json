@@ -14,11 +14,12 @@
     "werkstoffe"
   ],
   "tags": ["allgemein"],
-  "definition": "Eine **Rohrschelle** befestigt oder führt eine Rohrleitung an einer baulichen Konstruktion. Je nach Ausführung kann sie Schallentkopplung, Wärmedehnung oder definierte Fix- und Gleitpunkte berücksichtigen. Abstände, Tragfähigkeit, Untergrund und Anforderungen an Brand- oder Schallschutz sind entsprechend dem Rohrsystem zu wählen.",
+  "definition": "Eine **Rohrschelle** befestigt oder führt eine Rohrleitung an einer baulichen Konstruktion. Je nach Ausführung entkoppelt sie Schall, lässt Wärmedehnung zu oder bildet feste Fix- und Gleitpunkte. Abstände, Tragfähigkeit, Untergrund und Anforderungen an Brand- oder Schallschutz passend zum Rohrsystem wählen.",
   "related": [
     "lexicon.rohrleitung",
     "lexicon.thermische-laengenausdehnung",
-    "lexicon.schallschutz"
+    "lexicon.schallschutz",
+    "lexicon.laengenausdehnung"
   ],
   "tools": [
     "tool.rohrschellenabstand"

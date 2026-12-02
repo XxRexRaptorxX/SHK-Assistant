@@ -16,10 +16,12 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "**Fläche** bzw. Flächeninhalt ist das Maß für die Größe einer zweidimensionalen Figur wie Rechteck oder Kreis oder der Begrenzungsfläche eines Körpers. Die SI-Einheit ist der Quadratmeter (m²). Die **Querschnittsfläche** ist die Fläche eines Schnitts quer durch ein Bauteil, z. B. durch ein Rohr oder einen Leiter.",
+  "definition": "Die **Fläche** (Flächeninhalt) ist das Maß für die Größe einer ebenen Figur wie Rechteck oder Kreis oder der Oberfläche eines Körpers. Die SI-Einheit ist der Quadratmeter (m²). Die **Querschnittsfläche** ist die Fläche eines Schnitts quer durch ein Bauteil, z. B. durch ein Rohr oder einen Leiter.",
   "related": [
     "lexicon.laenge",
-    "lexicon.volumen"
+    "lexicon.volumen",
+    "lexicon.quadratmeter",
+    "lexicon.umfang"
   ],
   "formulas": [
     "formula.geometrie.dreieck-flaeche",
@@ -34,5 +36,8 @@
     "formula.geometrie.trapez-flaeche",
     "formula.geometrie.zylinder-mantelflaeche",
     "formula.geometrie.zylinder-oberflaeche"
+  ],
+  "converters": [
+    "converter.flaeche"
   ]
 }

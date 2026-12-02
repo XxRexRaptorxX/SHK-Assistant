@@ -11,8 +11,14 @@
     "msr"
   ],
   "tags": ["allgemein"],
-  "definition": "Kommunikationssystem, über das mehrere Geräte Daten oder Steuerinformationen über eine gemeinsame Leitung oder ein definiertes Netzwerk austauschen. In der Gebäudetechnik sind zum Beispiel KNX, BACnet, Modbus und M-Bus verbreitet.",
-  "related": [],
+  "definition": "Über ein **Bus-System** tauschen mehrere Geräte Daten oder Steuerbefehle über eine gemeinsame Leitung oder ein festgelegtes Netzwerk aus. In der Gebäudetechnik sind z. B. KNX, BACnet, Modbus und M-Bus verbreitet.",
+  "related": [
+    "lexicon.knx",
+    "lexicon.bacnet",
+    "lexicon.modbus",
+    "lexicon.m-bus",
+    "lexicon.gebaeudeautomation"
+  ],
   "tools": [
     "tool.kabelarten"
   ]

@@ -13,11 +13,19 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "**Durchmesser** ist bei Kreis und Kugel der größte Abstand zweier Punkte auf dem Rand; beim Kreis ist das jede Strecke durch den Mittelpunkt. Er ist doppelt so groß wie der Radius. Bei Rohren wird zwischen Innen- und Außendurchmesser unterschieden.",
+  "definition": "Der **Durchmesser** ist bei Kreis und Kugel der größte Abstand zweier Punkte auf dem Rand; beim Kreis ist das jede Strecke durch den Mittelpunkt. Er ist doppelt so groß wie der Radius. Bei Rohren unterscheidet man Innen- und Außendurchmesser.",
   "related": [
-    "lexicon.kreis"
+    "lexicon.kreis",
+    "lexicon.umfang",
+    "lexicon.dn",
+    "lexicon.nenndurchmesser"
   ],
   "formulas": [
-    "formula.geometrie.kreisdurchmesser"
+    "formula.geometrie.kreisdurchmesser",
+    "formula.geometrie.kreisumfang",
+    "formula.geometrie.kreisflaeche"
+  ],
+  "converters": [
+    "converter.rohrdimensionen"
   ]
 }

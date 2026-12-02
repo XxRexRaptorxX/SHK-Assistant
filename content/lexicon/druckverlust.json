@@ -15,13 +15,17 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Der **Druckverlust** entsteht, wenn ein strömendes Medium durch Rohrreibung sowie Formstücke, Armaturen und Einbauten Energie verliert. Er hängt unter anderem von Volumenstrom, Rohrdurchmesser, Rohrlänge, Rauheit und Einbauteilen ab. Bei der Rohrnetzberechnung muss der Druckverlust so berücksichtigt werden, dass die benötigten Volumenströme erreicht werden.",
+  "definition": "Ein **Druckverlust** entsteht, wenn ein strömendes Medium durch Rohrreibung, Formstücke, Armaturen und Einbauten Energie verliert. Er hängt unter anderem von Volumenstrom, Rohrdurchmesser, Rohrlänge, Rauheit und den Einbauteilen ab. In der Rohrnetzberechnung muss er so berücksichtigt werden, dass die benötigten Volumenströme erreicht werden.",
   "related": [
     "lexicon.volumenstrom",
     "lexicon.differenzdruck",
-    "lexicon.rohrdimensionierung"
+    "lexicon.rohrdimensionierung",
+    "lexicon.druckverlustberechnung",
+    "lexicon.rohrreibungszahl",
+    "lexicon.rohrnetzberechnung"
   ],
   "formulas": [
-    "formula.hydraulik.druckverlust-rohr"
+    "formula.hydraulik.druckverlust-rohr",
+    "formula.hydraulik.druckverlust-ventil"
   ]
 }

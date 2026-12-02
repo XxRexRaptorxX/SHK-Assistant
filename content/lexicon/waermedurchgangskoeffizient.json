@@ -14,10 +14,16 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Kennwert U, der den Wärmestrom durch ein Bauteil pro Fläche und Temperaturdifferenz beschreibt. Die Einheit ist W/(m²·K).",
-  "related": [],
+  "definition": "Der **Wärmedurchgangskoeffizient** (U-Wert) gibt an, wie viel Wärme pro Fläche und Grad Temperaturunterschied durch ein Bauteil strömt. Die Einheit ist W/(m²·K).",
+  "related": [
+    "lexicon.waermedurchlasswiderstand",
+    "lexicon.waermeuebergangswiderstand",
+    "lexicon.transmissionswaermeverlust",
+    "lexicon.waermebrueckenzuschlag"
+  ],
   "formulas": [
     "formula.thermodynamik.u-wert-einschichtig",
-    "formula.thermodynamik.waermedurchgang"
+    "formula.thermodynamik.waermedurchgang",
+    "formula.thermodynamik.u-wert-mehrschichtig"
   ]
 }

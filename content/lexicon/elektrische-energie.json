@@ -16,12 +16,17 @@
     "physik"
   ],
   "tags": ["strom"],
-  "definition": "**Elektrische Energie** ist die über einen Zeitraum umgesetzte elektrische Arbeit, häufig angegeben in Wattstunden oder Kilowattstunden. Sie ergibt sich aus Leistung mal Zeit, wenn die Leistung konstant ist. Energieverbrauch und Leistung sind nicht dasselbe: Leistung beschreibt die momentane Rate, Energie den Verbrauch über den Zeitraum.",
+  "definition": "**Elektrische Energie** ist die elektrische Arbeit, die über einen Zeitraum umgesetzt wird, meist angegeben in Wattstunden oder Kilowattstunden. Bei gleichbleibender Leistung ist sie Leistung mal Zeit. Energieverbrauch und Leistung sind nicht dasselbe: Die Leistung ist die momentane Rate, die Energie der Verbrauch über den ganzen Zeitraum.",
   "related": [
-    "lexicon.elektrische-leistung"
+    "lexicon.elektrische-leistung",
+    "lexicon.elektrische-arbeit",
+    "lexicon.kilowattstunde"
   ],
   "formulas": [
     "formula.elektrotechnik.elektrische-arbeit-joule",
     "formula.elektrotechnik.elektrische-arbeit-wh"
+  ],
+  "converters": [
+    "converter.energie"
   ]
 }

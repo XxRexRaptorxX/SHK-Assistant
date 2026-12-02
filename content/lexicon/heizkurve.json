@@ -16,10 +16,12 @@
     "msr"
   ],
   "tags": ["heizung"],
-  "definition": "Die **Heizkurve** ordnet der Außentemperatur eine Soll-Vorlauftemperatur zu. Bei sinkender Außentemperatur steigt bei einer typischen witterungsgeführten Regelung die erforderliche Vorlauftemperatur. Neigung und Niveau werden an Gebäude, Heizflächen und Komfortanforderungen angepasst; überhöhte Einstellungen können den Energieverbrauch erhöhen.",
+  "definition": "Die **Heizkurve** ordnet jeder Außentemperatur eine Soll-Vorlauftemperatur zu. Bei einer typischen witterungsgeführten Regelung steigt die Vorlauftemperatur, wenn es draußen kälter wird. Neigung und Niveau stellt man passend zu Gebäude, Heizflächen und Komfortwunsch ein; ist sie zu hoch eingestellt, kann der Energieverbrauch steigen.",
   "related": [
     "lexicon.vorlauftemperatur",
     "lexicon.aussentemperaturfuehler",
-    "lexicon.regelungstechnik"
+    "lexicon.regelungstechnik",
+    "lexicon.witterungsgefuehrte-regelung",
+    "lexicon.heizgrenze"
   ]
 }

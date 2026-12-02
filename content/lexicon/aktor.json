@@ -14,10 +14,12 @@
     "msr"
   ],
   "tags": ["allgemein"],
-  "definition": "Ein **Aktor** setzt ein Steuer- oder Regelsignal in eine physische Wirkung um, etwa in Bewegung, Kraft, Wärme oder eine Änderung des Durchflusses. Beispiele in SHK-Anlagen sind Ventilantriebe, Klappenantriebe und Pumpen. Ansteuerung, Stellbereich, Versorgung und Sicherheitsstellung müssen zur Anlage passen.",
+  "definition": "Ein **Aktor** setzt ein Steuer- oder Regelsignal in eine physische Wirkung um, etwa in Bewegung, Kraft, Wärme oder einen veränderten Durchfluss. In SHK-Anlagen sind das z. B. Ventil- und Klappenantriebe oder Pumpen. Ansteuerung, Stellbereich, Versorgung und Sicherheitsstellung müssen zur Anlage passen.",
   "related": [
     "lexicon.stellantrieb",
     "lexicon.regelungstechnik",
-    "lexicon.stellventil"
+    "lexicon.stellventil",
+    "lexicon.sensor",
+    "lexicon.regler"
   ]
 }

@@ -13,6 +13,10 @@
     "msr"
   ],
   "tags": ["allgemein"],
-  "definition": "Vorgegebener Zielwert einer zu regelnden Größe, beispielsweise gewünschte Raum- oder Vorlauftemperatur. Er kann fest eingestellt oder zeitabhängig sein, etwa über eine Heizkurve oder ein Zeitprogramm; der Regler vergleicht ihn ständig mit dem Istwert.",
-  "related": []
+  "definition": "Der **Sollwert** ist der vorgegebene Zielwert einer Regelgröße, z. B. die gewünschte Raum- oder Vorlauftemperatur. Er kann fest eingestellt sein oder sich mit der Zeit ändern, etwa über eine Heizkurve oder ein Zeitprogramm. Der Regler vergleicht ihn ständig mit dem Istwert.",
+  "related": [
+    "lexicon.istwert",
+    "lexicon.regler",
+    "lexicon.heizkurve"
+  ]
 }

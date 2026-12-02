@@ -13,6 +13,16 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Masse pro Volumen von Wasser. Sie hängt von der Temperatur ab und ist für Massenstrom- und Druckberechnungen relevant.",
-  "related": []
+  "definition": "Die **Dichte von Wasser** ist seine Masse pro Volumen. Sie hängt von der Temperatur ab und wird für Massenstrom- und Druckberechnungen gebraucht.",
+  "related": [
+    "lexicon.dichte",
+    "lexicon.massenstrom",
+    "lexicon.spezifische-waermekapazitaet-wasser"
+  ],
+  "formulas": [
+    "formula.hydraulik.massenstrom-aus-volumenstrom"
+  ],
+  "converters": [
+    "converter.dichte"
+  ]
 }

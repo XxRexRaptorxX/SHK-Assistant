@@ -13,8 +13,12 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Wärmeenergie pro Masseneinheit, die bei einem definierten Phasenwechsel von fest zu flüssig benötigt wird. Für Eis beträgt sie rund 334 kJ/kg; die Einheit ist J/kg beziehungsweise kJ/kg.",
-  "related": [],
+  "definition": "Die **spezifische Schmelzwärme** ist die Wärme je Masseneinheit, die für den Übergang von fest zu flüssig nötig ist. Für Eis sind das rund 334 kJ/kg; die Einheit ist J/kg bzw. kJ/kg.",
+  "related": [
+    "lexicon.schmelzwaerme",
+    "lexicon.latente-waerme",
+    "lexicon.spezifische-verdampfungswaerme"
+  ],
   "formulas": [
     "formula.thermodynamik.schmelzwaerme"
   ]

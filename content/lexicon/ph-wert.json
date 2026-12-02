@@ -14,10 +14,14 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Der **pH-Wert** ist ein Maß für den sauren oder basischen Charakter einer wässrigen Lösung. Er ist logarithmisch definiert; eine Änderung um eine pH-Einheit entspricht einer zehnfachen Änderung der Wasserstoffionenaktivität. In SHK-Anlagen ist der pH-Wert unter anderem für Korrosionsverhalten, Heizungswasser und Wasseraufbereitung relevant; zulässige Bereiche sind nach Werkstoffen und geltenden technischen Regeln zu beurteilen.",
+  "definition": "Der **pH-Wert** gibt an, wie sauer oder basisch eine wässrige Lösung ist. Er ist logarithmisch definiert: Eine pH-Einheit mehr oder weniger bedeutet eine zehnfache Änderung der Wasserstoffionenaktivität. In SHK-Anlagen ist er unter anderem für Korrosion, Heizungswasser und Wasseraufbereitung wichtig. Welche Bereiche zulässig sind, richtet sich nach Werkstoffen und den geltenden technischen Regeln.",
   "related": [
     "lexicon.heizungswasser",
     "lexicon.korrosion",
-    "lexicon.wasseraufbereitung"
+    "lexicon.wasseraufbereitung",
+    "lexicon.ph-wert-heizungswasser",
+    "lexicon.ph-wert-trinkwasser",
+    "lexicon.ph-wert-kondensat",
+    "lexicon.ph-messgeraet"
   ]
 }

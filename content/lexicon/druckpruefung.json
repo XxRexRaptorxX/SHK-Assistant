@@ -14,10 +14,14 @@
     "normen"
   ],
   "tags": ["planung"],
-  "definition": "Eine **Druckprüfung** belastet eine Anlage oder Leitung mit einem vorgegebenen Prüfdruck, um Festigkeit oder Dichtheit nach dem dafür vorgesehenen Verfahren zu beurteilen. Wasser, Luft oder Inertgas dürfen nicht beliebig gegeneinander ausgetauscht werden, da gespeicherte Energie und Risiken stark variieren. Es gelten die spezifischen Prüfregeln des jeweiligen Systems.",
+  "definition": "Bei der **Druckprüfung** wird eine Anlage oder Leitung mit einem vorgegebenen Prüfdruck belastet, um nach dem dafür vorgesehenen Verfahren Festigkeit oder Dichtheit zu beurteilen. Wasser, Luft und Inertgas sind dabei nicht beliebig austauschbar, weil sich die gespeicherte Energie und damit die Risiken stark unterscheiden. Es gelten die Prüfregeln des jeweiligen Systems.",
   "related": [
     "lexicon.dichtheitspruefung",
     "lexicon.nenndruck",
-    "lexicon.rohrleitung"
+    "lexicon.rohrleitung",
+    "lexicon.druckpruefung-trinkwasser",
+    "lexicon.druckpruefung-kunststoffrohr",
+    "lexicon.pruefdruck",
+    "lexicon.druckpruefpumpe"
   ]
 }

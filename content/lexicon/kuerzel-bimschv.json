@@ -15,12 +15,13 @@
     "gas"
   ],
   "tags": ["heizung", "planung"],
-  "definition": "Erste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (Verordnung über kleine und mittlere Feuerungsanlagen). Sie legt unter anderem Emissionsgrenzwerte und Messpflichten für Öl-, Gas- und Festbrennstofffeuerungen fest, deren Einhaltung der Schornsteinfeger überwacht.",
+  "definition": "Die **1. BImSchV** ist die Erste Verordnung zur Durchführung des Bundes-Immissionsschutzgesetzes (Verordnung über kleine und mittlere Feuerungsanlagen). Sie legt unter anderem Emissionsgrenzwerte und Messpflichten für Öl-, Gas- und Festbrennstofffeuerungen fest. Ob sie eingehalten werden, überwacht der Schornsteinfeger.",
   "related": [
     "lexicon.abgasverlust"
   ],
   "tools": [
     "tool.abgaswerte",
-    "tool.normenfinder"
+    "tool.normenfinder",
+    "tool.bezirksschornsteinfeger"
   ]
 }

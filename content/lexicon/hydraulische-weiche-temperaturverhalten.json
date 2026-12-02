@@ -11,6 +11,12 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Temperaturverhalten der Weiche abhängig von den Volumenströmen der angeschlossenen Kreise; es kann zu Beimischung oder Rücklaufanhebung kommen. Bei annähernd gleich großen Volumenströmen auf beiden Seiten findet kaum Durchmischung statt.",
-  "related": []
+  "definition": "Wie sich die **Temperaturen in einer hydraulischen Weiche** verhalten, hängt von den Volumenströmen der angeschlossenen Kreise ab; es kann zu Beimischung oder Rücklaufanhebung kommen. Sind die Volumenströme auf beiden Seiten etwa gleich groß, mischt sich kaum etwas.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-weiche-temperaturdifferenz",
+    "lexicon.hydraulische-weiche-volumenstromverhaeltnis",
+    "lexicon.ruecklaufanhebung",
+    "lexicon.ruecklaufbeimischung"
+  ]
 }

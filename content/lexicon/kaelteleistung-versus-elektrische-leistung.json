@@ -11,6 +11,10 @@
     "kaelte"
   ],
   "tags": ["kaelte"],
-  "definition": "Kälteleistung beschreibt die Wärmeabfuhr; elektrische Leistung beschreibt den Strombedarf des Geräts. Bei Kälteanlagen sind beide Größen nicht identisch.",
-  "related": []
+  "definition": "Die **Kälteleistung** ist die abgeführte Wärme, die **elektrische Leistung** der Strombedarf des Geräts. Bei Kälteanlagen sind beide Größen nicht dasselbe.",
+  "related": [
+    "lexicon.kaelteleistung",
+    "lexicon.elektrische-leistung",
+    "lexicon.kaelteleistung-im-verhaeltnis-zur-leistungsaufnahme"
+  ]
 }

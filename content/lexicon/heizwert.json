@@ -16,7 +16,7 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "Der **Heizwert** (Hu) beschreibt die bei vollständiger Verbrennung nutzbare Wärme, wobei die Kondensationswärme des im Abgas enthaltenen Wasserdampfs nicht zurückgewonnen wird. Er dient zur energetischen Bewertung von Brennstoffen. Der Heizwert ist kleiner als der Brennwert desselben Brennstoffs.",
+  "definition": "Der **Heizwert** (Hu) ist die Wärme, die bei vollständiger Verbrennung nutzbar ist, ohne die Kondensationswärme des Wasserdampfs im Abgas zurückzugewinnen. Mit ihm bewertet man Brennstoffe energetisch. Er ist kleiner als der Brennwert desselben Brennstoffs.",
   "related": [
     "lexicon.brennwert",
     "lexicon.brennwerttechnik",
@@ -25,5 +25,8 @@
   "formulas": [
     "formula.gastechnik.heizwert-aus-brennwert",
     "formula.gastechnik.brennwert-aus-heizwert"
+  ],
+  "converters": [
+    "converter.energietraeger"
   ]
 }

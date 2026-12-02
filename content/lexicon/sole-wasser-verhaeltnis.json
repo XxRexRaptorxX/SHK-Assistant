@@ -11,6 +11,11 @@
     "kaelte"
   ],
   "tags": ["kaelte"],
-  "definition": "Mischungsverhältnis von Wasser und Frostschutzmittel in einem Solekreis. Es bestimmt den Frostschutz und wird zum Beispiel mit einem Refraktometer geprüft; ein zu hoher Glykolanteil erhöht Viskosität und Pumpenleistung.",
-  "related": []
+  "definition": "Das **Sole-Wasser-Verhältnis** ist das Mischungsverhältnis von Wasser und Frostschutzmittel im Solekreis. Es bestimmt den Frostschutz und wird z. B. mit einem Refraktometer geprüft. Ein zu hoher Glykolanteil erhöht Viskosität und Pumpenleistung.",
+  "related": [
+    "lexicon.solekonzentration",
+    "lexicon.sole",
+    "lexicon.frostschutzmittel",
+    "lexicon.viskositaet"
+  ]
 }

@@ -14,6 +14,16 @@
     "msr"
   ],
   "tags": ["heizung", "strom"],
-  "definition": "Pumpe, deren Drehzahl elektronisch verändert wird, um Förderstrom oder Differenzdruck an den Bedarf anzupassen und den Energieverbrauch zu senken. In Heizungsanlagen sind solche Hocheffizienzpumpen heute üblich; typische Regelarten sind konstanter oder proportionaler Differenzdruck.",
-  "related": []
+  "definition": "Bei einer **drehzahlgeregelten Pumpe** verstellt eine Elektronik die Drehzahl, damit Förderstrom oder Differenzdruck zum Bedarf passen und weniger Strom verbraucht wird. In Heizungsanlagen sind solche Hocheffizienzpumpen heute üblich. Typische Regelarten sind konstanter und proportionaler Differenzdruck.",
+  "related": [
+    "lexicon.umwaelzpumpe",
+    "lexicon.pumpenkennlinie",
+    "lexicon.frequenzumrichter",
+    "lexicon.differenzdruck"
+  ],
+  "formulas": [
+    "formula.hydraulik.pumpe-affinitaet-volumenstrom",
+    "formula.hydraulik.pumpe-affinitaet-foerderhoehe",
+    "formula.hydraulik.pumpe-affinitaet-leistung"
+  ]
 }

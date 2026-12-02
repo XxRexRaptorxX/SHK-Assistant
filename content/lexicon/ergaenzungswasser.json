@@ -13,6 +13,11 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Wasser, das nach der Erstbefüllung zum Ausgleich von Verlusten in eine Heizungsanlage nachgefüllt wird. Häufiges Nachfüllen kann auf Undichtigkeiten oder andere Fehler hinweisen.",
-  "related": []
+  "definition": "**Ergänzungswasser** wird nach der Erstbefüllung in eine Heizungsanlage nachgefüllt, um Verluste auszugleichen. Muss oft nachgefüllt werden, kann das auf Undichtigkeiten oder andere Fehler hinweisen.",
+  "related": [
+    "lexicon.fuellwasser",
+    "lexicon.wasser-nachfuellen-heizung",
+    "lexicon.heizungswasseraufbereitung",
+    "lexicon.vdi-2035"
+  ]
 }

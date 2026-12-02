@@ -14,6 +14,9 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Kurzzeitiger Druckstoß in einer Rohrleitung, der durch schnelle Änderung der Strömungsgeschwindigkeit entstehen kann. Er kann Geräusche und mechanische Belastungen verursachen.",
-  "related": []
+  "definition": "Ein **Wasserhammer** ist ein kurzer Druckstoß in einer Rohrleitung, der durch eine schnelle Änderung der Strömungsgeschwindigkeit entstehen kann. Er kann Geräusche und mechanische Belastungen verursachen.",
+  "related": [
+    "lexicon.druckstoss",
+    "lexicon.wasserhammerdaempfer"
+  ]
 }

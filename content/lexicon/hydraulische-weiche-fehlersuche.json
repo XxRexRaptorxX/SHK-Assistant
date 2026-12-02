@@ -12,6 +12,12 @@
     "msr"
   ],
   "tags": ["heizung"],
-  "definition": "Analyse von Temperatur- und Durchflussproblemen, die mit Weiche, Pumpen oder angeschlossenen Kreisen zusammenhängen können. Hilfreich ist ein Vergleich der Temperaturen an allen vier Anschlüssen; daraus lässt sich ablesen, in welche Richtung Wasser durch die Weiche strömt.",
-  "related": []
+  "definition": "Bei der **Fehlersuche an der hydraulischen Weiche** untersucht man Temperatur- und Durchflussprobleme, die mit Weiche, Pumpen oder angeschlossenen Kreisen zusammenhängen können. Hilfreich ist, die Temperaturen an allen vier Anschlüssen zu vergleichen: Daraus lässt sich ablesen, in welche Richtung das Wasser durch die Weiche strömt.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-weiche-fehlerbild",
+    "lexicon.hydraulische-weiche-temperaturverhalten",
+    "lexicon.hydraulische-weiche-vier-anschluesse",
+    "lexicon.fehlersuche"
+  ]
 }

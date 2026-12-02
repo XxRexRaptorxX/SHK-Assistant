@@ -13,6 +13,10 @@
     "normen"
   ],
   "tags": ["planung"],
-  "definition": "Unterlagen zu Planung, Montage, Einstellungen, Prüfungen und Betrieb einer Anlage. Sie unterstützen sicheren Betrieb, Wartung und spätere Änderungen.",
-  "related": []
+  "definition": "Die **Anlagendokumentation** umfasst die Unterlagen zu Planung, Montage, Einstellungen, Prüfungen und Betrieb einer Anlage. Sie hilft beim sicheren Betrieb, bei der Wartung und bei späteren Änderungen.",
+  "related": [
+    "lexicon.betriebsanleitung",
+    "lexicon.pruefprotokoll",
+    "lexicon.hydraulikschema"
+  ]
 }

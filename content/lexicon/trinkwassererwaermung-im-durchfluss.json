@@ -13,6 +13,14 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Erwärmung von Trinkwasser bei Bedarf während des Durchströmens eines Wärmeübertragers, ohne große Mengen Warmwasser im Trinkwasserbehälter zu speichern. Beispiele sind Durchlauferhitzer und Frischwasserstationen; wegen des geringen Wasserinhalts gilt sie als hygienisch günstig, braucht aber eine hohe momentane Leistung.",
-  "related": []
+  "definition": "Bei der **Trinkwassererwärmung im Durchfluss** wird das Trinkwasser erst bei Bedarf erwärmt, während es durch einen Wärmeübertrager strömt; große Mengen Warmwasser werden nicht gespeichert. Beispiele sind Durchlauferhitzer und Frischwasserstationen. Wegen des geringen Wasserinhalts gilt das als hygienisch günstig, braucht aber eine hohe momentane Leistung.",
+  "related": [
+    "lexicon.durchlauferhitzer",
+    "lexicon.frischwasserstation",
+    "lexicon.hygienespeicher",
+    "lexicon.trinkwassererwaermer"
+  ],
+  "formulas": [
+    "formula.thermodynamik.waermeleistung-aus-masse"
+  ]
 }

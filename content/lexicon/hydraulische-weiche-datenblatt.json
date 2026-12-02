@@ -11,6 +11,12 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Technisches Dokument mit Leistungsdaten, Abmessungen und Betriebsgrenzen einer Weiche. Es nennt zum Beispiel den maximalen Volumenstrom, die Anschlussgrößen, den zulässigen Betriebsdruck und die maximale Temperatur und ist Grundlage für Auswahl und Einbau.",
-  "related": []
+  "definition": "Das **Datenblatt einer hydraulischen Weiche** enthält Leistungsdaten, Abmessungen und Betriebsgrenzen, z. B. maximalen Volumenstrom, Anschlussgrößen, zulässigen Betriebsdruck und Höchsttemperatur. Es ist die Grundlage für Auswahl und Einbau.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-weiche-herstellerdaten",
+    "lexicon.hydraulische-weiche-maximaler-volumenstrom",
+    "lexicon.hydraulische-weiche-maximaler-betriebsdruck",
+    "lexicon.hydraulische-weiche-maximale-temperatur"
+  ]
 }

@@ -11,6 +11,11 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Behandlung von Wasser zur Änderung bestimmter Eigenschaften. Sie muss für den jeweiligen Einsatz geeignet und mit den Trinkwasseranforderungen vereinbar sein.",
-  "related": []
+  "definition": "Bei der **Wasseraufbereitung für Trinkwasser** werden bestimmte Eigenschaften des Wassers verändert. Das Verfahren muss für den Einsatz geeignet und mit den Trinkwasseranforderungen vereinbar sein.",
+  "related": [
+    "lexicon.wasseraufbereitung",
+    "lexicon.wasserenthaertung",
+    "lexicon.trinkwasserfilter",
+    "lexicon.trinkwasserverordnung"
+  ]
 }

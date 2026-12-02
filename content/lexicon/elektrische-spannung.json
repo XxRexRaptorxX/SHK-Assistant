@@ -15,7 +15,7 @@
     "physik"
   ],
   "tags": ["strom"],
-  "definition": "**Elektrische Spannung** ist eine Grundgröße der Elektrotechnik; sie treibt den elektrischen Strom durch einen Stromkreis. Formelzeichen U, Einheit Volt (V).",
+  "definition": "Die **elektrische Spannung** ist eine Grundgröße der Elektrotechnik. Sie treibt den Strom durch einen Stromkreis. Formelzeichen U, Einheit Volt (V).",
   "related": [
     "lexicon.elektrische-stromstaerke",
     "lexicon.elektrischer-widerstand",
@@ -23,5 +23,8 @@
   ],
   "formulas": [
     "formula.elektrotechnik.ohmsches-gesetz-spannung"
+  ],
+  "converters": [
+    "converter.spannung"
   ]
 }

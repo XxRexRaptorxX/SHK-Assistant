@@ -13,6 +13,14 @@
     "kaelte"
   ],
   "tags": ["kaelte"],
-  "definition": "Temperaturdifferenz zwischen dem tatsächlichen gasförmigen Kältemittelzustand und der Sättigungstemperatur beim gleichen Druck. Sie wird am Verdampferausgang gemessen und zeigt, ob der Verdichter sicher nur gasförmiges Kältemittel ansaugt; thermostatische und elektronische Expansionsventile regeln auf sie.",
-  "related": []
+  "definition": "Die **Überhitzung** des Kältemittels ist der Temperaturunterschied zwischen dem gasförmigen Kältemittel und seiner Sättigungstemperatur beim selben Druck. Man misst sie am Verdampferausgang; sie zeigt, ob der Verdichter sicher nur gasförmiges Kältemittel ansaugt. Thermostatische und elektronische Expansionsventile regeln auf diesen Wert.",
+  "related": [
+    "lexicon.ueberhitzung",
+    "lexicon.kaeltemittelunterkuehlung",
+    "lexicon.expansionsventil",
+    "lexicon.verdampfer"
+  ],
+  "tools": [
+    "tool.kaeltemittel-dampfdruck"
+  ]
 }

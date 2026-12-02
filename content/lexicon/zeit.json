@@ -13,9 +13,16 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "**Zeit** ist die physikalische Größe für die Dauer und Abfolge von Vorgängen. Ihre SI-Einheit ist die Sekunde (s); gebräuchlich sind außerdem Minute und Stunde.",
-  "related": [],
+  "definition": "Die **Zeit** ist die physikalische Größe für Dauer und Abfolge von Vorgängen. Ihre SI-Einheit ist die Sekunde (s); gebräuchlich sind außerdem Minute und Stunde.",
+  "related": [
+    "lexicon.sekunde",
+    "lexicon.minute",
+    "lexicon.stunde"
+  ],
   "formulas": [
     "formula.hydraulik.ausflusszeit"
+  ],
+  "converters": [
+    "converter.zeit"
   ]
 }

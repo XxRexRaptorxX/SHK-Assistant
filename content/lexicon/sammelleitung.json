@@ -13,10 +13,15 @@
     "abwasser"
   ],
   "tags": ["sanitaer", "abwasser"],
-  "definition": "Eine **Sammelleitung** nimmt Abwasser aus mehreren Anschluss- oder Fallleitungen auf und führt es weiter. Sie verläuft innerhalb oder außerhalb des Gebäudes und muss auf die angeschlossenen Abflüsse ausgelegt sein. Gefälle, Füllungsgrad, Lüftung und Zugänglichkeit für Reinigung sind entscheidend.",
+  "definition": "Eine **Sammelleitung** nimmt das Abwasser aus mehreren Anschluss- oder Fallleitungen auf und leitet es weiter. Sie verläuft innerhalb oder außerhalb des Gebäudes und muss für die angeschlossenen Abflüsse bemessen sein. Entscheidend sind Gefälle, Füllungsgrad, Lüftung und Zugänglichkeit für die Reinigung.",
   "related": [
     "lexicon.abwasserleitung",
     "lexicon.fallleitung",
-    "lexicon.grundleitung"
+    "lexicon.grundleitung",
+    "lexicon.gefaelle"
+  ],
+  "tools": [
+    "tool.abwasser-dimensionierung",
+    "tool.abwasser-leitungsfuehrung"
   ]
 }

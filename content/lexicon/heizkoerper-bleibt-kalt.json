@@ -11,6 +11,12 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Symptom, bei dem ein Heizkörper nicht oder unzureichend warm wird. Mögliche Ursachen sind fehlender Durchfluss, Luft, Ventilprobleme oder eine zu niedrige Vorlauftemperatur; die Diagnose erfordert Messungen.",
-  "related": []
+  "definition": "Wenn ein **Heizkörper kalt bleibt** oder nicht richtig warm wird, kann das an fehlendem Durchfluss, Luft, einem Ventilproblem oder einer zu niedrigen Vorlauftemperatur liegen. Die Ursache findet man nur mit Messungen.",
+  "related": [
+    "lexicon.heizkoerper",
+    "lexicon.thermostatventil",
+    "lexicon.entluefter",
+    "lexicon.hydraulischer-abgleich",
+    "lexicon.fehlersuche"
+  ]
 }

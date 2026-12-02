@@ -11,6 +11,13 @@
     "einheiten"
   ],
   "tags": ["allgemein"],
-  "definition": "SI-Einheit der thermodynamischen Temperatur, Symbol K. Temperaturdifferenzen werden häufig in Kelvin angegeben.",
-  "related": []
+  "definition": "**Kelvin** (K) ist die SI-Einheit der thermodynamischen Temperatur. Temperaturdifferenzen gibt man meist in Kelvin an.",
+  "related": [
+    "lexicon.grad-celsius",
+    "lexicon.temperaturdifferenz",
+    "lexicon.temperatur"
+  ],
+  "converters": [
+    "converter.temperatur"
+  ]
 }

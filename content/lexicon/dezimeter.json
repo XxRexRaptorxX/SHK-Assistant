@@ -17,5 +17,8 @@
   "definition": "**Dezimeter** (dm) ist eine Einheit für die Länge. 1 dm = 0,1 m.",
   "related": [
     "lexicon.meter"
+  ],
+  "converters": [
+    "converter.laenge"
   ]
 }

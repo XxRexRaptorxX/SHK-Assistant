@@ -11,6 +11,11 @@
     "lueftung"
   ],
   "tags": ["lueftung"],
-  "definition": "Kennwert für die Luftwechselrate eines Gebäudes bei einer Druckdifferenz von 50 Pa im Rahmen einer Luftdichtheitsmessung. Er gibt an, wie oft das Luftvolumen des Gebäudes bei 50 Pa Druckdifferenz pro Stunde ausgetauscht wird; Anforderungen dazu enthält das Gebäudemodernisierungsgesetz (GModG, früher GEG).",
-  "related": []
+  "definition": "Der **n50-Wert** gibt an, wie oft das Luftvolumen eines Gebäudes bei 50 Pa Druckdifferenz pro Stunde ausgetauscht wird. Er wird bei der Luftdichtheitsmessung ermittelt. Anforderungen dazu enthält das Gebäudemodernisierungsgesetz (GModG, früher GEG).",
+  "related": [
+    "lexicon.blower-door-test",
+    "lexicon.luftdichtheit",
+    "lexicon.luftwechselrate",
+    "lexicon.gebaeudeenergiegesetz"
+  ]
 }

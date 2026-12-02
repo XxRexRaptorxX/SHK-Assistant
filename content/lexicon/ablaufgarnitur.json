@@ -15,10 +15,12 @@
     "abwasser"
   ],
   "tags": ["sanitaer", "abwasser"],
-  "definition": "Eine **Ablaufgarnitur** verbindet den Ablauf eines Sanitärobjekts mit dem nachgeschalteten Abwassersystem und kann je nach Bauart ein Verschluss- oder Betätigungselement enthalten. Sie muss zur Objektgeometrie passen und dicht montiert werden. Der Geruchsverschluss ist ein separates oder integriertes Funktionselement.",
+  "definition": "Die **Ablaufgarnitur** verbindet den Ablauf eines Sanitärobjekts mit dem Abwassersystem dahinter. Je nach Bauart hat sie ein Verschluss- oder Betätigungselement. Sie muss zur Form des Objekts passen und dicht montiert sein. Der Geruchsverschluss ist ein eigenes Funktionselement, das separat oder in die Garnitur eingebaut sein kann.",
   "related": [
     "lexicon.waschtisch",
     "lexicon.geruchsverschluss",
-    "lexicon.abwasserleitung"
+    "lexicon.abwasserleitung",
+    "lexicon.siphon",
+    "lexicon.sanitaerobjekt"
   ]
 }

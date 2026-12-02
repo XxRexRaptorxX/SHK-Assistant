@@ -15,6 +15,11 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Armatur, die angesammelte Luft aus einem wasserführenden System selbsttätig abführt. Einbauort und Wartung müssen zur Herstelleranleitung passen.",
-  "related": []
+  "definition": "Ein **automatischer Entlüfter** ist eine Armatur, die angesammelte Luft selbsttätig aus einem wasserführenden System ablässt. Einbauort und Wartung richten sich nach der Herstelleranleitung.",
+  "related": [
+    "lexicon.schnellentluefter",
+    "lexicon.entluefter",
+    "lexicon.luftabscheider",
+    "lexicon.entgasung"
+  ]
 }

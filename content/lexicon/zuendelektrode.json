@@ -13,8 +13,12 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "Bauteil, das bei entsprechenden Brennern einen elektrischen Funken zur Zündung des Brennstoff-Luft-Gemischs erzeugt. Sie wird von einem Zündtrafo mit Hochspannung versorgt; Elektrodenabstand und Verschmutzung beeinflussen die Zündsicherheit.",
-  "related": [],
+  "definition": "Die **Zündelektrode** erzeugt bei Brennern mit Funkenzündung den Funken, der das Brennstoff-Luft-Gemisch entzündet. Ein Zündtrafo versorgt sie mit Hochspannung. Elektrodenabstand und Verschmutzung beeinflussen, wie zuverlässig gezündet wird.",
+  "related": [
+    "lexicon.ionisationselektrode",
+    "lexicon.vorzuendzeit",
+    "lexicon.brenner"
+  ],
   "tools": [
     "tool.feuerungsautomat-startablauf"
   ]

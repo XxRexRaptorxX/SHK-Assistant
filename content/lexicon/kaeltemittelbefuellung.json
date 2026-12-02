@@ -13,6 +13,11 @@
     "kaelte"
   ],
   "tags": ["kaelte"],
-  "definition": "Einbringen einer vorgegebenen Kältemittelmasse in einen Kältekreislauf unter Einhaltung der Herstellervorgaben und Sicherheitsanforderungen. Befüllt wird meist nach Gewicht mit einer Waage, nachdem der Kreis evakuiert und auf Dichtheit geprüft wurde.",
-  "related": []
+  "definition": "Bei der **Kältemittelbefüllung** wird eine vorgegebene Kältemittelmasse nach Herstellervorgaben und Sicherheitsanforderungen in den Kältekreislauf eingebracht. Meist befüllt man nach Gewicht mit einer Waage, nachdem der Kreis evakuiert und auf Dichtheit geprüft wurde.",
+  "related": [
+    "lexicon.kaeltemittel-fuellmenge",
+    "lexicon.vakuumpumpe",
+    "lexicon.dichtheitspruefung",
+    "lexicon.kaeltekreislauf"
+  ]
 }

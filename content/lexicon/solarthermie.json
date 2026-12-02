@@ -15,11 +15,14 @@
     "solar"
   ],
   "tags": ["heizung", "solar"],
-  "definition": "**Solarthermie** nutzt Sonnenstrahlung zur Erwärmung eines Wärmeträgers, häufig für Trinkwarmwasser und zur Heizungsunterstützung. Eine typische Anlage besteht aus Kollektor, Solarkreis, Pumpe, Regelung, Wärmetauscher und Speicher. Ertrag und Betrieb hängen unter anderem von Einstrahlung, Kollektortemperatur, Ausrichtung und Speicherführung ab.",
+  "definition": "**Solarthermie** erwärmt mit Sonnenstrahlung einen Wärmeträger, häufig für Trinkwarmwasser und zur Heizungsunterstützung. Eine typische Anlage besteht aus Kollektor, Solarkreis, Pumpe, Regelung, Wärmetauscher und Speicher. Ertrag und Betrieb hängen unter anderem von Einstrahlung, Kollektortemperatur, Ausrichtung und Speicherführung ab.",
   "related": [
     "lexicon.solarkollektor",
     "lexicon.pufferspeicher",
-    "lexicon.waermetraeger"
+    "lexicon.waermetraeger",
+    "lexicon.solarstation",
+    "lexicon.photovoltaik",
+    "lexicon.kombispeicher"
   ],
   "tools": [
     "tool.solar-auslegung",

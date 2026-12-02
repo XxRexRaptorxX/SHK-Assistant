@@ -13,6 +13,10 @@
     "kaelte"
   ],
   "tags": ["kaelte"],
-  "definition": "Anteil eines Frostschutzmittels oder gelösten Stoffes im Solemedium. Sie beeinflusst Gefrierpunkt, Viskosität, Wärmekapazität und Pumpenbedarf.",
-  "related": []
+  "definition": "Die **Solekonzentration** ist der Anteil des Frostschutzmittels oder eines gelösten Stoffes in der Sole. Sie beeinflusst Gefrierpunkt, Viskosität, Wärmekapazität und Pumpenbedarf.",
+  "related": [
+    "lexicon.sole-wasser-verhaeltnis",
+    "lexicon.sole",
+    "lexicon.frostschutzmittel"
+  ]
 }

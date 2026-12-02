@@ -17,5 +17,8 @@
   "definition": "**Kiloamperestunde** (kAh) ist eine Einheit für die elektrische Ladung. 1 kAh = 3.600.000 C.",
   "related": [
     "lexicon.coulomb"
+  ],
+  "converters": [
+    "converter.ladung"
   ]
 }

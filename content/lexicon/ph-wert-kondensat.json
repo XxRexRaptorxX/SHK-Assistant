@@ -11,6 +11,10 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "pH-Wert des bei Kondensation entstandenen Wassers. Kondensat aus Verbrennungsabgasen kann aufgrund gelöster Bestandteile sauer sein.",
-  "related": []
+  "definition": "Der **pH-Wert des Kondensats** ist der pH-Wert des Wassers, das bei der Kondensation entsteht. Kondensat aus Verbrennungsabgasen kann wegen gelöster Bestandteile sauer sein.",
+  "related": [
+    "lexicon.ph-wert",
+    "lexicon.kondensat-aus-brennwertgeraet",
+    "lexicon.kondensatneutralisation"
+  ]
 }

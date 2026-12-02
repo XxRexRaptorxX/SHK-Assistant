@@ -13,6 +13,10 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Fachgebiet zur Erzeugung, Verteilung und Abgabe von Wärme in Gebäuden und Prozessen. Sie ist Teil der technischen Gebäudeausrüstung und eng mit Sanitär-, Lüftungs- und Klimatechnik verbunden.",
-  "related": []
+  "definition": "Die **Heizungstechnik** befasst sich damit, wie Wärme in Gebäuden und Prozessen erzeugt, verteilt und abgegeben wird. Sie gehört zur technischen Gebäudeausrüstung und hängt eng mit Sanitär-, Lüftungs- und Klimatechnik zusammen.",
+  "related": [
+    "lexicon.heizungsanlage",
+    "lexicon.tga",
+    "lexicon.shk"
+  ]
 }

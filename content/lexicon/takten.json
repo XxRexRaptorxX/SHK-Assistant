@@ -13,6 +13,11 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Häufiges Ein- und Ausschalten eines Wärmeerzeugers in kurzen Abständen. Es kann unter anderem bei Überdimensionierung, geringer Wärmeabnahme oder ungeeigneter Regelung auftreten.",
-  "related": []
+  "definition": "Beim **Takten** schaltet ein Wärmeerzeuger in kurzen Abständen häufig ein und aus. Ursachen können unter anderem Überdimensionierung, geringe Wärmeabnahme oder eine ungeeignete Regelung sein.",
+  "related": [
+    "lexicon.modulation",
+    "lexicon.hysterese",
+    "lexicon.pufferspeicher",
+    "lexicon.jahresnutzungsgrad"
+  ]
 }

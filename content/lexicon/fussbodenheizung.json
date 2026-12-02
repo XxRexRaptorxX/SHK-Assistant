@@ -15,12 +15,16 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Eine **Fußbodenheizung** ist eine Flächenheizung, bei der Heizrohre oder elektrische Heizelemente im Fußbodenaufbau liegen. Wassergeführte Systeme arbeiten aufgrund der großen Übertragungsfläche oft mit niedrigen Vorlauftemperaturen. Estrich und Bodenbelag beeinflussen Wärmeabgabe und Reaktionszeit.",
+  "definition": "Die **Fußbodenheizung** ist eine Flächenheizung, bei der Heizrohre oder elektrische Heizelemente im Fußbodenaufbau liegen. Wassergeführte Systeme kommen wegen der großen Übertragungsfläche oft mit niedrigen Vorlauftemperaturen aus. Estrich und Bodenbelag beeinflussen Wärmeabgabe und Reaktionszeit.",
   "related": [
     "lexicon.heizflaeche",
     "lexicon.heizkreis",
     "lexicon.mischer",
-    "lexicon.hydraulischer-abgleich"
+    "lexicon.hydraulischer-abgleich",
+    "lexicon.verlegeabstand-fussbodenheizung",
+    "lexicon.stellantrieb-fussbodenheizung",
+    "lexicon.heizkreisverteiler",
+    "lexicon.niedertemperaturheizung"
   ],
   "tools": [
     "tool.fbh-rohrlaenge"

@@ -13,6 +13,11 @@
     "lueftung"
   ],
   "tags": ["lueftung"],
-  "definition": "Luft, die nach einer Lüftungsanlage ins Freie abgegeben wird. Vorher kann ihr über eine Wärmerückgewinnung Energie entzogen werden; die Fortluftöffnung ist so anzuordnen, dass die Luft nicht wieder angesaugt wird.",
-  "related": []
+  "definition": "**Fortluft** ist die Luft, die eine Lüftungsanlage ins Freie abgibt. Vorher kann ihr eine Wärmerückgewinnung Energie entziehen. Die Fortluftöffnung so anordnen, dass die Luft nicht wieder angesaugt wird.",
+  "related": [
+    "lexicon.abluft",
+    "lexicon.aussenluft",
+    "lexicon.zuluft",
+    "lexicon.waermerueckgewinnung"
+  ]
 }

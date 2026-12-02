@@ -14,11 +14,17 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "**Trinkwasserhygiene** umfasst Maßnahmen, die die Qualität des Trinkwassers in der Installation erhalten und gesundheitlich relevante Vermehrung oder Einträge von Mikroorganismen begrenzen. Wesentlich sind unter anderem bestimmungsgemäßer Betrieb, Vermeidung stagnierender Leitungsabschnitte, geeignete Temperaturen und fachgerechte Wartung. Die konkreten Anforderungen ergeben sich aus Trinkwasserrecht und technischen Regeln.",
+  "definition": "Die **Trinkwasserhygiene** umfasst alles, was die Qualität des Trinkwassers in der Installation erhält und begrenzt, dass sich gesundheitlich relevante Mikroorganismen vermehren oder eingetragen werden. Wesentlich sind unter anderem bestimmungsgemäßer Betrieb, keine stagnierenden Leitungsabschnitte, geeignete Temperaturen und fachgerechte Wartung. Die konkreten Anforderungen ergeben sich aus Trinkwasserrecht und technischen Regeln.",
   "related": [
     "lexicon.trinkwasser",
     "lexicon.legionellen",
     "lexicon.zirkulationsleitung",
-    "lexicon.biofilm"
+    "lexicon.biofilm",
+    "lexicon.stagnation",
+    "lexicon.trinkwasserverordnung",
+    "lexicon.thermische-desinfektion"
+  ],
+  "tools": [
+    "tool.trinkwasser-temperaturen"
   ]
 }

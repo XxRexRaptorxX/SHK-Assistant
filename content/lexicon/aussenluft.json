@@ -14,10 +14,12 @@
     "lueftung"
   ],
   "tags": ["lueftung"],
-  "definition": "**Außenluft** ist Luft, die von außerhalb des Gebäudes angesaugt und einer Lüftungsanlage zugeführt wird. Ansaugstelle und Luftführung müssen Verunreinigungsquellen, Kurzschlussströmungen und ungünstige Wetterbedingungen berücksichtigen. Außenluft ist nicht automatisch frei von Partikeln oder gasförmigen Verunreinigungen.",
+  "definition": "**Außenluft** wird von außerhalb des Gebäudes angesaugt und einer Lüftungsanlage zugeführt. Ansaugstelle und Luftführung müssen so geplant sein, dass Verunreinigungsquellen, Kurzschlussströmungen und ungünstiges Wetter berücksichtigt sind. Auch Außenluft kann Partikel und gasförmige Verunreinigungen enthalten.",
   "related": [
     "lexicon.lueftungsanlage",
     "lexicon.luftfilter",
-    "lexicon.raumluftqualitaet"
+    "lexicon.raumluftqualitaet",
+    "lexicon.zuluft",
+    "lexicon.fortluft"
   ]
 }

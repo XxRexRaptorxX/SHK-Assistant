@@ -17,5 +17,8 @@
   "definition": "**Gon (Neugrad)** (gon) ist eine Einheit für Winkel. 1 gon = 0,9 °.",
   "related": [
     "lexicon.grad"
+  ],
+  "converters": [
+    "converter.winkel"
   ]
 }

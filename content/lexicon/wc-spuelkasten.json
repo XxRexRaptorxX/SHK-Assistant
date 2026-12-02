@@ -15,8 +15,10 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer"],
-  "definition": "Ein **WC-Spülkasten** speichert eine begrenzte Wassermenge und gibt sie zur Spülung des WCs frei. Ein Füllventil regelt die Wiederbefüllung, ein Ablauf- beziehungsweise Spülventil die Entleerung. Undichte Ventile können zu dauerhaftem Wasserverlust führen.",
+  "definition": "Ein **WC-Spülkasten** speichert eine begrenzte Wassermenge und gibt sie zum Spülen des WCs frei. Ein Füllventil regelt das Nachfüllen, ein Ablauf- bzw. Spülventil das Entleeren. Undichte Ventile können dauerhaft Wasser verlieren lassen.",
   "related": [
-    "lexicon.wc"
+    "lexicon.wc",
+    "lexicon.spuelkasten",
+    "lexicon.unterputz-spuelkasten"
   ]
 }

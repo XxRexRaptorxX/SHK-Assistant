@@ -13,6 +13,10 @@
     "kaelte"
   ],
   "tags": ["kaelte"],
-  "definition": "Gerät, das Kältemittel aus einer Anlage absaugt und in einen geeigneten Behälter überführt. Es besitzt einen eigenen Verdichter und fördert das Kältemittel in zugelassene Recyclingflaschen, die nicht überfüllt werden dürfen.",
-  "related": []
+  "definition": "Das **Kältemittelrückgewinnungsgerät** saugt Kältemittel aus einer Anlage ab und füllt es in einen geeigneten Behälter. Es hat einen eigenen Verdichter und fördert das Kältemittel in zugelassene Recyclingflaschen, die nicht überfüllt werden dürfen.",
+  "related": [
+    "lexicon.kaeltemittelrueckgewinnung",
+    "lexicon.kaeltemittelrueckgewinnungspflicht",
+    "lexicon.vakuumpumpe"
+  ]
 }

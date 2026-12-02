@@ -14,10 +14,12 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Ein **Wärmezähler** misst die in einem Heiz- oder Kühlkreislauf übertragene thermische Energie. Er kombiniert dazu üblicherweise einen Volumen- oder Durchflusssensor mit Temperaturmessung und einem Rechenwerk. Die Begriffe Wärmezähler und Wärmemengenzähler werden in der Praxis häufig synonym verwendet.",
+  "definition": "Ein **Wärmezähler** misst die Wärme, die in einem Heiz- oder Kühlkreislauf übertragen wird. Dazu kombiniert er meist einen Volumen- oder Durchflusssensor mit Temperaturmessung und einem Rechenwerk. In der Praxis verwendet man Wärmezähler und Wärmemengenzähler häufig gleichbedeutend.",
   "related": [
     "lexicon.waermemengenzaehler",
     "lexicon.volumenstrom",
-    "lexicon.temperaturdifferenz"
+    "lexicon.temperaturdifferenz",
+    "lexicon.waermemengenzaehler-berechnen",
+    "lexicon.waermemengenzaehler-fuehlerpaar"
   ]
 }

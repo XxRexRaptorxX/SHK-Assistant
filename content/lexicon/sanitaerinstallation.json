@@ -13,6 +13,12 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Gesamtheit der Trinkwasser-, Warmwasser- und Entwässerungsleitungen sowie zugehöriger Armaturen und Sanitärobjekte eines Gebäudes. Maßgeblich sind unter anderem DIN EN 806 und DIN 1988 für Trinkwasser sowie DIN EN 12056 und DIN 1986-100 für die Entwässerung.",
-  "related": []
+  "definition": "Zur **Sanitärinstallation** gehören alle Trinkwasser-, Warmwasser- und Entwässerungsleitungen eines Gebäudes mit den zugehörigen Armaturen und Sanitärobjekten. Maßgeblich sind unter anderem DIN EN 806 und DIN 1988 für Trinkwasser sowie DIN EN 12056 und DIN 1986-100 für die Entwässerung.",
+  "related": [
+    "lexicon.trinkwasserinstallation",
+    "lexicon.entwaesserung",
+    "lexicon.sanitaerobjekt",
+    "lexicon.din-en-806",
+    "lexicon.din-1988"
+  ]
 }

@@ -13,6 +13,10 @@
     "abwasser"
   ],
   "tags": ["sanitaer", "abwasser"],
-  "definition": "Entwässerungsbauteil in Bodenflächen, das Wasser aufnimmt und in das Entwässerungssystem führt. Er enthält meist einen Geruchsverschluss; Anforderungen und Prüfverfahren legt DIN EN 1253 fest.",
-  "related": []
+  "definition": "Ein **Bodenablauf** nimmt Wasser von Bodenflächen auf und leitet es ins Entwässerungssystem. Meist hat er einen Geruchsverschluss. Anforderungen und Prüfverfahren legt DIN EN 1253 fest.",
+  "related": [
+    "lexicon.geruchsverschluss",
+    "lexicon.duschrinne",
+    "lexicon.entwaesserung"
+  ]
 }

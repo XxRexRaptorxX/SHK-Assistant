@@ -17,5 +17,8 @@
   "definition": "**Quadratzoll** (in²) ist eine Einheit für die Fläche. 1 in² = 0,00064516 m².",
   "related": [
     "lexicon.quadratmeter"
+  ],
+  "converters": [
+    "converter.flaeche"
   ]
 }

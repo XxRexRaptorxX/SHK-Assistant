@@ -12,6 +12,11 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Rücklaufanschluss einer hydraulischen Weiche, über den abgekühltes Medium aus dem Kreis zurückgeführt wird. Auf der Verbraucherseite strömt das abgekühlte Wasser in die Weiche, auf der Erzeugerseite verlässt es sie zum Wärmeerzeuger.",
-  "related": []
+  "definition": "Über den **Rücklaufanschluss der hydraulischen Weiche** kommt das abgekühlte Wasser zurück. Auf der Verbraucherseite strömt es in die Weiche, auf der Erzeugerseite verlässt es sie zum Wärmeerzeuger.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-weiche-vorlauf",
+    "lexicon.hydraulische-weiche-vier-anschluesse",
+    "lexicon.ruecklauftemperatur"
+  ]
 }

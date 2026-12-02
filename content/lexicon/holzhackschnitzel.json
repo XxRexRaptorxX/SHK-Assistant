@@ -29,5 +29,9 @@
   ],
   "tools": [
     "tool.heizkostenvergleich"
+  ],
+  "converters": [
+    "converter.energietraeger",
+    "converter.holzmasse"
   ]
 }

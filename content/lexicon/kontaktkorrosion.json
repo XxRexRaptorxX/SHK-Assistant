@@ -15,10 +15,15 @@
     "werkstoffe"
   ],
   "tags": ["allgemein"],
-  "definition": "**Kontaktkorrosion** kann auftreten, wenn unterschiedliche Metalle elektrisch leitend miteinander verbunden sind und ein Elektrolyt vorhanden ist. Dabei kann das unedlere Metall verstärkt angegriffen werden. Bei Trinkwasserinstallationen sind Werkstoffkombinationen, Fließregel und die einschlägigen technischen Regeln zu beachten.",
+  "definition": "**Kontaktkorrosion** kann auftreten, wenn verschiedene Metalle elektrisch leitend verbunden sind und ein Elektrolyt vorhanden ist. Dann kann das unedlere Metall verstärkt angegriffen werden. In Trinkwasserinstallationen auf Werkstoffkombinationen, Fließregel und die einschlägigen technischen Regeln achten.",
   "related": [
     "lexicon.korrosion",
     "lexicon.edelstahlrohr",
-    "lexicon.kupferrohr"
+    "lexicon.kupferrohr",
+    "lexicon.werkstoffvertraeglichkeit",
+    "lexicon.korrosionsschutz"
+  ],
+  "tools": [
+    "tool.metalle"
   ]
 }

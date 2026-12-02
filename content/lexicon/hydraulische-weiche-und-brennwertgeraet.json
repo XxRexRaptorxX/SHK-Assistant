@@ -13,6 +13,11 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "Bei Brennwertsystemen müssen Volumenströme und Rücklauftemperaturen abgestimmt werden, damit unnötige Rücklaufbeimischung und Effizienzverluste vermieden werden. Strömt Vorlaufwasser über die Weiche in den Rücklauf, steigt die Rücklauftemperatur und die Brennwertnutzung sinkt; der Erzeugervolumenstrom sollte daher nicht größer als nötig sein.",
-  "related": []
+  "definition": "Bei **Brennwertgeräten mit hydraulischer Weiche** müssen Volumenströme und Rücklauftemperaturen aufeinander abgestimmt sein, damit kein unnötiges Rücklaufwasser beigemischt wird und keine Effizienz verloren geht. Strömt Vorlaufwasser über die Weiche in den Rücklauf, steigt die Rücklauftemperatur und die Brennwertnutzung sinkt. Der Erzeugervolumenstrom sollte daher nicht größer als nötig sein.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.brennwertkessel",
+    "lexicon.ruecklauftemperatur",
+    "lexicon.hydraulische-weiche-einregulierung"
+  ]
 }

@@ -14,10 +14,15 @@
     "abwasser"
   ],
   "tags": ["sanitaer", "abwasser"],
-  "definition": "Eine **Belüftungsleitung** führt Luft in oder aus einem Entwässerungssystem, damit Druckschwankungen begrenzt und Geruchsverschlüsse geschützt werden. Sie unterstützt die Funktion des Abwassernetzes, ist aber nicht mit einer Raumlüftungsleitung gleichzusetzen. Dimensionierung und Führung richten sich nach dem Entwässerungssystem und den geltenden Regeln.",
+  "definition": "Eine **Belüftungsleitung** führt Luft in ein Entwässerungssystem oder aus ihm heraus. Das begrenzt Druckschwankungen und schützt die Geruchsverschlüsse. Mit einer Leitung der Raumlüftung hat sie nichts zu tun. Bemessung und Führung richten sich nach dem Entwässerungssystem und den geltenden Regeln.",
   "related": [
     "lexicon.fallleitung",
     "lexicon.geruchsverschluss",
-    "lexicon.abwasserleitung"
+    "lexicon.abwasserleitung",
+    "lexicon.vakuumbrecher"
+  ],
+  "tools": [
+    "tool.belueftung-anschlussleitung",
+    "tool.abwasser-leitungsfuehrung"
   ]
 }

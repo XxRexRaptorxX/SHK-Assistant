@@ -15,11 +15,18 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "Messgerät für das Abgas von Feuerstätten, z. B. für Sauerstoff, Kohlenmonoxid und Abgastemperatur, aus denen Kenngrößen wie der Abgasverlust berechnet werden.",
+  "definition": "Mit dem **Abgasmessgerät** misst man das Abgas von Feuerstätten, z. B. Sauerstoff, Kohlenmonoxid und Abgastemperatur. Aus diesen Werten berechnet das Gerät Kenngrößen wie den Abgasverlust.",
   "related": [
-    "lexicon.abgasverlust"
+    "lexicon.abgasverlust",
+    "lexicon.abgas",
+    "lexicon.kohlenmonoxid",
+    "lexicon.luftzahl-lambda"
   ],
   "tools": [
     "tool.abgaswerte"
+  ],
+  "formulas": [
+    "formula.abgastechnik.abgasverlust",
+    "formula.abgastechnik.luftzahl"
   ]
 }

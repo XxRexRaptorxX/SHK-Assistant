@@ -15,10 +15,12 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "Ein **modulierender Brenner** kann seine Leistung innerhalb eines vorgegebenen Bereichs an den aktuellen Wärmebedarf anpassen. Dadurch lassen sich häufiges Ein- und Ausschalten und unnötige Temperaturüberschwinger reduzieren. Die Mindestleistung und die Regelungsstrategie bleiben für die reale Effizienz entscheidend.",
+  "definition": "Ein **modulierender Brenner** passt seine Leistung innerhalb eines vorgegebenen Bereichs an den aktuellen Wärmebedarf an. So schaltet er seltener ein und aus und die Temperatur schießt weniger über. Wie effizient er tatsächlich arbeitet, hängt weiterhin entscheidend von der Mindestleistung und der Regelstrategie ab.",
   "related": [
     "lexicon.brenner",
     "lexicon.heizlast",
-    "lexicon.regelungstechnik"
+    "lexicon.regelungstechnik",
+    "lexicon.modulation",
+    "lexicon.takten"
   ]
 }

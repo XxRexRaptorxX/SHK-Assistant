@@ -14,10 +14,12 @@
     "physik"
   ],
   "tags": ["strom"],
-  "definition": "**Scheinleistung** wird aus den Effektivwerten von Spannung und Stromstärke gebildet und setzt sich aus Wirk- und Blindleistung zusammen. Sie ist für die Auslegung von Leitungen und Bauteilen maßgebend und wird in Voltampere (VA) angegeben.",
+  "definition": "Die **Scheinleistung** wird aus den Effektivwerten von Spannung und Stromstärke gebildet und setzt sich aus Wirk- und Blindleistung zusammen. Nach ihr legt man Leitungen und Bauteile aus; angegeben wird sie in Voltampere (VA).",
   "related": [
     "lexicon.wirkleistung",
-    "lexicon.leistungsfaktor"
+    "lexicon.leistungsfaktor",
+    "lexicon.elektrische-leistung",
+    "lexicon.verkettungsfaktor"
   ],
   "formulas": [
     "formula.elektrotechnik.drehstromleistung"

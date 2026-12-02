@@ -13,6 +13,10 @@
     "abwasser"
   ],
   "tags": ["sanitaer", "abwasser"],
-  "definition": "Entwässerungsbauteil im Duschbereich, das Wasser aufnimmt und in die Abwasserleitung ableitet. Sie ist linienförmig und ermöglicht bodengleiche Duschen; Gefälle und Abdichtung zum Bauwerk müssen sorgfältig ausgeführt werden.",
-  "related": []
+  "definition": "Eine **Duschrinne** ist ein linienförmiger Ablauf im Duschbereich, der das Wasser aufnimmt und in die Abwasserleitung leitet. Mit ihr lassen sich bodengleiche Duschen bauen. Gefälle und Abdichtung zum Bauwerk müssen sorgfältig ausgeführt werden.",
+  "related": [
+    "lexicon.bodenablauf",
+    "lexicon.geruchsverschluss",
+    "lexicon.gefaelle"
+  ]
 }

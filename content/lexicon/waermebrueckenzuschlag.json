@@ -11,6 +11,10 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Pauschaler oder berechneter Zuschlag zur Berücksichtigung zusätzlicher Wärmeverluste durch Wärmebrücken, sofern das verwendete Berechnungsverfahren dies vorsieht. Er wird als Zuschlag ΔU auf die U-Werte der Hüllflächen angerechnet.",
-  "related": []
+  "definition": "Der **Wärmebrückenzuschlag** ist ein pauschaler oder berechneter Zuschlag für die zusätzlichen Wärmeverluste durch Wärmebrücken, sofern das Rechenverfahren das vorsieht. Er wird als ΔU auf die U-Werte der Hüllflächen aufgeschlagen.",
+  "related": [
+    "lexicon.waermebrueckenzuschlag-pauschal",
+    "lexicon.waermebrueckennachweis",
+    "lexicon.waermedurchgangskoeffizient"
+  ]
 }

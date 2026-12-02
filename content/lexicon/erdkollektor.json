@@ -14,6 +14,12 @@
     "solar"
   ],
   "tags": ["heizung", "kaelte"],
-  "definition": "Flächig im Erdreich verlegter Wärmeübertrager, der Wärme aus dem oberflächennahen Boden aufnimmt oder abgibt. Er besteht meist aus horizontal in geringer Tiefe verlegten Kunststoffrohren und dient vor allem als Wärmequelle für Sole-Wasser-Wärmepumpen; der Ertrag hängt stark von Bodenart, Bodenfeuchte und Jahreszeit ab.",
-  "related": []
+  "definition": "Ein **Erdkollektor** ist ein flächig im Erdreich verlegter Wärmeübertrager, der Wärme aus dem oberflächennahen Boden aufnimmt oder an ihn abgibt. Meist besteht er aus Kunststoffrohren, die waagerecht in geringer Tiefe liegen. Er dient vor allem als Wärmequelle für Sole-Wasser-Wärmepumpen. Wie viel er liefert, hängt stark von Bodenart, Bodenfeuchte und Jahreszeit ab.",
+  "related": [
+    "lexicon.erdsonde",
+    "lexicon.sole-wasser-waermepumpe",
+    "lexicon.sole",
+    "lexicon.solekreis",
+    "lexicon.waermequelle-waermepumpe"
+  ]
 }

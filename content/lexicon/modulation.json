@@ -11,6 +11,10 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Anpassung der Leistung eines Wärmeerzeugers oder Brenners innerhalb seines vorgesehenen Leistungsbereichs an den aktuellen Bedarf. Der Modulationsbereich wird oft als Verhältnis angegeben, zum Beispiel 1:10; ein großer Bereich verringert das Takten bei geringem Wärmebedarf.",
-  "related": []
+  "definition": "Bei der **Modulation** passt ein Wärmeerzeuger oder Brenner seine Leistung innerhalb seines Leistungsbereichs an den aktuellen Bedarf an. Den Modulationsbereich gibt man oft als Verhältnis an, z. B. 1:10. Ein großer Bereich verringert das Takten bei geringem Wärmebedarf.",
+  "related": [
+    "lexicon.modulierender-brenner",
+    "lexicon.takten",
+    "lexicon.brenner"
+  ]
 }

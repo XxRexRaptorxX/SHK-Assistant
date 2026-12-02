@@ -15,9 +15,15 @@
     "kaelte"
   ],
   "tags": ["kaelte"],
-  "definition": "Armaturenblock mit Manometern und Schläuchen, über den Kältekreise gemessen, evakuiert und mit Kältemittel befüllt werden. Sie hat meist ein Niederdruck- und ein Hochdruckmanometer mit Temperaturskalen für die Kältemittel; digitale Ausführungen berechnen Überhitzung und Unterkühlung direkt.",
+  "definition": "Die **Monteurhilfe** ist ein Armaturenblock mit Manometern und Schläuchen, über den man Kältekreise misst, evakuiert und mit Kältemittel befüllt. Meist hat sie ein Niederdruck- und ein Hochdruckmanometer mit Temperaturskalen für die Kältemittel. Digitale Ausführungen berechnen Überhitzung und Unterkühlung direkt.",
   "related": [
     "lexicon.kaeltemittelbefuellung",
-    "lexicon.vakuumpumpe"
+    "lexicon.vakuumpumpe",
+    "lexicon.kaeltemittelueberhitzung",
+    "lexicon.kaeltemittelunterkuehlung",
+    "lexicon.manometer"
+  ],
+  "tools": [
+    "tool.kaeltemittel-dampfdruck"
   ]
 }

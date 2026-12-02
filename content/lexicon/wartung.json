@@ -14,11 +14,16 @@
     "normen"
   ],
   "tags": ["kundendienst", "planung"],
-  "definition": "**Wartung** umfasst Maßnahmen, die den funktionsfähigen und sicheren Zustand einer Anlage erhalten, etwa Reinigung, Prüfung, Nachstellen und den Austausch von Verschleißteilen. Intervalle und Arbeiten ergeben sich aus Herstellerangaben, Betriebsbedingungen und rechtlichen beziehungsweise technischen Anforderungen. Wartung ist von Reparatur und gesetzlich vorgeschriebener Prüfung zu unterscheiden.",
+  "definition": "**Wartung** umfasst alles, was den funktionsfähigen und sicheren Zustand einer Anlage erhält, etwa Reinigen, Prüfen, Nachstellen und Tauschen von Verschleißteilen. Intervalle und Arbeiten ergeben sich aus Herstellerangaben, Betriebsbedingungen und rechtlichen bzw. technischen Anforderungen. Wartung ist etwas anderes als Reparatur und als eine gesetzlich vorgeschriebene Prüfung.",
   "related": [
     "lexicon.inbetriebnahme",
     "lexicon.sicherheitsventil",
-    "lexicon.gasfeuerungsautomat"
+    "lexicon.gasfeuerungsautomat",
+    "lexicon.instandhaltung",
+    "lexicon.inspektion",
+    "lexicon.instandsetzung",
+    "lexicon.wartungsintervall",
+    "lexicon.wartungsplan"
   ],
   "tools": [
     "tool.wartungsintervalle"

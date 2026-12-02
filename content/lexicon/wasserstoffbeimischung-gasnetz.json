@@ -13,6 +13,9 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "Beimischung von Wasserstoff zu Erdgas in einem Gasnetz. Zulässigkeit und technische Auswirkungen hängen von Netz, Geräten und geltenden Vorgaben ab.",
-  "related": []
+  "definition": "Bei der **Wasserstoffbeimischung** wird dem Erdgas im Gasnetz Wasserstoff beigemischt. Ob das zulässig ist und welche technischen Folgen es hat, hängt von Netz, Geräten und den geltenden Vorgaben ab.",
+  "related": [
+    "lexicon.erdgas",
+    "lexicon.brennwert"
+  ]
 }

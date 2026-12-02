@@ -14,6 +14,14 @@
     "msr"
   ],
   "tags": ["heizung"],
-  "definition": "Regelstrategie, bei der die Vorlauftemperatur oder Heizleistung unter anderem anhand der Außentemperatur angepasst wird. Grundlage ist die Heizkurve, die jeder Außentemperatur eine Vorlauftemperatur zuordnet; den Messwert liefert ein Außentemperaturfühler.",
-  "related": []
+  "definition": "Bei der **witterungsgeführten Regelung** werden Vorlauftemperatur oder Heizleistung unter anderem nach der Außentemperatur angepasst. Grundlage ist die Heizkurve, die jeder Außentemperatur eine Vorlauftemperatur zuordnet; den Messwert liefert ein Außentemperaturfühler.",
+  "related": [
+    "lexicon.heizkurve",
+    "lexicon.aussentemperaturfuehler",
+    "lexicon.heizgrenze",
+    "lexicon.regelung"
+  ],
+  "tools": [
+    "tool.heizkurve"
+  ]
 }

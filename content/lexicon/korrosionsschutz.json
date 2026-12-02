@@ -14,10 +14,13 @@
     "werkstoffe"
   ],
   "tags": ["allgemein"],
-  "definition": "**Korrosionsschutz** umfasst Maßnahmen, die Korrosionsvorgänge verhindern oder verlangsamen, etwa geeignete Werkstoffauswahl, Beschichtungen, konstruktive Gestaltung und Kontrolle der Wasserchemie. In SHK-Anlagen sind auch Sauerstoffeintrag, unterschiedliche Metalle und Betriebsunterbrechungen relevant. Schutzmaßnahmen müssen mit Medium, Temperatur und Wartungskonzept abgestimmt sein.",
+  "definition": "**Korrosionsschutz** umfasst alles, was Korrosion verhindert oder verlangsamt, etwa die passende Werkstoffwahl, Beschichtungen, die konstruktive Gestaltung und die Kontrolle der Wasserchemie. In SHK-Anlagen spielen auch Sauerstoffeintrag, verschiedene Metalle und Betriebsunterbrechungen hinein. Schutzmaßnahmen müssen zu Medium, Temperatur und Wartungskonzept passen.",
   "related": [
     "lexicon.korrosion",
     "lexicon.kontaktkorrosion",
-    "lexicon.heizungswasser"
+    "lexicon.heizungswasser",
+    "lexicon.magnesiumanode",
+    "lexicon.vdi-2035",
+    "lexicon.heizungswasseraufbereitung"
   ]
 }

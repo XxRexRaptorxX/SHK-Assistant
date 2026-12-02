@@ -11,6 +11,11 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Druckabfall des Mediums innerhalb der Weiche, der bei korrekter Auslegung üblicherweise gering gehalten wird. Ein kleiner Druckverlust ist Voraussetzung dafür, dass sich die Pumpen von Erzeuger- und Verbraucherkreis nicht gegenseitig beeinflussen.",
-  "related": []
+  "definition": "Der **Druckverlust in der hydraulischen Weiche** ist bei richtiger Auslegung meist gering. Das ist Voraussetzung dafür, dass sich die Pumpen von Erzeuger- und Verbraucherkreis nicht gegenseitig beeinflussen.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-weiche-druckmessung",
+    "lexicon.hydraulische-weiche-pumpen",
+    "lexicon.druckverlust"
+  ]
 }

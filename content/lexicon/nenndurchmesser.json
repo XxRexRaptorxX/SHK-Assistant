@@ -15,9 +15,14 @@
     "werkstoffe"
   ],
   "tags": ["allgemein"],
-  "definition": "**DN (Diameter Nominal)** ist eine dimensionslose Kennzahl zur Größenbezeichnung von Rohrleitungen, Armaturen und Verbindungsteilen. DN ist nicht in jedem Fall mit dem tatsächlichen Innen- oder Außendurchmesser in Millimetern identisch. Für die konkrete Dimension sind die zugehörige Produktnorm und Herstellerangaben maßgeblich.",
+  "definition": "**DN** (Diameter Nominal) ist eine Kennzahl ohne Einheit für die Größe von Rohrleitungen, Armaturen und Verbindungsteilen. Sie stimmt nicht in jedem Fall mit dem tatsächlichen Innen- oder Außendurchmesser in Millimetern überein. Die konkreten Maße stehen in der zugehörigen Produktnorm und den Herstellerangaben.",
   "related": [
     "lexicon.rohrdimensionierung",
-    "lexicon.nenndruck"
+    "lexicon.nenndruck",
+    "lexicon.dn",
+    "lexicon.durchmesser"
+  ],
+  "converters": [
+    "converter.rohrdimensionen"
   ]
 }

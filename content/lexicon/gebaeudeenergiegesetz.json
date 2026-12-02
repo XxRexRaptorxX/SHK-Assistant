@@ -15,8 +15,11 @@
     "normen"
   ],
   "tags": ["planung"],
-  "definition": "Deutsches Gesetz mit Anforderungen unter anderem an die energetische Qualität von Gebäuden, an Heizungsanlagen und an den Einsatz erneuerbarer Energien. Es wurde 2020 als Gebäudeenergiegesetz (GEG) erlassen und löste die EnEV ab; seit der Änderung vom 23. Juli 2026 heißt es Gebäudemodernisierungsgesetz (GModG). Für konkrete Projekte ist die geltende Fassung zu prüfen.",
-  "related": [],
+  "definition": "Das **Gebäudemodernisierungsgesetz** (GModG) ist ein deutsches Gesetz mit Anforderungen unter anderem an die energetische Qualität von Gebäuden, an Heizungsanlagen und an den Einsatz erneuerbarer Energien. Es wurde 2020 als Gebäudeenergiegesetz (GEG) erlassen und löste die EnEV ab; seit der Änderung vom 23. Juli 2026 heißt es Gebäudemodernisierungsgesetz. Für konkrete Projekte die geltende Fassung prüfen.",
+  "related": [
+    "lexicon.kuerzel-enev",
+    "lexicon.energieausweis"
+  ],
   "tools": [
     "tool.normenfinder",
     "tool.rohrdaemmung"

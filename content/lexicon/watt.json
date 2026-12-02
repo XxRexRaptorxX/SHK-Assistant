@@ -11,6 +11,13 @@
     "einheiten"
   ],
   "tags": ["allgemein"],
-  "definition": "Einheit der Leistung, Symbol W; ein Watt entspricht einem Joule pro Sekunde. In der Heizungstechnik werden Leistungen meist in Kilowatt angegeben; 1 kW sind 1.000 W.",
-  "related": []
+  "definition": "**Watt** (W) ist die Einheit der Leistung; ein Watt ist ein Joule pro Sekunde. In der Heizungstechnik gibt man Leistungen meist in Kilowatt an; 1 kW sind 1.000 W.",
+  "related": [
+    "lexicon.kilowatt",
+    "lexicon.leistung",
+    "lexicon.joule"
+  ],
+  "converters": [
+    "converter.leistung"
+  ]
 }

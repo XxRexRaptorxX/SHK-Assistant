@@ -15,6 +15,10 @@
   "tags": ["allgemein"],
   "definition": "**Grad** (°) ist eine Einheit für Winkel. 1 ° = 0,0174533 rad.",
   "related": [
-    "lexicon.radiant"
+    "lexicon.radiant",
+    "lexicon.winkel"
+  ],
+  "converters": [
+    "converter.winkel"
   ]
 }

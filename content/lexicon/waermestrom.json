@@ -14,13 +14,18 @@
     "physik"
   ],
   "tags": ["strom"],
-  "definition": "**Wärmestrom** (Wärmefluss) ist die pro Zeit übertragene Wärme, z. B. durch eine Wand oder in einem Heizkreis. Formelzeichen Φ oder Q̇, Einheit Watt (W).",
+  "definition": "Der **Wärmestrom** (Wärmefluss) ist die Wärme, die pro Zeit übertragen wird, z. B. durch eine Wand oder in einem Heizkreis. Formelzeichen Φ oder Q̇, Einheit Watt (W).",
   "related": [
     "lexicon.waermeleistung",
-    "lexicon.waermedurchgangskoeffizient"
+    "lexicon.waermedurchgangskoeffizient",
+    "lexicon.waermeuebertragungsleistung",
+    "lexicon.transmissionswaermeverlust"
   ],
   "formulas": [
     "formula.thermodynamik.waermedurchgang",
     "formula.thermodynamik.waermeleitung-wand"
+  ],
+  "converters": [
+    "converter.leistung"
   ]
 }

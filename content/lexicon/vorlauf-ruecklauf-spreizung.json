@@ -14,8 +14,13 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Temperaturdifferenz zwischen Vorlauf und Rücklauf eines Heiz- oder Kühlkreises. Sie hängt unter anderem von Volumenstrom und übertragener Wärmeleistung ab.",
-  "related": [],
+  "definition": "Die **Spreizung** ist der Temperaturunterschied zwischen Vorlauf und Rücklauf eines Heiz- oder Kühlkreises. Sie hängt unter anderem vom Volumenstrom und von der übertragenen Wärmeleistung ab.",
+  "related": [
+    "lexicon.vorlauftemperatur",
+    "lexicon.ruecklauftemperatur",
+    "lexicon.temperaturdifferenz",
+    "lexicon.systemtemperatur"
+  ],
   "formulas": [
     "formula.heizungstechnik.massenstrom-aus-waermeleistung",
     "formula.heizungstechnik.volumenstrom-aus-waermeleistung"

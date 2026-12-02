@@ -16,10 +16,14 @@
     "msr"
   ],
   "tags": ["heizung", "strom"],
-  "definition": "Ein **Wärmemengenzähler** ermittelt die übertragene thermische Energie typischerweise aus dem gemessenen Volumenstrom und der Temperaturdifferenz zwischen Vorlauf und Rücklauf. Er besteht im Grundprinzip aus Durchflusssensor, Temperaturfühlern und Rechenwerk. Einbauposition, Einbaurichtung, Messbereich und gültige Eich- beziehungsweise Konformitätsanforderungen sind zu beachten.",
+  "definition": "Ein **Wärmemengenzähler** ermittelt die übertragene Wärme meist aus dem gemessenen Volumenstrom und der Temperaturdifferenz zwischen Vorlauf und Rücklauf. Im Prinzip besteht er aus Durchflusssensor, Temperaturfühlern und Rechenwerk. Zu beachten sind Einbaulage, Einbaurichtung, Messbereich und die geltenden Eich- bzw. Konformitätsanforderungen.",
   "related": [
     "lexicon.volumenstrom",
     "lexicon.temperaturdifferenz",
-    "lexicon.waermemenge"
+    "lexicon.waermemenge",
+    "lexicon.waermezaehler",
+    "lexicon.waermemengenzaehler-berechnen",
+    "lexicon.waermemengenzaehler-fuehlerpaar",
+    "lexicon.m-bus"
   ]
 }

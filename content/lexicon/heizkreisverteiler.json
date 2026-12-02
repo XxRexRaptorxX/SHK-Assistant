@@ -14,6 +14,11 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Verteiler für einzelne Heizkreise, häufig bei Fußbodenheizungen. Er ermöglicht Anschluss, Verteilung und je nach Ausführung Einregulierung der Kreise.",
-  "related": []
+  "definition": "Der **Heizkreisverteiler** verteilt das Heizungswasser auf einzelne Heizkreise, häufig bei Fußbodenheizungen. Über ihn werden die Kreise angeschlossen und je nach Ausführung auch einreguliert.",
+  "related": [
+    "lexicon.fussbodenheizung",
+    "lexicon.stellantrieb-fussbodenheizung",
+    "lexicon.hydraulischer-abgleich",
+    "lexicon.heizkreis"
+  ]
 }

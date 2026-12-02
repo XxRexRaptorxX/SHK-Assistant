@@ -12,6 +12,10 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Behälter in einer Druckhalteanlage, der zur Aufnahme von Volumenänderungen und Stabilisierung des Drucks dient. Je nach System ist es ein Membrangefäß mit Gaspolster oder ein Gefäß, dessen Druck über Pumpe oder Kompressor gehalten wird.",
-  "related": []
+  "definition": "Das **Druckhaltegefäß** ist der Behälter einer Druckhalteanlage, der Volumenänderungen aufnimmt und den Druck stabil hält. Je nach System ist es ein Membrangefäß mit Gaspolster oder ein Gefäß, dessen Druck eine Pumpe oder ein Kompressor hält.",
+  "related": [
+    "lexicon.druckhalteanlage",
+    "lexicon.druckhaltekompressor",
+    "lexicon.membran-ausdehnungsgefaess"
+  ]
 }

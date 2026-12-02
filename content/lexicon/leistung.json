@@ -17,6 +17,14 @@
   "related": [
     "lexicon.energie",
     "lexicon.elektrische-leistung",
-    "lexicon.waermeleistung"
+    "lexicon.waermeleistung",
+    "lexicon.watt",
+    "lexicon.kilowatt"
+  ],
+  "formulas": [
+    "formula.thermodynamik.waermeleistung-aus-waermemenge"
+  ],
+  "converters": [
+    "converter.leistung"
   ]
 }

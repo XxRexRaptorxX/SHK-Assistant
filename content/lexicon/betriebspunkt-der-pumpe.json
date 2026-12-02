@@ -13,6 +13,14 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Schnittpunkt von Pumpenkennlinie und Anlagenkennlinie. Er beschreibt den Volumenstrom und die Förderhöhe, die sich im Betrieb einstellen.",
-  "related": []
+  "definition": "Der **Betriebspunkt der Pumpe** ist der Schnittpunkt von Pumpenkennlinie und Anlagenkennlinie. An ihm liest man Volumenstrom und Förderhöhe ab, die sich im Betrieb einstellen.",
+  "related": [
+    "lexicon.pumpenkennlinie",
+    "lexicon.anlagenkennlinie",
+    "lexicon.betriebspunkt",
+    "lexicon.foerderhoehe"
+  ],
+  "formulas": [
+    "formula.hydraulik.pumpe-foerderhoehe"
+  ]
 }

@@ -11,6 +11,14 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Auslegung anhand der erforderlichen Volumenströme, Temperaturverhältnisse und Druckverluste. Pauschale Größenregeln ersetzen keine anlagenspezifische Auslegung.",
-  "related": []
+  "definition": "Eine **hydraulische Weiche** wird nach den nötigen Volumenströmen, den Temperaturverhältnissen und den Druckverlusten **dimensioniert**. Pauschale Größenregeln ersetzen keine Auslegung für die jeweilige Anlage.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-weiche-anschlussdimension",
+    "lexicon.hydraulische-weiche-maximaler-volumenstrom",
+    "lexicon.hydraulische-weiche-volumenstromverhaeltnis"
+  ],
+  "formulas": [
+    "formula.heizungstechnik.volumenstrom-aus-waermeleistung"
+  ]
 }

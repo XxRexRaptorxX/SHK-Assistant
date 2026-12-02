@@ -15,11 +15,18 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Der **Differenzdruck** ist die Differenz zwischen zwei Druckwerten. In Heizungs- und Trinkwasseranlagen wird er unter anderem zur Beurteilung von Ventilen, Filtern, Pumpen und Druckverlusten verwendet. Ein zu hoher Differenzdruck an Regelventilen kann Strömungsgeräusche und ungünstige Regelbedingungen verursachen.",
+  "definition": "Der **Differenzdruck** ist der Unterschied zwischen zwei Druckwerten. In Heizungs- und Trinkwasseranlagen beurteilt man damit unter anderem Ventile, Filter, Pumpen und Druckverluste. Ist er an Regelventilen zu hoch, kann das Strömungsgeräusche und ungünstige Regelbedingungen verursachen.",
   "related": [
     "lexicon.druck",
     "lexicon.hydraulischer-abgleich",
     "lexicon.druckverlust",
-    "lexicon.umwaelzpumpe"
+    "lexicon.umwaelzpumpe",
+    "lexicon.differenzdruckmessgeraet"
+  ],
+  "formulas": [
+    "formula.hydraulik.druckverlust-ventil"
+  ],
+  "converters": [
+    "converter.druck"
   ]
 }

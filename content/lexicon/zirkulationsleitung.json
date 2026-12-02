@@ -14,11 +14,17 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Eine **Zirkulationsleitung** führt erwärmtes Trinkwasser vom Ende eines Verteilnetzes zurück zum Trinkwassererwärmer oder zu einem vorgesehenen Anschluss. Sie dient dazu, Wartezeiten zu verkürzen und die Temperaturhaltung in größeren Anlagen zu unterstützen. Zirkulation muss hygienisch, hydraulisch und energetisch geplant werden; dauerhaft zu hohe oder zu niedrige Temperaturen können nachteilig sein.",
+  "definition": "Eine **Zirkulationsleitung** führt erwärmtes Trinkwasser vom Ende des Verteilnetzes zurück zum Trinkwassererwärmer oder zu einem vorgesehenen Anschluss. So verkürzt sie Wartezeiten und unterstützt in größeren Anlagen die Temperaturhaltung. Zirkulation muss hygienisch, hydraulisch und energetisch geplant werden; dauerhaft zu hohe oder zu niedrige Temperaturen können nachteilig sein.",
   "related": [
     "lexicon.zirkulationspumpe",
     "lexicon.trinkwasserhygiene",
     "lexicon.legionellen",
-    "lexicon.warmwasserspeicher"
+    "lexicon.warmwasserspeicher",
+    "lexicon.kuerzel-pwh-c",
+    "lexicon.druckverlust-zirkulation",
+    "lexicon.temperaturhaltung"
+  ],
+  "tools": [
+    "tool.trinkwasser-temperaturen"
   ]
 }

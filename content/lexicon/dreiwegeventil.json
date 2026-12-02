@@ -14,10 +14,13 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Ein **Dreiwegeventil** besitzt drei Anschlüsse und kann je nach Bauart zwei Ströme mischen oder einen Strom auf zwei Wege verteilen. In Heizungsanlagen wird es beispielsweise zur Temperaturregelung oder Umschaltung zwischen Betriebszuständen verwendet. Anschlussart und Ventilfunktion – Mischer oder Verteiler – müssen beim Einbau korrekt berücksichtigt werden.",
+  "definition": "Ein **Dreiwegeventil** hat drei Anschlüsse. Je nach Bauart mischt es zwei Ströme oder verteilt einen Strom auf zwei Wege. In Heizungsanlagen regelt man damit z. B. Temperaturen oder schaltet zwischen Betriebszuständen um. Beim Einbau auf die richtige Anschlussbelegung achten und darauf, ob das Ventil als Mischer oder als Verteiler arbeiten soll.",
   "related": [
     "lexicon.mischer",
     "lexicon.stellantrieb",
-    "lexicon.heizkreis"
+    "lexicon.heizkreis",
+    "lexicon.dreiwege-mischer",
+    "lexicon.zweiwegeventil",
+    "lexicon.vierwegeventil"
   ]
 }

@@ -15,10 +15,16 @@
     "msr"
   ],
   "tags": ["heizung", "strom"],
-  "definition": "Die **Volumenstrommessung** bestimmt, welches Fluidvolumen pro Zeit einen Messquerschnitt passiert, beispielsweise mit einem Durchflussmesser oder aus geeigneten Messgrößen. Je nach Medium und Genauigkeitsanforderung werden etwa Differenzdruck-, Ultraschall-, magnetisch-induktive oder mechanische Messverfahren eingesetzt. In Heizungsanlagen wird oft über Strangregulierventile mit Messnippeln oder mit Ultraschall-Durchflussmessern gemessen. Messbereich, Einbaubedingungen, Strömungsprofil und Kalibrierung beeinflussen die Messunsicherheit.",
+  "definition": "Bei der **Volumenstrommessung** bestimmt man, wie viel Fluid pro Zeit einen Messquerschnitt passiert, mit einem Durchflussmesser oder aus geeigneten Messgrößen. Je nach Medium und gewünschter Genauigkeit misst man z. B. über Differenzdruck, Ultraschall, magnetisch-induktiv oder mechanisch. In Heizungsanlagen misst man oft über Strangregulierventile mit Messnippeln oder mit Ultraschall-Durchflussmessern. Messbereich, Einbaubedingungen, Strömungsprofil und Kalibrierung bestimmen die Messunsicherheit.",
   "related": [
     "lexicon.volumenstrom",
     "lexicon.waermemengenzaehler",
-    "lexicon.differenzdruck"
+    "lexicon.differenzdruck",
+    "lexicon.ultraschall-durchflussmesser",
+    "lexicon.strangregulierventil",
+    "lexicon.durchflusssensor"
+  ],
+  "converters": [
+    "converter.volumenstrom"
   ]
 }

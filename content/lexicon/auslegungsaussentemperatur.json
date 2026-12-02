@@ -13,6 +13,15 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Für die Heizlastberechnung verwendete örtliche Außentemperatur unter festgelegten Auslegungsbedingungen. Sie ist nicht mit einer kurzfristigen Wettervorhersage gleichzusetzen.",
-  "related": []
+  "definition": "Die **Auslegungsaußentemperatur** ist die örtliche Außentemperatur, mit der die Heizlast unter festgelegten Auslegungsbedingungen berechnet wird. Mit einer kurzfristigen Wettervorhersage hat sie nichts zu tun.",
+  "related": [
+    "lexicon.heizlast",
+    "lexicon.heizlastberechnung",
+    "lexicon.din-en-12831",
+    "lexicon.bivalenzpunkt"
+  ],
+  "tools": [
+    "tool.heizlast",
+    "tool.waermepumpe-bivalenzpunkt"
+  ]
 }

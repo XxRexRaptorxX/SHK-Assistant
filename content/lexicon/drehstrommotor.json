@@ -13,8 +13,13 @@
     "msr"
   ],
   "tags": ["strom"],
-  "definition": "Elektromotor, der mit einem dreiphasigen Wechselstromsystem betrieben wird. Er treibt in SHK-Anlagen häufig Pumpen und Ventilatoren an.",
-  "related": [],
+  "definition": "Ein **Drehstrommotor** ist ein Elektromotor, der mit dreiphasigem Wechselstrom betrieben wird. In SHK-Anlagen treibt er häufig Pumpen und Ventilatoren an.",
+  "related": [
+    "lexicon.frequenzumrichter",
+    "lexicon.verkettungsfaktor",
+    "lexicon.leistungsfaktor",
+    "lexicon.wirkleistung"
+  ],
   "formulas": [
     "formula.elektrotechnik.drehstrom-wirkleistung",
     "formula.elektrotechnik.drehstromleistung"

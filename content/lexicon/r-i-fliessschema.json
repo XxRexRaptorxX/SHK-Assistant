@@ -15,8 +15,11 @@
     "msr"
   ],
   "tags": ["heizung"],
-  "definition": "Rohrleitungs- und Instrumentierungsfließschema, das Medienwege, Apparate, Armaturen und Mess- beziehungsweise Regelstellen einer technischen Anlage darstellt. Die Sinnbilder sind in DIN EN ISO 10628 und für Mess- und Regelstellen in DIN EN 62424 genormt; es ist Grundlage für Planung, Bau und Betrieb.",
-  "related": [],
+  "definition": "Das **R&I-Fließschema** (Rohrleitungs- und Instrumentierungsfließschema) zeigt Medienwege, Apparate, Armaturen und Mess- und Regelstellen einer technischen Anlage. Die Sinnbilder sind in DIN EN ISO 10628 genormt, für Mess- und Regelstellen in DIN EN 62424. Es ist Grundlage für Planung, Bau und Betrieb.",
+  "related": [
+    "lexicon.r-i-schema",
+    "lexicon.hydraulikschema"
+  ],
   "tools": [
     "tool.sinnbilder"
   ]

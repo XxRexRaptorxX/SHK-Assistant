@@ -15,10 +15,13 @@
     "lueftung"
   ],
   "tags": ["lueftung", "klima", "kaelte"],
-  "definition": "Die **Kühllast** beschreibt die Kühlleistung, die erforderlich ist, um vorgegebene Raum- oder Prozessbedingungen bei festgelegten Auslegungsbedingungen einzuhalten. Beiträge können beispielsweise aus Sonneneinstrahlung, Personen, Beleuchtung, Geräten und Außenluft entstehen. Sie ist eine Grundlage für die Dimensionierung von Kälteerzeuger und Raumkühlflächen.",
+  "definition": "Die **Kühllast** ist die Kühlleistung, die nötig ist, um vorgegebene Raum- oder Prozessbedingungen unter festgelegten Auslegungsbedingungen einzuhalten. Sie entsteht z. B. durch Sonneneinstrahlung, Personen, Beleuchtung, Geräte und Außenluft. Nach ihr werden Kälteerzeuger und Raumkühlflächen bemessen.",
   "related": [
     "lexicon.kaelteleistung",
     "lexicon.luftwechselrate",
-    "lexicon.waermeuebertragung"
+    "lexicon.waermeuebertragung",
+    "lexicon.kuehllastberechnung",
+    "lexicon.kaelteleistungsbedarf",
+    "lexicon.heizlast"
   ]
 }

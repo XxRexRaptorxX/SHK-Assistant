@@ -13,6 +13,11 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Wärmeenergie, die innerhalb eines Zeitraums benötigt wird, um einen bestimmten Zweck zu erfüllen, beispielsweise Raumheizung oder Trinkwassererwärmung. Er ist von der momentanen Heizlast zu unterscheiden.",
-  "related": []
+  "definition": "Der **Wärmebedarf** ist die Wärme, die in einem Zeitraum für einen bestimmten Zweck nötig ist, z. B. für Raumheizung oder Trinkwassererwärmung. Mit der momentanen Heizlast ist er nicht gleichzusetzen.",
+  "related": [
+    "lexicon.waermebedarf-versus-heizlast",
+    "lexicon.waermebedarf-gebaeude",
+    "lexicon.waermebedarf-warmwasser",
+    "lexicon.heizlast"
+  ]
 }

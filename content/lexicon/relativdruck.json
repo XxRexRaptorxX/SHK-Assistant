@@ -13,6 +13,13 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Druck bezogen auf einen Referenzdruck, häufig den atmosphärischen Umgebungsdruck. Manometer in Heizungs- und Trinkwasseranlagen zeigen in der Regel diesen Überdruck gegenüber der Umgebung an.",
-  "related": []
+  "definition": "Der **Relativdruck** ist der Druck bezogen auf einen Referenzdruck, meist den Luftdruck der Umgebung. Manometer in Heizungs- und Trinkwasseranlagen zeigen in der Regel diesen Überdruck gegenüber der Umgebung an.",
+  "related": [
+    "lexicon.ueberdruck",
+    "lexicon.absolutdruck",
+    "lexicon.manometer"
+  ],
+  "converters": [
+    "converter.druck"
+  ]
 }

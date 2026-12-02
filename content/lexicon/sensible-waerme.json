@@ -13,8 +13,12 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Wärmeenergie, die mit einer Temperaturänderung eines Stoffes verbunden ist, ohne dass dabei notwendigerweise ein Phasenwechsel stattfindet. Sie lässt sich mit dem Thermometer messen; die Wärmemenge ergibt sich aus Masse, spezifischer Wärmekapazität und Temperaturänderung.",
-  "related": [],
+  "definition": "**Sensible Wärme** ist Wärme, die mit einer Temperaturänderung eines Stoffes verbunden ist, ohne dass dabei zwingend ein Phasenwechsel stattfindet. Man kann sie mit dem Thermometer messen. Die Wärmemenge ergibt sich aus Masse, spezifischer Wärmekapazität und Temperaturänderung.",
+  "related": [
+    "lexicon.latente-waerme",
+    "lexicon.waermemenge",
+    "lexicon.spezifische-waermekapazitaet"
+  ],
   "formulas": [
     "formula.thermodynamik.waermemenge"
   ]

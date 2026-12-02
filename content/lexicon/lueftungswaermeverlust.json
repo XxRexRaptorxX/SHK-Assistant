@@ -13,6 +13,14 @@
     "lueftung"
   ],
   "tags": ["lueftung"],
-  "definition": "Wärmeverlust, der durch den Austausch warmer Innenluft gegen kältere Außenluft entsteht. Er hängt vom Luftwechsel und der Temperaturdifferenz ab, ist ein Teil der Heizlast und lässt sich durch Wärmerückgewinnung deutlich senken.",
-  "related": []
+  "definition": "Der **Lüftungswärmeverlust** entsteht, wenn warme Innenluft gegen kältere Außenluft getauscht wird. Er hängt vom Luftwechsel und von der Temperaturdifferenz ab, ist Teil der Heizlast und lässt sich durch Wärmerückgewinnung deutlich senken.",
+  "related": [
+    "lexicon.heizlast",
+    "lexicon.transmissionswaermeverlust",
+    "lexicon.luftwechselrate",
+    "lexicon.waermerueckgewinnung"
+  ],
+  "tools": [
+    "tool.heizlast"
+  ]
 }

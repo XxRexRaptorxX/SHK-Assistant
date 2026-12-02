@@ -14,11 +14,14 @@
     "kaelte"
   ],
   "tags": ["kaelte"],
-  "definition": "Die **Überhitzung** ist die Temperaturdifferenz zwischen einem Dampf und der Sättigungstemperatur bei demselben Druck. In Kälteanlagen wird sie häufig am Verdampferausgang betrachtet, um sicherzustellen, dass ausreichend gasförmiges Kältemittel zum Verdichter gelangt. Messung und Bewertung erfordern den zugehörigen Druck und eine passende Kältemitteltabelle.",
+  "definition": "Die **Überhitzung** ist der Temperaturunterschied zwischen einem Dampf und seiner Sättigungstemperatur beim selben Druck. In Kälteanlagen betrachtet man sie meist am Verdampferausgang, um sicherzustellen, dass ausreichend gasförmiges Kältemittel zum Verdichter gelangt. Für Messung und Bewertung braucht man den zugehörigen Druck und eine passende Kältemitteltabelle.",
   "related": [
     "lexicon.kaeltemittel",
     "lexicon.expansionsventil",
-    "lexicon.verdampfer"
+    "lexicon.verdampfer",
+    "lexicon.kaeltemittelueberhitzung",
+    "lexicon.unterkuehlung",
+    "lexicon.monteurhilfe"
   ],
   "tools": [
     "tool.kaeltemittel-dampfdruck"

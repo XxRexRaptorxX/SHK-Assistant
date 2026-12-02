@@ -15,10 +15,12 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Ein **Abgleichventil** dient dazu, einen berechneten Volumenstrom in einem Teilstrang einzustellen und gegebenenfalls zu messen. Es wird beispielsweise im Heizungs- und Kältewassernetz eingesetzt. Die richtige Einstellung setzt eine geeignete Auslegung und die Kenntnis der Betriebsbedingungen voraus.",
+  "definition": "Mit einem **Abgleichventil** stellt man in einem Teilstrang den berechneten Volumenstrom ein; viele Ausführungen können ihn auch messen. Eingesetzt wird es z. B. in Heizungs- und Kaltwassernetzen. Richtig einstellen lässt es sich nur mit einer passenden Auslegung und Kenntnis der Betriebsbedingungen.",
   "related": [
     "lexicon.hydraulischer-abgleich",
     "lexicon.volumenstrom",
-    "lexicon.differenzdruck"
+    "lexicon.differenzdruck",
+    "lexicon.strangregulierventil",
+    "lexicon.kv-wert"
   ]
 }

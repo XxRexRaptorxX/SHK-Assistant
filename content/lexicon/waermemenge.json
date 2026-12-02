@@ -14,13 +14,19 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Die **Wärmemenge** ist Energie, die aufgrund einer Temperaturdifferenz übertragen wird. Sie wird beispielsweise in Joule, Kilowattstunden oder Megawattstunden angegeben. Für die Erwärmung einer Masse ohne Phasenwechsel gilt näherungsweise: Wärmemenge = Masse × spezifische Wärmekapazität × Temperaturänderung.",
+  "definition": "Die **Wärmemenge** ist Energie, die wegen eines Temperaturunterschieds übertragen wird, angegeben z. B. in Joule, Kilowattstunden oder Megawattstunden. Erwärmt man eine Masse ohne Phasenwechsel, gilt näherungsweise: Wärmemenge = Masse × spezifische Wärmekapazität × Temperaturänderung.",
   "related": [
     "lexicon.waermeleistung",
     "lexicon.spezifische-waermekapazitaet",
-    "lexicon.waermemengenzaehler"
+    "lexicon.waermemengenzaehler",
+    "lexicon.sensible-waerme",
+    "lexicon.kilowattstunde"
   ],
   "formulas": [
-    "formula.thermodynamik.waermemenge"
+    "formula.thermodynamik.waermemenge",
+    "formula.thermodynamik.temperaturanstieg-aus-waerme"
+  ],
+  "converters": [
+    "converter.energie"
   ]
 }

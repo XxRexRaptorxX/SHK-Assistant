@@ -14,6 +14,11 @@
     "lueftung"
   ],
   "tags": ["klima", "kaelte"],
-  "definition": "Wärmeübertrager in einem Luftstrom, der Luft abkühlt und bei Unterschreiten des Taupunkts auch entfeuchten kann. Je nach Oberflächentemperatur kühlt es trocken, ohne den Feuchtegehalt zu ändern, oder entfeuchtet zusätzlich; dann muss das Kondensat über eine Wanne abgeleitet werden.",
-  "related": []
+  "definition": "Ein **Kühlregister** ist ein Wärmeübertrager im Luftstrom, der die Luft abkühlt und sie unter dem Taupunkt auch entfeuchten kann. Je nach Oberflächentemperatur kühlt es trocken, ohne den Feuchtegehalt zu ändern, oder entfeuchtet zusätzlich. Dann muss das Kondensat über eine Wanne abgeleitet werden.",
+  "related": [
+    "lexicon.heizregister",
+    "lexicon.kondensatwanne",
+    "lexicon.taupunkt",
+    "lexicon.entfeuchtung"
+  ]
 }

@@ -14,10 +14,12 @@
     "solar"
   ],
   "tags": ["solar"],
-  "definition": "Ein **Solarkollektor** wandelt einfallende Sonnenstrahlung in Wärme um und überträgt sie auf einen Wärmeträger. Bei Solarthermie sind Flachkollektoren und Vakuumröhrenkollektoren verbreitet. Stillstandstemperatur, Frostschutz, Stagnationsverhalten und Einbindung in den Speicher sind zu berücksichtigen.",
+  "definition": "Ein **Solarkollektor** wandelt Sonnenstrahlung in Wärme um und gibt sie an einen Wärmeträger ab. In der Solarthermie sind Flachkollektoren und Vakuumröhrenkollektoren verbreitet. Zu berücksichtigen sind Stillstandstemperatur, Frostschutz, Stagnationsverhalten und die Einbindung in den Speicher.",
   "related": [
     "lexicon.solarthermie",
-    "lexicon.waermetraeger"
+    "lexicon.waermetraeger",
+    "lexicon.solarstation",
+    "lexicon.stagnation"
   ],
   "tools": [
     "tool.solar-auslegung"

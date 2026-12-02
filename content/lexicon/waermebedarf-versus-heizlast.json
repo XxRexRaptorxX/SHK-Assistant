@@ -11,8 +11,13 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Der Wärmebedarf beschreibt eine Energiemenge über einen Zeitraum; die Heizlast beschreibt eine erforderliche momentane Wärmeleistung unter Auslegungsbedingungen. Die Heizlast in kW dient zur Auslegung von Wärmeerzeuger und Heizflächen, der Wärmebedarf in kWh zur Abschätzung von Verbrauch und Kosten.",
-  "related": [],
+  "definition": "Der **Wärmebedarf** ist eine Energiemenge über einen Zeitraum, die **Heizlast** eine momentane Wärmeleistung, die unter Auslegungsbedingungen nötig ist. Mit der Heizlast in kW legt man Wärmeerzeuger und Heizflächen aus, mit dem Wärmebedarf in kWh schätzt man Verbrauch und Kosten ab.",
+  "related": [
+    "lexicon.heizlast",
+    "lexicon.waermebedarf",
+    "lexicon.waermeleistung",
+    "lexicon.waermemenge"
+  ],
   "tools": [
     "tool.heizlast"
   ]

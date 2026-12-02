@@ -13,8 +13,12 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Temperatur, die sich beim Mischen von Stoffen mit unterschiedlichen Temperaturen einstellt. Sie hängt unter anderem von Massen, Wärmekapazitäten und Wärmeverlusten ab.",
-  "related": [],
+  "definition": "Die **Mischtemperatur** stellt sich ein, wenn Stoffe mit unterschiedlichen Temperaturen gemischt werden. Sie hängt unter anderem von Massen, Wärmekapazitäten und Wärmeverlusten ab.",
+  "related": [
+    "lexicon.mischtemperatur-berechnen",
+    "lexicon.mischer",
+    "lexicon.spezifische-waermekapazitaet"
+  ],
   "formulas": [
     "formula.thermodynamik.mischtemperatur-gleicher-stoff",
     "formula.thermodynamik.mischtemperatur-masse-kalt",

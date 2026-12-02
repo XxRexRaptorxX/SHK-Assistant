@@ -11,6 +11,9 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Durchflusskennwert eines Wasserzählers nach einer metrologischen Klassifikation. Auswahl und Dimensionierung erfolgen anhand der einschlägigen Norm und Herstellerangaben.",
-  "related": []
+  "definition": "**Q3** ist der Durchflusskennwert eines Wasserzählers nach einer messtechnischen Klassifizierung. Auswahl und Bemessung richten sich nach der einschlägigen Norm und den Herstellerangaben.",
+  "related": [
+    "lexicon.wasserzaehler",
+    "lexicon.volumenstrom"
+  ]
 }

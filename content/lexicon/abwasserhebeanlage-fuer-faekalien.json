@@ -13,6 +13,10 @@
     "abwasser"
   ],
   "tags": ["sanitaer", "abwasser"],
-  "definition": "Hebeanlage, die für fäkalienhaltiges Abwasser ausgelegt ist und dieses über die Rückstauebene fördert. Sie besitzt einen geschlossenen, geruchsdichten Sammelbehälter; Anforderungen an solche Anlagen legt DIN EN 12050-1 fest.",
-  "related": []
+  "definition": "Eine **Abwasserhebeanlage für Fäkalien** ist für fäkalienhaltiges Abwasser ausgelegt und fördert es über die Rückstauebene. Sie hat einen geschlossenen, geruchsdichten Sammelbehälter. Die Anforderungen an solche Anlagen legt DIN EN 12050-1 fest.",
+  "related": [
+    "lexicon.abwasserhebeanlage",
+    "lexicon.rueckstauebene",
+    "lexicon.kleinhebeanlage"
+  ]
 }

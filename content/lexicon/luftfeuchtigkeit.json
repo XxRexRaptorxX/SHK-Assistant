@@ -15,11 +15,12 @@
     "physik"
   ],
   "tags": ["lueftung"],
-  "definition": "**Luftfeuchtigkeit** bezeichnet den Wasserdampfgehalt der Luft und kann absolut, spezifisch oder relativ beschrieben werden. Für Gebäude und Anlagen sind relative Feuchte und Taupunkt besonders wichtig, weil sie Kondensationsrisiken und Behaglichkeit beeinflussen. Temperatur und Druck müssen bei der Interpretation von Messwerten berücksichtigt werden.",
+  "definition": "Die **Luftfeuchtigkeit** ist der Wasserdampfgehalt der Luft. Man gibt sie absolut, spezifisch oder relativ an. Für Gebäude und Anlagen sind relative Feuchte und Taupunkt besonders wichtig, weil sie Kondensationsrisiko und Behaglichkeit bestimmen. Bei der Auswertung von Messwerten Temperatur und Druck berücksichtigen.",
   "related": [
     "lexicon.relative-luftfeuchtigkeit",
     "lexicon.taupunkt",
-    "lexicon.entfeuchtung"
+    "lexicon.entfeuchtung",
+    "lexicon.kondensationsschutz"
   ],
   "tools": [
     "tool.luftfeuchte"

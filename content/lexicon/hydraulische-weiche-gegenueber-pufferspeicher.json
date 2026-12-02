@@ -12,6 +12,11 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Eine hydraulische Weiche dient primär der hydraulischen Entkopplung; ein Pufferspeicher speichert zusätzlich Wärme. Je nach Anschlusskonzept kann ein Speicher auch hydraulisch entkoppeln.",
-  "related": []
+  "definition": "Eine **hydraulische Weiche** dient in erster Linie der hydraulischen Entkopplung, ein **Pufferspeicher** speichert zusätzlich Wärme. Je nach Anschlusskonzept kann auch ein Speicher hydraulisch entkoppeln.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.pufferspeicher",
+    "lexicon.hydraulische-weiche-pufferspeicher-kombination",
+    "lexicon.hydraulische-entkopplung"
+  ]
 }

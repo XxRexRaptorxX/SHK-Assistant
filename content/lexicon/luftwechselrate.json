@@ -15,11 +15,14 @@
     "lueftung"
   ],
   "tags": ["lueftung"],
-  "definition": "Die **Luftwechselrate** gibt an, wie oft das Raumluftvolumen rechnerisch pro Stunde durch zugeführte Außenluft ersetzt wird; üblich ist die Einheit h⁻¹. Sie ergibt sich aus Außenluftvolumenstrom geteilt durch Raumvolumen. Die Luftwechselrate allein sagt nicht aus, ob Luftqualität, Feuchteschutz und thermischer Komfort in einem konkreten Raum ausreichend sind.",
+  "definition": "Die **Luftwechselrate** gibt an, wie oft das Raumluftvolumen rechnerisch pro Stunde durch zugeführte Außenluft ersetzt wird, meist in h⁻¹. Sie ist der Außenluftvolumenstrom geteilt durch das Raumvolumen. Ob Luftqualität, Feuchteschutz und thermischer Komfort in einem Raum ausreichen, sagt sie allein nicht aus.",
   "related": [
     "lexicon.lueftungsanlage",
     "lexicon.kuehllast",
-    "lexicon.raumluftqualitaet"
+    "lexicon.raumluftqualitaet",
+    "lexicon.luftvolumenstrom",
+    "lexicon.n50-wert",
+    "lexicon.lueftungswaermeverlust"
   ],
   "formulas": [
     "formula.lueftung.luftvolumenstrom",

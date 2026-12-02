@@ -13,9 +13,15 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "**Temperatur** ist eine Zustandsgröße der Thermodynamik und beschreibt, wie warm oder kalt ein Stoff ist. Sie wird in Kelvin (K) oder Grad Celsius (°C) gemessen; Temperaturdifferenzen gibt man in Kelvin an.",
+  "definition": "Die **Temperatur** ist eine Zustandsgröße der Thermodynamik und gibt an, wie warm oder kalt ein Stoff ist. Gemessen wird sie in Kelvin (K) oder Grad Celsius (°C); Temperaturdifferenzen gibt man in Kelvin an.",
   "related": [
     "lexicon.temperaturdifferenz",
-    "lexicon.kelvin"
+    "lexicon.kelvin",
+    "lexicon.grad-celsius",
+    "lexicon.grad-fahrenheit",
+    "lexicon.thermometer"
+  ],
+  "converters": [
+    "converter.temperatur"
   ]
 }

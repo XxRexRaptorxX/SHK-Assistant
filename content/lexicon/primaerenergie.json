@@ -13,6 +13,11 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Energie in natürlich vorkommenden Energieträgern vor Umwandlung oder Verteilung, beispielsweise Erdgas, Rohöl, Sonne oder Wind. Für die energetische Bewertung von Gebäuden wird der Endenergiebedarf mit Primärenergiefaktoren auf Primärenergie umgerechnet.",
-  "related": []
+  "definition": "**Primärenergie** ist die Energie in natürlich vorkommenden Energieträgern vor Umwandlung oder Verteilung, z. B. in Erdgas, Rohöl, Sonne oder Wind. Für die energetische Bewertung von Gebäuden rechnet man den Endenergiebedarf mit Primärenergiefaktoren auf Primärenergie um.",
+  "related": [
+    "lexicon.primaerenergiefaktor",
+    "lexicon.endenergie",
+    "lexicon.nutzenergie",
+    "lexicon.energieausweis"
+  ]
 }

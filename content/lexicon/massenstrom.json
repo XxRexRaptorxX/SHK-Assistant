@@ -15,7 +15,7 @@
     "physik"
   ],
   "tags": ["heizung"],
-  "definition": "Der **Massenstrom** gibt die Masse eines strömenden Mediums pro Zeit an, typischerweise in kg/s oder kg/h. Er hängt mit dem Volumenstrom über die Dichte zusammen: Massenstrom = Dichte × Volumenstrom. Der Massenstrom ist besonders bei Stoff- und Energiebilanzen sowie bei Gasen relevant.",
+  "definition": "Der **Massenstrom** ist die Masse eines strömenden Mediums pro Zeit, meist in kg/s oder kg/h. Mit dem Volumenstrom hängt er über die Dichte zusammen: Massenstrom = Dichte × Volumenstrom. Wichtig ist er vor allem bei Stoff- und Energiebilanzen und bei Gasen.",
   "related": [
     "lexicon.volumenstrom",
     "lexicon.dichte"
@@ -23,5 +23,8 @@
   "formulas": [
     "formula.heizungstechnik.massenstrom-aus-waermeleistung",
     "formula.hydraulik.massenstrom-aus-volumenstrom"
+  ],
+  "converters": [
+    "converter.massenstrom"
   ]
 }

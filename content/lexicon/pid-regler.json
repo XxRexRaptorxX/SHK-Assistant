@@ -14,9 +14,12 @@
     "msr"
   ],
   "tags": ["allgemein"],
-  "definition": "Ein **PID-Regler** kombiniert proportionale (P-), integrierende (I-) und differenzierende (D-) Anteile der Regelabweichung. Damit kann er je nach Auslegung schnell reagieren, bleibende Abweichungen beseitigen und Änderungen berücksichtigen. Nicht jede SHK-Regelung benötigt alle drei Anteile; falsche Parametrierung kann Schwingen oder Überschwingen verursachen.",
+  "definition": "Ein **PID-Regler** verknüpft einen proportionalen (P), einen integrierenden (I) und einen differenzierenden (D) Anteil der Regelabweichung. Je nach Auslegung kann er damit schnell reagieren, bleibende Abweichungen beseitigen und Änderungen berücksichtigen. Nicht jede SHK-Regelung braucht alle drei Anteile; falsch eingestellt kann der Regler schwingen oder überschwingen.",
   "related": [
     "lexicon.regler",
-    "lexicon.regelungstechnik"
+    "lexicon.regelungstechnik",
+    "lexicon.sollwert",
+    "lexicon.istwert",
+    "lexicon.regelung"
   ]
 }

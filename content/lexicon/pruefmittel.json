@@ -13,6 +13,10 @@
     "normen"
   ],
   "tags": ["planung"],
-  "definition": "Mess- oder Prüfgerät, das zur Feststellung von Eigenschaften oder zur Überprüfung einer Anlage verwendet wird. Prüfmittel müssen regelmäßig kalibriert oder überprüft werden, damit die Messergebnisse belastbar sind.",
-  "related": []
+  "definition": "**Prüfmittel** sind Mess- und Prüfgeräte, mit denen man Eigenschaften feststellt oder eine Anlage überprüft. Sie müssen regelmäßig kalibriert oder überprüft werden, damit man sich auf die Messergebnisse verlassen kann.",
+  "related": [
+    "lexicon.kalibrierung",
+    "lexicon.messunsicherheit",
+    "lexicon.betriebssicherheitsverordnung"
+  ]
 }

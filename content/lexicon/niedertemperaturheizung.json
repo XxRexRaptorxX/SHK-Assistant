@@ -13,6 +13,12 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Heizsystem, das mit vergleichsweise niedrigen Vorlauftemperaturen arbeitet, beispielsweise eine Fußbodenheizung oder passend ausgelegte Heizkörperanlage. Niedrige Vorlauftemperaturen verbessern die Effizienz von Wärmepumpen und die Brennwertnutzung; dafür sind ausreichend große Heizflächen nötig.",
-  "related": []
+  "definition": "Eine **Niedertemperaturheizung** arbeitet mit vergleichsweise niedrigen Vorlauftemperaturen, z. B. eine Fußbodenheizung oder eine passend ausgelegte Heizkörperanlage. Niedrige Vorlauftemperaturen verbessern die Effizienz von Wärmepumpen und die Brennwertnutzung. Dafür braucht man ausreichend große Heizflächen.",
+  "related": [
+    "lexicon.fussbodenheizung",
+    "lexicon.vorlauftemperatur",
+    "lexicon.systemtemperatur",
+    "lexicon.waermepumpe",
+    "lexicon.heizflaeche"
+  ]
 }

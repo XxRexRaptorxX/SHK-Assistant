@@ -13,6 +13,10 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Gerät, das den Feuchtegehalt von Druckluft reduziert. Verbreitet sind Kältetrockner, die die Luft abkühlen und das Kondensat abscheiden, sowie Adsorptionstrockner für niedrigere Drucktaupunkte.",
-  "related": []
+  "definition": "Ein **Drucklufttrockner** senkt den Feuchtegehalt der Druckluft. Verbreitet sind Kältetrockner, die die Luft abkühlen und das Kondensat abscheiden, und Adsorptionstrockner für niedrigere Drucktaupunkte.",
+  "related": [
+    "lexicon.druckluft",
+    "lexicon.drucktaupunkt",
+    "lexicon.druckluftqualitaet"
+  ]
 }

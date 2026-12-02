@@ -13,8 +13,12 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Maß für den inneren Fließwiderstand eines Fluids. Sie beeinflusst Druckverluste und Pumpenbetrieb und ist häufig temperaturabhängig.",
-  "related": [],
+  "definition": "Die **Viskosität** ist der innere Fließwiderstand eines Fluids. Sie beeinflusst Druckverluste und Pumpenbetrieb und hängt meist von der Temperatur ab.",
+  "related": [
+    "lexicon.reynolds-zahl",
+    "lexicon.sole-wasser-verhaeltnis",
+    "lexicon.druckverlust"
+  ],
   "formulas": [
     "formula.hydraulik.reynolds-zahl"
   ]

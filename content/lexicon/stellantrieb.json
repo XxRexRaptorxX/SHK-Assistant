@@ -16,11 +16,14 @@
     "msr"
   ],
   "tags": ["heizung", "strom"],
-  "definition": "Ein **Stellantrieb** bewegt ein Stellglied wie ein Ventil oder eine Luftklappe anhand eines elektrischen, pneumatischen oder thermischen Signals. Er kann beispielsweise auf/zu, dreipunkt- oder stetig geregelt arbeiten. Stellzeit, Stellkraft, Hub und Regelungssignal müssen mit dem angeschlossenen Bauteil kompatibel sein.",
+  "definition": "Ein **Stellantrieb** bewegt ein Stellglied wie ein Ventil oder eine Luftklappe nach einem elektrischen, pneumatischen oder thermischen Signal. Er kann z. B. auf/zu, als Dreipunkt- oder stetig angesteuert werden. Stellzeit, Stellkraft, Hub und Regelsignal müssen zum angeschlossenen Bauteil passen.",
   "related": [
     "lexicon.aktor",
     "lexicon.mischer",
     "lexicon.dreiwegeventil",
-    "lexicon.thermostatventil"
+    "lexicon.thermostatventil",
+    "lexicon.federruecklaufantrieb",
+    "lexicon.thermoelektrischer-stellantrieb",
+    "lexicon.stellventil"
   ]
 }

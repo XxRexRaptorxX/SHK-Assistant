@@ -13,6 +13,15 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Wasseraufbereitungsverfahren, bei dem gelöste Ionen weitgehend entfernt werden. Es wird unter anderem eingesetzt, um die Leitfähigkeit des Heizungsfüllwassers zu reduzieren.",
-  "related": []
+  "definition": "Bei der **Entsalzung** werden die gelösten Ionen weitgehend aus dem Wasser entfernt. Man setzt sie unter anderem ein, um die Leitfähigkeit des Heizungsfüllwassers zu senken.",
+  "related": [
+    "lexicon.heizungswasseraufbereitung",
+    "lexicon.fuellwasser",
+    "lexicon.leitfaehigkeit",
+    "lexicon.vdi-2035",
+    "lexicon.ionenaustauscher"
+  ],
+  "converters": [
+    "converter.leitfaehigkeit"
+  ]
 }

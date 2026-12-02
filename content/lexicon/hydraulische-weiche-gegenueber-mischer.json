@@ -11,6 +11,11 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Ein Mischer verändert gezielt das Mischungsverhältnis zur Temperaturregelung; eine hydraulische Weiche dient primär der Entkopplung und kann dabei ebenfalls Mischströmungen aufweisen. Beide werden häufig kombiniert: Die Weiche entkoppelt Erzeuger und Verteiler, der Mischer regelt die Temperatur des einzelnen Heizkreises.",
-  "related": []
+  "definition": "Ein **Mischer** verändert gezielt das Mischungsverhältnis, um die Temperatur zu regeln. Eine **hydraulische Weiche** dient in erster Linie der Entkopplung, auch wenn in ihr ebenfalls Wasser gemischt werden kann. Häufig kombiniert man beide: Die Weiche entkoppelt Erzeuger und Verteiler, der Mischer regelt die Temperatur des einzelnen Heizkreises.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.mischer",
+    "lexicon.mischerkreis",
+    "lexicon.dreiwege-mischer"
+  ]
 }

@@ -11,6 +11,10 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Net Positive Suction Head: Kennwert zur Beurteilung der Druckverhältnisse auf der Saugseite einer Pumpe im Hinblick auf Kavitation. Der vorhandene NPSH-Wert der Anlage muss größer sein als der erforderliche NPSH-Wert der Pumpe, sonst droht Kavitation.",
-  "related": []
+  "definition": "Der **NPSH-Wert** (Net Positive Suction Head) beschreibt die Druckverhältnisse auf der Saugseite einer Pumpe mit Blick auf Kavitation. Der vorhandene NPSH-Wert der Anlage muss größer sein als der erforderliche NPSH-Wert der Pumpe, sonst droht Kavitation.",
+  "related": [
+    "lexicon.kavitation",
+    "lexicon.pumpe",
+    "lexicon.dampfdruck"
+  ]
 }

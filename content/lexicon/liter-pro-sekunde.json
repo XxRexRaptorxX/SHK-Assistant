@@ -17,5 +17,8 @@
   "definition": "**Liter pro Sekunde** (l/s) ist eine Einheit für den Volumenstrom. 1 l/s = 3,6 m³/h.",
   "related": [
     "lexicon.kubikmeter-pro-stunde"
+  ],
+  "converters": [
+    "converter.volumenstrom"
   ]
 }

@@ -13,6 +13,9 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Bauteil zur Verringerung von Druckstößen, die durch schnelles Schließen von Armaturen oder andere abrupte Strömungsänderungen entstehen. Er enthält meist ein Gaspolster oder einen federbelasteten Kolben und wird nahe an schnell schließenden Armaturen eingebaut, etwa an Magnetventilen.",
-  "related": []
+  "definition": "Ein **Wasserhammerdämpfer** verringert Druckstöße, die durch schnelles Schließen von Armaturen oder andere abrupte Strömungsänderungen entstehen. Meist enthält er ein Gaspolster oder einen federbelasteten Kolben. Eingebaut wird er nahe an schnell schließenden Armaturen, etwa an Magnetventilen.",
+  "related": [
+    "lexicon.wasserhammer",
+    "lexicon.druckstoss"
+  ]
 }

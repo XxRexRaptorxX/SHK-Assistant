@@ -15,11 +15,14 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Der **Wirkungsgrad** ist das Verhältnis von nutzbarer abgegebener Energie zur zugeführten Energie unter festgelegten Bedingungen. Er ist dimensionslos und wird häufig in Prozent angegeben. Bei Heizgeräten muss die Bezugsbasis – beispielsweise Heizwert oder Brennwert – berücksichtigt werden; bei Wärmepumpen wird oft eine Leistungszahl größer als eins verwendet, die anders definiert ist.",
+  "definition": "Der **Wirkungsgrad** ist das Verhältnis von nutzbar abgegebener zu zugeführter Energie unter festgelegten Bedingungen. Er hat keine Einheit und wird oft in Prozent angegeben. Bei Heizgeräten muss man die Bezugsbasis berücksichtigen, z. B. Heizwert oder Brennwert. Bei Wärmepumpen verwendet man meist eine anders definierte Leistungszahl, die größer als eins ist.",
   "related": [
     "lexicon.heizwert",
     "lexicon.brennwert",
-    "lexicon.waermepumpen-cop"
+    "lexicon.waermepumpen-cop",
+    "lexicon.nutzungsgrad",
+    "lexicon.jahresnutzungsgrad",
+    "lexicon.abgasverlust"
   ],
   "formulas": [
     "formula.heizungstechnik.wirkungsgrad"

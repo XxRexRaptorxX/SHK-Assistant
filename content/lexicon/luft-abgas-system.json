@@ -13,6 +13,13 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "System, das Verbrennungsluftzufuhr und Abgasabführung für eine geeignete Feuerstätte kombiniert. Meist liegt das Abgasrohr konzentrisch im Zuluftrohr, sodass die Verbrennungsluft vorgewärmt wird; die Feuerstätte arbeitet damit raumluftunabhängig.",
-  "related": []
+  "definition": "Ein **Luft-Abgas-System** (LAS) führt einer geeigneten Feuerstätte die Verbrennungsluft zu und das Abgas ab. Meist liegt das Abgasrohr konzentrisch im Zuluftrohr, sodass die Verbrennungsluft vorgewärmt wird. Die Feuerstätte arbeitet damit raumluftunabhängig.",
+  "related": [
+    "lexicon.raumluftunabhaengige-feuerstaette",
+    "lexicon.abgasanlage",
+    "lexicon.verbrennungsluft"
+  ],
+  "tools": [
+    "tool.abgasanlagen-arten"
+  ]
 }

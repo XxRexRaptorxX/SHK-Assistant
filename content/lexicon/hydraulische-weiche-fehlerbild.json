@@ -11,6 +11,11 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Mögliche Auffälligkeiten sind unerwartet hohe Rücklauftemperatur, unzureichende Wärmeversorgung oder ungünstige Pumpenbetriebspunkte. Die Ursache muss durch Messung ermittelt werden.",
-  "related": []
+  "definition": "Typische **Fehlerbilder an der hydraulischen Weiche** sind eine unerwartet hohe Rücklauftemperatur, eine unzureichende Wärmeversorgung oder ungünstige Betriebspunkte der Pumpen. Die Ursache muss man messen.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-weiche-fehlersuche",
+    "lexicon.hydraulische-weiche-anschlussfehler",
+    "lexicon.ruecklauftemperatur"
+  ]
 }

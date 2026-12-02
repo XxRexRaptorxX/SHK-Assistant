@@ -15,11 +15,18 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "Ein **Brenner** bereitet den Brennstoff und die Verbrennungsluft auf und führt sie kontrolliert zusammen, damit Wärme freigesetzt wird. Je nach Bauart können Brenner beispielsweise mit Gas oder Heizöl betrieben werden und ihre Leistung ein- oder mehrstufig beziehungsweise modulierend anpassen. Zündung, Flammenüberwachung und Sicherheitsabschaltung sind wesentliche Funktionen.",
+  "definition": "Ein **Brenner** bereitet Brennstoff und Verbrennungsluft auf und bringt sie kontrolliert zusammen, damit Wärme frei wird. Je nach Bauart läuft er z. B. mit Gas oder Heizöl und passt seine Leistung einstufig, mehrstufig oder modulierend an. Zu seinen Kernfunktionen gehören Zündung, Flammenüberwachung und Sicherheitsabschaltung.",
   "related": [
     "lexicon.gasfeuerungsautomat",
     "lexicon.flammenueberwachung",
     "lexicon.verbrennung",
-    "lexicon.sicherheitszeit"
+    "lexicon.sicherheitszeit",
+    "lexicon.modulierender-brenner",
+    "lexicon.feuerungsautomat",
+    "lexicon.brennerbetrieb"
+  ],
+  "tools": [
+    "tool.feuerungsautomat-startablauf",
+    "tool.abgaswerte"
   ]
 }

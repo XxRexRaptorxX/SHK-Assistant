@@ -13,6 +13,11 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Kurve, die den erforderlichen Druck beziehungsweise die Förderhöhe eines Rohrnetzes in Abhängigkeit vom Volumenstrom beschreibt. Weil der Druckverlust etwa quadratisch mit dem Volumenstrom steigt, verläuft sie annähernd als Parabel; ihr Schnittpunkt mit der Pumpenkennlinie ergibt den Betriebspunkt.",
-  "related": []
+  "definition": "Die **Anlagenkennlinie** zeigt, welchen Druck bzw. welche Förderhöhe ein Rohrnetz bei welchem Volumenstrom braucht. Weil der Druckverlust etwa mit dem Quadrat des Volumenstroms steigt, verläuft sie annähernd als Parabel. Wo sie die Pumpenkennlinie schneidet, liegt der Betriebspunkt.",
+  "related": [
+    "lexicon.pumpenkennlinie",
+    "lexicon.betriebspunkt-der-pumpe",
+    "lexicon.druckverlust",
+    "lexicon.foerderhoehe"
+  ]
 }

@@ -11,6 +11,13 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Im Hydraulikschema sind typischerweise Erzeugervorlauf, Erzeugerrücklauf, Verbrauchervorlauf und Verbraucherrücklauf zu erkennen. Sie wird meist als senkrechtes Rohrstück mit vier Anschlüssen zwischen Wärmeerzeuger und Verteiler dargestellt.",
-  "related": []
+  "definition": "Im Hydraulikschema erscheint die **hydraulische Weiche** meist als senkrechtes Rohrstück mit vier Anschlüssen zwischen Wärmeerzeuger und Verteiler. Zu erkennen sind in der Regel Erzeugervorlauf, Erzeugerrücklauf, Verbrauchervorlauf und Verbraucherrücklauf.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-weiche-schema-lesen",
+    "lexicon.hydraulikschema"
+  ],
+  "tools": [
+    "tool.sinnbilder"
+  ]
 }

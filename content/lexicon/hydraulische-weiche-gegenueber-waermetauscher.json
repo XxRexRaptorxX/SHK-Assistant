@@ -12,6 +12,10 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Eine hydraulische Weiche trennt Kreise nicht stofflich; ein Wärmeübertrager hält die Medien in getrennten Kreisläufen. Ein Wärmeübertrager ist nötig, wenn unterschiedliche Medien oder Drücke getrennt werden müssen, etwa bei Glykolkreisen; er verursacht aber eine zusätzliche Temperaturdifferenz.",
-  "related": []
+  "definition": "Eine **hydraulische Weiche** trennt die Kreise nicht stofflich, ein **Wärmeübertrager** dagegen hält die Medien in getrennten Kreisläufen. Man braucht ihn, wenn unterschiedliche Medien oder Drücke getrennt werden müssen, etwa bei Glykolkreisen. Er verursacht aber eine zusätzliche Temperaturdifferenz.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.waermeuebertrager",
+    "lexicon.plattenwaermeuebertrager"
+  ]
 }

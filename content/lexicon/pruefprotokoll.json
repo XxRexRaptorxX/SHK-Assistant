@@ -13,6 +13,11 @@
     "normen"
   ],
   "tags": ["planung"],
-  "definition": "Dokumentation von Prüfbedingungen, Messwerten, Ergebnissen und gegebenenfalls Mängeln einer technischen Prüfung. Es enthält meist Datum, Prüfer, Anlage, Prüfverfahren, verwendete Prüfmittel und Unterschriften und dient als Nachweis gegenüber Auftraggeber und Behörden.",
-  "related": []
+  "definition": "Das **Prüfprotokoll** dokumentiert Prüfbedingungen, Messwerte, Ergebnisse und gegebenenfalls Mängel einer technischen Prüfung. Meist enthält es Datum, Prüfer, Anlage, Prüfverfahren, verwendete Prüfmittel und Unterschriften. Es dient als Nachweis gegenüber Auftraggeber und Behörden.",
+  "related": [
+    "lexicon.anlagendokumentation",
+    "lexicon.druckpruefung",
+    "lexicon.inbetriebnahme",
+    "lexicon.abnahme"
+  ]
 }

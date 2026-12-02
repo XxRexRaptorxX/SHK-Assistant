@@ -11,6 +11,11 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Eine hydraulische Weiche schafft zwischen Erzeuger- und Verbraucherkreisen einen Bereich mit geringem hydraulischem Widerstand, sodass die Kreise unterschiedliche Volumenströme haben können. Ohne Entkopplung können Pumpen in ungünstigen Betriebspunkten laufen, mit höherem Stromverbrauch, Geräuschen und Kavitation, und die Temperaturregelung der Verbraucherkreise wird erschwert.",
-  "related": []
+  "definition": "Die **hydraulische Weiche** schafft zwischen Erzeuger- und Verbraucherkreisen einen Bereich mit geringem hydraulischem Widerstand. So können die Kreise unterschiedliche Volumenströme haben. Ohne Entkopplung laufen die Pumpen womöglich in ungünstigen Betriebspunkten, mit höherem Stromverbrauch, Geräuschen und Kavitation, und die Temperatur der Verbraucherkreise lässt sich schwerer regeln.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-entkopplung",
+    "lexicon.kavitation",
+    "lexicon.hydraulische-weiche-volumenstromverhaeltnis"
+  ]
 }

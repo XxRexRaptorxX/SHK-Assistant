@@ -14,10 +14,13 @@
     "lueftung"
   ],
   "tags": ["lueftung"],
-  "definition": "**Raumluftqualität** beschreibt, wie gut die Innenraumluft hinsichtlich Verunreinigungen, Gerüchen, Feuchte, Temperatur und weiteren Einflussgrößen für die Nutzung geeignet ist. Außenluftzufuhr, Quellenkontrolle, Filterung und nutzungsabhängige Lüftung sind wichtige Einflussfaktoren. Ein einzelner Messwert, etwa CO₂, bildet die gesamte Raumluftqualität nicht vollständig ab.",
+  "definition": "Die **Raumluftqualität** gibt an, wie gut sich die Innenraumluft mit Blick auf Verunreinigungen, Gerüche, Feuchte, Temperatur und weitere Einflüsse für die Nutzung eignet. Wichtige Einflussfaktoren sind Außenluftzufuhr, Vermeiden von Quellen, Filterung und eine Lüftung nach Nutzung. Ein einzelner Messwert wie CO₂ bildet sie nicht vollständig ab.",
   "related": [
     "lexicon.lueftungsanlage",
     "lexicon.luftwechselrate",
-    "lexicon.relative-luftfeuchtigkeit"
+    "lexicon.relative-luftfeuchtigkeit",
+    "lexicon.co2-sensor",
+    "lexicon.vdi-6022",
+    "lexicon.luftfilter"
   ]
 }

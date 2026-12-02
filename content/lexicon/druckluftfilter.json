@@ -13,6 +13,10 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Filter, der Partikel, Öl oder andere Verunreinigungen aus Druckluft entfernt, abhängig von der Filterstufe. Übliche Stufen sind zum Beispiel Vor-, Fein- und Aktivkohlefilter; gewechselt wird nach Druckverlust oder Intervall.",
-  "related": []
+  "definition": "Ein **Druckluftfilter** entfernt je nach Filterstufe Partikel, Öl oder andere Verunreinigungen aus der Druckluft. Übliche Stufen sind z. B. Vor-, Fein- und Aktivkohlefilter. Gewechselt wird nach Druckverlust oder nach Intervall.",
+  "related": [
+    "lexicon.druckluft",
+    "lexicon.druckluftqualitaet",
+    "lexicon.filterdruckverlust"
+  ]
 }

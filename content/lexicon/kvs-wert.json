@@ -11,6 +11,14 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Kv-Wert eines Ventils bei vollständig geöffnetem Ventil unter festgelegten Referenzbedingungen. Er wird für die Auslegung von Regelventilen verwendet und bezieht sich wie der Kv-Wert auf Wasser bei 1 bar Druckverlust über dem Ventil.",
-  "related": []
+  "definition": "Der **kvs-Wert** ist der kv-Wert eines Ventils bei voller Öffnung unter festgelegten Referenzbedingungen. Mit ihm legt man Regelventile aus. Wie der kv-Wert bezieht er sich auf Wasser bei 1 bar Druckverlust über dem Ventil.",
+  "related": [
+    "lexicon.kv-wert",
+    "lexicon.stellventil",
+    "lexicon.druckverlust-armatur"
+  ],
+  "formulas": [
+    "formula.hydraulik.kv-wert",
+    "formula.hydraulik.ventilautoritaet"
+  ]
 }

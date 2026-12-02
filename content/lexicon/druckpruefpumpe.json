@@ -16,9 +16,12 @@
     "heizung"
   ],
   "tags": ["heizung", "sanitaer", "trinkwasser"],
-  "definition": "Hand- oder Motorpumpe mit Manometer, mit der Leitungen für die Druckprüfung gefüllt und auf Prüfdruck gebracht werden. Sie wird an einen Füll- oder Entleeranschluss gekoppelt; Prüfdruck und Haltezeit richten sich nach dem jeweiligen Prüfverfahren.",
+  "definition": "Mit der **Druckprüfpumpe**, einer Hand- oder Motorpumpe mit Manometer, füllt man Leitungen für die Druckprüfung und bringt sie auf Prüfdruck. Sie wird an einen Füll- oder Entleeranschluss gekoppelt. Prüfdruck und Haltezeit richten sich nach dem jeweiligen Prüfverfahren.",
   "related": [
     "lexicon.druckpruefung",
-    "lexicon.pruefdruck"
+    "lexicon.pruefdruck",
+    "lexicon.druckpruefung-trinkwasser",
+    "lexicon.manometer",
+    "lexicon.kfe-hahn"
   ]
 }

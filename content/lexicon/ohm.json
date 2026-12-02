@@ -13,6 +13,10 @@
   "tags": ["strom"],
   "definition": "**Ohm** (Ω) ist eine Einheit für den elektrischen Widerstand. 1 Ω = 0,001 kΩ.",
   "related": [
-    "lexicon.kiloohm"
+    "lexicon.kiloohm",
+    "lexicon.elektrischer-widerstand"
+  ],
+  "converters": [
+    "converter.widerstand"
   ]
 }

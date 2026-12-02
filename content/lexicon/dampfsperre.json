@@ -14,6 +14,11 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Schicht mit hohem Wasserdampfdiffusionswiderstand, die den Eintritt von Wasserdampf in Bauteile begrenzen soll. Bei Kältedämmungen ist eine durchgängige, luftdichte Ausführung wichtig.",
-  "related": []
+  "definition": "Eine **Dampfsperre** ist eine Schicht mit hohem Wasserdampfdiffusionswiderstand, die verhindern soll, dass Wasserdampf in Bauteile eindringt. Bei Kältedämmungen muss sie durchgehend und luftdicht ausgeführt sein.",
+  "related": [
+    "lexicon.dampfdiffusionsaequivalente-luftschichtdicke",
+    "lexicon.kondensationsschutz",
+    "lexicon.rohrdaemmung",
+    "lexicon.kondenswasser-an-kaltwasserrohr"
+  ]
 }

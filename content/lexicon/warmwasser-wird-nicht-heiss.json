@@ -11,6 +11,12 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Symptom mit möglichen Ursachen in Wärmeerzeugung, Speicherladung, Sensorik, Regelung, Mischventil oder Durchfluss. Die Diagnose erfordert systematisches Prüfen.",
-  "related": []
+  "definition": "Wenn das **Warmwasser nicht heiß wird**, kann die Ursache in Wärmeerzeugung, Speicherladung, Fühlern, Regelung, Mischventil oder Durchfluss liegen. Man findet sie durch systematisches Prüfen.",
+  "related": [
+    "lexicon.warmwasserspeicher",
+    "lexicon.ladepumpe",
+    "lexicon.thermostatischer-mischventil",
+    "lexicon.fehlersuche",
+    "lexicon.temperaturfuehler"
+  ]
 }

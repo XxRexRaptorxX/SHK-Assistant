@@ -13,6 +13,11 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Lehre vom Verhalten ruhender und strömender Flüssigkeiten sowie von der Übertragung von Kräften und Energie durch Flüssigkeiten. In der Heizungs- und Sanitärtechnik bezeichnet der Begriff vor allem die Strömungsverhältnisse im Rohrnetz, also Volumenströme, Drücke und Druckverluste.",
-  "related": []
+  "definition": "Die **Hydraulik** ist die Lehre vom Verhalten ruhender und strömender Flüssigkeiten und davon, wie Flüssigkeiten Kräfte und Energie übertragen. In der Heizungs- und Sanitärtechnik meint man damit vor allem die Strömungsverhältnisse im Rohrnetz, also Volumenströme, Drücke und Druckverluste.",
+  "related": [
+    "lexicon.volumenstrom",
+    "lexicon.druckverlust",
+    "lexicon.hydraulischer-abgleich",
+    "lexicon.hydraulikschema"
+  ]
 }

@@ -14,8 +14,13 @@
     "physik"
   ],
   "tags": ["heizung"],
-  "definition": "Kohlenstoffdioxid, ein farbloses Gas, das unter anderem bei vollständiger Verbrennung kohlenstoffhaltiger Brennstoffe entsteht und als Treibhausgas wirkt. In der Abgasanalyse dient der CO₂-Gehalt zusammen mit dem O₂-Gehalt zur Beurteilung der Verbrennung.",
-  "related": [],
+  "definition": "**CO₂** (Kohlenstoffdioxid) ist ein farbloses Gas. Es entsteht unter anderem bei der vollständigen Verbrennung kohlenstoffhaltiger Brennstoffe und wirkt als Treibhausgas. In der Abgasanalyse beurteilt man mit dem CO₂-Gehalt zusammen mit dem O₂-Gehalt die Verbrennung.",
+  "related": [
+    "lexicon.kohlendioxid",
+    "lexicon.abgas",
+    "lexicon.abgasmessgeraet",
+    "lexicon.verbrennung"
+  ],
   "tools": [
     "tool.abgaswerte"
   ]

@@ -14,6 +14,11 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Entfernung gelöster oder freier Gase aus einer Flüssigkeit. Sie kann durch Abscheider oder spezielle Entgasungsverfahren erfolgen.",
-  "related": []
+  "definition": "Bei der **Entgasung** werden gelöste oder freie Gase aus einer Flüssigkeit entfernt, entweder mit Abscheidern oder mit speziellen Entgasungsverfahren.",
+  "related": [
+    "lexicon.luftabscheider",
+    "lexicon.mikroblasenabscheider",
+    "lexicon.vakuumentgaser",
+    "lexicon.entluefter"
+  ]
 }

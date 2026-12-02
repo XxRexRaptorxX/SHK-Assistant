@@ -11,8 +11,12 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Ein Wärmemengenzähler berechnet die übertragene Wärmeenergie typischerweise aus dem gemessenen Volumenstrom, der Temperaturdifferenz und den Stoffeigenschaften des Mediums. Vereinfacht gilt Q = V · ρ · c · (tVL − tRL); das Rechenwerk berücksichtigt die temperaturabhängigen Stoffwerte und gegebenenfalls einen Glykolanteil.",
-  "related": [],
+  "definition": "Ein **Wärmemengenzähler** berechnet die übertragene Wärme meist aus dem gemessenen Volumenstrom, der Temperaturdifferenz und den Stoffeigenschaften des Mediums. Vereinfacht gilt Q = V · ρ · c · (tVL − tRL). Das Rechenwerk berücksichtigt die temperaturabhängigen Stoffwerte und gegebenenfalls einen Glykolanteil.",
+  "related": [
+    "lexicon.waermemengenzaehler",
+    "lexicon.waermemengenzaehler-fuehlerpaar",
+    "lexicon.spezifische-waermekapazitaet-wasser"
+  ],
   "formulas": [
     "formula.thermodynamik.waermemenge"
   ]

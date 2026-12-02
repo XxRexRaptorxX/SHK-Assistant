@@ -15,9 +15,20 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Druckbehälter mit elastischer Membran, die Gaspolster und Anlagenwasser trennt. Es nimmt die Volumenänderung des Heizungswassers bei Erwärmung auf und begrenzt Druckschwankungen.",
-  "related": [],
+  "definition": "Das **Membran-Ausdehnungsgefäß** (MAG) ist ein Druckbehälter, in dem eine elastische Membran Gaspolster und Anlagenwasser trennt. Es nimmt die Volumenänderung des Heizungswassers beim Erwärmen auf und begrenzt so Druckschwankungen.",
+  "related": [
+    "lexicon.ausdehnungsgefaess",
+    "lexicon.druckausdehnungsgefaess",
+    "lexicon.kuerzel-mag",
+    "lexicon.ausdehnungsgefaessdimensionierung",
+    "lexicon.anlagendruck"
+  ],
   "tools": [
     "tool.solar-mag"
+  ],
+  "formulas": [
+    "formula.heizungstechnik.mag-nennvolumen",
+    "formula.heizungstechnik.mag-vordruck",
+    "formula.heizungstechnik.ausdehnungsvolumen"
   ]
 }

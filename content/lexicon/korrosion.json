@@ -14,10 +14,15 @@
     "werkstoffe"
   ],
   "tags": ["allgemein"],
-  "definition": "**Korrosion** ist die meist chemisch oder elektrochemisch verursachte Veränderung eines Werkstoffs durch seine Umgebung. In Anlagen kann sie zu Leckagen, Querschnittsverlust, Funktionsstörungen und Verunreinigungen führen. Werkstoffkombination, Wasserbeschaffenheit, Sauerstoffeintrag und Betriebsbedingungen sind wichtige Einflussgrößen.",
+  "definition": "**Korrosion** ist die meist chemische oder elektrochemische Veränderung eines Werkstoffs durch seine Umgebung. In Anlagen kann sie zu Leckagen, geschwächten Wandungen, Funktionsstörungen und Verunreinigungen führen. Wichtige Einflussgrößen sind Werkstoffkombination, Wasserbeschaffenheit, Sauerstoffeintrag und Betriebsbedingungen.",
   "related": [
     "lexicon.kontaktkorrosion",
     "lexicon.heizungswasser",
-    "lexicon.korrosionsschutz"
+    "lexicon.korrosionsschutz",
+    "lexicon.magnetit",
+    "lexicon.werkstoffvertraeglichkeit"
+  ],
+  "tools": [
+    "tool.metalle"
   ]
 }

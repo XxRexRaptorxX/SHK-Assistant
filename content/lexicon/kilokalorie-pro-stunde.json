@@ -17,5 +17,8 @@
   "definition": "**Kilokalorie pro Stunde** (kcal/h) ist eine Einheit für die Leistung. 1 kcal/h = 1,163 W.",
   "related": [
     "lexicon.watt"
+  ],
+  "converters": [
+    "converter.leistung"
   ]
 }

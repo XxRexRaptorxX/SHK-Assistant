@@ -14,8 +14,12 @@
     "solar"
   ],
   "tags": ["solar", "strom"],
-  "definition": "Technologie, die Licht mithilfe von Solarzellen direkt in elektrische Energie umwandelt. Die erzeugte Gleichspannung wird meist von einem Wechselrichter umgewandelt; zusammen mit Wärmepumpe oder Heizstab kann der Strom auch zum Heizen genutzt werden.",
-  "related": [],
+  "definition": "**Photovoltaik** wandelt Licht mit Solarzellen direkt in elektrische Energie um. Die erzeugte Gleichspannung wandelt meist ein Wechselrichter um. Zusammen mit Wärmepumpe oder Heizstab lässt sich der Strom auch zum Heizen nutzen.",
+  "related": [
+    "lexicon.solarthermie",
+    "lexicon.sg-ready",
+    "lexicon.heizstab"
+  ],
   "tools": [
     "tool.kabelarten"
   ]

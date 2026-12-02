@@ -11,6 +11,14 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Neu ermittelter Wärmebedarf nach baulichen Verbesserungen; er kann deutlich vom ursprünglichen Bedarf abweichen. Nach Dämmung oder Fenstertausch sollten Heizlast, Heizkurve und hydraulischer Abgleich neu bewertet werden, damit der Wärmeerzeuger nicht überdimensioniert ist.",
-  "related": []
+  "definition": "Der **Wärmebedarf nach einer Sanierung** wird nach den baulichen Verbesserungen neu ermittelt und kann deutlich vom ursprünglichen Bedarf abweichen. Nach Dämmung oder Fenstertausch sollte man Heizlast, Heizkurve und hydraulischen Abgleich neu bewerten, damit der Wärmeerzeuger nicht überdimensioniert ist.",
+  "related": [
+    "lexicon.heizlast",
+    "lexicon.heizkurve",
+    "lexicon.hydraulischer-abgleich",
+    "lexicon.takten"
+  ],
+  "tools": [
+    "tool.heizlast"
+  ]
 }

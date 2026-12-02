@@ -14,6 +14,12 @@
     "normen"
   ],
   "tags": ["planung"],
-  "definition": "Dokument mit Informationen zu Gefahren, Schutzmaßnahmen, Lagerung, Handhabung und Notfallmaßnahmen eines Gefahrstoffs oder Gemischs. Es ist nach der REACH-Verordnung in 16 Abschnitte gegliedert und bei der Gefährdungsbeurteilung zu beachten, etwa für Kältemittel, Frostschutzmittel oder Reiniger.",
-  "related": []
+  "definition": "Das **Sicherheitsdatenblatt** informiert über Gefahren, Schutzmaßnahmen, Lagerung, Umgang und Notfallmaßnahmen eines Gefahrstoffs oder Gemischs. Nach der REACH-Verordnung ist es in 16 Abschnitte gegliedert. Bei der Gefährdungsbeurteilung muss man es beachten, etwa für Kältemittel, Frostschutzmittel oder Reiniger.",
+  "related": [
+    "lexicon.gefaehrdungsbeurteilung",
+    "lexicon.persoenliche-schutzausruestung"
+  ],
+  "tools": [
+    "tool.gefahrgut-1000-punkte"
+  ]
 }

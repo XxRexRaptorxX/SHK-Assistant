@@ -13,6 +13,15 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Druck des Anlagenwassers im kalten Zustand, der zur statischen Höhe und den Herstellerangaben passen muss. Er wird am Manometer der Anlage abgelesen und liegt über dem Vordruck des Ausdehnungsgefäßes, damit dieses eine Wasservorlage aufnimmt.",
-  "related": []
+  "definition": "Der **Anlagenfülldruck** ist der Druck des Anlagenwassers im kalten Zustand. Er muss zur statischen Höhe und zu den Herstellerangaben passen. Man liest ihn am Manometer der Anlage ab. Er liegt über dem Vordruck des Ausdehnungsgefäßes, damit das Gefäß eine Wasservorlage aufnimmt.",
+  "related": [
+    "lexicon.anlagendruck",
+    "lexicon.fuelldruck",
+    "lexicon.manometer",
+    "lexicon.ausdehnungsgefaess",
+    "lexicon.wasser-nachfuellen-heizung"
+  ],
+  "formulas": [
+    "formula.heizungstechnik.mag-vordruck"
+  ]
 }

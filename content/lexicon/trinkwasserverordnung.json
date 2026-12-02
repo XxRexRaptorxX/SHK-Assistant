@@ -14,8 +14,13 @@
     "normen"
   ],
   "tags": ["sanitaer", "trinkwasser", "planung"],
-  "definition": "Deutsche Rechtsverordnung mit Anforderungen an die Qualität von Wasser für den menschlichen Gebrauch. Für konkrete Pflichten ist die jeweils geltende Fassung maßgeblich.",
-  "related": [],
+  "definition": "Die **Trinkwasserverordnung** (TrinkwV) ist eine deutsche Rechtsverordnung mit Anforderungen an die Qualität von Wasser für den menschlichen Gebrauch. Welche Pflichten im Einzelnen gelten, ergibt sich aus der jeweils geltenden Fassung.",
+  "related": [
+    "lexicon.trinkwasser",
+    "lexicon.legionellenuntersuchung",
+    "lexicon.trinkwasserhygiene",
+    "lexicon.ph-wert-trinkwasser"
+  ],
   "tools": [
     "tool.normenfinder"
   ]

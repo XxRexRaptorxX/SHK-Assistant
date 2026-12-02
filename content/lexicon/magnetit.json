@@ -14,6 +14,10 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Magnetisches Eisenoxid, das als Korrosionsprodukt in wasserführenden Heizsystemen auftreten kann und Pumpen, Ventile oder Wärmeübertrager beeinträchtigen kann. Chemisch ist es Fe₃O₄; es bildet sich bei der Korrosion von Stahl im Heizungswasser und lagert sich bevorzugt in Pumpen mit Permanentmagnetmotor ab.",
-  "related": []
+  "definition": "**Magnetit** (Fe₃O₄) ist ein magnetisches Eisenoxid, das als Korrosionsprodukt in wasserführenden Heizsystemen auftreten und Pumpen, Ventile oder Wärmeübertrager beeinträchtigen kann. Es bildet sich, wenn Stahl im Heizungswasser korrodiert, und lagert sich bevorzugt in Pumpen mit Permanentmagnetmotor ab.",
+  "related": [
+    "lexicon.magnetitabscheider",
+    "lexicon.korrosion",
+    "lexicon.schlammabscheider"
+  ]
 }

@@ -14,10 +14,11 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "Ein **Gasdruckregler** reduziert und stabilisiert den Gasdruck auf einen für nachgeschaltete Anlagenteile vorgesehenen Wert. Er muss für Gasart, Durchflussbereich und Druckverhältnisse geeignet sein. Einbau, Prüfung und Austausch sind Arbeiten an einer sicherheitsrelevanten Gasinstallation und dürfen nur im zulässigen fachlichen Rahmen erfolgen.",
+  "definition": "Der **Gasdruckregler** senkt den Gasdruck auf den Wert, der für die nachfolgenden Anlagenteile vorgesehen ist, und hält ihn stabil. Er muss für Gasart, Durchflussbereich und Druckverhältnisse geeignet sein. Einbau, Prüfung und Austausch sind Arbeiten an einer sicherheitsrelevanten Gasinstallation und nur im zulässigen fachlichen Rahmen erlaubt.",
   "related": [
     "lexicon.gasinstallation",
     "lexicon.gasstroemungswaechter",
-    "lexicon.brenner"
+    "lexicon.brenner",
+    "lexicon.trgi"
   ]
 }

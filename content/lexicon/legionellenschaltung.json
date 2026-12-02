@@ -11,6 +11,14 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Umgangssprachliche Bezeichnung für ein Regelprogramm, das einen Trinkwarmwasserspeicher zeitweise auf erhöhte Temperatur bringt. Es ersetzt kein vollständiges Hygienekonzept.",
-  "related": []
+  "definition": "Die **Legionellenschaltung** ist umgangssprachlich ein Regelprogramm, das einen Trinkwarmwasserspeicher zeitweise auf eine höhere Temperatur bringt. Ein vollständiges Hygienekonzept ersetzt sie nicht.",
+  "related": [
+    "lexicon.thermische-desinfektion",
+    "lexicon.legionellen",
+    "lexicon.warmwasserspeicher",
+    "lexicon.trinkwasserhygiene"
+  ],
+  "tools": [
+    "tool.trinkwasser-temperaturen"
+  ]
 }

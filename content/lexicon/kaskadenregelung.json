@@ -13,6 +13,11 @@
     "msr"
   ],
   "tags": ["allgemein"],
-  "definition": "In der Heizungstechnik bezeichnet der Begriff meist die Folgeschaltung mehrerer Wärmeerzeuger, die je nach Wärmebedarf stufenweise oder koordiniert zugeschaltet werden. In der Regelungstechnik steht Kaskadenregelung allgemein für ineinander geschachtelte Regelkreise, bei denen ein Führungsregler den Sollwert eines unterlagerten Folgereglers vorgibt.",
-  "related": []
+  "definition": "Mit **Kaskadenregelung** meint man in der Heizungstechnik meist die Folgeschaltung mehrerer Wärmeerzeuger, die je nach Wärmebedarf stufenweise oder abgestimmt zugeschaltet werden. In der Regelungstechnik steht der Begriff allgemein für ineinander geschachtelte Regelkreise: Ein Führungsregler gibt den Sollwert eines unterlagerten Folgereglers vor.",
+  "related": [
+    "lexicon.regelungstechnik",
+    "lexicon.hydraulische-weiche-in-mehrkesselanlage",
+    "lexicon.waermeerzeuger",
+    "lexicon.regler"
+  ]
 }

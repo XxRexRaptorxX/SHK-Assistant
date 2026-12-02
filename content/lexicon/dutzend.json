@@ -17,5 +17,8 @@
   "definition": "**Dutzend** (Dtzd.) ist eine Einheit für Stückzahlen. 1 Dtzd. = 12 Stk.",
   "related": [
     "lexicon.stueck"
+  ],
+  "converters": [
+    "converter.stueckmass"
   ]
 }

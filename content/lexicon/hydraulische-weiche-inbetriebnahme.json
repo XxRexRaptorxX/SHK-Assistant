@@ -12,6 +12,11 @@
     "normen"
   ],
   "tags": ["heizung", "planung"],
-  "definition": "Prüfung und Einstellung der angeschlossenen Kreise und Volumenströme nach dem vorgesehenen Anlagenkonzept. Dazu gehören Entlüften, Einstellen der Pumpen und eine Kontrolle der Temperaturen an den Anschlüssen; die Werte sind zu dokumentieren.",
-  "related": []
+  "definition": "Bei der **Inbetriebnahme einer hydraulischen Weiche** prüft man die angeschlossenen Kreise und Volumenströme und stellt sie nach dem vorgesehenen Anlagenkonzept ein. Dazu gehören Entlüften, Einstellen der Pumpen und eine Kontrolle der Temperaturen an den Anschlüssen. Die Werte werden dokumentiert.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.inbetriebnahme",
+    "lexicon.hydraulische-weiche-einregulierung",
+    "lexicon.hydraulische-weiche-pumpenabstimmung"
+  ]
 }

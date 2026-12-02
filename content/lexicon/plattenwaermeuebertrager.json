@@ -14,6 +14,11 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Wärmeübertrager aus profilierten Platten, zwischen denen zwei Medien in getrennten Kanälen strömen. Er bietet eine große Wärmeübertragungsfläche auf kleinem Raum.",
-  "related": []
+  "definition": "Ein **Plattenwärmeübertrager** besteht aus profilierten Platten, zwischen denen zwei Medien in getrennten Kanälen strömen. Er bietet auf kleinem Raum eine große Übertragungsfläche.",
+  "related": [
+    "lexicon.waermeuebertrager",
+    "lexicon.gegenstromwaermeuebertrager",
+    "lexicon.frischwasserstation",
+    "lexicon.waermeuebertrager-verschmutzung"
+  ]
 }

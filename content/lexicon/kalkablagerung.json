@@ -15,13 +15,18 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "**Kalkablagerungen** entstehen insbesondere dann, wenn Calcium- und Hydrogencarbonat-haltiges Wasser erwärmt wird und schwer lösliche Carbonate ausfallen. Ablagerungen können Wärmeübertragung verschlechtern, Querschnitte verengen und Armaturen beeinträchtigen. Maßnahmen zur Vermeidung richten sich nach Wasserbeschaffenheit, Bauteil und Herstellerangaben.",
+  "definition": "**Kalkablagerungen** entstehen vor allem, wenn calcium- und hydrogencarbonathaltiges Wasser erwärmt wird und schwer lösliche Carbonate ausfallen. Sie können die Wärmeübertragung verschlechtern, Querschnitte verengen und Armaturen beeinträchtigen. Wie man sie vermeidet, hängt von Wasserbeschaffenheit, Bauteil und Herstellerangaben ab.",
   "related": [
     "lexicon.wasserhaerte",
     "lexicon.enthaertungsanlage",
-    "lexicon.waermetauscher"
+    "lexicon.waermetauscher",
+    "lexicon.wasserenthaertung",
+    "lexicon.waermeuebertrager-verschmutzung"
   ],
   "tools": [
     "tool.kalk-leistungsminderung"
+  ],
+  "converters": [
+    "converter.wasserhaerte"
   ]
 }

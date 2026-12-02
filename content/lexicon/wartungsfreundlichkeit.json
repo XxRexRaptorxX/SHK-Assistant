@@ -13,6 +13,9 @@
     "normen"
   ],
   "tags": ["kundendienst", "planung"],
-  "definition": "Eigenschaft einer Anlage, die Inspektion, Reinigung, Reparatur und Austausch von Komponenten erleichtert. Dazu gehören zum Beispiel zugängliche Armaturen, Absperrungen vor Bauteilen, Entleerungen, ausreichend Platz und gut erreichbare Filter.",
-  "related": []
+  "definition": "Eine Anlage ist **wartungsfreundlich**, wenn sich Inspektion, Reinigung, Reparatur und Austausch von Bauteilen leicht erledigen lassen. Dazu gehören z. B. zugängliche Armaturen, Absperrungen vor Bauteilen, Entleerungen, ausreichend Platz und gut erreichbare Filter.",
+  "related": [
+    "lexicon.wartung",
+    "lexicon.hydraulische-weiche-wartungszugang"
+  ]
 }

@@ -16,16 +16,26 @@
     "solar"
   ],
   "tags": ["heizung", "kaelte"],
-  "definition": "Eine **Wärmepumpe** entzieht einer Wärmequelle Energie und hebt sie mithilfe eines thermodynamischen Kreisprozesses auf ein höheres Temperaturniveau. Typische Wärmequellen sind Außenluft, Erdreich und Grundwasser. Die Effizienz hängt unter anderem von Quellentemperatur, erforderlicher Vorlauftemperatur, Auslegung und Betriebsbedingungen ab.",
+  "definition": "Eine **Wärmepumpe** entzieht einer Wärmequelle Energie und hebt sie mit einem thermodynamischen Kreisprozess auf ein höheres Temperaturniveau. Typische Wärmequellen sind Außenluft, Erdreich und Grundwasser. Wie effizient sie arbeitet, hängt unter anderem von Quellentemperatur, nötiger Vorlauftemperatur, Auslegung und Betriebsbedingungen ab.",
   "related": [
     "lexicon.waermepumpen-cop",
     "lexicon.verdampfer",
     "lexicon.verdichter",
     "lexicon.verfluessiger",
     "lexicon.expansionsventil",
-    "lexicon.heizlast"
+    "lexicon.heizlast",
+    "lexicon.luft-wasser-waermepumpe",
+    "lexicon.sole-wasser-waermepumpe",
+    "lexicon.wasser-wasser-waermepumpe",
+    "lexicon.jahresarbeitszahl",
+    "lexicon.bivalenzpunkt"
   ],
   "formulas": [
-    "formula.heizungstechnik.leistungszahl-waermepumpe"
+    "formula.heizungstechnik.leistungszahl-waermepumpe",
+    "formula.heizungstechnik.jahresarbeitszahl"
+  ],
+  "tools": [
+    "tool.waermepumpe-bivalenzpunkt",
+    "tool.aufstellung-aussengeraet"
   ]
 }

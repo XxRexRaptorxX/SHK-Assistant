@@ -24,9 +24,15 @@
   "related": [
     "lexicon.heizwert",
     "lexicon.brennwert",
-    "lexicon.brennstoff"
+    "lexicon.brennstoff",
+    "lexicon.erdgas",
+    "lexicon.dampfdruck"
   ],
   "tools": [
-    "tool.heizkostenvergleich"
+    "tool.heizkostenvergleich",
+    "tool.brennstofflagerung"
+  ],
+  "converters": [
+    "converter.energietraeger"
   ]
 }

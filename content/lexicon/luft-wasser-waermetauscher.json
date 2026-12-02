@@ -13,11 +13,14 @@
     "lueftung"
   ],
   "tags": ["lueftung"],
-  "definition": "Ein **Luft-Wärmetauscher** überträgt Wärme zwischen Luft und einem anderen Medium, zum Beispiel Wasser oder Kältemittel. Typische Ausführungen sind Heiz- und Kühlregister sowie Lamellenwärmetauscher. Lamellenverschmutzung, Luftvolumenstrom, Kondensatbildung und Frostgefahr beeinflussen Leistung und Wartungsbedarf.",
+  "definition": "Ein **Luft-Wärmetauscher** überträgt Wärme zwischen Luft und einem anderen Medium, z. B. Wasser oder Kältemittel. Typische Ausführungen sind Heiz- und Kühlregister sowie Lamellenwärmetauscher. Leistung und Wartungsbedarf hängen von verschmutzten Lamellen, Luftvolumenstrom, Kondensatbildung und Frostgefahr ab.",
   "related": [
     "lexicon.waermetauscher",
     "lexicon.lueftungsanlage",
     "lexicon.kaelteleistung",
-    "lexicon.kondensat"
+    "lexicon.kondensat",
+    "lexicon.heizregister",
+    "lexicon.kuehlregister",
+    "lexicon.waermeuebertragerfrostschutz"
   ]
 }

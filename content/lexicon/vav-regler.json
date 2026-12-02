@@ -15,6 +15,11 @@
     "msr"
   ],
   "tags": ["lueftung", "strom"],
-  "definition": "Variable-Air-Volume-Regler, der den Luftvolumenstrom in einem Lüftungssystem bedarfsgerecht verändert. Er wird zum Beispiel nach Raumtemperatur, CO₂-Gehalt oder Anwesenheit angesteuert und ermöglicht eine bedarfsgerechte Lüftung mit geringerem Energiebedarf.",
-  "related": []
+  "definition": "Ein **VAV-Regler** (Variable Air Volume) verändert den Luftvolumenstrom in einem Lüftungssystem nach Bedarf. Angesteuert wird er z. B. nach Raumtemperatur, CO₂-Gehalt oder Anwesenheit. So lässt sich bedarfsgerecht und mit weniger Energie lüften.",
+  "related": [
+    "lexicon.cav-regler",
+    "lexicon.volumenstromregler",
+    "lexicon.co2-sensor",
+    "lexicon.luftvolumenstrom"
+  ]
 }

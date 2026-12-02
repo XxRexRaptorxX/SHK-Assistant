@@ -13,6 +13,13 @@
     "lueftung"
   ],
   "tags": ["klima"],
-  "definition": "Gerät, das feuchte Luft unter ihren Taupunkt abkühlt, Wasser kondensiert und das entfeuchtete Medium wieder erwärmt oder abführt. Er arbeitet meist mit einem kleinen Kältekreis: Am Verdampfer kondensiert der Wasserdampf, am Verflüssiger wird die Luft wieder erwärmt.",
-  "related": []
+  "definition": "Ein **Kondensationsentfeuchter** kühlt feuchte Luft unter ihren Taupunkt ab, sodass Wasser kondensiert, und erwärmt die entfeuchtete Luft danach wieder oder führt sie ab. Meist arbeitet er mit einem kleinen Kältekreis: Am Verdampfer kondensiert der Wasserdampf, am Verflüssiger wird die Luft wieder erwärmt.",
+  "related": [
+    "lexicon.entfeuchtung",
+    "lexicon.taupunkt",
+    "lexicon.kaeltekreis"
+  ],
+  "tools": [
+    "tool.luftfeuchte"
+  ]
 }

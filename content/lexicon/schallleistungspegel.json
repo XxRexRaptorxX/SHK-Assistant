@@ -13,6 +13,12 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Kenngröße für die von einer Schallquelle abgestrahlte akustische Leistung, angegeben in Dezibel bezogen auf einen Referenzwert. Er ist unabhängig vom Abstand und wird deshalb in Datenblättern von Wärmepumpen und Ventilatoren angegeben; daraus lässt sich der Schalldruckpegel an einem bestimmten Ort berechnen.",
-  "related": []
+  "definition": "Der **Schallleistungspegel** beschreibt die akustische Leistung, die eine Schallquelle abstrahlt, angegeben in Dezibel bezogen auf einen Bezugswert. Er hängt nicht vom Abstand ab und steht deshalb in den Datenblättern von Wärmepumpen und Ventilatoren. Daraus lässt sich der Schalldruckpegel an einem bestimmten Ort berechnen.",
+  "related": [
+    "lexicon.schalldruckpegel",
+    "lexicon.schallschutz"
+  ],
+  "tools": [
+    "tool.aufstellung-aussengeraet"
+  ]
 }

@@ -13,6 +13,10 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Kleines Absperrventil, das häufig an Wandanschlüssen zur Absperrung einzelner Sanitärobjekte sitzt. Es verbindet die Wandanschlussleitung mit Armatur oder Spülkasten und ermöglicht Wartungsarbeiten, ohne die gesamte Installation abzusperren.",
-  "related": []
+  "definition": "Ein **Eckventil** ist ein kleines Absperrventil, das meist am Wandanschluss sitzt und einzelne Sanitärobjekte absperrt. Es verbindet die Wandanschlussleitung mit Armatur oder Spülkasten. So lässt sich an einem Objekt arbeiten, ohne die ganze Installation abzusperren.",
+  "related": [
+    "lexicon.absperrventil",
+    "lexicon.armatur",
+    "lexicon.spuelkasten"
+  ]
 }

@@ -11,6 +11,10 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Komponente zur hydraulischen Entkopplung von Erzeuger- und Verbraucherkreisen; ihre konkrete Wirkung hängt von Volumenstromverhältnissen und Einbindung ab. Sie wird auch hydraulischer Entkoppler genannt und erlaubt in den Kreisen eigene Pumpen mit unterschiedlichen Volumenströmen.",
-  "related": []
+  "definition": "Die **hydraulische Weiche**, auch hydraulischer Entkoppler genannt, entkoppelt Erzeuger- und Verbraucherkreise hydraulisch. So können die Kreise eigene Pumpen mit unterschiedlichen Volumenströmen haben. Wie sie im Einzelnen wirkt, hängt von den Volumenströmen und der Einbindung ab.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-entkopplung",
+    "lexicon.hydraulische-weiche-funktion"
+  ]
 }

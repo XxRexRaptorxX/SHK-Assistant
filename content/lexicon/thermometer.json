@@ -13,10 +13,12 @@
     "msr"
   ],
   "tags": ["strom"],
-  "definition": "Ein **Thermometer** misst oder zeigt die Temperatur an. In SHK-Anlagen kommen analoge, elektrische und digitale Ausführungen zum Einsatz; zur Anlagenregelung werden häufig separate Temperaturfühler verwendet. Messbereich, Genauigkeit, Eintauchtiefe und thermischer Kontakt bestimmen die Aussagekraft der Messung.",
+  "definition": "Ein **Thermometer** misst oder zeigt die Temperatur an. In SHK-Anlagen gibt es analoge, elektrische und digitale Ausführungen; für die Regelung der Anlage nimmt man meist eigene Temperaturfühler. Wie aussagekräftig die Messung ist, hängt von Messbereich, Genauigkeit, Eintauchtiefe und thermischem Kontakt ab.",
   "related": [
     "lexicon.temperaturfuehler",
     "lexicon.vorlauftemperatur",
-    "lexicon.ruecklauftemperatur"
+    "lexicon.ruecklauftemperatur",
+    "lexicon.temperatur",
+    "lexicon.tauchhuelse"
   ]
 }

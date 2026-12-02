@@ -15,12 +15,15 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Eine **Umwälzpumpe** hält den Umlauf eines Fluids in einem geschlossenen oder offenen Kreislauf aufrecht. In Heizungsanlagen fördert sie typischerweise Heizungswasser durch Wärmeerzeuger, Rohrnetz und Heizflächen. Förderhöhe, Volumenstrom, Regelungsart und zulässiger Betriebsbereich sind bei Auswahl und Einstellung zu beachten.",
+  "definition": "Eine **Umwälzpumpe** hält ein Fluid in einem geschlossenen oder offenen Kreislauf in Bewegung. In Heizungsanlagen fördert sie meist Heizungswasser durch Wärmeerzeuger, Rohrnetz und Heizflächen. Bei Auswahl und Einstellung auf Förderhöhe, Volumenstrom, Regelungsart und zulässigen Betriebsbereich achten.",
   "related": [
     "lexicon.heizkreispumpe",
     "lexicon.volumenstrom",
     "lexicon.druckverlust",
-    "lexicon.kavitation"
+    "lexicon.kavitation",
+    "lexicon.drehzahlgeregelte-pumpe",
+    "lexicon.pumpenkennlinie",
+    "lexicon.pumpenwartung"
   ],
   "formulas": [
     "formula.hydraulik.hydraulische-leistung",

@@ -11,8 +11,12 @@
     "normen"
   ],
   "tags": ["planung"],
-  "definition": "Normenreihe zur Berechnung der Norm-Heizlast von Gebäuden und Räumen. Die jeweils gültige Ausgabe und nationale Ergänzungen sind maßgeblich.",
-  "related": [],
+  "definition": "**DIN EN 12831** ist die Normenreihe zur Berechnung der Norm-Heizlast von Gebäuden und Räumen. Maßgeblich sind die jeweils gültige Ausgabe und die nationalen Ergänzungen.",
+  "related": [
+    "lexicon.heizlast",
+    "lexicon.heizlastberechnung",
+    "lexicon.auslegungsaussentemperatur"
+  ],
   "tools": [
     "tool.heizlast",
     "tool.normenfinder",

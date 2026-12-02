@@ -11,6 +11,11 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Einstellung der angeschlossenen Pumpen und Kreise anhand der geplanten Volumenströme. Welcher Volumenstrom größer sein soll, richtet sich nach Wärmeerzeuger und Anlagenkonzept; bei Brennwertgeräten wird meist ein etwas kleinerer Erzeugervolumenstrom angestrebt, damit der Rücklauf kalt bleibt.",
-  "related": []
+  "definition": "Beim **Einregulieren** einer Anlage mit **hydraulischer Weiche** stellt man die angeschlossenen Pumpen und Kreise auf die geplanten Volumenströme ein. Welcher Volumenstrom größer sein soll, richtet sich nach Wärmeerzeuger und Anlagenkonzept. Bei Brennwertgeräten strebt man meist einen etwas kleineren Erzeugervolumenstrom an, damit der Rücklauf kalt bleibt.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-weiche-volumenstromverhaeltnis",
+    "lexicon.hydraulische-weiche-pumpenabstimmung",
+    "lexicon.hydraulische-weiche-und-brennwertgeraet"
+  ]
 }

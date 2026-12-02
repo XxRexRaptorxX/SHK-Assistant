@@ -12,6 +12,14 @@
     "physik"
   ],
   "tags": ["heizung"],
-  "definition": "Verhältnis der über einen Zeitraum nutzbar abgegebenen Energie zur zugeführten Energie, unter Berücksichtigung der gewählten Systemgrenze und des Betriebsverlaufs. Anders als der Wirkungsgrad bei Nennlast berücksichtigt er Teillast, Stillstandsverluste und Taktbetrieb und liegt daher meist niedriger.",
-  "related": []
+  "definition": "Der **Jahresnutzungsgrad** ist das Verhältnis der über einen Zeitraum nutzbar abgegebenen zur zugeführten Energie, bezogen auf die gewählte Systemgrenze und den tatsächlichen Betriebsverlauf. Anders als der Wirkungsgrad bei Nennlast erfasst er Teillast, Stillstandsverluste und Taktbetrieb und liegt daher meist niedriger.",
+  "related": [
+    "lexicon.nutzungsgrad",
+    "lexicon.wirkungsgrad",
+    "lexicon.takten",
+    "lexicon.energieeffizienz"
+  ],
+  "formulas": [
+    "formula.heizungstechnik.wirkungsgrad"
+  ]
 }

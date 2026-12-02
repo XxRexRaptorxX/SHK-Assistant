@@ -11,6 +11,9 @@
     "lueftung"
   ],
   "tags": ["lueftung"],
-  "definition": "Verfahren zur Messung der Luftdichtheit eines Gebäudes mithilfe eines Ventilators, der eine definierte Druckdifferenz erzeugt. Üblich ist eine Messung bei 50 Pa Druckdifferenz, aus der sich der n50-Wert ergibt; dabei lassen sich auch Leckagen in der Gebäudehülle aufspüren.",
-  "related": []
+  "definition": "Beim **Blower-Door-Test** misst man die Luftdichtheit eines Gebäudes. Ein Ventilator erzeugt eine festgelegte Druckdifferenz, üblich sind 50 Pa; daraus ergibt sich der n50-Wert. Bei der Messung lassen sich auch Leckagen in der Gebäudehülle aufspüren.",
+  "related": [
+    "lexicon.luftdichtheit",
+    "lexicon.n50-wert"
+  ]
 }

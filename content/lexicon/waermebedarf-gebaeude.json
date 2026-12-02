@@ -11,8 +11,12 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Wärmeenergie, die ein Gebäude über einen Zeitraum für Raumheizung und gegebenenfalls weitere Zwecke benötigt. Er wird zum Beispiel in kWh pro Jahr angegeben und hängt von Gebäudehülle, Lüftung, Klima und Nutzung ab.",
-  "related": [],
+  "definition": "Der **Wärmebedarf eines Gebäudes** ist die Wärme, die es über einen Zeitraum für Raumheizung und gegebenenfalls weitere Zwecke braucht. Angegeben wird er z. B. in kWh pro Jahr. Er hängt von Gebäudehülle, Lüftung, Klima und Nutzung ab.",
+  "related": [
+    "lexicon.waermebedarf",
+    "lexicon.waermebedarf-versus-heizlast",
+    "lexicon.energiebedarf"
+  ],
   "tools": [
     "tool.heizlast"
   ]

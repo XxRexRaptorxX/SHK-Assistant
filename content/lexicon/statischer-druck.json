@@ -13,10 +13,16 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Druck eines Fluids, der unabhängig von der lokalen Strömungsgeschwindigkeit betrachtet wird. In Heizungsanlagen ist damit oft der Druck der Wassersäule bis zum höchsten Anlagenpunkt gemeint; er ist Grundlage für den Vordruck des Ausdehnungsgefäßes.",
-  "related": [],
+  "definition": "Der **statische Druck** ist der Druck eines Fluids, unabhängig von der örtlichen Strömungsgeschwindigkeit betrachtet. In Heizungsanlagen meint man damit oft den Druck der Wassersäule bis zum höchsten Anlagenpunkt. Er ist Grundlage für den Vordruck des Ausdehnungsgefäßes.",
+  "related": [
+    "lexicon.dynamischer-druck",
+    "lexicon.gesamtdruck",
+    "lexicon.hydrostatischer-druck",
+    "lexicon.ruhedruck"
+  ],
   "formulas": [
     "formula.hydraulik.gesamtdruck",
-    "formula.hydraulik.hydrostatischer-druck"
+    "formula.hydraulik.hydrostatischer-druck",
+    "formula.heizungstechnik.mag-vordruck"
   ]
 }

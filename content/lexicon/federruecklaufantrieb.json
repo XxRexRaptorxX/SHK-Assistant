@@ -14,6 +14,11 @@
     "msr"
   ],
   "tags": ["heizung", "strom"],
-  "definition": "Stellantrieb, der bei Ausfall der Antriebsenergie durch eine Feder in eine definierte Sicherheitsstellung zurückkehrt, sofern so ausgelegt. Eingesetzt wird er zum Beispiel an Frostschutzklappen und an Ventilen, die bei Stromausfall sicher schließen oder öffnen müssen.",
-  "related": []
+  "definition": "Ein **Federrücklaufantrieb** ist ein Stellantrieb, den eine Feder bei Ausfall der Antriebsenergie in eine festgelegte Sicherheitsstellung zurückbringt, sofern er so ausgelegt ist. Eingesetzt wird er z. B. an Frostschutzklappen und an Ventilen, die bei Stromausfall sicher schließen oder öffnen müssen.",
+  "related": [
+    "lexicon.stellantrieb",
+    "lexicon.sicherer-zustand",
+    "lexicon.aktor",
+    "lexicon.waermeuebertragerfrostschutz"
+  ]
 }

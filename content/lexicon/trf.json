@@ -12,8 +12,12 @@
     "normen"
   ],
   "tags": ["heizung", "planung"],
-  "definition": "Technische Regeln Flüssiggas. Sie behandeln Anforderungen an Planung, Errichtung und Betrieb von Flüssiggasanlagen; aktuelle Vorgaben sind zu beachten.",
-  "related": [],
+  "definition": "Die **TRF** (Technische Regeln Flüssiggas) behandeln die Anforderungen an Planung, Errichtung und Betrieb von Flüssiggasanlagen. Die aktuellen Vorgaben beachten.",
+  "related": [
+    "lexicon.fluessiggas",
+    "lexicon.trgi",
+    "lexicon.dvgw"
+  ],
   "tools": [
     "tool.normenfinder"
   ]

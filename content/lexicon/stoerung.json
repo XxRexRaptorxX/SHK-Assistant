@@ -13,6 +13,10 @@
     "msr"
   ],
   "tags": ["kundendienst"],
-  "definition": "Abweichung vom vorgesehenen Anlagenbetrieb, die Funktion, Effizienz oder Sicherheit beeinträchtigen kann. Eine systematische Diagnose nutzt Symptome, Messwerte und Herstellerunterlagen.",
-  "related": []
+  "definition": "Eine **Störung** ist eine Abweichung vom vorgesehenen Anlagenbetrieb, die Funktion, Effizienz oder Sicherheit beeinträchtigen kann. Bei einer systematischen Diagnose nutzt man Symptome, Messwerte und Herstellerunterlagen.",
+  "related": [
+    "lexicon.fehlersuche",
+    "lexicon.stoerhistorie",
+    "lexicon.instandsetzung"
+  ]
 }

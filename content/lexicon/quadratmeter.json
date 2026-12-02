@@ -16,6 +16,10 @@
   "tags": ["allgemein"],
   "definition": "**Quadratmeter** (m²) ist eine Einheit für die Fläche. 1 m² = 10.000 cm².",
   "related": [
-    "lexicon.quadratzentimeter"
+    "lexicon.quadratzentimeter",
+    "lexicon.flaeche"
+  ],
+  "converters": [
+    "converter.flaeche"
   ]
 }

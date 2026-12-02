@@ -13,6 +13,15 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Kurve, die den Zusammenhang zwischen Förderstrom und Förderhöhe einer Pumpe bei festgelegten Bedingungen beschreibt. Mit steigendem Volumenstrom sinkt die Förderhöhe; der Schnittpunkt mit der Anlagenkennlinie ergibt den Betriebspunkt. Bei drehzahlgeregelten Pumpen gilt für jede Drehzahl eine eigene Kennlinie.",
-  "related": []
+  "definition": "Die **Pumpenkennlinie** zeigt, welche Förderhöhe eine Pumpe unter festgelegten Bedingungen bei welchem Förderstrom liefert. Mit steigendem Volumenstrom sinkt die Förderhöhe. Wo die Kennlinie die Anlagenkennlinie schneidet, liegt der Betriebspunkt. Bei drehzahlgeregelten Pumpen gibt es für jede Drehzahl eine eigene Kennlinie.",
+  "related": [
+    "lexicon.anlagenkennlinie",
+    "lexicon.betriebspunkt-der-pumpe",
+    "lexicon.foerderhoehe",
+    "lexicon.drehzahlgeregelte-pumpe"
+  ],
+  "formulas": [
+    "formula.hydraulik.pumpe-affinitaet-foerderhoehe",
+    "formula.hydraulik.pumpe-affinitaet-volumenstrom"
+  ]
 }

@@ -15,11 +15,12 @@
     "solar"
   ],
   "tags": ["solar"],
-  "definition": "Eine **Solarstation** ist eine vormontierte Baugruppe im Solarkreis, häufig mit Umwälzpumpe, Absperrarmaturen, Rückflussverhinderer, Durchflussanzeige, Sicherheitsgruppe und Anschlussmöglichkeiten für Temperaturmessung. Der genaue Aufbau ist produktabhängig. Sie muss zum Wärmeträger, Betriebsdruck, Volumenstrom und Temperaturbereich passen.",
+  "definition": "Eine **Solarstation** ist eine vormontierte Baugruppe im Solarkreis, häufig mit Umwälzpumpe, Absperrarmaturen, Rückflussverhinderer, Durchflussanzeige, Sicherheitsgruppe und Anschlüssen für die Temperaturmessung. Der genaue Aufbau hängt vom Produkt ab. Sie muss zu Wärmeträger, Betriebsdruck, Volumenstrom und Temperaturbereich passen.",
   "related": [
     "lexicon.solarthermie",
     "lexicon.solarkollektor",
-    "lexicon.frostschutzmittel"
+    "lexicon.frostschutzmittel",
+    "lexicon.primaerkreis"
   ],
   "tools": [
     "tool.solar-mag"

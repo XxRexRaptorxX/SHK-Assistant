@@ -11,6 +11,9 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "System zur Erkennung oder Begrenzung von Wasserleckagen, das beispielsweise ein Absperrventil automatisch schließen kann. Es arbeitet zum Beispiel mit Feuchtesensoren, Durchflussüberwachung oder einem Schlauchplatzschutz (Aquastop) und kann einzelne Geräte oder die ganze Installation absperren.",
-  "related": []
+  "definition": "Ein **Wasserstoppsystem** erkennt oder begrenzt Wasserleckagen und kann z. B. ein Absperrventil selbsttätig schließen. Es arbeitet etwa mit Feuchtesensoren, Durchflussüberwachung oder einem Schlauchplatzschutz (Aquastop) und kann einzelne Geräte oder die ganze Installation absperren.",
+  "related": [
+    "lexicon.absperrventil",
+    "lexicon.hauswasserstation"
+  ]
 }

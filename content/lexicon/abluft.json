@@ -14,10 +14,12 @@
     "lueftung"
   ],
   "tags": ["lueftung"],
-  "definition": "**Abluft** ist Luft, die aus einem Raum oder Prozess abgeführt wird. Sie kann Feuchte, Gerüche, Wärme oder Schadstoffe enthalten und wird abhängig vom System nach außen abgeführt oder teilweise zur Wärmerückgewinnung genutzt. Eine Rückführung ist nur zulässig und sinnvoll, wenn hygienische und technische Anforderungen erfüllt werden.",
+  "definition": "**Abluft** ist Luft, die aus einem Raum oder einem Prozess abgesaugt wird. Sie kann Feuchte, Gerüche, Wärme oder Schadstoffe enthalten. Je nach System geht sie nach außen oder wird teilweise zur Wärmerückgewinnung genutzt. Zurückgeführt werden darf sie nur, wenn die hygienischen und technischen Anforderungen erfüllt sind; nur dann ist es auch sinnvoll.",
   "related": [
     "lexicon.lueftungsanlage",
     "lexicon.zuluft",
-    "lexicon.waermerueckgewinnung"
+    "lexicon.waermerueckgewinnung",
+    "lexicon.fortluft",
+    "lexicon.umluft"
   ]
 }

@@ -13,11 +13,13 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "**Wärmeübertragung** ist der Transport thermischer Energie aufgrund eines Temperaturunterschieds. Grundlegende Mechanismen sind Wärmeleitung, Konvektion und Wärmestrahlung. In SHK-Anlagen treten sie beispielsweise in Heizkörpern, Wärmetauschern, Rohrleitungen und Gebäudebauteilen auf.",
+  "definition": "**Wärmeübertragung** ist der Transport von Wärme aufgrund eines Temperaturunterschieds. Die grundlegenden Mechanismen sind Wärmeleitung, Konvektion und Wärmestrahlung. In SHK-Anlagen kommen sie z. B. in Heizkörpern, Wärmetauschern, Rohrleitungen und Bauteilen vor.",
   "related": [
     "lexicon.waermeleitfaehigkeit",
     "lexicon.waermetauscher",
-    "lexicon.heizkoerper"
+    "lexicon.heizkoerper",
+    "lexicon.waermestrom",
+    "lexicon.waermeuebergangskoeffizient"
   ],
   "formulas": [
     "formula.thermodynamik.waermedurchgang",

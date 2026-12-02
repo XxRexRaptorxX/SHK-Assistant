@@ -16,6 +16,10 @@
   "tags": ["allgemein"],
   "definition": "**Mikrosiemens pro Zentimeter** (µS/cm) ist eine Einheit für die elektrische Leitfähigkeit. 1 µS/cm = 0,0001 S/m.",
   "related": [
-    "lexicon.siemens-pro-meter"
+    "lexicon.siemens-pro-meter",
+    "lexicon.leitfaehigkeit"
+  ],
+  "converters": [
+    "converter.leitfaehigkeit"
   ]
 }

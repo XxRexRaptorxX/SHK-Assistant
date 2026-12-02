@@ -13,6 +13,14 @@
     "einheiten"
   ],
   "tags": ["allgemein"],
-  "definition": "Temperatureinheit, Symbol °C, die im Alltag und in der Gebäudetechnik verwendet wird. Temperaturdifferenzen sind zahlenmäßig in Kelvin gleich groß.",
-  "related": []
+  "definition": "**Grad Celsius** (°C) ist die Temperatureinheit des Alltags und der Gebäudetechnik. Temperaturdifferenzen haben in Grad Celsius und in Kelvin denselben Zahlenwert.",
+  "related": [
+    "lexicon.kelvin",
+    "lexicon.grad-fahrenheit",
+    "lexicon.temperatur",
+    "lexicon.temperaturdifferenz"
+  ],
+  "converters": [
+    "converter.temperatur"
+  ]
 }

@@ -13,6 +13,14 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Vorlauf- und Rücklauftemperatur eines Heiz- oder Kühlkreises, häufig als Temperaturpaar oder Spreizung angegeben. Angegeben wird sie zum Beispiel als 55/45 °C; niedrige Systemtemperaturen verbessern die Effizienz von Brennwertgeräten und Wärmepumpen.",
-  "related": []
+  "definition": "Die **Systemtemperatur** ist das Paar aus Vorlauf- und Rücklauftemperatur eines Heiz- oder Kühlkreises, z. B. 55/45 °C; oft gibt man auch die Spreizung an. Niedrige Systemtemperaturen verbessern die Effizienz von Brennwertgeräten und Wärmepumpen.",
+  "related": [
+    "lexicon.vorlauftemperatur",
+    "lexicon.ruecklauftemperatur",
+    "lexicon.vorlauf-ruecklauf-spreizung",
+    "lexicon.niedertemperaturheizung"
+  ],
+  "formulas": [
+    "formula.heizungstechnik.heizkoerper-leistung-umrechnung"
+  ]
 }

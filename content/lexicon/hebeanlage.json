@@ -15,10 +15,14 @@
     "abwasser"
   ],
   "tags": ["sanitaer", "abwasser"],
-  "definition": "Eine **Hebeanlage** fördert Abwasser über die Rückstauebene oder zu einem höher gelegenen Entwässerungspunkt. Sie besteht typischerweise aus Sammelbehälter, Pumpe(n), Steuerung und Druckleitung. Die Anlage muss zur Abwasserart und Nutzung passen; Alarmierung, Wartung und eine geeignete Druckleitungsführung sind zu beachten.",
+  "definition": "Eine **Hebeanlage** pumpt Abwasser über die Rückstauebene oder zu einem höher liegenden Entwässerungspunkt. Sie besteht meist aus Sammelbehälter, einer oder mehreren Pumpen, Steuerung und Druckleitung. Die Anlage muss zur Abwasserart und zur Nutzung passen. Auf Alarmierung, Wartung und eine geeignete Führung der Druckleitung achten.",
   "related": [
     "lexicon.rueckstauebene",
     "lexicon.rueckstauverschluss",
-    "lexicon.abwasser"
+    "lexicon.abwasser",
+    "lexicon.abwasserhebeanlage",
+    "lexicon.abwasserhebeanlage-fuer-faekalien",
+    "lexicon.kleinhebeanlage",
+    "lexicon.kondensathebeanlage"
   ]
 }

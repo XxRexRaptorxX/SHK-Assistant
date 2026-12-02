@@ -11,6 +11,10 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Technische Angaben zu Volumenstrom, Druckverlust, Leistung, Abmessungen und Betriebsgrenzen sind dem Herstellerdatenblatt zu entnehmen. Sie sind bei der Auswahl maßgeblich, weil Weichen gleicher Anschlussgröße unterschiedliche Volumenströme zulassen können.",
-  "related": []
+  "definition": "Die **Herstellerdaten einer hydraulischen Weiche** zu Volumenstrom, Druckverlust, Leistung, Abmessungen und Betriebsgrenzen stehen im Datenblatt. Sie sind für die Auswahl maßgeblich, weil Weichen mit gleicher Anschlussgröße unterschiedliche Volumenströme zulassen können.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-weiche-datenblatt",
+    "lexicon.hydraulische-weiche-leistungsbereich"
+  ]
 }

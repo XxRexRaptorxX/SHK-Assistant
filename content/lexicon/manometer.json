@@ -14,10 +14,16 @@
     "msr"
   ],
   "tags": ["allgemein"],
-  "definition": "Ein **Manometer** zeigt den Druck eines Mediums an, meist als Relativdruck gegenüber der Umgebung. Es ermöglicht die Kontrolle von Betriebsdruck, Fülldruck oder Prüfdruck innerhalb des vorgesehenen Messbereichs. Messbereich, Genauigkeit, Mediumverträglichkeit und Einbauposition müssen für die Messaufgabe geeignet sein.",
+  "definition": "Ein **Manometer** zeigt den Druck eines Mediums an, meist als Relativdruck gegenüber der Umgebung. Damit kontrolliert man Betriebs-, Füll- oder Prüfdruck innerhalb des vorgesehenen Messbereichs. Messbereich, Genauigkeit, Verträglichkeit mit dem Medium und Einbaulage müssen zur Messaufgabe passen.",
   "related": [
     "lexicon.druck",
     "lexicon.anlagendruck",
-    "lexicon.druckpruefung"
+    "lexicon.druckpruefung",
+    "lexicon.relativdruck",
+    "lexicon.differenzdruckmessgeraet",
+    "lexicon.drucksensor"
+  ],
+  "converters": [
+    "converter.druck"
   ]
 }

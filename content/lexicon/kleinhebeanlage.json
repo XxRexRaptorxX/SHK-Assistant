@@ -11,6 +11,10 @@
     "abwasser"
   ],
   "tags": ["sanitaer", "abwasser"],
-  "definition": "Kompakte Hebeanlage, die Abwasser von einzelnen Sanitärobjekten auf ein höheres Niveau fördert. Zulässige Einsatzfälle sind herstellerabhängig.",
-  "related": []
+  "definition": "Eine **Kleinhebeanlage** ist eine kompakte Hebeanlage, die das Abwasser einzelner Sanitärobjekte auf ein höheres Niveau pumpt. Wofür sie eingesetzt werden darf, hängt vom Hersteller ab.",
+  "related": [
+    "lexicon.hebeanlage",
+    "lexicon.abwasserhebeanlage",
+    "lexicon.rueckstauebene"
+  ]
 }

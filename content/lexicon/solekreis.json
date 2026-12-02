@@ -13,6 +13,11 @@
     "kaelte"
   ],
   "tags": ["heizung", "kaelte"],
-  "definition": "Hydraulischer Kreislauf mit Sole als Wärmeträger, häufig zwischen Erdreich-Wärmeübertrager und Wärmepumpe. Er ist geschlossen und hat eigene Umwälzpumpe, Ausdehnungsgefäß und Sicherheitsventil; vor der Inbetriebnahme wird er gespült und entlüftet.",
-  "related": []
+  "definition": "Der **Solekreis** ist ein hydraulischer Kreislauf mit Sole als Wärmeträger, meist zwischen Erdreich-Wärmeübertrager und Wärmepumpe. Er ist geschlossen und hat eine eigene Umwälzpumpe, ein Ausdehnungsgefäß und ein Sicherheitsventil. Vor der Inbetriebnahme wird er gespült und entlüftet.",
+  "related": [
+    "lexicon.sole",
+    "lexicon.sole-wasser-waermepumpe",
+    "lexicon.erdsonde",
+    "lexicon.erdkollektor"
+  ]
 }

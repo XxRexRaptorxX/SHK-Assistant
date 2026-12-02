@@ -13,6 +13,11 @@
     "solar"
   ],
   "tags": ["heizung", "kaelte"],
-  "definition": "Bei Wärmepumpen muss eine Weiche zum Mindestvolumenstrom und Speicher- sowie Regelungskonzept passen. Unnötige Temperaturvermischung kann die Effizienz verschlechtern.",
-  "related": []
+  "definition": "Bei **Wärmepumpen** muss eine **hydraulische Weiche** zum Mindestvolumenstrom und zum Speicher- und Regelungskonzept passen. Unnötige Temperaturvermischung kann die Effizienz verschlechtern.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.waermepumpe",
+    "lexicon.mindestvolumenstrom",
+    "lexicon.pufferspeicher"
+  ]
 }

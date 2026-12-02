@@ -13,8 +13,12 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Summe aus statischem und dynamischem Druck in einer geeigneten Strömungsbetrachtung. Er wird auch Totaldruck genannt und lässt sich zum Beispiel mit einem Pitotrohr messen.",
-  "related": [],
+  "definition": "Der **Gesamtdruck** (Totaldruck) ist bei einer Strömung die Summe aus statischem und dynamischem Druck. Messen lässt er sich z. B. mit einem Pitotrohr.",
+  "related": [
+    "lexicon.statischer-druck",
+    "lexicon.dynamischer-druck",
+    "lexicon.bernoulli-gleichung"
+  ],
   "formulas": [
     "formula.hydraulik.gesamtdruck"
   ]

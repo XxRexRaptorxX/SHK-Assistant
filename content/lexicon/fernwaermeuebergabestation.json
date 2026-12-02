@@ -13,6 +13,12 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Anlage, die Wärme aus einem Fernwärmenetz über einen Wärmeübertrager und Regelkomponenten an die Gebäudeheizung übergibt. Sie stellt die gewünschte Vorlauftemperatur im Gebäude ein und enthält meist den Wärmemengenzähler; primärseitig kann sie mit Heißwasser, Heizwasser oder Dampf versorgt werden.",
-  "related": []
+  "definition": "Die **Fernwärmeübergabestation** gibt die Wärme aus einem Fernwärmenetz über einen Wärmeübertrager und Regelkomponenten an die Gebäudeheizung weiter. Sie stellt die gewünschte Vorlauftemperatur im Gebäude ein und enthält meist den Wärmemengenzähler. Primärseitig kann sie mit Heißwasser, Heizwasser oder Dampf versorgt werden.",
+  "related": [
+    "lexicon.fernwaerme",
+    "lexicon.waermeuebergabestation",
+    "lexicon.waermemengenzaehler-fernwaerme",
+    "lexicon.primaerkreis",
+    "lexicon.sekundaerkreis"
+  ]
 }

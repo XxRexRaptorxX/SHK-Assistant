@@ -13,6 +13,14 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Wärme, die bei der Kondensation eines Dampfes zu Flüssigkeit frei wird. Brennwertgeräte können einen Teil dieser Energie zusätzlich nutzen.",
-  "related": []
+  "definition": "Die **Kondensationswärme** wird frei, wenn ein Dampf zu Flüssigkeit kondensiert. Brennwertgeräte nutzen einen Teil davon zusätzlich.",
+  "related": [
+    "lexicon.verdampfungswaerme",
+    "lexicon.latente-waerme",
+    "lexicon.brennwert",
+    "lexicon.brennwerttechnik"
+  ],
+  "formulas": [
+    "formula.thermodynamik.verdampfungswaerme"
+  ]
 }

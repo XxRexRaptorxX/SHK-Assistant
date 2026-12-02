@@ -16,11 +16,14 @@
     "physik"
   ],
   "tags": ["heizung"],
-  "definition": "**Kohlendioxid** ist ein farbloses Gas, das unter anderem bei vollständiger Verbrennung kohlenstoffhaltiger Brennstoffe entsteht. Es wird in Lüftungsanlagen auch als Indikator für die Belegung und den Außenluftbedarf gemessen, bildet aber nicht alle Aspekte der Raumluftqualität ab. In hohen Konzentrationen kann CO₂ gesundheitlich gefährlich sein.",
+  "definition": "**Kohlendioxid** (CO₂) ist ein farbloses Gas, das unter anderem bei der vollständigen Verbrennung kohlenstoffhaltiger Brennstoffe entsteht. In Lüftungsanlagen misst man es auch, um Belegung und Außenluftbedarf abzuschätzen; die Raumluftqualität bildet es aber nicht vollständig ab. In hohen Konzentrationen kann CO₂ gesundheitsgefährlich sein.",
   "related": [
     "lexicon.co2-sensor",
     "lexicon.verbrennung",
-    "lexicon.raumluftqualitaet"
+    "lexicon.raumluftqualitaet",
+    "lexicon.co",
+    "lexicon.kohlenmonoxid",
+    "lexicon.co-aequivalent"
   ],
   "tools": [
     "tool.abgaswerte"

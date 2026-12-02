@@ -14,6 +14,9 @@
     "physik"
   ],
   "tags": ["heizung", "kaelte"],
-  "definition": "Temperaturdifferenz, um die ein Medium oder Prozess angehoben wird, zum Beispiel von der Eintritts- zur Austrittstemperatur. Bei Wärmepumpen bezeichnet er die Differenz zwischen Wärmequelle und Wärmesenke; je kleiner er ist, desto höher ist die Leistungszahl.",
-  "related": []
+  "definition": "Der **Temperaturhub** ist die Temperaturdifferenz, um die ein Medium oder Prozess angehoben wird, z. B. von der Eintritts- zur Austrittstemperatur. Bei Wärmepumpen ist es der Unterschied zwischen Wärmequelle und Wärmesenke; je kleiner er ist, desto höher ist die Leistungszahl.",
+  "related": [
+    "lexicon.temperaturhub-waermepumpe",
+    "lexicon.temperaturdifferenz"
+  ]
 }

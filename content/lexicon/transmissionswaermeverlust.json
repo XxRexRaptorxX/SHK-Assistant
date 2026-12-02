@@ -13,9 +13,18 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Wärmeverlust durch die Gebäudehülle infolge von Temperaturunterschieden zwischen innen und außen. Er hängt von Fläche, U-Wert und Temperaturdifferenz ab und ist neben dem Lüftungswärmeverlust der wichtigste Teil der Heizlast.",
-  "related": [],
+  "definition": "Der **Transmissionswärmeverlust** ist der Wärmeverlust durch die Gebäudehülle, der durch den Temperaturunterschied zwischen innen und außen entsteht. Er hängt von Fläche, U-Wert und Temperaturdifferenz ab und ist neben dem Lüftungswärmeverlust der wichtigste Teil der Heizlast.",
+  "related": [
+    "lexicon.heizlast",
+    "lexicon.lueftungswaermeverlust",
+    "lexicon.waermedurchgangskoeffizient",
+    "lexicon.waermebruecke"
+  ],
   "formulas": [
-    "formula.thermodynamik.waermedurchgang"
+    "formula.thermodynamik.waermedurchgang",
+    "formula.thermodynamik.u-wert-mehrschichtig"
+  ],
+  "tools": [
+    "tool.heizlast"
   ]
 }

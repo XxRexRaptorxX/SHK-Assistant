@@ -14,9 +14,16 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "Verhältnis der tatsächlich zugeführten Verbrennungsluft zur theoretisch erforderlichen Luftmenge. Lambda größer 1 bedeutet Luftüberschuss.",
-  "related": [],
+  "definition": "Die **Luftzahl Lambda** ist das Verhältnis der tatsächlich zugeführten Verbrennungsluft zur theoretisch nötigen Luftmenge. Lambda größer 1 bedeutet Luftüberschuss.",
+  "related": [
+    "lexicon.luftueberschusszahl-lambda",
+    "lexicon.verbrennungsluft",
+    "lexicon.abgasmessgeraet"
+  ],
   "tools": [
     "tool.abgaswerte"
+  ],
+  "formulas": [
+    "formula.abgastechnik.luftzahl"
   ]
 }

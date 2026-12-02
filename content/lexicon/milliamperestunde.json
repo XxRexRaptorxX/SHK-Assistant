@@ -17,5 +17,8 @@
   "definition": "**Milliamperestunde** (mAh) ist eine Einheit für die elektrische Ladung. 1 mAh = 3,6 C.",
   "related": [
     "lexicon.coulomb"
+  ],
+  "converters": [
+    "converter.ladung"
   ]
 }

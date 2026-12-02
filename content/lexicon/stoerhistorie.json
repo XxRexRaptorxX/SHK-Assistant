@@ -13,6 +13,9 @@
     "msr"
   ],
   "tags": ["allgemein"],
-  "definition": "Chronologische Aufzeichnung von Stör- und Alarmmeldungen, die bei Diagnose und Ursachenanalyse hilft. Bei Heizgeräten wird sie im Fehlerspeicher geführt und lässt sich über Display oder Servicesoftware auslesen.",
-  "related": []
+  "definition": "Die **Störhistorie** zeichnet Stör- und Alarmmeldungen in zeitlicher Reihenfolge auf und hilft bei Diagnose und Ursachensuche. Bei Heizgeräten steht sie im Fehlerspeicher und lässt sich über Display oder Servicesoftware auslesen.",
+  "related": [
+    "lexicon.stoerung",
+    "lexicon.fehlersuche"
+  ]
 }

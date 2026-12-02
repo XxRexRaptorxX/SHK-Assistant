@@ -13,6 +13,10 @@
   "tags": ["strom"],
   "definition": "**Volt** (V) ist eine Einheit für die elektrische Spannung. 1 V = 1.000 mV.",
   "related": [
-    "lexicon.millivolt"
+    "lexicon.millivolt",
+    "lexicon.elektrische-spannung"
+  ],
+  "converters": [
+    "converter.spannung"
   ]
 }

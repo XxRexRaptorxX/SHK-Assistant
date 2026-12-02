@@ -13,8 +13,13 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Druck, den der Dampf eines Stoffes im thermodynamischen Gleichgewicht mit seiner flüssigen oder festen Phase ausübt. Er hängt von der Temperatur ab.",
-  "related": [],
+  "definition": "Der **Dampfdruck** ist der Druck, den der Dampf eines Stoffes im Gleichgewicht mit seiner flüssigen oder festen Phase ausübt. Er hängt von der Temperatur ab.",
+  "related": [
+    "lexicon.partialdruck",
+    "lexicon.verdampfungstemperatur",
+    "lexicon.kaeltemittel",
+    "lexicon.taupunkt"
+  ],
   "tools": [
     "tool.kaeltemittel-dampfdruck"
   ]

@@ -16,11 +16,17 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Ein **Mischer** mischt zwei oder mehr Fluidströme, um eine gewünschte Austrittstemperatur oder einen bestimmten Volumenstromanteil einzustellen. In Heizungsanlagen wird oft ein Dreiwege-Mischer verwendet, um Vorlaufwasser mit Rücklaufwasser zu mischen. Er kann manuell oder über einen Stellantrieb geregelt werden.",
+  "definition": "Ein **Mischer** mischt zwei oder mehr Fluidströme, um eine gewünschte Austrittstemperatur oder einen bestimmten Volumenstromanteil zu erreichen. In Heizungsanlagen mischt oft ein Dreiwege-Mischer Vorlaufwasser mit Rücklaufwasser. Er wird von Hand oder über einen Stellantrieb verstellt.",
   "related": [
     "lexicon.heizkreis",
     "lexicon.vorlauftemperatur",
     "lexicon.stellantrieb",
-    "lexicon.dreiwegeventil"
+    "lexicon.dreiwegeventil",
+    "lexicon.dreiwege-mischer",
+    "lexicon.mischerkreis",
+    "lexicon.hydraulische-weiche-gegenueber-mischer"
+  ],
+  "formulas": [
+    "formula.thermodynamik.mischtemperatur-gleicher-stoff"
   ]
 }

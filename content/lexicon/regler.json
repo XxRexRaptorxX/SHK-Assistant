@@ -14,11 +14,15 @@
     "msr"
   ],
   "tags": ["allgemein"],
-  "definition": "Ein **Regler** verarbeitet den Vergleich zwischen Sollwert und Messwert und erzeugt daraus eine Stellgröße. Je nach Anwendung kann er beispielsweise ein- und ausschalten, proportional oder mit PID-Verhalten regeln. Parametrierung, Sensorposition, Totzeiten und die Dynamik der Anlage beeinflussen die Regelgüte.",
+  "definition": "Ein **Regler** vergleicht Sollwert und Messwert und bildet daraus eine Stellgröße. Je nach Anwendung schaltet er ein und aus, regelt proportional oder mit PID-Verhalten. Wie gut er regelt, hängt von Einstellung, Fühlerposition, Totzeiten und der Dynamik der Anlage ab.",
   "related": [
     "lexicon.regelungstechnik",
     "lexicon.pid-regler",
     "lexicon.aktor",
-    "lexicon.temperaturfuehler"
+    "lexicon.temperaturfuehler",
+    "lexicon.regelung",
+    "lexicon.sollwert",
+    "lexicon.istwert",
+    "lexicon.hysterese"
   ]
 }

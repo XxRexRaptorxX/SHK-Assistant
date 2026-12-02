@@ -14,9 +14,13 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Eine **Thermostatarmatur** mischt Warm- und Kaltwasser und hält die eingestellte Auslauftemperatur innerhalb ihrer Betriebsgrenzen automatisch nach. Sie reagiert auf Veränderungen der Zulauftemperaturen und -drücke. Für den Verbrühschutz sind korrekte Montage, Wartung und passende Versorgungsbedingungen wesentlich.",
+  "definition": "Eine **Thermostatarmatur** mischt Warm- und Kaltwasser und hält die eingestellte Auslauftemperatur innerhalb ihrer Betriebsgrenzen selbsttätig. Sie reagiert auf Änderungen der Zulauftemperaturen und -drücke. Damit der Verbrühschutz wirkt, kommt es auf richtige Montage, Wartung und passende Versorgungsbedingungen an.",
   "related": [
     "lexicon.armatur",
-    "lexicon.verbruehschutz"
+    "lexicon.verbruehschutz",
+    "lexicon.thermostatarmatur-dusche",
+    "lexicon.thermostatische-armatur",
+    "lexicon.kartusche",
+    "lexicon.verbruehungsschutz"
   ]
 }

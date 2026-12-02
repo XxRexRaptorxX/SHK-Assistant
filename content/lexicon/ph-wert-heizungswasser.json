@@ -11,6 +11,11 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "pH-Wert des Wassers in einem Heizkreis. Der geeignete Bereich hängt unter anderem von Werkstoffen und einschlägigen technischen Anforderungen ab.",
-  "related": []
+  "definition": "Der **pH-Wert des Heizungswassers** ist der pH-Wert des Wassers im Heizkreis. Welcher Bereich passt, hängt unter anderem von den Werkstoffen und den einschlägigen technischen Anforderungen ab.",
+  "related": [
+    "lexicon.ph-wert",
+    "lexicon.heizungswasser",
+    "lexicon.vdi-2035",
+    "lexicon.heizungswasseraufbereitung"
+  ]
 }

@@ -11,6 +11,11 @@
     "kaelte"
   ],
   "tags": ["heizung", "klima", "kaelte"],
-  "definition": "Seasonal Coefficient of Performance: saisonaler Effizienzkennwert, der die Effizienz einer Wärmepumpe über eine definierte Heizperiode unter standardisierten Bedingungen beschreibt. Er wird nach DIN EN 14825 für bestimmte Klimazonen und Vorlauftemperaturen ermittelt und ist Grundlage des Energielabels; die reale Jahresarbeitszahl kann davon abweichen.",
-  "related": []
+  "definition": "Der **SCOP** (Seasonal Coefficient of Performance) beschreibt die Effizienz einer Wärmepumpe über eine festgelegte Heizperiode unter genormten Bedingungen. Er wird nach DIN EN 14825 für bestimmte Klimazonen und Vorlauftemperaturen ermittelt und ist Grundlage des Energielabels. Die reale Jahresarbeitszahl kann davon abweichen.",
+  "related": [
+    "lexicon.cop",
+    "lexicon.jahresarbeitszahl",
+    "lexicon.kuerzel-seer",
+    "lexicon.waermepumpe"
+  ]
 }

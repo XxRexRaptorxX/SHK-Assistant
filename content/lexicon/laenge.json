@@ -13,8 +13,13 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "**Länge** ist die Ausdehnung eines Gegenstands in einer Richtung oder der Abstand zweier Punkte. Sie ist eine Basisgröße des SI mit der Einheit Meter (m).",
+  "definition": "Die **Länge** ist die Ausdehnung eines Gegenstands in einer Richtung oder der Abstand zweier Punkte. Sie ist eine Basisgröße des SI mit der Einheit Meter (m).",
   "related": [
-    "lexicon.flaeche"
+    "lexicon.flaeche",
+    "lexicon.meter",
+    "lexicon.hoehe"
+  ],
+  "converters": [
+    "converter.laenge"
   ]
 }

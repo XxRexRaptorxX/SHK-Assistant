@@ -13,6 +13,14 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Rohrleitungsnetz zur Verteilung von Wärme von einem Erzeuger oder Übergabepunkt zu mehreren Verbrauchern. Es umfasst Leitungen, Pumpen und Armaturen; Wärmeverluste lassen sich durch Dämmung, kurze Leitungswege und niedrige Temperaturen begrenzen.",
-  "related": []
+  "definition": "Ein **Wärmeverteilnetz** ist ein Rohrleitungsnetz, das Wärme von einem Erzeuger oder Übergabepunkt an mehrere Verbraucher verteilt. Dazu gehören Leitungen, Pumpen und Armaturen. Wärmeverluste begrenzt man durch Dämmung, kurze Leitungswege und niedrige Temperaturen.",
+  "related": [
+    "lexicon.fernwaerme",
+    "lexicon.rohrleitung",
+    "lexicon.waermeverlust",
+    "lexicon.hydraulischer-abgleich"
+  ],
+  "tools": [
+    "tool.waermeverlust-rohrleitung"
+  ]
 }

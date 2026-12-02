@@ -13,6 +13,9 @@
     "lueftung"
   ],
   "tags": ["lueftung"],
-  "definition": "Luftweg, der den Wärmeübertrager teilweise oder vollständig umgeht, beispielsweise zur freien Kühlung oder zum Frostschutz. Im Sommer kann so kühlere Außenluft ohne Erwärmung zugeführt werden; im Winter kann er das Einfrieren des Übertragers verhindern.",
-  "related": []
+  "definition": "Der **Bypass der Wärmerückgewinnung** ist ein Luftweg, der den Wärmeübertrager ganz oder teilweise umgeht, z. B. für freie Kühlung oder als Frostschutz. Im Sommer gelangt so kühlere Außenluft ohne Erwärmung in die Räume; im Winter kann er verhindern, dass der Übertrager einfriert.",
+  "related": [
+    "lexicon.waermerueckgewinnung",
+    "lexicon.waermeuebertragerfrostschutz"
+  ]
 }

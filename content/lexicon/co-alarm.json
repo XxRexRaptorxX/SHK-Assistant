@@ -11,6 +11,10 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "Warnmeldung eines Kohlenmonoxidmelders. Sie ist ernst zu nehmen: Gefahrenbereich verlassen und zuständige Notfallstellen verständigen; nicht ohne Freigabe zurückkehren.",
-  "related": []
+  "definition": "Ein **CO-Alarm** ist die Warnmeldung eines Kohlenmonoxidmelders und immer ernst zu nehmen: Gefahrenbereich verlassen, die zuständigen Notfallstellen verständigen und erst nach Freigabe zurückkehren.",
+  "related": [
+    "lexicon.kohlenmonoxid",
+    "lexicon.co",
+    "lexicon.abgas"
+  ]
 }

@@ -12,6 +12,10 @@
     "msr"
   ],
   "tags": ["heizung", "kaelte", "strom"],
-  "definition": "Kennzeichnung beziehungsweise Schnittstellenkonzept für bestimmte Wärmepumpen, das die Ansteuerung über definierte Betriebszustände ermöglicht; konkrete Funktionen sind herstellerabhängig. Das Label vergibt der Bundesverband Wärmepumpe; über zwei Schaltkontakte lassen sich vier Betriebszustände vorgeben, etwa eine Sperre oder ein verstärkter Betrieb bei Stromüberschuss.",
-  "related": []
+  "definition": "**SG Ready** ist ein Label und Schnittstellenkonzept für bestimmte Wärmepumpen, über das sie sich mit festgelegten Betriebszuständen ansteuern lassen; was genau möglich ist, hängt vom Hersteller ab. Das Label vergibt der Bundesverband Wärmepumpe. Über zwei Schaltkontakte lassen sich vier Betriebszustände vorgeben, etwa eine Sperre oder verstärkter Betrieb bei Stromüberschuss.",
+  "related": [
+    "lexicon.waermepumpe",
+    "lexicon.photovoltaik",
+    "lexicon.heizstab"
+  ]
 }

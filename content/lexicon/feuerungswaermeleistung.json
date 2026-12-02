@@ -13,9 +13,16 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Wärmeleistung, die einer Feuerungsanlage im Dauerbetrieb über den Brennstoff zugeführt wird, üblicherweise bezogen auf den Heizwert. Nach Abzug der Verluste ergibt sich daraus die Wärmeleistung der Anlage; die Feuerungswärmeleistung ist zum Beispiel für immissionsschutzrechtliche Einstufungen maßgeblich.",
-  "related": [],
+  "definition": "Die **Feuerungswärmeleistung** ist die Wärmeleistung, die einer Feuerungsanlage im Dauerbetrieb mit dem Brennstoff zugeführt wird, üblicherweise bezogen auf den Heizwert. Zieht man die Verluste ab, ergibt sich die Wärmeleistung der Anlage. Maßgeblich ist die Feuerungswärmeleistung z. B. für die Einstufung nach Immissionsschutzrecht.",
+  "related": [
+    "lexicon.nennwaermeleistung",
+    "lexicon.nennwaermeleistung-versus-feuerungswaermeleistung",
+    "lexicon.heizwert"
+  ],
   "formulas": [
     "formula.gastechnik.gasleistung-zaehler"
+  ],
+  "converters": [
+    "converter.leistung"
   ]
 }

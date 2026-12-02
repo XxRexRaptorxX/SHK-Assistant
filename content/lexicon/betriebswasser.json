@@ -13,6 +13,11 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Wasser, das für technische oder gewerbliche Zwecke genutzt wird und nicht notwendigerweise Trinkwasserqualität besitzt. Es wird umgangssprachlich auch Brauch- oder Nutzwasser genannt; Betriebswasserleitungen dürfen nicht mit der Trinkwasserinstallation verbunden werden.",
-  "related": []
+  "definition": "**Betriebswasser** wird für technische oder gewerbliche Zwecke genutzt und hat nicht unbedingt Trinkwasserqualität. Umgangssprachlich heißt es auch Brauch- oder Nutzwasser. Betriebswasserleitungen dürfen nicht mit der Trinkwasserinstallation verbunden werden.",
+  "related": [
+    "lexicon.brauchwasser",
+    "lexicon.regenwassernutzung",
+    "lexicon.trinkwasser",
+    "lexicon.freier-auslauf-trinkwasser"
+  ]
 }

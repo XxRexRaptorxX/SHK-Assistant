@@ -11,6 +11,10 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Verhältnis von nutzbar abgegebener Energie zu zugeführter Energie über einen definierten Zeitraum oder Prozess. Im Unterschied zum Wirkungsgrad, der einen Betriebspunkt beschreibt, erfasst er auch Teillast-, Bereitschafts- und Stillstandsverluste.",
-  "related": []
+  "definition": "Der **Nutzungsgrad** ist das Verhältnis von nutzbar abgegebener zu zugeführter Energie über einen festgelegten Zeitraum oder Prozess. Anders als der Wirkungsgrad, der einen Betriebspunkt beschreibt, erfasst er auch Teillast-, Bereitschafts- und Stillstandsverluste.",
+  "related": [
+    "lexicon.jahresnutzungsgrad",
+    "lexicon.wirkungsgrad",
+    "lexicon.energieeffizienz"
+  ]
 }

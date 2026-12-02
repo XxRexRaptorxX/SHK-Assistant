@@ -13,6 +13,15 @@
     "werkstoffe"
   ],
   "tags": ["allgemein"],
-  "definition": "Korrosionsbeständige Stahlgruppe mit schützender Passivschicht. Die Beständigkeit hängt von Werkstoffsorte und Umgebungsbedingungen ab.",
-  "related": []
+  "definition": "**Edelstahl** ist eine korrosionsbeständige Stahlgruppe mit einer schützenden Passivschicht. Wie beständig er ist, hängt von der Werkstoffsorte und den Umgebungsbedingungen ab.",
+  "related": [
+    "lexicon.edelstahlrohr",
+    "lexicon.werkstoffnummer",
+    "lexicon.korrosion",
+    "lexicon.kontaktkorrosion"
+  ],
+  "tools": [
+    "tool.metalle",
+    "tool.rohrwerkstoffe"
+  ]
 }

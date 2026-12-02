@@ -14,9 +14,12 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Eine **Wandheizung** ist eine Flächenheizung mit wasserführenden Rohren oder Heizelementen in beziehungsweise auf der Wand. Sie gibt Wärme durch Strahlung und Konvektion ab und kann mit vergleichsweise niedrigen Vorlauftemperaturen betrieben werden. Möblierung, Wandaufbau und zulässige Oberflächentemperaturen sind bei Planung und Nutzung zu berücksichtigen.",
+  "definition": "Eine **Wandheizung** ist eine Flächenheizung mit wasserführenden Rohren oder Heizelementen in oder auf der Wand. Sie gibt Wärme durch Strahlung und Konvektion ab und kommt mit vergleichsweise niedrigen Vorlauftemperaturen aus. Bei Planung und Nutzung Möblierung, Wandaufbau und zulässige Oberflächentemperaturen berücksichtigen.",
   "related": [
     "lexicon.heizflaeche",
-    "lexicon.heizkreis"
+    "lexicon.heizkreis",
+    "lexicon.fussbodenheizung",
+    "lexicon.niedertemperaturheizung",
+    "lexicon.thermische-bauteilaktivierung"
   ]
 }

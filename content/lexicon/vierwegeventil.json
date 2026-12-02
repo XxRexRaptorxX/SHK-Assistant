@@ -14,6 +14,11 @@
     "kaelte"
   ],
   "tags": ["kaelte"],
-  "definition": "Armatur mit vier Anschlüssen, die Ströme zwischen zwei Kreisläufen mischen oder umleiten kann. In bestimmten Heizungsanlagen wird sie beispielsweise zur Rücklauftemperaturanhebung eingesetzt.",
-  "related": []
+  "definition": "Ein **Vierwegeventil** hat vier Anschlüsse und kann Ströme zwischen zwei Kreisläufen mischen oder umleiten. In bestimmten Heizungsanlagen hebt man damit z. B. die Rücklauftemperatur an.",
+  "related": [
+    "lexicon.dreiwegeventil",
+    "lexicon.mischer",
+    "lexicon.ruecklaufanhebung",
+    "lexicon.mischerkreis"
+  ]
 }

@@ -11,6 +11,11 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Maßnahme, die die Rücklauftemperatur zum Wärmeerzeuger erhöht, um bestimmte Mindesttemperaturen einzuhalten. Bei Brennwertgeräten kann sie die Brennwertnutzung verringern.",
-  "related": []
+  "definition": "Bei der **Rücklaufanhebung** wird die Rücklauftemperatur zum Wärmeerzeuger erhöht, damit bestimmte Mindesttemperaturen eingehalten werden. Bei Brennwertgeräten kann das die Brennwertnutzung verringern.",
+  "related": [
+    "lexicon.ruecklauftemperatur",
+    "lexicon.ruecklaufbeimischung",
+    "lexicon.kesselkreis",
+    "lexicon.brennwertkessel"
+  ]
 }

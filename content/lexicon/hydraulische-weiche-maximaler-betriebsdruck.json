@@ -11,6 +11,11 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Vom Hersteller angegebener maximal zulässiger Druck für die Weiche. Er muss mindestens dem Ansprechdruck des Sicherheitsventils der Anlage entsprechen.",
-  "related": []
+  "definition": "Der **maximale Betriebsdruck einer hydraulischen Weiche** ist der vom Hersteller angegebene höchste zulässige Druck. Er muss mindestens dem Ansprechdruck des Sicherheitsventils der Anlage entsprechen.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-weiche-datenblatt",
+    "lexicon.ansprechdruck",
+    "lexicon.betriebsdruck"
+  ]
 }

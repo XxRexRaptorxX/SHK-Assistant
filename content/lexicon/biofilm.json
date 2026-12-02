@@ -13,9 +13,11 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Ein **Biofilm** ist eine Gemeinschaft von Mikroorganismen, die an Oberflächen haftet und in eine selbstgebildete Matrix eingebettet ist. Er kann sich auch in wasserführenden Leitungen und Bauteilen entwickeln und die mikrobielle Beschaffenheit beeinflussen. Eine bloße Desinfektion ersetzt nicht die Ursachenanalyse und die hygienegerechte Betriebsführung.",
+  "definition": "Ein **Biofilm** ist eine Gemeinschaft von Mikroorganismen, die auf Oberflächen haftet und in eine selbst gebildete Matrix eingebettet ist. Er kann auch in wasserführenden Leitungen und Bauteilen wachsen und die mikrobiologische Beschaffenheit des Wassers verändern. Eine Desinfektion allein reicht nicht: Die Ursache muss geklärt und die Anlage hygienegerecht betrieben werden.",
   "related": [
     "lexicon.legionellen",
-    "lexicon.trinkwasserhygiene"
+    "lexicon.trinkwasserhygiene",
+    "lexicon.stagnation",
+    "lexicon.thermische-desinfektion"
   ]
 }

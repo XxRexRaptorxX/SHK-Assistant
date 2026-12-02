@@ -13,6 +13,14 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Betriebspunkt, häufig bezogen auf die Außentemperatur, bei dem in einem bivalenten Heizsystem ein zusätzlicher Wärmeerzeuger zugeschaltet wird oder die alleinige Leistung des Hauptwärmeerzeugers nicht mehr ausreicht. Er wird bei der Auslegung anhand der Heizlast und der temperaturabhängigen Leistung des Hauptwärmeerzeugers festgelegt.",
-  "related": []
+  "definition": "Der **Bivalenzpunkt** ist der Betriebspunkt eines bivalenten Heizsystems, meist als Außentemperatur angegeben, ab dem ein zweiter Wärmeerzeuger zugeschaltet wird bzw. der Hauptwärmeerzeuger allein nicht mehr reicht. Man legt ihn bei der Auslegung anhand der Heizlast und der temperaturabhängigen Leistung des Hauptwärmeerzeugers fest.",
+  "related": [
+    "lexicon.bivalente-heizungsanlage",
+    "lexicon.heizlast",
+    "lexicon.auslegungsaussentemperatur",
+    "lexicon.waermepumpe"
+  ],
+  "tools": [
+    "tool.waermepumpe-bivalenzpunkt"
+  ]
 }

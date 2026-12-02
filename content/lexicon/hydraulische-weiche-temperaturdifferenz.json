@@ -11,6 +11,14 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Temperaturunterschiede zwischen den Anschlüssen der Weiche ergeben sich aus Wärmebedarf und Volumenströmen der angeschlossenen Kreise. Ist der Erzeugervolumenstrom größer, strömt Vorlaufwasser in den Rücklauf und hebt die Rücklauftemperatur; ist er kleiner, wird der Verbrauchervorlauf mit Rücklaufwasser gemischt.",
-  "related": []
+  "definition": "Die **Temperaturunterschiede an den Anschlüssen einer hydraulischen Weiche** ergeben sich aus Wärmebedarf und Volumenströmen der angeschlossenen Kreise. Ist der Erzeugervolumenstrom größer, strömt Vorlaufwasser in den Rücklauf und hebt die Rücklauftemperatur. Ist er kleiner, wird dem Verbrauchervorlauf Rücklaufwasser beigemischt.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-weiche-temperaturverhalten",
+    "lexicon.hydraulische-weiche-volumenstromverhaeltnis",
+    "lexicon.vorlauf-ruecklauf-spreizung"
+  ],
+  "formulas": [
+    "formula.thermodynamik.mischtemperatur-gleicher-stoff"
+  ]
 }

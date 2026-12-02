@@ -14,6 +14,10 @@
     "physik"
   ],
   "tags": ["planung"],
-  "definition": "Kennwert, der den Aufwand an Primärenergie je Einheit bereitgestellter Endenergie nach einer festgelegten Bewertungsmethode beschreibt. In Deutschland sind die Faktoren im Gebäudemodernisierungsgesetz (GModG, früher GEG) festgelegt; erneuerbare Energieträger haben meist niedrige Faktoren.",
-  "related": []
+  "definition": "Der **Primärenergiefaktor** gibt an, wie viel Primärenergie nach einer festgelegten Bewertungsmethode für eine Einheit bereitgestellter Endenergie aufgewendet wird. In Deutschland legt das Gebäudemodernisierungsgesetz (GModG, früher GEG) die Faktoren fest; erneuerbare Energieträger haben meist niedrige Faktoren.",
+  "related": [
+    "lexicon.primaerenergie",
+    "lexicon.endenergie",
+    "lexicon.gebaeudeenergiegesetz"
+  ]
 }

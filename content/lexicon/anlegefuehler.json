@@ -13,6 +13,12 @@
     "msr"
   ],
   "tags": ["allgemein"],
-  "definition": "Temperaturfühler, der außen an einer Rohr- oder Bauteiloberfläche befestigt wird. Wärmeübergang und Dämmung beeinflussen die Messgenauigkeit.",
-  "related": []
+  "definition": "Ein **Anlegefühler** ist ein Temperaturfühler, der außen auf ein Rohr oder eine Bauteiloberfläche gesetzt wird. Wie genau er misst, hängt vom Wärmeübergang und von der Dämmung ab.",
+  "related": [
+    "lexicon.temperaturfuehler",
+    "lexicon.tauchhuelse"
+  ],
+  "tools": [
+    "tool.temperaturfuehler"
+  ]
 }

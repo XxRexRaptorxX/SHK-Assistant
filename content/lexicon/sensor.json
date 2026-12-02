@@ -11,6 +11,12 @@
     "msr"
   ],
   "tags": ["allgemein"],
-  "definition": "Bauteil, das eine physikalische Größe wie Temperatur, Druck, Feuchte oder Durchfluss erfasst und in ein auswertbares Signal umsetzt. In SHK-Anlagen sind zum Beispiel NTC- und Platin-Temperaturfühler, Drucksensoren und Durchflusssensoren verbreitet.",
-  "related": []
+  "definition": "Ein **Sensor** erfasst eine physikalische Größe wie Temperatur, Druck, Feuchte oder Durchfluss und setzt sie in ein auswertbares Signal um. In SHK-Anlagen sind z. B. NTC- und Platin-Temperaturfühler, Drucksensoren und Durchflusssensoren verbreitet.",
+  "related": [
+    "lexicon.temperaturfuehler",
+    "lexicon.drucksensor",
+    "lexicon.durchflusssensor",
+    "lexicon.ntc",
+    "lexicon.pt100"
+  ]
 }

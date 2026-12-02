@@ -13,10 +13,13 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Eine **Hauswasserstation** ist eine vormontierte Baugruppe am Trinkwasser-Hausanschluss, die je nach Ausführung beispielsweise Filter, Druckminderer und Rückflussverhinderer kombiniert. Sie schützt nachgeschaltete Installationen und erleichtert Wartung und Druckeinstellung. Der konkrete Funktionsumfang ist produktabhängig und muss aus den Herstellerunterlagen hervorgehen.",
+  "definition": "Eine **Hauswasserstation** ist eine vormontierte Baugruppe am Trinkwasser-Hausanschluss. Je nach Ausführung vereint sie z. B. Filter, Druckminderer und Rückflussverhinderer. Sie schützt die Installation dahinter und erleichtert Wartung und Druckeinstellung. Was sie im Einzelnen kann, hängt vom Produkt ab und steht in den Herstellerunterlagen.",
   "related": [
     "lexicon.trinkwasserinstallation",
     "lexicon.druckminderer",
-    "lexicon.trinkwasserfilter"
+    "lexicon.trinkwasserfilter",
+    "lexicon.druckminderer-trinkwasser",
+    "lexicon.rueckflussverhinderer",
+    "lexicon.wasserzaehler"
   ]
 }

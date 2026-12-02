@@ -11,6 +11,10 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "pH-Wert von Trinkwasser, der im Rahmen der Trinkwasserqualität nach den geltenden Anforderungen bewertet wird. Die Trinkwasserverordnung nennt dafür einen Bereich von 6,5 bis 9,5.",
-  "related": []
+  "definition": "Der **pH-Wert des Trinkwassers** wird im Rahmen der Trinkwasserqualität nach den geltenden Anforderungen bewertet. Die Trinkwasserverordnung nennt dafür einen Bereich von 6,5 bis 9,5.",
+  "related": [
+    "lexicon.ph-wert",
+    "lexicon.trinkwasserverordnung",
+    "lexicon.wasserqualitaet"
+  ]
 }

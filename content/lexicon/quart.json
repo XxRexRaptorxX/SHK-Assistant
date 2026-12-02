@@ -17,5 +17,8 @@
   "definition": "**Quart (US)** (qt) ist eine Einheit für das Volumen. 1 qt = 0,946353 l.",
   "related": [
     "lexicon.liter"
+  ],
+  "converters": [
+    "converter.volumen"
   ]
 }

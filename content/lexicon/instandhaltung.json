@@ -13,8 +13,12 @@
     "normen"
   ],
   "tags": ["kundendienst", "planung"],
-  "definition": "Gesamtheit von Maßnahmen zur Bewahrung oder Wiederherstellung der Funktionsfähigkeit einer Anlage; dazu zählen Wartung, Inspektion und Instandsetzung. Als weitere Grundmaßnahme kommt die Verbesserung hinzu; die Begriffe sind in DIN 31051 festgelegt.",
-  "related": [],
+  "definition": "**Instandhaltung** umfasst alle Maßnahmen, die die Funktion einer Anlage erhalten oder wiederherstellen: Wartung, Inspektion und Instandsetzung. Dazu kommt als weitere Grundmaßnahme die Verbesserung. Die Begriffe legt DIN 31051 fest.",
+  "related": [
+    "lexicon.wartung",
+    "lexicon.inspektion",
+    "lexicon.instandsetzung"
+  ],
   "tools": [
     "tool.wartungsintervalle"
   ]

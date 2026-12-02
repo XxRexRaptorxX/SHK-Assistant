@@ -13,6 +13,11 @@
     "msr"
   ],
   "tags": ["allgemein"],
-  "definition": "Mess- oder Einstellgrößen, die den Anlagenbetrieb beschreiben, beispielsweise Druck, Temperatur, Durchfluss und Drehzahl. Sie werden bei Inbetriebnahme und Wartung erfasst und dokumentiert, damit spätere Abweichungen erkannt werden können.",
-  "related": []
+  "definition": "**Betriebsparameter** sind Mess- und Einstellgrößen, die den Betrieb einer Anlage beschreiben, z. B. Druck, Temperatur, Durchfluss und Drehzahl. Man erfasst und dokumentiert sie bei Inbetriebnahme und Wartung, damit spätere Abweichungen auffallen.",
+  "related": [
+    "lexicon.inbetriebnahme",
+    "lexicon.wartung",
+    "lexicon.pruefprotokoll",
+    "lexicon.betriebsgrenze"
+  ]
 }

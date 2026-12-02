@@ -13,6 +13,11 @@
     "normen"
   ],
   "tags": ["planung"],
-  "definition": "Maßnahmen zur Wiederherstellung der Funktionsfähigkeit nach einem Ausfall oder Defekt. Sie folgt meist auf eine Inspektion oder einen Ausfall und umfasst zum Beispiel die Reparatur oder den Austausch defekter Bauteile.",
-  "related": []
+  "definition": "Mit der **Instandsetzung** wird die Funktion nach einem Ausfall oder Defekt wiederhergestellt. Sie folgt meist auf eine Inspektion oder einen Ausfall und umfasst z. B. Reparatur oder Austausch defekter Bauteile.",
+  "related": [
+    "lexicon.instandhaltung",
+    "lexicon.inspektion",
+    "lexicon.wartung",
+    "lexicon.stoerung"
+  ]
 }

@@ -13,6 +13,9 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Betriebsmodus, der bei niedrigen Temperaturen eine Mindesttemperatur oder andere Schutzmaßnahmen sicherstellen soll. Die konkrete Funktion ist geräteabhängig.",
-  "related": []
+  "definition": "Im **Frostschutzbetrieb** soll ein Gerät bei niedrigen Temperaturen eine Mindesttemperatur halten oder andere Schutzmaßnahmen auslösen. Was er genau macht, hängt vom Gerät ab.",
+  "related": [
+    "lexicon.frostschutz",
+    "lexicon.aussentemperaturfuehler"
+  ]
 }

@@ -11,6 +11,11 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Fehlerhafte Anschlussanordnung kann unerwünschte Durchmischung oder hydraulische Beeinflussung verursachen; das Hydraulikschema und die Montage sind zu prüfen. Typisch sind vertauschte Vor- und Rücklaufanschlüsse, durch die warmes Vorlaufwasser direkt in den Erzeugerrücklauf gelangt.",
-  "related": []
+  "definition": "Ist eine **hydraulische Weiche falsch angeschlossen**, kann sich das Wasser ungewollt vermischen oder die Kreise beeinflussen sich gegenseitig. Dann Hydraulikschema und Montage prüfen. Typisch sind vertauschte Vor- und Rücklaufanschlüsse, durch die warmes Vorlaufwasser direkt in den Erzeugerrücklauf gelangt.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-weiche-fehlerbild",
+    "lexicon.hydraulische-weiche-schema-lesen",
+    "lexicon.hydraulische-weiche-vier-anschluesse"
+  ]
 }

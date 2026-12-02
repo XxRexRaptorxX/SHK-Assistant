@@ -14,10 +14,12 @@
     "abwasser"
   ],
   "tags": ["sanitaer", "abwasser"],
-  "definition": "Ein **Rückstauverschluss** verhindert bei geeigneten Entwässerungssituationen, dass Abwasser aus dem Kanal in angeschlossene Leitungen zurückdrückt. Er darf nur dort eingesetzt werden, wo die dafür geltenden Anforderungen erfüllt sind; bei bestimmten Nutzungen oder Entwässerungsgegenständen ist eine Hebeanlage erforderlich. Zugänglichkeit und regelmäßige Wartung sind unverzichtbar.",
+  "definition": "Ein **Rückstauverschluss** verhindert in geeigneten Entwässerungssituationen, dass Abwasser aus dem Kanal in angeschlossene Leitungen zurückdrückt. Er darf nur eingesetzt werden, wo die dafür geltenden Anforderungen erfüllt sind; bei bestimmten Nutzungen oder Entwässerungsgegenständen ist eine Hebeanlage nötig. Er muss zugänglich sein und regelmäßig gewartet werden.",
   "related": [
     "lexicon.rueckstauebene",
     "lexicon.hebeanlage",
-    "lexicon.entwaesserung"
+    "lexicon.entwaesserung",
+    "lexicon.rueckstausicherung",
+    "lexicon.rueckstauschutzklappe"
   ]
 }

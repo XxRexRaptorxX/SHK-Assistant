@@ -14,10 +14,13 @@
     "normen"
   ],
   "tags": ["sanitaer", "trinkwasser", "planung"],
-  "definition": "Eine **Sicherheitsgruppe** fasst mehrere sicherheits- oder betriebsrelevante Komponenten zusammen, häufig in der Kaltwasserzufuhr eines Trinkwassererwärmers. Je nach Bauart enthält sie beispielsweise ein Absperrventil, Rückflussverhinderer und Sicherheitsventil. Aufbau und Ablaufanschluss müssen zur Anwendung und den technischen Regeln passen.",
+  "definition": "Eine **Sicherheitsgruppe** fasst mehrere sicherheits- oder betriebsrelevante Bauteile zusammen, häufig in der Kaltwasserzuleitung eines Trinkwassererwärmers. Je nach Bauart enthält sie z. B. Absperrventil, Rückflussverhinderer und Sicherheitsventil. Aufbau und Ablaufanschluss müssen zur Anwendung und den technischen Regeln passen.",
   "related": [
     "lexicon.sicherheitsventil",
     "lexicon.rueckflussverhinderer",
-    "lexicon.warmwasserspeicher"
+    "lexicon.warmwasserspeicher",
+    "lexicon.sicherheitsgruppe-trinkwasser",
+    "lexicon.sicherheitsgruppe-heizung",
+    "lexicon.sicherheitsgruppe-trinkwassererwaermer"
   ]
 }

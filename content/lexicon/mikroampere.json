@@ -16,6 +16,10 @@
   "tags": ["strom"],
   "definition": "**Mikroampere** (µA) ist eine Einheit für die elektrische Stromstärke. 1 µA = 0,000001 A.",
   "related": [
-    "lexicon.ampere"
+    "lexicon.ampere",
+    "lexicon.ionisationselektrode"
+  ],
+  "converters": [
+    "converter.stromstaerke"
   ]
 }

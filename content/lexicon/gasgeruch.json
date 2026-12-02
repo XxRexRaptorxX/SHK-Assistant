@@ -11,6 +11,10 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "Wahrnehmung eines möglichen Brenngasaustritts. Keine Zündquellen oder elektrischen Schalter betätigen, den Gefahrenbereich verlassen und die örtlichen Notfallhinweise befolgen.",
-  "related": []
+  "definition": "Bei **Gasgeruch** kann Brenngas austreten. Keine Zündquellen oder elektrischen Schalter betätigen, den Gefahrenbereich verlassen und die örtlichen Notfallhinweise befolgen.",
+  "related": [
+    "lexicon.gasinstallation",
+    "lexicon.gaslecksuchgeraet",
+    "lexicon.heizungsnotschalter"
+  ]
 }

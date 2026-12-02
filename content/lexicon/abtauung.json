@@ -13,6 +13,11 @@
     "kaelte"
   ],
   "tags": ["heizung", "kaelte"],
-  "definition": "Vorgang, bei dem Eis auf einem Wärmeübertrager entfernt wird, beispielsweise durch Umkehr des Kältekreislaufs oder andere gerätespezifische Verfahren. Sie ist vor allem bei Luft-Wasser-Wärmepumpen nötig, weil sich bei niedrigen Außentemperaturen und hoher Luftfeuchte Reif am Verdampfer bildet; die dafür nötige Energie mindert die Effizienz.",
-  "related": []
+  "definition": "Bei der **Abtauung** wird Eis von einem Wärmeübertrager entfernt, etwa durch Umkehr des Kältekreislaufs oder mit anderen gerätespezifischen Verfahren. Nötig ist das vor allem bei Luft-Wasser-Wärmepumpen: Bei niedrigen Außentemperaturen und hoher Luftfeuchte bildet sich Reif am Verdampfer. Die Energie für das Abtauen mindert die Effizienz.",
+  "related": [
+    "lexicon.luft-wasser-waermepumpe",
+    "lexicon.verdampfer",
+    "lexicon.vierwegeventil",
+    "lexicon.kaeltekreislauf"
+  ]
 }

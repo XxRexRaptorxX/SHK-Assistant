@@ -13,8 +13,12 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Erhaltungsgleichung für Masse in einer Strömung. Bei inkompressibler Strömung bleibt der Volumenstrom in einem unverzweigten, dichten Leitungsabschnitt konstant.",
-  "related": [],
+  "definition": "Die **Kontinuitätsgleichung** beschreibt die Erhaltung der Masse in einer Strömung. Bei inkompressibler Strömung bleibt der Volumenstrom in einem unverzweigten, dichten Leitungsabschnitt gleich.",
+  "related": [
+    "lexicon.volumenstrom",
+    "lexicon.stroemungsgeschwindigkeit",
+    "lexicon.massenstrom"
+  ],
   "formulas": [
     "formula.hydraulik.kontinuitaet-geschwindigkeit",
     "formula.hydraulik.kontinuitaet-geschwindigkeit-1",

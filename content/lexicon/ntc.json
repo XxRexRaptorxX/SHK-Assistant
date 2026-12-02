@@ -14,9 +14,14 @@
     "msr"
   ],
   "tags": ["allgemein"],
-  "definition": "Ein **NTC-Widerstand** ist ein temperaturabhängiger Widerstand mit negativem Temperaturkoeffizienten: Sein Widerstand nimmt bei steigender Temperatur ab. NTC-Sensoren sind in Regelungen und Geräten weit verbreitet, benötigen aber eine zum Sensortyp passende Kennlinie. Ein beliebiger NTC ist nicht ohne Weiteres mit jeder Steuerung austauschbar.",
+  "definition": "Ein **NTC-Widerstand** (Heißleiter) ist ein temperaturabhängiger Widerstand mit negativem Temperaturkoeffizienten: Steigt die Temperatur, sinkt sein Widerstand. NTC-Sensoren sind in Regelungen und Geräten weit verbreitet, brauchen aber eine zum Sensortyp passende Kennlinie. Deshalb lässt sich nicht jeder NTC ohne Weiteres mit jeder Steuerung tauschen.",
   "related": [
     "lexicon.temperaturfuehler",
-    "lexicon.pt100"
+    "lexicon.pt100",
+    "lexicon.temperaturkoeffizient",
+    "lexicon.sensor"
+  ],
+  "tools": [
+    "tool.temperaturfuehler"
   ]
 }

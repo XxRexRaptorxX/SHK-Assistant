@@ -13,11 +13,18 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "**Legionellen** sind Bakterien, die sich unter geeigneten Bedingungen in wasserführenden Systemen vermehren können. Eine Infektion erfolgt typischerweise durch das Einatmen erregerhaltiger Aerosole; Trinken von Wasser ist nicht der typische Übertragungsweg. Temperaturführung, bestimmungsgemäßer Betrieb, Vermeidung von Stagnation und risikogerechte Untersuchungen sind wichtige Aspekte des Anlagenbetriebs.",
+  "definition": "**Legionellen** sind Bakterien, die sich unter geeigneten Bedingungen in wasserführenden Systemen vermehren können. Angesteckt wird man typischerweise durch das Einatmen erregerhaltiger Aerosole, nicht durch das Trinken von Wasser. Für den Betrieb der Anlage kommt es auf Temperaturführung, bestimmungsgemäßen Betrieb, das Vermeiden von Stagnation und risikogerechte Untersuchungen an.",
   "related": [
     "lexicon.trinkwasserhygiene",
     "lexicon.warmwasserspeicher",
     "lexicon.zirkulationsleitung",
-    "lexicon.biofilm"
+    "lexicon.biofilm",
+    "lexicon.legionellenuntersuchung",
+    "lexicon.legionellen-risikobewertung",
+    "lexicon.thermische-desinfektion",
+    "lexicon.stagnation"
+  ],
+  "tools": [
+    "tool.trinkwasser-temperaturen"
   ]
 }

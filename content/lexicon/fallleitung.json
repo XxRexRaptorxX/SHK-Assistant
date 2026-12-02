@@ -14,10 +14,16 @@
     "abwasser"
   ],
   "tags": ["sanitaer", "abwasser"],
-  "definition": "Eine **Fallleitung** ist ein überwiegend senkrechter Abschnitt einer Gebäudeentwässerung, der Abwasser aus höher gelegenen Geschossen nach unten führt. Sie muss entsprechend Entwässerungssystem und Anschlussbedingungen bemessen und belüftet werden. Strömungsgeräusche, Druckschwankungen und Reinigbarkeit sind bei der Planung zu berücksichtigen.",
+  "definition": "Eine **Fallleitung** ist der überwiegend senkrechte Teil einer Gebäudeentwässerung, der das Abwasser aus höheren Geschossen nach unten führt. Sie wird passend zum Entwässerungssystem und zu den Anschlussbedingungen bemessen und belüftet. Bei der Planung Strömungsgeräusche, Druckschwankungen und Reinigbarkeit berücksichtigen.",
   "related": [
     "lexicon.abwasserleitung",
     "lexicon.belueftungsleitung",
-    "lexicon.sammelleitung"
+    "lexicon.sammelleitung",
+    "lexicon.grundleitung",
+    "lexicon.entwaesserung"
+  ],
+  "tools": [
+    "tool.abwasser-dimensionierung",
+    "tool.abwasser-leitungsfuehrung"
   ]
 }

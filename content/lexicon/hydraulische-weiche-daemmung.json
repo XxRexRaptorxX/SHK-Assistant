@@ -12,6 +12,10 @@
     "werkstoffe"
   ],
   "tags": ["heizung"],
-  "definition": "Wärmedämmung der Weiche zur Verringerung von Wärmeverlusten und unerwünschter Wärmeabgabe. Sie sollte die ganze Weiche einschließlich der Anschlüsse umfassen; Entlüfter, Entleerung und Fühler müssen zugänglich bleiben.",
-  "related": []
+  "definition": "Die **Dämmung der hydraulischen Weiche** verringert Wärmeverluste und unerwünschte Wärmeabgabe. Sie sollte die ganze Weiche samt Anschlüssen umfassen; Entlüfter, Entleerung und Fühler müssen zugänglich bleiben.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-weiche-isolierung",
+    "lexicon.rohrdaemmung"
+  ]
 }

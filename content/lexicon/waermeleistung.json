@@ -16,15 +16,21 @@
     "physik"
   ],
   "tags": ["heizung"],
-  "definition": "Die **Wärmeleistung** beschreibt die pro Zeit übertragene Wärmeenergie. Ihre SI-Einheit ist Watt (W); ein Kilowatt entspricht 1.000 Watt. Sie ist von der Wärmemenge zu unterscheiden, die eine Energie über einen Zeitraum angibt.",
+  "definition": "Die **Wärmeleistung** ist die pro Zeit übertragene Wärme. Ihre SI-Einheit ist Watt (W); ein Kilowatt sind 1.000 Watt. Sie ist nicht dasselbe wie die Wärmemenge, die eine Energie über einen Zeitraum angibt.",
   "related": [
     "lexicon.waermemenge",
-    "lexicon.heizlast"
+    "lexicon.heizlast",
+    "lexicon.kilowatt",
+    "lexicon.nennwaermeleistung",
+    "lexicon.waermestrom"
   ],
   "formulas": [
     "formula.heizungstechnik.massenstrom-aus-waermeleistung",
     "formula.heizungstechnik.volumenstrom-aus-waermeleistung",
     "formula.thermodynamik.waermeleistung-aus-masse",
     "formula.thermodynamik.waermeleistung-aus-waermemenge"
+  ],
+  "converters": [
+    "converter.leistung"
   ]
 }

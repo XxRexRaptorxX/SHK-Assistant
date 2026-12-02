@@ -13,6 +13,13 @@
     "msr"
   ],
   "tags": ["strom"],
-  "definition": "Sensor, der Druck in ein elektrisches oder anderes auswertbares Signal umwandelt. In Heizgeräten überwacht er zum Beispiel den Anlagendruck und meldet Wassermangel an die Regelung.",
-  "related": []
+  "definition": "Ein **Drucksensor** wandelt Druck in ein elektrisches oder anderes auswertbares Signal um. In Heizgeräten überwacht er z. B. den Anlagendruck und meldet Wassermangel an die Regelung.",
+  "related": [
+    "lexicon.sensor",
+    "lexicon.anlagendruck",
+    "lexicon.manometer"
+  ],
+  "converters": [
+    "converter.druck"
+  ]
 }

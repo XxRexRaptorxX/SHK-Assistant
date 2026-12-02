@@ -11,6 +11,13 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Größe der Anschlüsse einer hydraulischen Weiche, die zu den erforderlichen Volumenströmen und Rohrdimensionen passen muss. Zu kleine Anschlüsse erhöhen Strömungsgeschwindigkeit und Druckverlust und können die Entkopplung stören; maßgeblich ist der größere der beiden Volumenströme.",
-  "related": []
+  "definition": "Die **Anschlüsse einer hydraulischen Weiche** müssen zu den nötigen Volumenströmen und Rohrdimensionen passen. Sind sie zu klein, steigen Strömungsgeschwindigkeit und Druckverlust, und die Entkopplung kann gestört werden. Maßgeblich ist der größere der beiden Volumenströme.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-weiche-dimensionierung",
+    "lexicon.hydraulische-weiche-maximaler-volumenstrom"
+  ],
+  "formulas": [
+    "formula.hydraulik.fliessgeschwindigkeit-rohr"
+  ]
 }

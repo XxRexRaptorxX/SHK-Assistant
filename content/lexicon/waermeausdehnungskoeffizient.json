@@ -14,8 +14,12 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Werkstoffkennwert, der beschreibt, wie stark sich die Abmessung eines Materials bei einer Temperaturänderung relativ verändert. Für die Längenänderung gilt Δl = α · l · ΔT; Kunststoffrohre dehnen sich deutlich stärker aus als Metallrohre.",
-  "related": [],
+  "definition": "Der **Wärmeausdehnungskoeffizient** ist ein Werkstoffkennwert, der angibt, wie stark sich die Abmessungen eines Materials bei einer Temperaturänderung relativ ändern. Für die Längenänderung gilt Δl = α · l · ΔT. Kunststoffrohre dehnen sich deutlich stärker aus als Metallrohre.",
+  "related": [
+    "lexicon.laengenausdehnung",
+    "lexicon.thermische-laengenausdehnung",
+    "lexicon.waermeausdehnung"
+  ],
   "formulas": [
     "formula.thermodynamik.laengenausdehnung"
   ]

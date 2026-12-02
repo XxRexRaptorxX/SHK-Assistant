@@ -11,6 +11,14 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Nennwärmeleistung bezeichnet die nutzbare Wärmeabgabe eines Wärmeerzeugers; Feuerungswärmeleistung bezeichnet die über den Brennstoff zugeführte Leistung. Die Differenz entspricht den Verlusten, vor allem dem Abgasverlust; bei Brennwertgeräten kann die Nennwärmeleistung sogar über der auf den Heizwert bezogenen Feuerungswärmeleistung liegen.",
-  "related": []
+  "definition": "Die **Nennwärmeleistung** ist die nutzbare Wärmeabgabe eines Wärmeerzeugers, die **Feuerungswärmeleistung** die mit dem Brennstoff zugeführte Leistung. Der Unterschied sind die Verluste, vor allem der Abgasverlust. Bei Brennwertgeräten kann die Nennwärmeleistung sogar über der auf den Heizwert bezogenen Feuerungswärmeleistung liegen.",
+  "related": [
+    "lexicon.nennwaermeleistung",
+    "lexicon.feuerungswaermeleistung",
+    "lexicon.abgasverlust",
+    "lexicon.brennwert"
+  ],
+  "formulas": [
+    "formula.heizungstechnik.wirkungsgrad"
+  ]
 }

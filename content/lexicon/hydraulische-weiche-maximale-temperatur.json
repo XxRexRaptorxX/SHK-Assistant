@@ -11,6 +11,10 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Vom Hersteller angegebene maximal zulässige Betriebstemperatur der Weiche. Sie muss über der höchsten möglichen Vorlauftemperatur des Wärmeerzeugers liegen; auch Dämmung und Fühler sind darauf abzustimmen.",
-  "related": []
+  "definition": "Die **maximale Temperatur einer hydraulischen Weiche** ist die vom Hersteller angegebene höchste zulässige Betriebstemperatur. Sie muss über der höchsten möglichen Vorlauftemperatur des Wärmeerzeugers liegen; auch Dämmung und Fühler müssen dazu passen.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-weiche-datenblatt",
+    "lexicon.betriebsgrenze"
+  ]
 }

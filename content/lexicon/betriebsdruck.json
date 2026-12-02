@@ -14,6 +14,15 @@
     "physik"
   ],
   "tags": ["heizung"],
-  "definition": "Druck, bei dem eine Anlage oder ein Bauteil im vorgesehenen Betrieb arbeitet. Er muss innerhalb der zulässigen Grenzen aller Komponenten liegen.",
-  "related": []
+  "definition": "Der **Betriebsdruck** ist der Druck, mit dem eine Anlage oder ein Bauteil im vorgesehenen Betrieb arbeitet. Er muss bei allen Komponenten innerhalb der zulässigen Grenzen liegen.",
+  "related": [
+    "lexicon.nenndruck",
+    "lexicon.pn",
+    "lexicon.betriebsdruck-pn-beachten",
+    "lexicon.pruefdruck",
+    "lexicon.anlagendruck"
+  ],
+  "converters": [
+    "converter.druck"
+  ]
 }

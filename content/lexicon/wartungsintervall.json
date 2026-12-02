@@ -13,8 +13,11 @@
     "normen"
   ],
   "tags": ["kundendienst", "planung"],
-  "definition": "Vorgesehener zeitlicher Abstand zwischen Wartungsmaßnahmen. Er richtet sich nach Herstellerangaben, Nutzung, Betriebsbedingungen und gegebenenfalls gesetzlichen Vorgaben.",
-  "related": [],
+  "definition": "Das **Wartungsintervall** ist der vorgesehene zeitliche Abstand zwischen zwei Wartungen. Es richtet sich nach Herstellerangaben, Nutzung, Betriebsbedingungen und gegebenenfalls gesetzlichen Vorgaben.",
+  "related": [
+    "lexicon.wartung",
+    "lexicon.wartungsplan"
+  ],
   "tools": [
     "tool.wartungsintervalle"
   ]

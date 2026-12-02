@@ -14,13 +14,20 @@
     "kaelte"
   ],
   "tags": ["kaelte"],
-  "definition": "Der **Kältekreislauf** beschreibt den Umlauf des Kältemittels durch Verdampfer, Verdichter, Verflüssiger und Expansionsorgan in einer typischen Kompressionskälteanlage. Im Verdampfer wird Wärme aufgenommen, im Verflüssiger abgegeben; der Verdichter stellt das erforderliche Druckniveau her. Reale Anlagen weisen zusätzlich Druckverluste und nichtideale Wärmeübertragung auf.",
+  "definition": "Im **Kältekreislauf** einer typischen Kompressionskälteanlage läuft das Kältemittel durch Verdampfer, Verdichter, Verflüssiger und Expansionsorgan. Im Verdampfer nimmt es Wärme auf, im Verflüssiger gibt es sie ab; der Verdichter erzeugt das nötige Druckniveau. Reale Anlagen haben zusätzlich Druckverluste und keine ideale Wärmeübertragung.",
   "related": [
     "lexicon.kaeltemaschine",
     "lexicon.kaeltemittel",
     "lexicon.verdampfer",
     "lexicon.verdichter",
     "lexicon.verfluessiger",
-    "lexicon.expansionsventil"
+    "lexicon.expansionsventil",
+    "lexicon.kaeltekreis",
+    "lexicon.kuehlschrankkaeltekreislauf",
+    "lexicon.ueberhitzung",
+    "lexicon.unterkuehlung"
+  ],
+  "tools": [
+    "tool.kaeltemittel-dampfdruck"
   ]
 }

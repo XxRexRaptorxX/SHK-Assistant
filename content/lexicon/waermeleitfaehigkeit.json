@@ -14,10 +14,13 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Die **Wärmeleitfähigkeit** beschreibt, wie gut ein Material Wärme durch Wärmeleitung transportiert. Sie wird üblicherweise mit λ bezeichnet und in W/(m·K) angegeben. Eine geringe Wärmeleitfähigkeit ist bei Dämmstoffen erwünscht; Metalle besitzen im Allgemeinen eine deutlich höhere Wärmeleitfähigkeit.",
+  "definition": "Die **Wärmeleitfähigkeit** gibt an, wie gut ein Material Wärme durch Wärmeleitung transportiert. Man bezeichnet sie meist mit λ und gibt sie in W/(m·K) an. Bei Dämmstoffen ist eine geringe Wärmeleitfähigkeit erwünscht; Metalle leiten Wärme im Allgemeinen deutlich besser.",
   "related": [
     "lexicon.rohrdaemmung",
-    "lexicon.waermebruecke"
+    "lexicon.waermebruecke",
+    "lexicon.waermeleitfaehigkeit-daemmstoff",
+    "lexicon.waermeleitstufe",
+    "lexicon.waermedurchlasswiderstand"
   ],
   "formulas": [
     "formula.thermodynamik.u-wert-einschichtig",

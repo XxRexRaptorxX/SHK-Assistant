@@ -13,6 +13,10 @@
     "kaelte"
   ],
   "tags": ["klima", "kaelte"],
-  "definition": "Maßeinheit, mit der die Klimawirkung verschiedener Treibhausgase anhand ihres Treibhauspotenzials vergleichbar ausgedrückt wird. Dazu wird die Masse eines Gases mit seinem Treibhauspotenzial (GWP) multipliziert, angegeben zum Beispiel in Tonnen CO₂-Äquivalent.",
-  "related": []
+  "definition": "Das **CO₂-Äquivalent** macht die Klimawirkung verschiedener Treibhausgase über ihr Treibhauspotenzial vergleichbar. Man multipliziert dazu die Masse eines Gases mit seinem Treibhauspotenzial (GWP) und gibt das Ergebnis z. B. in Tonnen CO₂-Äquivalent an.",
+  "related": [
+    "lexicon.gwp",
+    "lexicon.kaeltemittel-co-aequivalent",
+    "lexicon.f-gase-verordnung"
+  ]
 }

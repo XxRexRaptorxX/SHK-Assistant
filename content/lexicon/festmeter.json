@@ -14,8 +14,13 @@
     "einheiten"
   ],
   "tags": ["allgemein"],
-  "definition": "**Festmeter** (fm) ist eine Einheit für Holzmengen. Bezugseinheit der Holzmaße; Raum- und Schüttraummeter werden in Festmeter umgerechnet.",
+  "definition": "Der **Festmeter** (fm) ist eine Einheit für Holzmengen und die Bezugsgröße der Holzmaße. Raummeter und Schüttraummeter rechnet man in Festmeter um.",
   "related": [
-    "lexicon.raummeter"
+    "lexicon.raummeter",
+    "lexicon.schuettraummeter",
+    "lexicon.scheitholz"
+  ],
+  "converters": [
+    "converter.holzmasse"
   ]
 }

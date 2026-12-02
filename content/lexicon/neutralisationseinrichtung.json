@@ -14,6 +14,10 @@
     "abwasser"
   ],
   "tags": ["sanitaer", "abwasser"],
-  "definition": "Einrichtung, die saures Kondensat durch geeignete Reaktionsmittel weniger sauer macht, bevor es entsprechend den geltenden Anforderungen abgeleitet wird. Meist ist es eine Box mit Granulat, das regelmäßig kontrolliert und ersetzt werden muss.",
-  "related": []
+  "definition": "Eine **Neutralisationseinrichtung** macht saures Kondensat mit geeigneten Reaktionsmitteln weniger sauer, bevor es nach den geltenden Anforderungen abgeleitet wird. Meist ist das eine Box mit Granulat, das regelmäßig kontrolliert und ersetzt werden muss.",
+  "related": [
+    "lexicon.kondensatneutralisation",
+    "lexicon.neutralisation",
+    "lexicon.ph-wert-kondensat"
+  ]
 }

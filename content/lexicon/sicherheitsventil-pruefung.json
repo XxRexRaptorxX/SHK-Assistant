@@ -11,8 +11,12 @@
     "normen"
   ],
   "tags": ["planung"],
-  "definition": "Prüfung der korrekten Ausführung und Funktion eines Sicherheitsventils nach den für die Anlage geltenden Vorgaben und Herstellerangaben. Üblich ist ein regelmäßiges Anlüften durch Drehen der Kappe, damit das Ventil nicht festsitzt; Intervalle nennen Hersteller und für Trinkwasseranlagen DIN EN 806-5.",
-  "related": [],
+  "definition": "Bei der **Prüfung des Sicherheitsventils** kontrolliert man Ausführung und Funktion nach den für die Anlage geltenden Vorgaben und Herstellerangaben. Üblich ist, das Ventil regelmäßig durch Drehen der Kappe anzulüften, damit es nicht festsitzt. Die Intervalle nennen die Hersteller, für Trinkwasseranlagen DIN EN 806-5.",
+  "related": [
+    "lexicon.sicherheitsventil",
+    "lexicon.sicherheitsventil-tropft",
+    "lexicon.wartung"
+  ],
   "tools": [
     "tool.wartungsintervalle"
   ]

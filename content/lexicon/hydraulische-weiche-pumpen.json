@@ -11,6 +11,14 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Die Weiche kann die gegenseitige Beeinflussung von Pumpen unterschiedlicher Kreise reduzieren; sie ersetzt keine korrekte Pumpenauslegung. Jeder Kreis braucht eine eigene Pumpe, die nur den Druckverlust ihres Kreises bis zur Weiche überwinden muss.",
-  "related": []
+  "definition": "Die **hydraulische Weiche** kann verringern, dass sich die **Pumpen** verschiedener Kreise gegenseitig beeinflussen; eine richtige Pumpenauslegung ersetzt sie nicht. Jeder Kreis braucht eine eigene Pumpe, die nur den Druckverlust ihres Kreises bis zur Weiche überwinden muss.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-weiche-pumpenabstimmung",
+    "lexicon.umwaelzpumpe",
+    "lexicon.heizkreispumpe"
+  ],
+  "formulas": [
+    "formula.hydraulik.pumpe-foerderhoehe"
+  ]
 }

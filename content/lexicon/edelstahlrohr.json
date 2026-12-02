@@ -14,10 +14,16 @@
     "werkstoffe"
   ],
   "tags": ["allgemein"],
-  "definition": "Ein **Edelstahlrohr** besteht aus einem nichtrostenden Stahl, dessen Korrosionsbeständigkeit von Legierung und Umgebungsbedingungen abhängt. Es wird in geeigneten Trinkwasser-, Heizungs- und Prozessanwendungen eingesetzt. Chloridgehalt, Spaltbedingungen, Verarbeitung und Kontakt mit anderen Werkstoffen können das Korrosionsverhalten beeinflussen.",
+  "definition": "Ein **Edelstahlrohr** besteht aus nichtrostendem Stahl; wie korrosionsbeständig es ist, hängt von Legierung und Umgebungsbedingungen ab. Eingesetzt wird es in geeigneten Trinkwasser-, Heizungs- und Prozessanwendungen. Chloridgehalt, Spalte, Verarbeitung und Kontakt mit anderen Werkstoffen können das Korrosionsverhalten beeinflussen.",
   "related": [
     "lexicon.rohrleitung",
     "lexicon.kontaktkorrosion",
-    "lexicon.korrosion"
+    "lexicon.korrosion",
+    "lexicon.edelstahl",
+    "lexicon.pressfitting"
+  ],
+  "tools": [
+    "tool.rohrwerkstoffe",
+    "tool.rohrschellenabstand"
   ]
 }

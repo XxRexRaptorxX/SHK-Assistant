@@ -14,8 +14,13 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Änderung der Länge eines Bauteils infolge einer Temperaturänderung. Bei Rohrleitungen muss sie durch Führung, Dehnungsausgleich oder flexible Abschnitte berücksichtigt werden.",
-  "related": [],
+  "definition": "Die **Längenausdehnung** ist die Längenänderung eines Bauteils, wenn sich seine Temperatur ändert. Bei Rohrleitungen muss man sie durch Führung, Dehnungsausgleich oder flexible Abschnitte aufnehmen.",
+  "related": [
+    "lexicon.thermische-laengenausdehnung",
+    "lexicon.waermeausdehnungskoeffizient",
+    "lexicon.waermeausdehnung",
+    "lexicon.rohrschelle"
+  ],
   "formulas": [
     "formula.thermodynamik.laengenausdehnung"
   ]

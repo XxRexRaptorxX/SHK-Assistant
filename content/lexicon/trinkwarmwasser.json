@@ -14,6 +14,14 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Erwärmtes Trinkwasser, das für Körperpflege, Reinigung oder andere häusliche Zwecke bereitgestellt wird. Nach Norm wird es mit PWH bezeichnet; Temperaturen und Hygiene richten sich unter anderem nach DVGW W 551 und der Trinkwasserverordnung.",
-  "related": []
+  "definition": "**Trinkwarmwasser** ist erwärmtes Trinkwasser für Körperpflege, Reinigung und andere häusliche Zwecke. Nach Norm heißt es PWH. Temperaturen und Hygiene richten sich unter anderem nach DVGW W 551 und der Trinkwasserverordnung.",
+  "related": [
+    "lexicon.kuerzel-pwh",
+    "lexicon.trinkwassererwaermer",
+    "lexicon.trinkwasserhygiene",
+    "lexicon.legionellen"
+  ],
+  "tools": [
+    "tool.trinkwasser-temperaturen"
+  ]
 }

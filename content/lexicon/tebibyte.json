@@ -16,5 +16,8 @@
   "definition": "**Tebibyte** (TiB) ist eine Einheit für die Datenmenge. 1 TiB = 1.099.511.627.776 B.",
   "related": [
     "lexicon.byte"
+  ],
+  "converters": [
+    "converter.datenmenge"
   ]
 }

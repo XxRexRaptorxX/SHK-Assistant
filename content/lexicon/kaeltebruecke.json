@@ -13,6 +13,10 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Bereich, an dem Wärme unerwünscht in einen gekühlten Bereich gelangt oder sich Oberflächentemperaturen lokal verändern. In der Kältetechnik ist oft eine gute Dämmung samt Dampfsperre entscheidend.",
-  "related": []
+  "definition": "Eine **Kältebrücke** ist eine Stelle, an der unerwünscht Wärme in einen gekühlten Bereich gelangt oder sich die Oberflächentemperatur örtlich verändert. In der Kältetechnik kommt es dabei oft auf eine gute Dämmung samt Dampfsperre an.",
+  "related": [
+    "lexicon.waermebruecke",
+    "lexicon.dampfsperre",
+    "lexicon.kondensationsschutz"
+  ]
 }

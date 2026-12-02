@@ -13,9 +13,19 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "**Winkel** ist in der Geometrie der Teil einer Ebene zwischen zwei Strahlen mit gemeinsamem Anfangspunkt. Er wird meist in Grad (°) angegeben; ein Vollkreis hat 360°.",
+  "definition": "Ein **Winkel** ist in der Geometrie der Teil einer Ebene zwischen zwei Strahlen mit gemeinsamem Anfangspunkt. Meist gibt man ihn in Grad (°) an; ein Vollkreis hat 360°.",
   "related": [
     "lexicon.grad",
-    "lexicon.kreisbogen"
+    "lexicon.kreisbogen",
+    "lexicon.radiant",
+    "lexicon.rechtwinkliges-dreieck"
+  ],
+  "formulas": [
+    "formula.geometrie.winkelfunktion-sinus",
+    "formula.geometrie.winkelfunktion-kosinus",
+    "formula.geometrie.winkelfunktion-tangens"
+  ],
+  "converters": [
+    "converter.winkel"
   ]
 }

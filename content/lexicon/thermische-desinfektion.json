@@ -14,10 +14,15 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Die **thermische Desinfektion** nutzt erhöhte Temperaturen, um die Anzahl bestimmter Mikroorganismen in einem Wassersystem zu reduzieren. Wirksamkeit hängt nicht nur von der Solltemperatur, sondern auch von Einwirkzeit, erreichter Temperatur an den relevanten Stellen und Anlagengeometrie ab. Sie ist nur im Rahmen eines geeigneten hygienischen Gesamtkonzepts und nach den geltenden Regeln durchzuführen.",
+  "definition": "Bei der **thermischen Desinfektion** werden bestimmte Mikroorganismen in einem Wassersystem mit erhöhter Temperatur reduziert. Wie gut das wirkt, hängt nicht nur von der Solltemperatur ab, sondern auch von der Einwirkzeit, der tatsächlich erreichten Temperatur an den relevanten Stellen und der Anlagengeometrie. Durchführen darf man sie nur im Rahmen eines geeigneten Hygienekonzepts und nach den geltenden Regeln.",
   "related": [
     "lexicon.trinkwasserhygiene",
     "lexicon.legionellen",
-    "lexicon.warmwasserspeicher"
+    "lexicon.warmwasserspeicher",
+    "lexicon.legionellenschaltung",
+    "lexicon.verbruehschutz"
+  ],
+  "tools": [
+    "tool.trinkwasser-temperaturen"
   ]
 }

@@ -16,13 +16,19 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Ein **Druckausdehnungsgefäß** nimmt die temperaturbedingte Volumenänderung eines Fluids in einem geschlossenen System auf. In Heizungsanlagen ist es meistens ein Membran-Ausdehnungsgefäß mit Gasvordruck. Gefäßvolumen, Vordruck und Einbindung werden anhand des Anlageninhalts, der Temperaturbereiche und der zulässigen Druckgrenzen bestimmt.",
+  "definition": "Ein **Druckausdehnungsgefäß** nimmt in einem geschlossenen System die Volumenänderung des Fluids auf, die durch Temperaturänderungen entsteht. In Heizungsanlagen ist es meist ein Membran-Ausdehnungsgefäß mit Gasvordruck. Gefäßvolumen, Vordruck und Einbindung ergeben sich aus Anlageninhalt, Temperaturbereichen und zulässigen Druckgrenzen.",
   "related": [
     "lexicon.ausdehnungsgefaess",
     "lexicon.anlagendruck",
-    "lexicon.sicherheitsventil"
+    "lexicon.sicherheitsventil",
+    "lexicon.membran-ausdehnungsgefaess",
+    "lexicon.ausdehnungsgefaessdimensionierung"
   ],
   "tools": [
     "tool.solar-mag"
+  ],
+  "formulas": [
+    "formula.heizungstechnik.mag-nennvolumen",
+    "formula.heizungstechnik.mag-vordruck"
   ]
 }

@@ -11,6 +11,9 @@
     "lueftung"
   ],
   "tags": ["lueftung"],
-  "definition": "Klassifizierung der Dichtheit einer Komponente oder Anlage nach einem festgelegten Prüfstandard. Die konkrete Bedeutung hängt vom Bauteiltyp ab.",
-  "related": []
+  "definition": "Die **Dichtheitsklasse** stuft die Dichtheit eines Bauteils oder einer Anlage nach einem festgelegten Prüfstandard ein. Was sie konkret bedeutet, hängt vom Bauteiltyp ab.",
+  "related": [
+    "lexicon.dichtheitspruefung",
+    "lexicon.luftkanal"
+  ]
 }

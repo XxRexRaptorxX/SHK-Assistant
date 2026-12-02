@@ -15,6 +15,11 @@
     "msr"
   ],
   "tags": ["lueftung", "strom"],
-  "definition": "Constant-Air-Volume-Regler, der den Luftvolumenstrom innerhalb seines Arbeitsbereichs konstant hält. Er arbeitet häufig mechanisch selbsttätig und gleicht Druckschwankungen im Kanalnetz aus.",
-  "related": []
+  "definition": "Ein **CAV-Regler** (Constant Air Volume) hält den Luftvolumenstrom innerhalb seines Arbeitsbereichs konstant. Häufig arbeitet er mechanisch und selbsttätig und gleicht Druckschwankungen im Kanalnetz aus.",
+  "related": [
+    "lexicon.vav-regler",
+    "lexicon.volumenstromregler",
+    "lexicon.luftvolumenstrom",
+    "lexicon.luftkanal"
+  ]
 }

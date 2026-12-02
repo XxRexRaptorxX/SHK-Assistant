@@ -13,8 +13,13 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Ablagerung oder Belag auf Wärmeübertragungsflächen, der den Wärmeübergang und den Druckverlust verschlechtern kann. Typisch sind Kalk, Magnetit, Schlamm oder biologische Beläge; sie zeigen sich durch steigenden Druckverlust und sinkende Leistung und werden durch Spülen oder chemische Reinigung entfernt.",
-  "related": [],
+  "definition": "Die **Verschmutzung eines Wärmeübertragers** sind Ablagerungen oder Beläge auf den Übertragungsflächen, die den Wärmeübergang verschlechtern und den Druckverlust erhöhen können. Typisch sind Kalk, Magnetit, Schlamm oder biologische Beläge. Man erkennt sie an steigendem Druckverlust und sinkender Leistung und entfernt sie durch Spülen oder chemische Reinigung.",
+  "related": [
+    "lexicon.kalkablagerung",
+    "lexicon.magnetit",
+    "lexicon.druckverlust-waermetauscher",
+    "lexicon.waermeuebertrager"
+  ],
   "tools": [
     "tool.kalk-leistungsminderung",
     "tool.russ-leistungsminderung"

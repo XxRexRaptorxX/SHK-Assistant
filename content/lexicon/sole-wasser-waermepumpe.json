@@ -16,10 +16,15 @@
     "solar"
   ],
   "tags": ["heizung", "kaelte"],
-  "definition": "Eine **Sole-Wasser-Wärmepumpe** nutzt einen geschlossenen Solekreislauf als Wärmequelle, etwa über Erdsonden oder Erdkollektoren. Die Sole transportiert Wärme aus dem Erdreich zum Verdampfer. Auslegung und Genehmigung der Wärmequelle sowie Frostschutz und Druckhaltung des Solekreises sind zu beachten.",
+  "definition": "Eine **Sole-Wasser-Wärmepumpe** nutzt einen geschlossenen Solekreislauf als Wärmequelle, etwa über Erdsonden oder Erdkollektoren. Die Sole bringt die Wärme aus dem Erdreich zum Verdampfer. Zu beachten sind Auslegung und Genehmigung der Wärmequelle sowie Frostschutz und Druckhaltung des Solekreises.",
   "related": [
     "lexicon.waermepumpe",
     "lexicon.verdampfer",
-    "lexicon.waermetraeger"
+    "lexicon.waermetraeger",
+    "lexicon.erdsonde",
+    "lexicon.erdkollektor",
+    "lexicon.solekreis",
+    "lexicon.sole",
+    "lexicon.waermequelle-waermepumpe"
   ]
 }

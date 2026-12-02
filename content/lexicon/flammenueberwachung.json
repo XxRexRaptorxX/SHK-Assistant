@@ -15,11 +15,14 @@
     "msr"
   ],
   "tags": ["heizung"],
-  "definition": "Die **Flammenüberwachung** prüft, ob eine stabile Flamme vorhanden ist. Bei Gasbrennern kommen beispielsweise Ionisationsüberwachung oder optische Sensoren zum Einsatz. Erkennt die Steuerung keine ordnungsgemäße Flamme, muss sie die Brennstoffzufuhr entsprechend ihrer Sicherheitslogik unterbrechen.",
+  "definition": "Die **Flammenüberwachung** prüft, ob eine stabile Flamme brennt. Bei Gasbrennern geschieht das z. B. über Ionisation oder optische Sensoren. Erkennt die Steuerung keine ordnungsgemäße Flamme, muss sie die Brennstoffzufuhr nach ihrer Sicherheitslogik unterbrechen.",
   "related": [
     "lexicon.gasfeuerungsautomat",
     "lexicon.ionisationselektrode",
-    "lexicon.brenner"
+    "lexicon.brenner",
+    "lexicon.feuerungsautomat",
+    "lexicon.sicherheitszeit",
+    "lexicon.thermoelektrische-zuendsicherung"
   ],
   "tools": [
     "tool.feuerungsautomat-startablauf"

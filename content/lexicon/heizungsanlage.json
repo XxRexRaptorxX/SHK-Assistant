@@ -14,11 +14,14 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Eine **Heizungsanlage** stellt Wärme für Räume oder Prozesse bereit und verteilt sie an die jeweiligen Verbraucher. Typische Bestandteile sind Wärmeerzeuger, Rohrnetz, Pumpen, Regelung, Sicherheitsausrüstung und Heizflächen. Auslegung, Betrieb und Wartung müssen auf Gebäude, Energiequelle und Nutzung abgestimmt sein.",
+  "definition": "Eine **Heizungsanlage** erzeugt Wärme für Räume oder Prozesse und verteilt sie an die Verbraucher. Typische Bestandteile sind Wärmeerzeuger, Rohrnetz, Pumpen, Regelung, Sicherheitsausrüstung und Heizflächen. Auslegung, Betrieb und Wartung müssen zu Gebäude, Energiequelle und Nutzung passen.",
   "related": [
     "lexicon.waermeerzeuger",
     "lexicon.heizkreis",
     "lexicon.heizflaeche",
-    "lexicon.umwaelzpumpe"
+    "lexicon.umwaelzpumpe",
+    "lexicon.heizungsinstallation",
+    "lexicon.heizlast",
+    "lexicon.hydraulikschema"
   ]
 }

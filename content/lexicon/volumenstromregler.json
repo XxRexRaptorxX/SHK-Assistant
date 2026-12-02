@@ -16,11 +16,14 @@
     "msr"
   ],
   "tags": ["heizung", "lueftung", "strom"],
-  "definition": "Ein **Volumenstromregler** hält den Luft- oder Flüssigkeitsvolumenstrom auf einem eingestellten oder vorgegebenen Wert. Er kann mechanisch selbsttätig oder motorisch geregelt sein. Für korrekte Funktion sind ein geeigneter Druckbereich, Einbaulage und gegebenenfalls die Inbetriebnahme-Einstellung zu beachten.",
+  "definition": "Ein **Volumenstromregler** hält den Luft- oder Flüssigkeitsvolumenstrom auf einem eingestellten oder vorgegebenen Wert. Er arbeitet mechanisch selbsttätig oder motorisch geregelt. Damit er richtig funktioniert, auf passenden Druckbereich, Einbaulage und gegebenenfalls die Einstellung bei der Inbetriebnahme achten.",
   "related": [
     "lexicon.volumenstrom",
     "lexicon.lueftungsanlage",
     "lexicon.luftkanal",
-    "lexicon.differenzdruck"
+    "lexicon.differenzdruck",
+    "lexicon.cav-regler",
+    "lexicon.vav-regler",
+    "lexicon.luftvolumenstrom"
   ]
 }

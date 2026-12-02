@@ -15,11 +15,18 @@
     "abwasser"
   ],
   "tags": ["sanitaer", "abwasser"],
-  "definition": "Eine **Abwasserleitung** transportiert Abwasser innerhalb oder außerhalb eines Gebäudes zur weiteren Ableitung. Je nach Lage und Funktion wird unter anderem zwischen Anschluss-, Fall-, Sammel- und Grundleitungen unterschieden. Gefälle, Belüftung, Reinigungsmöglichkeiten, Schallschutz und Dichtheit sind wesentliche Planungsaspekte.",
+  "definition": "Eine **Abwasserleitung** leitet Abwasser innerhalb oder außerhalb eines Gebäudes ab. Nach Lage und Aufgabe unterscheidet man unter anderem Anschluss-, Fall-, Sammel- und Grundleitungen. Bei der Planung kommt es vor allem auf Gefälle, Belüftung, Reinigungsmöglichkeiten, Schallschutz und Dichtheit an.",
   "related": [
     "lexicon.fallleitung",
     "lexicon.sammelleitung",
     "lexicon.grundleitung",
-    "lexicon.belueftungsleitung"
+    "lexicon.belueftungsleitung",
+    "lexicon.gefaelle",
+    "lexicon.ht-rohr"
+  ],
+  "tools": [
+    "tool.abwasser-dimensionierung",
+    "tool.abwasser-leitungsfuehrung",
+    "tool.belueftung-anschlussleitung"
   ]
 }

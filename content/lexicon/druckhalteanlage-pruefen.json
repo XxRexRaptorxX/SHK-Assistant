@@ -13,6 +13,14 @@
     "normen"
   ],
   "tags": ["heizung", "planung"],
-  "definition": "Kontrolle der Funktion und Einstellung einer Druckhalteanlage gemäß Herstellerangaben und Systemanforderungen. Dazu gehören zum Beispiel Vordruck und Wasservorlage des Gefäßes, Anlagendruck, Nachspeisung und Schaltpunkte; die Ergebnisse sind zu dokumentieren.",
-  "related": []
+  "definition": "Beim **Prüfen einer Druckhalteanlage** kontrolliert man Funktion und Einstellung nach Herstellerangaben und den Anforderungen des Systems. Dazu gehören z. B. Vordruck und Wasservorlage des Gefäßes, Anlagendruck, Nachspeisung und Schaltpunkte. Die Ergebnisse werden dokumentiert.",
+  "related": [
+    "lexicon.druckhalteanlage",
+    "lexicon.anlagendruck",
+    "lexicon.pruefprotokoll",
+    "lexicon.wartung"
+  ],
+  "formulas": [
+    "formula.heizungstechnik.mag-vordruck"
+  ]
 }

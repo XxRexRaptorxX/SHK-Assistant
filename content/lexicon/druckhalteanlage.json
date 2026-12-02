@@ -14,6 +14,12 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Anlage zur Stabilisierung des Drucks in einem geschlossenen Heizungs- oder Kühlkreislauf, beispielsweise mit Pumpen, Kompressor oder Druckbehälter je nach System. Sie nimmt die temperaturbedingte Volumenänderung des Wassers auf und hält den Druck in festgelegten Grenzen; in kleineren Anlagen übernimmt das meist ein Membran-Ausdehnungsgefäß.",
-  "related": []
+  "definition": "Eine **Druckhalteanlage** stabilisiert den Druck in einem geschlossenen Heizungs- oder Kühlkreislauf, je nach System mit Pumpen, Kompressor oder Druckbehälter. Sie nimmt die temperaturbedingte Volumenänderung des Wassers auf und hält den Druck in festgelegten Grenzen. In kleineren Anlagen übernimmt das meist ein Membran-Ausdehnungsgefäß.",
+  "related": [
+    "lexicon.druckhaltegefaess",
+    "lexicon.druckhaltekompressor",
+    "lexicon.druckhalteanlage-pruefen",
+    "lexicon.membran-ausdehnungsgefaess",
+    "lexicon.anlagendruck"
+  ]
 }

@@ -13,6 +13,10 @@
     "normen"
   ],
   "tags": ["planung"],
-  "definition": "Auswahl eines Sicherheitsventils nach erforderlicher Abblaseleistung, Ansprechdruck, Medium und zulässigem Druck der abgesicherten Anlage. Bei Heizungsanlagen richtet sich die Größe nach der Nennwärmeleistung des Wärmeerzeugers, bei Trinkwassererwärmern nach Speicherinhalt oder Beheizungsleistung; Tabellen enthalten DIN EN 12828 und DIN 1988-200.",
-  "related": []
+  "definition": "Bei der **Sicherheitsventilauslegung** wählt man das Ventil nach nötiger Abblaseleistung, Ansprechdruck, Medium und zulässigem Druck der abgesicherten Anlage aus. Bei Heizungsanlagen richtet sich die Größe nach der Nennwärmeleistung des Wärmeerzeugers, bei Trinkwassererwärmern nach Speicherinhalt oder Beheizungsleistung. Tabellen dazu enthalten DIN EN 12828 und DIN 1988-200.",
+  "related": [
+    "lexicon.sicherheitsventil",
+    "lexicon.sicherheitsventil-ansprechdruck",
+    "lexicon.nennwaermeleistung"
+  ]
 }

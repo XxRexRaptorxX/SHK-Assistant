@@ -16,6 +16,10 @@
   "tags": ["allgemein"],
   "definition": "**Megawattstunde** (MWh) ist eine Einheit für die Energie. 1 MWh = 3.600.000.000 J.",
   "related": [
-    "lexicon.joule"
+    "lexicon.joule",
+    "lexicon.kilowattstunde"
+  ],
+  "converters": [
+    "converter.energie"
   ]
 }

@@ -13,6 +13,11 @@
     "abwasser"
   ],
   "tags": ["sanitaer", "abwasser"],
-  "definition": "Behandlung von Kondensat zur Einstellung eines geeigneten pH-Werts vor der Ableitung, soweit dies erforderlich ist. Sie erfolgt meist mit einer Neutralisationsbox mit Granulat; ob sie nötig ist, hängt unter anderem von Leistung, Brennstoff und örtlicher Abwassersatzung ab, Hinweise gibt das DWA-Arbeitsblatt A 251.",
-  "related": []
+  "definition": "Bei der **Kondensatneutralisation** wird das Kondensat vor dem Ableiten auf einen geeigneten pH-Wert gebracht, wo das nötig ist. Meist geschieht das mit einer Neutralisationsbox mit Granulat. Ob sie nötig ist, hängt unter anderem von Leistung, Brennstoff und örtlicher Abwassersatzung ab; Hinweise gibt das DWA-Arbeitsblatt A 251.",
+  "related": [
+    "lexicon.neutralisation",
+    "lexicon.neutralisationseinrichtung",
+    "lexicon.ph-wert-kondensat",
+    "lexicon.kondensat-aus-brennwertgeraet"
+  ]
 }

@@ -12,6 +12,13 @@
     "normen"
   ],
   "tags": ["heizung", "planung"],
-  "definition": "Prüfung, ob Abgase einer Feuerstätte ordnungsgemäß abgeführt werden und keine unzulässigen Abgasaustritte vorliegen; Umfang und Anforderungen richten sich nach den einschlägigen Regeln. Bei Gasfeuerstätten führt sie in Deutschland der Schornsteinfeger im Rahmen der wiederkehrenden Überprüfung durch, häufig zusammen mit einer CO-Messung.",
-  "related": []
+  "definition": "Bei der **Abgaswegeprüfung** wird geprüft, ob die Abgase einer Feuerstätte ordnungsgemäß abgeführt werden und nirgends unzulässig austreten. Umfang und Anforderungen regeln die einschlägigen Vorschriften. Bei Gasfeuerstätten übernimmt das in Deutschland der Schornsteinfeger bei der wiederkehrenden Überprüfung, häufig zusammen mit einer CO-Messung.",
+  "related": [
+    "lexicon.abgasanlage",
+    "lexicon.kohlenmonoxid",
+    "lexicon.abgasmessgeraet"
+  ],
+  "tools": [
+    "tool.bezirksschornsteinfeger"
+  ]
 }

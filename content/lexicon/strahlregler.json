@@ -14,6 +14,10 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Einsatz am Armaturenauslauf, der den Wasserstrahl formt und häufig Luft beimischt oder den Durchfluss begrenzt. Er wird auch Perlator genannt, verringert Spritzer und kann den Durchfluss begrenzen; wegen Kalk und Schmutz muss er regelmäßig gereinigt oder ersetzt werden.",
-  "related": []
+  "definition": "Der **Strahlregler** (Perlator) sitzt am Auslauf einer Armatur, formt den Wasserstrahl und mischt häufig Luft bei. Er verringert Spritzer und kann den Durchfluss begrenzen. Wegen Kalk und Schmutz muss er regelmäßig gereinigt oder ersetzt werden.",
+  "related": [
+    "lexicon.armatur",
+    "lexicon.kalkablagerung",
+    "lexicon.wasserverbrauch"
+  ]
 }

@@ -12,6 +12,11 @@
     "normen"
   ],
   "tags": ["heizung", "planung"],
-  "definition": "Zusammenstellung von Sicherheitseinrichtungen für einen Heizkreis oder Wärmeerzeuger; konkrete Ausstattung und Einbau richten sich nach Anlage und Vorgaben. Bei kleineren Wärmeerzeugern umfasst sie meist Sicherheitsventil, Manometer und automatischen Entlüfter auf einem gemeinsamen Verteilerstück.",
-  "related": []
+  "definition": "Die **Sicherheitsgruppe für die Heizung** fasst die Sicherheitseinrichtungen eines Heizkreises oder Wärmeerzeugers zusammen; Ausstattung und Einbau richten sich nach Anlage und Vorgaben. Bei kleineren Wärmeerzeugern sitzen meist Sicherheitsventil, Manometer und automatischer Entlüfter auf einem gemeinsamen Verteilerstück.",
+  "related": [
+    "lexicon.sicherheitsgruppe",
+    "lexicon.sicherheitsventil-heizung",
+    "lexicon.manometer",
+    "lexicon.automatischer-entluefter"
+  ]
 }

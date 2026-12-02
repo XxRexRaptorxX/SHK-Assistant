@@ -14,13 +14,17 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "Der **Abgasverlust** beschreibt den Anteil der Brennstoffenergie, der mit den Abgasen ungenutzt abgeführt wird, bezogen auf eine festgelegte Berechnungsgrundlage. Er hängt unter anderem von Abgastemperatur, Abgasmenge und Verbrennungsbedingungen ab. Ein niedriger Abgasverlust allein beweist nicht die Gesamtqualität oder Sicherheit einer Feuerungsanlage.",
+  "definition": "Der **Abgasverlust** ist der Anteil der Brennstoffenergie, der ungenutzt mit den Abgasen abzieht, bezogen auf eine festgelegte Berechnungsgrundlage. Er hängt unter anderem von Abgastemperatur, Abgasmenge und den Verbrennungsbedingungen ab. Ein niedriger Abgasverlust sagt allein noch nichts über die Gesamtqualität oder die Sicherheit einer Feuerungsanlage.",
   "related": [
     "lexicon.abgas",
     "lexicon.brennwertkessel",
-    "lexicon.verbrennung"
+    "lexicon.verbrennung",
+    "lexicon.abgasmessgeraet"
   ],
   "tools": [
     "tool.abgaswerte"
+  ],
+  "formulas": [
+    "formula.abgastechnik.abgasverlust"
   ]
 }

@@ -14,11 +14,15 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "**Heizungswasser** ist das Wasser, das in einem wassergeführten Heizsystem als Wärmeträger zirkuliert. Seine Qualität beeinflusst Korrosion, Steinbildung und die Funktionsfähigkeit von Wärmeerzeuger, Pumpen und Ventilen. Befüllung und Nachspeisung müssen die Anforderungen der Anlage und die einschlägigen technischen Regeln erfüllen.",
+  "definition": "**Heizungswasser** ist das Wasser, das in einem wassergeführten Heizsystem als Wärmeträger umläuft. Seine Qualität beeinflusst Korrosion, Steinbildung und die Funktion von Wärmeerzeuger, Pumpen und Ventilen. Befüllen und Nachspeisen müssen den Anforderungen der Anlage und den einschlägigen technischen Regeln entsprechen.",
   "related": [
     "lexicon.ph-wert",
     "lexicon.wasseraufbereitung",
     "lexicon.ausdehnungsgefaess",
-    "lexicon.korrosion"
+    "lexicon.korrosion",
+    "lexicon.heizungswasseraufbereitung",
+    "lexicon.vdi-2035",
+    "lexicon.ph-wert-heizungswasser",
+    "lexicon.fuellwasser"
   ]
 }

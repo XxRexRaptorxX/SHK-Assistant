@@ -13,15 +13,20 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "**Luftdruck** ist der Druck der Luft an einem Ort, verursacht durch das Gewicht der darüberliegenden Luftsäule. Auf Meereshöhe beträgt er im Mittel 1013,25 hPa; mit zunehmender Höhe nimmt er ab.",
+  "definition": "Der **Luftdruck** ist der Druck der Luft an einem Ort, der durch das Gewicht der Luftsäule darüber entsteht. Auf Meereshöhe beträgt er im Mittel 1013,25 hPa und nimmt mit der Höhe ab.",
   "related": [
     "lexicon.druck",
-    "lexicon.ueberdruck"
+    "lexicon.ueberdruck",
+    "lexicon.absolutdruck",
+    "lexicon.hektopascal"
   ],
   "formulas": [
     "formula.gastechnik.luftdruck-aus-hoehe"
   ],
   "tools": [
     "tool.luftdruck"
+  ],
+  "converters": [
+    "converter.druck"
   ]
 }

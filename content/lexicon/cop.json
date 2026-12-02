@@ -13,8 +13,13 @@
     "kaelte"
   ],
   "tags": ["kaelte"],
-  "definition": "Coefficient of Performance: Verhältnis der abgegebenen Heiz- oder Kälteleistung zur aufgenommenen Antriebsleistung unter festgelegten Betriebsbedingungen. Der Wert gilt für einen bestimmten Betriebspunkt.",
-  "related": [],
+  "definition": "Der **COP** (Coefficient of Performance, Leistungszahl) ist das Verhältnis von abgegebener Heiz- oder Kälteleistung zur aufgenommenen Antriebsleistung unter festgelegten Betriebsbedingungen. Er gilt nur für diesen einen Betriebspunkt.",
+  "related": [
+    "lexicon.cop-waermepumpe",
+    "lexicon.jahresarbeitszahl",
+    "lexicon.scop",
+    "lexicon.kuerzel-eer"
+  ],
   "formulas": [
     "formula.heizungstechnik.leistungszahl-waermepumpe"
   ]

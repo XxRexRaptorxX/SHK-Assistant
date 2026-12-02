@@ -13,9 +13,17 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Berechnung des Druckabfalls durch Rohrleitungen und Formteile anhand von Geometrie, Strömungszustand und Mediumeigenschaften. Der Reibungsanteil folgt aus Rohrreibungszahl, Länge, Durchmesser und Geschwindigkeit (Darcy-Weisbach); Einzelwiderstände werden über Verlustbeiwerte (Zeta-Werte) erfasst.",
-  "related": [],
+  "definition": "Bei der **Druckverlustberechnung** ermittelt man den Druckabfall in Rohrleitungen und Formteilen aus Geometrie, Strömungszustand und Eigenschaften des Mediums. Der Reibungsanteil folgt aus Rohrreibungszahl, Länge, Durchmesser und Geschwindigkeit (Darcy-Weisbach). Einzelwiderstände erfasst man über Verlustbeiwerte (Zeta-Werte).",
+  "related": [
+    "lexicon.druckverlust",
+    "lexicon.rohrreibungszahl",
+    "lexicon.reynolds-zahl",
+    "lexicon.rohrnetzberechnung",
+    "lexicon.rohrdimensionierung"
+  ],
   "formulas": [
-    "formula.hydraulik.druckverlust-rohr"
+    "formula.hydraulik.druckverlust-rohr",
+    "formula.hydraulik.reynolds-zahl",
+    "formula.hydraulik.druckverlust-ventil"
   ]
 }

@@ -13,6 +13,9 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Begriff, der je nach Kontext neu zugeführtes Wasser oder Trinkwasser bezeichnet. In technischen Dokumenten sollte die konkrete Bedeutung angegeben werden.",
-  "related": []
+  "definition": "**Frischwasser** meint je nach Zusammenhang neu zugeführtes Wasser oder Trinkwasser. In technischen Unterlagen besser angeben, was genau gemeint ist.",
+  "related": [
+    "lexicon.trinkwasser",
+    "lexicon.brauchwasser"
+  ]
 }

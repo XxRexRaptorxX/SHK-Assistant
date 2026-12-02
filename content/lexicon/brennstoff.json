@@ -14,10 +14,22 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "Ein **Brennstoff** ist ein Stoff, dessen chemische Energie durch Verbrennung in Wärme umgewandelt werden kann. Beispiele in der Gebäudetechnik sind Erdgas, Flüssiggas, Heizöl, Holz und Holzpellets. Brennstoffwahl beeinflusst Lagerung, Verbrennungstechnik, Emissionen und erforderliche Sicherheitseinrichtungen.",
+  "definition": "Ein **Brennstoff** ist ein Stoff, dessen chemische Energie sich durch Verbrennung in Wärme umwandeln lässt. In der Gebäudetechnik sind das z. B. Erdgas, Flüssiggas, Heizöl, Holz und Holzpellets. Von der Wahl des Brennstoffs hängen Lagerung, Verbrennungstechnik, Emissionen und die nötigen Sicherheitseinrichtungen ab.",
   "related": [
     "lexicon.heizwert",
     "lexicon.brennwert",
-    "lexicon.brenner"
+    "lexicon.brenner",
+    "lexicon.erdgas",
+    "lexicon.fluessiggas",
+    "lexicon.heizoel-el",
+    "lexicon.holzpellet",
+    "lexicon.scheitholz"
+  ],
+  "tools": [
+    "tool.brennstofflagerung",
+    "tool.heizkostenvergleich"
+  ],
+  "converters": [
+    "converter.energietraeger"
   ]
 }

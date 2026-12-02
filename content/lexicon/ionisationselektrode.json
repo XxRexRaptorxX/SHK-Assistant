@@ -15,12 +15,17 @@
     "msr"
   ],
   "tags": ["heizung", "strom"],
-  "definition": "Eine **Ionisationselektrode** dient bei geeigneten Gasbrennern zur Flammenerkennung. Die Flamme leitet einen sehr kleinen elektrischen Strom, den der Feuerungsautomat als Nachweis der Flamme auswertet. Elektrodenlage, Verschmutzung, Erdung und elektrische Anschlüsse beeinflussen die zuverlässige Erkennung.",
+  "definition": "Die **Ionisationselektrode** erkennt bei geeigneten Gasbrennern die Flamme. Die Flamme leitet einen sehr kleinen elektrischen Strom, den der Feuerungsautomat als Flammennachweis auswertet. Ob die Erkennung zuverlässig funktioniert, hängt von Lage der Elektrode, Verschmutzung, Erdung und den elektrischen Anschlüssen ab.",
   "related": [
     "lexicon.flammenueberwachung",
-    "lexicon.gasfeuerungsautomat"
+    "lexicon.gasfeuerungsautomat",
+    "lexicon.zuendelektrode",
+    "lexicon.feuerungsautomat"
   ],
   "tools": [
     "tool.feuerungsautomat-startablauf"
+  ],
+  "converters": [
+    "converter.stromstaerke"
   ]
 }

@@ -12,6 +12,11 @@
     "msr"
   ],
   "tags": ["heizung"],
-  "definition": "Messfühler an geeigneten Anschlüssen können zur Überwachung des Temperaturverhaltens eingesetzt werden, sofern das Anlagenkonzept dies vorsieht. Häufig sitzt ein Fühler im Verbrauchervorlauf oder in der Weiche, damit der Wärmeerzeuger nach der tatsächlich bereitgestellten Vorlauftemperatur geregelt wird.",
-  "related": []
+  "definition": "Ein **Temperaturfühler an der hydraulischen Weiche** kann an geeigneten Anschlüssen das Temperaturverhalten überwachen, wenn das Anlagenkonzept das vorsieht. Häufig sitzt er im Verbrauchervorlauf oder in der Weiche, damit der Wärmeerzeuger nach der tatsächlich bereitgestellten Vorlauftemperatur geregelt wird.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.temperaturfuehler",
+    "lexicon.tauchhuelse",
+    "lexicon.anlegefuehler"
+  ]
 }

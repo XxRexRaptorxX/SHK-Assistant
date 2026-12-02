@@ -15,10 +15,12 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Ein **Schmutzfänger** hält feste Partikel aus einem Fluidstrom zurück, um nachgeschaltete Ventile, Pumpen oder Wärmetauscher zu schützen. Er enthält häufig ein Siebelement, das je nach Belastung kontrolliert und gereinigt werden muss. Ein zugesetzter Schmutzfänger kann den Druckverlust stark erhöhen.",
+  "definition": "Ein **Schmutzfänger** hält feste Partikel aus einem Fluidstrom zurück und schützt so die Ventile, Pumpen oder Wärmetauscher dahinter. Meist hat er ein Sieb, das je nach Belastung kontrolliert und gereinigt werden muss. Ist er zugesetzt, kann der Druckverlust stark steigen.",
   "related": [
     "lexicon.schlammabscheider",
     "lexicon.differenzdruck",
-    "lexicon.umwaelzpumpe"
+    "lexicon.umwaelzpumpe",
+    "lexicon.druckverlust-filter",
+    "lexicon.trinkwasserfilter"
   ]
 }

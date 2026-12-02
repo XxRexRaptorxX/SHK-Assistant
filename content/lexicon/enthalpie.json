@@ -13,6 +13,11 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Thermodynamische Zustandsgröße, die innere Energie und Druck-Volumen-Anteil zusammenfasst. In der Heizungs- und Kältetechnik wird häufig die spezifische Enthalpie verwendet.",
-  "related": []
+  "definition": "Die **Enthalpie** ist eine thermodynamische Zustandsgröße, die die innere Energie und den Druck-Volumen-Anteil zusammenfasst. In der Heizungs- und Kältetechnik arbeitet man meist mit der spezifischen Enthalpie.",
+  "related": [
+    "lexicon.thermodynamik",
+    "lexicon.latente-waerme",
+    "lexicon.sensible-waerme",
+    "lexicon.kaeltekreislauf"
+  ]
 }

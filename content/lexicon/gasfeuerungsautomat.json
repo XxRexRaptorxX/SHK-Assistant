@@ -17,12 +17,15 @@
     "msr"
   ],
   "tags": ["heizung"],
-  "definition": "Ein **Gasfeuerungsautomat** steuert und überwacht die sichere Start- und Betriebssequenz eines Gasbrenners. Dazu gehören je nach Gerät Vorlüftung, Zündung, Flammenüberwachung und Sicherheitsabschaltung. Fehlermeldungen und Prüfungen sind nach Herstellerunterlagen und den einschlägigen Sicherheitsregeln zu behandeln.",
+  "definition": "Der **Gasfeuerungsautomat** steuert und überwacht den sicheren Start- und Betriebsablauf eines Gasbrenners. Je nach Gerät gehören Vorlüftung, Zündung, Flammenüberwachung und Sicherheitsabschaltung dazu. Fehlermeldungen und Prüfungen nach Herstellerunterlagen und den einschlägigen Sicherheitsregeln behandeln.",
   "related": [
     "lexicon.brenner",
     "lexicon.sicherheitszeit",
     "lexicon.flammenueberwachung",
-    "lexicon.ionisationselektrode"
+    "lexicon.ionisationselektrode",
+    "lexicon.feuerungsautomat",
+    "lexicon.geblaesehochlauf",
+    "lexicon.flammenuebernahme"
   ],
   "tools": [
     "tool.feuerungsautomat-startablauf"

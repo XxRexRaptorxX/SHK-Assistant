@@ -13,6 +13,14 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Wärmeleistung, die ein Heizkörper unter definierten Temperatur- und Einbaubedingungen abgeben kann. Hersteller-Nennleistungen beziehen sich auf bestimmte Prüfbedingungen.",
-  "related": []
+  "definition": "Die **Heizkörperleistung** ist die Wärmeleistung, die ein Heizkörper unter festgelegten Temperatur- und Einbaubedingungen abgibt. Die Nennleistungen der Hersteller gelten für bestimmte Prüfbedingungen.",
+  "related": [
+    "lexicon.heizkoerper",
+    "lexicon.heizflaechenuebertemperatur",
+    "lexicon.systemtemperatur"
+  ],
+  "formulas": [
+    "formula.heizungstechnik.heizkoerper-leistung-umrechnung",
+    "formula.heizungstechnik.logarithmische-temperaturdifferenz"
+  ]
 }

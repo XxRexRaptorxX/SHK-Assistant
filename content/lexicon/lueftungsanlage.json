@@ -15,15 +15,21 @@
     "lueftung"
   ],
   "tags": ["lueftung"],
-  "definition": "Eine **Lüftungsanlage** führt Außenluft zu und/oder Abluft ab, um Luftqualität und Feuchteverhältnisse zu beeinflussen. Anlagen können mechanisch, natürlich oder kombiniert arbeiten. Planung und Betrieb berücksichtigen Luftvolumenströme, Filter, Schall, Energiebedarf, Brandschutz und gegebenenfalls Wärmerückgewinnung.",
+  "definition": "Eine **Lüftungsanlage** führt Außenluft zu, Abluft ab oder beides, um Luftqualität und Feuchte zu beeinflussen. Sie kann mechanisch, natürlich oder kombiniert arbeiten. Bei Planung und Betrieb geht es um Luftvolumenströme, Filter, Schall, Energiebedarf, Brandschutz und gegebenenfalls Wärmerückgewinnung.",
   "related": [
     "lexicon.waermerueckgewinnung",
     "lexicon.luftkanal",
     "lexicon.luftwechselrate",
     "lexicon.luftfilter",
-    "lexicon.brandschutzklappe"
+    "lexicon.brandschutzklappe",
+    "lexicon.lueftungskonzept",
+    "lexicon.kuerzel-rlt",
+    "lexicon.vdi-6022",
+    "lexicon.zuluft",
+    "lexicon.abluft"
   ],
   "formulas": [
-    "formula.lueftung.luftvolumenstrom"
+    "formula.lueftung.luftvolumenstrom",
+    "formula.lueftung.luftwechselzahl"
   ]
 }

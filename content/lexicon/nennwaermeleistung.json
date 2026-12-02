@@ -13,6 +13,13 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Vom Hersteller angegebene nutzbare Wärmeleistung eines Wärmeerzeugers unter definierten Bedingungen. Sie ist von Feuerungswärmeleistung und tatsächlicher momentaner Leistung zu unterscheiden.",
-  "related": []
+  "definition": "Die **Nennwärmeleistung** ist die vom Hersteller angegebene nutzbare Wärmeleistung eines Wärmeerzeugers unter festgelegten Bedingungen. Sie ist etwas anderes als die Feuerungswärmeleistung und als die tatsächliche momentane Leistung.",
+  "related": [
+    "lexicon.feuerungswaermeleistung",
+    "lexicon.nennwaermeleistung-versus-feuerungswaermeleistung",
+    "lexicon.waermeleistung"
+  ],
+  "converters": [
+    "converter.leistung"
+  ]
 }

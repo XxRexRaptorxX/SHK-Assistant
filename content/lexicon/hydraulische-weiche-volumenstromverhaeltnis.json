@@ -11,6 +11,14 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Verhältnis zwischen Volumenstrom auf Erzeugerseite und Verbraucherseite, das die Temperaturmischung in der Weiche beeinflusst. Ist der Erzeugervolumenstrom größer, steigt die Rücklauftemperatur zum Erzeuger; ist der Verbrauchervolumenstrom größer, sinkt die Vorlauftemperatur der Verbraucher.",
-  "related": []
+  "definition": "Das **Volumenstromverhältnis an der hydraulischen Weiche** ist das Verhältnis der Volumenströme auf Erzeuger- und Verbraucherseite; es bestimmt, wie sich die Temperaturen in der Weiche mischen. Ist der Erzeugervolumenstrom größer, steigt die Rücklauftemperatur zum Erzeuger. Ist der Verbrauchervolumenstrom größer, sinkt die Vorlauftemperatur der Verbraucher.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-weiche-temperaturdifferenz",
+    "lexicon.hydraulische-weiche-pumpenabstimmung",
+    "lexicon.volumenstrom"
+  ],
+  "formulas": [
+    "formula.heizungstechnik.volumenstrom-aus-waermeleistung"
+  ]
 }

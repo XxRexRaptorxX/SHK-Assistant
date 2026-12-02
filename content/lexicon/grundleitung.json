@@ -13,10 +13,17 @@
     "abwasser"
   ],
   "tags": ["sanitaer", "abwasser"],
-  "definition": "Eine **Grundleitung** ist eine im Erdreich oder unter beziehungsweise innerhalb der Bodenplatte verlegte Entwässerungsleitung, die Abwasser zur Grundstücks- oder Sammelkanalisation führt. Sie muss entsprechend dem Einsatzbereich gegen äußere Belastungen beständig und dicht ausgeführt werden. Revisionsmöglichkeiten und Schutz vor Rückstau sind besonders zu beachten.",
+  "definition": "Eine **Grundleitung** ist eine Entwässerungsleitung im Erdreich, unter oder in der Bodenplatte, die das Abwasser zur Grundstücks- oder Sammelkanalisation führt. Sie muss dicht und gegen die äußeren Belastungen an ihrem Einsatzort beständig sein. Besonders wichtig sind Revisionsmöglichkeiten und Schutz vor Rückstau.",
   "related": [
     "lexicon.abwasserleitung",
     "lexicon.rueckstauebene",
-    "lexicon.rueckstauverschluss"
+    "lexicon.rueckstauverschluss",
+    "lexicon.fallleitung",
+    "lexicon.sammelleitung",
+    "lexicon.gefaelle"
+  ],
+  "tools": [
+    "tool.abwasser-dimensionierung",
+    "tool.abwasser-leitungsfuehrung"
   ]
 }

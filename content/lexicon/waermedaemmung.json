@@ -14,13 +14,17 @@
     "werkstoffe"
   ],
   "tags": ["allgemein"],
-  "definition": "**Wärmedämmung** verringert den Wärmestrom zwischen Bereichen unterschiedlicher Temperatur. In SHK-Anlagen schützt sie vor Wärmeverlusten, unerwünschter Erwärmung oder Kondensation. Dämmstärke, Wärmeleitfähigkeit, Dampfdiffusionsverhalten, Brandschutz und mechanische Belastung sind auf den Einsatzfall abzustimmen.",
+  "definition": "Eine **Wärmedämmung** verringert den Wärmestrom zwischen Bereichen unterschiedlicher Temperatur. In SHK-Anlagen schützt sie vor Wärmeverlusten, unerwünschter Erwärmung oder Kondensation. Dämmdicke, Wärmeleitfähigkeit, Dampfdiffusionsverhalten, Brandschutz und mechanische Belastung müssen zum Einsatzfall passen.",
   "related": [
     "lexicon.rohrdaemmung",
     "lexicon.waermeleitfaehigkeit",
-    "lexicon.taupunkt"
+    "lexicon.taupunkt",
+    "lexicon.waermedaemmverbundsystem",
+    "lexicon.waermeleitstufe",
+    "lexicon.kondensationsschutz"
   ],
   "tools": [
-    "tool.rohrdaemmung"
+    "tool.rohrdaemmung",
+    "tool.waermeverlust-rohrleitung"
   ]
 }

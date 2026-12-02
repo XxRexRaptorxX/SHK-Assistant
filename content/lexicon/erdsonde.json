@@ -14,6 +14,12 @@
     "solar"
   ],
   "tags": ["heizung", "kaelte"],
-  "definition": "Im Boden eingebrachter Wärmeübertrager, häufig als vertikale Bohrung mit Rohrkreislauf ausgeführt, der Wärme zwischen Erdreich und Wärmeträger austauscht. Sie dient meist als Wärmequelle für Sole-Wasser-Wärmepumpen und liefert wegen der gleichmäßigen Temperatur im tieferen Erdreich ganzjährig stabile Quellentemperaturen; Bohrungen bedürfen in der Regel einer wasserrechtlichen Anzeige oder Erlaubnis.",
-  "related": []
+  "definition": "Eine **Erdsonde** ist ein Wärmeübertrager im Boden, meist eine senkrechte Bohrung mit Rohrkreislauf, über die Wärme zwischen Erdreich und Wärmeträger ausgetauscht wird. Sie dient meist als Wärmequelle für Sole-Wasser-Wärmepumpen. Weil die Temperatur im tieferen Erdreich gleichmäßig ist, liefert sie das ganze Jahr über stabile Quellentemperaturen. Bohrungen müssen in der Regel wasserrechtlich angezeigt oder genehmigt werden.",
+  "related": [
+    "lexicon.erdkollektor",
+    "lexicon.sole-wasser-waermepumpe",
+    "lexicon.sole",
+    "lexicon.solekreis",
+    "lexicon.waermequelle-waermepumpe"
+  ]
 }

@@ -14,6 +14,11 @@
     "solar"
   ],
   "tags": ["heizung", "kaelte"],
-  "definition": "Umgebung oder Medium, aus dem die Wärmepumpe Wärme aufnimmt, beispielsweise Luft, Erdreich oder Wasser. Je höher und gleichmäßiger ihre Temperatur ist, desto effizienter arbeitet die Wärmepumpe; Erdreich und Grundwasser sind im Winter wärmer als die Außenluft.",
-  "related": []
+  "definition": "Die **Wärmequelle einer Wärmepumpe** ist die Umgebung oder das Medium, aus dem sie Wärme aufnimmt, z. B. Luft, Erdreich oder Wasser. Je höher und gleichmäßiger ihre Temperatur ist, desto effizienter arbeitet die Wärmepumpe. Erdreich und Grundwasser sind im Winter wärmer als die Außenluft.",
+  "related": [
+    "lexicon.waermesenke-waermepumpe",
+    "lexicon.temperaturhub-waermepumpe",
+    "lexicon.erdsonde",
+    "lexicon.erdkollektor"
+  ]
 }

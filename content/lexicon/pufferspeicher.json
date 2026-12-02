@@ -15,11 +15,15 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Ein **Pufferspeicher** speichert Wärme in einem Wasservolumen und entkoppelt zeitlich Wärmeangebot und Wärmebedarf. Er kann beispielsweise Laufzeiten eines Wärmeerzeugers verlängern, Abtauenergie bereitstellen oder mehrere Wärmeerzeuger und Verbraucher hydraulisch unterstützen. Ob ein Pufferspeicher sinnvoll ist und wie groß er sein muss, hängt vom Systemkonzept und den Herstelleranforderungen ab.",
+  "definition": "Ein **Pufferspeicher** speichert Wärme in einem Wasservolumen und entkoppelt so Wärmeangebot und Wärmebedarf zeitlich. Er kann z. B. die Laufzeiten eines Wärmeerzeugers verlängern, Energie zum Abtauen bereitstellen oder mehrere Wärmeerzeuger und Verbraucher hydraulisch einbinden. Ob ein Pufferspeicher sinnvoll ist und wie groß er sein muss, hängt vom Systemkonzept und den Herstelleranforderungen ab.",
   "related": [
     "lexicon.waermeerzeuger",
     "lexicon.waermepumpe",
     "lexicon.solarthermie",
-    "lexicon.schichtenspeicher"
+    "lexicon.schichtenspeicher",
+    "lexicon.pufferspeicherladung",
+    "lexicon.hydraulische-weiche-gegenueber-pufferspeicher",
+    "lexicon.kombispeicher",
+    "lexicon.takten"
   ]
 }

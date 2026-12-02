@@ -17,5 +17,8 @@
   "definition": "**Kilometer pro Stunde** (km/h) ist eine Einheit für die Geschwindigkeit. 1 km/h = 0,277778 m/s.",
   "related": [
     "lexicon.meter-pro-sekunde"
+  ],
+  "converters": [
+    "converter.geschwindigkeit"
   ]
 }

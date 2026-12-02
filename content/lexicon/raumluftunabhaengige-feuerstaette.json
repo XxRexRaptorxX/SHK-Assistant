@@ -13,6 +13,13 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "Feuerstätte, die ihre Verbrennungsluft über ein dafür vorgesehenes System von außen bezieht und vom Aufstellraum weitgehend unabhängig ist. Die Luft wird zum Beispiel über ein Luft-Abgas-System zugeführt; solche Geräte lassen sich auch in dichten Gebäuden und zusammen mit Lüftungsanlagen betreiben.",
-  "related": []
+  "definition": "Eine **raumluftunabhängige Feuerstätte** bezieht ihre Verbrennungsluft über ein dafür vorgesehenes System von außen und ist vom Aufstellraum weitgehend unabhängig. Die Luft kommt z. B. über ein Luft-Abgas-System. Solche Geräte lassen sich auch in dichten Gebäuden und zusammen mit Lüftungsanlagen betreiben.",
+  "related": [
+    "lexicon.raumluftabhaengige-feuerstaette",
+    "lexicon.luft-abgas-system",
+    "lexicon.verbrennungsluft"
+  ],
+  "tools": [
+    "tool.verbrennungsluft"
+  ]
 }

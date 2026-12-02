@@ -16,11 +16,15 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Eine **hydraulische Weiche** ist ein Bauteil, das Erzeugerkreis und Verbraucherkreise einer Heizungs- oder Kälteanlage hydraulisch weitgehend voneinander entkoppelt. Sie ermöglicht unterschiedliche Volumenströme in den Kreisen; dabei kann es je nach Verhältnis von Erzeuger- zu Verbraucher-Volumenstrom zu einer Beimischung von Vorlauf- und Rücklaufwasser kommen. Eine Weiche ersetzt weder den hydraulischen Abgleich noch eine fachgerechte Regelung.",
+  "definition": "Eine **hydraulische Weiche** entkoppelt den Erzeugerkreis und die Verbraucherkreise einer Heizungs- oder Kälteanlage hydraulisch weitgehend voneinander. So können die Kreise unterschiedliche Volumenströme haben. Je nach Verhältnis von Erzeuger- zu Verbrauchervolumenstrom wird dabei Vorlauf- und Rücklaufwasser gemischt. Den hydraulischen Abgleich und eine fachgerechte Regelung ersetzt die Weiche nicht.",
   "related": [
     "lexicon.heizkreis",
     "lexicon.volumenstrom",
     "lexicon.umwaelzpumpe",
-    "lexicon.hydraulischer-abgleich"
+    "lexicon.hydraulischer-abgleich",
+    "lexicon.hydraulische-entkopplung",
+    "lexicon.hydraulische-weiche-funktion",
+    "lexicon.hydraulische-weiche-dimensionierung",
+    "lexicon.hydraulische-weiche-volumenstromverhaeltnis"
   ]
 }

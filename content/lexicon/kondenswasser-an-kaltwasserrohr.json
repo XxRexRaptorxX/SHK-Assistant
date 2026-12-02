@@ -12,9 +12,15 @@
     "werkstoffe"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Symptom, das auf eine Oberflächentemperatur unterhalb des Taupunkts hinweist. Dämmung und Dampfsperre sind zu prüfen.",
-  "related": [],
+  "definition": "**Kondenswasser an einem Kaltwasserrohr** zeigt, dass die Oberflächentemperatur unter dem Taupunkt liegt. Dann Dämmung und Dampfsperre prüfen.",
+  "related": [
+    "lexicon.taupunkt",
+    "lexicon.kondensationsschutz",
+    "lexicon.dampfsperre",
+    "lexicon.rohrdaemmung"
+  ],
   "tools": [
-    "tool.rohrdaemmung"
+    "tool.rohrdaemmung",
+    "tool.luftfeuchte"
   ]
 }

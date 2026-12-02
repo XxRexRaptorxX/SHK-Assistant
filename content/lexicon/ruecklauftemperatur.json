@@ -14,11 +14,17 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Die **Rücklauftemperatur** ist die Temperatur des Mediums nach dem Wärmeverbraucher auf dem Weg zurück zum Wärmeerzeuger. Sie ist unter anderem für Brennwertnutzung, Wärmepumpeneffizienz und die Beurteilung der Wärmeabgabe relevant. Zusammen mit Vorlauftemperatur und Volumenstrom erlaubt sie Rückschlüsse auf die übertragene Wärmeleistung.",
+  "definition": "Die **Rücklauftemperatur** ist die Temperatur des Mediums nach dem Wärmeverbraucher auf dem Weg zurück zum Wärmeerzeuger. Sie ist unter anderem für Brennwertnutzung, Wärmepumpeneffizienz und die Beurteilung der Wärmeabgabe wichtig. Zusammen mit Vorlauftemperatur und Volumenstrom lässt sich aus ihr die übertragene Wärmeleistung bestimmen.",
   "related": [
     "lexicon.vorlauftemperatur",
     "lexicon.temperaturdifferenz",
     "lexicon.brennwertkessel",
-    "lexicon.waermepumpe"
+    "lexicon.waermepumpe",
+    "lexicon.vorlauf-ruecklauf-spreizung",
+    "lexicon.kuerzel-rl",
+    "lexicon.systemtemperatur"
+  ],
+  "formulas": [
+    "formula.heizungstechnik.volumenstrom-aus-waermeleistung"
   ]
 }

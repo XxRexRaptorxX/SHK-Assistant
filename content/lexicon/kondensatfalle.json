@@ -13,6 +13,10 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "Bauteil oder Anordnung, die Kondensat sammelt oder eine definierte Flüssigkeitsbarriere bildet, abhängig vom Systemaufbau. In der Gebäudetechnik ist damit meist ein Siphon im Kondensatablauf gemeint, der das Austreten von Abgas oder Luft verhindert.",
-  "related": []
+  "definition": "Eine **Kondensatfalle** sammelt Kondensat oder bildet eine festgelegte Flüssigkeitssperre, je nach Aufbau des Systems. In der Gebäudetechnik meint man damit meist einen Siphon im Kondensatablauf, der verhindert, dass Abgas oder Luft austritt.",
+  "related": [
+    "lexicon.kondensatablauf",
+    "lexicon.siphon",
+    "lexicon.geruchsverschluss"
+  ]
 }

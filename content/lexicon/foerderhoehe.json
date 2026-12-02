@@ -13,6 +13,16 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Energiehöhe, die eine Pumpe dem Fördermedium zuführt und die häufig als äquivalente Höhe einer Flüssigkeitssäule angegeben wird. Sie muss die Druckverluste der Anlage überwinden.",
-  "related": []
+  "definition": "Die **Förderhöhe** ist die Energie, die eine Pumpe dem Fördermedium zuführt, meist angegeben als Höhe einer gleichwertigen Flüssigkeitssäule. Mit ihr muss die Pumpe die Druckverluste der Anlage überwinden.",
+  "related": [
+    "lexicon.pumpenkennlinie",
+    "lexicon.anlagenkennlinie",
+    "lexicon.betriebspunkt-der-pumpe",
+    "lexicon.druckverlust",
+    "lexicon.meter-wassersaeule"
+  ],
+  "formulas": [
+    "formula.hydraulik.pumpe-foerderhoehe",
+    "formula.hydraulik.pumpe-affinitaet-foerderhoehe"
+  ]
 }

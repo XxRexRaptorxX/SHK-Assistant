@@ -17,5 +17,8 @@
   "definition": "**Millisiemens pro Meter** (mS/m) ist eine Einheit für die elektrische Leitfähigkeit. 1 mS/m = 0,001 S/m.",
   "related": [
     "lexicon.siemens-pro-meter"
+  ],
+  "converters": [
+    "converter.leitfaehigkeit"
   ]
 }

@@ -16,14 +16,19 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Ein **Ausdehnungsgefäß** nimmt die Volumenänderung des Heizungswassers bei Temperaturänderungen auf und begrenzt dadurch Druckschwankungen. In geschlossenen Heizungsanlagen wird meist ein Membran-Druckausdehnungsgefäß eingesetzt, das Wasser und Gaspolster durch eine Membran trennt. Größe, Vordruck und Einbindung müssen zum Anlagenvolumen und Betriebsdruck passen.",
+  "definition": "Das **Ausdehnungsgefäß** nimmt die Volumenänderung des Heizungswassers bei Temperaturänderungen auf und hält so die Druckschwankungen klein. In geschlossenen Heizungsanlagen sitzt meist ein Membran-Druckausdehnungsgefäß; die Membran trennt Wasser und Gaspolster. Größe, Vordruck und Einbindung müssen zum Anlagenvolumen und zum Betriebsdruck passen.",
   "related": [
     "lexicon.sicherheitsventil",
     "lexicon.anlagendruck",
-    "lexicon.heizungswasser"
+    "lexicon.heizungswasser",
+    "lexicon.membran-ausdehnungsgefaess",
+    "lexicon.ausdehnungsgefaessdimensionierung"
   ],
   "formulas": [
-    "formula.thermodynamik.volumenaenderung-wasser"
+    "formula.thermodynamik.volumenaenderung-wasser",
+    "formula.heizungstechnik.mag-nennvolumen",
+    "formula.heizungstechnik.mag-vordruck",
+    "formula.heizungstechnik.ausdehnungsvolumen"
   ],
   "tools": [
     "tool.solar-mag"

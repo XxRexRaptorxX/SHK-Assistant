@@ -11,6 +11,11 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Entleerungsmöglichkeit an der Weiche, sofern vorhanden und für Wartung erforderlich. Sie befindet sich meist am unteren Ende, wo sich auch Schlamm sammelt, und erleichtert Spülen und Wartung.",
-  "related": []
+  "definition": "Die **Entleerung der hydraulischen Weiche** sitzt, sofern vorhanden, meist am unteren Ende, wo sich auch der Schlamm sammelt. Sie erleichtert Spülen und Wartung.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-weiche-wartung",
+    "lexicon.kfe-hahn",
+    "lexicon.schlammabscheider"
+  ]
 }

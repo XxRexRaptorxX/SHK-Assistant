@@ -12,6 +12,14 @@
     "werkstoffe"
   ],
   "tags": ["sanitaer", "abwasser"],
-  "definition": "Gusseiserne Abflussrohre ohne Muffen, deren Verbindungen meist mit passenden Kupplungen hergestellt werden. Sie werden insbesondere in Gebäudeentwässerungen verwendet.",
-  "related": []
+  "definition": "**SML-Rohre** sind muffenlose gusseiserne Abflussrohre, die meist mit passenden Kupplungen verbunden werden. Eingesetzt werden sie vor allem in der Gebäudeentwässerung.",
+  "related": [
+    "lexicon.abwasserleitung",
+    "lexicon.fallleitung",
+    "lexicon.ht-rohr"
+  ],
+  "tools": [
+    "tool.rohrwerkstoffe",
+    "tool.rohrschellenabstand"
+  ]
 }

@@ -13,6 +13,13 @@
     "msr"
   ],
   "tags": ["allgemein"],
-  "definition": "Sensor oder Regelfunktion, die kritische Taupunktbedingungen überwacht und Kühlung begrenzt, um Kondensation an kalten Oberflächen zu vermeiden. Er wird zum Beispiel an Vorlaufleitungen von Kühldecken oder Flächenkühlungen angebracht und schaltet die Kühlung ab, bevor sich Kondensat bildet.",
-  "related": []
+  "definition": "Ein **Taupunktwächter** überwacht, ob die Taupunktbedingungen kritisch werden, und begrenzt dann die Kühlung, damit sich an kalten Oberflächen kein Kondenswasser bildet. Er sitzt z. B. an den Vorlaufleitungen von Kühldecken oder Flächenkühlungen und schaltet die Kühlung ab, bevor Kondensat entsteht.",
+  "related": [
+    "lexicon.taupunkt",
+    "lexicon.kuehldecke",
+    "lexicon.kondensationsschutz"
+  ],
+  "tools": [
+    "tool.luftfeuchte"
+  ]
 }

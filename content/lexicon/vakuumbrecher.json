@@ -13,6 +13,10 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Sicherheitseinrichtung, die bei unzulässigem Unterdruck Luft einlassen kann, um einen Behälter oder ein System vor Schäden durch Vakuum zu schützen. In Trinkwasseranlagen übernehmen Rohrbelüfter diese Aufgabe, indem sie bei Unterdruck Luft einlassen und so ein Rücksaugen verhindern.",
-  "related": []
+  "definition": "Ein **Vakuumbrecher** ist eine Sicherheitseinrichtung, die bei unzulässigem Unterdruck Luft einlässt und so einen Behälter oder ein System vor Schäden durch Vakuum schützt. In Trinkwasseranlagen übernehmen das Rohrbelüfter: Sie lassen bei Unterdruck Luft ein und verhindern so ein Rücksaugen.",
+  "related": [
+    "lexicon.belueftungsleitung",
+    "lexicon.rueckflussverhinderer",
+    "lexicon.fluessigkeitskategorie-trinkwasser"
+  ]
 }

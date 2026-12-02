@@ -12,10 +12,18 @@
     "physik"
   ],
   "tags": ["strom"],
-  "definition": "Über einen Zeitraum umgesetzte elektrische Energie. Sie wird beispielsweise in Joule oder Kilowattstunden angegeben.",
-  "related": [],
+  "definition": "**Elektrische Arbeit** ist die elektrische Energie, die über einen Zeitraum umgesetzt wird. Man gibt sie z. B. in Joule oder Kilowattstunden an.",
+  "related": [
+    "lexicon.elektrische-energie",
+    "lexicon.elektrische-leistung",
+    "lexicon.kilowattstunde",
+    "lexicon.joule"
+  ],
   "formulas": [
     "formula.elektrotechnik.elektrische-arbeit-joule",
     "formula.elektrotechnik.elektrische-arbeit-wh"
+  ],
+  "converters": [
+    "converter.energie"
   ]
 }

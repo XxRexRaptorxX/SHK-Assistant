@@ -11,6 +11,14 @@
     "einheiten"
   ],
   "tags": ["allgemein"],
-  "definition": "Druckeinheit, die häufig in der Heizungs- und Sanitärtechnik verwendet wird; 1 bar entspricht 100 000 Pa. Das ist etwa der Luftdruck auf Meereshöhe oder dem Druck einer rund 10 m hohen Wassersäule; 1 mbar sind 100 Pa.",
-  "related": []
+  "definition": "**Bar** ist eine Druckeinheit, die in der Heizungs- und Sanitärtechnik viel verwendet wird. 1 bar sind 100.000 Pa. Das ist etwa der Luftdruck auf Meereshöhe oder der Druck einer rund 10 m hohen Wassersäule. 1 mbar sind 100 Pa.",
+  "related": [
+    "lexicon.pascal",
+    "lexicon.millibar",
+    "lexicon.meter-wassersaeule",
+    "lexicon.druck"
+  ],
+  "converters": [
+    "converter.druck"
+  ]
 }

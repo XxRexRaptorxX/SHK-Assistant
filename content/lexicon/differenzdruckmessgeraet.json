@@ -15,10 +15,11 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Messgerät für den Druckunterschied zwischen zwei Messstellen, z. B. an Strangregulierventilen beim hydraulischen Abgleich.",
+  "definition": "Ein **Differenzdruckmessgerät** misst den Druckunterschied zwischen zwei Messstellen, z. B. an Strangregulierventilen beim hydraulischen Abgleich.",
   "related": [
     "lexicon.differenzdruck",
     "lexicon.hydraulischer-abgleich",
-    "lexicon.strangregulierventil"
+    "lexicon.strangregulierventil",
+    "lexicon.manometer"
   ]
 }

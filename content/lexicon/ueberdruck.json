@@ -13,10 +13,16 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "**Überdruck** ist ein Druck, der gegenüber dem umgebenden Luftdruck gemessen wird, wie ihn die meisten Manometer anzeigen. Ein negativer Überdruck wurde früher Unterdruck genannt.",
+  "definition": "**Überdruck** ist ein Druck, der gegenüber dem umgebenden Luftdruck gemessen wird, so wie ihn die meisten Manometer anzeigen. Einen negativen Überdruck nannte man früher Unterdruck.",
   "related": [
     "lexicon.druck",
     "lexicon.luftdruck",
-    "lexicon.betriebsdruck"
+    "lexicon.betriebsdruck",
+    "lexicon.relativdruck",
+    "lexicon.absolutdruck",
+    "lexicon.manometer"
+  ],
+  "converters": [
+    "converter.druck"
   ]
 }

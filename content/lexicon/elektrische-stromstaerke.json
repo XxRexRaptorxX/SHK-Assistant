@@ -15,7 +15,7 @@
     "physik"
   ],
   "tags": ["strom"],
-  "definition": "**Elektrische Stromstärke** gibt an, wie viel elektrische Ladung pro Zeit durch einen Leiterquerschnitt fließt. Formelzeichen I, Einheit Ampere (A).",
+  "definition": "Die **elektrische Stromstärke** gibt an, wie viel elektrische Ladung pro Zeit durch einen Leiterquerschnitt fließt. Formelzeichen I, Einheit Ampere (A).",
   "related": [
     "lexicon.elektrische-spannung",
     "lexicon.elektrischer-widerstand",
@@ -23,5 +23,8 @@
   ],
   "formulas": [
     "formula.elektrotechnik.ohmsches-gesetz-stromstaerke"
+  ],
+  "converters": [
+    "converter.stromstaerke"
   ]
 }

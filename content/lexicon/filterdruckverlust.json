@@ -14,6 +14,11 @@
     "lueftung"
   ],
   "tags": ["heizung", "lueftung"],
-  "definition": "Druckdifferenz über einem Luftfilter. Er steigt typischerweise mit zunehmender Beladung und beeinflusst den Energiebedarf des Ventilators.",
-  "related": []
+  "definition": "Der **Filterdruckverlust** ist die Druckdifferenz über einem Luftfilter. Er steigt meist mit zunehmender Beladung und erhöht den Energiebedarf des Ventilators.",
+  "related": [
+    "lexicon.luftfilter",
+    "lexicon.filterwartung",
+    "lexicon.druckverlust-filter",
+    "lexicon.sfp-wert"
+  ]
 }

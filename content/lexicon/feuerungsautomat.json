@@ -14,8 +14,14 @@
     "msr"
   ],
   "tags": ["heizung", "strom"],
-  "definition": "Steuer- und Überwachungseinrichtung, die Start, Zündung, Flammenüberwachung und sicherheitsbedingte Abschaltungen einer Feuerung kontrolliert. Er überwacht die Flamme meist über eine Ionisationselektrode und geht bei Störungen in eine Störabschaltung mit Verriegelung.",
-  "related": [],
+  "definition": "Der **Feuerungsautomat** steuert und überwacht Start, Zündung und Flamme einer Feuerung und schaltet sie aus Sicherheitsgründen ab. Die Flamme überwacht er meist über eine Ionisationselektrode. Bei Störungen geht er in eine Störabschaltung mit Verriegelung.",
+  "related": [
+    "lexicon.gasfeuerungsautomat",
+    "lexicon.ionisationselektrode",
+    "lexicon.flammenueberwachung",
+    "lexicon.sicherheitszeit",
+    "lexicon.betriebsbereitschaft"
+  ],
   "tools": [
     "tool.feuerungsautomat-startablauf"
   ]

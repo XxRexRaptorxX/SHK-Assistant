@@ -14,6 +14,14 @@
     "physik"
   ],
   "tags": ["strom"],
-  "definition": "Maß dafür, wie gut Wasser elektrischen Strom durch gelöste Ionen leitet. Sie kann als Indikator für gelöste Salze dienen, ersetzt aber keine vollständige Wasseranalyse.",
-  "related": []
+  "definition": "Die **Leitfähigkeit** gibt an, wie gut Wasser über seine gelösten Ionen elektrischen Strom leitet. Sie kann auf gelöste Salze hinweisen, eine vollständige Wasseranalyse ersetzt sie aber nicht.",
+  "related": [
+    "lexicon.entsalzung",
+    "lexicon.mikrosiemens-pro-zentimeter",
+    "lexicon.heizungswasser",
+    "lexicon.vdi-2035"
+  ],
+  "converters": [
+    "converter.leitfaehigkeit"
+  ]
 }

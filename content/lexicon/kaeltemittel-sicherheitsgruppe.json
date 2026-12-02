@@ -14,6 +14,11 @@
     "normen"
   ],
   "tags": ["kaelte", "planung"],
-  "definition": "Einstufung eines Kältemittels nach Toxizität (A = geringer, B = höher) und Brennbarkeit (1 = keine Flammenausbreitung, 2L, 2, 3 = höher), z. B. A1, A2L oder A3. Sie bestimmt unter anderem Anforderungen an Aufstellung und Füllmenge.",
-  "related": []
+  "definition": "Die **Kältemittel-Sicherheitsgruppe** stuft ein Kältemittel nach Giftigkeit (A = geringer, B = höher) und Brennbarkeit (1 = keine Flammenausbreitung, 2L, 2, 3 = höher) ein, z. B. A1, A2L oder A3. Von ihr hängen unter anderem die Anforderungen an Aufstellung und Füllmenge ab.",
+  "related": [
+    "lexicon.a2l-kaeltemittel",
+    "lexicon.kaeltemittel-sicherheitsklasse",
+    "lexicon.kaeltemittelklasse",
+    "lexicon.kaeltemittel-fuellmenge"
+  ]
 }

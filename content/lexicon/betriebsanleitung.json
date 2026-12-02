@@ -13,6 +13,9 @@
     "normen"
   ],
   "tags": ["planung"],
-  "definition": "Dokument mit Informationen zum bestimmungsgemäßen Gebrauch, zu Einstellungen, Sicherheit, Betrieb und Pflege eines Geräts. Sie gehört zur Anlagendokumentation und ist dem Betreiber zu übergeben; Einstellungen und Wartungshinweise darin gelten vorrangig vor allgemeinen Faustregeln.",
-  "related": []
+  "definition": "Die **Betriebsanleitung** beschreibt den bestimmungsgemäßen Gebrauch eines Geräts sowie Einstellungen, Sicherheit, Betrieb und Pflege. Sie gehört zur Anlagendokumentation und wird dem Betreiber übergeben. Ihre Einstellwerte und Wartungshinweise gehen allgemeinen Faustregeln vor.",
+  "related": [
+    "lexicon.anlagendokumentation",
+    "lexicon.wartung"
+  ]
 }

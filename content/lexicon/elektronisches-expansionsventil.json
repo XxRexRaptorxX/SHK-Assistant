@@ -14,6 +14,11 @@
     "kaelte"
   ],
   "tags": ["kaelte"],
-  "definition": "Elektrisch angesteuertes Expansionsventil, das den Kältemittelmassenstrom anhand von Messwerten präzise regeln kann. Ein Schrittmotor stellt die Öffnung anhand von Druck- und Temperaturmesswerten; dadurch lässt sich die Überhitzung auch im Teillastbetrieb genau halten.",
-  "related": []
+  "definition": "Ein **elektronisches Expansionsventil** (EEV) wird elektrisch angesteuert und kann den Kältemittelmassenstrom anhand von Messwerten genau regeln. Ein Schrittmotor stellt die Öffnung nach Druck- und Temperaturmesswerten. So lässt sich die Überhitzung auch im Teillastbetrieb genau halten.",
+  "related": [
+    "lexicon.expansionsventil",
+    "lexicon.kaeltemittelueberhitzung",
+    "lexicon.ueberhitzung",
+    "lexicon.kaeltekreislauf"
+  ]
 }

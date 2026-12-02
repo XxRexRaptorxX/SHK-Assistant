@@ -14,10 +14,16 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Eine **Enthärtungsanlage** reduziert die Wasserhärte, häufig durch Ionenaustausch, bei dem Calcium- und Magnesiumionen gegen andere Ionen ausgetauscht werden. Sie kann Kalkablagerungen in geeigneten Anwendungen verringern. Auslegung, Regeneration, Hygiene und die zulässige Behandlung von Trinkwasser sind nach Herstellerangaben und geltenden Regeln zu beurteilen.",
+  "definition": "Eine **Enthärtungsanlage** senkt die Wasserhärte, häufig durch Ionenaustausch: Calcium- und Magnesiumionen werden gegen andere Ionen getauscht. In geeigneten Anwendungen kann sie Kalkablagerungen verringern. Auslegung, Regeneration, Hygiene und die zulässige Behandlung von Trinkwasser nach Herstellerangaben und den geltenden Regeln beurteilen.",
   "related": [
     "lexicon.wasserhaerte",
     "lexicon.kalkablagerung",
-    "lexicon.wasseraufbereitung"
+    "lexicon.wasseraufbereitung",
+    "lexicon.ionenaustauscher",
+    "lexicon.wasserenthaertungsanlage",
+    "lexicon.wasserenthaertung-durch-ionenaustausch"
+  ],
+  "converters": [
+    "converter.wasserhaerte"
   ]
 }

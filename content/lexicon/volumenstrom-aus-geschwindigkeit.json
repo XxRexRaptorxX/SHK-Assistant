@@ -12,9 +12,18 @@
     "physik"
   ],
   "tags": ["heizung"],
-  "definition": "Der Volumenstrom ergibt sich bei gleichmäßiger Betrachtung aus mittlerer Strömungsgeschwindigkeit multipliziert mit der Querschnittsfläche. Es gilt V̇ = A · v; zum Beispiel ergibt 1 m/s in einem Rohr mit 20 mm Innendurchmesser etwa 0,31 l/s.",
-  "related": [],
+  "definition": "Den **Volumenstrom** erhält man **aus der Geschwindigkeit**, indem man die mittlere Strömungsgeschwindigkeit mit der Querschnittsfläche multipliziert: V̇ = A · v. Zum Beispiel ergibt 1 m/s in einem Rohr mit 20 mm Innendurchmesser etwa 0,31 l/s.",
+  "related": [
+    "lexicon.volumenstrom",
+    "lexicon.stroemungsgeschwindigkeit",
+    "lexicon.kontinuitaetsgleichung"
+  ],
   "formulas": [
-    "formula.hydraulik.volumenstrom"
+    "formula.hydraulik.volumenstrom",
+    "formula.hydraulik.kontinuitaet-volumenstrom",
+    "formula.hydraulik.fliessgeschwindigkeit-rohr"
+  ],
+  "converters": [
+    "converter.volumenstrom"
   ]
 }

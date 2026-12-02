@@ -14,6 +14,10 @@
     "lueftung"
   ],
   "tags": ["lueftung", "kaelte"],
-  "definition": "Ermittlung der erforderlichen Kälteleistung eines Raums oder Gebäudes unter festgelegten Auslegungsbedingungen. In Deutschland erfolgt sie nach VDI 2078; dabei werden äußere Lasten wie Sonneneinstrahlung und innere Lasten wie Personen, Beleuchtung und Geräte erfasst.",
-  "related": []
+  "definition": "Mit der **Kühllastberechnung** ermittelt man, welche Kälteleistung ein Raum oder Gebäude unter festgelegten Auslegungsbedingungen braucht. In Deutschland rechnet man nach VDI 2078. Erfasst werden äußere Lasten wie Sonneneinstrahlung und innere Lasten wie Personen, Beleuchtung und Geräte.",
+  "related": [
+    "lexicon.kuehllast",
+    "lexicon.kaelteleistungsbedarf",
+    "lexicon.heizlastberechnung"
+  ]
 }

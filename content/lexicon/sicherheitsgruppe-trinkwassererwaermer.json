@@ -12,6 +12,11 @@
     "normen"
   ],
   "tags": ["sanitaer", "trinkwasser", "planung"],
-  "definition": "Armaturengruppe, die einen Trinkwassererwärmer gegen unzulässigen Druck schützt und je nach Ausführung Rückflussverhinderung und Absperrung umfasst. Die Abblaseleitung führt über einen Trichter mit freiem Auslauf zur Entwässerung, damit austretendes Wasser sichtbar wird.",
-  "related": []
+  "definition": "Die **Sicherheitsgruppe am Trinkwassererwärmer** schützt ihn gegen unzulässigen Druck und enthält je nach Ausführung auch Rückflussverhinderung und Absperrung. Die Abblaseleitung führt über einen Trichter mit freiem Auslauf zur Entwässerung, damit man austretendes Wasser sieht.",
+  "related": [
+    "lexicon.sicherheitsgruppe-trinkwasser",
+    "lexicon.sicherheitsventil-abblaseleitung",
+    "lexicon.freier-auslauf",
+    "lexicon.trinkwassererwaermer"
+  ]
 }

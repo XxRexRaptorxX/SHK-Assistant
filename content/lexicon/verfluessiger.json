@@ -14,10 +14,13 @@
     "kaelte"
   ],
   "tags": ["kaelte"],
-  "definition": "Ein **Verflüssiger** ist ein Wärmeübertrager, in dem ein gasförmiges Fluid Wärme abgibt und kondensiert. In einer Kompressionskälteanlage wird die aufgenommene Wärme einschließlich der Verdichterarbeit an Luft oder Wasser abgegeben. Verschmutzung oder unzureichender Luft- beziehungsweise Wasserdurchsatz können den Verflüssigungsdruck erhöhen.",
+  "definition": "Ein **Verflüssiger** ist ein Wärmeübertrager, in dem ein gasförmiges Fluid Wärme abgibt und kondensiert. In einer Kompressionskälteanlage gibt er die aufgenommene Wärme samt Verdichterarbeit an Luft oder Wasser ab. Ist er verschmutzt oder strömt zu wenig Luft bzw. Wasser durch, steigt der Verflüssigungsdruck.",
   "related": [
     "lexicon.kaeltemaschine",
     "lexicon.kaeltemittel",
-    "lexicon.verdichter"
+    "lexicon.verdichter",
+    "lexicon.verfluessigungstemperatur",
+    "lexicon.kaeltemittelunterkuehlung",
+    "lexicon.kaeltekreislauf"
   ]
 }

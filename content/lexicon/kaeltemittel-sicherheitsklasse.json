@@ -14,6 +14,10 @@
     "normen"
   ],
   "tags": ["kaelte", "planung"],
-  "definition": "Klassifizierung eines Kältemittels anhand von Toxizität und Brennbarkeit. Sie ist bei Planung, Aufstellung und Wartung zu berücksichtigen.",
-  "related": []
+  "definition": "Die **Kältemittel-Sicherheitsklasse** stuft ein Kältemittel nach Giftigkeit und Brennbarkeit ein. Sie ist bei Planung, Aufstellung und Wartung zu berücksichtigen.",
+  "related": [
+    "lexicon.kaeltemittel-sicherheitsgruppe",
+    "lexicon.kaeltemittelklasse",
+    "lexicon.a2l-kaeltemittel"
+  ]
 }

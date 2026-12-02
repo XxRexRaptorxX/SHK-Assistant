@@ -14,6 +14,10 @@
     "kaelte"
   ],
   "tags": ["kaelte"],
-  "definition": "Unbeabsichtigter Austritt von Kältemittel aus einem Kältekreislauf. Undichte Kältekreise verlieren Leistung und Effizienz, auch die Betriebssicherheit kann leiden; bei fluorierten Kältemitteln schreibt die F-Gase-Verordnung je nach Füllmenge regelmäßige Dichtheitskontrollen vor.",
-  "related": []
+  "definition": "Eine **Kältemittelleckage** ist ein ungewollter Austritt von Kältemittel aus dem Kältekreislauf. Undichte Kältekreise verlieren Leistung und Effizienz, auch die Betriebssicherheit kann leiden. Bei fluorierten Kältemitteln schreibt die F-Gase-Verordnung je nach Füllmenge regelmäßige Dichtheitskontrollen vor.",
+  "related": [
+    "lexicon.kaeltemittel-lecksuchgeraet",
+    "lexicon.f-gase-verordnung",
+    "lexicon.kaeltemittel-co-aequivalent"
+  ]
 }

@@ -13,6 +13,9 @@
     "msr"
   ],
   "tags": ["allgemein"],
-  "definition": "Hülse, in die ein Temperaturfühler eingesetzt wird, damit er die Temperatur eines Mediums erfasst, ohne direkt mit diesem in Kontakt zu stehen. Der Fühler lässt sich so ohne Entleeren der Anlage tauschen; Wärmeleitpaste und passende Einbautiefe verbessern die Messgenauigkeit.",
-  "related": []
+  "definition": "In eine **Tauchhülse** setzt man einen Temperaturfühler, der so die Temperatur eines Mediums erfasst, ohne es direkt zu berühren. Dadurch lässt sich der Fühler tauschen, ohne die Anlage zu entleeren. Wärmeleitpaste und die passende Einbautiefe verbessern die Messgenauigkeit.",
+  "related": [
+    "lexicon.temperaturfuehler",
+    "lexicon.anlegefuehler"
+  ]
 }

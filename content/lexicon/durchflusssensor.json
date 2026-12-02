@@ -13,6 +13,14 @@
     "msr"
   ],
   "tags": ["strom"],
-  "definition": "Sensor oder Messgerät, das den Volumen- oder Massenstrom eines Mediums erfasst. In Heizgeräten und Wärmepumpen erkennt er zum Beispiel den Mindestvolumenstrom oder eine Warmwasserzapfung; Messprinzipien sind unter anderem Flügelrad, Ultraschall und magnetisch-induktive Messung.",
-  "related": []
+  "definition": "Ein **Durchflusssensor** erfasst den Volumen- oder Massenstrom eines Mediums. In Heizgeräten und Wärmepumpen erkennt er z. B. den Mindestvolumenstrom oder eine Warmwasserzapfung. Messprinzipien sind unter anderem Flügelrad, Ultraschall und magnetisch-induktive Messung.",
+  "related": [
+    "lexicon.ultraschall-durchflussmesser",
+    "lexicon.volumenstrommessung",
+    "lexicon.mindestvolumenstrom",
+    "lexicon.sensor"
+  ],
+  "converters": [
+    "converter.volumenstrom"
+  ]
 }

@@ -15,13 +15,16 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Ein **Thermostatventil** regelt den Durchfluss durch einen Heizkörper abhängig von der erfassten Raumtemperatur. Der Thermostatkopf verändert die Ventilöffnung; er misst nicht unmittelbar die Temperatur des Heizungswassers. Voreinstellung und Differenzdruck beeinflussen den hydraulischen Betrieb.",
+  "definition": "Ein **Thermostatventil** regelt den Durchfluss durch einen Heizkörper nach der erfassten Raumtemperatur. Der Thermostatkopf verändert die Ventilöffnung; die Temperatur des Heizungswassers misst er nicht direkt. Voreinstellung und Differenzdruck beeinflussen den hydraulischen Betrieb.",
   "related": [
     "lexicon.heizkoerper",
     "lexicon.hydraulischer-abgleich",
-    "lexicon.stellantrieb"
+    "lexicon.stellantrieb",
+    "lexicon.thermostatkopf",
+    "lexicon.heizkoerper-bleibt-kalt"
   ],
   "tools": [
-    "tool.thermostat-raumtemperatur"
+    "tool.thermostat-raumtemperatur",
+    "tool.aufmass-thermostatventile"
   ]
 }

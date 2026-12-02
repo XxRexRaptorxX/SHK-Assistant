@@ -12,6 +12,13 @@
     "werkstoffe"
   ],
   "tags": ["sanitaer", "abwasser"],
-  "definition": "Hochtemperaturbeständiges Kunststoff-Abwasserrohr für bestimmte Entwässerungsleitungen innerhalb von Gebäuden. Es ist nicht mit druckführenden Trinkwasserleitungen gleichzusetzen.",
-  "related": []
+  "definition": "Ein **HT-Rohr** ist ein hochtemperaturbeständiges Abwasserrohr aus Kunststoff für bestimmte Entwässerungsleitungen in Gebäuden. Mit druckführenden Trinkwasserleitungen hat es nichts zu tun.",
+  "related": [
+    "lexicon.abwasserleitung",
+    "lexicon.entwaesserung"
+  ],
+  "tools": [
+    "tool.rohrwerkstoffe",
+    "tool.rohrschellenabstand"
+  ]
 }

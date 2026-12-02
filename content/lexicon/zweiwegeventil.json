@@ -14,10 +14,15 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Ein **Zweiwegeventil** besitzt einen Ein- und einen Ausgang und verändert beziehungsweise sperrt den Durchfluss in einer Leitung. Als Regelventil beeinflusst es Volumenstrom und Druckverhältnisse im System. Auswahl und Dimensionierung müssen zum Medium, Durchflussbereich und verfügbaren Differenzdruck passen.",
+  "definition": "Ein **Zweiwegeventil** hat einen Ein- und einen Ausgang und verändert oder sperrt den Durchfluss in einer Leitung. Als Regelventil beeinflusst es Volumenstrom und Druckverhältnisse im System. Auswahl und Bemessung müssen zu Medium, Durchflussbereich und verfügbarem Differenzdruck passen.",
   "related": [
     "lexicon.stellventil",
     "lexicon.differenzdruck",
-    "lexicon.volumenstrom"
+    "lexicon.volumenstrom",
+    "lexicon.dreiwegeventil",
+    "lexicon.kvs-wert"
+  ],
+  "formulas": [
+    "formula.hydraulik.ventilautoritaet"
   ]
 }

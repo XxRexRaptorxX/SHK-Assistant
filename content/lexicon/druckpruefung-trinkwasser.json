@@ -14,10 +14,15 @@
     "normen"
   ],
   "tags": ["sanitaer", "trinkwasser", "planung"],
-  "definition": "Die **Druckprüfung einer Trinkwasserinstallation** prüft nach einem festgelegten Verfahren die Dichtheit neu errichteter oder veränderter Leitungsabschnitte. Prüfmedium, Prüfablauf und Dokumentation hängen unter anderem vom Leitungssystem und den geltenden technischen Regeln ab. Eine fachgerechte Prüfung muss auch das Risiko hygienischer Beeinträchtigung während der Bauphase berücksichtigen.",
+  "definition": "Die **Druckprüfung einer Trinkwasserinstallation** prüft nach einem festgelegten Verfahren, ob neu errichtete oder veränderte Leitungsabschnitte dicht sind. Prüfmedium, Ablauf und Dokumentation hängen unter anderem vom Leitungssystem und den geltenden technischen Regeln ab. Dabei muss auch das Risiko berücksichtigt werden, dass die Hygiene während der Bauphase leidet.",
   "related": [
     "lexicon.dichtheitspruefung",
     "lexicon.trinkwasserinstallation",
-    "lexicon.inbetriebnahme"
+    "lexicon.inbetriebnahme",
+    "lexicon.druckpruefung",
+    "lexicon.druckpruefung-kunststoffrohr",
+    "lexicon.pruefdruck",
+    "lexicon.druckpruefpumpe",
+    "lexicon.trinkwasserhygiene"
   ]
 }

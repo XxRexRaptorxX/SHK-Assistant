@@ -13,9 +13,19 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Wärmeenergie, die ein System an eine unerwünschte Umgebung abgibt oder die seinen Nutzbereich verlässt. Beispiele sind Abgas-, Oberflächen- und Leitungsverluste; Dämmung und niedrige Systemtemperaturen verringern sie.",
-  "related": [],
+  "definition": "Ein **Wärmeverlust** ist Wärme, die ein System ungewollt an die Umgebung abgibt oder die seinen Nutzbereich verlässt. Beispiele sind Abgas-, Oberflächen- und Leitungsverluste. Dämmung und niedrige Systemtemperaturen verringern sie.",
+  "related": [
+    "lexicon.transmissionswaermeverlust",
+    "lexicon.lueftungswaermeverlust",
+    "lexicon.abgasverlust",
+    "lexicon.waermeverlust-speicher"
+  ],
   "formulas": [
-    "formula.thermodynamik.waermedurchgang"
+    "formula.thermodynamik.waermedurchgang",
+    "formula.thermodynamik.waermeverlust-rohr-gedaemmt",
+    "formula.thermodynamik.waermeabgabe-rohroberflaeche"
+  ],
+  "tools": [
+    "tool.waermeverlust-rohrleitung"
   ]
 }

@@ -12,6 +12,10 @@
     "werkstoffe"
   ],
   "tags": ["heizung"],
-  "definition": "Werkstoff der Weiche, der zu Druck, Temperatur und Heizungswasser passen muss. Üblich sind Stahl, Edelstahl oder Kunststoff; der Werkstoff muss zum übrigen System passen, damit keine Kontaktkorrosion entsteht.",
-  "related": []
+  "definition": "Der **Werkstoff der hydraulischen Weiche** muss zu Druck, Temperatur und Heizungswasser passen. Üblich sind Stahl, Edelstahl oder Kunststoff. Damit keine Kontaktkorrosion entsteht, muss er zum übrigen System passen.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.kontaktkorrosion",
+    "lexicon.werkstoffvertraeglichkeit"
+  ]
 }

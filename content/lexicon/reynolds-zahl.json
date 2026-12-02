@@ -14,8 +14,12 @@
     "physik"
   ],
   "tags": ["heizung"],
-  "definition": "Dimensionslose Kennzahl zur Einordnung des Strömungszustands in einem Fluid. Sie hängt unter anderem von Geschwindigkeit, charakteristischer Länge, Dichte und Viskosität ab.",
-  "related": [],
+  "definition": "Die **Reynolds-Zahl** ist eine Kennzahl ohne Einheit, mit der man den Strömungszustand eines Fluids einordnet. Sie hängt unter anderem von Geschwindigkeit, charakteristischer Länge, Dichte und Viskosität ab.",
+  "related": [
+    "lexicon.viskositaet",
+    "lexicon.rohrreibungszahl",
+    "lexicon.stroemungsgeschwindigkeit"
+  ],
   "formulas": [
     "formula.hydraulik.reynolds-zahl"
   ]

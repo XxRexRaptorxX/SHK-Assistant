@@ -13,8 +13,11 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Volumen pro Masseneinheit eines Stoffes; es ist der Kehrwert der Dichte, sofern beide Größen auf denselben Zustand bezogen sind. Es wird in m³/kg angegeben und vor allem bei Gasen und Dampf verwendet, etwa in Kältemitteltabellen.",
-  "related": [],
+  "definition": "Das **spezifische Volumen** ist das Volumen je Masseneinheit eines Stoffes, der Kehrwert der Dichte, wenn beide auf denselben Zustand bezogen sind. Es wird in m³/kg angegeben und vor allem bei Gasen und Dampf verwendet, etwa in Kältemitteltabellen.",
+  "related": [
+    "lexicon.dichte",
+    "lexicon.volumen"
+  ],
   "formulas": [
     "formula.thermodynamik.differenz-spezifisches-volumen",
     "formula.thermodynamik.spezifisches-volumen",

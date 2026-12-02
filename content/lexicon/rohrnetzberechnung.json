@@ -13,8 +13,13 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Berechnung von Rohrdimensionen, Volumenströmen und Druckverlusten, damit eine Anlage die erforderlichen Medienmengen innerhalb ihrer Betriebsgrenzen transportiert. In der Gebäudetechnik erfolgt sie zum Beispiel für Trinkwasser nach DIN 1988-300 und bei Heizungsanlagen als Grundlage des hydraulischen Abgleichs.",
-  "related": [],
+  "definition": "Bei der **Rohrnetzberechnung** bestimmt man Rohrdimensionen, Volumenströme und Druckverluste so, dass eine Anlage die nötigen Medienmengen innerhalb ihrer Betriebsgrenzen transportiert. In der Gebäudetechnik rechnet man z. B. Trinkwasser nach DIN 1988-300; bei Heizungsanlagen ist sie Grundlage des hydraulischen Abgleichs.",
+  "related": [
+    "lexicon.rohrdimensionierung",
+    "lexicon.druckverlustberechnung",
+    "lexicon.hydraulischer-abgleich",
+    "lexicon.din-1988"
+  ],
   "formulas": [
     "formula.hydraulik.druckverlust-rohr"
   ]

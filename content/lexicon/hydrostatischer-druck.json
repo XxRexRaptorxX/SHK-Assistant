@@ -13,9 +13,16 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Druck in einer ruhenden Flüssigkeit, der durch die Höhe der Flüssigkeitssäule und deren Dichte bestimmt wird. Er beträgt p = ρ · g · h und ist unabhängig von der Form des Behälters; je 10 m Wassersäule kommt etwa 1 bar hinzu.",
-  "related": [],
+  "definition": "Der **hydrostatische Druck** ist der Druck in einer ruhenden Flüssigkeit. Er hängt von der Höhe der Flüssigkeitssäule und ihrer Dichte ab: p = ρ · g · h, unabhängig von der Form des Behälters. Je 10 m Wassersäule kommt etwa 1 bar hinzu.",
+  "related": [
+    "lexicon.statischer-druck",
+    "lexicon.meter-wassersaeule",
+    "lexicon.anlagendruck"
+  ],
   "formulas": [
     "formula.hydraulik.hydrostatischer-druck"
+  ],
+  "converters": [
+    "converter.druck"
   ]
 }

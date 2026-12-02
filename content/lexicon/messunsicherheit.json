@@ -13,6 +13,10 @@
     "msr"
   ],
   "tags": ["allgemein"],
-  "definition": "Parameter, der die Streuung von Werten beschreibt, die dem Messobjekt aufgrund der Messung vernünftigerweise zugeordnet werden können. Sie wird meist als Bereich um den Messwert angegeben, etwa ± 0,1 bar, in dem der wahre Wert mit einer bestimmten Wahrscheinlichkeit liegt.",
-  "related": []
+  "definition": "Die **Messunsicherheit** beschreibt die Streuung der Werte, die man dem Messobjekt aufgrund der Messung vernünftigerweise zuordnen kann. Meist gibt man sie als Bereich um den Messwert an, etwa ± 0,1 bar, in dem der wahre Wert mit einer bestimmten Wahrscheinlichkeit liegt.",
+  "related": [
+    "lexicon.kalibrierung",
+    "lexicon.justierung",
+    "lexicon.pruefmittel"
+  ]
 }

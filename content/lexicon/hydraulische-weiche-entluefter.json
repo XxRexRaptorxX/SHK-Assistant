@@ -11,6 +11,10 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Entlüftungseinrichtung an der Weiche, sofern vorhanden und vom Hersteller vorgesehen. Er sitzt am höchsten Punkt der Weiche, weil sich dort durch die geringe Strömungsgeschwindigkeit abgeschiedene Luft sammelt.",
-  "related": []
+  "definition": "Der **Entlüfter der hydraulischen Weiche** sitzt, sofern vorhanden und vom Hersteller vorgesehen, am höchsten Punkt. Dort sammelt sich die Luft, die wegen der geringen Strömungsgeschwindigkeit in der Weiche abgeschieden wird.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.automatischer-entluefter",
+    "lexicon.luftabscheider"
+  ]
 }

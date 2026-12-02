@@ -13,10 +13,19 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Ein **Heizkörper** gibt Wärme aus dem Heizungswasser an den Raum ab, überwiegend durch Konvektion und Wärmestrahlung. Seine Leistung wird unter anderem von Bauart, Größe und Temperaturverhältnissen beeinflusst. Für die gewünschte Raumleistung müssen Heizkörper und Systemtemperaturen zusammenpassen.",
+  "definition": "Ein **Heizkörper** gibt die Wärme des Heizungswassers an den Raum ab, überwiegend durch Konvektion und Wärmestrahlung. Seine Leistung hängt unter anderem von Bauart, Größe und Temperaturen ab. Heizkörper und Systemtemperaturen müssen zusammenpassen, damit der Raum die gewünschte Leistung bekommt.",
   "related": [
     "lexicon.heizflaeche",
     "lexicon.thermostatventil",
-    "lexicon.heizlast"
+    "lexicon.heizlast",
+    "lexicon.heizkoerperleistung",
+    "lexicon.heizkoerpertausch",
+    "lexicon.thermostatkopf"
+  ],
+  "formulas": [
+    "formula.heizungstechnik.heizkoerper-leistung-umrechnung"
+  ],
+  "tools": [
+    "tool.aufmass-heizkoerper"
   ]
 }

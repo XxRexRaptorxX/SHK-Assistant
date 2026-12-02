@@ -13,6 +13,14 @@
     "lueftung"
   ],
   "tags": ["lueftung", "klima"],
-  "definition": "Installation von Anlagen zur Kühlung, Lüftung und gegebenenfalls Beeinflussung von Luftfeuchte und Raumluftqualität. Dazu gehören zum Beispiel Split- und Multisplitgeräte, Kaltwassersysteme und raumlufttechnische Anlagen; Arbeiten am Kältekreis erfordern eine entsprechende Zertifizierung.",
-  "related": []
+  "definition": "Die **Klimainstallation** umfasst Anlagen zum Kühlen, Lüften und gegebenenfalls zum Beeinflussen von Luftfeuchte und Raumluftqualität. Dazu gehören z. B. Split- und Multisplitgeräte, Kaltwassersysteme und raumlufttechnische Anlagen. Für Arbeiten am Kältekreis braucht man eine entsprechende Zertifizierung.",
+  "related": [
+    "lexicon.kaelte-und-klimatechnik",
+    "lexicon.kaltwassersatz",
+    "lexicon.kuerzel-rlt",
+    "lexicon.f-gase-verordnung"
+  ],
+  "tools": [
+    "tool.aufstellung-aussengeraet"
+  ]
 }

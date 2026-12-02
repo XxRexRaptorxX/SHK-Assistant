@@ -14,6 +14,11 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Einstellbare Armatur zum Begrenzen und Einregulieren des Volumenstroms in einem Rohrleitungsstrang. Viele Ausführungen haben Messnippel, über die Differenzdruck und Volumenstrom gemessen werden können; sie dienen außerdem zum Absperren.",
-  "related": []
+  "definition": "Mit dem **Strangregulierventil** begrenzt und reguliert man den Volumenstrom in einem Rohrleitungsstrang. Viele Ausführungen haben Messnippel, über die man Differenzdruck und Volumenstrom messen kann; außerdem kann man damit absperren.",
+  "related": [
+    "lexicon.abgleichventil",
+    "lexicon.hydraulischer-abgleich",
+    "lexicon.differenzdruckmessgeraet",
+    "lexicon.kv-wert"
+  ]
 }

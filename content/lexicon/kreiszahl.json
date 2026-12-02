@@ -15,7 +15,7 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "**Kreiszahl** π ist eine mathematische Konstante: das Verhältnis von Umfang zu Durchmesser eines Kreises, π ≈ 3,14159. Sie kommt in allen Formeln für Kreise, Zylinder, Kegel und Kugeln vor.",
+  "definition": "Die **Kreiszahl** π ist eine mathematische Konstante: das Verhältnis von Umfang zu Durchmesser eines Kreises, π ≈ 3,14159. Sie steckt in allen Formeln für Kreise, Zylinder, Kegel und Kugeln.",
   "related": [
     "lexicon.kreis",
     "lexicon.durchmesser",
@@ -23,6 +23,8 @@
   ],
   "formulas": [
     "formula.geometrie.kreisflaeche",
-    "formula.geometrie.kreisumfang"
+    "formula.geometrie.kreisumfang",
+    "formula.geometrie.zylinder-volumen",
+    "formula.geometrie.kugel-volumen"
   ]
 }

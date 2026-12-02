@@ -13,6 +13,10 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Pumpe, die Wärmeübertragungsmedium zwischen Wärmeerzeuger und Speicher oder zwischen zwei Anlagenteilen fördert, um einen Speicher zu laden. Typisch ist die Speicherladepumpe, die Heizungswasser vom Wärmeerzeuger durch den Wärmeübertrager eines Trinkwarmwasserspeichers fördert.",
-  "related": []
+  "definition": "Eine **Ladepumpe** fördert das Wärmeträgermedium zwischen Wärmeerzeuger und Speicher oder zwischen zwei Anlagenteilen, um einen Speicher zu laden. Typisch ist die Speicherladepumpe, die Heizungswasser vom Wärmeerzeuger durch den Wärmeübertrager eines Trinkwarmwasserspeichers fördert.",
+  "related": [
+    "lexicon.pufferspeicherladung",
+    "lexicon.warmwasserspeicher",
+    "lexicon.umwaelzpumpe"
+  ]
 }

@@ -14,10 +14,14 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "**Fernwärme** ist Wärme, die über ein Wärmenetz von einer zentralen Erzeugungs- oder Abwärmequelle zu Verbrauchern transportiert wird. Die Übergabe erfolgt meist über eine Übergabestation mit Wärmetauscher, Regelung und Messung. Anschlussbedingungen, Primärtemperaturen, Differenzdruck und Vertragsvorgaben bestimmen die Ausführung.",
+  "definition": "**Fernwärme** ist Wärme, die über ein Wärmenetz von einer zentralen Erzeugungs- oder Abwärmequelle zu den Verbrauchern transportiert wird. Übergeben wird sie meist in einer Übergabestation mit Wärmetauscher, Regelung und Messung. Wie die Anlage ausgeführt wird, bestimmen Anschlussbedingungen, Primärtemperaturen, Differenzdruck und Vertrag.",
   "related": [
     "lexicon.waermetauscher",
     "lexicon.waermemengenzaehler",
-    "lexicon.heizkreis"
+    "lexicon.heizkreis",
+    "lexicon.fernwaermeuebergabestation",
+    "lexicon.waermemengenzaehler-fernwaerme",
+    "lexicon.primaerkreis",
+    "lexicon.sekundaerkreis"
   ]
 }

@@ -13,6 +13,10 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Übertragung von Wärme von einem Versorgungs- oder Verteilnetz an ein Gebäude oder einen Verbraucher, beispielsweise über eine Übergabestation. Im Gebäude bezeichnet der Begriff auch die Wärmeabgabe über Heizflächen an den Raum; bei Fernwärme liegt die Grenze zwischen Netz und Kundenanlage meist an der Übergabestation.",
-  "related": []
+  "definition": "Bei der **Wärmeübergabe** wird Wärme von einem Versorgungs- oder Verteilnetz an ein Gebäude oder einen Verbraucher übertragen, z. B. über eine Übergabestation. Im Gebäude meint man damit auch die Wärmeabgabe der Heizflächen an den Raum. Bei Fernwärme liegt die Grenze zwischen Netz und Kundenanlage meist an der Übergabestation.",
+  "related": [
+    "lexicon.waermeuebergabestation",
+    "lexicon.heizflaeche",
+    "lexicon.fernwaerme"
+  ]
 }

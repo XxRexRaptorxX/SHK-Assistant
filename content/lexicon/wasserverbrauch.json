@@ -13,6 +13,12 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Wasservolumen, das innerhalb eines Zeitraums genutzt oder entnommen wird. Er wird mit Wasserzählern gemessen, meist in m³, und ist Grundlage für Abrechnung und Planung, etwa bei Warmwasserbereitung oder Enthärtung.",
-  "related": []
+  "definition": "Der **Wasserverbrauch** ist das Wasservolumen, das in einem Zeitraum genutzt oder entnommen wird. Gemessen wird er mit Wasserzählern, meist in m³. Er ist Grundlage für Abrechnung und Planung, etwa bei Warmwasserbereitung oder Enthärtung.",
+  "related": [
+    "lexicon.wasserzaehler",
+    "lexicon.wasserzaehler-fernauslesung"
+  ],
+  "converters": [
+    "converter.volumen"
+  ]
 }

@@ -13,6 +13,12 @@
     "msr"
   ],
   "tags": ["allgemein"],
-  "definition": "Beeinflussung einer Größe durch Vergleich des Istwerts mit einem Sollwert und Rückführung der Abweichung, um die Größe möglichst passend zu halten. Im Unterschied zur Steuerung wird das Ergebnis ständig gemessen und zurückgeführt (geschlossener Regelkreis).",
-  "related": []
+  "definition": "Bei der **Regelung** wird eine Größe ständig gemessen, ihr Istwert mit dem Sollwert verglichen und die Abweichung zurückgeführt, damit die Größe möglichst passt. Anders als bei der Steuerung wird das Ergebnis also laufend gemessen (geschlossener Regelkreis).",
+  "related": [
+    "lexicon.steuerung",
+    "lexicon.regelungstechnik",
+    "lexicon.regler",
+    "lexicon.sollwert",
+    "lexicon.istwert"
+  ]
 }

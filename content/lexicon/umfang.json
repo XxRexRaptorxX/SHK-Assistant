@@ -13,10 +13,12 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "**Umfang** ist die Länge der Begrenzungslinie einer ebenen Figur, z. B. eines Kreises oder Rechtecks.",
+  "definition": "Der **Umfang** ist die Länge der Randlinie einer ebenen Figur, z. B. eines Kreises oder Rechtecks.",
   "related": [
     "lexicon.kreis",
-    "lexicon.laenge"
+    "lexicon.laenge",
+    "lexicon.durchmesser",
+    "lexicon.kreiszahl"
   ],
   "formulas": [
     "formula.geometrie.dreieck-umfang",

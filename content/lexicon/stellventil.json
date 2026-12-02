@@ -15,11 +15,17 @@
     "msr"
   ],
   "tags": ["heizung"],
-  "definition": "Ein **Stellventil** verändert den Durchfluss durch eine Leitung entsprechend einem Steuersignal. Es ist Bestandteil eines Regelkreises und arbeitet mit einem geeigneten Stellantrieb zusammen. Ventilkennlinie, Autorität, Differenzdruck, Medium und Temperatur bestimmen das Regelverhalten.",
+  "definition": "Ein **Stellventil** verändert den Durchfluss in einer Leitung nach einem Steuersignal. Es ist Teil eines Regelkreises und arbeitet mit einem passenden Stellantrieb zusammen. Ventilkennlinie, Autorität, Differenzdruck, Medium und Temperatur bestimmen das Regelverhalten.",
   "related": [
     "lexicon.aktor",
     "lexicon.stellantrieb",
     "lexicon.differenzdruck",
-    "lexicon.volumenstrom"
+    "lexicon.volumenstrom",
+    "lexicon.kvs-wert",
+    "lexicon.regelung"
+  ],
+  "formulas": [
+    "formula.hydraulik.ventilautoritaet",
+    "formula.hydraulik.kv-wert"
   ]
 }

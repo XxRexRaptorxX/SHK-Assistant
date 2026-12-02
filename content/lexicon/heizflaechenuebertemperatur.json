@@ -11,6 +11,14 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Differenz zwischen der mittleren Temperatur einer Heizfläche und der Raumtemperatur. Sie beeinflusst die Wärmeabgabe der Heizfläche.",
-  "related": []
+  "definition": "Die **Heizflächenübertemperatur** ist der Unterschied zwischen der mittleren Temperatur einer Heizfläche und der Raumtemperatur. Sie bestimmt mit, wie viel Wärme die Heizfläche abgibt.",
+  "related": [
+    "lexicon.heizflaeche",
+    "lexicon.heizkoerperleistung",
+    "lexicon.temperaturdifferenz"
+  ],
+  "formulas": [
+    "formula.heizungstechnik.logarithmische-temperaturdifferenz",
+    "formula.heizungstechnik.heizkoerper-leistung-umrechnung"
+  ]
 }

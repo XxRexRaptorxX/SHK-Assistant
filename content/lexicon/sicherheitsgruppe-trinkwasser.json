@@ -12,6 +12,11 @@
     "normen"
   ],
   "tags": ["sanitaer", "trinkwasser", "planung"],
-  "definition": "Armaturengruppe zur Absicherung eines Trinkwassererwärmers gegen unzulässigen Druck und Rückfluss, abhängig von der konkreten Ausführung. Sie sitzt in der Kaltwasserzuleitung des Speichers und enthält meist Absperrventil, Prüfeinrichtung, Rückflussverhinderer und Sicherheitsventil; zwischen Speicher und Sicherheitsventil darf nicht abgesperrt werden können.",
-  "related": []
+  "definition": "Die **Sicherheitsgruppe für Trinkwasser** sichert einen Trinkwassererwärmer je nach Ausführung gegen unzulässigen Druck und Rückfluss ab. Sie sitzt in der Kaltwasserzuleitung des Speichers und enthält meist Absperrventil, Prüfeinrichtung, Rückflussverhinderer und Sicherheitsventil. Zwischen Speicher und Sicherheitsventil darf sich nichts absperren lassen.",
+  "related": [
+    "lexicon.sicherheitsgruppe",
+    "lexicon.sicherheitsgruppe-trinkwassererwaermer",
+    "lexicon.rueckflussverhinderer",
+    "lexicon.sicherheitsventil"
+  ]
 }

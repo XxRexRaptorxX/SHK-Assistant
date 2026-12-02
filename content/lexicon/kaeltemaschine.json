@@ -14,13 +14,15 @@
     "kaelte"
   ],
   "tags": ["kaelte"],
-  "definition": "Eine **Kältemaschine** entzieht einem kälteren Bereich Wärme und gibt sie an einen wärmeren Bereich ab, wofür Energie zugeführt werden muss. Bei Kompressionskälteanlagen zirkuliert ein Kältemittel durch Verdampfer, Verdichter, Verflüssiger und Expansionsorgan. Kälteleistung, Leistungsaufnahme, Wärmeabgabe und Betriebsbedingungen sind gemeinsam zu betrachten.",
+  "definition": "Eine **Kältemaschine** entzieht einem kälteren Bereich Wärme und gibt sie an einen wärmeren ab; dafür muss Energie zugeführt werden. In Kompressionskälteanlagen läuft ein Kältemittel durch Verdampfer, Verdichter, Verflüssiger und Expansionsorgan. Kälteleistung, Leistungsaufnahme, Wärmeabgabe und Betriebsbedingungen gehören zusammen betrachtet.",
   "related": [
     "lexicon.kaelteleistung",
     "lexicon.kaeltemittel",
     "lexicon.verdampfer",
     "lexicon.verdichter",
     "lexicon.verfluessiger",
-    "lexicon.expansionsventil"
+    "lexicon.expansionsventil",
+    "lexicon.kaltwassersatz",
+    "lexicon.kaeltekreislauf"
   ]
 }

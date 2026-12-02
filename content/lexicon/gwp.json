@@ -14,6 +14,11 @@
     "kaelte"
   ],
   "tags": ["kaelte"],
-  "definition": "Global Warming Potential: Kennwert für das relative Treibhauspotenzial eines Stoffes über einen festgelegten Zeitraum im Vergleich zu Kohlendioxid. Üblich ist der Bezug auf 100 Jahre (GWP100); der Wert ist Grundlage für die Bewertung von Kältemitteln nach der F-Gase-Verordnung.",
-  "related": []
+  "definition": "Das **GWP** (Global Warming Potential, Treibhauspotenzial) gibt an, wie stark ein Stoff über einen festgelegten Zeitraum im Vergleich zu Kohlendioxid zum Treibhauseffekt beiträgt. Üblich ist der Bezug auf 100 Jahre (GWP100). Nach diesem Wert werden Kältemittel nach der F-Gase-Verordnung bewertet.",
+  "related": [
+    "lexicon.co-aequivalent",
+    "lexicon.kaeltemittel-co-aequivalent",
+    "lexicon.f-gase-verordnung",
+    "lexicon.kaeltemittel"
+  ]
 }

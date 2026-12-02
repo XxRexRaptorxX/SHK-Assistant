@@ -13,6 +13,11 @@
     "msr"
   ],
   "tags": ["strom"],
-  "definition": "Strukturiertes Vorgehen zur Eingrenzung einer Störungsursache anhand von Beobachtungen, Messungen, Schaltplänen und technischen Unterlagen. Bewährt ist ein schrittweises Vorgehen vom Symptom über Fehlerspeicher und Messwerte zur Ursache; Arbeiten an Gas- und Elektroteilen dürfen nur dafür befugte Fachkräfte ausführen.",
-  "related": []
+  "definition": "Bei der **Fehlersuche** grenzt man die Ursache einer Störung strukturiert ein, anhand von Beobachtungen, Messungen, Schaltplänen und technischen Unterlagen. Bewährt hat sich, Schritt für Schritt vom Symptom über Fehlerspeicher und Messwerte zur Ursache zu gehen. Arbeiten an Gas- und Elektroteilen dürfen nur dafür befugte Fachkräfte ausführen.",
+  "related": [
+    "lexicon.stoerung",
+    "lexicon.stoerhistorie",
+    "lexicon.multimeter",
+    "lexicon.hydraulische-weiche-fehlersuche"
+  ]
 }

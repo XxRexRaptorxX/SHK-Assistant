@@ -12,6 +12,12 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "Wasser, das bei der Abkühlung von Verbrennungsabgasen im Brennwertgerät entsteht. Zusammensetzung und pH-Wert hängen unter anderem von Brennstoff und Betriebsbedingungen ab.",
-  "related": []
+  "definition": "**Kondensat aus dem Brennwertgerät** entsteht, wenn die Verbrennungsabgase im Gerät abkühlen. Zusammensetzung und pH-Wert hängen unter anderem von Brennstoff und Betriebsbedingungen ab.",
+  "related": [
+    "lexicon.kondensat",
+    "lexicon.ph-wert-kondensat",
+    "lexicon.kondensatneutralisation",
+    "lexicon.brennwertkessel",
+    "lexicon.kondensatablauf"
+  ]
 }

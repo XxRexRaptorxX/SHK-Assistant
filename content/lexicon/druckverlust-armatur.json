@@ -12,6 +12,13 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Druckabfall, der beim Durchströmen einer Armatur entsteht. Er wird meist über den Kv-Wert berechnet und steigt etwa quadratisch mit dem Volumenstrom.",
-  "related": []
+  "definition": "Der **Druckverlust einer Armatur** entsteht, wenn das Medium sie durchströmt. Man berechnet ihn meist über den kv-Wert; er steigt etwa mit dem Quadrat des Volumenstroms.",
+  "related": [
+    "lexicon.kv-wert",
+    "lexicon.kvs-wert",
+    "lexicon.druckverlust"
+  ],
+  "formulas": [
+    "formula.hydraulik.druckverlust-ventil"
+  ]
 }

@@ -16,16 +16,22 @@
     "physik"
   ],
   "tags": ["heizung"],
-  "definition": "Der **Volumenstrom** ist das Flüssigkeits- oder Gasvolumen, das pro Zeiteinheit durch einen Querschnitt strömt. Häufige Einheiten sind m³/h und l/min; in Berechnungen ist auf die Einheit zu achten. In Heizungsanlagen beeinflusst er die übertragene Wärmeleistung und den Druckverlust.",
+  "definition": "Der **Volumenstrom** ist das Volumen einer Flüssigkeit oder eines Gases, das pro Zeit durch einen Querschnitt strömt. Häufige Einheiten sind m³/h und l/min; in Berechnungen auf die Einheit achten. In Heizungsanlagen beeinflusst er die übertragene Wärmeleistung und den Druckverlust.",
   "related": [
     "lexicon.hydraulischer-abgleich",
     "lexicon.differenzdruck",
     "lexicon.umwaelzpumpe",
-    "lexicon.waermemengenzaehler"
+    "lexicon.waermemengenzaehler",
+    "lexicon.massenstrom",
+    "lexicon.volumenstrom-aus-geschwindigkeit",
+    "lexicon.volumenstrommessung"
   ],
   "formulas": [
     "formula.heizungstechnik.volumenstrom-aus-waermeleistung",
     "formula.hydraulik.kontinuitaet-volumenstrom",
     "formula.hydraulik.volumenstrom"
+  ],
+  "converters": [
+    "converter.volumenstrom"
   ]
 }

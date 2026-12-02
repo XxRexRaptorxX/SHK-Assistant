@@ -14,8 +14,14 @@
     "solar"
   ],
   "tags": ["heizung", "kaelte"],
-  "definition": "Verhältnis der abgegebenen Heizleistung zur aufgenommenen elektrischen Leistung an einem definierten Betriebspunkt. Ein höherer COP bedeutet unter genau diesen Bedingungen eine höhere momentane Leistungszahl.",
-  "related": [],
+  "definition": "Der **COP einer Wärmepumpe** ist das Verhältnis von abgegebener Heizleistung zu aufgenommener elektrischer Leistung in einem festgelegten Betriebspunkt. Ein höherer COP bedeutet eine höhere momentane Leistungszahl, aber nur unter genau diesen Bedingungen.",
+  "related": [
+    "lexicon.cop",
+    "lexicon.waermepumpen-cop",
+    "lexicon.jahresarbeitszahl",
+    "lexicon.scop",
+    "lexicon.waermepumpe"
+  ],
   "formulas": [
     "formula.heizungstechnik.leistungszahl-waermepumpe"
   ]

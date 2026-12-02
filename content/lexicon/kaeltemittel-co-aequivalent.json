@@ -13,6 +13,11 @@
     "kaelte"
   ],
   "tags": ["klima", "kaelte"],
-  "definition": "Masse eines Kältemittels multipliziert mit seinem Treibhauspotenzial, um die entsprechende Klimawirkung in CO₂-Äquivalenten auszudrücken. Es wird meist in Tonnen CO₂-Äquivalent angegeben und bestimmt nach der F-Gase-Verordnung zum Beispiel, ob und wie oft Dichtheitskontrollen nötig sind.",
-  "related": []
+  "definition": "Das **CO₂-Äquivalent eines Kältemittels** ist seine Masse mal sein Treibhauspotenzial. Es drückt die Klimawirkung in CO₂-Äquivalenten aus, meist in Tonnen. Nach der F-Gase-Verordnung bestimmt es z. B., ob und wie oft Dichtheitskontrollen nötig sind.",
+  "related": [
+    "lexicon.co-aequivalent",
+    "lexicon.gwp",
+    "lexicon.f-gase-verordnung",
+    "lexicon.kaeltemittel-fuellmenge"
+  ]
 }

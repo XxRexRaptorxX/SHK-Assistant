@@ -14,6 +14,10 @@
     "werkstoffe"
   ],
   "tags": ["allgemein"],
-  "definition": "Außenseitiges Dämmsystem für Gebäude, bei dem Dämmplatten mit weiteren Schichten wie Armierung und Putz kombiniert werden. Verbreitete Dämmstoffe sind EPS, Mineralwolle und Holzfaser; Brandschutz und Anschlüsse an Fenster und Sockel sind besonders zu beachten.",
-  "related": []
+  "definition": "Ein **Wärmedämmverbundsystem** (WDVS) dämmt ein Gebäude von außen: Dämmplatten werden mit weiteren Schichten wie Armierung und Putz kombiniert. Verbreitete Dämmstoffe sind EPS, Mineralwolle und Holzfaser. Besonders zu beachten sind Brandschutz und die Anschlüsse an Fenster und Sockel.",
+  "related": [
+    "lexicon.waermedaemmung",
+    "lexicon.waermebruecke",
+    "lexicon.transmissionswaermeverlust"
+  ]
 }

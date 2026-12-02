@@ -13,6 +13,11 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Kessel-Füll- und Entleerungshahn, der zum Befüllen oder Entleeren von Anlagenteilen dient. Er besitzt meist einen Schlauchanschluss; beim Befüllen aus der Trinkwasserleitung ist eine Sicherungsarmatur nach DIN EN 1717 erforderlich, zum Beispiel ein Systemtrenner.",
-  "related": []
+  "definition": "Der **KFE-Hahn** (Kessel-Füll- und Entleerungshahn) dient zum Befüllen und Entleeren von Anlagenteilen. Meist hat er einen Schlauchanschluss. Wird aus der Trinkwasserleitung befüllt, ist eine Sicherungsarmatur nach DIN EN 1717 nötig, z. B. ein Systemtrenner.",
+  "related": [
+    "lexicon.fuell-und-entleerhahn",
+    "lexicon.kuerzel-kfe",
+    "lexicon.systemtrenner",
+    "lexicon.fuellkombination"
+  ]
 }

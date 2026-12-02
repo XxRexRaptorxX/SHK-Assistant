@@ -13,6 +13,11 @@
     "normen"
   ],
   "tags": ["planung"],
-  "definition": "Dokument, das energetische Kennwerte eines Gebäudes nach den geltenden rechtlichen Vorgaben ausweist. Er ersetzt keine detaillierte Heizlast- oder Anlagenberechnung.",
-  "related": []
+  "definition": "Der **Energieausweis** weist die energetischen Kennwerte eines Gebäudes nach den geltenden rechtlichen Vorgaben aus. Eine genaue Heizlast- oder Anlagenberechnung ersetzt er nicht.",
+  "related": [
+    "lexicon.energiebedarf",
+    "lexicon.gebaeudeenergiegesetz",
+    "lexicon.primaerenergie",
+    "lexicon.endenergie"
+  ]
 }

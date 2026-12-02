@@ -13,8 +13,12 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Wärmeübertrager, in dem zwei Medien in entgegengesetzten Richtungen strömen. Diese Anordnung überträgt bei gleicher Fläche die meiste Wärme; das erwärmte Medium kann dabei wärmer austreten, als das abgekühlte Medium den Übertrager verlässt.",
-  "related": [],
+  "definition": "Im **Gegenstromwärmeübertrager** strömen zwei Medien in entgegengesetzte Richtungen. Bei gleicher Fläche überträgt diese Anordnung die meiste Wärme. Das erwärmte Medium kann dabei wärmer austreten, als das abgekühlte den Übertrager verlässt.",
+  "related": [
+    "lexicon.gleichstromwaermeuebertrager",
+    "lexicon.waermeuebertrager",
+    "lexicon.plattenwaermeuebertrager"
+  ],
   "formulas": [
     "formula.heizungstechnik.logarithmische-temperaturdifferenz"
   ]

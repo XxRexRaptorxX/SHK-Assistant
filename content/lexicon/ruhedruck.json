@@ -15,10 +15,15 @@
     "physik"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Der **Ruhedruck** ist der Druck in einer Leitung bei fehlendem oder vernachlässigbarem Durchfluss. Er kann deutlich vom Fließdruck abweichen, wenn bei Entnahme Druckverluste entstehen. Für die Beurteilung der Wasserversorgung müssen Messzustand und Messstelle dokumentiert werden.",
+  "definition": "Der **Ruhedruck** ist der Druck in einer Leitung, wenn kein oder kaum Wasser fließt. Er kann deutlich vom Fließdruck abweichen, wenn bei der Entnahme Druckverluste entstehen. Um die Wasserversorgung zu beurteilen, Messzustand und Messstelle dokumentieren.",
   "related": [
     "lexicon.fliessdruck",
     "lexicon.druckminderer",
-    "lexicon.druckverlust"
+    "lexicon.druckverlust",
+    "lexicon.statischer-druck",
+    "lexicon.druckminderer-trinkwasser"
+  ],
+  "converters": [
+    "converter.druck"
   ]
 }

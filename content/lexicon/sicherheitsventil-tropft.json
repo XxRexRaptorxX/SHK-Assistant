@@ -11,6 +11,14 @@
     "normen"
   ],
   "tags": ["planung"],
-  "definition": "Symptom eines Wasseraustritts am Sicherheitsventil. Ursachen können unter anderem zu hoher Druck, Probleme mit dem Ausdehnungsgefäß oder ein beschädigter Ventilsitz sein.",
-  "related": []
+  "definition": "Wenn ein **Sicherheitsventil tropft**, tritt dort Wasser aus. Ursachen können unter anderem zu hoher Druck, Probleme mit dem Ausdehnungsgefäß oder ein beschädigter Ventilsitz sein.",
+  "related": [
+    "lexicon.sicherheitsventil",
+    "lexicon.ausdehnungsgefaess",
+    "lexicon.anlagendruck",
+    "lexicon.sicherheitsventil-pruefung"
+  ],
+  "formulas": [
+    "formula.heizungstechnik.mag-vordruck"
+  ]
 }

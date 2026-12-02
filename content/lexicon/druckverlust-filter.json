@@ -11,6 +11,11 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Druckabfall über einem Filter, der mit zunehmender Beladung steigen kann. Ein deutlich gestiegener Druckverlust zeigt an, dass der Filter gereinigt oder gewechselt werden muss.",
-  "related": []
+  "definition": "Der **Druckverlust eines Filters** kann steigen, je mehr Schmutz der Filter aufgenommen hat. Ist er deutlich gestiegen, muss der Filter gereinigt oder gewechselt werden.",
+  "related": [
+    "lexicon.filterdruckverlust",
+    "lexicon.schmutzfaenger",
+    "lexicon.trinkwasserfilter",
+    "lexicon.filterwartung"
+  ]
 }

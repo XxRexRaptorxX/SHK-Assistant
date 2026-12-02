@@ -15,9 +15,16 @@
     "werkstoffe"
   ],
   "tags": ["allgemein"],
-  "definition": "Ein **PE-Rohr** besteht aus Polyethylen und wird in dafür vorgesehenen Trinkwasser-, Erdverlegungs-, Gas- oder Entwässerungsanwendungen verwendet. Die geeignete PE-Type, Druckklasse, Verbindungsmethode und Zulassung sind anwendungsabhängig. UV-Beständigkeit, Temperaturgrenzen und zulässige Medien müssen den Produktdaten entnommen werden.",
+  "definition": "Ein **PE-Rohr** besteht aus Polyethylen und wird in den dafür vorgesehenen Trinkwasser-, Erdverlegungs-, Gas- oder Entwässerungsanwendungen eingesetzt. Welche PE-Type, Druckklasse, Verbindungsmethode und Zulassung passen, hängt von der Anwendung ab. UV-Beständigkeit, Temperaturgrenzen und zulässige Medien stehen in den Produktdaten.",
   "related": [
     "lexicon.rohrleitung",
-    "lexicon.schweissen"
+    "lexicon.schweissen",
+    "lexicon.heizwendelschweissgeraet",
+    "lexicon.stumpfschweissmaschine",
+    "lexicon.pe-x"
+  ],
+  "tools": [
+    "tool.rohrwerkstoffe",
+    "tool.rohrschellenabstand"
   ]
 }

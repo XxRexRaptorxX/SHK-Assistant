@@ -14,6 +14,11 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Pumpe, die Trinkwarmwasser in einer Zirkulationsleitung umwälzt. Einstellung und Betrieb müssen Wärmeverluste und Hygieneanforderungen berücksichtigen.",
-  "related": []
+  "definition": "Die **Trinkwarmwasser-Zirkulationspumpe** wälzt das Trinkwarmwasser in der Zirkulationsleitung um. Bei Einstellung und Betrieb Wärmeverluste und Hygieneanforderungen berücksichtigen.",
+  "related": [
+    "lexicon.zirkulationspumpe",
+    "lexicon.zirkulationsleitung",
+    "lexicon.druckverlust-zirkulation",
+    "lexicon.temperaturhaltung"
+  ]
 }

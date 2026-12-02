@@ -14,9 +14,15 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "Ein **Schornstein** ist eine vertikale Abgasanlage zur Ableitung von Verbrennungsgasen ins Freie. Bauart und Eignung hängen unter anderem von Feuerstätte, Abgastemperatur, Feuchtebeanspruchung und Druckverhältnissen ab. Bestehende Schornsteine müssen für den Anschluss eines neuen Wärmeerzeugers geeignet sein.",
+  "definition": "Ein **Schornstein** ist eine senkrechte Abgasanlage, die Verbrennungsgase ins Freie ableitet. Welche Bauart geeignet ist, hängt unter anderem von Feuerstätte, Abgastemperatur, Feuchtebelastung und Druckverhältnissen ab. Ein bestehender Schornstein muss für den Anschluss eines neuen Wärmeerzeugers geeignet sein.",
   "related": [
     "lexicon.abgas",
-    "lexicon.abgasleitung"
+    "lexicon.abgasleitung",
+    "lexicon.abgasanlage"
+  ],
+  "tools": [
+    "tool.abgasanlagen-arten",
+    "tool.abstaende-abgasanlage",
+    "tool.bezirksschornsteinfeger"
   ]
 }

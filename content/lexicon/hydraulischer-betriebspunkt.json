@@ -11,6 +11,11 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Betriebszustand, der sich aus den Kennlinien der Pumpe und des hydraulischen Systems ergibt. Ändert sich die Anlagenkennlinie, etwa weil Thermostatventile schließen, verschiebt sich der Betriebspunkt auf der Pumpenkennlinie.",
-  "related": []
+  "definition": "Der **hydraulische Betriebspunkt** ist der Betriebszustand, der sich aus den Kennlinien von Pumpe und hydraulischem System ergibt. Ändert sich die Anlagenkennlinie, etwa weil Thermostatventile schließen, wandert der Betriebspunkt auf der Pumpenkennlinie.",
+  "related": [
+    "lexicon.betriebspunkt",
+    "lexicon.betriebspunkt-der-pumpe",
+    "lexicon.anlagenkennlinie",
+    "lexicon.pumpenkennlinie"
+  ]
 }

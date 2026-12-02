@@ -14,10 +14,16 @@
     "physik"
   ],
   "tags": ["lueftung"],
-  "definition": "**Schallschutz** in SHK-Anlagen begrenzt die Übertragung von Geräuschen und Schwingungen auf Räume und Gebäudeteile. Geräuschquellen sind unter anderem Pumpen, Ventile, hohe Strömungsgeschwindigkeiten und Körperschallbrücken. Geeignete Dimensionierung, elastische Entkopplung, Schalldämmung und fachgerechte Befestigung wirken zusammen.",
+  "definition": "Der **Schallschutz** in SHK-Anlagen soll verhindern, dass Geräusche und Schwingungen auf Räume und Gebäudeteile übertragen werden. Geräuschquellen sind unter anderem Pumpen, Ventile, hohe Strömungsgeschwindigkeiten und Körperschallbrücken. Es wirken passende Bemessung, elastische Entkopplung, Schalldämmung und fachgerechte Befestigung zusammen.",
   "related": [
     "lexicon.rohrschelle",
     "lexicon.schalldaempfer",
-    "lexicon.druckverlust"
+    "lexicon.druckverlust",
+    "lexicon.schalldruckpegel",
+    "lexicon.schallleistungspegel",
+    "lexicon.stroemungsgeschwindigkeit"
+  ],
+  "tools": [
+    "tool.rohrschellenabstand"
   ]
 }

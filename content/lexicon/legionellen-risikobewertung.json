@@ -14,6 +14,11 @@
     "normen"
   ],
   "tags": ["sanitaer", "trinkwasser", "planung"],
-  "definition": "Bewertung der Bedingungen, unter denen Legionellen in einer Trinkwasserinstallation auftreten oder sich vermehren könnten, anhand von Nutzung, Temperatur, Stagnation und technischen Gegebenheiten. Nach der Trinkwasserverordnung ist eine Gefährdungsanalyse vorgeschrieben, wenn bei einer Untersuchung der technische Maßnahmenwert für Legionellen überschritten wird.",
-  "related": []
+  "definition": "Bei der **Legionellen-Risikobewertung** beurteilt man, unter welchen Bedingungen Legionellen in einer Trinkwasserinstallation auftreten oder sich vermehren könnten, anhand von Nutzung, Temperatur, Stagnation und technischen Gegebenheiten. Die Trinkwasserverordnung schreibt eine Gefährdungsanalyse vor, wenn bei einer Untersuchung der technische Maßnahmenwert für Legionellen überschritten wird.",
+  "related": [
+    "lexicon.legionellen",
+    "lexicon.legionellenuntersuchung",
+    "lexicon.trinkwasserverordnung",
+    "lexicon.stagnation"
+  ]
 }

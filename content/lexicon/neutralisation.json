@@ -13,9 +13,13 @@
     "abwasser"
   ],
   "tags": ["sanitaer", "abwasser"],
-  "definition": "**Neutralisation** bezeichnet die chemische Verminderung einer sauren oder alkalischen Wirkung durch Reaktion mit einem geeigneten Gegenmittel. In der SHK-Technik wird der Begriff oft für die Behandlung von Kondensat verwendet, bevor es eingeleitet wird, sofern dies erforderlich ist. Verfahren, Dimensionierung und Wartung richten sich nach Kondensatmenge, Zusammensetzung und geltenden örtlichen Regeln.",
+  "definition": "Bei der **Neutralisation** wird die saure oder alkalische Wirkung eines Stoffes durch Reaktion mit einem geeigneten Gegenmittel abgeschwächt. In der SHK-Technik meint man damit oft die Behandlung von Kondensat vor dem Einleiten, wo das nötig ist. Verfahren, Bemessung und Wartung richten sich nach Kondensatmenge, Zusammensetzung und den örtlichen Regeln.",
   "related": [
     "lexicon.kondensat",
-    "lexicon.kondensatablauf"
+    "lexicon.kondensatablauf",
+    "lexicon.kondensatneutralisation",
+    "lexicon.neutralisationseinrichtung",
+    "lexicon.ph-wert-kondensat",
+    "lexicon.ph-neutralisation"
   ]
 }

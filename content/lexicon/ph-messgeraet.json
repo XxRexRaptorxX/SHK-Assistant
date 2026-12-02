@@ -13,6 +13,10 @@
     "msr"
   ],
   "tags": ["allgemein"],
-  "definition": "Messgerät zur Bestimmung des pH-Werts einer wässrigen Lösung. Kalibrierung, Temperatur und sachgerechte Probenahme beeinflussen das Ergebnis.",
-  "related": []
+  "definition": "Mit dem **pH-Messgerät** bestimmt man den pH-Wert einer wässrigen Lösung. Kalibrierung, Temperatur und eine sachgerechte Probenahme beeinflussen das Ergebnis.",
+  "related": [
+    "lexicon.ph-wert",
+    "lexicon.kalibrierung",
+    "lexicon.ph-wert-heizungswasser"
+  ]
 }

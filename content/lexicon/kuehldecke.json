@@ -14,6 +14,11 @@
     "lueftung"
   ],
   "tags": ["klima", "kaelte"],
-  "definition": "Flächenkühlsystem, das Wärme aus dem Raum über eine gekühlte Deckenfläche aufnimmt. Bei wassergeführten Systemen ist Tauwasser zu vermeiden.",
-  "related": []
+  "definition": "Eine **Kühldecke** ist ein Flächenkühlsystem, das die Wärme aus dem Raum über eine gekühlte Deckenfläche aufnimmt. Bei wassergeführten Systemen darf sich kein Tauwasser bilden.",
+  "related": [
+    "lexicon.taupunkt",
+    "lexicon.taupunktwaechter",
+    "lexicon.thermische-bauteilaktivierung",
+    "lexicon.kuehllast"
+  ]
 }

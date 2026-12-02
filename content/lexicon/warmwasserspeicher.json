@@ -15,14 +15,19 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Ein **Warmwasserspeicher** bevorratet erwärmtes Trinkwasser oder Heizungswasser für einen späteren Bedarf. Bei Trinkwarmwasserspeichern sind Temperaturhaltung, Wärmedämmung, Werkstoffverträglichkeit, Verkalkung und Hygiene besonders wichtig. Die erforderliche Größe hängt unter anderem vom Zapfprofil und der verfügbaren Nachheizleistung ab.",
+  "definition": "Ein **Warmwasserspeicher** bevorratet erwärmtes Trinkwasser oder Heizungswasser für späteren Bedarf. Bei Trinkwarmwasserspeichern sind Temperaturhaltung, Wärmedämmung, Werkstoffverträglichkeit, Verkalkung und Hygiene besonders wichtig. Wie groß er sein muss, hängt unter anderem vom Zapfprofil und der verfügbaren Nachheizleistung ab.",
   "related": [
     "lexicon.trinkwasserhygiene",
     "lexicon.zirkulationsleitung",
     "lexicon.sicherheitsgruppe",
-    "lexicon.waermetauscher"
+    "lexicon.waermetauscher",
+    "lexicon.trinkwarmwasser-speicher",
+    "lexicon.emaillierter-speicher",
+    "lexicon.magnesiumanode",
+    "lexicon.waermeverlust-speicher"
   ],
   "tools": [
-    "tool.solar-auslegung"
+    "tool.solar-auslegung",
+    "tool.trinkwasser-temperaturen"
   ]
 }

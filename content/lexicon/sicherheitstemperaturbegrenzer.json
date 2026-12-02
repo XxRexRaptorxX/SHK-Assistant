@@ -15,6 +15,11 @@
     "normen"
   ],
   "tags": ["planung"],
-  "definition": "Sicherheitseinrichtung, die bei Überschreiten einer festgelegten Temperatur die Wärmezufuhr abschaltet oder eine Sicherheitsabschaltung auslöst. Er verriegelt nach dem Auslösen und muss von Hand entriegelt werden, nachdem die Ursache behoben ist; darin unterscheidet er sich vom Temperaturwächter.",
-  "related": []
+  "definition": "Der **Sicherheitstemperaturbegrenzer** (STB) schaltet die Wärmezufuhr ab oder löst eine Sicherheitsabschaltung aus, wenn eine festgelegte Temperatur überschritten wird. Nach dem Auslösen verriegelt er und muss von Hand entriegelt werden, sobald die Ursache behoben ist. Darin unterscheidet er sich vom Temperaturwächter.",
+  "related": [
+    "lexicon.kuerzel-stb",
+    "lexicon.temperaturbegrenzer",
+    "lexicon.kuerzel-tw",
+    "lexicon.sicherheitskette"
+  ]
 }

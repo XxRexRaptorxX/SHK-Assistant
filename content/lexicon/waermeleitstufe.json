@@ -13,8 +13,12 @@
     "werkstoffe"
   ],
   "tags": ["allgemein"],
-  "definition": "Angabe zur Wärmeleitfähigkeit eines Dämmstoffs; die genaue Kennzeichnung richtet sich nach der jeweiligen Norm und Produktdeklaration. Die dreistellige Zahl gibt die Wärmeleitfähigkeit in mW/(m·K) an, zum Beispiel WLS 032 für 0,032 W/(m·K); sie ersetzt die frühere Wärmeleitgruppe.",
-  "related": [],
+  "definition": "Die **Wärmeleitstufe** (WLS) gibt die Wärmeleitfähigkeit eines Dämmstoffs an; die genaue Kennzeichnung richtet sich nach der jeweiligen Norm und Produktdeklaration. Die dreistellige Zahl ist die Wärmeleitfähigkeit in mW/(m·K), z. B. WLS 032 für 0,032 W/(m·K). Sie ersetzt die frühere Wärmeleitgruppe.",
+  "related": [
+    "lexicon.waermeleitgruppe",
+    "lexicon.waermeleitfaehigkeit-daemmstoff",
+    "lexicon.rohrdaemmung"
+  ],
   "tools": [
     "tool.rohrdaemmung"
   ]

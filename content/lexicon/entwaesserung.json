@@ -14,11 +14,18 @@
     "abwasser"
   ],
   "tags": ["sanitaer", "abwasser"],
-  "definition": "Die **Gebäudeentwässerung** sammelt und leitet Schmutz- und gegebenenfalls Niederschlagswasser von Sanitärobjekten und Flächen ab. Sie umfasst Rohre, Geruchsverschlüsse, Lüftungsleitungen, Revisionsöffnungen und gegebenenfalls Hebeanlagen oder Rückstauschutz. Planung und Ausführung müssen hydraulische, hygienische und bauliche Anforderungen erfüllen.",
+  "definition": "Die **Gebäudeentwässerung** sammelt Schmutzwasser und gegebenenfalls Niederschlagswasser von Sanitärobjekten und Flächen und leitet es ab. Dazu gehören Rohre, Geruchsverschlüsse, Lüftungsleitungen, Revisionsöffnungen und gegebenenfalls Hebeanlagen oder Rückstauschutz. Planung und Ausführung müssen hydraulische, hygienische und bauliche Anforderungen erfüllen.",
   "related": [
     "lexicon.abwasser",
     "lexicon.abwasserleitung",
     "lexicon.rueckstauebene",
-    "lexicon.hebeanlage"
+    "lexicon.hebeanlage",
+    "lexicon.geruchsverschluss",
+    "lexicon.belueftungsleitung",
+    "lexicon.rueckstausicherung"
+  ],
+  "tools": [
+    "tool.abwasser-dimensionierung",
+    "tool.abwasser-leitungsfuehrung"
   ]
 }

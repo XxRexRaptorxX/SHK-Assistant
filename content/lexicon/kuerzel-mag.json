@@ -13,11 +13,15 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Abkürzung für Membran-Ausdehnungsgefäß. Es nimmt in geschlossenen Heizungs- und Trinkwasseranlagen die temperaturbedingte Volumenänderung auf.",
+  "definition": "**MAG** steht für Membran-Ausdehnungsgefäß. Es nimmt in geschlossenen Heizungs- und Trinkwasseranlagen die temperaturbedingte Volumenänderung auf.",
   "related": [
     "lexicon.membran-ausdehnungsgefaess"
   ],
   "tools": [
     "tool.solar-mag"
+  ],
+  "formulas": [
+    "formula.heizungstechnik.mag-nennvolumen",
+    "formula.heizungstechnik.mag-vordruck"
   ]
 }

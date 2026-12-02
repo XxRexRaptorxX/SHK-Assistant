@@ -11,6 +11,10 @@
     "abwasser"
   ],
   "tags": ["sanitaer", "abwasser"],
-  "definition": "Pumpe oder kompakte Anlage, die Kondensat auf ein höheres Niveau fördert, wenn kein ausreichendes natürliches Gefälle zum Ablauf vorhanden ist. Sie wird zum Beispiel bei Brennwert- oder Klimageräten eingesetzt; bei saurem Kondensat müssen Pumpe und Schläuche dafür geeignet sein.",
-  "related": []
+  "definition": "Eine **Kondensathebeanlage** ist eine Pumpe oder kompakte Anlage, die Kondensat auf ein höheres Niveau fördert, wenn das natürliche Gefälle zum Ablauf nicht reicht. Eingesetzt wird sie z. B. bei Brennwert- oder Klimageräten. Bei saurem Kondensat müssen Pumpe und Schläuche dafür geeignet sein.",
+  "related": [
+    "lexicon.kondensatpumpe",
+    "lexicon.kondensatablauf",
+    "lexicon.hebeanlage"
+  ]
 }

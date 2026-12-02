@@ -12,8 +12,11 @@
     "normen"
   ],
   "tags": ["sanitaer", "trinkwasser", "planung"],
-  "definition": "Deutsche technische Regeln für Trinkwasserinstallationen, die ergänzend zu europäischen Normen angewendet werden. Maßgeblich ist die jeweils aktuelle, einschlägige Ausgabe.",
-  "related": [],
+  "definition": "**DIN 1988** enthält die deutschen technischen Regeln für Trinkwasserinstallationen und wird ergänzend zu den europäischen Normen angewendet. Maßgeblich ist die jeweils aktuelle, einschlägige Ausgabe.",
+  "related": [
+    "lexicon.din-en-806",
+    "lexicon.trinkwasserinstallation"
+  ],
   "tools": [
     "tool.normenfinder"
   ]

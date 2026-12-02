@@ -14,6 +14,10 @@
     "solar"
   ],
   "tags": ["heizung", "kaelte"],
-  "definition": "System oder Medium, an das die Wärmepumpe nutzbare Wärme abgibt, beispielsweise Heizungswasser oder Trinkwarmwasser. Je niedriger ihre Temperatur ist, etwa bei einer Fußbodenheizung, desto effizienter arbeitet die Wärmepumpe.",
-  "related": []
+  "definition": "Die **Wärmesenke einer Wärmepumpe** ist das System oder Medium, an das sie die nutzbare Wärme abgibt, z. B. Heizungswasser oder Trinkwarmwasser. Je niedriger ihre Temperatur, etwa bei einer Fußbodenheizung, desto effizienter arbeitet die Wärmepumpe.",
+  "related": [
+    "lexicon.waermequelle-waermepumpe",
+    "lexicon.temperaturhub-waermepumpe",
+    "lexicon.niedertemperaturheizung"
+  ]
 }

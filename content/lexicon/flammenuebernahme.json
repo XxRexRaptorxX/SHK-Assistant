@@ -12,11 +12,14 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "Die **Flammenübernahme** ist eine kurze Phase nach der Sicherheitszeit, in der ein Gas-Brennwertgerät mit Zündlast weiterbrennt, bis die Flamme stabil ist; danach moduliert es nach Bedarf. Beim Viessmann Vitodens 300 (LGM29) dauert sie etwa 5 s.",
+  "definition": "Die **Flammenübernahme** ist eine kurze Phase nach der Sicherheitszeit: Das Gas-Brennwertgerät brennt mit Zündlast weiter, bis die Flamme stabil ist, und moduliert danach nach Bedarf. Beim Viessmann Vitodens 300 (LGM29) dauert sie etwa 5 s.",
   "related": [
     "lexicon.sicherheitszeit",
     "lexicon.brennerbetrieb",
-    "lexicon.brennwertkessel"
+    "lexicon.brennwertkessel",
+    "lexicon.geblaesehochlauf",
+    "lexicon.vorzuendzeit",
+    "lexicon.modulation"
   ],
   "tools": [
     "tool.feuerungsautomat-startablauf"

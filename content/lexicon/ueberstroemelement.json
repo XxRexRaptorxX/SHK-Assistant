@@ -13,6 +13,11 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Bauteil oder Öffnung, über die Luft zwischen Räumen strömen kann, beispielsweise bei einer Abluftanlage. Es sorgt dafür, dass Luft von den Zuluft- zu den Ablufträumen strömen kann, zum Beispiel als Türspalt, Türgitter oder Wanddurchlass.",
-  "related": []
+  "definition": "Über ein **Überströmelement** kann Luft von einem Raum in einen anderen strömen, z. B. bei einer Abluftanlage. Es sorgt dafür, dass die Luft von den Zuluft- zu den Ablufträumen gelangt, etwa als Türspalt, Türgitter oder Wanddurchlass.",
+  "related": [
+    "lexicon.zuluft",
+    "lexicon.abluft",
+    "lexicon.lueftungsanlage",
+    "lexicon.lueftungskonzept"
+  ]
 }

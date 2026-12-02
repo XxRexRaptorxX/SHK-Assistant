@@ -13,10 +13,17 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "Eine **Gasinstallation** umfasst die Leitungen, Armaturen und Anschlüsse, mit denen Gas innerhalb eines Gebäudes zu Verbrauchseinrichtungen geführt wird. Sie muss gasdicht, für die vorgesehene Gasart und Betriebsbedingungen geeignet und mit den vorgeschriebenen Sicherheitskomponenten ausgestattet sein. Arbeiten, Prüfungen und Inbetriebnahmen unterliegen besonderen fachlichen und rechtlichen Anforderungen.",
+  "definition": "Zur **Gasinstallation** gehören die Leitungen, Armaturen und Anschlüsse, über die Gas im Gebäude zu den Verbrauchsgeräten gelangt. Sie muss gasdicht, für die vorgesehene Gasart und die Betriebsbedingungen geeignet und mit den vorgeschriebenen Sicherheitseinrichtungen ausgestattet sein. Für Arbeiten, Prüfungen und Inbetriebnahmen gelten besondere fachliche und rechtliche Anforderungen.",
   "related": [
     "lexicon.gasdruckregler",
     "lexicon.gasstroemungswaechter",
-    "lexicon.brenner"
+    "lexicon.brenner",
+    "lexicon.trgi",
+    "lexicon.gaszaehler",
+    "lexicon.gaslecksuchgeraet",
+    "lexicon.dichtheitspruefung"
+  ],
+  "tools": [
+    "tool.gasleitung-bemessung"
   ]
 }

@@ -12,6 +12,14 @@
     "normen"
   ],
   "tags": ["kaelte", "planung"],
-  "definition": "EU-Rechtsrahmen zu fluorierten Treibhausgasen mit Anforderungen an bestimmte Kältemittel, Anlagen, Dichtheitskontrollen, Zertifizierungen und Emissionsminderung. Seit dem 11. März 2024 gilt die Verordnung (EU) 2024/573, die die Verordnung (EU) Nr. 517/2014 abgelöst hat; die jeweils aktuelle Fassung ist zu prüfen.",
-  "related": []
+  "definition": "Die **F-Gase-Verordnung** ist der EU-Rechtsrahmen für fluorierte Treibhausgase. Sie stellt Anforderungen an bestimmte Kältemittel und Anlagen, an Dichtheitskontrollen, Zertifizierungen und die Minderung von Emissionen. Seit dem 11. März 2024 gilt die Verordnung (EU) 2024/573, die die Verordnung (EU) Nr. 517/2014 abgelöst hat. Die jeweils aktuelle Fassung prüfen.",
+  "related": [
+    "lexicon.kaeltemittel",
+    "lexicon.gwp",
+    "lexicon.kaeltemittel-co-aequivalent",
+    "lexicon.kaeltemittelrueckgewinnungspflicht"
+  ],
+  "tools": [
+    "tool.normenfinder"
+  ]
 }

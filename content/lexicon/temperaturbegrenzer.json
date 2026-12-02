@@ -16,10 +16,13 @@
     "normen"
   ],
   "tags": ["planung"],
-  "definition": "Ein **Temperaturbegrenzer** überwacht eine Temperatur und löst bei Überschreiten eines festgelegten Grenzwerts eine Schutzreaktion aus, etwa die Unterbrechung der Wärmezufuhr. Er ist von einem normalen Regelthermostat zu unterscheiden, sofern er eine eigenständige Sicherheitsfunktion erfüllt. Rückstellung, Prüfpflicht und Einbau hängen vom Gerät und der jeweiligen Zulassung ab.",
+  "definition": "Ein **Temperaturbegrenzer** überwacht eine Temperatur und löst beim Überschreiten eines festgelegten Grenzwerts eine Schutzreaktion aus, etwa indem er die Wärmezufuhr unterbricht. Hat er eine eigenständige Sicherheitsfunktion, ist er etwas anderes als ein normaler Regelthermostat. Rückstellung, Prüfpflicht und Einbau hängen vom Gerät und seiner Zulassung ab.",
   "related": [
     "lexicon.waermeerzeuger",
     "lexicon.regelungstechnik",
-    "lexicon.sicherheitsventil"
+    "lexicon.sicherheitsventil",
+    "lexicon.sicherheitstemperaturbegrenzer",
+    "lexicon.kuerzel-tw",
+    "lexicon.sicherheitskette"
   ]
 }

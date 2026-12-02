@@ -11,6 +11,14 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Erkennen der Anschlüsse für Erzeugervorlauf, Erzeugerrücklauf, Verbrauchervorlauf und Verbraucherrücklauf im Hydraulikschema. Meist liegen die Erzeugeranschlüsse auf der einen und die Verbraucheranschlüsse auf der anderen Seite; die Vorläufe sind oben, die Rückläufe unten angeordnet.",
-  "related": []
+  "definition": "Um eine **hydraulische Weiche im Schema zu lesen**, sucht man die Anschlüsse für Erzeugervorlauf, Erzeugerrücklauf, Verbrauchervorlauf und Verbraucherrücklauf. Meist liegen die Erzeugeranschlüsse auf der einen Seite und die Verbraucheranschlüsse auf der anderen; die Vorläufe sind oben, die Rückläufe unten.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-weiche-schema",
+    "lexicon.hydraulikschema",
+    "lexicon.hydraulische-weiche-vier-anschluesse"
+  ],
+  "tools": [
+    "tool.sinnbilder"
+  ]
 }

@@ -15,10 +15,13 @@
     "werkstoffe"
   ],
   "tags": ["allgemein"],
-  "definition": "**PN (Pressure Nominal)** ist eine Kennzahl zur Klassifizierung von Druckstufen bei Rohrleitungskomponenten. Die zulässige Betriebsbeanspruchung hängt zusätzlich von Werkstoff, Temperatur, Produktnorm und Herstellerangaben ab; PN darf daher nicht pauschal als maximal zulässiger Betriebsdruck bei jeder Temperatur verstanden werden.",
+  "definition": "**PN** (Pressure Nominal) ist eine Kennzahl, mit der die Druckstufe von Rohrleitungsteilen angegeben wird. Wie stark ein Bauteil im Betrieb belastet werden darf, hängt zusätzlich von Werkstoff, Temperatur, Produktnorm und Herstellerangaben ab. PN ist deshalb nicht pauschal der höchste zulässige Betriebsdruck bei jeder Temperatur.",
   "related": [
     "lexicon.druck",
     "lexicon.nenndurchmesser",
-    "lexicon.sicherheitsventil"
+    "lexicon.sicherheitsventil",
+    "lexicon.pn",
+    "lexicon.betriebsdruck-pn-beachten",
+    "lexicon.betriebsdruck"
   ]
 }

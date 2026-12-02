@@ -16,6 +16,10 @@
   "tags": ["allgemein"],
   "definition": "**Gramm pro Liter** (g/l) ist eine Einheit für die Dichte. 1 g/l = 1 kg/m³.",
   "related": [
-    "lexicon.kilogramm-pro-kubikmeter"
+    "lexicon.kilogramm-pro-kubikmeter",
+    "lexicon.dichte"
+  ],
+  "converters": [
+    "converter.dichte"
   ]
 }

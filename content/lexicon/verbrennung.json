@@ -13,10 +13,16 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "**Verbrennung** ist eine exotherme chemische Reaktion eines Brennstoffs mit einem Oxidationsmittel, meist Sauerstoff. Für einen sicheren und effizienten Betrieb sind Brennstoffqualität, Luftzufuhr, Durchmischung und Abgasabführung wesentlich. Unvollständige Verbrennung kann unter anderem Kohlenmonoxid bilden.",
+  "definition": "Die **Verbrennung** ist eine exotherme chemische Reaktion eines Brennstoffs mit einem Oxidationsmittel, meist Sauerstoff. Für sicheren und effizienten Betrieb kommt es auf Brennstoffqualität, Luftzufuhr, Durchmischung und Abgasabführung an. Bei unvollständiger Verbrennung kann unter anderem Kohlenmonoxid entstehen.",
   "related": [
     "lexicon.brenner",
     "lexicon.abgas",
-    "lexicon.kohlenmonoxid"
+    "lexicon.kohlenmonoxid",
+    "lexicon.verbrennungsluft",
+    "lexicon.luftzahl-lambda",
+    "lexicon.brennstoff"
+  ],
+  "tools": [
+    "tool.abgaswerte"
   ]
 }

@@ -13,6 +13,10 @@
     "kaelte"
   ],
   "tags": ["kaelte"],
-  "definition": "Messgerät zur Erkennung bestimmter Kältemittel in der Umgebung oder an Leitungsverbindungen. Es arbeitet zum Beispiel mit beheizter Diode, Infrarot- oder Halbleitersensor und muss für das jeweilige Kältemittel geeignet sein.",
-  "related": []
+  "definition": "Ein **Kältemittel-Lecksuchgerät** spürt bestimmte Kältemittel in der Umgebung oder an Leitungsverbindungen auf. Es arbeitet z. B. mit beheizter Diode, Infrarot- oder Halbleitersensor und muss für das jeweilige Kältemittel geeignet sein.",
+  "related": [
+    "lexicon.kaeltemittelleckage",
+    "lexicon.gaslecksuchgeraet",
+    "lexicon.f-gase-verordnung"
+  ]
 }

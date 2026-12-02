@@ -11,6 +11,11 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Typische Bauform mit Erzeugervorlauf, Erzeugerrücklauf, Verbrauchervorlauf und Verbraucherrücklauf. Es gibt auch Bauformen mit weiteren Anschlüssen, etwa für einen zweiten Wärmeerzeuger oder für Entlüfter, Entleerung und Fühler.",
-  "related": []
+  "definition": "Die übliche **hydraulische Weiche** hat **vier Anschlüsse**: Erzeugervorlauf, Erzeugerrücklauf, Verbrauchervorlauf und Verbraucherrücklauf. Es gibt auch Bauformen mit weiteren Anschlüssen, etwa für einen zweiten Wärmeerzeuger oder für Entlüfter, Entleerung und Fühler.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-weiche-vorlauf",
+    "lexicon.hydraulische-weiche-ruecklauf",
+    "lexicon.hydraulische-weiche-schema"
+  ]
 }

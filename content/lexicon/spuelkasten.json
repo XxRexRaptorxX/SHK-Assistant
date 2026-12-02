@@ -13,6 +13,11 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer"],
-  "definition": "Behälter, der Spülwasser für ein WC oder Urinal speichert und über einen Spülmechanismus abgibt. Verbreitet sind Spülmengen von etwa 6 l für die Vollspülung und 3 l für die Sparspülung; ein Füllventil regelt die Wiederbefüllung.",
-  "related": []
+  "definition": "Ein **Spülkasten** speichert das Spülwasser für ein WC oder Urinal und gibt es über einen Spülmechanismus ab. Verbreitet sind etwa 6 l für die Vollspülung und 3 l für die Sparspülung. Ein Füllventil regelt das Nachfüllen.",
+  "related": [
+    "lexicon.wc-spuelkasten",
+    "lexicon.unterputz-spuelkasten",
+    "lexicon.druckspueler",
+    "lexicon.wc"
+  ]
 }

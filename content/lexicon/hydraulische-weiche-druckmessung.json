@@ -12,6 +12,11 @@
     "msr"
   ],
   "tags": ["heizung"],
-  "definition": "Messung von Druck oder Druckdifferenz an geeigneten Stellen der Weiche und angeschlossenen Kreise. Ein geringer Differenzdruck zwischen Vor- und Rücklaufanschluss zeigt, dass die Weiche die Kreise wie vorgesehen entkoppelt.",
-  "related": []
+  "definition": "Bei der **Druckmessung an der hydraulischen Weiche** misst man Druck oder Druckdifferenz an geeigneten Stellen der Weiche und der angeschlossenen Kreise. Ein geringer Differenzdruck zwischen Vor- und Rücklaufanschluss zeigt, dass die Weiche die Kreise wie vorgesehen entkoppelt.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-weiche-druckverlust",
+    "lexicon.differenzdruckmessgeraet",
+    "lexicon.differenzdruck"
+  ]
 }

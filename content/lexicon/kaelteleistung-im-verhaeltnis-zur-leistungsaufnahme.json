@@ -11,6 +11,11 @@
     "kaelte"
   ],
   "tags": ["kaelte"],
-  "definition": "Kennwert einer Kälteanlage, der abgeführte Kälteleistung und aufgenommene Antriebsleistung ins Verhältnis setzt. Dieser Kennwert heißt Leistungszahl im Kühlbetrieb (EER); über eine Kühlperiode gemittelt spricht man vom SEER.",
-  "related": []
+  "definition": "Das Verhältnis von **Kälteleistung zu Leistungsaufnahme** ist ein Kennwert einer Kälteanlage: abgeführte Kälteleistung geteilt durch aufgenommene Antriebsleistung. Er heißt Leistungszahl im Kühlbetrieb (EER); über eine Kühlperiode gemittelt spricht man vom SEER.",
+  "related": [
+    "lexicon.kuerzel-eer",
+    "lexicon.kuerzel-seer",
+    "lexicon.kaelteleistung",
+    "lexicon.cop"
+  ]
 }

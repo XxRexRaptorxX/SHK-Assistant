@@ -14,9 +14,15 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "**Verbrühschutz** umfasst technische und organisatorische Maßnahmen, die das Risiko von Verbrühungen durch heißes Wasser reduzieren. Dazu können thermostatische Mischarmaturen, Temperaturbegrenzungen und abgestimmte Betriebsparameter gehören. Die Zieltemperatur muss zugleich den hygienischen Anforderungen der jeweiligen Anlage gerecht werden; Schutz und Hygiene sind gemeinsam zu planen.",
+  "definition": "Der **Verbrühschutz** umfasst technische und organisatorische Maßnahmen, die das Risiko von Verbrühungen durch heißes Wasser verringern. Dazu können thermostatische Mischarmaturen, Temperaturbegrenzungen und abgestimmte Betriebseinstellungen gehören. Die Zieltemperatur muss gleichzeitig die Hygieneanforderungen der Anlage erfüllen; Verbrühschutz und Hygiene gehören zusammen geplant.",
   "related": [
     "lexicon.thermostatarmatur",
-    "lexicon.trinkwasserhygiene"
+    "lexicon.trinkwasserhygiene",
+    "lexicon.verbruehungsschutz",
+    "lexicon.thermostatischer-mischventil",
+    "lexicon.thermische-desinfektion"
+  ],
+  "tools": [
+    "tool.trinkwasser-temperaturen"
   ]
 }

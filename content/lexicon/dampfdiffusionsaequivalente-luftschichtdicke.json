@@ -14,6 +14,10 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Kenngröße, die beschreibt, welcher Dicke einer ruhenden Luftschicht der Wasserdampfdiffusionswiderstand eines Bauteils entspricht. Der sd-Wert ergibt sich aus Schichtdicke mal Diffusionswiderstandszahl μ und wird in Metern angegeben; große Werte kennzeichnen dampfbremsende oder dampfsperrende Schichten.",
-  "related": []
+  "definition": "Die **dampfdiffusionsäquivalente Luftschichtdicke** (sd-Wert) gibt an, wie dick eine ruhende Luftschicht sein müsste, um dem Wasserdampf denselben Diffusionswiderstand entgegenzusetzen wie das Bauteil. Sie ist Schichtdicke mal Diffusionswiderstandszahl μ und wird in Metern angegeben. Große Werte kennzeichnen dampfbremsende oder dampfsperrende Schichten.",
+  "related": [
+    "lexicon.dampfsperre",
+    "lexicon.taupunkt",
+    "lexicon.kondensationsschutz"
+  ]
 }

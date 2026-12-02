@@ -13,8 +13,12 @@
     "normen"
   ],
   "tags": ["kundendienst", "planung"],
-  "definition": "Plan, der regelmäßige Prüf-, Reinigungs- und Instandhaltungsarbeiten sowie deren Intervalle festlegt. Er beruht auf Herstellervorgaben und Regelwerken und wird häufig als Checkliste mit Terminen und Dokumentation geführt.",
-  "related": [],
+  "definition": "Der **Wartungsplan** legt die regelmäßigen Prüf-, Reinigungs- und Instandhaltungsarbeiten und ihre Intervalle fest. Er beruht auf Herstellervorgaben und Regelwerken und wird häufig als Checkliste mit Terminen und Dokumentation geführt.",
+  "related": [
+    "lexicon.wartung",
+    "lexicon.wartungsintervall",
+    "lexicon.anlagendokumentation"
+  ],
   "tools": [
     "tool.wartungsintervalle"
   ]

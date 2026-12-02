@@ -14,11 +14,19 @@
     "werkstoffe"
   ],
   "tags": ["allgemein"],
-  "definition": "Ein **Kupferrohr** ist ein Rohr aus Kupfer, das in geeigneten Trinkwasser-, Heizungs- und Kälteanwendungen eingesetzt werden kann. Die Eignung hängt unter anderem von Wasserbeschaffenheit, Rohrqualität, Fügeart und Herstellerfreigabe ab. Kupfer ist nicht für jede Wasserchemie und jede Werkstoffkombination automatisch geeignet.",
+  "definition": "Ein **Kupferrohr** kann in geeigneten Trinkwasser-, Heizungs- und Kälteanwendungen eingesetzt werden. Ob es passt, hängt unter anderem von Wasserbeschaffenheit, Rohrqualität, Fügeart und Herstellerfreigabe ab. Für jede Wasserchemie und jede Werkstoffkombination ist Kupfer nicht automatisch geeignet.",
   "related": [
     "lexicon.rohrleitung",
     "lexicon.hartloeten",
     "lexicon.weichloeten",
-    "lexicon.kontaktkorrosion"
+    "lexicon.kontaktkorrosion",
+    "lexicon.pressfitting",
+    "lexicon.boerdelgeraet",
+    "lexicon.rohrbieger"
+  ],
+  "tools": [
+    "tool.rohrwerkstoffe",
+    "tool.metalle",
+    "tool.rohrschellenabstand"
   ]
 }

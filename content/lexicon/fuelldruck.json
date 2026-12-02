@@ -13,6 +13,13 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Druck, mit dem eine Heizungsanlage im kalten Zustand befüllt beziehungsweise auf Betriebsbereitschaft gebracht wird. Der erforderliche Wert hängt unter anderem von der statischen Höhe und den Herstellerangaben ab.",
-  "related": []
+  "definition": "Der **Fülldruck** ist der Druck, mit dem eine Heizungsanlage im kalten Zustand befüllt bzw. betriebsbereit gemacht wird. Der nötige Wert hängt unter anderem von der statischen Höhe und den Herstellerangaben ab.",
+  "related": [
+    "lexicon.anlagenfuelldruck",
+    "lexicon.anlagendruck",
+    "lexicon.wasser-nachfuellen-heizung"
+  ],
+  "formulas": [
+    "formula.heizungstechnik.mag-vordruck"
+  ]
 }

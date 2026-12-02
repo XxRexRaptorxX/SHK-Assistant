@@ -14,10 +14,12 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "**Volumen** (Rauminhalt) ist der räumliche Inhalt eines Körpers. Die SI-Einheit ist der Kubikmeter (m³); für Flüssigkeiten ist auch der Liter (l) gebräuchlich, 1 m³ = 1000 l.",
+  "definition": "Das **Volumen** (Rauminhalt) ist der räumliche Inhalt eines Körpers. Die SI-Einheit ist der Kubikmeter (m³); für Flüssigkeiten ist auch der Liter (l) üblich, 1 m³ = 1000 l.",
   "related": [
     "lexicon.flaeche",
-    "lexicon.volumenstrom"
+    "lexicon.volumenstrom",
+    "lexicon.kubikmeter",
+    "lexicon.liter"
   ],
   "formulas": [
     "formula.geometrie.kegel-volumen",
@@ -25,5 +27,11 @@
     "formula.geometrie.quader-volumen",
     "formula.geometrie.zylinder-volumen",
     "formula.hydraulik.ausflussvolumen"
+  ],
+  "tools": [
+    "tool.rohrinhalt"
+  ],
+  "converters": [
+    "converter.volumen"
   ]
 }

@@ -11,6 +11,10 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Pauschaler Zuschlag zur Berücksichtigung von Wärmebrückenverlusten in einem vereinfachten energetischen Berechnungsverfahren. In Deutschland wird ohne weiteren Nachweis zum Beispiel 0,10 W/(m²·K) angesetzt; bei Ausführung der Details nach DIN 4108 Beiblatt 2 sind kleinere Werte zulässig.",
-  "related": []
+  "definition": "Der **pauschale Wärmebrückenzuschlag** berücksichtigt Wärmebrückenverluste in einem vereinfachten energetischen Rechenverfahren. In Deutschland setzt man ohne weiteren Nachweis z. B. 0,10 W/(m²·K) an; sind die Details nach DIN 4108 Beiblatt 2 ausgeführt, sind kleinere Werte zulässig.",
+  "related": [
+    "lexicon.waermebrueckenzuschlag",
+    "lexicon.waermebrueckennachweis",
+    "lexicon.waermebruecke"
+  ]
 }

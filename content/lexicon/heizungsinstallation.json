@@ -13,6 +13,11 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Gesamtheit der Komponenten zur Wärmeerzeugung, Wärmeverteilung und Wärmeabgabe in einem Gebäude. Dazu gehören Wärmeerzeuger, Rohrnetz, Pumpen, Armaturen, Sicherheitseinrichtungen, Regelung und Heizflächen.",
-  "related": []
+  "definition": "Zur **Heizungsinstallation** gehören alle Bauteile, mit denen in einem Gebäude Wärme erzeugt, verteilt und abgegeben wird: Wärmeerzeuger, Rohrnetz, Pumpen, Armaturen, Sicherheitseinrichtungen, Regelung und Heizflächen.",
+  "related": [
+    "lexicon.heizungsanlage",
+    "lexicon.heizungstechnik",
+    "lexicon.waermeerzeuger",
+    "lexicon.heizflaeche"
+  ]
 }

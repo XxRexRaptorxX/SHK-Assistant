@@ -13,6 +13,10 @@
     "msr"
   ],
   "tags": ["allgemein"],
-  "definition": "Beeinflussung eines Ablaufs durch vorgegebene Signale oder Logik, ohne dass zwingend eine Rückführung des tatsächlichen Ergebnisses erfolgt. Ein typisches Beispiel ist eine Zeitschaltuhr; anders als bei der Regelung wird das Ergebnis nicht zurückgemeldet (offene Wirkungskette).",
-  "related": []
+  "definition": "Bei einer **Steuerung** wird ein Ablauf über vorgegebene Signale oder Logik beeinflusst, ohne dass das tatsächliche Ergebnis zwingend zurückgemeldet wird. Ein typisches Beispiel ist eine Zeitschaltuhr. Anders als bei der Regelung gibt es keine Rückmeldung (offene Wirkungskette).",
+  "related": [
+    "lexicon.regelung",
+    "lexicon.regelungstechnik",
+    "lexicon.kuerzel-msr"
+  ]
 }

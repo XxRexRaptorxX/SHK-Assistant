@@ -13,6 +13,11 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Zusammensetzung und Eigenschaften von Wasser, beispielsweise Härte, pH-Wert, Leitfähigkeit und Gehalt an gelösten Stoffen. Anforderungen hängen von der Verwendung ab.",
-  "related": []
+  "definition": "Die **Wasserqualität** umfasst Zusammensetzung und Eigenschaften des Wassers, z. B. Härte, pH-Wert, Leitfähigkeit und gelöste Stoffe. Welche Anforderungen gelten, hängt von der Verwendung ab.",
+  "related": [
+    "lexicon.wasserhaerte",
+    "lexicon.ph-wert",
+    "lexicon.leitfaehigkeit",
+    "lexicon.trinkwasserverordnung"
+  ]
 }

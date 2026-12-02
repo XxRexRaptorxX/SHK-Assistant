@@ -11,8 +11,13 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer"],
-  "definition": "Installationssystem vor einer tragenden oder raumabschließenden Wand, in dem Leitungen verborgen und Sanitärobjekte montiert werden können. Montageelemente nehmen Spülkasten, Befestigungen und Anschlüsse auf; verkleidet wird meist mit Gipskartonplatten, die anschließend abgedichtet und gefliest werden.",
-  "related": [],
+  "definition": "Bei der **Vorwandinstallation** sitzt vor einer tragenden oder raumabschließenden Wand ein Installationssystem, in dem Leitungen verdeckt verlaufen und Sanitärobjekte montiert werden. Montageelemente nehmen Spülkasten, Befestigungen und Anschlüsse auf. Verkleidet wird meist mit Gipskartonplatten, die danach abgedichtet und gefliest werden.",
+  "related": [
+    "lexicon.unterputz-spuelkasten",
+    "lexicon.sanitaerobjekt",
+    "lexicon.wc",
+    "lexicon.waschtisch"
+  ],
   "tools": [
     "tool.montagehoehen"
   ]

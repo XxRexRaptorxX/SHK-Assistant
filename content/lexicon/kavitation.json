@@ -13,9 +13,12 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "**Kavitation** bezeichnet die Bildung und das anschließende Zusammenfallen von Dampfblasen in einer Flüssigkeit, wenn der lokale Druck ausreichend niedrig wird. In Pumpen und Ventilen kann dies Geräusche, Schwingungen, Materialschäden und Leistungseinbußen verursachen. Ausreichender Zulaufdruck und eine passende Betriebsweise helfen, Kavitation zu vermeiden.",
+  "definition": "**Kavitation** ist die Bildung und das anschließende Zusammenfallen von Dampfblasen in einer Flüssigkeit, wenn der örtliche Druck weit genug sinkt. In Pumpen und Ventilen kann das Geräusche, Schwingungen, Materialschäden und Leistungseinbußen verursachen. Ausreichender Zulaufdruck und eine passende Betriebsweise helfen, sie zu vermeiden.",
   "related": [
     "lexicon.umwaelzpumpe",
-    "lexicon.differenzdruck"
+    "lexicon.differenzdruck",
+    "lexicon.npsh",
+    "lexicon.dampfdruck",
+    "lexicon.pumpe"
   ]
 }

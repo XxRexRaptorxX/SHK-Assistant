@@ -14,6 +14,10 @@
     "lueftung"
   ],
   "tags": ["lueftung"],
-  "definition": "Kennwert, der die elektrische Leistungsaufnahme eines Lüftungssystems auf den geförderten Luftvolumenstrom bezieht. Sie wird in W/(m³/s) angegeben und dient zum Vergleich der Energieeffizienz von Lüftungsanlagen; Klassen enthält DIN EN 16798-3.",
-  "related": []
+  "definition": "Die **spezifische Ventilatorleistung** (SFP) setzt die elektrische Leistungsaufnahme eines Lüftungssystems ins Verhältnis zum geförderten Luftvolumenstrom. Angegeben wird sie in W/(m³/s); man vergleicht damit die Energieeffizienz von Lüftungsanlagen. Klassen enthält DIN EN 16798-3.",
+  "related": [
+    "lexicon.sfp-wert",
+    "lexicon.ventilator",
+    "lexicon.luftvolumenstrom"
+  ]
 }

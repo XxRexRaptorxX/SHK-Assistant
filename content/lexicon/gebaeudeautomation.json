@@ -13,6 +13,12 @@
     "msr"
   ],
   "tags": ["allgemein"],
-  "definition": "Überwachung, Steuerung und Regelung technischer Gebäudesysteme wie Heizung, Lüftung, Klima, Beleuchtung und Beschattung. Ziel ist ein energieeffizienter, sicherer und komfortabler Betrieb; Bussysteme wie KNX oder BACnet verbinden die Geräte.",
-  "related": []
+  "definition": "**Gebäudeautomation** überwacht, steuert und regelt die technischen Systeme eines Gebäudes wie Heizung, Lüftung, Klima, Beleuchtung und Beschattung. Ziel ist ein energieeffizienter, sicherer und komfortabler Betrieb. Bussysteme wie KNX oder BACnet verbinden die Geräte.",
+  "related": [
+    "lexicon.knx",
+    "lexicon.bacnet",
+    "lexicon.bus-system",
+    "lexicon.kuerzel-glt",
+    "lexicon.kuerzel-ddc"
+  ]
 }

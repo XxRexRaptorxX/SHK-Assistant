@@ -14,6 +14,13 @@
     "normen"
   ],
   "tags": ["heizung", "kundendienst", "planung"],
-  "definition": "Prüfung von Ventilen auf Dichtheit, Beweglichkeit, Funktion und gegebenenfalls Reinigung oder Austausch. Dazu gehört bei selten betätigten Armaturen auch das regelmäßige Durchbewegen, damit sie im Bedarfsfall funktionieren.",
-  "related": []
+  "definition": "Bei der **Ventilwartung** prüft man Ventile auf Dichtheit, Beweglichkeit und Funktion und reinigt oder tauscht sie bei Bedarf. Selten betätigte Armaturen sollte man regelmäßig durchbewegen, damit sie im Ernstfall funktionieren.",
+  "related": [
+    "lexicon.wartung",
+    "lexicon.absperrventil",
+    "lexicon.sicherheitsventil-pruefung"
+  ],
+  "tools": [
+    "tool.wartungsintervalle"
+  ]
 }

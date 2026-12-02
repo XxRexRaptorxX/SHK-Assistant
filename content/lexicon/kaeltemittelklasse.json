@@ -13,6 +13,10 @@
     "kaelte"
   ],
   "tags": ["kaelte"],
-  "definition": "Sicherheitsklassifizierung eines Kältemittels anhand von Kriterien wie Toxizität und Brennbarkeit. Sie beeinflusst Anforderungen an Aufstellung, Füllmenge und Schutzmaßnahmen.",
-  "related": []
+  "definition": "Die **Kältemittelklasse** ist die Sicherheitseinstufung eines Kältemittels nach Kriterien wie Giftigkeit und Brennbarkeit. Von ihr hängen die Anforderungen an Aufstellung, Füllmenge und Schutzmaßnahmen ab.",
+  "related": [
+    "lexicon.kaeltemittel-sicherheitsgruppe",
+    "lexicon.kaeltemittel-sicherheitsklasse",
+    "lexicon.a2l-kaeltemittel"
+  ]
 }

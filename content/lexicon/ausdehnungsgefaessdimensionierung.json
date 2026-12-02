@@ -14,10 +14,16 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Berechnung der erforderlichen Gefäßgröße und Vordruckeinstellung anhand von Anlagenvolumen, Temperaturbereich, statischer Höhe und zulässigen Drücken. Grundlage ist die Ausdehnung des Wassers zwischen Füll- und höchster Betriebstemperatur zuzüglich einer Wasservorlage; ein Berechnungsverfahren beschreibt DIN EN 12828.",
-  "related": [],
+  "definition": "Bei der **Ausdehnungsgefäßdimensionierung** berechnet man aus Anlagenvolumen, Temperaturbereich, statischer Höhe und zulässigen Drücken, wie groß das Gefäß sein muss und welcher Vordruck einzustellen ist. Grundlage ist die Ausdehnung des Wassers zwischen Fülltemperatur und höchster Betriebstemperatur plus eine Wasservorlage. Ein Berechnungsverfahren steht in DIN EN 12828.",
+  "related": [
+    "lexicon.ausdehnungsgefaess",
+    "lexicon.membran-ausdehnungsgefaess"
+  ],
   "formulas": [
-    "formula.thermodynamik.volumenaenderung-wasser"
+    "formula.thermodynamik.volumenaenderung-wasser",
+    "formula.heizungstechnik.mag-nennvolumen",
+    "formula.heizungstechnik.mag-vordruck",
+    "formula.heizungstechnik.ausdehnungsvolumen"
   ],
   "tools": [
     "tool.solar-mag"

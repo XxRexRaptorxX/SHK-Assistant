@@ -14,6 +14,15 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Kennwert eines Ventils, der den Volumenstrom von Wasser unter festgelegten Referenzbedingungen in Abhängigkeit vom Druckverlust beschreibt. Herstellerdefinition und Einheit sind zu beachten.",
-  "related": []
+  "definition": "Der **kv-Wert** ist ein Kennwert eines Ventils: Er gibt an, wie viel Wasser unter festgelegten Referenzbedingungen bei einem bestimmten Druckverlust durch das Ventil fließt. Definition und Einheit des Herstellers beachten.",
+  "related": [
+    "lexicon.kvs-wert",
+    "lexicon.druckverlust-armatur",
+    "lexicon.stellventil",
+    "lexicon.abgleichventil"
+  ],
+  "formulas": [
+    "formula.hydraulik.kv-wert",
+    "formula.hydraulik.druckverlust-ventil"
+  ]
 }

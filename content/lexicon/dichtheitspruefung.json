@@ -14,10 +14,14 @@
     "normen"
   ],
   "tags": ["planung"],
-  "definition": "Eine **Dichtheitsprüfung** stellt fest, ob eine Leitung, ein Behälter oder ein System unter festgelegten Prüfbedingungen unzulässig Medium verliert. Prüfmedium, Prüfdruck, Dauer, Messverfahren und Sicherheitsmaßnahmen hängen von Anlagentyp, Werkstoff und geltenden Regeln ab. Ein Prüfergebnis ist zu dokumentieren; eine bestandene Prüfung ersetzt nicht automatisch alle weiteren Inbetriebnahmeschritte.",
+  "definition": "Die **Dichtheitsprüfung** zeigt, ob eine Leitung, ein Behälter oder ein System unter festgelegten Prüfbedingungen unzulässig Medium verliert. Prüfmedium, Prüfdruck, Dauer, Messverfahren und Sicherheitsmaßnahmen richten sich nach Anlagentyp, Werkstoff und den geltenden Regeln. Das Ergebnis wird dokumentiert. Eine bestandene Prüfung ersetzt nicht automatisch die übrigen Schritte der Inbetriebnahme.",
   "related": [
     "lexicon.rohrleitung",
     "lexicon.gasinstallation",
-    "lexicon.inbetriebnahme"
+    "lexicon.inbetriebnahme",
+    "lexicon.druckpruefung",
+    "lexicon.druckpruefung-trinkwasser",
+    "lexicon.pruefdruck",
+    "lexicon.pruefprotokoll"
   ]
 }

@@ -14,11 +14,17 @@
     "lueftung"
   ],
   "tags": ["lueftung", "klima"],
-  "definition": "Ein **Luftkanal** ist ein Bauteil zur Führung von Zu- oder Abluft in einer Lüftungs- oder Klimaanlage. Querschnitt, Formstücke, Dichtheit, Dämmung und Oberflächen beeinflussen Druckverlust, Schall und Energiebedarf. In Bereichen mit Brandschutzanforderungen müssen Kanalführung und Durchdringungen entsprechend ausgeführt werden.",
+  "definition": "Ein **Luftkanal** führt Zu- oder Abluft in einer Lüftungs- oder Klimaanlage. Querschnitt, Formstücke, Dichtheit, Dämmung und Oberflächen beeinflussen Druckverlust, Schall und Energiebedarf. Wo Brandschutzanforderungen gelten, müssen Kanalführung und Durchdringungen entsprechend ausgeführt sein.",
   "related": [
     "lexicon.lueftungsanlage",
     "lexicon.volumenstromregler",
     "lexicon.schalldaempfer",
-    "lexicon.brandschutzklappe"
+    "lexicon.brandschutzklappe",
+    "lexicon.luftvolumenstrom",
+    "lexicon.dichtheitsklasse",
+    "lexicon.brandschutzabschottung"
+  ],
+  "formulas": [
+    "formula.hydraulik.fliessgeschwindigkeit-rohr"
   ]
 }

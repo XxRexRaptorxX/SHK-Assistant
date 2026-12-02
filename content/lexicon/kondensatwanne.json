@@ -14,6 +14,10 @@
     "lueftung"
   ],
   "tags": ["lueftung", "klima", "kaelte"],
-  "definition": "Auffangwanne in Klima- oder Lüftungsgeräten, die am Wärmeübertrager entstehendes Kondenswasser sammelt und zu einem Ablauf führt. Sie muss mit Gefälle zum Ablauf ausgeführt und regelmäßig gereinigt werden, weil stehendes Wasser hygienische Probleme verursachen kann; Anforderungen enthält unter anderem VDI 6022.",
-  "related": []
+  "definition": "Die **Kondensatwanne** in Klima- oder Lüftungsgeräten fängt das Kondenswasser vom Wärmeübertrager auf und führt es zu einem Ablauf. Sie braucht Gefälle zum Ablauf und muss regelmäßig gereinigt werden, weil stehendes Wasser hygienische Probleme verursachen kann. Anforderungen stehen unter anderem in VDI 6022.",
+  "related": [
+    "lexicon.kuehlregister",
+    "lexicon.kondensatablauf",
+    "lexicon.vdi-6022"
+  ]
 }

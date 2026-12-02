@@ -15,13 +15,19 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Die **Dichte** ist die Masse eines Stoffes pro Volumen und wird beispielsweise in kg/m³ angegeben. Sie ist temperatur- und bei Gasen auch druckabhängig. Für die Umrechnung zwischen Volumenstrom und Massenstrom wird die Dichte benötigt.",
+  "definition": "Die **Dichte** ist die Masse eines Stoffes pro Volumen, angegeben z. B. in kg/m³. Sie hängt von der Temperatur ab, bei Gasen auch vom Druck. Um zwischen Volumenstrom und Massenstrom umzurechnen, braucht man die Dichte.",
   "related": [
     "lexicon.massenstrom",
-    "lexicon.volumenstrom"
+    "lexicon.volumenstrom",
+    "lexicon.dichte-wasser",
+    "lexicon.spezifisches-volumen",
+    "lexicon.masse"
   ],
   "formulas": [
     "formula.hydraulik.massenstrom-aus-volumenstrom",
     "formula.thermodynamik.spezifisches-volumen"
+  ],
+  "converters": [
+    "converter.dichte"
   ]
 }

@@ -13,6 +13,10 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Strömung, die durch Dichteunterschiede infolge unterschiedlicher Temperaturen entsteht, ohne dass eine Umwälzpumpe erforderlich ist. In Heizungs- und Warmwasseranlagen kann sie unerwünschte Wärmeverluste verursachen und wird dann zum Beispiel durch Schwerkraftbremsen verhindert.",
-  "related": []
+  "definition": "**Schwerkraftzirkulation** ist eine Strömung, die durch Dichteunterschiede bei unterschiedlichen Temperaturen entsteht, ganz ohne Umwälzpumpe. In Heizungs- und Warmwasseranlagen kann sie unerwünschte Wärmeverluste verursachen; dann verhindert man sie z. B. mit Schwerkraftbremsen.",
+  "related": [
+    "lexicon.schwerkraftbremse",
+    "lexicon.dichte-wasser",
+    "lexicon.waermeverlust-speicher"
+  ]
 }

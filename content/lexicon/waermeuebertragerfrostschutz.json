@@ -13,6 +13,11 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Maßnahmen, die das Einfrieren eines Wärmeübertragers verhindern, beispielsweise durch Regelung, geeignete Medien oder Entleerung. Gefährdet sind vor allem wasserführende Lufterhitzer in Außenluftströmen; Frostschutzthermostate schließen dann zum Beispiel die Außenluftklappe oder öffnen das Heizventil.",
-  "related": []
+  "definition": "Der **Frostschutz eines Wärmeübertragers** verhindert, dass er einfriert, z. B. durch Regelung, geeignete Medien oder Entleerung. Gefährdet sind vor allem wasserführende Lufterhitzer im Außenluftstrom. Frostschutzthermostate schließen dann z. B. die Außenluftklappe oder öffnen das Heizventil.",
+  "related": [
+    "lexicon.heizregister",
+    "lexicon.frostschutz",
+    "lexicon.federruecklaufantrieb",
+    "lexicon.waermerueckgewinnungsbypass"
+  ]
 }

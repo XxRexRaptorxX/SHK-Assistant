@@ -16,10 +16,13 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Ein **Entlüfter** entfernt angesammelte Luft oder Gase aus einer Anlage. In Heizungsanlagen können Luftansammlungen Geräusche, Korrosion, verringerte Wärmeübertragung und Pumpenprobleme verursachen. Automatische Entlüfter müssen für Betriebsdruck und Temperatur geeignet sein und an den vorgesehenen Stellen installiert werden.",
+  "definition": "Ein **Entlüfter** lässt angesammelte Luft oder Gase aus einer Anlage ab. In Heizungsanlagen kann Luft Geräusche, Korrosion, schlechtere Wärmeübertragung und Pumpenprobleme verursachen. Automatische Entlüfter müssen für Betriebsdruck und Temperatur geeignet sein und an den vorgesehenen Stellen sitzen.",
   "related": [
     "lexicon.heizungswasser",
     "lexicon.luftabscheider",
-    "lexicon.umwaelzpumpe"
+    "lexicon.umwaelzpumpe",
+    "lexicon.automatischer-entluefter",
+    "lexicon.schnellentluefter",
+    "lexicon.entgasung"
   ]
 }

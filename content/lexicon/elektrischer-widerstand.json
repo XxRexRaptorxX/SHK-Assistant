@@ -15,7 +15,7 @@
     "physik"
   ],
   "tags": ["strom"],
-  "definition": "**Elektrischer Widerstand** gibt an, welche Spannung nötig ist, um einen bestimmten Strom durch einen Leiter fließen zu lassen (R = U / I). Formelzeichen R, Einheit Ohm (Ω).",
+  "definition": "Der **elektrische Widerstand** gibt an, welche Spannung nötig ist, damit ein bestimmter Strom durch einen Leiter fließt (R = U / I). Formelzeichen R, Einheit Ohm (Ω).",
   "related": [
     "lexicon.elektrische-spannung",
     "lexicon.elektrische-stromstaerke",
@@ -26,5 +26,8 @@
     "formula.elektrotechnik.leiterwiderstand",
     "formula.elektrotechnik.leiterwiderstand-erwaermung",
     "formula.elektrotechnik.ohmsches-gesetz-widerstand"
+  ],
+  "converters": [
+    "converter.widerstand"
   ]
 }

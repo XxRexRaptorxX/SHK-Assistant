@@ -14,9 +14,15 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Maßnahmen zur Vermeidung unerwünschter Tauwasserbildung auf kalten Oberflächen, häufig durch Dämmung und eine durchgängige Dampfsperre. Bei Kaltwasser- und Kälteleitungen muss die Dämmung diffusionsdicht und an allen Stößen verklebt sein, weil schon kleine Lücken zu Tauwasser hinter der Dämmung führen.",
-  "related": [],
+  "definition": "**Kondensationsschutz** soll verhindern, dass sich auf kalten Oberflächen Tauwasser bildet, meist durch Dämmung mit durchgehender Dampfsperre. Bei Kaltwasser- und Kälteleitungen muss die Dämmung diffusionsdicht und an allen Stößen verklebt sein, weil schon kleine Lücken zu Tauwasser hinter der Dämmung führen.",
+  "related": [
+    "lexicon.taupunkt",
+    "lexicon.dampfsperre",
+    "lexicon.kondenswasser-an-kaltwasserrohr",
+    "lexicon.rohrdaemmung"
+  ],
   "tools": [
-    "tool.rohrdaemmung"
+    "tool.rohrdaemmung",
+    "tool.luftfeuchte"
   ]
 }

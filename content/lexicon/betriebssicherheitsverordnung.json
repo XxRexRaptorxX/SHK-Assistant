@@ -13,9 +13,13 @@
     "normen"
   ],
   "tags": ["planung"],
-  "definition": "Deutsche Verordnung mit Anforderungen an die sichere Bereitstellung und Benutzung von Arbeitsmitteln und bestimmten überwachungsbedürftigen Anlagen. Für konkrete Fälle ist die aktuelle Rechtslage maßgeblich.",
-  "related": [],
+  "definition": "Die **Betriebssicherheitsverordnung** (BetrSichV) ist eine deutsche Verordnung. Sie regelt, wie Arbeitsmittel und bestimmte überwachungsbedürftige Anlagen sicher bereitgestellt und benutzt werden. Für den Einzelfall gilt die aktuelle Rechtslage.",
+  "related": [
+    "lexicon.gefaehrdungsbeurteilung",
+    "lexicon.pruefmittel"
+  ],
   "tools": [
-    "tool.normenfinder"
+    "tool.normenfinder",
+    "tool.uvv-arbeiten"
   ]
 }

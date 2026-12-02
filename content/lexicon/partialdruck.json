@@ -14,9 +14,12 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "**Partialdruck** (Teildruck) ist der Anteil eines einzelnen Gases am Gesamtdruck eines Gasgemischs, z. B. der Wasserdampfteildruck in feuchtem Gas oder in Luft.",
+  "definition": "Der **Partialdruck** (Teildruck) ist der Anteil eines einzelnen Gases am Gesamtdruck eines Gasgemischs, z. B. der Wasserdampfteildruck in feuchtem Gas oder in Luft.",
   "related": [
-    "lexicon.druck"
+    "lexicon.druck",
+    "lexicon.dampfdruck",
+    "lexicon.luftfeuchtigkeit",
+    "lexicon.taupunkt"
   ],
   "formulas": [
     "formula.gastechnik.zustandszahl"

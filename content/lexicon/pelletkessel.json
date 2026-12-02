@@ -14,8 +14,14 @@
     "solar"
   ],
   "tags": ["heizung"],
-  "definition": "Wärmeerzeuger, der Holzpellets automatisch oder teilautomatisch verbrennt und die entstehende Wärme an ein Heizsystem abgibt. Die Pellets werden meist automatisch über Schnecke oder Saugsystem aus einem Lager zugeführt; die Asche muss je nach Gerät regelmäßig entleert werden.",
+  "definition": "Ein **Pelletkessel** verbrennt Holzpellets automatisch oder teilautomatisch und gibt die Wärme an ein Heizsystem ab. Die Pellets kommen meist automatisch über Schnecke oder Saugsystem aus einem Lager. Die Asche muss je nach Gerät regelmäßig geleert werden.",
   "related": [
-    "lexicon.holzpellet"
+    "lexicon.holzpellet",
+    "lexicon.rueckbrandsicherung-pellet",
+    "lexicon.pufferspeicher",
+    "lexicon.waermeerzeuger"
+  ],
+  "tools": [
+    "tool.brennstofflagerung"
   ]
 }

@@ -14,9 +14,15 @@
     "kaelte"
   ],
   "tags": ["klima", "kaelte"],
-  "definition": "Die **Jahresarbeitszahl** setzt die über einen betrachteten Zeitraum abgegebene Wärmeenergie ins Verhältnis zur dafür eingesetzten elektrischen Energie. Sie bildet den realen Betrieb über den Zeitraum ab und hängt unter anderem von Klima, Systemtemperaturen, Warmwasserbereitung und Hilfsenergien ab. Die Systemgrenze muss beim Vergleich von Angaben klar sein.",
+  "definition": "Die **Jahresarbeitszahl** (JAZ) setzt die über einen Zeitraum abgegebene Wärme ins Verhältnis zur dafür eingesetzten elektrischen Energie. Sie bildet den realen Betrieb über diesen Zeitraum ab und hängt unter anderem von Klima, Systemtemperaturen, Warmwasserbereitung und Hilfsenergie ab. Beim Vergleich von Angaben muss klar sein, welche Systemgrenze gilt.",
   "related": [
     "lexicon.waermepumpe",
-    "lexicon.waermepumpen-cop"
+    "lexicon.waermepumpen-cop",
+    "lexicon.cop",
+    "lexicon.scop",
+    "lexicon.hilfsenergie"
+  ],
+  "formulas": [
+    "formula.heizungstechnik.jahresarbeitszahl"
   ]
 }

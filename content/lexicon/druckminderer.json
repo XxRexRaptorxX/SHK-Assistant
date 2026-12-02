@@ -15,10 +15,12 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Ein **Druckminderer** reduziert einen höheren Eingangsdruck auf einen einstellbaren, niedrigeren Ausgangsdruck und hält diesen innerhalb seines Arbeitsbereichs möglichst konstant. In Trinkwasserinstallationen schützt er nachgeschaltete Bauteile und kann Druckschwankungen reduzieren. Einstellung, Einbauposition, Filterung und Wartung richten sich nach Herstellerangaben und Anlagenanforderungen.",
+  "definition": "Ein **Druckminderer** senkt einen höheren Eingangsdruck auf einen einstellbaren, niedrigeren Ausgangsdruck und hält diesen innerhalb seines Arbeitsbereichs möglichst konstant. In Trinkwasserinstallationen schützt er die Bauteile dahinter und kann Druckschwankungen dämpfen. Einstellung, Einbaulage, Filterung und Wartung richten sich nach Herstellerangaben und den Anforderungen der Anlage.",
   "related": [
     "lexicon.trinkwasserinstallation",
     "lexicon.druck",
-    "lexicon.fliessdruck"
+    "lexicon.fliessdruck",
+    "lexicon.druckminderer-trinkwasser",
+    "lexicon.ruhedruck"
   ]
 }

@@ -13,6 +13,11 @@
     "msr"
   ],
   "tags": ["allgemein"],
-  "definition": "Differenz zwischen Ein- und Ausschaltschwelle eines Reglers. Sie verhindert häufiges Umschalten bei kleinen Schwankungen des Messwerts.",
-  "related": []
+  "definition": "Die **Hysterese** ist der Abstand zwischen Ein- und Ausschaltschwelle eines Reglers. Sie verhindert, dass bei kleinen Schwankungen des Messwerts ständig umgeschaltet wird.",
+  "related": [
+    "lexicon.regler",
+    "lexicon.takten",
+    "lexicon.sollwert",
+    "lexicon.istwert"
+  ]
 }

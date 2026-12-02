@@ -15,9 +15,13 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Ein **Wasserzähler** misst das durchströmende Wasservolumen, beispielsweise zur Verbrauchserfassung oder Abrechnung. Bauarten können mechanisch oder elektronisch arbeiten. Einbaulage, Messbereich, zulässiger Durchfluss und Anforderungen an die Messstelle müssen zum Einsatz passen.",
+  "definition": "Ein **Wasserzähler** misst das durchfließende Wasservolumen, z. B. für Verbrauchserfassung oder Abrechnung. Es gibt mechanische und elektronische Bauarten. Einbaulage, Messbereich, zulässiger Durchfluss und die Anforderungen an die Messstelle müssen zum Einsatz passen.",
   "related": [
     "lexicon.volumenstrom",
-    "lexicon.trinkwasserinstallation"
+    "lexicon.trinkwasserinstallation",
+    "lexicon.wasserzaehler-q3",
+    "lexicon.wasserzaehlerbuegel",
+    "lexicon.wasserzaehler-fernauslesung",
+    "lexicon.hauswasserstation"
   ]
 }

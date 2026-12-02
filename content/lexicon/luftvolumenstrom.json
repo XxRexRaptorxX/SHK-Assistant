@@ -13,10 +13,18 @@
     "lueftung"
   ],
   "tags": ["lueftung"],
-  "definition": "Luftvolumen, das pro Zeiteinheit durch einen Kanal oder eine Öffnung strömt, beispielsweise in m³/h. Er ist Grundlage für die Auslegung von Ventilatoren, Kanälen und Luftdurchlässen und wird zum Beispiel mit Flügelrad-Anemometer oder Messtrichter gemessen.",
-  "related": [],
+  "definition": "Der **Luftvolumenstrom** ist das Luftvolumen, das pro Zeit durch einen Kanal oder eine Öffnung strömt, z. B. in m³/h. Nach ihm legt man Ventilatoren, Kanäle und Luftdurchlässe aus. Gemessen wird er z. B. mit Flügelrad-Anemometer oder Messtrichter.",
+  "related": [
+    "lexicon.luftwechselrate",
+    "lexicon.volumenstrommessung",
+    "lexicon.volumenstromregler",
+    "lexicon.ventilator"
+  ],
   "formulas": [
     "formula.lueftung.luftvolumenstrom",
     "formula.lueftung.luftwechselzahl"
+  ],
+  "converters": [
+    "converter.volumenstrom"
   ]
 }

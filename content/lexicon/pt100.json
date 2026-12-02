@@ -14,9 +14,14 @@
     "msr"
   ],
   "tags": ["strom"],
-  "definition": "Ein **Pt100** ist ein Widerstandstemperatursensor aus Platin mit einem Nennwiderstand von 100 Ω bei 0 °C. Sein elektrischer Widerstand steigt mit der Temperatur nach einer definierten Kennlinie. Messschaltung, Leitungswiderstand und Anschlussart beeinflussen die Genauigkeit.",
+  "definition": "Ein **Pt100** ist ein Widerstandstemperatursensor aus Platin mit einem Nennwiderstand von 100 Ω bei 0 °C. Sein Widerstand steigt mit der Temperatur nach einer festgelegten Kennlinie. Wie genau er misst, hängt von Messschaltung, Leitungswiderstand und Anschlussart ab.",
   "related": [
     "lexicon.temperaturfuehler",
-    "lexicon.ntc"
+    "lexicon.ntc",
+    "lexicon.temperaturkoeffizient",
+    "lexicon.sensor"
+  ],
+  "tools": [
+    "tool.temperaturfuehler"
   ]
 }

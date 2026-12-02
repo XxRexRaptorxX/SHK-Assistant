@@ -14,12 +14,15 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "**Kreisbogen** ist ein zusammenhängendes Teilstück einer Kreislinie zwischen zwei Punkten. Seine Länge (Bogenlänge) ergibt sich aus dem Durchmesser und dem zugehörigen Mittelpunktswinkel.",
+  "definition": "Ein **Kreisbogen** ist ein zusammenhängendes Stück der Kreislinie zwischen zwei Punkten. Seine Länge (Bogenlänge) ergibt sich aus dem Durchmesser und dem zugehörigen Mittelpunktswinkel.",
   "related": [
     "lexicon.kreis",
     "lexicon.winkel"
   ],
   "formulas": [
     "formula.geometrie.kreisbogen-laenge"
+  ],
+  "converters": [
+    "converter.winkel"
   ]
 }

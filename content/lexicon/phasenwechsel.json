@@ -14,11 +14,14 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Ein **Phasenwechsel** ist der Übergang eines Stoffes zwischen Aggregatzuständen, beispielsweise Schmelzen, Erstarren, Verdampfen oder Kondensieren. Dabei wird Wärme aufgenommen oder abgegeben, ohne dass sich die Temperatur eines reinen Stoffes während des idealisierten Phasenwechsels bei konstantem Druck ändern muss. Latente Wärme ist unter anderem für Kältekreisläufe und Wärmespeicherung bedeutsam.",
+  "definition": "Ein **Phasenwechsel** ist der Übergang eines Stoffes von einem Aggregatzustand in einen anderen, z. B. Schmelzen, Erstarren, Verdampfen oder Kondensieren. Dabei wird Wärme aufgenommen oder abgegeben, ohne dass sich die Temperatur eines reinen Stoffes im idealisierten Phasenwechsel bei konstantem Druck ändern muss. Diese latente Wärme ist unter anderem für Kältekreisläufe und Wärmespeicherung wichtig.",
   "related": [
     "lexicon.kondensat",
     "lexicon.kaeltemittel",
-    "lexicon.waermemenge"
+    "lexicon.waermemenge",
+    "lexicon.latente-waerme",
+    "lexicon.verdampfungswaerme",
+    "lexicon.schmelzwaerme"
   ],
   "formulas": [
     "formula.thermodynamik.schmelzwaerme",

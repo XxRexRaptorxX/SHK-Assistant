@@ -14,12 +14,14 @@
     "physik"
   ],
   "tags": ["heizung"],
-  "definition": "**Rohrreibungszahl** λ ist eine dimensionslose Kennzahl für den Reibungswiderstand einer Strömung in einem geraden Rohr. Sie hängt vom Rohr (Wandrauheit) und von der Strömung ab und wird für die Druckverlustberechnung nach Darcy-Weisbach gebraucht.",
+  "definition": "Die **Rohrreibungszahl** λ ist eine Kennzahl ohne Einheit für den Reibungswiderstand einer Strömung im geraden Rohr. Sie hängt vom Rohr (Wandrauheit) und von der Strömung ab. Man braucht sie für die Druckverlustberechnung nach Darcy-Weisbach.",
   "related": [
     "lexicon.druckverlust",
-    "lexicon.reynolds-zahl"
+    "lexicon.reynolds-zahl",
+    "lexicon.druckverlustberechnung"
   ],
   "formulas": [
-    "formula.hydraulik.druckverlust-rohr"
+    "formula.hydraulik.druckverlust-rohr",
+    "formula.hydraulik.reynolds-zahl"
   ]
 }

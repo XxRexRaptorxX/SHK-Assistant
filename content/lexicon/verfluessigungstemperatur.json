@@ -13,8 +13,12 @@
     "kaelte"
   ],
   "tags": ["kaelte"],
-  "definition": "Sättigungstemperatur des Kältemittels auf der Hochdruckseite während der Kondensation. Sie hängt vom Druck auf der Hochdruckseite ab und liegt über der Temperatur der Wärmesenke; ein hoher Wert senkt die Leistungszahl.",
-  "related": [],
+  "definition": "Die **Verflüssigungstemperatur** ist die Sättigungstemperatur des Kältemittels auf der Hochdruckseite, während es kondensiert. Sie hängt vom Druck auf der Hochdruckseite ab und liegt über der Temperatur der Wärmesenke. Je höher sie ist, desto niedriger ist die Leistungszahl.",
+  "related": [
+    "lexicon.verfluessiger",
+    "lexicon.verdampfungstemperatur",
+    "lexicon.temperaturhub-waermepumpe"
+  ],
   "tools": [
     "tool.kaeltemittel-dampfdruck"
   ]

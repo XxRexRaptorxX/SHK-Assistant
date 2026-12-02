@@ -14,10 +14,13 @@
     "kaelte"
   ],
   "tags": ["kaelte"],
-  "definition": "Die **Unterkühlung** ist die Differenz zwischen der Sättigungstemperatur bei einem gegebenen Druck und der tatsächlichen Temperatur einer Flüssigkeit unterhalb dieser Sättigungstemperatur. In Kälteanlagen wird sie häufig am Verflüssigerausgang betrachtet. Sie kann Hinweise auf Füllzustand und Wärmeübertragung geben, muss aber zusammen mit den übrigen Betriebsdaten bewertet werden.",
+  "definition": "Die **Unterkühlung** gibt an, um wie viel die tatsächliche Temperatur einer Flüssigkeit unter ihrer Sättigungstemperatur beim gegebenen Druck liegt. In Kälteanlagen betrachtet man sie meist am Verflüssigerausgang. Sie kann Hinweise auf Füllstand und Wärmeübertragung geben, muss aber zusammen mit den übrigen Betriebsdaten bewertet werden.",
   "related": [
     "lexicon.kaeltemittel",
-    "lexicon.verfluessiger"
+    "lexicon.verfluessiger",
+    "lexicon.kaeltemittelunterkuehlung",
+    "lexicon.ueberhitzung",
+    "lexicon.monteurhilfe"
   ],
   "tools": [
     "tool.kaeltemittel-dampfdruck"

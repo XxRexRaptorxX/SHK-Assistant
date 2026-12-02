@@ -14,13 +14,16 @@
     "msr"
   ],
   "tags": ["allgemein"],
-  "definition": "Ein **Außentemperaturfühler** misst die Außenlufttemperatur und liefert bei witterungsgeführten Heizungsregelungen eine wichtige Eingangsgröße. Der Montageort muss direkte Sonneneinstrahlung, Abluft, lokale Wärmequellen und starke Abschirmung möglichst vermeiden. Fehlerhafte Positionierung kann zu unpassender Heizkurvenführung führen.",
+  "definition": "Der **Außentemperaturfühler** misst die Außenlufttemperatur und liefert damit eine wichtige Eingangsgröße für witterungsgeführte Heizungsregelungen. Am Montageort sollte er möglichst keine direkte Sonne, keine Abluft, keine Wärmequelle in der Nähe und keine starke Abschirmung haben. Sitzt er falsch, führt die Regelung die Heizkurve unpassend.",
   "related": [
     "lexicon.temperaturfuehler",
     "lexicon.heizkurve",
-    "lexicon.regelungstechnik"
+    "lexicon.regelungstechnik",
+    "lexicon.witterungsgefuehrte-regelung"
   ],
   "tools": [
-    "tool.kabelarten"
+    "tool.kabelarten",
+    "tool.heizkurve",
+    "tool.temperaturfuehler"
   ]
 }

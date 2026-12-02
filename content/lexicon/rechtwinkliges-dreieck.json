@@ -15,12 +15,19 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "**Rechtwinkliges Dreieck** ist ein Dreieck mit einem rechten Winkel (90°). Die beiden Seiten am rechten Winkel heißen **Katheten**, die längste Seite gegenüber dem rechten Winkel heißt **Hypotenuse**. Nach dem Satz des Pythagoras gilt a² + b² = c².",
+  "definition": "Ein **rechtwinkliges Dreieck** hat einen rechten Winkel (90°). Die beiden Seiten am rechten Winkel heißen **Katheten**, die längste Seite gegenüber heißt **Hypotenuse**. Nach dem Satz des Pythagoras gilt a² + b² = c².",
   "related": [
     "lexicon.winkel"
   ],
   "formulas": [
     "formula.geometrie.pythagoras-hypotenuse",
-    "formula.geometrie.pythagoras-kathete"
+    "formula.geometrie.pythagoras-kathete",
+    "formula.geometrie.winkelfunktion-sinus",
+    "formula.geometrie.winkelfunktion-kosinus",
+    "formula.geometrie.winkelfunktion-tangens",
+    "formula.geometrie.gehrung-schraege"
+  ],
+  "tools": [
+    "tool.daemmung-schnittwinkel"
   ]
 }

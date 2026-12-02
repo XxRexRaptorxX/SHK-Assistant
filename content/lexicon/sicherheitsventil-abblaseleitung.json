@@ -13,6 +13,10 @@
     "normen"
   ],
   "tags": ["planung"],
-  "definition": "Leitung, die das beim Ansprechen eines Sicherheitsventils austretende Medium zu einer sicheren Stelle führt. Sie darf die Schutzfunktion nicht beeinträchtigen.",
-  "related": []
+  "definition": "Die **Abblaseleitung des Sicherheitsventils** führt das Medium, das beim Ansprechen austritt, an eine sichere Stelle. Sie darf die Schutzfunktion des Ventils nicht beeinträchtigen.",
+  "related": [
+    "lexicon.sicherheitsventil",
+    "lexicon.sicherheitsventil-tropft",
+    "lexicon.freier-auslauf"
+  ]
 }

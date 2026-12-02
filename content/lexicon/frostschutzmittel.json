@@ -14,10 +14,13 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Ein **Frostschutzmittel** senkt den Gefrierpunkt einer Flüssigkeit oder bietet über andere Mechanismen Frostschutz. In geschlossenen Solar- und Solekreisen werden geeignete Wasser-Glykol-Gemische eingesetzt; Art und Konzentration müssen mit Anlagenmaterialien und Herstelleranforderungen kompatibel sein. Zu hohe Konzentrationen können Wärmeübertragung und Pumpenbetrieb verschlechtern.",
+  "definition": "Ein **Frostschutzmittel** senkt den Gefrierpunkt einer Flüssigkeit oder schützt auf anderem Weg vor Frost. In geschlossenen Solar- und Solekreisen setzt man geeignete Wasser-Glykol-Gemische ein. Art und Konzentration müssen zu den Werkstoffen der Anlage und den Herstelleranforderungen passen. Zu hoch konzentriert, verschlechtert es Wärmeübertragung und Pumpenbetrieb.",
   "related": [
     "lexicon.solarthermie",
     "lexicon.sole-wasser-waermepumpe",
-    "lexicon.waermetraeger"
+    "lexicon.waermetraeger",
+    "lexicon.sole",
+    "lexicon.solekonzentration",
+    "lexicon.frostschutz"
   ]
 }

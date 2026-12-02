@@ -15,14 +15,20 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Die **Heizlast** ist die erforderliche Wärmeleistung, mit der ein Gebäude oder Raum bei festgelegten Auslegungsbedingungen seine Solltemperatur halten kann. Sie wird insbesondere durch Transmissionswärmeverluste, Lüftungswärmeverluste und die Auslegungs-Außentemperatur bestimmt. Die Heizlast ist eine zentrale Grundlage für die Dimensionierung des Wärmeerzeugers und der Heizflächen.",
+  "definition": "Die **Heizlast** ist die Wärmeleistung, die ein Gebäude oder Raum unter festgelegten Auslegungsbedingungen braucht, um seine Solltemperatur zu halten. Sie ergibt sich vor allem aus Transmissions- und Lüftungswärmeverlusten und der Auslegungsaußentemperatur. Nach ihr werden Wärmeerzeuger und Heizflächen bemessen.",
   "related": [
     "lexicon.waermeleistung",
     "lexicon.heizflaeche",
     "lexicon.vorlauftemperatur",
-    "lexicon.waermepumpe"
+    "lexicon.waermepumpe",
+    "lexicon.heizlastberechnung",
+    "lexicon.din-en-12831",
+    "lexicon.transmissionswaermeverlust",
+    "lexicon.lueftungswaermeverlust",
+    "lexicon.waermebedarf-versus-heizlast"
   ],
   "tools": [
-    "tool.heizlast"
+    "tool.heizlast",
+    "tool.waermepumpe-bivalenzpunkt"
   ]
 }

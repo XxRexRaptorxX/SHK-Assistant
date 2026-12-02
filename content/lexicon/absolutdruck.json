@@ -13,6 +13,14 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Druck bezogen auf das absolute Vakuum als Nullpunkt. Er kann nicht negativ werden und ergibt sich aus Überdruck plus Umgebungsluftdruck; Manometer zeigen dagegen meist den Überdruck an.",
-  "related": []
+  "definition": "Der **Absolutdruck** ist der Druck bezogen auf das absolute Vakuum als Nullpunkt. Er kann nicht negativ werden und ergibt sich aus Überdruck plus Umgebungsluftdruck. Manometer zeigen dagegen meist den Überdruck an.",
+  "related": [
+    "lexicon.ueberdruck",
+    "lexicon.relativdruck",
+    "lexicon.luftdruck",
+    "lexicon.manometer"
+  ],
+  "converters": [
+    "converter.druck"
+  ]
 }

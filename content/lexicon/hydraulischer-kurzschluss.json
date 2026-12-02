@@ -13,6 +13,10 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Unerwünschter Strömungsweg mit geringem Widerstand, über den Medium einen Teil des vorgesehenen Kreislaufs umgeht. Dadurch können Wärmeverteilung und Regelung beeinträchtigt werden.",
-  "related": []
+  "definition": "Ein **hydraulischer Kurzschluss** ist ein unerwünschter Strömungsweg mit geringem Widerstand, über den das Medium einen Teil des vorgesehenen Kreislaufs umgeht. Das kann Wärmeverteilung und Regelung beeinträchtigen.",
+  "related": [
+    "lexicon.hydraulische-weiche-anschlussfehler",
+    "lexicon.hydraulischer-abgleich",
+    "lexicon.ueberstroemventil"
+  ]
 }

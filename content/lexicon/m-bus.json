@@ -11,6 +11,10 @@
     "msr"
   ],
   "tags": ["strom"],
-  "definition": "Kommunikationsstandard für die Fernauslesung von Verbrauchszählern, beispielsweise Wasser-, Wärme- oder Gaszählern. Er ist in EN 13757 genormt; neben der Kabelvariante gibt es die Funkvariante wireless M-Bus.",
-  "related": []
+  "definition": "**M-Bus** ist ein Kommunikationsstandard für die Fernauslesung von Verbrauchszählern, z. B. für Wasser, Wärme oder Gas. Er ist in EN 13757 genormt; neben der Kabelvariante gibt es die Funkvariante wireless M-Bus.",
+  "related": [
+    "lexicon.bus-system",
+    "lexicon.wasserzaehler-fernauslesung",
+    "lexicon.waermemengenzaehler"
+  ]
 }

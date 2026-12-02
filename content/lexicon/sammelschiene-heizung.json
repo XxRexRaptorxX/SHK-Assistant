@@ -16,10 +16,12 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Ein **Heizungsverteiler** verteilt den Wärmeträger auf mehrere Heizkreise oder Heizflächen und führt ihn wieder zusammen. Bei Flächenheizungen enthält der Verteiler oft Durchflussanzeigen, voreinstellbare Ventile und Entlüftungs- beziehungsweise Füll-/Entleeranschlüsse. Die einzelnen Kreise müssen entsprechend Auslegung eingestellt und hydraulisch abgeglichen werden.",
+  "definition": "Ein **Heizungsverteiler** verteilt den Wärmeträger auf mehrere Heizkreise oder Heizflächen und führt ihn wieder zusammen. Bei Flächenheizungen hat er oft Durchflussanzeigen, voreinstellbare Ventile und Anschlüsse zum Entlüften, Füllen und Entleeren. Die einzelnen Kreise müssen nach der Auslegung eingestellt und hydraulisch abgeglichen werden.",
   "related": [
     "lexicon.heizkreis",
     "lexicon.hydraulischer-abgleich",
-    "lexicon.volumenstrom"
+    "lexicon.volumenstrom",
+    "lexicon.heizkreisverteiler",
+    "lexicon.fussbodenheizung"
   ]
 }

@@ -13,6 +13,9 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Sicherung durch eine physische Trennung zwischen Trinkwasserzufluss und nachgeschaltetem Wasser beziehungsweise Medium. Die Ausführung muss der passenden Normklassifikation entsprechen.",
-  "related": []
+  "definition": "Der **freie Auslauf** ist eine Sicherung durch räumliche Trennung zwischen Trinkwasserzulauf und dem nachgeschalteten Wasser bzw. Medium. Die Ausführung muss der passenden Klassifizierung nach Norm entsprechen.",
+  "related": [
+    "lexicon.freier-auslauf-trinkwasser",
+    "lexicon.fluessigkeitskategorie-trinkwasser"
+  ]
 }

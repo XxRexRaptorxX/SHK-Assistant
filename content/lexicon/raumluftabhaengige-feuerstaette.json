@@ -13,6 +13,13 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "Feuerstätte, die ihre Verbrennungsluft aus dem Aufstellraum oder einem damit verbundenen Luftverbund bezieht. Der Aufstellraum braucht dann ausreichend Verbrennungsluft; Abluftanlagen wie Dunstabzugshauben können den sicheren Betrieb gefährden, wenn sie Unterdruck erzeugen.",
-  "related": []
+  "definition": "Eine **raumluftabhängige Feuerstätte** bezieht ihre Verbrennungsluft aus dem Aufstellraum oder einem damit verbundenen Luftverbund. Der Aufstellraum braucht dann ausreichend Verbrennungsluft. Abluftanlagen wie Dunstabzugshauben können den sicheren Betrieb gefährden, wenn sie Unterdruck erzeugen.",
+  "related": [
+    "lexicon.raumluftunabhaengige-feuerstaette",
+    "lexicon.verbrennungsluft"
+  ],
+  "tools": [
+    "tool.verbrennungsluft",
+    "tool.heizraum"
+  ]
 }

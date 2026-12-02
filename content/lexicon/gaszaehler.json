@@ -15,13 +15,17 @@
     "msr"
   ],
   "tags": ["heizung"],
-  "definition": "Ein **Gaszähler** misst das durchströmende Gasvolumen unter den jeweiligen Messbedingungen. Für Abrechnung und Energieberechnung können zusätzlich Zustandsgrößen oder Umrechnungsfaktoren relevant sein. Zählerart, Messbereich und Einbau müssen zum Versorgungsnetz und den geltenden Vorgaben passen.",
+  "definition": "Der **Gaszähler** misst das durchströmende Gasvolumen unter den jeweiligen Messbedingungen. Für Abrechnung und Energieberechnung können zusätzlich Zustandsgrößen oder Umrechnungsfaktoren nötig sein. Zählerart, Messbereich und Einbau müssen zum Versorgungsnetz und den geltenden Vorgaben passen.",
   "related": [
     "lexicon.gasinstallation",
-    "lexicon.brennstoff"
+    "lexicon.brennstoff",
+    "lexicon.zustandszahl",
+    "lexicon.erdgas",
+    "lexicon.normzustand"
   ],
   "formulas": [
     "formula.gastechnik.energiemenge-gas",
-    "formula.gastechnik.gasleistung-zaehler"
+    "formula.gastechnik.gasleistung-zaehler",
+    "formula.gastechnik.zustandszahl"
   ]
 }

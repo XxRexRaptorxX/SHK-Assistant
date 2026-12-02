@@ -11,6 +11,10 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Eine hydraulische Weiche entkoppelt Kreise, ersetzt aber nicht automatisch die korrekte Dimensionierung und Einregulierung der Verbraucherkreise. Ohne Abgleich können einzelne Heizflächen trotz Weiche unter- oder überversorgt sein.",
-  "related": []
+  "definition": "Eine **hydraulische Weiche** entkoppelt Kreise, ersetzt aber **nicht** die richtige Bemessung und Einregulierung der Verbraucherkreise, also den **hydraulischen Abgleich**. Ohne Abgleich können einzelne Heizflächen trotz Weiche zu wenig oder zu viel Wasser bekommen.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulischer-abgleich",
+    "lexicon.hydraulische-weiche-einregulierung"
+  ]
 }

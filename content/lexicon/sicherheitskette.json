@@ -12,6 +12,11 @@
     "normen"
   ],
   "tags": ["strom", "planung"],
-  "definition": "Verknüpfung sicherheitsrelevanter Schalt- und Überwachungselemente, deren Zustand die Betriebsfreigabe oder Abschaltung eines Geräts bestimmt. Typische Glieder sind Sicherheitstemperaturbegrenzer, Wassermangelsicherung, Abgasüberwachung und Flammenüberwachung; öffnet ein Glied, schaltet das Gerät ab.",
-  "related": []
+  "definition": "Die **Sicherheitskette** verknüpft die sicherheitsrelevanten Schalt- und Überwachungselemente eines Geräts; ihr Zustand entscheidet, ob es betrieben werden darf oder abgeschaltet wird. Typische Glieder sind Sicherheitstemperaturbegrenzer, Wassermangelsicherung, Abgasüberwachung und Flammenüberwachung. Öffnet ein Glied, schaltet das Gerät ab.",
+  "related": [
+    "lexicon.sicherheitstemperaturbegrenzer",
+    "lexicon.flammenueberwachung",
+    "lexicon.sicherer-zustand",
+    "lexicon.feuerungsautomat"
+  ]
 }

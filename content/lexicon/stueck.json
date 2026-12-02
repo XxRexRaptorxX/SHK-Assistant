@@ -14,8 +14,14 @@
     "einheiten"
   ],
   "tags": ["allgemein"],
-  "definition": "**Stück** (Stk.) ist eine Einheit für Stückzahlen. Bezugseinheit der Stückmaße; Paar, Dutzend, Schock und Gros sind Vielfache davon.",
+  "definition": "**Stück** (Stk.) ist eine Einheit für Stückzahlen und die Bezugsgröße der Stückmaße. Paar, Dutzend, Schock und Gros sind Vielfache davon.",
   "related": [
-    "lexicon.dutzend"
+    "lexicon.dutzend",
+    "lexicon.paar",
+    "lexicon.schock",
+    "lexicon.gros"
+  ],
+  "converters": [
+    "converter.stueckmass"
   ]
 }

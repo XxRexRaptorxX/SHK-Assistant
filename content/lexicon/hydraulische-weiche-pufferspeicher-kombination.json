@@ -12,6 +12,10 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Eine Kombination aus Weiche und Pufferspeicher ist möglich, wenn sowohl Wärmespeicherung als auch hydraulische Entkopplung benötigt und passend ausgelegt werden. Ein Pufferspeicher mit vier Anschlüssen kann die Aufgabe der Weiche auch allein übernehmen; eine zusätzliche Weiche ist dann meist nicht nötig.",
-  "related": []
+  "definition": "**Hydraulische Weiche und Pufferspeicher** lassen sich kombinieren, wenn sowohl Wärmespeicherung als auch hydraulische Entkopplung gebraucht und passend ausgelegt werden. Ein Pufferspeicher mit vier Anschlüssen kann die Aufgabe der Weiche auch allein übernehmen; eine zusätzliche Weiche ist dann meist nicht nötig.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.pufferspeicher",
+    "lexicon.hydraulische-weiche-gegenueber-pufferspeicher"
+  ]
 }

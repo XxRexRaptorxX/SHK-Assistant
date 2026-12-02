@@ -14,12 +14,15 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Ein **Wärmetauscher** überträgt Wärme zwischen zwei Medien, die je nach Bauart direkt oder durch eine Trennwand getrennt sind. Beispiele sind Plattenwärmetauscher, Rohrbündelwärmetauscher und Luftregister. Wärmeübertragungsleistung, Druckverlust, Werkstoffverträglichkeit und Reinigbarkeit beeinflussen die Auswahl.",
+  "definition": "Ein **Wärmetauscher** überträgt Wärme zwischen zwei Medien, die je nach Bauart direkt oder durch eine Trennwand voneinander getrennt sind. Beispiele sind Plattenwärmetauscher, Rohrbündelwärmetauscher und Luftregister. Ausgewählt wird nach Übertragungsleistung, Druckverlust, Werkstoffverträglichkeit und Reinigbarkeit.",
   "related": [
     "lexicon.waermeuebertragung",
     "lexicon.verfluessiger",
     "lexicon.verdampfer",
-    "lexicon.waermerueckgewinnung"
+    "lexicon.waermerueckgewinnung",
+    "lexicon.waermeuebertrager",
+    "lexicon.plattenwaermeuebertrager",
+    "lexicon.waermeuebertrager-verschmutzung"
   ],
   "formulas": [
     "formula.heizungstechnik.logarithmische-temperaturdifferenz"

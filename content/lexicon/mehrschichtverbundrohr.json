@@ -15,10 +15,15 @@
     "werkstoffe"
   ],
   "tags": ["allgemein"],
-  "definition": "Ein **Mehrschichtverbundrohr** besteht aus mehreren verbundenen Materialschichten, häufig Kunststoff innen und außen mit einer metallischen Zwischenschicht. Diese Bauart kann Formstabilität mit Korrosionsbeständigkeit und reduzierter Sauerstoffdiffusion verbinden. Zulässige Medien, Temperaturen, Drücke, Biegeradien und Verbindungssysteme sind produktspezifisch.",
+  "definition": "Ein **Mehrschichtverbundrohr** besteht aus mehreren fest verbundenen Materialschichten, häufig innen und außen Kunststoff mit einer Metallschicht dazwischen. Diese Bauart kann Formstabilität, Korrosionsbeständigkeit und geringe Sauerstoffdiffusion vereinen. Zulässige Medien, Temperaturen, Drücke, Biegeradien und Verbindungssysteme hängen vom Produkt ab.",
   "related": [
     "lexicon.rohrleitung",
     "lexicon.pressfitting",
-    "lexicon.rohrdaemmung"
+    "lexicon.rohrdaemmung",
+    "lexicon.pe-x"
+  ],
+  "tools": [
+    "tool.rohrwerkstoffe",
+    "tool.rohrschellenabstand"
   ]
 }

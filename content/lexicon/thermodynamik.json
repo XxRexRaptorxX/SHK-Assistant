@@ -13,6 +13,11 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Teilgebiet der Physik, das Wärme, Arbeit, Energie und Zustandsänderungen von Stoffen untersucht. Für die SHK-Technik wichtig sind vor allem die Hauptsätze, Zustandsänderungen und Kreisprozesse, etwa in Wärmepumpen und Kältemaschinen.",
-  "related": []
+  "definition": "Die **Thermodynamik** ist das Teilgebiet der Physik, das sich mit Wärme, Arbeit, Energie und den Zustandsänderungen von Stoffen befasst. Für die SHK-Technik sind vor allem die Hauptsätze, Zustandsänderungen und Kreisprozesse wichtig, etwa in Wärmepumpen und Kältemaschinen.",
+  "related": [
+    "lexicon.enthalpie",
+    "lexicon.waermemenge",
+    "lexicon.kaeltekreislauf",
+    "lexicon.phasenwechsel"
+  ]
 }

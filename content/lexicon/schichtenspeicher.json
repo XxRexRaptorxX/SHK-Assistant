@@ -15,9 +15,12 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Ein **Schichtenspeicher** ist ein Wärmespeicher, der Wasser möglichst stabil nach Temperatur geschichtet hält: heißes Wasser oben, kühleres unten. Eine stabile Schichtung kann die nutzbare Temperaturqualität verbessern. Ladeeinrichtungen führen das Wasser in der Höhe passender Temperatur ein, ohne die Schichten zu verwirbeln. Einströmgeschwindigkeit, Anschlusshöhen und interne Strömungsführung beeinflussen die Schichtung.",
+  "definition": "Ein **Schichtenspeicher** hält das Wasser möglichst stabil nach Temperatur geschichtet: heißes Wasser oben, kühleres unten. Eine stabile Schichtung kann die nutzbare Temperatur verbessern. Ladeeinrichtungen leiten das Wasser auf der Höhe mit passender Temperatur ein, ohne die Schichten zu verwirbeln. Einströmgeschwindigkeit, Anschlusshöhen und Strömungsführung im Speicher beeinflussen die Schichtung.",
   "related": [
     "lexicon.pufferspeicher",
-    "lexicon.solarthermie"
+    "lexicon.solarthermie",
+    "lexicon.pufferspeicherladung",
+    "lexicon.kombispeicher",
+    "lexicon.hygienespeicher"
   ]
 }

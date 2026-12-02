@@ -14,10 +14,12 @@
     "normen"
   ],
   "tags": ["sanitaer", "trinkwasser", "planung"],
-  "definition": "Eine **Sicherheitsarmatur** erfüllt eine Schutzfunktion, indem sie einen gefährlichen Zustand begrenzt oder verhindert, beispielsweise Überdruck oder Rückfluss. Der Begriff ist allgemein; die konkrete Funktion muss über den Bauteiltyp und dessen Zulassung bestimmt werden. Auswahl, Prüfung und Einbau richten sich nach der jeweiligen Anlage und den technischen Regeln.",
+  "definition": "Eine **Sicherheitsarmatur** hat eine Schutzfunktion: Sie begrenzt oder verhindert einen gefährlichen Zustand wie Überdruck oder Rückfluss. Der Begriff ist allgemein; welche Funktion eine Armatur konkret hat, ergibt sich aus Bauteiltyp und Zulassung. Auswahl, Prüfung und Einbau richten sich nach der Anlage und den technischen Regeln.",
   "related": [
     "lexicon.sicherheitsventil",
     "lexicon.rueckflussverhinderer",
-    "lexicon.systemtrenner"
+    "lexicon.systemtrenner",
+    "lexicon.sicherheitsgruppe",
+    "lexicon.fluessigkeitskategorie-trinkwasser"
   ]
 }

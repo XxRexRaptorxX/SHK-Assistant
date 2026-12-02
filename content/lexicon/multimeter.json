@@ -14,9 +14,15 @@
     "msr"
   ],
   "tags": ["strom"],
-  "definition": "Messgerät für mehrere elektrische Größen, mindestens Spannung und Strom, meist auch Widerstand. In der SHK-Technik dient es zum Beispiel zum Prüfen von Fühlern, Sicherungen und Spannungen; für Messungen an Netzspannung muss es die passende Messkategorie haben, etwa CAT III.",
+  "definition": "Ein **Multimeter** misst mehrere elektrische Größen, mindestens Spannung und Strom, meist auch Widerstand. In der SHK-Technik prüft man damit z. B. Fühler, Sicherungen und Spannungen. Für Messungen an Netzspannung muss es die passende Messkategorie haben, etwa CAT III.",
   "related": [
     "lexicon.elektrische-spannung",
-    "lexicon.elektrischer-widerstand"
+    "lexicon.elektrischer-widerstand",
+    "lexicon.spannungspruefer",
+    "lexicon.elektrische-stromstaerke",
+    "lexicon.fehlersuche"
+  ],
+  "tools": [
+    "tool.temperaturfuehler"
   ]
 }

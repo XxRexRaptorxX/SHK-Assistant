@@ -11,6 +11,10 @@
     "abwasser"
   ],
   "tags": ["sanitaer", "abwasser"],
-  "definition": "Klappe oder Rückstausicherung, die den Rückfluss von Abwasser bei Rückstau begrenzen soll. Sie darf nur in dafür geeigneten Fällen nach den geltenden Regeln eingesetzt werden.",
-  "related": []
+  "definition": "Die **Rückstauschutzklappe** ist eine Klappe bzw. Rückstausicherung, die den Rückfluss von Abwasser bei Rückstau begrenzen soll. Sie darf nur in geeigneten Fällen nach den geltenden Regeln eingesetzt werden.",
+  "related": [
+    "lexicon.rueckstauverschluss",
+    "lexicon.rueckstausicherung",
+    "lexicon.rueckstauebene"
+  ]
 }

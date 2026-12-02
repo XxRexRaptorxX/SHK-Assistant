@@ -15,6 +15,9 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Armatur, die den Durchfluss nur in einer vorgesehenen Richtung zulässt und Rückströmung automatisch verhindert. Es öffnet durch den Strömungsdruck und schließt selbsttätig, zum Beispiel über eine Feder; in der Trinkwasserinstallation wird meist ein prüfbarer Rückflussverhinderer verwendet.",
-  "related": []
+  "definition": "Ein **Rückschlagventil** lässt den Durchfluss nur in einer Richtung zu und verhindert Rückströmung selbsttätig. Es öffnet durch den Strömungsdruck und schließt von selbst, z. B. über eine Feder. In der Trinkwasserinstallation verwendet man meist einen prüfbaren Rückflussverhinderer.",
+  "related": [
+    "lexicon.rueckflussverhinderer",
+    "lexicon.schwerkraftbremse"
+  ]
 }

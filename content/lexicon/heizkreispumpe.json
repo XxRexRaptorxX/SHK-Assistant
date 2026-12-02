@@ -15,11 +15,18 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Eine **Heizkreispumpe** fördert Heizungswasser durch den zugehörigen Heizkreis und überwindet dabei die hydraulischen Widerstände. Sie muss zum erforderlichen Volumenstrom und Druckverlust passen. Eine passend ausgelegte, korrekt geregelte Hocheffizienzpumpe kann den elektrischen Hilfsenergiebedarf verringern.",
+  "definition": "Die **Heizkreispumpe** fördert das Heizungswasser durch ihren Heizkreis und überwindet dabei die hydraulischen Widerstände. Sie muss zum nötigen Volumenstrom und zum Druckverlust passen. Eine passend ausgelegte und richtig geregelte Hocheffizienzpumpe kann den Hilfsstrombedarf senken.",
   "related": [
     "lexicon.umwaelzpumpe",
     "lexicon.volumenstrom",
     "lexicon.druckverlust",
-    "lexicon.heizkreis"
+    "lexicon.heizkreis",
+    "lexicon.drehzahlgeregelte-pumpe",
+    "lexicon.pumpenkennlinie",
+    "lexicon.hilfsenergie"
+  ],
+  "formulas": [
+    "formula.heizungstechnik.volumenstrom-aus-waermeleistung",
+    "formula.hydraulik.pumpe-foerderhoehe"
   ]
 }

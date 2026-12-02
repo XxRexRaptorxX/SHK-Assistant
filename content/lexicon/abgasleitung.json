@@ -14,10 +14,16 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "Eine **Abgasleitung** führt Abgase von einer Feuerstätte zum vorgesehenen Auslass. Sie muss zum Gerät, zur Abgastemperatur, zum Druckbetrieb und gegebenenfalls zum feuchten beziehungsweise kondensierenden Betrieb passen. Planung, Montage und Prüfung richten sich nach geltenden Vorschriften und Herstellerunterlagen.",
+  "definition": "Eine **Abgasleitung** führt die Abgase einer Feuerstätte zum vorgesehenen Auslass. Sie muss zum Gerät, zur Abgastemperatur und zum Druckbetrieb passen, bei Brennwertgeräten auch zum feuchten, kondensierenden Betrieb. Planung, Montage und Prüfung richten sich nach den geltenden Vorschriften und den Herstellerunterlagen.",
   "related": [
     "lexicon.abgas",
     "lexicon.schornstein",
-    "lexicon.kondensat"
+    "lexicon.kondensat",
+    "lexicon.abgasanlage",
+    "lexicon.luft-abgas-system"
+  ],
+  "tools": [
+    "tool.abgasanlagen-arten",
+    "tool.abstaende-abgasanlage"
   ]
 }

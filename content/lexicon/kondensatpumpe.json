@@ -14,6 +14,10 @@
     "abwasser"
   ],
   "tags": ["heizung", "sanitaer", "abwasser"],
-  "definition": "Pumpe, die anfallendes Kondenswasser aus einem Gerät zu einem geeigneten Ablauf fördert. Sie schaltet meist über einen Schwimmer selbsttätig ein und wird bei Klima- und Brennwertgeräten eingesetzt, wenn kein Gefälle zum Ablauf vorhanden ist.",
-  "related": []
+  "definition": "Eine **Kondensatpumpe** fördert anfallendes Kondenswasser aus einem Gerät zu einem geeigneten Ablauf. Meist schaltet sie über einen Schwimmer selbst ein. Eingesetzt wird sie bei Klima- und Brennwertgeräten, wenn es kein Gefälle zum Ablauf gibt.",
+  "related": [
+    "lexicon.kondensathebeanlage",
+    "lexicon.kondensatablauf",
+    "lexicon.kondensat"
+  ]
 }

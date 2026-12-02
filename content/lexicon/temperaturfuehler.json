@@ -14,14 +14,18 @@
     "msr"
   ],
   "tags": ["strom"],
-  "definition": "Ein **Temperaturfühler** erfasst eine Temperatur und stellt ein elektrisches oder mechanisches Signal für Anzeige, Überwachung oder Regelung bereit. Bauarten unterscheiden sich unter anderem in Messprinzip, Genauigkeit, Ansprechzeit und Messbereich. Montageort und thermischer Kontakt müssen zur Messaufgabe passen.",
+  "definition": "Ein **Temperaturfühler** erfasst eine Temperatur und liefert ein elektrisches oder mechanisches Signal für Anzeige, Überwachung oder Regelung. Die Bauarten unterscheiden sich unter anderem in Messprinzip, Genauigkeit, Ansprechzeit und Messbereich. Montageort und thermischer Kontakt müssen zur Messaufgabe passen.",
   "related": [
     "lexicon.regelungstechnik",
     "lexicon.aussentemperaturfuehler",
     "lexicon.pt100",
-    "lexicon.ntc"
+    "lexicon.ntc",
+    "lexicon.tauchhuelse",
+    "lexicon.anlegefuehler",
+    "lexicon.sensor"
   ],
   "tools": [
-    "tool.kabelarten"
+    "tool.kabelarten",
+    "tool.temperaturfuehler"
   ]
 }

@@ -11,6 +11,11 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Position der Weiche im Hydraulikschema, die sich aus dem Anlagenkonzept ergibt. In der Regel sitzt sie senkrecht zwischen Wärmeerzeuger und Heizkreisverteiler, damit sich Luft oben und Schlamm unten sammeln kann.",
-  "related": []
+  "definition": "Wo die **hydraulische Weiche** im Hydraulikschema **sitzt**, ergibt sich aus dem Anlagenkonzept. In der Regel steht sie senkrecht zwischen Wärmeerzeuger und Heizkreisverteiler, damit sich Luft oben und Schlamm unten sammeln kann.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-weiche-schema",
+    "lexicon.hydraulische-weiche-entluefter",
+    "lexicon.hydraulische-weiche-entleerung"
+  ]
 }

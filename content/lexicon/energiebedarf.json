@@ -14,6 +14,11 @@
     "physik"
   ],
   "tags": ["planung"],
-  "definition": "Berechnete Energiemenge, die für einen festgelegten Zweck unter definierten Annahmen benötigt wird. Er wird zum Beispiel im Energieausweis als End- oder Primärenergiebedarf angegeben und ist vom gemessenen Energieverbrauch zu unterscheiden.",
-  "related": []
+  "definition": "Der **Energiebedarf** ist die berechnete Energiemenge, die für einen festgelegten Zweck unter bestimmten Annahmen gebraucht wird. Im Energieausweis steht er z. B. als End- oder Primärenergiebedarf. Mit dem gemessenen Energieverbrauch ist er nicht gleichzusetzen.",
+  "related": [
+    "lexicon.energieausweis",
+    "lexicon.endenergie",
+    "lexicon.primaerenergie",
+    "lexicon.waermebedarf-versus-energieverbrauch"
+  ]
 }

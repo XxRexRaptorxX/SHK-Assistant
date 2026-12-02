@@ -13,6 +13,13 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Anlage zur Verringerung der Wasserhärte, häufig durch Ionenaustausch. Sie wird meist nach Wasserzähler und Filter eingebaut und braucht regelmäßige Wartung und Regeneriersalz; eine Verschneideeinrichtung stellt die gewünschte Resthärte ein.",
-  "related": []
+  "definition": "Eine **Wasserenthärtungsanlage** senkt die Wasserhärte, häufig durch Ionenaustausch. Meist sitzt sie hinter Wasserzähler und Filter und braucht regelmäßige Wartung und Regeneriersalz. Über eine Verschneideeinrichtung stellt man die gewünschte Resthärte ein.",
+  "related": [
+    "lexicon.enthaertungsanlage",
+    "lexicon.wasserenthaertung",
+    "lexicon.ionenaustauscher"
+  ],
+  "converters": [
+    "converter.wasserhaerte"
+  ]
 }

@@ -13,6 +13,12 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Heizkreis, dessen Vorlauftemperatur durch Mischen von heißem Vorlaufwasser mit kühlerem Rücklaufwasser geregelt wird. Häufig kommt dafür ein Dreiwege- oder Vierwegemischer zum Einsatz.",
-  "related": []
+  "definition": "Ein **Mischerkreis** ist ein Heizkreis, dessen Vorlauftemperatur geregelt wird, indem heißes Vorlaufwasser mit kühlerem Rücklaufwasser gemischt wird. Meist sitzt dafür ein Dreiwege- oder Vierwegemischer im Kreis.",
+  "related": [
+    "lexicon.mischer",
+    "lexicon.dreiwege-mischer",
+    "lexicon.heizkreis",
+    "lexicon.vorlauftemperatur",
+    "lexicon.vierwegeventil"
+  ]
 }

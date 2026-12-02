@@ -13,6 +13,10 @@
     "lueftung"
   ],
   "tags": ["lueftung"],
-  "definition": "Specific Fan Power: spezifische Ventilatorleistung, häufig angegeben als elektrische Leistung pro gefördertem Luftvolumenstrom. Die Einheit ist W/(m³/s); kleine Werte stehen für einen sparsamen Ventilatorbetrieb, Klassen dafür enthält DIN EN 16798-3.",
-  "related": []
+  "definition": "Der **SFP-Wert** (Specific Fan Power) ist die spezifische Ventilatorleistung, meist angegeben als elektrische Leistung je gefördertem Luftvolumenstrom. Die Einheit ist W/(m³/s); kleine Werte bedeuten einen sparsamen Ventilatorbetrieb. Klassen dafür enthält DIN EN 16798-3.",
+  "related": [
+    "lexicon.spezifische-ventilatorleistung",
+    "lexicon.ventilator",
+    "lexicon.luftvolumenstrom"
+  ]
 }

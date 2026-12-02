@@ -12,8 +12,13 @@
     "normen"
   ],
   "tags": ["heizung", "planung"],
-  "definition": "Technische Richtlinienreihe zur Vermeidung von Schäden durch Steinbildung und wasserseitige Korrosion in Warmwasser-Heizungsanlagen. Maßgeblich sind die aktuelle Ausgabe und die konkreten Anlagenbedingungen.",
-  "related": [],
+  "definition": "**VDI 2035** ist eine Richtlinienreihe zur Vermeidung von Schäden durch Steinbildung und wasserseitige Korrosion in Warmwasser-Heizungsanlagen. Maßgeblich sind die aktuelle Ausgabe und die konkreten Bedingungen der Anlage.",
+  "related": [
+    "lexicon.heizungswasseraufbereitung",
+    "lexicon.fuellwasser",
+    "lexicon.heizungswasser",
+    "lexicon.korrosion"
+  ],
   "tools": [
     "tool.normenfinder"
   ]

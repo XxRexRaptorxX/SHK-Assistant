@@ -13,6 +13,13 @@
     "werkstoffe"
   ],
   "tags": ["allgemein"],
-  "definition": "Kupfer-Zink-Legierung, die häufig für Armaturen und Verbindungsteile verwendet wird. Eignung für Trinkwasser hängt unter anderem von Legierung und geltenden Anforderungen ab.",
-  "related": []
+  "definition": "**Messing** ist eine Kupfer-Zink-Legierung, aus der häufig Armaturen und Verbindungsteile bestehen. Ob es für Trinkwasser geeignet ist, hängt unter anderem von der Legierung und den geltenden Anforderungen ab.",
+  "related": [
+    "lexicon.werkstoffnummer",
+    "lexicon.kontaktkorrosion",
+    "lexicon.armatur"
+  ],
+  "tools": [
+    "tool.metalle"
+  ]
 }

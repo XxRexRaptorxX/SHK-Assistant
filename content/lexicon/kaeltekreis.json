@@ -13,6 +13,12 @@
     "kaelte"
   ],
   "tags": ["heizung", "kaelte"],
-  "definition": "Geschlossener Kreislauf einer Kälteanlage, in dem das Kältemittel durch Verdampfen, Verdichten, Verflüssigen und Entspannen Wärme transportiert. Hauptbauteile sind Verdampfer, Verdichter, Verflüssiger und Expansionsventil; derselbe Kreisprozess arbeitet auch in Wärmepumpen.",
-  "related": []
+  "definition": "Der **Kältekreis** ist der geschlossene Kreislauf einer Kälteanlage, in dem das Kältemittel durch Verdampfen, Verdichten, Verflüssigen und Entspannen Wärme transportiert. Hauptbauteile sind Verdampfer, Verdichter, Verflüssiger und Expansionsventil. Derselbe Kreisprozess arbeitet auch in Wärmepumpen.",
+  "related": [
+    "lexicon.kaeltekreislauf",
+    "lexicon.verdampfer",
+    "lexicon.verdichter",
+    "lexicon.verfluessiger",
+    "lexicon.expansionsventil"
+  ]
 }

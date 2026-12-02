@@ -13,6 +13,10 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Energie, die dem Verbraucher nach Gewinnung, Umwandlung und Verteilung zur Verfügung gestellt wird, beispielsweise Strom oder Gas am Gebäudeanschluss. Sie wird zum Beispiel am Strom-, Gas- oder Wärmezähler gemessen und abgerechnet; nach Abzug der Umwandlungsverluste im Gebäude bleibt die Nutzenergie.",
-  "related": []
+  "definition": "**Endenergie** ist die Energie, die beim Verbraucher nach Gewinnung, Umwandlung und Verteilung ankommt, z. B. Strom oder Gas am Gebäudeanschluss. Gemessen und abgerechnet wird sie z. B. am Strom-, Gas- oder Wärmezähler. Zieht man die Umwandlungsverluste im Gebäude ab, bleibt die Nutzenergie.",
+  "related": [
+    "lexicon.primaerenergie",
+    "lexicon.nutzenergie",
+    "lexicon.energiebedarf"
+  ]
 }

@@ -13,6 +13,16 @@
     "abwasser"
   ],
   "tags": ["sanitaer", "abwasser"],
-  "definition": "Neigungsmaß einer Leitung oder Fläche, das den Schwerkraftabfluss unterstützt. Das erforderliche Gefälle hängt unter anderem von Leitungsart, Durchmesser und Regelwerk ab.",
-  "related": []
+  "definition": "Das **Gefälle** ist die Neigung einer Leitung oder Fläche, die den Abfluss durch Schwerkraft unterstützt. Welches Gefälle nötig ist, hängt unter anderem von Leitungsart, Durchmesser und Regelwerk ab.",
+  "related": [
+    "lexicon.abwasserleitung",
+    "lexicon.grundleitung",
+    "lexicon.sammelleitung"
+  ],
+  "tools": [
+    "tool.abwasser-leitungsfuehrung"
+  ],
+  "converters": [
+    "converter.steigung"
+  ]
 }

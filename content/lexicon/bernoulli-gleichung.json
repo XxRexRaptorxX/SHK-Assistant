@@ -13,10 +13,16 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Idealisierte Energiegleichung für eine stationäre Strömung, die Druck-, Geschwindigkeits- und Höhenanteile entlang einer Stromlinie verknüpft. Für reale Rohrströmungen wird sie um ein Verlustglied für den Druckverlust erweitert.",
-  "related": [],
+  "definition": "Die **Bernoulli-Gleichung** ist eine idealisierte Energiegleichung für stationäre Strömungen. Sie verknüpft entlang einer Stromlinie den Druck-, den Geschwindigkeits- und den Höhenanteil. Für reale Rohrströmungen ergänzt man sie um ein Verlustglied für den Druckverlust.",
+  "related": [
+    "lexicon.dynamischer-druck",
+    "lexicon.statischer-druck",
+    "lexicon.gesamtdruck",
+    "lexicon.druckverlust"
+  ],
   "formulas": [
     "formula.hydraulik.dynamischer-druck",
-    "formula.hydraulik.gesamtdruck"
+    "formula.hydraulik.gesamtdruck",
+    "formula.hydraulik.geschwindigkeit-aus-druck"
   ]
 }

@@ -16,10 +16,12 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Ein **Rückflussverhinderer** lässt Wasser grundsätzlich in vorgesehener Richtung durch und verhindert beziehungsweise begrenzt Rückströmung. Er schützt damit je nach Einbauort die Trinkwasserinstallation oder andere Anlagenteile vor unerwünschtem Rückfluss. Er ist kein pauschaler Ersatz für eine nach Gefährdungsbeurteilung erforderliche Sicherungsarmatur.",
+  "definition": "Ein **Rückflussverhinderer** lässt Wasser in der vorgesehenen Richtung durch und verhindert bzw. begrenzt die Rückströmung. Je nach Einbauort schützt er so die Trinkwasserinstallation oder andere Anlagenteile vor unerwünschtem Rückfluss. Eine Sicherungsarmatur, die nach der Gefährdungsbeurteilung nötig ist, ersetzt er nicht pauschal.",
   "related": [
     "lexicon.trinkwasserinstallation",
     "lexicon.sicherheitsgruppe",
-    "lexicon.systemtrenner"
+    "lexicon.systemtrenner",
+    "lexicon.rueckschlagventil",
+    "lexicon.fluessigkeitskategorie-trinkwasser"
   ]
 }

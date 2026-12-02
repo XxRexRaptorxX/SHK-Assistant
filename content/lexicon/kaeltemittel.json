@@ -13,11 +13,15 @@
     "kaelte"
   ],
   "tags": ["heizung", "klima", "kaelte"],
-  "definition": "Ein **Kältemittel** ist ein Arbeitsmedium, das in einer Kälteanlage oder Wärmepumpe Wärme durch Verdampfen und Verflüssigen aufnimmt und abgibt. Auswahlkriterien sind unter anderem thermodynamische Eigenschaften, Druckniveau, Energieeffizienz, Brennbarkeit, Toxizität und Klimaauswirkung. Handhabung und Service unterliegen je nach Kältemittel und Anlage besonderen Sicherheits- und Rechtsanforderungen.",
+  "definition": "Ein **Kältemittel** ist das Arbeitsmedium einer Kälteanlage oder Wärmepumpe: Es nimmt Wärme beim Verdampfen auf und gibt sie beim Verflüssigen ab. Ausgewählt wird es unter anderem nach thermodynamischen Eigenschaften, Druckniveau, Energieeffizienz, Brennbarkeit, Giftigkeit und Klimawirkung. Für Umgang und Service gelten je nach Kältemittel und Anlage besondere Sicherheits- und Rechtsanforderungen.",
   "related": [
     "lexicon.kaeltemaschine",
     "lexicon.verdampfer",
-    "lexicon.verfluessiger"
+    "lexicon.verfluessiger",
+    "lexicon.kaeltemittel-sicherheitsgruppe",
+    "lexicon.gwp",
+    "lexicon.f-gase-verordnung",
+    "lexicon.kaeltekreislauf"
   ],
   "tools": [
     "tool.kaeltemittel-dampfdruck"

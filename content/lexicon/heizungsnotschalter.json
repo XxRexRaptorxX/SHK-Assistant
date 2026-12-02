@@ -12,6 +12,12 @@
     "msr"
   ],
   "tags": ["heizung"],
-  "definition": "Schalter zum Abschalten einer Heizungsanlage oder bestimmter Funktionen; Ausführung und Einbauort hängen von geltenden Vorschriften und Anlagenkonzept ab. Für bestimmte Feuerungsanlagen schreiben die Feuerungsverordnungen der Länder einen Notschalter außerhalb des Aufstellraums vor, damit der Brenner im Notfall von außen abgeschaltet werden kann.",
-  "related": []
+  "definition": "Mit dem **Heizungsnotschalter** schaltet man eine Heizungsanlage oder einzelne Funktionen ab. Ausführung und Einbauort hängen von den geltenden Vorschriften und vom Anlagenkonzept ab. Für bestimmte Feuerungsanlagen schreiben die Feuerungsverordnungen der Länder einen Notschalter außerhalb des Aufstellraums vor, damit man den Brenner im Notfall von außen abschalten kann.",
+  "related": [
+    "lexicon.gasgeruch",
+    "lexicon.brenner"
+  ],
+  "tools": [
+    "tool.heizraum"
+  ]
 }

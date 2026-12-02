@@ -11,6 +11,11 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Abstimmung der Pumpen auf Erzeuger- und Verbraucherkreise, damit erforderliche Volumenströme erreicht und unnötige Wechselwirkungen begrenzt werden. Das Verhältnis der Volumenströme bestimmt, ob in der Weiche Vorlaufwasser in den Rücklauf strömt oder Rücklaufwasser in den Verbrauchervorlauf.",
-  "related": []
+  "definition": "Bei der **Pumpenabstimmung an der hydraulischen Weiche** stimmt man die Pumpen von Erzeuger- und Verbraucherkreisen so ab, dass die nötigen Volumenströme erreicht und unnötige Wechselwirkungen begrenzt werden. Das Verhältnis der Volumenströme bestimmt, ob in der Weiche Vorlaufwasser in den Rücklauf strömt oder Rücklaufwasser in den Verbrauchervorlauf.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.hydraulische-weiche-volumenstromverhaeltnis",
+    "lexicon.hydraulische-weiche-pumpen",
+    "lexicon.hydraulische-weiche-einregulierung"
+  ]
 }

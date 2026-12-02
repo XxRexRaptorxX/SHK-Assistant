@@ -11,6 +11,10 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Mehrdeutiger Begriff, der je nach Kontext Wasser für technische oder häusliche Zwecke bezeichnen kann. Fachtexte sollten präzisieren, ob Trinkwasser, Betriebswasser oder Nichttrinkwasser gemeint ist.",
-  "related": []
+  "definition": "**Brauchwasser** ist ein mehrdeutiger Begriff: Je nach Zusammenhang ist Wasser für technische oder für häusliche Zwecke gemeint. In Fachtexten besser genau sagen, ob Trinkwasser, Betriebswasser oder Nichttrinkwasser gemeint ist.",
+  "related": [
+    "lexicon.betriebswasser",
+    "lexicon.trinkwasser",
+    "lexicon.trinkwarmwasser"
+  ]
 }

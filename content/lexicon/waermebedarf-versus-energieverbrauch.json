@@ -11,6 +11,10 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Energiebedarf ist in der Regel berechnet und basiert auf definierten Annahmen; Energieverbrauch ist gemessen oder abgerechnet und hängt auch von Nutzerverhalten und Wetter ab. Deshalb unterscheidet man beim Energieausweis zwischen Bedarfs- und Verbrauchsausweis.",
-  "related": []
+  "definition": "Der **Energiebedarf** ist in der Regel berechnet und beruht auf festgelegten Annahmen. Der **Energieverbrauch** ist gemessen oder abgerechnet und hängt auch vom Nutzerverhalten und vom Wetter ab. Deshalb unterscheidet man beim Energieausweis zwischen Bedarfs- und Verbrauchsausweis.",
+  "related": [
+    "lexicon.energiebedarf",
+    "lexicon.energieausweis",
+    "lexicon.waermebedarf"
+  ]
 }

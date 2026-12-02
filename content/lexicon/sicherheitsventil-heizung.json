@@ -12,6 +12,11 @@
     "normen"
   ],
   "tags": ["heizung", "planung"],
-  "definition": "Sicherheitsventil, das einen geschlossenen Heizkreis gegen unzulässigen Überdruck schützt. Es ist zwischen Wärmeerzeuger und Ventil ohne Absperrung einzubauen und bei kleineren Anlagen meist mit 2,5 oder 3 bar Ansprechdruck ausgeführt; Anforderungen enthält DIN EN 12828.",
-  "related": []
+  "definition": "Das **Sicherheitsventil der Heizung** schützt einen geschlossenen Heizkreis vor unzulässigem Überdruck. Zwischen Wärmeerzeuger und Ventil darf keine Absperrung sitzen. Bei kleineren Anlagen hat es meist 2,5 oder 3 bar Ansprechdruck; Anforderungen enthält DIN EN 12828.",
+  "related": [
+    "lexicon.sicherheitsventil",
+    "lexicon.sicherheitsgruppe-heizung",
+    "lexicon.sicherheitsventil-ansprechdruck",
+    "lexicon.sicherheitsventilauslegung"
+  ]
 }

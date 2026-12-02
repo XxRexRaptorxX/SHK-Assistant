@@ -13,9 +13,14 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Wärmekapazität pro Masseneinheit von Wasser; der Wert hängt von Temperatur und Zustand ab und wird für technische Berechnungen häufig näherungsweise angesetzt. Im üblichen Heizungsbereich rechnet man mit etwa 1,163 Wh/(kg·K), das entspricht rund 4,19 kJ/(kg·K).",
-  "related": [],
+  "definition": "Die **spezifische Wärmekapazität von Wasser** ist seine Wärmekapazität je Masseneinheit. Sie hängt von Temperatur und Zustand ab und wird für technische Berechnungen meist näherungsweise angesetzt. Im üblichen Heizungsbereich rechnet man mit etwa 1,163 Wh/(kg·K), das sind rund 4,19 kJ/(kg·K).",
+  "related": [
+    "lexicon.spezifische-waermekapazitaet",
+    "lexicon.waermemenge",
+    "lexicon.dichte-wasser"
+  ],
   "formulas": [
-    "formula.thermodynamik.waermemenge"
+    "formula.thermodynamik.waermemenge",
+    "formula.heizungstechnik.volumenstrom-aus-waermeleistung"
   ]
 }

@@ -15,10 +15,14 @@
     "trinkwasser"
   ],
   "tags": ["sanitaer", "trinkwasser"],
-  "definition": "Ein **Durchlauferhitzer** erwärmt Wasser während des Durchflusses, ohne es in einem großen Speicher vorzuhalten. Er kann elektrisch oder gasbetrieben sein; Leistung, Durchfluss und gewünschte Temperatur bestimmen, wie viel Warmwasser gleichzeitig bereitgestellt werden kann. Bei hydraulischen und elektrischen Geräten sind die jeweiligen Mindestdurchflüsse beziehungsweise Anschlussleistungen zu beachten.",
+  "definition": "Ein **Durchlauferhitzer** erwärmt das Wasser beim Durchfließen, ohne es in einem großen Speicher vorzuhalten. Es gibt elektrische und gasbetriebene Geräte. Wie viel Warmwasser gleichzeitig zur Verfügung steht, hängt von Leistung, Durchfluss und gewünschter Temperatur ab. Bei hydraulischen und elektrischen Geräten auf den jeweiligen Mindestdurchfluss bzw. die Anschlussleistung achten.",
   "related": [
     "lexicon.trinkwassererwaermer",
     "lexicon.armatur",
-    "lexicon.warmwasserspeicher"
+    "lexicon.warmwasserspeicher",
+    "lexicon.trinkwassererwaermung-im-durchfluss"
+  ],
+  "formulas": [
+    "formula.thermodynamik.waermeleistung-aus-masse"
   ]
 }

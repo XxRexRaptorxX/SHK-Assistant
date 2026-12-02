@@ -14,8 +14,13 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Bauteil, das Wärme zwischen zwei Medien über eine Trennfläche überträgt, ohne dass sich die Medien im Normalbetrieb vermischen. Bauformen sind zum Beispiel Platten-, Rohrbündel-, Koaxial- und Lamellenwärmeübertrager; umgangssprachlich heißt er Wärmetauscher.",
-  "related": [],
+  "definition": "Ein **Wärmeübertrager** überträgt Wärme zwischen zwei Medien über eine Trennfläche, ohne dass sich die Medien im Normalbetrieb mischen. Bauformen sind z. B. Platten-, Rohrbündel-, Koaxial- und Lamellenwärmeübertrager; umgangssprachlich heißt er Wärmetauscher.",
+  "related": [
+    "lexicon.waermetauscher",
+    "lexicon.plattenwaermeuebertrager",
+    "lexicon.gegenstromwaermeuebertrager",
+    "lexicon.waermeuebertragerauslegung"
+  ],
   "formulas": [
     "formula.heizungstechnik.logarithmische-temperaturdifferenz"
   ],

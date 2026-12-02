@@ -13,6 +13,10 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Kennwert, der den Wärmeübergang zwischen einer Oberfläche und einem Fluid beschreibt. Die Einheit ist üblicherweise W/(m²·K).",
-  "related": []
+  "definition": "Der **Wärmeübergangskoeffizient** beschreibt den Wärmeübergang zwischen einer Oberfläche und einem Fluid. Die Einheit ist meist W/(m²·K).",
+  "related": [
+    "lexicon.waermeuebergangswiderstand",
+    "lexicon.waermedurchgangskoeffizient",
+    "lexicon.waermeuebertragung"
+  ]
 }

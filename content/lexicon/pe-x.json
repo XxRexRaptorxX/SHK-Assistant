@@ -13,6 +13,14 @@
     "werkstoffe"
   ],
   "tags": ["allgemein"],
-  "definition": "Vernetztes Polyethylen, das als Rohrwerkstoff unter anderem für Heizungs- und Trinkwasseranwendungen eingesetzt wird, sofern Rohrsystem und Einsatzbereich dafür geeignet sind. Die Vernetzung macht den Werkstoff temperatur- und zeitstandfester; nach Herstellverfahren unterscheidet man PE-Xa, PE-Xb und PE-Xc. Für Heizungen werden meist Rohre mit Sauerstoffsperrschicht verwendet.",
-  "related": []
+  "definition": "**PE-X** ist vernetztes Polyethylen. Als Rohrwerkstoff wird es unter anderem für Heizung und Trinkwasser eingesetzt, wenn Rohrsystem und Einsatzbereich dafür geeignet sind. Durch die Vernetzung wird der Werkstoff temperatur- und zeitstandfester; nach dem Herstellverfahren unterscheidet man PE-Xa, PE-Xb und PE-Xc. Für Heizungen nimmt man meist Rohre mit Sauerstoffsperrschicht.",
+  "related": [
+    "lexicon.pe-rohr",
+    "lexicon.mehrschichtverbundrohr",
+    "lexicon.fussbodenheizung"
+  ],
+  "tools": [
+    "tool.rohrwerkstoffe",
+    "tool.rohrschellenabstand"
+  ]
 }

@@ -13,8 +13,11 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Wärmeübertrager, in dem zwei Medien in derselben Richtung strömen. Die Austrittstemperaturen beider Medien nähern sich einander an, ohne sich zu kreuzen; die übertragbare Wärme ist daher geringer als im Gegenstrom.",
-  "related": [],
+  "definition": "Im **Gleichstromwärmeübertrager** strömen zwei Medien in dieselbe Richtung. Ihre Austrittstemperaturen nähern sich einander an, ohne sich zu kreuzen. Deshalb lässt sich weniger Wärme übertragen als im Gegenstrom.",
+  "related": [
+    "lexicon.gegenstromwaermeuebertrager",
+    "lexicon.waermeuebertrager"
+  ],
   "formulas": [
     "formula.heizungstechnik.logarithmische-temperaturdifferenz"
   ]

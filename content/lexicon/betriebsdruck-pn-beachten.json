@@ -12,6 +12,11 @@
     "normen"
   ],
   "tags": ["planung"],
-  "definition": "Eine PN-Kennzeichnung allein reicht nicht zur Festlegung des zulässigen Betriebsdrucks bei jeder Temperatur. Herstellerangaben und Druck-Temperatur-Grenzen sind zu prüfen.",
-  "related": []
+  "definition": "Die PN-Kennzeichnung allein legt nicht fest, welcher Betriebsdruck bei jeder Temperatur zulässig ist. Deshalb immer die Herstellerangaben und die Druck-Temperatur-Grenzen prüfen.",
+  "related": [
+    "lexicon.pn",
+    "lexicon.nenndruck",
+    "lexicon.betriebsdruck",
+    "lexicon.betriebsgrenze"
+  ]
 }

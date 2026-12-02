@@ -14,14 +14,20 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Die **Rohrdimensionierung** legt den erforderlichen Rohrdurchmesser anhand von Volumen- beziehungsweise Massenstrom, zulässiger Strömungsgeschwindigkeit, Druckverlust und weiteren Randbedingungen fest. Zu kleine Rohre erhöhen Druckverlust und Geräuschrisiko; überdimensionierte Rohre können Kosten, Wasserinhalt und Regelverhalten ungünstig beeinflussen. Die Berechnung muss zum Medium und zum konkreten Anwendungsfall passen.",
+  "definition": "Bei der **Rohrdimensionierung** legt man den nötigen Rohrdurchmesser fest, anhand von Volumen- bzw. Massenstrom, zulässiger Strömungsgeschwindigkeit, Druckverlust und weiteren Randbedingungen. Zu kleine Rohre erhöhen Druckverlust und Geräuschrisiko. Zu große Rohre können Kosten, Wasserinhalt und Regelverhalten ungünstig beeinflussen. Die Berechnung muss zum Medium und zum konkreten Fall passen.",
   "related": [
     "lexicon.volumenstrom",
     "lexicon.druckverlust",
-    "lexicon.nenndurchmesser"
+    "lexicon.nenndurchmesser",
+    "lexicon.rohrnetzberechnung",
+    "lexicon.stroemungsgeschwindigkeit",
+    "lexicon.druckverlustberechnung"
   ],
   "formulas": [
     "formula.hydraulik.druckverlust-rohr",
     "formula.hydraulik.fliessgeschwindigkeit-rohr"
+  ],
+  "tools": [
+    "tool.abwasser-dimensionierung"
   ]
 }

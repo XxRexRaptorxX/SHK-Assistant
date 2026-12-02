@@ -17,5 +17,8 @@
   "definition": "**Normfallbeschleunigung** (gₙ) ist eine Einheit für die Beschleunigung. 1 gₙ = 9,80665 m/s².",
   "related": [
     "lexicon.meter-pro-quadratsekunde"
+  ],
+  "converters": [
+    "converter.beschleunigung"
   ]
 }

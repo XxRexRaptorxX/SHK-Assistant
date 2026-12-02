@@ -13,6 +13,14 @@
     "normen"
   ],
   "tags": ["planung"],
-  "definition": "Druck, der bei einer definierten Druckprüfung angelegt wird, um Dichtheit oder Festigkeit eines Systems zu überprüfen. Höhe und Prüfdauer richten sich nach Leitungsart und Prüfverfahren, zum Beispiel für Trinkwasser, Heizung oder Gas; sie sind im Prüfprotokoll festzuhalten.",
-  "related": []
+  "definition": "Der **Prüfdruck** ist der Druck, der bei einer festgelegten Druckprüfung angelegt wird, um Dichtheit oder Festigkeit eines Systems zu prüfen. Höhe und Prüfdauer richten sich nach Leitungsart und Prüfverfahren, z. B. für Trinkwasser, Heizung oder Gas. Beides wird im Prüfprotokoll festgehalten.",
+  "related": [
+    "lexicon.druckpruefung",
+    "lexicon.dichtheitspruefung",
+    "lexicon.pruefprotokoll",
+    "lexicon.druckpruefpumpe"
+  ],
+  "converters": [
+    "converter.druck"
+  ]
 }

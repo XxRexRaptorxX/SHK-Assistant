@@ -12,6 +12,10 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Kann die hydraulische Entkopplung zwischen mehreren Wärmeerzeugern und Verbraucherkreisen unterstützen, wenn das Gesamtschema dafür ausgelegt ist. Jeder Wärmeerzeuger kann dann mit eigener Pumpe und eigenem Volumenstrom arbeiten, unabhängig davon, wie viele Verbraucherkreise gerade Wärme abnehmen.",
-  "related": []
+  "definition": "In einer **Mehrkesselanlage** kann die **hydraulische Weiche** mehrere Wärmeerzeuger und Verbraucherkreise hydraulisch entkoppeln, wenn das Gesamtschema dafür ausgelegt ist. Jeder Wärmeerzeuger arbeitet dann mit eigener Pumpe und eigenem Volumenstrom, egal wie viele Verbraucherkreise gerade Wärme abnehmen.",
+  "related": [
+    "lexicon.hydraulische-weiche",
+    "lexicon.kaskadenregelung",
+    "lexicon.hydraulische-entkopplung"
+  ]
 }

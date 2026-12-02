@@ -13,6 +13,15 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "System aus Abgasleitung beziehungsweise Schornstein und zugehörigen Bauteilen, das Verbrennungsprodukte sicher ins Freie führt. Dazu zählen Schornsteine, Abgasleitungen und Luft-Abgas-Systeme; sie müssen für die angeschlossene Feuerstätte, deren Abgastemperatur und Betriebsweise geeignet sein.",
-  "related": []
+  "definition": "Eine **Abgasanlage** führt die Verbrennungsprodukte einer Feuerstätte sicher ins Freie. Dazu gehören Schornsteine, Abgasleitungen und Luft-Abgas-Systeme mit ihren Bauteilen. Die Anlage muss zur angeschlossenen Feuerstätte, zu deren Abgastemperatur und zur Betriebsweise passen.",
+  "related": [
+    "lexicon.abgas",
+    "lexicon.abgasleitung",
+    "lexicon.schornstein",
+    "lexicon.luft-abgas-system"
+  ],
+  "tools": [
+    "tool.abgasanlagen-arten",
+    "tool.abstaende-abgasanlage"
+  ]
 }

@@ -14,10 +14,14 @@
     "physik"
   ],
   "tags": ["allgemein"],
-  "definition": "Eine **Wärmebrücke** ist ein Bereich in der Gebäudehülle, durch den Wärme stärker fließt als durch angrenzende Bauteile. Sie kann Oberflächentemperaturen senken, Wärmeverluste erhöhen und bei geeigneten Feuchtebedingungen Kondensation oder Schimmel begünstigen. Installationsdurchdringungen und Befestigungen sind in der Detailplanung mit zu berücksichtigen.",
+  "definition": "Eine **Wärmebrücke** ist eine Stelle in der Gebäudehülle, durch die mehr Wärme fließt als durch die angrenzenden Bauteile. Sie kann Oberflächentemperaturen senken, Wärmeverluste erhöhen und bei passenden Feuchtebedingungen Kondensation oder Schimmel begünstigen. Durchdringungen für Installationen und Befestigungen gehören in der Detailplanung dazu.",
   "related": [
     "lexicon.waermeleitfaehigkeit",
     "lexicon.rohrdaemmung",
-    "lexicon.taupunkt"
+    "lexicon.taupunkt",
+    "lexicon.waermebrueckenzuschlag",
+    "lexicon.waermebrueckennachweis",
+    "lexicon.kaeltebruecke",
+    "lexicon.waermebildkamera"
   ]
 }

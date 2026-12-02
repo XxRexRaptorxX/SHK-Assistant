@@ -13,6 +13,15 @@
     "gas"
   ],
   "tags": ["heizung"],
-  "definition": "Luft, deren Sauerstoff für die Verbrennung eines Brennstoffs benötigt wird. Die Versorgung hängt vom Gerät und Aufstellraumkonzept ab.",
-  "related": []
+  "definition": "Die **Verbrennungsluft** liefert den Sauerstoff, den ein Brennstoff zum Verbrennen braucht. Wie sie zugeführt wird, hängt vom Gerät und vom Konzept des Aufstellraums ab.",
+  "related": [
+    "lexicon.raumluftabhaengige-feuerstaette",
+    "lexicon.raumluftunabhaengige-feuerstaette",
+    "lexicon.luft-abgas-system",
+    "lexicon.luftzahl-lambda"
+  ],
+  "tools": [
+    "tool.verbrennungsluft",
+    "tool.heizraum"
+  ]
 }

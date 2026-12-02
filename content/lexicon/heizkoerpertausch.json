@@ -13,6 +13,17 @@
     "heizung"
   ],
   "tags": ["heizung"],
-  "definition": "Austausch eines Heizkörpers, beispielsweise zur Erhöhung der Wärmeabgabe bei niedrigeren Systemtemperaturen. Größere oder leistungsstärkere Heizkörper erlauben niedrigere Vorlauftemperaturen, was besonders den Betrieb einer Wärmepumpe verbessert; danach ist der hydraulische Abgleich anzupassen.",
-  "related": []
+  "definition": "Beim **Heizkörpertausch** ersetzt man einen Heizkörper, z. B. damit er bei niedrigeren Systemtemperaturen mehr Wärme abgibt. Größere oder leistungsstärkere Heizkörper erlauben niedrigere Vorlauftemperaturen, was vor allem einer Wärmepumpe zugutekommt. Danach muss der hydraulische Abgleich angepasst werden.",
+  "related": [
+    "lexicon.heizkoerper",
+    "lexicon.heizkoerperleistung",
+    "lexicon.hydraulischer-abgleich",
+    "lexicon.vorlauftemperatur"
+  ],
+  "formulas": [
+    "formula.heizungstechnik.heizkoerper-leistung-umrechnung"
+  ],
+  "tools": [
+    "tool.aufmass-heizkoerper"
+  ]
 }

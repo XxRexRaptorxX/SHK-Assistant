@@ -16,9 +16,11 @@
     "physik"
   ],
   "tags": ["heizung"],
-  "definition": "**Kompressibilitätszahl** (Realgasfaktor) beschreibt, wie stark ein reales Gas vom Verhalten eines idealen Gases abweicht. In der Zustandszahl für die Gasabrechnung wird sie bei Betriebsdrücken bis 1000 hPa mit 1 angesetzt.",
+  "definition": "Die **Kompressibilitätszahl** (Realgasfaktor) gibt an, wie stark ein reales Gas vom Verhalten eines idealen Gases abweicht. In der Zustandszahl für die Gasabrechnung setzt man sie bei Betriebsdrücken bis 1000 hPa mit 1 an.",
   "related": [
-    "lexicon.zustandszahl"
+    "lexicon.zustandszahl",
+    "lexicon.normzustand",
+    "lexicon.gaszaehler"
   ],
   "formulas": [
     "formula.gastechnik.zustandszahl"

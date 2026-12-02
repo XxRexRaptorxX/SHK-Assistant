@@ -14,11 +14,14 @@
     "kaelte"
   ],
   "tags": ["kaelte"],
-  "definition": "Ein **Verdichter** erhöht den Druck eines Gases und benötigt dafür mechanische beziehungsweise elektrische Arbeit. In einer Kompressionskälteanlage verdichtet er Kältemitteldampf vom Verdampferdruck auf den höheren Verflüssigungsdruck. Verdichtertyp, Betriebsbereich, Schmierung und Kühlung müssen auf das Kältemittel und die Anlage abgestimmt sein.",
+  "definition": "Ein **Verdichter** erhöht den Druck eines Gases und braucht dafür mechanische bzw. elektrische Arbeit. In einer Kompressionskälteanlage verdichtet er den Kältemitteldampf vom Verdampferdruck auf den höheren Verflüssigungsdruck. Bauart, Betriebsbereich, Schmierung und Kühlung müssen zum Kältemittel und zur Anlage passen.",
   "related": [
     "lexicon.kaeltemaschine",
     "lexicon.kaeltemittel",
     "lexicon.verfluessiger",
-    "lexicon.expansionsventil"
+    "lexicon.expansionsventil",
+    "lexicon.waermepumpenverdichter",
+    "lexicon.kaeltekreislauf",
+    "lexicon.saugakkumulator"
   ]
 }

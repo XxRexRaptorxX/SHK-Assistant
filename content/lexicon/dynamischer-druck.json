@@ -14,8 +14,12 @@
     "physik"
   ],
   "tags": ["heizung"],
-  "definition": "Druckanteil, der mit der Strömungsgeschwindigkeit eines Fluids zusammenhängt. Er beträgt ½ · ρ · v² und entspricht betragsmäßig dem Staudruck; zusammen mit dem statischen Druck ergibt er den Gesamtdruck.",
-  "related": [],
+  "definition": "Der **dynamische Druck** ist der Druckanteil, der von der Strömungsgeschwindigkeit eines Fluids herrührt. Er beträgt ½ · ρ · v² und entspricht dem Betrag nach dem Staudruck. Zusammen mit dem statischen Druck ergibt er den Gesamtdruck.",
+  "related": [
+    "lexicon.statischer-druck",
+    "lexicon.gesamtdruck",
+    "lexicon.bernoulli-gleichung"
+  ],
   "formulas": [
     "formula.hydraulik.dynamischer-druck",
     "formula.hydraulik.gesamtdruck",

@@ -15,6 +15,10 @@
     "physik"
   ],
   "tags": ["heizung", "planung"],
-  "definition": "Druck, bei dem eine Drucksicherheitseinrichtung unter festgelegten Bedingungen zu öffnen beginnt. Beim Sicherheitsventil ist er auf dem Ventil angegeben und muss zum zulässigen Betriebsdruck der abgesicherten Anlage passen.",
-  "related": []
+  "definition": "Der **Ansprechdruck** ist der Druck, bei dem eine Drucksicherheitseinrichtung unter festgelegten Bedingungen zu öffnen beginnt. Beim Sicherheitsventil steht er auf dem Ventil. Er muss zum zulässigen Betriebsdruck der abgesicherten Anlage passen.",
+  "related": [
+    "lexicon.sicherheitsventil",
+    "lexicon.sicherheitsventil-ansprechdruck",
+    "lexicon.betriebsdruck"
+  ]
 }

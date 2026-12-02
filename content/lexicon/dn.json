@@ -13,6 +13,13 @@
     "werkstoffe"
   ],
   "tags": ["allgemein"],
-  "definition": "Dimensionslose Nennweitenkennzeichnung für Rohre, Armaturen und Zubehör. DN ist ein Größenkennzeichen und entspricht nicht zwingend dem exakt gemessenen Innen- oder Außendurchmesser.",
-  "related": []
+  "definition": "**DN** ist die Nennweite von Rohren, Armaturen und Zubehör, eine Größenkennzeichnung ohne Einheit. Sie entspricht nicht zwingend dem genau gemessenen Innen- oder Außendurchmesser.",
+  "related": [
+    "lexicon.nenndurchmesser",
+    "lexicon.pn",
+    "lexicon.durchmesser"
+  ],
+  "converters": [
+    "converter.rohrdimensionen"
+  ]
 }

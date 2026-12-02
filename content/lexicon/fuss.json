@@ -17,5 +17,8 @@
   "definition": "**Fuß** (ft) ist eine Einheit für die Länge. 1 ft = 0,3048 m.",
   "related": [
     "lexicon.meter"
+  ],
+  "converters": [
+    "converter.laenge"
   ]
 }

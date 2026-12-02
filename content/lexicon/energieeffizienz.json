@@ -15,11 +15,16 @@
     "physik"
   ],
   "tags": ["planung"],
-  "definition": "**Energieeffizienz** beschreibt, wie viel nutzbare Dienstleistung oder Energieabgabe im Verhältnis zum Energieeinsatz erreicht wird. In SHK-Systemen hängt sie nicht nur vom Wärmeerzeuger ab, sondern auch von Systemtemperaturen, Hydraulik, Regelung, Verteilung, Gebäudehülle und Nutzerverhalten. Einzelne Gerätekennzahlen bilden die Effizienz einer Gesamtanlage nur begrenzt ab.",
+  "definition": "**Energieeffizienz** gibt an, wie viel nutzbare Leistung oder Energie man im Verhältnis zum Energieeinsatz erhält. In SHK-Systemen hängt sie nicht nur vom Wärmeerzeuger ab, sondern auch von Systemtemperaturen, Hydraulik, Regelung, Verteilung, Gebäudehülle und Nutzerverhalten. Kennzahlen einzelner Geräte bilden die Effizienz einer ganzen Anlage nur begrenzt ab.",
   "related": [
     "lexicon.wirkungsgrad",
     "lexicon.waermepumpen-cop",
     "lexicon.jahresarbeitszahl",
-    "lexicon.hydraulischer-abgleich"
+    "lexicon.hydraulischer-abgleich",
+    "lexicon.nutzungsgrad",
+    "lexicon.jahresnutzungsgrad"
+  ],
+  "formulas": [
+    "formula.heizungstechnik.wirkungsgrad"
   ]
 }
