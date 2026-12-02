@@ -104,6 +104,6 @@ describe('App-Routen', () => {
   })
 
   it('markiert in der internen Edition die Kopfzeile', () => {
-    expect(renderAt('/')).toContain('Intern')
+    expect(renderAt('/')).toContain('Beta')
   })
 })

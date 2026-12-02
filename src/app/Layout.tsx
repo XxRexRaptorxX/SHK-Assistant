@@ -40,7 +40,7 @@ function Header() {
         >
           {/* App-Symbol erst ab etwas breiteren Bildschirmen, damit Name und Knöpfe in die Zeile passen */}
           <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" className="hidden size-9 shrink-0 min-[430px]:block" />
-          {/* "Intern" unter dem Namen, damit die Kopfzeile auch auf 320 px passt */}
+          {/* "Beta" unter dem Namen, damit die Kopfzeile auch auf 320 px passt */}
           <span className="flex flex-col leading-tight">
             {/* Wortmarke wie im Style-Guide: „SHK-“ extra fett, „Assistant“ etwas leichter */}
             <span className="text-base min-[400px]:text-lg sm:text-xl">
@@ -48,7 +48,7 @@ function Header() {
               <span className="font-semibold">Assistant</span>
             </span>
             {isInternalEdition && (
-              <span className="text-[0.65rem] leading-3 font-bold tracking-wider text-bar-muted uppercase">Intern</span>
+              <span className="text-[0.65rem] leading-3 font-bold tracking-wider text-bar-muted uppercase">Beta</span>
             )}
           </span>
         </Link>

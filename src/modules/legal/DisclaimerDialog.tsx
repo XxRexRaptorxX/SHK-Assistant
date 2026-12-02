@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react'
 import { primaryButton } from '../../components/buttons'
+import { isLocalTestEnv } from '../../lib/localEnv'
 import { createStoredState } from '../../lib/storedState'
 import { DISCLAIMER_PAGE, findLegalEntry, legalEntries } from './legal'
 import { LegalText } from './LegalPage'
@@ -12,8 +13,8 @@ export const DISCLAIMER_VERSION = '1'
 const acceptedState = createStoredState<boolean>({
   key: DISCLAIMER_KEY,
   read: () => {
-    // Im lokalen Dev-Server (npm run dev) nicht automatisch einblenden; Build und Vorschau zeigen ihn weiterhin
-    if (import.meta.env.DEV) return true
+    // Lokal (npm run dev und npm run preview) nicht automatisch einblenden; der echte Server zeigt ihn weiterhin
+    if (isLocalTestEnv()) return true
     try {
       return globalThis.localStorage?.getItem(DISCLAIMER_KEY) === DISCLAIMER_VERSION
     } catch {
