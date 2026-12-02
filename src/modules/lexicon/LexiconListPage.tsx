@@ -14,6 +14,7 @@ import { categoryLabel, entriesInCategory, filterLexicon, lexiconEntries, lexico
 import type { LexiconEntry } from './schema'
 import { listCard } from '../../components/surfaces'
 import { pageTitle } from '../../components/headings'
+import { SwipeFavorite } from '../../favorites/SwipeFavorite'
 
 interface LexiconListPageProps {
   /** Für Tests überschreibbar */
@@ -157,7 +158,7 @@ function TermList({ entries, total }: { entries: readonly LexiconEntry[]; total:
       ) : (
         <ul className={`mt-2 ${listCard}`}>
           {entries.map((entry) => (
-            <li key={entry.id} className="flex items-center">
+            <SwipeFavorite key={entry.id} id={entry.id} rowClassName="flex items-center">
               <Link to={lexiconPath(entry.id)} className="flex min-h-14 flex-1 items-center gap-3 px-4 py-2">
                 <span>
                   <span className="block font-semibold">{entry.term}</span>
@@ -176,7 +177,7 @@ function TermList({ entries, total }: { entries: readonly LexiconEntry[]; total:
               <span className="shrink-0 py-2 pr-4">
                 <TopicTags tags={entry.tags} stacked linked />
               </span>
-            </li>
+            </SwipeFavorite>
           ))}
         </ul>
       )}

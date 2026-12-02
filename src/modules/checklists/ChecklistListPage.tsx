@@ -8,6 +8,7 @@ import type { ChecklistEntry } from './schema'
 import { useAllChecklistProgress } from './useChecklistProgress'
 import { categoryHeading, pageTitle } from '../../components/headings'
 import { listCard } from '../../components/surfaces'
+import { SwipeFavorite } from '../../favorites/SwipeFavorite'
 
 interface ChecklistListPageProps {
   /** Für Tests überschreibbar */
@@ -32,7 +33,7 @@ export function ChecklistListPage({ entries = checklistEntries, progress }: Chec
             {group.entries.map((entry) => {
               const { done, total } = countDone(entry, checkedById.get(entry.id) ?? new Set())
               return (
-                <li key={entry.id}>
+                <SwipeFavorite key={entry.id} id={entry.id}>
                   <Link to={checklistPath(entry.id)} className="flex min-h-14 items-center justify-between gap-3 px-4 py-2">
                     <span>
                       <span className="block font-semibold">{entry.title}</span>
@@ -44,7 +45,7 @@ export function ChecklistListPage({ entries = checklistEntries, progress }: Chec
                     </span>
                     {entry.status === 'draft' && <DraftBadge variant="inline" />}
                   </Link>
-                </li>
+                </SwipeFavorite>
               )
             })}
           </ul>

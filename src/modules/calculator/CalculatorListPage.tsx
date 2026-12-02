@@ -4,7 +4,8 @@ import { pageTitle } from '../../components/headings'
 import { listCard } from '../../components/surfaces'
 import { ModuleFavorites } from '../../favorites/ModuleFavorites'
 import { usePageTitle } from '../../lib/usePageTitle'
-import { calculatorPath, CALCULATORS } from './calculators'
+import { calculatorId, calculatorPath, CALCULATORS } from './calculators'
+import { SwipeFavorite } from '../../favorites/SwipeFavorite'
 
 export function CalculatorListPage() {
   usePageTitle(modules.calculator.title)
@@ -14,7 +15,7 @@ export function CalculatorListPage() {
       <ModuleFavorites moduleTitle={modules.calculator.title} />
       <ul className={`mt-5 ${listCard}`}>
         {CALCULATORS.map((info) => (
-          <li key={info.slug}>
+          <SwipeFavorite key={info.slug} id={calculatorId(info)}>
             <Link to={calculatorPath(info)} className="flex min-h-16 items-center justify-between gap-3 px-4 py-3">
               <span>
                 <span className="block text-lg font-semibold">{info.title}</span>
@@ -24,7 +25,7 @@ export function CalculatorListPage() {
                 ›
               </span>
             </Link>
-          </li>
+          </SwipeFavorite>
         ))}
       </ul>
     </>

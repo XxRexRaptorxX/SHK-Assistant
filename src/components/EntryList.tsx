@@ -5,6 +5,7 @@ import type { SearchDocument, SearchGroup } from '../search/search'
 import { DraftBadge } from './DraftBadge'
 import { categoryHeading } from './headings'
 import { listCard } from './surfaces'
+import { SwipeFavorite } from '../favorites/SwipeFavorite'
 
 type EntryAction = (entry: SearchDocument) => ReactNode
 
@@ -27,11 +28,21 @@ export function EntryList({ groups, action }: EntryListProps) {
 const tagged = (entry: SearchDocument) => (entry.tags?.length ?? 0) > 0
 
 /** Einfache Liste von Einträgen mit Titel, Zusatzzeile und optionalem Knopf */
-export function EntryRows({ entries, action }: { entries: readonly SearchDocument[]; action?: EntryAction }) {
+export function EntryRows({
+  entries,
+  action,
+  cardClassName = listCard,
+}: {
+  entries: readonly SearchDocument[]
+  action?: EntryAction
+  /** Karte um die Liste, z. B. gelb umrandet beim Favoriten-Block */
+  cardClassName?: string
+}) {
   return (
-    <ul className={`mt-2 ${listCard}`}>
+    <ul className={`mt-2 ${cardClassName}`}>
       {entries.map((entry) => (
-        <li key={entry.id} className="flex items-center gap-1">
+        // Nach rechts schieben: zu den Favoriten hinzufügen oder daraus entfernen
+        <SwipeFavorite key={entry.id} id={entry.id} rowClassName="flex items-center gap-1">
           <Link to={entry.path} className="flex min-h-14 flex-1 items-center justify-between gap-3 px-4 py-2">
             <span>
               <span className="block font-semibold">{entry.title}</span>
@@ -56,7 +67,7 @@ export function EntryRows({ entries, action }: { entries: readonly SearchDocumen
             </span>
           )}
           {action?.(entry)}
-        </li>
+        </SwipeFavorite>
       ))}
     </ul>
   )

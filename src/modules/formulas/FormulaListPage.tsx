@@ -28,6 +28,7 @@ import { listCard } from '../../components/surfaces'
 import { ModeNotice } from '../modes/ModeNotice'
 import type { ModeEntry } from '../modes/schema'
 import { defaultAddedTimes, isRecentlyAdded, recentFrame } from '../../content/recentlyAdded'
+import { SwipeFavorite } from '../../favorites/SwipeFavorite'
 
 /** Formel grau unter dem Namen, in Bruchschreibweise wie auf der Detailseite */
 export function FormulaPreview({ entry }: { entry: FormulaEntry }) {
@@ -199,10 +200,11 @@ export function FormulaListPage({
                       )}
                       <ul id={subPanelId} hidden={subCollapsed} className="divide-y divide-edge">
                         {sub.entries.map((entry) => (
-                          <li
+                          <SwipeFavorite
                             key={entry.id}
-                            data-new={isNew(entry.id) || undefined}
-                            className={isNew(entry.id) ? recentFrame : undefined}
+                            id={entry.id}
+                            dataNew={isNew(entry.id)}
+                            className={isNew(entry.id) ? recentFrame : ''}
                           >
                             <Link
                               to={formulaPath(entry.id)}
@@ -216,7 +218,7 @@ export function FormulaListPage({
                               </span>
                               {entry.status === 'draft' && <DraftBadge variant="inline" />}
                             </Link>
-                          </li>
+                          </SwipeFavorite>
                         ))}
                       </ul>
                     </div>

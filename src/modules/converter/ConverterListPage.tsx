@@ -11,6 +11,7 @@ import { usePageTitle } from '../../lib/usePageTitle'
 import { converterEntries, converterPath, converterSummaryParts, groupConvertersByCategory } from './converter'
 import { ConverterTitle } from './converterUi'
 import type { ConverterEntry } from './schema'
+import { SwipeFavorite } from '../../favorites/SwipeFavorite'
 
 /** Höchstens so viele Zeilen für die Einheiten in der Liste */
 export const SUMMARY_MAX_LINES = 3
@@ -76,7 +77,7 @@ export function ConverterListPage({ entries = converterEntries, hiddenIds }: {
           <h2 className={categoryHeading}>{group.category}</h2>
           <ul className="mt-2 grid gap-3 sm:grid-cols-2">
             {group.entries.map((entry) => (
-              <li key={entry.id}>
+              <SwipeFavorite key={entry.id} id={entry.id} className="rounded-3xl">
                 <Link
                   to={converterPath(entry.id)}
                   className={`${featureCard} flex min-h-20 flex-col justify-center gap-1 p-5 pl-6`}
@@ -90,7 +91,7 @@ export function ConverterListPage({ entries = converterEntries, hiddenIds }: {
                   </span>
                   <ClampedSummary parts={converterSummaryParts(entry)} />
                 </Link>
-              </li>
+              </SwipeFavorite>
             ))}
           </ul>
         </section>

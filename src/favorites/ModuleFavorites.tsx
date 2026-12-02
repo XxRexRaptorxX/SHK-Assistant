@@ -4,6 +4,10 @@ import { getContentIndex } from '../search/sources'
 import { FavoriteButton } from './FavoriteButton'
 import { useFavoriteIds } from './favoritesStore'
 import { categoryHeading } from '../components/headings'
+import { listCard } from '../components/surfaces'
+
+/** Wie die übrigen Listen, aber gelb umrandet, damit die Favoriten sofort auffallen */
+const favoritesCard = listCard.replace('border-brand/40', 'border-bar-stripe')
 
 interface ModuleFavoritesProps {
   /** Modulname wie in der Navigation, z. B. "Formeln" */
@@ -26,7 +30,7 @@ export function ModuleFavorites({ moduleTitle, favoriteIds, index }: ModuleFavor
   return (
     <section className="mt-5" aria-label={`Favoriten in ${moduleTitle}`}>
       <h2 className={categoryHeading}>Favoriten</h2>
-      <EntryRows entries={entries} action={(entry) => <FavoriteButton id={entry.id} title={entry.title} />} />
+      <EntryRows entries={entries} cardClassName={favoritesCard} action={(entry) => <FavoriteButton id={entry.id} title={entry.title} />} />
     </section>
   )
 }

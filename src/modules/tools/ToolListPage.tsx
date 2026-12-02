@@ -15,6 +15,7 @@ import { useListVisibility, visibilityOf } from '../../hidden/visibility'
 import { ModeNotice } from '../modes/ModeNotice'
 import type { ModeEntry } from '../modes/schema'
 import { defaultAddedTimes, isRecentlyAdded, NEW_BADGE_WINDOW_MS, recentFrame } from '../../content/recentlyAdded'
+import { SwipeFavorite } from '../../favorites/SwipeFavorite'
 
 interface ToolListPageProps {
   /** Für Tests überschreibbar */
@@ -85,11 +86,13 @@ export function ToolListPage({
             <h2 className={categoryHeading}>{group.category}</h2>
             <ul className={`mt-2 ${listCard}`}>
               {group.entries.map((entry) => (
-                <li
+                <SwipeFavorite
                   key={entry.id}
-                  data-new={isNew(entry.id) || undefined}
+                  id={entry.id}
+                  dataNew={isNew(entry.id)}
                   // Neue Tools gelb umrandet, damit sie beim Prüfen schnell auffallen
-                  className={`flex items-center ${isNew(entry.id) ? recentFrame : ''}`}
+                  className={isNew(entry.id) ? recentFrame : ''}
+                  rowClassName="flex items-center"
                 >
                   <Link to={toolPath(entry.id)} className="flex min-h-16 flex-1 items-center gap-3 px-4 py-3">
                     <span>
@@ -108,7 +111,7 @@ export function ToolListPage({
                   <span className="shrink-0 py-3 pr-4">
                     <TopicTags tags={entry.tags} stacked linked />
                   </span>
-                </li>
+                </SwipeFavorite>
               ))}
             </ul>
           </section>
