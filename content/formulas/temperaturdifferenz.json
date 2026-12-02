@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Temperaturdifferenz",
   "description": "Berechnet die Temperaturdifferenz aus höherer und niedrigerer Temperatur.\n\n**Wichtig:** Für Differenzen wird Kelvin verwendet (eine Differenz von 10 °C sind 10 K).\n\n**Praxis:** Spreizung zwischen Vor- und Rücklauf, Übertemperaturen und Temperaturdifferenzen für Wärmemengen- und Heizlastrechnungen.",
+  "explanation": {
+    "working": "Die Temperaturdifferenz ist der Abstand zwischen zwei Temperaturen:\n\n1. Niedrigere von der höheren Temperatur abziehen: ΔT = T_2 − T_1.\n\nKelvin und Grad Celsius haben gleich große Schritte und unterscheiden sich nur im Nullpunkt (0 °C = 273,15 K). Eine Differenz ist deshalb in beiden Skalen gleich groß: 30 °C − 20 °C = 303,15 K − 293,15 K = 10 K. Differenzen werden in Kelvin angegeben, um sie von Temperaturen zu unterscheiden.",
+    "meaning": "ΔT gibt an, um wie viel eine Temperatur über der anderen liegt, z. B. die Spreizung zwischen Vor- und Rücklauf oder der Unterschied zwischen innen und außen. Viele Formeln für Wärmemenge, Wärmeleistung oder Wärmeverluste brauchen genau diese Differenz, nicht die Temperaturen selbst."
+  },
   "category": "Thermodynamik",
   "subcategory": "Wärmemenge und Wärmeleistung",
   "tags": [

@@ -7,23 +7,87 @@
   "verifiedAt": "",
   "title": "Kosinus: Ankathete aus Hypotenuse und Winkel",
   "description": "Berechnet im rechtwinkligen Dreieck die Ankathete b aus der Hypotenuse c und dem Winkel α, der an der Kathete b anliegt.\n\nEs gilt cos α = Ankathete ÷ Hypotenuse.\n\n**Praxis:** Rohretagen und Schrägen: waagerechten Versatz einer schräg verlaufenden Leitung aus Länge und Winkel bestimmen.",
+  "explanation": {
+    "working": "Im rechtwinkligen Dreieck ist der Kosinus eines Winkels als Seitenverhältnis festgelegt: cos α = Ankathete / Hypotenuse = b / c. Die Ankathete ist die Kathete, die am Winkel α anliegt.\n\n1. Kosinus des Winkels bilden: cos α (auf dem Taschenrechner im Grad-Modus; die App rechnet Grad selbst um).\n2. Mit der Hypotenuse multiplizieren: b = c · cos α.\n\nDer Kosinus liegt zwischen 0 (bei 90°) und 1 (bei 0°); deshalb ist b nie länger als c. Bei 60° ist cos α = 0,5.",
+    "meaning": "b ist die Länge der am Winkel anliegenden Kathete, z. B. der waagerechte Versatz einer schrägen Leitung, wenn ihre Länge und ihr Winkel zur Waagerechten bekannt sind."
+  },
   "category": "Geometrie",
   "subcategory": "Dreieck und Winkel",
-  "tags": ["allgemein"],
+  "tags": [
+    "allgemein"
+  ],
   "variables": [
-    { "symbol": "c", "name": "Hypotenuse", "term": "Rechtwinkliges Dreieck", "unit": "m", "min": 0 },
-    { "symbol": "alpha", "label": "α", "name": "Winkel α", "term": "Winkel", "unit": "deg", "min": 0, "max": 90, "description": "Spitzer Winkel gegenüber der Kathete a" }
+    {
+      "symbol": "c",
+      "name": "Hypotenuse",
+      "term": "Rechtwinkliges Dreieck",
+      "unit": "m",
+      "min": 0
+    },
+    {
+      "symbol": "alpha",
+      "label": "α",
+      "name": "Winkel α",
+      "term": "Winkel",
+      "unit": "deg",
+      "min": 0,
+      "max": 90,
+      "description": "Spitzer Winkel gegenüber der Kathete a"
+    }
   ],
   "constants": [],
-  "result": { "symbol": "b", "name": "Ankathete b", "term": "Rechtwinkliges Dreieck", "unit": "m", "min": 0, "decimals": 3 },
+  "result": {
+    "symbol": "b",
+    "name": "Ankathete b",
+    "term": "Rechtwinkliges Dreieck",
+    "unit": "m",
+    "min": 0,
+    "decimals": 3
+  },
   "expression": "c * cos(alpha)",
   "examples": [
-    { "inputs": { "c": 6, "alpha": 60 }, "expected": 3, "note": "Eigenes Rechenbeispiel zur Kontrolle (nicht vom Inhaber): cos 60° = 0,5" },
-    { "inputs": { "c": 2, "alpha": 30 }, "expected": 1.73205, "note": "Eigenes Rechenbeispiel zur Kontrolle (nicht vom Inhaber): 2 m · cos 30°" }
+    {
+      "inputs": {
+        "c": 6,
+        "alpha": 60
+      },
+      "expected": 3,
+      "note": "Eigenes Rechenbeispiel zur Kontrolle (nicht vom Inhaber): cos 60° = 0,5"
+    },
+    {
+      "inputs": {
+        "c": 2,
+        "alpha": 30
+      },
+      "expected": 1.73205,
+      "note": "Eigenes Rechenbeispiel zur Kontrolle (nicht vom Inhaber): 2 m · cos 30°"
+    }
   ],
   "figure": "figure.rechtwinkliges-dreieck",
   "rearrangements": [
-    { "symbol": "c", "expression": "b / cos(alpha)", "title": "Kosinus: Hypotenuse aus Ankathete und Winkel", "decimals": 3, "min": 0, "minMessage": "Bei 90° ist keine Hypotenuse bestimmbar." },
-    { "symbol": "alpha", "expression": "unit(acos(b / c), \"rad\")", "title": "Arkuskosinus: Winkel aus Ankathete und Hypotenuse", "decimals": 2, "min": 0, "minMessage": "Die Ankathete darf nicht länger als die Hypotenuse sein." }
+    {
+      "symbol": "c",
+      "expression": "b / cos(alpha)",
+      "title": "Kosinus: Hypotenuse aus Ankathete und Winkel",
+      "explanation": {
+        "working": "Ausgangspunkt ist cos α = b / c. Beide Seiten mal c und durch cos α ergibt c = b / cos α.\n\n1. Kosinus des Winkels bilden.\n2. Ankathete durch diesen Wert teilen.\n\nWeil cos α höchstens 1 ist, wird c immer mindestens so lang wie b.",
+        "meaning": "c ist die Länge der schrägen Seite (Hypotenuse), z. B. die Länge einer schräg verlegten Leitung, die bei bekanntem Winkel einen bestimmten waagerechten Versatz überbrückt."
+      },
+      "decimals": 3,
+      "min": 0,
+      "minMessage": "Bei 90° ist keine Hypotenuse bestimmbar."
+    },
+    {
+      "symbol": "alpha",
+      "expression": "unit(acos(b / c), \"rad\")",
+      "title": "Arkuskosinus: Winkel aus Ankathete und Hypotenuse",
+      "explanation": {
+        "working": "Ausgangspunkt ist cos α = b / c. Den Winkel selbst erhält man mit der Umkehrfunktion des Kosinus, dem Arkuskosinus:\n\n1. Verhältnis bilden: b / c (liegt zwischen 0 und 1).\n2. Arkuskosinus anwenden: α = arccos(b / c).\n\nDie App gibt den Winkel in Grad aus. Die Ankathete darf nicht länger als die Hypotenuse sein, sonst gibt es keinen Winkel.",
+        "meaning": "α ist der Winkel zwischen Hypotenuse und Ankathete, z. B. der Winkel einer schrägen Leitung zur Waagerechten, wenn ihre Länge und ihr waagerechter Versatz bekannt sind."
+      },
+      "decimals": 2,
+      "min": 0,
+      "minMessage": "Die Ankathete darf nicht länger als die Hypotenuse sein."
+    }
   ]
 }

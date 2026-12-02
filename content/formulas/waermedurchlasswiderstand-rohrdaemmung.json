@@ -7,6 +7,10 @@
   "verifiedAt": "",
   "title": "Wärmedurchlasswiderstand einer Rohrdämmung",
   "description": "Berechnet den Wärmedurchlasswiderstand einer einschichtigen Rohrdämmung je Meter Rohr aus Außen- und Innendurchmesser der Dämmung und ihrer Wärmeleitfähigkeit.\n\n**Wichtig:** Anders als bei der ebenen Wand wächst der Widerstand nur mit dem Logarithmus des Durchmesserverhältnisses: Doppelte Dämmdicke dämmt nicht doppelt so gut.\n\n**Praxis:** Dämmungen von Heizungs-, Warmwasser- und Kälteleitungen vergleichen und zusammen mit dem Wärmeübergangswiderstand außen Wärmeverluste berechnen.",
+  "explanation": {
+    "working": "Bei der ebenen Wand ist der Widerstand einfach d / λ. Bei einer Rohrdämmung wird die Fläche, durch die die Wärme strömt, nach außen hin größer: innen ist der Umfang π · d_i, außen π · d_a. Man denkt sich die Dämmung deshalb in viele dünne Ringe zerlegt. Jeder Ring hat den Widerstand Ringdicke / (λ · Ringumfang); zählt man alle Ringe zusammen (mathematisch: integriert), ergibt sich der natürliche Logarithmus:\n\n1. Durchmesserverhältnis bilden: d_a / d_i.\n2. Natürlichen Logarithmus nehmen: ln(d_a / d_i).\n3. Durch 2 · π · λ teilen: R_1 = ln(d_a / d_i) / (2 · π · λ) (m·K/W, bezogen auf 1 m Rohr).\n\nWeil die äußeren Ringe immer größer werden, bringt jeder zusätzliche Zentimeter Dämmung weniger als der vorige.",
+    "meaning": "R_1 ist der Wärmewiderstand der Dämmschale für einen Meter Rohr: Er gibt an, wie viele Kelvin Temperaturunterschied nötig sind, damit 1 Watt je Meter durch die Dämmung geht. Je größer, desto besser dämmt die Schale. Zusammen mit dem Wärmeübergangswiderstand außen ergibt er den Gesamtwiderstand, aus dem sich der Wärmeverlust berechnet."
+  },
   "category": "Thermodynamik",
   "subcategory": "Rohrleitungen und Dämmung",
   "tags": [

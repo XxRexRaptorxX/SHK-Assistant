@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Zylindervolumen",
   "description": "Berechnet das Volumen eines Kreiszylinders aus Durchmesser und Höhe.\n\n**Praxis:** Inhalt von Speichern, Puffern, Behältern und Rohrabschnitten.",
+  "explanation": {
+    "working": "Ein Zylinder ist eine Kreisfläche, die um die Höhe h „hochgeschoben“ wird. Sein Volumen ist deshalb Grundfläche mal Höhe:\n\n1. Kreisfläche als Grundfläche: π · d² / 4.\n2. Mit der Höhe multiplizieren: V = π · d² / 4 · h.\n\nDer Durchmesser geht im Quadrat ein: Doppelter Durchmesser ergibt bei gleicher Höhe das vierfache Volumen. Bei Behältern den Innendurchmesser einsetzen.",
+    "meaning": "V ist der Rauminhalt des Zylinders, z. B. das Fassungsvermögen eines Speichers oder Rohrabschnitts. 1 m³ sind 1000 Liter."
+  },
   "category": "Geometrie",
   "subcategory": "Körper",
   "tags": [
@@ -49,7 +53,11 @@
       "expression": "4 * V / (pi * d^2)",
       "title": "Höhe eines Zylinders aus dem Volumen",
       "decimals": 3,
-      "description": "Berechnet die Höhe eines Zylinders aus Volumen und Durchmesser.\n\n**Praxis:** Füllhöhe eines stehenden runden Behälters für eine bestimmte Menge bestimmen."
+      "description": "Berechnet die Höhe eines Zylinders aus Volumen und Durchmesser.\n\n**Praxis:** Füllhöhe eines stehenden runden Behälters für eine bestimmte Menge bestimmen.",
+      "explanation": {
+        "working": "Ausgangspunkt ist V = π · d² / 4 · h. Durch die Grundfläche π · d² / 4 geteilt bleibt h = V / (π · d² / 4) = 4 · V / (π · d²).\n\n1. Grundfläche aus dem Durchmesser: π · d² / 4.\n2. Volumen durch die Grundfläche teilen.",
+        "meaning": "h ist die Höhe, die ein Zylinder mit diesem Durchmesser für das gewünschte Volumen braucht, bzw. die Füllhöhe einer bestimmten Menge in einem stehenden zylindrischen Behälter."
+      }
     }
   ]
 }

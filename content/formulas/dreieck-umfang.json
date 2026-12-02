@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Dreiecksumfang",
   "description": "Berechnet den Umfang eines Dreiecks aus den drei Seitenlängen.\n\n**Praxis:** Aufmaß von Kanten, z. B. für Dichtbänder, Leisten oder Randdämmstreifen an dreieckigen Flächen.",
+  "explanation": {
+    "working": "Der Umfang ist die Länge des Randes einmal ganz herum. Beim Dreieck besteht der Rand aus drei geraden Seiten, also werden die drei Seitenlängen addiert:\n\n1. Alle drei Seiten l_1, l_2 und l_3 in derselben Einheit messen.\n2. Addieren: U = l_1 + l_2 + l_3.\n\nEs wird nur addiert, deshalb bleibt die Einheit eine Länge (m).",
+    "meaning": "U ist die gesamte Randlänge des Dreiecks. Sie gibt an, wie viel Material am Stück (Leiste, Dichtband, Randstreifen) nötig ist, um das Dreieck einmal ganz einzufassen; Zugaben für Stöße und Überlappungen kommen hinzu."
+  },
   "category": "Geometrie",
   "subcategory": "Flächen und Umfänge",
   "tags": [

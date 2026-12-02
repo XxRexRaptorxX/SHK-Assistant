@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Wärmemenge",
   "description": "Berechnet die zum Erwärmen oder Abkühlen benötigte Wärmemenge aus Masse, spezifischer Wärmekapazität und Temperaturdifferenz.\n\n**Wichtig:** Gilt bei konstanter spezifischer Wärmekapazität und ohne Schmelzen oder Verdampfen.\n\n**Praxis:** Energiebedarf für Warmwasserbereitung, Speicher- und Pufferladung und Speicherkapazität von Pufferspeichern.",
+  "explanation": {
+    "working": "Die spezifische Wärmekapazität c gibt an, wie viel Wärme ein Kilogramm eines Stoffes braucht, um 1 K wärmer zu werden. Für mehr Masse und mehr Kelvin wird entsprechend mehr Wärme gebraucht:\n\n1. Wärme für 1 kg und 1 K: c.\n2. Mal Masse: m · c ist die Wärme für die ganze Masse und 1 K.\n3. Mal Temperaturdifferenz: Q = m · c · ΔT.\n4. Einheit: kg · Wh/(kg·K) · K = Wh; 1 Wh = 3,6 kJ (die App rechnet in die gewählte Einheit um).",
+    "meaning": "Q ist die Wärme, die zugeführt werden muss, um die Masse um ΔT zu erwärmen, bzw. die frei wird, wenn sie um ΔT abkühlt. Bei einem Speicher ist das die gespeicherte Energie zwischen zwei Temperaturen. Verluste sind nicht enthalten; 1 kWh = 3600 kJ."
+  },
   "category": "Thermodynamik",
   "subcategory": "Wärmemenge und Wärmeleistung",
   "tags": [
@@ -68,6 +72,10 @@
       "symbol": "m",
       "expression": "Q / (c * dT)",
       "title": "Masse aus Wärmemenge",
+      "explanation": {
+        "working": "Ausgangspunkt ist Q = m · c · ΔT. Beide Seiten durch c · ΔT geteilt ergibt m = Q / (c · ΔT).\n\n1. Wärme je Kilogramm: c · ΔT.\n2. Wärmemenge durch diesen Wert teilen.",
+        "meaning": "m ist die Masse, die sich mit der angegebenen Wärmemenge um ΔT erwärmen lässt, z. B. wie viel Wasser ein Speicher enthalten muss, um eine bestimmte Energiemenge zwischen zwei Temperaturen zu speichern. Bei Wasser entspricht 1 kg ungefähr 1 Liter."
+      },
       "decimals": 2
     }
   ]

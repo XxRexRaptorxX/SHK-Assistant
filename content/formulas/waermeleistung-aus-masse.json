@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Wärmeleistung beim Erwärmen",
   "description": "Berechnet die Wärmeleistung zum Erwärmen einer Masse aus Masse, spezifischer Wärmekapazität, Temperaturdifferenz und Zeit.\n\n**Wichtig:** Wärmeverluste sind nicht berücksichtigt.\n\n**Praxis:** Nötige Heizleistung, um einen Speicher oder Puffer in einer bestimmten Zeit aufzuheizen, z. B. bei der Warmwasserbereitung.",
+  "explanation": {
+    "working": "Zuerst wird die nötige Wärmemenge berechnet, dann auf die verfügbare Zeit verteilt:\n\n1. Wärmemenge: m · c · ΔT (kg · Wh/(kg·K) · K = Wh).\n2. Durch die Zeit teilen: Q̇ = m · c · ΔT / t.\n3. Wärme pro Zeit ist Leistung (1 kJ/s = 1 kW); Wh, kJ und Sekunden rechnet die App selbst um.\n\nHalbe Aufheizzeit braucht doppelte Leistung.",
+    "meaning": "Q̇ ist die Leistung, die mindestens zugeführt werden muss, um die Masse in der vorgegebenen Zeit um ΔT zu erwärmen. Weil währenddessen Wärme verloren geht, muss die tatsächliche Leistung etwas größer sein."
+  },
   "category": "Thermodynamik",
   "subcategory": "Wärmemenge und Wärmeleistung",
   "tags": [
@@ -68,12 +72,20 @@
       "expression": "m * c * dT / Qdot",
       "title": "Aufheizzeit aus Wärmeleistung",
       "decimals": 0,
-      "description": "Berechnet, wie lange das Aufheizen einer Masse mit gegebener Wärmeleistung dauert.\n\n**Wichtig:** Wärmeverluste sind nicht berücksichtigt.\n\n**Praxis:** Aufheizzeit eines Speichers oder Puffers abschätzen."
+      "description": "Berechnet, wie lange das Aufheizen einer Masse mit gegebener Wärmeleistung dauert.\n\n**Wichtig:** Wärmeverluste sind nicht berücksichtigt.\n\n**Praxis:** Aufheizzeit eines Speichers oder Puffers abschätzen.",
+      "explanation": {
+        "working": "Ausgangspunkt ist Q̇ = m · c · ΔT / t. Beide Seiten mal t und durch Q̇ ergibt t = m · c · ΔT / Q̇.\n\n1. Nötige Wärmemenge: m · c · ΔT.\n2. Durch die verfügbare Leistung teilen (Energie / Leistung = Zeit).",
+        "meaning": "t ist die Aufheizzeit, die eine Heizquelle mit dieser Leistung braucht, um die Masse um ΔT zu erwärmen, ohne Wärmeverluste. Tatsächlich dauert es etwas länger."
+      }
     },
     {
       "symbol": "dT",
       "expression": "Qdot * t / (m * c)",
       "title": "Temperaturanstieg aus Wärmeleistung und Zeit",
+      "explanation": {
+        "working": "Ausgangspunkt ist Q̇ = m · c · ΔT / t. Nach ΔT umgestellt: ΔT = Q̇ · t / (m · c).\n\n1. Zugeführte Wärme: Q̇ · t.\n2. Durch den Wärmebedarf je Kelvin m · c teilen.",
+        "meaning": "ΔT ist die Temperaturerhöhung, die die Leistung in der angegebenen Zeit bei dieser Masse bewirkt, ohne Verluste."
+      },
       "decimals": 1
     }
   ]

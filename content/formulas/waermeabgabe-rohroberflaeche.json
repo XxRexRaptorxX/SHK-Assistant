@@ -7,6 +7,10 @@
   "verifiedAt": "",
   "title": "Wärmeabgabe einer Rohroberfläche (ungedämmtes Rohr)",
   "description": "Berechnet die Wärmeabgabe je Meter eines ungedämmten Rohrs aus Außendurchmesser, Wärmeübergangskoeffizient außen, Oberflächentemperatur und Raumlufttemperatur.\n\n**Wichtig:** Bei einem ungedämmten Rohr ist die Oberflächentemperatur näherungsweise die Mediumtemperatur.\n\n**Praxis:** Wärmeverluste ungedämmter Heizungs- und Warmwasserleitungen abschätzen, z. B. um dem Kunden den Nutzen einer Dämmung zu zeigen.",
+  "explanation": {
+    "working": "Die Wärmeabgabe einer Oberfläche an die Luft ist Wärmeübergangskoeffizient mal Fläche mal Temperaturdifferenz. Bezogen auf einen Meter Rohr ist die Fläche die Mantelfläche eines Meters, also der Umfang π · d_a mal 1 m:\n\n1. Oberfläche je Meter Rohr: π · d_a (m²/m).\n2. Temperaturdifferenz zwischen Oberfläche und Raumluft: ϑ_O − ϑ_L.\n3. Alles multiplizieren: q = π · d_a · α_a · (ϑ_O − ϑ_L) (m · W/(m²·K) · K = W/m).\n\nDer Wärmeübergangskoeffizient α_a beschreibt, wie gut die Wärme von der Oberfläche an die Umgebung übergeht.",
+    "meaning": "q ist die Wärmeleistung, die jeder Meter des ungedämmten Rohrs an den Raum abgibt. Mit der Rohrlänge multipliziert ergibt sich der gesamte Verlust, mit der Betriebszeit die verlorene Energie. In einem unbeheizten Raum ist das reiner Verlust."
+  },
   "category": "Thermodynamik",
   "subcategory": "Rohrleitungen und Dämmung",
   "tags": [

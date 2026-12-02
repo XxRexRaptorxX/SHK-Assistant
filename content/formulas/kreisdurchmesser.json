@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Kreisdurchmesser aus Fläche",
   "description": "Berechnet den Durchmesser eines Kreises aus seiner Fläche.\n\n**Praxis:** Nötigen Durchmesser eines Rohrs, Kanals oder einer Öffnung aus einem geforderten Querschnitt bestimmen, z. B. bei Lüftungs- oder Abgasleitungen.",
+  "explanation": {
+    "working": "Die Formel ist die nach dem Durchmesser umgestellte Kreisfläche A = π · d² / 4:\n\n1. Beide Seiten mal 4: 4 · A = π · d².\n2. Durch π teilen: d² = 4 · A / π.\n3. Wurzel ziehen: d = √(4 · A / π).\n\nDie Wurzel macht aus der Fläche (m²) wieder eine Länge (m). Weil die Fläche mit dem Quadrat des Durchmessers wächst, braucht die doppelte Fläche nicht den doppelten, sondern nur den √2-fachen (etwa 1,41-fachen) Durchmesser.",
+    "meaning": "d ist der Durchmesser eines Kreises, der genau die eingegebene Fläche hat. Bei Rohren und Kanälen ist das der lichte (innere) Durchmesser, der mindestens nötig ist; in der Praxis die nächstgrößere verfügbare Abmessung wählen."
+  },
   "category": "Geometrie",
   "subcategory": "Kreis",
   "tags": [

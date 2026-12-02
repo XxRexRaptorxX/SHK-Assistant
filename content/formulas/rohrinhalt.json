@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Wasserinhalt einer Rohrleitung",
   "description": "Berechnet den Wasserinhalt einer Rohrleitung aus Innendurchmesser und Länge.\n\n**Wichtig:** Den Innendurchmesser einsetzen, nicht den Außendurchmesser.\n\n**Praxis:** Anlageninhalt für das Ausdehnungsgefäß, Füllmenge von Frostschutz oder Inhibitoren, Wasservolumen beim Spülen von Trinkwasserleitungen.",
+  "explanation": {
+    "working": "Der Wasserinhalt eines Rohrs ist das Volumen eines Zylinders: Innenquerschnitt mal Länge.\n\n1. Innenquerschnitt aus dem Innendurchmesser: π · d² / 4.\n2. Mit der Rohrlänge multiplizieren: V = π · d² / 4 · l.\n3. In Liter umrechnen: 1 m³ = 1000 l (macht die App, ebenso mm in m).\n\nDer Innendurchmesser geht im Quadrat ein und muss deshalb genau stimmen: Mit dem Außendurchmesser gerechnet wird der Inhalt deutlich überschätzt.",
+    "meaning": "V ist die Wassermenge in der Rohrleitung, z. B. als Teil des Anlageninhalts für das Ausdehnungsgefäß, für die Menge an Frostschutz oder Inhibitor oder für das Volumen, das beim Spülen mindestens ausgetauscht werden muss."
+  },
   "category": "Hydraulik",
   "subcategory": "Volumenstrom und Strömung",
   "tags": [

@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-18",
   "title": "Ventilautorität",
   "description": "Berechnet die Ventilautorität eines Regelventils aus dem Differenzdruck am voll geöffneten Ventil bei Nenndurchfluss und dem höchsten Differenzdruck am geschlossenen Ventil.\n\nJe höher der Wert, desto besser regelt das Ventil.\n\n**Wichtig:** Laut Quelle wird in der Praxis mehr als 0,5 angestrebt.\n\n**Praxis:** Auslegung von Regelventilen in Heizkreisen, Lüftungs-Heizregistern und Kühlkreisen; Ursachensuche bei schlecht regelnden Ventilen.",
+  "explanation": {
+    "working": "Ein Regelventil kann den Volumenstrom nur gut beeinflussen, wenn ein ausreichender Teil des verfügbaren Differenzdrucks an ihm selbst abfällt. Die Ventilautorität vergleicht dazu zwei Differenzdrücke:\n– Δp_V100: am voll geöffneten Ventil bei Nenndurchfluss,\n– Δp_V0: am geschlossenen Ventil; dann fließt nichts, und der gesamte verfügbare Differenzdruck liegt am Ventil an.\n\n1. Beide Differenzdrücke in derselben Einheit nehmen.\n2. Teilen: P_V = Δp_V100 / Δp_V0.\n\nDas Ergebnis hat keine Einheit und liegt zwischen 0 und 1.",
+    "meaning": "P_V zeigt, wie viel Einfluss das Ventil auf den Volumenstrom hat. Nahe 1 bestimmt das Ventil den Durchfluss fast allein, und sein Hub wirkt so, wie es seine Kennlinie verspricht. Bei kleinen Werten verursacht das übrige Netz den größten Teil des Druckverlusts: Das Ventil bewirkt erst kurz vor dem Schließen viel und regelt unruhig. Laut Quelle wird in der Praxis mehr als 0,5 angestrebt."
+  },
   "category": "Hydraulik",
   "subcategory": "Druckverlust und Ventile",
   "tags": [
@@ -60,7 +64,11 @@
       "expression": "PV * dpV0",
       "title": "Nötiger Differenzdruck am Regelventil für eine Ventilautorität",
       "decimals": 3,
-      "description": "Berechnet, welchen Differenzdruck das voll geöffnete Regelventil bei Nenndurchfluss haben muss, um eine gewünschte Ventilautorität zu erreichen.\n\n**Wichtig:** Laut Quelle wird in der Praxis mehr als 0,5 angestrebt.\n\n**Praxis:** Regelventil (kvs-Wert) passend zum verfügbaren Differenzdruck auswählen."
+      "description": "Berechnet, welchen Differenzdruck das voll geöffnete Regelventil bei Nenndurchfluss haben muss, um eine gewünschte Ventilautorität zu erreichen.\n\n**Wichtig:** Laut Quelle wird in der Praxis mehr als 0,5 angestrebt.\n\n**Praxis:** Regelventil (kvs-Wert) passend zum verfügbaren Differenzdruck auswählen.",
+      "explanation": {
+        "working": "Ausgangspunkt ist P_V = Δp_V100 / Δp_V0. Beide Seiten mal Δp_V0 ergibt Δp_V100 = P_V · Δp_V0.\n\n1. Gewünschte Ventilautorität festlegen.\n2. Mit dem Differenzdruck am geschlossenen Ventil multiplizieren.",
+        "meaning": "Δp_V100 ist der Druckabfall, den das voll geöffnete Ventil bei Nenndurchfluss mindestens haben muss, um die gewünschte Ventilautorität zu erreichen. Zusammen mit dem Nenndurchfluss ergibt sich daraus der passende kvs-Wert (siehe „kv-Wert eines Ventils“)."
+      }
     }
   ]
 }

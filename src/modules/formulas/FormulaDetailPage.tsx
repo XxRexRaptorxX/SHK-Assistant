@@ -16,6 +16,7 @@ import { FormulaMath, hasFractionLayout, plainSymbol } from './FormulaMath'
 import { usePageTitle } from '../../lib/usePageTitle'
 import { ensureCustomUnits } from '../units/customUnits'
 import { Calculator } from './Calculator'
+import { FormulaExplanation } from './FormulaExplanation'
 import { BUILTIN_CONSTANTS, builtinConstantsUsed, formatExpression } from './engine'
 import { findFormula, formulaEntries, formulaPath, formulaRearrangementGroups, relatedFormulas } from './formulas'
 import { rearrangementTargets } from './rearrangements'
@@ -122,6 +123,8 @@ export function FormulaBody({ formula }: { formula: FormulaEntry }) {
         <>
           {!formula.hideFormula && !formula.formulaBelow && formulaBlock(result.label ?? result.symbol)}
           <Calculator key={formula.id} formula={formula} />
+          {/* Eingeklappte Erklärung direkt unter dem Ergebnis */}
+          <FormulaExplanation key={`${formula.id}-explanation`} formula={formula} />
           {/* Bei formulaBelow stehen Formel und Legende unter dem Ergebnis */}
           {!formula.hideFormula && formula.formulaBelow && (
             <section className="mt-14">

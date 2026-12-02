@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Spezifisches Volumen aus Dichte",
   "description": "Berechnet das spezifische Volumen aus der Dichte.\n\n**Praxis:** Zwischenschritt für die Volumenänderung beim Erwärmen von Wasser; Umrechnen von Tabellenwerten.",
+  "explanation": {
+    "working": "Die Dichte ρ sagt, wie viel Masse in einem Volumen steckt (kg je dm³). Das spezifische Volumen fragt umgekehrt, wie viel Volumen ein Kilogramm einnimmt. Es ist deshalb der Kehrwert der Dichte:\n\n1. Dichte bei der betrachteten Temperatur aus der Stoffwerttabelle nehmen.\n2. Kehrwert bilden: v = 1 / ρ (1 / (kg/dm³) = dm³/kg).",
+    "meaning": "v ist das Volumen, das ein Kilogramm des Stoffes einnimmt, in dm³/kg (Liter je kg). Ist die Dichte etwas kleiner als 1 kg/dm³, ist v etwas größer als 1 dm³/kg. Aus den Werten für zwei Temperaturen folgt die Volumenänderung beim Erwärmen."
+  },
   "category": "Thermodynamik",
   "subcategory": "Ausdehnung und Volumen",
   "tags": [

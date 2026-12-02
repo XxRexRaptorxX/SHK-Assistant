@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Kontinuitätsgesetz: Geschwindigkeit 1",
   "description": "Berechnet die Geschwindigkeit im ersten Querschnitt aus beiden Querschnitten und der Geschwindigkeit im zweiten Querschnitt.\n\n**Wichtig:** Gilt für Flüssigkeiten wie Wasser ohne Zu- oder Abfluss zwischen den Querschnitten.\n\n**Praxis:** Geschwindigkeit vor einer Querschnittsänderung, z. B. an Reduzierungen, Erweiterungen oder beim Übergang auf eine andere Nennweite.",
+  "explanation": {
+    "working": "Grundlage ist das Kontinuitätsgesetz: Was in eine Leitung hineinfließt, muss auch wieder herausfließen. Bei einer Flüssigkeit wie Wasser ist der Volumenstrom deshalb an jeder Stelle gleich: V̇ = A_1 · v_1 = A_2 · v_2.\n\n1. Volumenstrom im Querschnitt 2 berechnen: A_2 · v_2.\n2. Durch den Querschnitt 1 teilen: v_1 = A_2 · v_2 / A_1.\n\nDas Verhältnis A_2 / A_1 sagt, um welchen Faktor sich die Geschwindigkeit ändert: Ist Querschnitt 1 doppelt so groß wie Querschnitt 2, ist die Geschwindigkeit dort halb so groß.",
+    "meaning": "v_1 ist die mittlere Geschwindigkeit im ersten Querschnitt, z. B. vor einer Reduzierung, wenn die Geschwindigkeit dahinter bekannt ist. Der größere Querschnitt hat immer die kleinere Geschwindigkeit."
+  },
   "category": "Hydraulik",
   "subcategory": "Volumenstrom und Strömung",
   "tags": [

@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Rechteckfläche",
   "description": "Berechnet die Fläche eines Rechtecks aus Länge und Breite.\n\n**Praxis:** Aufmaß von Wand-, Boden- und Deckenflächen, z. B. für Fußbodenheizung, Heizlast oder Fliesen.",
+  "explanation": {
+    "working": "Ein Rechteck lässt sich in gleich große Quadrate einteilen: Bei 5 m Länge und 3 m Breite passen 5 · 3 = 15 Quadrate von 1 m × 1 m hinein. Daher:\n\n1. Länge und Breite in derselben Einheit messen.\n2. Multiplizieren: A = l · b.\n\nEinheit: m · m = m².",
+    "meaning": "A ist die Fläche des Rechtecks, z. B. eine Wand-, Boden- oder Deckenfläche. Sie ist Grundlage für den Materialbedarf und für flächenbezogene Rechnungen wie Heizlast oder Fußbodenheizung."
+  },
   "category": "Geometrie",
   "subcategory": "Flächen und Umfänge",
   "tags": [
@@ -49,6 +53,10 @@
       "symbol": "b",
       "expression": "A / l",
       "title": "Breite eines Rechtecks aus der Fläche",
+      "explanation": {
+        "working": "Ausgangspunkt ist die Rechteckfläche A = l · b. Beide Seiten durch l geteilt ergibt b = A / l.\n\n1. Fläche durch die bekannte Länge teilen (m² / m = m).",
+        "meaning": "b ist die Breite, die ein Rechteck mit der gegebenen Länge haben muss, um die gewünschte Fläche zu ergeben."
+      },
       "decimals": 3
     }
   ]

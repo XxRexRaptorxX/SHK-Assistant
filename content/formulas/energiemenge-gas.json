@@ -7,6 +7,10 @@
   "source": "Wikipedia „Zustandszahl“, https://de.wikipedia.org/wiki/Zustandszahl",
   "title": "Energiemenge aus dem Gaszähler",
   "description": "Berechnet die Energiemenge aus dem am Zähler gemessenen Betriebsvolumen (Zählerstandsdifferenz), der Zustandszahl und dem Brennwert im Normzustand.\n\nSo rechnet auch die Gasabrechnung: Die Zustandszahl rechnet das Zählervolumen auf den Normzustand um.\n\n**Praxis:** Gasverbrauch in kWh aus Zählerständen ermitteln, z. B. zum Nachvollziehen der Gasrechnung oder für Verbrauchsvergleiche vor und nach einer Modernisierung.",
+  "explanation": {
+    "working": "Der Gaszähler misst das Volumen bei den Bedingungen am Zähler (Betriebszustand). Temperatur und Druck sind dort anders als im Normzustand, auf den sich der Brennwert bezieht. Gas ist zusammendrückbar, deshalb enthält ein Kubikmeter je nach Druck und Temperatur unterschiedlich viel Gas.\n\n1. Betriebsvolumen aus der Zählerstandsdifferenz: V_B.\n2. Mit der Zustandszahl auf den Normzustand umrechnen: V_B · Z.\n3. Mit dem Brennwert im Normzustand multiplizieren: E = V_B · Z · H_s (m³ · kWh/m³ = kWh).",
+    "meaning": "E ist die im verbrauchten Gas enthaltene Energie in kWh, bezogen auf den Brennwert, also die Größe, nach der die Gasrechnung abrechnet. Wie viel davon als Nutzwärme ankommt, hängt vom Wirkungsgrad des Wärmeerzeugers ab."
+  },
   "category": "Gastechnik",
   "tags": [
     "heizung",
@@ -59,7 +63,11 @@
       "expression": "E / (Z * Hs)",
       "title": "Gasvolumen aus der Energiemenge",
       "decimals": 2,
-      "description": "Berechnet das Betriebsvolumen (Zählerstandsdifferenz), das einer Energiemenge entspricht, aus Energiemenge, Zustandszahl und Brennwert.\n\n**Praxis:** Abschätzen, welche Zählerstandsdifferenz zu einem bestimmten Energieverbrauch gehört, z. B. beim Abgleich mit der Abrechnung."
+      "description": "Berechnet das Betriebsvolumen (Zählerstandsdifferenz), das einer Energiemenge entspricht, aus Energiemenge, Zustandszahl und Brennwert.\n\n**Praxis:** Abschätzen, welche Zählerstandsdifferenz zu einem bestimmten Energieverbrauch gehört, z. B. beim Abgleich mit der Abrechnung.",
+      "explanation": {
+        "working": "Ausgangspunkt ist E = V_B · Z · H_s. Beide Seiten durch Z · H_s geteilt ergibt V_B = E / (Z · H_s).\n\n1. Energieinhalt je Kubikmeter am Zähler: Z · H_s.\n2. Energiemenge durch diesen Wert teilen.",
+        "meaning": "V_B ist das Gasvolumen, das der Zähler für die angegebene Energiemenge anzeigt, z. B. um einen Energiebedarf in kWh in die zu erwartende Zählerstandsdifferenz umzurechnen."
+      }
     }
   ]
 }

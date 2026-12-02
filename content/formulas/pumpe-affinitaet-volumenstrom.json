@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-18",
   "title": "Pumpe: Volumenstrom bei anderer Drehzahl",
   "description": "Berechnet den Volumenstrom einer Kreiselpumpe bei geänderter Drehzahl aus dem Volumenstrom bei Drehzahl 1 und den beiden Drehzahlen.\n\nAffinitätsgesetz: Der Volumenstrom ändert sich im gleichen Verhältnis wie die Drehzahl.\n\n**Wichtig:** Gilt in der gleichen Anlage (unveränderte Anlagenkennlinie).\n\n**Praxis:** Abschätzen, wie sich eine Drehzahländerung bei drehzahlgeregelten Umwälzpumpen auf den Volumenstrom auswirkt.",
+  "explanation": {
+    "working": "Bei einer Kreiselpumpe ändern sich alle Geschwindigkeiten im Laufrad im gleichen Verhältnis wie die Drehzahl, damit auch die Geschwindigkeit, mit der das Wasser hindurchströmt. Der Volumenstrom ändert sich deshalb im gleichen Verhältnis:\n\n1. Drehzahlverhältnis bilden: n_2 / n_1.\n2. Mit dem Volumenstrom bei Drehzahl 1 multiplizieren: V̇_2 = V̇_1 · n_2 / n_1.",
+    "meaning": "V̇_2 ist der Volumenstrom bei der neuen Drehzahl in derselben Anlage. Halbe Drehzahl ergibt halben Volumenstrom."
+  },
   "category": "Hydraulik",
   "subcategory": "Pumpen",
   "tags": [
@@ -68,7 +72,11 @@
       "expression": "n1 * Vdot2 / Vdot1",
       "title": "Pumpe: Drehzahl für einen gewünschten Volumenstrom",
       "decimals": 0,
-      "description": "Berechnet die Drehzahl, bei der eine Kreiselpumpe den gewünschten Volumenstrom fördert.\n\n**Wichtig:** Gilt in der gleichen Anlage (unveränderte Anlagenkennlinie).\n\n**Praxis:** Drehzahl einer Pumpe für einen gewünschten Volumenstrom abschätzen."
+      "description": "Berechnet die Drehzahl, bei der eine Kreiselpumpe den gewünschten Volumenstrom fördert.\n\n**Wichtig:** Gilt in der gleichen Anlage (unveränderte Anlagenkennlinie).\n\n**Praxis:** Drehzahl einer Pumpe für einen gewünschten Volumenstrom abschätzen.",
+      "explanation": {
+        "working": "Ausgangspunkt ist V̇_2 = V̇_1 · n_2 / n_1. Beide Seiten mal n_1 und durch V̇_1 ergibt n_2 = n_1 · V̇_2 / V̇_1.\n\n1. Volumenstromverhältnis bilden: V̇_2 / V̇_1.\n2. Mit der Ausgangsdrehzahl multiplizieren.",
+        "meaning": "n_2 ist die Drehzahl, bei der die Pumpe in derselben Anlage den gewünschten Volumenstrom fördert. Für 80 % des Volumenstroms genügen 80 % der Drehzahl."
+      }
     }
   ]
 }

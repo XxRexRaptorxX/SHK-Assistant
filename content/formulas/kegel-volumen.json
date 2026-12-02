@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Kegelvolumen",
   "description": "Berechnet das Volumen eines geraden Kreiskegels aus dem Durchmesser des Grundkreises und der Höhe.\n\nEin Kegel hat ein Drittel des Volumens eines Zylinders mit gleichem Durchmesser und gleicher Höhe.\n\n**Praxis:** Inhalt kegelförmiger Behälterteile und Trichter oder von Schüttkegeln, z. B. in Pellet- und Hackschnitzellagern.",
+  "explanation": {
+    "working": "Ein Kegel hat genau ein Drittel des Volumens eines Zylinders mit gleicher Grundfläche und gleicher Höhe.\n\n1. Grundfläche aus dem Durchmesser: π · d² / 4.\n2. Mit der Höhe multiplizieren: π · d² / 4 · h wäre das Volumen des passenden Zylinders.\n3. Durch 3 teilen.\n\nZusammengefasst ergibt 4 · 3 = 12 im Nenner: V = π · d² · h / 12. Die Höhe ist der senkrechte Abstand von der Grundfläche zur Spitze, nicht die schräge Mantellinie.\n\nEinheit: m² · m = m³.",
+    "meaning": "V ist der Rauminhalt des Kegels: wie viel Flüssigkeit oder Schüttgut hineinpasst bzw. wie viel Material ein Schüttkegel enthält. 1 m³ sind 1000 Liter."
+  },
   "category": "Geometrie",
   "subcategory": "Körper",
   "tags": [

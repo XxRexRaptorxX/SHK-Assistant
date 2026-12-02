@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Wirkungsgrad",
   "description": "Berechnet den Wirkungsgrad aus abgegebener (genutzter) und zugeführter Leistung.\n\nDie Differenz zwischen zugeführter und abgegebener Leistung sind die Verluste.\n\n**Wichtig:** Bei Wärmeerzeugern darauf achten, ob sich die zugeführte Leistung auf den Heizwert oder den Brennwert bezieht.\n\n**Praxis:** Wärmeerzeuger, Pumpen und Motoren bewerten, z. B. den Kesselwirkungsgrad aus Wärmeleistung und Gasbelastung.",
+  "explanation": {
+    "working": "Bei jeder Energieumwandlung gibt es Verluste (Wärme, Reibung, Abgas). Der Wirkungsgrad vergleicht den genutzten Teil mit dem, was hineingesteckt wurde:\n\n1. Abgegebene (genutzte) und zugeführte Leistung in derselben Einheit bestimmen.\n2. Teilen: η = P_ab / P_zu.\n\nDas Ergebnis hat keine Einheit; mal 100 ergibt es Prozent. Die Verluste sind P_zu − P_ab.",
+    "meaning": "η gibt an, welcher Anteil der zugeführten Leistung nutzbar ankommt; 0,95 bedeutet 95 % Nutzen und 5 % Verlust. Mehr als 100 % sind physikalisch nicht möglich; solche Werte entstehen nur rechnerisch bei Brennwertgeräten, wenn die zugeführte Leistung auf den Heizwert bezogen wird, der die Kondensationswärme nicht enthält."
+  },
   "category": "Heizungstechnik",
   "subcategory": "Wärmeerzeuger und Wärmepumpe",
   "tags": [
@@ -51,12 +55,20 @@
       "symbol": "Pzu",
       "expression": "Pab / eta",
       "title": "Zugeführte Leistung aus dem Wirkungsgrad",
+      "explanation": {
+        "working": "Ausgangspunkt ist η = P_ab / P_zu. Beide Seiten mal P_zu und durch η ergibt P_zu = P_ab / η.\n\n1. Benötigte abgegebene Leistung durch den Wirkungsgrad teilen (η als Dezimalzahl, z. B. 0,9).",
+        "meaning": "P_zu ist die Leistung, die zugeführt werden muss, damit nach Abzug der Verluste die gewünschte Leistung abgegeben wird, z. B. die Belastung eines Kessels für eine bestimmte Wärmeleistung."
+      },
       "decimals": 2
     },
     {
       "symbol": "Pab",
       "expression": "eta * Pzu",
       "title": "Abgegebene Leistung aus dem Wirkungsgrad",
+      "explanation": {
+        "working": "Ausgangspunkt ist η = P_ab / P_zu. Beide Seiten mal P_zu ergibt P_ab = η · P_zu.\n\n1. Zugeführte Leistung mit dem Wirkungsgrad multiplizieren (η als Dezimalzahl).",
+        "meaning": "P_ab ist die nutzbare Leistung, die nach Abzug der Verluste übrig bleibt, z. B. die Wärmeleistung eines Kessels aus seiner Belastung."
+      },
       "decimals": 2
     }
   ]

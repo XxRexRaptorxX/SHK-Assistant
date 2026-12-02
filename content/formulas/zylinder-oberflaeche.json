@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Zylinderoberfläche",
   "description": "Berechnet die gesamte Oberfläche eines Kreiszylinders aus Durchmesser und Höhe.\n\n**Praxis:** Oberfläche von Speichern, Puffern und Behältern, z. B. für Dämmung oder Wärmeverluste.",
+  "explanation": {
+    "working": "Die gesamte Oberfläche eines geschlossenen Zylinders besteht aus dem Mantel und zwei gleich großen Kreisflächen (Boden und Deckel):\n\n1. Mantelfläche: π · d · h (ausgerolltes Rechteck aus Umfang mal Höhe).\n2. Eine Kreisfläche: π · d² / 4; zwei davon: 2 · π · d² / 4 = π · d² / 2.\n3. Addieren: O = π · d · h + π · d² / 2.",
+    "meaning": "O ist die gesamte Außenfläche eines geschlossenen Zylinders, z. B. eines Speichers oder Puffers. Sie zeigt den Materialbedarf für eine vollständige Dämmung und die Fläche, über die der Behälter Wärme verliert. Anschlüsse und Ausschnitte sind nicht berücksichtigt."
+  },
   "category": "Geometrie",
   "subcategory": "Körper",
   "tags": [

@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Wärmeleistung aus Wärmemenge",
   "description": "Berechnet die mittlere Wärmeleistung aus übertragener Wärmemenge und Zeit.\n\n**Praxis:** Mittlere Leistung aus Ablesungen am Wärmemengenzähler ermitteln, z. B. zur Kontrolle der Heizlast im Betrieb.",
+  "explanation": {
+    "working": "Leistung ist Energie pro Zeit. Wird in der Zeit t die Wärmemenge Q übertragen, ist die mittlere Leistung:\n\n1. Wärmemenge und Zeit bestimmen, z. B. aus zwei Ständen eines Wärmemengenzählers und der Zeit dazwischen.\n2. Teilen: Q̇ = Q / t (kJ / s = kW; ebenso kWh / h = kW).",
+    "meaning": "Q̇ ist die durchschnittliche Wärmeleistung im betrachteten Zeitraum. Schwankt die Leistung (z. B. durch Takten oder wechselnde Außentemperatur), liegen Spitzen darüber und Tiefen darunter."
+  },
   "category": "Thermodynamik",
   "subcategory": "Wärmemenge und Wärmeleistung",
   "tags": [
@@ -54,12 +58,20 @@
       "symbol": "Q",
       "expression": "Qdot * t",
       "title": "Wärmemenge aus Wärmeleistung und Zeit",
+      "explanation": {
+        "working": "Ausgangspunkt ist Q̇ = Q / t. Beide Seiten mal t ergibt Q = Q̇ · t.\n\n1. Leistung mit der Zeit multiplizieren (kW · s = kJ; kW · h = kWh).",
+        "meaning": "Q ist die Wärmemenge, die bei gleichbleibender Leistung in der angegebenen Zeit übertragen wird, z. B. die Energie, die ein Wärmeerzeuger in einer Laufzeit liefert."
+      },
       "decimals": 2
     },
     {
       "symbol": "t",
       "expression": "Q / Qdot",
       "title": "Zeit aus Wärmemenge und Wärmeleistung",
+      "explanation": {
+        "working": "Ausgangspunkt ist Q̇ = Q / t. Beide Seiten mal t und durch Q̇ ergibt t = Q / Q̇.\n\n1. Wärmemenge durch die Leistung teilen (kJ / kW = s).",
+        "meaning": "t ist die Zeit, die eine Wärmequelle mit dieser Leistung braucht, um die angegebene Wärmemenge zu übertragen, z. B. die Ladezeit eines Speichers."
+      },
       "decimals": 0
     }
   ]

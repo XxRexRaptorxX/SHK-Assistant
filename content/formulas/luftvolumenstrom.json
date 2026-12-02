@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Luftvolumenstrom aus Luftwechsel",
   "description": "Berechnet den nötigen Luftvolumenstrom aus gewünschter Luftwechselzahl und Raumvolumen.\n\n**Praxis:** Auslegung von Lüftungsanlagen und Ventilatoren, z. B. für Wohnungslüftung, Bäder oder Technikräume.",
+  "explanation": {
+    "working": "Die Luftwechselzahl n gibt an, wie oft das Raumvolumen pro Stunde ausgetauscht wird. Soll ein Raum mit V m³ n-mal pro Stunde ausgetauscht werden, müssen pro Stunde n · V m³ Luft gefördert werden:\n\n1. Raumvolumen bestimmen (Länge · Breite · Höhe).\n2. Mit der Luftwechselzahl multiplizieren: V̇ = n · V (1/h · m³ = m³/h).",
+    "meaning": "V̇ ist der Luftvolumenstrom, den eine Lüftungsanlage oder ein Ventilator für den gewünschten Luftwechsel fördern muss. Bei der Geräteauswahl ist zu beachten, dass die Druckverluste im Kanalnetz die tatsächliche Förderleistung verringern."
+  },
   "category": "Lüftung",
   "tags": [
     "lueftung",

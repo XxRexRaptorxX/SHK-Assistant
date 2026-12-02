@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Dreiecksfläche",
   "description": "Berechnet die Fläche eines Dreiecks aus Grundseite und zugehöriger Höhe.\n\n**Wichtig:** Die Höhe steht senkrecht auf der Grundseite.\n\n**Praxis:** Aufmaß dreieckiger Flächen, z. B. Giebelwände, Flächen unter Dachschrägen oder Zuschnitte von Dämmung und Blechen.",
+  "explanation": {
+    "working": "Ein Dreieck ist genau die Hälfte eines Parallelogramms mit derselben Grundseite und derselben Höhe: Legt man ein zweites, gleich großes Dreieck um 180° gedreht daneben, entsteht ein Parallelogramm mit der Fläche l · h.\n\n1. Grundseite l und die senkrecht darauf stehende Höhe h messen (gleiche Längeneinheit).\n2. Grundseite mal Höhe: l · h. Das ist die Fläche des gedachten Parallelogramms.\n3. Durch 2 teilen: A = l · h / 2.\n\nWelche Seite als Grundseite dient, ist egal, solange die Höhe zu genau dieser Seite gehört. Beim rechtwinkligen Dreieck sind die beiden Katheten zugleich Grundseite und Höhe.\n\nEinheit: m · m = m².",
+    "meaning": "A ist die Fläche, die das Dreieck einnimmt. Sie gibt an, wie viel Fläche eine dreieckige Teilfläche hat bzw. wie viel Material sie braucht, z. B. die Wandfläche eines Giebels. Verschnitt ist nicht enthalten."
+  },
   "category": "Geometrie",
   "subcategory": "Flächen und Umfänge",
   "tags": [

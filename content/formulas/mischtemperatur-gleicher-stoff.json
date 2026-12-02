@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Mischtemperatur gleicher Stoffe",
   "description": "Berechnet die Mischtemperatur zweier Mengen desselben Stoffes aus Masse und Temperatur des kalten und des warmen Anteils.\n\nDie Mischtemperatur ist der mit den Massen gewichtete Mittelwert und liegt immer zwischen beiden Temperaturen.\n\n**Wichtig:** Wärmeverluste an die Umgebung bleiben unberücksichtigt.\n\n**Praxis:** Mischwassertemperatur an Armaturen und Mischern, Mischen im Speicher oder Rücklaufbeimischung in Heizkreisen.",
+  "explanation": {
+    "working": "Beim Mischen gibt der warme Anteil Wärme ab und der kalte nimmt sie auf, bis beide dieselbe Temperatur T_m haben. Ohne Verluste ist die abgegebene gleich der aufgenommenen Wärme:\n\nm_w · c · (T_w − T_m) = m_k · c · (T_m − T_k)\n\nBei gleichen Stoffen ist c auf beiden Seiten gleich und kürzt sich heraus. Nach T_m aufgelöst:\n\n1. Für jeden Anteil Masse mal Temperatur: m_k · T_k und m_w · T_w.\n2. Beide addieren.\n3. Durch die Gesamtmasse m_k + m_w teilen: T_m = (m_k · T_k + m_w · T_w) / (m_k + m_w).\n\nDas ist ein mit den Massen gewichteter Mittelwert: Je mehr Masse ein Anteil hat, desto näher liegt die Mischtemperatur an seiner Temperatur. Weil sich die Gewichte zu 1 ergänzen, ist es egal, ob man in Kelvin oder Grad Celsius rechnet.",
+    "meaning": "T_m ist die Temperatur, die sich nach vollständigem Durchmischen einstellt. Sie liegt immer zwischen der kalten und der warmen Temperatur. In Wirklichkeit weicht sie etwas ab, weil beim Mischen Wärme mit Behälter und Umgebung ausgetauscht wird."
+  },
   "category": "Thermodynamik",
   "subcategory": "Mischtemperatur",
   "tags": [
@@ -86,7 +90,11 @@
       "expression": "(Tm * (mk + mw) - mk * Tk) / mw",
       "title": "Mischtemperatur: nötige Temperatur des warmen Stoffes",
       "decimals": 2,
-      "description": "Berechnet, wie warm der warme Stoff sein muss, damit sich beim Mischen mit dem kalten Stoff die gewünschte Mischtemperatur einstellt.\n\n**Wichtig:** Gilt für gleiche Stoffe ohne Wärmeverluste.\n\n**Praxis:** Nötige Speicher- oder Vorlauftemperatur für eine gewünschte Mischtemperatur abschätzen."
+      "description": "Berechnet, wie warm der warme Stoff sein muss, damit sich beim Mischen mit dem kalten Stoff die gewünschte Mischtemperatur einstellt.\n\n**Wichtig:** Gilt für gleiche Stoffe ohne Wärmeverluste.\n\n**Praxis:** Nötige Speicher- oder Vorlauftemperatur für eine gewünschte Mischtemperatur abschätzen.",
+      "explanation": {
+        "working": "Ausgangspunkt ist T_m = (m_k · T_k + m_w · T_w) / (m_k + m_w):\n\n1. Beide Seiten mal Gesamtmasse: T_m · (m_k + m_w) = m_k · T_k + m_w · T_w.\n2. Den kalten Anteil abziehen: m_w · T_w = T_m · (m_k + m_w) − m_k · T_k.\n3. Durch m_w teilen: T_w = (T_m · (m_k + m_w) − m_k · T_k) / m_w.\n\nAnschaulich: T_m · (m_k + m_w) steht für die Wärme der fertigen Mischung (bei gleichem Stoff ist Masse mal Temperatur ein Maß dafür); m_k · T_k bringt der kalte Anteil mit, den Rest muss der warme liefern.",
+        "meaning": "T_w ist die Temperatur, die der warme Anteil haben muss, damit nach dem Mischen die gewünschte Temperatur entsteht, z. B. die nötige Speichertemperatur für eine bestimmte Menge Mischwasser."
+      }
     }
   ]
 }

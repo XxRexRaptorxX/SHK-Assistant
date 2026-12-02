@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Quadervolumen",
   "description": "Berechnet das Volumen eines Quaders aus Länge, Breite und Höhe.\n\n**Praxis:** Raumvolumen für Lüftung und Heizlast; Inhalt rechteckiger Behälter wie Batterietanks.",
+  "explanation": {
+    "working": "Das Volumen eines Quaders ist Grundfläche mal Höhe:\n\n1. Grundfläche: l · b.\n2. Mit der Höhe multiplizieren: V = l · b · h.\n\nAlle drei Maße in derselben Einheit eingeben oder die passenden Einheiten wählen; m · m · m ergibt m³. Bei Eingaben in cm entstehen cm³ (1000 cm³ = 1 Liter).",
+    "meaning": "V ist der Rauminhalt: bei einem Raum das Luftvolumen (z. B. für die Luftwechselzahl), bei einem Behälter das Fassungsvermögen. 1 m³ sind 1000 Liter."
+  },
   "category": "Geometrie",
   "subcategory": "Körper",
   "tags": [
@@ -57,7 +61,11 @@
       "expression": "V / (l * b)",
       "title": "Höhe eines Quaders aus dem Volumen",
       "decimals": 3,
-      "description": "Berechnet die Höhe eines Quaders aus Volumen, Länge und Breite.\n\n**Praxis:** Füllhöhe eines rechteckigen Behälters für eine bestimmte Menge bestimmen."
+      "description": "Berechnet die Höhe eines Quaders aus Volumen, Länge und Breite.\n\n**Praxis:** Füllhöhe eines rechteckigen Behälters für eine bestimmte Menge bestimmen.",
+      "explanation": {
+        "working": "Ausgangspunkt ist das Quadervolumen V = l · b · h. Beide Seiten durch die Grundfläche l · b geteilt ergibt h = V / (l · b).\n\n1. Grundfläche berechnen: l · b.\n2. Volumen durch die Grundfläche teilen (m³ / m² = m).",
+        "meaning": "h ist die Höhe, die ein Quader mit dieser Grundfläche braucht, um das Volumen zu fassen, z. B. die Füllhöhe einer bestimmten Menge in einem rechteckigen Tank."
+      }
     }
   ]
 }

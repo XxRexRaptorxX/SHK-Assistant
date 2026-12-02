@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Ohmsches Gesetz: Stromstärke",
   "description": "Berechnet die Stromstärke aus Spannung und Widerstand.\n\n**Praxis:** Strom durch Heizelemente, Fühler oder Steuerkreise abschätzen.",
+  "explanation": {
+    "working": "Das ohmsche Gesetz U = R · I nach dem Strom umgestellt: Beide Seiten durch R geteilt ergibt I = U / R.\n\n1. Spannung durch Widerstand teilen (V / Ω = A).\n\nDoppelte Spannung ergibt doppelten Strom, doppelter Widerstand halben Strom.",
+    "meaning": "I ist der Strom, der durch den Widerstand fließt. Er bestimmt die Belastung von Leitungen, Sicherungen und Schaltkontakten. Ein sehr kleiner Widerstand ergibt einen sehr großen Strom (Kurzschluss)."
+  },
   "category": "Elektrotechnik",
   "subcategory": "Ohmsches Gesetz und Widerstand",
   "tags": [

@@ -77,10 +77,23 @@ const exampleSchema = z.strictObject({
   note: z.string().optional(),
 })
 
+/**
+ * Ausführliche Erklärung im eingeklappten Block unter dem Ergebnis (Aufbau siehe content/README.md).
+ * Das Rechenbeispiel dazwischen erzeugt die App aus dem ersten Testbeispiel.
+ */
+const explanationSchema = z.strictObject({
+  /** Rechenweg: wie man von den Eingaben Schritt für Schritt zum Ergebnis kommt und warum */
+  working: z.string().trim().min(1),
+  /** Was das Ergebnis aussagt bzw. beschreibt */
+  meaning: z.string().trim().min(1),
+})
+
 /** Felder einer Formel; Tools nutzen dieselben (siehe tools/schema.ts) */
 export const formulaShape = {
   title: z.string().trim().min(1),
   description: z.string().trim().min(1),
+  /** Eingeklappte Erklärung unter dem Ergebnis; bei Formeln Pflicht (ein Test prüft das) */
+  explanation: explanationSchema.optional(),
   /** Gruppierung in der Liste, z. B. "Hydraulik" */
   category: z.string().trim().default(''),
   /** Unterkategorie innerhalb der Kategorie (nur Formelsammlung), z. B. "Pumpen" */
@@ -129,6 +142,8 @@ const rearrangementSchema = z
     title: z.string().trim().min(1).optional(),
     /** Ohne Angabe: Hinweis auf die Ausgangsformel */
     description: z.string().trim().min(1).optional(),
+    /** Erklärung der umgestellten Seite (Pflicht bei expression, ein Test prüft das) */
+    explanation: explanationSchema.optional(),
     /** Nachkommastellen des Ergebnisses, Standard 2 */
     decimals: z.number().int().min(0).max(6).optional(),
     /** Kleinstes sinnvolles Ergebnis, sonst das min der Variable */
@@ -158,6 +173,7 @@ export type FormulaEntry = z.output<typeof formulaEntrySchema>
 export type FormulaVariable = z.output<typeof variableSchema>
 export type FormulaExample = z.output<typeof exampleSchema>
 export type FormulaRearrangement = z.output<typeof rearrangementSchema>
+export type FormulaExplanation = z.output<typeof explanationSchema>
 
 export const formulaCollection = defineCollection({
   dir: 'formulas',

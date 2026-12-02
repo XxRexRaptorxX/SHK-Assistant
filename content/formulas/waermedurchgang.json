@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Wärmestrom durch ein Bauteil",
   "description": "Berechnet den Wärmestrom durch ein Bauteil wie Wand oder Fenster aus U-Wert, Fläche und Temperaturdifferenz zwischen innen und außen.\n\n**Praxis:** Transmissionswärmeverluste in der Heizlastberechnung; Wärmeverluste einzelner Bauteile wie Fenster oder Außenwand vergleichen.",
+  "explanation": {
+    "working": "Der U-Wert gibt an, wie viele Watt je Quadratmeter und je Kelvin Temperaturunterschied durch das Bauteil gehen. Für ein ganzes Bauteil wird er deshalb mit seiner Fläche und dem tatsächlichen Temperaturunterschied multipliziert:\n\n1. U-Wert mal Fläche: U · A (W/K), der Wärmeverlust des Bauteils je Kelvin.\n2. Mit der Temperaturdifferenz zwischen innen und außen multiplizieren: Φ = U · A · ΔT (W).",
+    "meaning": "Φ ist der Wärmestrom, der bei dieser Temperaturdifferenz dauerhaft durch das Bauteil nach außen geht, also die Heizleistung, die allein für dieses Bauteil nötig ist (Transmissionswärmeverlust). Mit der Zeit multipliziert ergibt er die verlorene Energie. Lüftungsverluste und Wärmebrücken sind nicht enthalten."
+  },
   "category": "Thermodynamik",
   "subcategory": "Wärmedurchgang durch Bauteile",
   "tags": [

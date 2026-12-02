@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Leistungszahl einer Wärmepumpe",
   "description": "Berechnet die Leistungszahl (COP) einer Wärmepumpe aus abgegebener Heizleistung und aufgenommener elektrischer Leistung.\n\n**Wichtig:** Der COP gilt nur für einen Betriebspunkt (Quellen- und Vorlauftemperatur); für den Betrieb über ein Jahr siehe „Jahresarbeitszahl“.\n\n**Praxis:** Wärmepumpen anhand von Datenblattwerten vergleichen oder die Effizienz im Betrieb aus Momentanwerten prüfen.",
+  "explanation": {
+    "working": "Die Leistungszahl (COP) vergleicht, was eine Wärmepumpe in einem bestimmten Moment an Wärme abgibt, mit dem, was sie dafür an Strom aufnimmt:\n\n1. Heizleistung im Betriebspunkt: Q̇_h.\n2. Elektrische Leistungsaufnahme im selben Betriebspunkt: P_el.\n3. Teilen: ε = Q̇_h / P_el.\n\nBeide Leistungen in derselben Einheit; das Ergebnis hat keine Einheit.",
+    "meaning": "ε gibt an, wie viele kW Wärme die Wärmepumpe je kW Strom liefert, und zwar nur in genau diesem Betriebspunkt (bestimmte Quellen- und Vorlauftemperatur). Je kleiner der Temperaturabstand zwischen Wärmequelle und Heizsystem, desto größer ist ε. Für den Betrieb über ein ganzes Jahr ist die Jahresarbeitszahl aussagekräftiger."
+  },
   "category": "Heizungstechnik",
   "subcategory": "Wärmeerzeuger und Wärmepumpe",
   "tags": [
@@ -51,12 +55,20 @@
       "symbol": "Pel",
       "expression": "QdotH / eps",
       "title": "Elektrische Leistungsaufnahme einer Wärmepumpe",
+      "explanation": {
+        "working": "Ausgangspunkt ist ε = Q̇_h / P_el. Beide Seiten mal P_el und durch ε ergibt P_el = Q̇_h / ε.\n\n1. Heizleistung durch die Leistungszahl teilen.",
+        "meaning": "P_el ist die elektrische Leistung, die die Wärmepumpe im betrachteten Betriebspunkt aufnimmt, um die Heizleistung zu erzeugen. Sie ist z. B. für die elektrische Absicherung und den Stromverbrauch im Betriebspunkt wichtig."
+      },
       "decimals": 2
     },
     {
       "symbol": "QdotH",
       "expression": "eps * Pel",
       "title": "Heizleistung einer Wärmepumpe aus der Leistungszahl",
+      "explanation": {
+        "working": "Ausgangspunkt ist ε = Q̇_h / P_el. Beide Seiten mal P_el ergibt Q̇_h = ε · P_el.\n\n1. Elektrische Leistungsaufnahme mit der Leistungszahl multiplizieren.",
+        "meaning": "Q̇_h ist die Heizleistung, die die Wärmepumpe im betrachteten Betriebspunkt abgibt. Der Anteil Q̇_h − P_el stammt aus der Umweltwärme."
+      },
       "decimals": 2
     }
   ]

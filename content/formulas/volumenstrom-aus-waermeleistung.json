@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Volumenstrom aus Wärmeleistung",
   "description": "Berechnet den nötigen Volumenstrom eines Heizkreises aus Wärmeleistung, Dichte, spezifischer Wärmekapazität und Spreizung.\n\n**Wichtig:** Bei Frostschutzgemischen Dichte und spezifische Wärmekapazität anpassen.\n\n**Praxis:** Pumpenauslegung, Rohrdimensionierung und hydraulischer Abgleich in Heizungs-, Solar- und Kühlanlagen.",
+  "explanation": {
+    "working": "Jedes Kilogramm Wasser, das um die Spreizung ΔT abkühlt, gibt die Wärme c · ΔT ab. Ein Kubikmeter enthält ρ Kilogramm und gibt deshalb ρ · c · ΔT ab. Um die Leistung Q̇ zu übertragen, muss pro Zeit so viel Volumen fließen, dass V̇ · ρ · c · ΔT = Q̇ ist:\n\n1. Wärme je Kubikmeter berechnen: ρ · c · ΔT (kg/m³ · Wh/(kg·K) · K = Wh/m³).\n2. Wärmeleistung durch diesen Wert teilen: V̇ = Q̇ / (ρ · c · ΔT).\n3. Einheit: kW / (Wh/m³) = 1000 m³/h; die App rechnet das selbst um.\n\nHalbe Spreizung bedeutet doppelten Volumenstrom.",
+    "meaning": "V̇ ist der Volumenstrom, den die Pumpe durch den Kreis fördern muss, damit er bei der gewählten Spreizung die Leistung überträgt. Mit ihm werden Pumpe, Rohrdurchmesser und Voreinstellungen ausgelegt."
+  },
   "category": "Heizungstechnik",
   "subcategory": "Heizflächen und Wärmetransport",
   "tags": [
@@ -67,14 +71,22 @@
       "expression": "Vdot * rho * c * dT",
       "title": "Wärmeleistung aus Volumenstrom",
       "decimals": 2,
-      "description": "Berechnet die übertragene Wärmeleistung aus Volumenstrom, Dichte, spezifischer Wärmekapazität und Spreizung.\n\n**Praxis:** Leistung eines Heizkreises abschätzen, z. B. mit Volumenstrom und Temperaturen von Pumpe oder Wärmemengenzähler."
+      "description": "Berechnet die übertragene Wärmeleistung aus Volumenstrom, Dichte, spezifischer Wärmekapazität und Spreizung.\n\n**Praxis:** Leistung eines Heizkreises abschätzen, z. B. mit Volumenstrom und Temperaturen von Pumpe oder Wärmemengenzähler.",
+      "explanation": {
+        "working": "Ausgangspunkt ist V̇ = Q̇ / (ρ · c · ΔT). Beide Seiten mal ρ · c · ΔT ergibt Q̇ = V̇ · ρ · c · ΔT: Volumenstrom mal Wärme je Kubikmeter.\n\n1. Wärme je Kubikmeter: ρ · c · ΔT (Wh/m³).\n2. Mit dem Volumenstrom multiplizieren (m³/h · Wh/m³ = W; die App rechnet in kW um).",
+        "meaning": "Q̇ ist die Wärmeleistung, die der Volumenstrom bei dieser Spreizung überträgt, z. B. die tatsächliche Leistung eines Heizkreises aus gemessenem Durchfluss sowie Vor- und Rücklauftemperatur."
+      }
     },
     {
       "symbol": "dT",
       "expression": "Qdot / (Vdot * rho * c)",
       "title": "Spreizung aus Wärmeleistung und Volumenstrom",
       "decimals": 1,
-      "description": "Berechnet die Spreizung (Vorlauf – Rücklauf), die sich bei gegebener Wärmeleistung und gegebenem Volumenstrom einstellt.\n\n**Praxis:** Prüfen, ob Pumpeneinstellung und Volumenstrom zur geplanten Spreizung passen."
+      "description": "Berechnet die Spreizung (Vorlauf – Rücklauf), die sich bei gegebener Wärmeleistung und gegebenem Volumenstrom einstellt.\n\n**Praxis:** Prüfen, ob Pumpeneinstellung und Volumenstrom zur geplanten Spreizung passen.",
+      "explanation": {
+        "working": "Ausgangspunkt ist V̇ = Q̇ / (ρ · c · ΔT). Nach der Spreizung umgestellt: ΔT = Q̇ / (V̇ · ρ · c).\n\n1. Volumenstrom mal Dichte mal spezifische Wärmekapazität: V̇ · ρ · c (Wärme je Kelvin und Zeit).\n2. Wärmeleistung durch diesen Wert teilen.",
+        "meaning": "ΔT ist die Spreizung zwischen Vor- und Rücklauf, die sich bei diesem Volumenstrom und dieser Leistung einstellt. Bei gleicher Leistung bedeutet eine kleinere Spreizung mehr Durchfluss und eine größere Spreizung weniger."
+      }
     }
   ]
 }

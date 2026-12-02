@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Kreisbogenlänge",
   "description": "Berechnet die Länge eines Kreisbogens aus Durchmesser und Mittelpunktswinkel.\n\n**Wichtig:** Für die gestreckte Länge eines Rohrbogens den Durchmesser der Rohrmittellinie einsetzen, also den doppelten Biegeradius.\n\n**Praxis:** Gestreckte Länge von Rohrbögen beim Biegen, Zuschnitt gebogener Bleche und Verkleidungen.",
+  "explanation": {
+    "working": "Der Bogen ist ein Stück des Kreisumfangs. Sein Anteil am Umfang entspricht dem Anteil des Mittelpunktswinkels am Vollwinkel von 360°.\n\n1. Umfang des ganzen Kreises: π · d.\n2. Anteil des Bogens: α / 360°.\n3. Multiplizieren: b = π · d · α / 360°.\n\nBeim Rohrbogen ist d der Durchmesser der Rohrmittellinie (zweimal der Biegeradius); ein 90°-Bogen ist ein Viertel des Umfangs dieses Kreises.",
+    "meaning": "b ist die Länge entlang des gekrümmten Bogens. Beim Rohrbiegen ist das die gestreckte Länge, die der Bogen im geraden Rohr verbraucht und die beim Anreißen und Ablängen eingeplant werden muss."
+  },
   "category": "Geometrie",
   "subcategory": "Kreis",
   "tags": [

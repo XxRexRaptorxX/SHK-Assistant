@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Masse des warmen Stoffes aus Mischtemperatur",
   "description": "Berechnet, wie viel warmer Stoff nötig ist, um eine Menge kalten Stoff auf die gewünschte Mischtemperatur zu bringen, aus Masse und Temperatur des kalten Stoffes, Mischtemperatur und Temperatur des warmen Stoffes.\n\n**Wichtig:** Gilt für gleiche Stoffe ohne Wärmeverluste.\n\n**Praxis:** Mischungsverhältnis von Kalt- und Warmwasser bestimmen, z. B. wie viel Warmwasser aus dem Speicher für eine Wannenfüllung nötig ist.",
+  "explanation": {
+    "working": "Grundlage ist die Wärmebilanz beim Mischen: Die Wärme, die der warme Stoff abgibt, nimmt der kalte auf. Bei gleichen Stoffen kürzt sich die spezifische Wärmekapazität heraus:\n\nm_w · (T_w − T_m) = m_k · (T_m − T_k)\n\n1. Erwärmung des kalten Anteils: T_m − T_k.\n2. Mit seiner Masse multiplizieren: m_k · (T_m − T_k) steht für die aufzunehmende Wärme.\n3. Abkühlung, die der warme Anteil dabei erfährt: T_w − T_m.\n4. Teilen: m_w = m_k · (T_m − T_k) / (T_w − T_m).\n\nDie Mischtemperatur muss zwischen der kalten und der warmen Temperatur liegen.",
+    "meaning": "m_w ist die Masse des warmen Stoffes, die man braucht, um die kalte Menge auf die gewünschte Mischtemperatur zu bringen, z. B. wie viel Warmwasser aus dem Speicher für eine Wannenfüllung nötig ist. Bei Wasser entspricht 1 kg ungefähr 1 Liter."
+  },
   "category": "Thermodynamik",
   "subcategory": "Mischtemperatur",
   "tags": [

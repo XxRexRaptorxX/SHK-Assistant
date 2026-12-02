@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Kreisausschnittsfläche",
   "description": "Berechnet die Fläche eines Kreisausschnitts (Kreissektors) aus Durchmesser und Mittelpunktswinkel.\n\n**Praxis:** Zuschnitte von Blechen, Dämmung oder Abdeckungen, z. B. für Kegel- und Trichterformen.",
+  "explanation": {
+    "working": "Ein Kreisausschnitt ist ein „Tortenstück“ des Kreises. Sein Anteil an der ganzen Kreisfläche ist genauso groß wie der Anteil seines Mittelpunktswinkels am Vollwinkel von 360°.\n\n1. Fläche des ganzen Kreises: π · d² / 4.\n2. Anteil des Ausschnitts: α / 360° (z. B. 90° / 360° = ¼).\n3. Multiplizieren: A = π · d² / 4 · α / 360°.\n\nDie Grad-Einheiten kürzen sich heraus, übrig bleibt eine Fläche in m².",
+    "meaning": "A ist die Fläche zwischen den beiden Radien und dem Kreisbogen. Sie gibt an, wie viel Blech, Dämmung oder Fläche das Segment einnimmt; bei α = 360° ergibt sich die volle Kreisfläche."
+  },
   "category": "Geometrie",
   "subcategory": "Kreis",
   "tags": [

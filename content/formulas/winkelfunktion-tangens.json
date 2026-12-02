@@ -7,23 +7,86 @@
   "verifiedAt": "",
   "title": "Tangens: Gegenkathete aus Ankathete und Winkel",
   "description": "Berechnet im rechtwinkligen Dreieck die Gegenkathete a aus der Ankathete b und dem Winkel α.\n\nEs gilt tan α = Gegenkathete ÷ Ankathete.\n\n**Praxis:** Höhenunterschied einer Leitung aus waagerechter Länge und Neigungswinkel, z. B. bei Abwasser- oder Kondensatleitungen.",
+  "explanation": {
+    "working": "Im rechtwinkligen Dreieck ist der Tangens eines Winkels als Seitenverhältnis festgelegt: tan α = Gegenkathete / Ankathete = a / b. Er beschreibt die Steigung: wie weit es nach oben geht je Länge in waagerechter Richtung.\n\n1. Tangens des Winkels bilden: tan α (auf dem Taschenrechner im Grad-Modus; die App rechnet Grad selbst um).\n2. Mit der Ankathete multiplizieren: a = b · tan α.\n\nBei 45° ist tan α = 1, beide Katheten sind gleich lang. Gegen 90° wächst der Tangens unbegrenzt.",
+    "meaning": "a ist der Höhenunterschied (Gegenkathete) bei gegebener waagerechter Länge und gegebenem Neigungswinkel. Das Verhältnis a / b ist das Gefälle bzw. die Steigung, mal 100 in Prozent."
+  },
   "category": "Geometrie",
   "subcategory": "Dreieck und Winkel",
-  "tags": ["allgemein"],
+  "tags": [
+    "allgemein"
+  ],
   "variables": [
-    { "symbol": "b", "name": "Ankathete b", "term": "Rechtwinkliges Dreieck", "unit": "m", "min": 0 },
-    { "symbol": "alpha", "label": "α", "name": "Winkel α", "term": "Winkel", "unit": "deg", "min": 0, "max": 90, "description": "Spitzer Winkel gegenüber der Kathete a" }
+    {
+      "symbol": "b",
+      "name": "Ankathete b",
+      "term": "Rechtwinkliges Dreieck",
+      "unit": "m",
+      "min": 0
+    },
+    {
+      "symbol": "alpha",
+      "label": "α",
+      "name": "Winkel α",
+      "term": "Winkel",
+      "unit": "deg",
+      "min": 0,
+      "max": 90,
+      "description": "Spitzer Winkel gegenüber der Kathete a"
+    }
   ],
   "constants": [],
-  "result": { "symbol": "a", "name": "Gegenkathete a", "term": "Rechtwinkliges Dreieck", "unit": "m", "min": 0, "decimals": 3 },
+  "result": {
+    "symbol": "a",
+    "name": "Gegenkathete a",
+    "term": "Rechtwinkliges Dreieck",
+    "unit": "m",
+    "min": 0,
+    "decimals": 3
+  },
   "expression": "b * tan(alpha)",
   "examples": [
-    { "inputs": { "b": 3, "alpha": 45 }, "expected": 3, "note": "Eigenes Rechenbeispiel zur Kontrolle (nicht vom Inhaber): tan 45° = 1" },
-    { "inputs": { "b": 2, "alpha": 30 }, "expected": 1.1547, "note": "Eigenes Rechenbeispiel zur Kontrolle (nicht vom Inhaber): 2 m · tan 30°" }
+    {
+      "inputs": {
+        "b": 3,
+        "alpha": 45
+      },
+      "expected": 3,
+      "note": "Eigenes Rechenbeispiel zur Kontrolle (nicht vom Inhaber): tan 45° = 1"
+    },
+    {
+      "inputs": {
+        "b": 2,
+        "alpha": 30
+      },
+      "expected": 1.1547,
+      "note": "Eigenes Rechenbeispiel zur Kontrolle (nicht vom Inhaber): 2 m · tan 30°"
+    }
   ],
   "figure": "figure.rechtwinkliges-dreieck",
   "rearrangements": [
-    { "symbol": "b", "expression": "a / tan(alpha)", "title": "Tangens: Ankathete aus Gegenkathete und Winkel", "decimals": 3, "min": 0, "minMessage": "Bei 0° ist keine Ankathete bestimmbar." },
-    { "symbol": "alpha", "expression": "unit(atan(a / b), \"rad\")", "title": "Arkustangens: Winkel aus Gegenkathete und Ankathete", "decimals": 2, "min": 0 }
+    {
+      "symbol": "b",
+      "expression": "a / tan(alpha)",
+      "title": "Tangens: Ankathete aus Gegenkathete und Winkel",
+      "explanation": {
+        "working": "Ausgangspunkt ist tan α = a / b. Beide Seiten mal b und durch tan α ergibt b = a / tan α.\n\n1. Tangens des Winkels bilden.\n2. Gegenkathete durch diesen Wert teilen.",
+        "meaning": "b ist die waagerechte Länge (Ankathete), auf der bei diesem Neigungswinkel der angegebene Höhenunterschied entsteht."
+      },
+      "decimals": 3,
+      "min": 0,
+      "minMessage": "Bei 0° ist keine Ankathete bestimmbar."
+    },
+    {
+      "symbol": "alpha",
+      "expression": "unit(atan(a / b), \"rad\")",
+      "title": "Arkustangens: Winkel aus Gegenkathete und Ankathete",
+      "explanation": {
+        "working": "Ausgangspunkt ist tan α = a / b. Den Winkel selbst erhält man mit der Umkehrfunktion des Tangens, dem Arkustangens:\n\n1. Verhältnis bilden: a / b (das Gefälle als Dezimalzahl).\n2. Arkustangens anwenden: α = arctan(a / b).\n\nDie App gibt den Winkel in Grad aus.",
+        "meaning": "α ist der Neigungswinkel gegenüber der Waagerechten, z. B. aus Höhenunterschied und waagerechter Länge einer Leitung. So lässt sich ein Gefälle in Prozent (a / b · 100) in einen Winkel übersetzen."
+      },
+      "decimals": 2,
+      "min": 0
+    }
   ]
 }

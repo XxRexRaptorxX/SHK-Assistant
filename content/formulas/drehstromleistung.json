@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Scheinleistung bei Drehstrom",
   "description": "Berechnet die Scheinleistung eines symmetrischen Drehstromsystems aus verketteter Spannung und Leiterstrom.\n\nDer Faktor √3 (Verkettungsfaktor) ergibt sich aus der Phasenverschiebung der drei Außenleiter.\n\n**Wichtig:** Die Scheinleistung enthält keinen Leistungsfaktor. Für die Wirkleistung siehe „Wirkleistung bei Drehstrom“ (mit cos φ).\n\n**Praxis:** Belastung von Drehstromanschlüssen und Motoren abschätzen, z. B. bei Wärmepumpen, Pumpen oder Lüftungsgeräten mit Drehstrommotor.",
+  "explanation": {
+    "working": "Die Scheinleistung ist das Produkt aus Spannung und Strom, ohne zu berücksichtigen, ob Strom und Spannung zeitlich gegeneinander verschoben sind. Beim Drehstrom nimmt jeder der drei Stränge Strangspannung · Strangstrom auf. Mit der verketteten Spannung U und dem Leiterstrom I gerechnet ergibt sich in Stern- wie in Dreieckschaltung der Faktor √3 (3 / √3 = √3):\n\n1. Verkettete Spannung mal Leiterstrom: U · I.\n2. Mal √3 ≈ 1,732: S = √3 · U · I (V · A = VA).",
+    "meaning": "S ist die Scheinleistung in VA, also die Belastung, die Netz, Leitungen und Absicherung tragen müssen. Sie ist mindestens so groß wie die Wirkleistung; für die tatsächlich umgesetzte Energie zählt die Wirkleistung P = S · cos φ."
+  },
   "category": "Elektrotechnik",
   "subcategory": "Drehstrom",
   "tags": [
@@ -59,6 +63,10 @@
       "symbol": "I",
       "expression": "S / (k3 * U)",
       "title": "Leiterstrom aus der Scheinleistung bei Drehstrom",
+      "explanation": {
+        "working": "Ausgangspunkt ist S = √3 · U · I. Beide Seiten durch √3 · U geteilt ergibt I = S / (√3 · U).\n\n1. Verkettete Spannung mal √3.\n2. Scheinleistung durch diesen Wert teilen (VA / V = A).",
+        "meaning": "I ist der Strom in jedem Außenleiter bei dieser Scheinleistung, z. B. um aus der Typschildangabe eines Drehstromgeräts den Leiterstrom für Absicherung und Leitungsquerschnitt abzuschätzen."
+      },
       "decimals": 2
     }
   ]

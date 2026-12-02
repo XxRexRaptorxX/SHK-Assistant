@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-18",
   "title": "Nennvolumen Membran-Ausdehnungsgefäß",
   "description": "Berechnet das erforderliche Nennvolumen eines Membran-Ausdehnungsgefäßes (MAG) für geschlossene Heizungsanlagen aus Ausdehnungsvolumen, Wasservorlage, Enddruck und Vordruck.\n\nJe näher Vordruck und Enddruck beieinander liegen, desto weniger vom Gefäß ist nutzbar und desto größer muss es sein.\n\n**Wichtig:** Drücke als Überdruck eingeben. Gibt es das Gefäß nicht in dieser Größe, das nächstgrößere wählen. Maßgeblich sind DIN EN 12828 und die Unterlagen des Gefäßherstellers.\n\n**Praxis:** Auslegung des Ausdehnungsgefäßes bei Neubau und Sanierung geschlossener Heizungsanlagen.",
+  "explanation": {
+    "working": "Im Membran-Ausdehnungsgefäß trennt eine Membran das Wasser von einem Gaspolster. Nimmt das Gefäß Wasser auf, wird das Gas zusammengedrückt. Für Gas bei gleicher Temperatur gilt das Gesetz von Boyle-Mariotte: Druck mal Volumen bleibt gleich, gerechnet mit absoluten Drücken (Überdruck + 1 bar als Zuschlag für den Luftdruck).\n– Leeres Gefäß: Das Gas füllt das Nennvolumen V_n beim Vordruck p_0 + 1 bar.\n– Beim Enddruck ist es zusammengedrückt auf V_n · (p_0 + 1 bar) / (p_e + 1 bar).\n– Die Differenz ist das Wasser, das das Gefäß aufnehmen kann: V_n · (p_e − p_0) / (p_e + 1 bar).\n\nDieses Volumen muss Ausdehnungsvolumen und Wasservorlage fassen. Nach V_n umgestellt:\n\n1. Aufzunehmendes Volumen: V_e + V_V.\n2. Mit dem absoluten Enddruck multiplizieren: p_e + 1 bar.\n3. Durch die Druckdifferenz p_e − p_0 teilen.\n\nDer Faktor (p_e + 1 bar) / (p_e − p_0) ist der Kehrwert des nutzbaren Anteils: Liegen Vor- und Enddruck nah beieinander, ist nur ein kleiner Teil des Gefäßes nutzbar.",
+    "meaning": "V_n ist das Nennvolumen, das das Ausdehnungsgefäß mindestens haben muss, damit es die Ausdehnung des Heizwassers samt Wasservorlage aufnehmen kann, ohne dass der Druck über den Enddruck steigt. Weil Gefäße nur in Stufen erhältlich sind, wird das nächstgrößere gewählt."
+  },
   "category": "Heizungstechnik",
   "subcategory": "Ausdehnung und MAG",
   "tags": [
@@ -93,7 +97,11 @@
       "decimals": 1,
       "min": 0,
       "minMessage": "Das Gefäß reicht nicht einmal für die Wasservorlage.",
-      "description": "Berechnet, wie viel Ausdehnungsvolumen ein vorhandenes Membran-Ausdehnungsgefäß bei gegebenem Vordruck und Enddruck aufnehmen kann.\n\n**Wichtig:** Drücke als Überdruck eingeben. Maßgeblich sind DIN EN 12828 und die Unterlagen des Gefäßherstellers.\n\n**Praxis:** Prüfen, ob ein vorhandenes Gefäß nach einer Erweiterung oder Sanierung der Anlage noch reicht."
+      "description": "Berechnet, wie viel Ausdehnungsvolumen ein vorhandenes Membran-Ausdehnungsgefäß bei gegebenem Vordruck und Enddruck aufnehmen kann.\n\n**Wichtig:** Drücke als Überdruck eingeben. Maßgeblich sind DIN EN 12828 und die Unterlagen des Gefäßherstellers.\n\n**Praxis:** Prüfen, ob ein vorhandenes Gefäß nach einer Erweiterung oder Sanierung der Anlage noch reicht.",
+      "explanation": {
+        "working": "Ausgangspunkt ist V_n = (V_e + V_V) · (p_e + 1 bar) / (p_e − p_0):\n\n1. Nennvolumen mit dem nutzbaren Anteil multiplizieren: V_n · (p_e − p_0) / (p_e + 1 bar) = V_e + V_V. Das ist das Wasservolumen, das das Gefäß zwischen Vordruck und Enddruck aufnehmen kann.\n2. Wasservorlage abziehen: V_e = V_n · (p_e − p_0) / (p_e + 1 bar) − V_V.",
+        "meaning": "V_e ist das Ausdehnungsvolumen, das ein vorhandenes Gefäß mit diesem Nennvolumen bei diesen Drücken noch aufnehmen kann. Ist das tatsächliche Ausdehnungsvolumen der Anlage größer, ist das Gefäß zu klein."
+      }
     }
   ]
 }

@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Ohmsches Gesetz: Widerstand",
   "description": "Berechnet den elektrischen Widerstand aus Spannung und Stromstärke.\n\n**Wichtig:** Laut Formeltafel für metallische Leiter.\n\n**Praxis:** Widerstand von Heizelementen, Fühlern oder Spulen aus Messwerten bestimmen, z. B. bei der Fehlersuche.",
+  "explanation": {
+    "working": "Das ohmsche Gesetz U = R · I nach dem Widerstand umgestellt: R = U / I.\n\n1. Spannung am Bauteil bestimmen.\n2. Strom durch das Bauteil bestimmen.\n3. Teilen: R = U / I (V / A = Ω).\n\nDas gilt für Bauteile, deren Widerstand nicht von Spannung und Strom abhängt, wie metallische Leiter bei gleichbleibender Temperatur.",
+    "meaning": "R ist der Widerstand, also wie stark das Bauteil den Strom hemmt. Mit dem Sollwert verglichen zeigt er, ob ein Heizelement oder Fühler in Ordnung ist: Ein unendlich großer Widerstand deutet auf eine Unterbrechung, ein Widerstand nahe null auf einen Kurzschluss."
+  },
   "category": "Elektrotechnik",
   "subcategory": "Ohmsches Gesetz und Widerstand",
   "tags": [

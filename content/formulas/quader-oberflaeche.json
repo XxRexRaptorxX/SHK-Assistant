@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Quaderoberfläche",
   "description": "Berechnet die Oberfläche eines Quaders aus Länge, Breite und Höhe.\n\n**Praxis:** Oberfläche von Behältern, Kanälen oder Kästen, z. B. für Dämmung, Verkleidung oder Wärmeverluste.",
+  "explanation": {
+    "working": "Ein Quader hat sechs rechteckige Seitenflächen, von denen je zwei gegenüberliegende gleich groß sind:\n– Boden und Deckel: je l · b\n– Vorder- und Rückseite: je l · h\n– linke und rechte Seite: je b · h\n\n1. Die drei verschiedenen Flächen berechnen: l · b, l · h und b · h.\n2. Addieren.\n3. Mal 2, weil jede Fläche zweimal vorkommt: O = 2 · (l · b + l · h + b · h).",
+    "meaning": "O ist die gesamte Außenfläche aller sechs Seiten. Sie zeigt, wie viel Dämmung, Blech oder Anstrich ein quaderförmiger Behälter oder Kasten braucht und über welche Fläche er Wärme abgibt. Fehlt eine Seite (z. B. ein oben offener Kasten), deren Fläche abziehen."
+  },
   "category": "Geometrie",
   "subcategory": "Körper",
   "tags": [

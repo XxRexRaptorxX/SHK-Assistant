@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Massenstrom aus Wärmeleistung",
   "description": "Berechnet den nötigen Massenstrom eines Heizkreises aus Wärmeleistung, spezifischer Wärmekapazität und Spreizung zwischen Vor- und Rücklauf.\n\n**Wichtig:** Je kleiner die Spreizung, desto größer der nötige Massenstrom.\n\n**Praxis:** Auslegung von Heizkreisen, Pumpen und Fußbodenheizungen sowie Voreinstellung beim hydraulischen Abgleich.",
+  "explanation": {
+    "working": "Ein Heizkreis transportiert Wärme mit dem Wasser: Jedes Kilogramm, das um die Spreizung ΔT abkühlt, gibt die Wärme c · ΔT ab. Um die Leistung Q̇ zu übertragen, müssen deshalb pro Zeit so viele Kilogramm fließen, dass ṁ · c · ΔT = Q̇ ist. Umgestellt:\n\n1. Wärme je Kilogramm berechnen: c · ΔT (Wh/(kg·K) · K = Wh/kg).\n2. Wärmeleistung durch diesen Wert teilen: ṁ = Q̇ / (c · ΔT).\n3. Einheit: kW / (Wh/kg) = 1000 W / (Wh/kg) = 1000 kg/h; die App rechnet das selbst um.\n\nDie Spreizung steht im Nenner: Halbe Spreizung braucht doppelten Massenstrom.",
+    "meaning": "ṁ ist die Wassermasse, die pro Stunde durch den Heizkreis fließen muss, damit er bei der gewählten Spreizung die Leistung überträgt. Durch die Dichte geteilt ergibt sich der Volumenstrom für Pumpenauslegung und Voreinstellung."
+  },
   "category": "Heizungstechnik",
   "subcategory": "Heizflächen und Wärmetransport",
   "tags": [
@@ -59,12 +63,20 @@
       "symbol": "Qdot",
       "expression": "mdot * c * dT",
       "title": "Wärmeleistung aus Massenstrom",
+      "explanation": {
+        "working": "Ausgangspunkt ist ṁ = Q̇ / (c · ΔT). Beide Seiten mal c · ΔT ergibt Q̇ = ṁ · c · ΔT: Massenstrom mal Wärme je Kilogramm.\n\n1. Wärme je Kilogramm: c · ΔT (Wh/kg).\n2. Mit dem Massenstrom multiplizieren (kg/h · Wh/kg = Wh/h = W; die App rechnet in kW um).",
+        "meaning": "Q̇ ist die Wärmeleistung, die der Massenstrom bei dieser Spreizung überträgt, z. B. die tatsächlich abgegebene Leistung eines Heizkreises aus gemessenem Durchfluss sowie Vor- und Rücklauftemperatur. Nach diesem Prinzip arbeitet auch ein Wärmemengenzähler."
+      },
       "decimals": 2
     },
     {
       "symbol": "dT",
       "expression": "Qdot / (mdot * c)",
       "title": "Spreizung aus Wärmeleistung und Massenstrom",
+      "explanation": {
+        "working": "Ausgangspunkt ist ṁ = Q̇ / (c · ΔT). Nach der Spreizung umgestellt: ΔT = Q̇ / (ṁ · c).\n\n1. Massenstrom mal spezifische Wärmekapazität: ṁ · c (Wärme je Kelvin und Zeit).\n2. Wärmeleistung durch diesen Wert teilen.",
+        "meaning": "ΔT ist die Spreizung zwischen Vor- und Rücklauf, die sich einstellt, wenn der Kreis mit diesem Massenstrom die angegebene Leistung abgibt. Bei gleicher Leistung bedeutet eine kleinere Spreizung mehr Durchfluss und eine größere Spreizung weniger."
+      },
       "decimals": 1
     }
   ]

@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Parallelogrammfläche",
   "description": "Berechnet die Fläche eines Parallelogramms aus Grundseite und zugehöriger Höhe.\n\n**Wichtig:** Die Höhe steht senkrecht auf der Grundseite, sie ist nicht die schräge Seite.\n\n**Praxis:** Aufmaß schräg verlaufender Flächen, z. B. Wandflächen entlang einer Treppe.",
+  "explanation": {
+    "working": "Ein Parallelogramm lässt sich in ein Rechteck verwandeln: Auf einer Seite ein rechtwinkliges Dreieck abschneiden und auf der anderen Seite wieder ansetzen. Das Rechteck hat dieselbe Grundseite l und als zweite Seite die senkrechte Höhe h; die Fläche ändert sich dabei nicht.\n\n1. Grundseite l messen.\n2. Den senkrechten Abstand h zwischen Grundseite und gegenüberliegender Seite messen (nicht die schräge Seite).\n3. Multiplizieren: A = l · h.",
+    "meaning": "A ist die Fläche des Parallelogramms. Setzt man versehentlich die schräge Seite statt der Höhe ein, wird die Fläche zu groß."
+  },
   "category": "Geometrie",
   "subcategory": "Flächen und Umfänge",
   "tags": [

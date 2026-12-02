@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Elektrische Leistung aus Strom und Widerstand",
   "description": "Berechnet die elektrische Leistung aus Stromstärke und Widerstand.\n\n**Wichtig:** Gilt für ohmsche Last.\n\n**Praxis:** Verlustleistung in Leitungen und Klemmstellen oder Leistung eines Heizelements abschätzen.",
+  "explanation": {
+    "working": "Die Formel verbindet P = U · I mit dem ohmschen Gesetz U = R · I. Setzt man die Spannung ein:\n\nP = R · I · I = I² · R\n\n1. Strom quadrieren: I².\n2. Mit dem Widerstand multiplizieren (A² · Ω = A · V = W).\n\nDer Strom geht im Quadrat ein: doppelter Strom, vierfache Leistung.",
+    "meaning": "P ist die Leistung, die im Widerstand in Wärme umgewandelt wird. An Leitungen und Klemmstellen ist das Verlustwärme: Schon ein kleiner Übergangswiderstand erzeugt bei großem Strom eine spürbare Erwärmung."
+  },
   "category": "Elektrotechnik",
   "subcategory": "Leistung und Arbeit",
   "tags": [
@@ -47,6 +51,10 @@
       "symbol": "I",
       "expression": "sqrt(P / R)",
       "title": "Stromstärke aus Leistung und Widerstand",
+      "explanation": {
+        "working": "Ausgangspunkt ist P = I² · R:\n\n1. Durch R teilen: I² = P / R.\n2. Wurzel ziehen: I = √(P / R) (√(W / Ω) = √(A²) = A).",
+        "meaning": "I ist der Strom, der durch den Widerstand fließen muss, damit er die angegebene Leistung umsetzt."
+      },
       "decimals": 2
     }
   ]

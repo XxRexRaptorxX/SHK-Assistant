@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Mittlere logarithmische Temperaturdifferenz",
   "description": "Berechnet die mittlere logarithmische Temperaturdifferenz aus den Temperaturdifferenzen an beiden Enden eines Wärmetauschers oder Heizkörpers.\n\nSie ist kleiner als der arithmetische Mittelwert und bildet den Temperaturverlauf im Wärmetauscher genauer ab.\n\n**Wichtig:** Beide Werte müssen größer als null und verschieden sein.\n\n**Praxis:** Auslegung von Wärmetauschern; bei Heizkörpern als logarithmische Übertemperatur (Vorlauf – Raum und Rücklauf – Raum) für die Leistungsumrechnung.",
+  "explanation": {
+    "working": "In einem Wärmetauscher oder Heizkörper ist die Temperaturdifferenz nicht überall gleich: An einem Ende ist sie groß, auf dem Weg durch den Wärmetauscher wird sie kleiner. Weil an jeder Stelle umso mehr Wärme übertragen wird, je größer die dortige Temperaturdifferenz ist, nimmt die Differenz nicht gleichmäßig, sondern immer langsamer (exponentiell) ab. Mittelt man diesen Verlauf über die ganze Fläche, ergibt sich der logarithmische Mittelwert:\n\n1. Differenz der beiden Endwerte: ΔT_1 − ΔT_2.\n2. Verhältnis der Endwerte: ΔT_1 / ΔT_2.\n3. Natürlichen Logarithmus des Verhältnisses bilden: ln(ΔT_1 / ΔT_2).\n4. Teilen: ΔT_m = (ΔT_1 − ΔT_2) / ln(ΔT_1 / ΔT_2).\n\nWelche Seite Ende 1 ist, spielt keine Rolle: Vertauscht man beide, wechseln Zähler und Nenner gleichzeitig das Vorzeichen. Sind beide Werte gleich, wäre der Ausdruck 0 / 0; die mittlere Differenz ist dann einfach dieser Wert.",
+    "meaning": "ΔT_m ist die über die ganze Fläche wirksame mittlere Temperaturdifferenz; mit ihr wird die übertragene Leistung berechnet (Wärmedurchgangskoeffizient · Fläche · ΔT_m). Sie ist immer kleiner als der einfache Mittelwert (ΔT_1 + ΔT_2) / 2, und zwar umso deutlicher, je unterschiedlicher die beiden Enddifferenzen sind."
+  },
   "category": "Heizungstechnik",
   "subcategory": "Heizflächen und Wärmetransport",
   "tags": [

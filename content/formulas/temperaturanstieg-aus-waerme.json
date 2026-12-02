@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Temperaturänderung aus Wärmemenge",
   "description": "Berechnet die Temperaturänderung aus Wärmemenge, Masse und spezifischer Wärmekapazität.\n\n**Praxis:** Abschätzen, wie stark sich ein Speicher, Puffer oder das Heizwasser durch eine zugeführte Wärmemenge erwärmt.",
+  "explanation": {
+    "working": "Die Formel ist die nach der Temperaturdifferenz umgestellte Wärmemenge Q = m · c · ΔT. Die spezifische Wärmekapazität c sagt, wie viel Wärme ein Kilogramm für 1 K Erwärmung braucht; m · c ist dann die Wärme, die die ganze Masse für 1 K braucht.\n\n1. Wärmebedarf je Kelvin berechnen: m · c (kg · Wh/(kg·K) = Wh/K).\n2. Wärmemenge durch diesen Wert teilen: ΔT = Q / (m · c).\n\nUnterschiedliche Energieeinheiten rechnet die App selbst um (1 Wh = 3,6 kJ).",
+    "meaning": "ΔT ist die Temperaturänderung, um die sich die Masse durch die zugeführte Wärme erwärmt bzw. durch die entzogene Wärme abkühlt, ohne Verluste und ohne Schmelzen oder Verdampfen. Zur Ausgangstemperatur addiert ergibt sich die Endtemperatur."
+  },
   "category": "Thermodynamik",
   "subcategory": "Wärmemenge und Wärmeleistung",
   "tags": [

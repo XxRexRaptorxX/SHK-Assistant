@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-18",
   "title": "Jahresarbeitszahl einer Wärmepumpe",
   "description": "Berechnet die Jahresarbeitszahl (JAZ) einer Wärmepumpe aus der in einem Jahr abgegebenen Wärme und der im selben Zeitraum aufgenommenen elektrischen Energie.\n\nAnders als der COP gilt sie für den realen Betrieb über ein ganzes Jahr.\n\n**Wichtig:** Welche Verbraucher (z. B. Umwälzpumpen, Heizstab) im Strom enthalten sind, hängt von der Messung ab.\n\n**Praxis:** Effizienz einer Wärmepumpe im Betrieb bewerten, z. B. aus Wärmemengen- und Stromzähler beim Kundendienst oder zur Kontrolle nach der Inbetriebnahme.",
+  "explanation": {
+    "working": "Eine Wärmepumpe nimmt Wärme aus der Umgebung (Luft, Erdreich, Wasser) auf und hebt sie mit Hilfe elektrischer Energie auf ein höheres Temperaturniveau. Die Jahresarbeitszahl setzt die im Jahr abgegebene Wärme ins Verhältnis zum Strom, der dafür nötig war:\n\n1. Abgegebene Wärme eines Jahres, z. B. vom Wärmemengenzähler: Q_h.\n2. Aufgenommene elektrische Energie im selben Zeitraum, z. B. vom Stromzähler: W_el.\n3. Teilen: JAZ = Q_h / W_el.\n\nBeide Werte in derselben Einheit (kWh), deshalb hat das Ergebnis keine Einheit.",
+    "meaning": "Die JAZ gibt an, wie viele kWh Wärme die Wärmepumpe im Jahresmittel aus einer kWh Strom gemacht hat. Eine JAZ von 4 bedeutet: 1 Teil Strom und 3 Teile Umweltwärme ergeben 4 Teile Heizwärme. Je höher, desto effizienter und günstiger der Betrieb."
+  },
   "category": "Heizungstechnik",
   "subcategory": "Wärmeerzeuger und Wärmepumpe",
   "tags": [
@@ -59,7 +63,11 @@
       "expression": "QH / beta",
       "title": "Strombedarf einer Wärmepumpe aus der Jahresarbeitszahl",
       "decimals": 0,
-      "description": "Schätzt die im Jahr aufgenommene elektrische Energie einer Wärmepumpe aus der benötigten Wärme und der Jahresarbeitszahl.\n\n**Praxis:** Stromverbrauch und Betriebskosten einer geplanten Wärmepumpe abschätzen, z. B. für die Kundenberatung."
+      "description": "Schätzt die im Jahr aufgenommene elektrische Energie einer Wärmepumpe aus der benötigten Wärme und der Jahresarbeitszahl.\n\n**Praxis:** Stromverbrauch und Betriebskosten einer geplanten Wärmepumpe abschätzen, z. B. für die Kundenberatung.",
+      "explanation": {
+        "working": "Ausgangspunkt ist JAZ = Q_h / W_el. Beide Seiten mal W_el und durch JAZ ergibt W_el = Q_h / JAZ.\n\n1. Jährlichen Wärmebedarf bzw. die abgegebene Wärme durch die Jahresarbeitszahl teilen.",
+        "meaning": "W_el ist der jährliche Strombedarf der Wärmepumpe für diese Wärmemenge. Mit dem Strompreis multipliziert ergeben sich die jährlichen Stromkosten."
+      }
     }
   ]
 }

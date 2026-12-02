@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Kreisumfang",
   "description": "Berechnet den Umfang eines Kreises aus dem Durchmesser.\n\n**Praxis:** Rohrumfänge für Dämmung, Ummantelungen oder Dichtbänder.",
+  "explanation": {
+    "working": "Die Zahl π ist genau als Verhältnis von Umfang zu Durchmesser eines Kreises festgelegt: Jeder Kreis ist im Umfang rund 3,14-mal so lang wie im Durchmesser. Deshalb:\n\n1. Durchmesser messen.\n2. Mit π (≈ 3,14159) multiplizieren: U = π · d.\n\nMit dem Radius geschrieben ist das U = 2 · π · r. Der Umfang wächst im gleichen Verhältnis wie der Durchmesser.",
+    "meaning": "U ist die Länge einmal um den Kreis herum. Mit dem Außendurchmesser eines Rohrs gerechnet ist das die Länge, die eine Dämmung, Ummantelung oder ein Band einmal um das Rohr herum haben muss (ohne Überlappung)."
+  },
   "category": "Geometrie",
   "subcategory": "Kreis",
   "tags": [
@@ -43,7 +47,11 @@
       "expression": "U / pi",
       "title": "Durchmesser aus dem Umfang",
       "decimals": 3,
-      "description": "Berechnet den Durchmesser eines Kreises aus seinem Umfang.\n\n**Praxis:** Außendurchmesser eines Rohrs oder Behälters mit dem Maßband ermitteln, wenn kein Messschieber passt."
+      "description": "Berechnet den Durchmesser eines Kreises aus seinem Umfang.\n\n**Praxis:** Außendurchmesser eines Rohrs oder Behälters mit dem Maßband ermitteln, wenn kein Messschieber passt.",
+      "explanation": {
+        "working": "Ausgangspunkt ist der Kreisumfang U = π · d. Beide Seiten durch π geteilt ergibt d = U / π.\n\n1. Umfang messen, z. B. mit einem Maßband um das Rohr.\n2. Durch π (≈ 3,14159) teilen.",
+        "meaning": "d ist der Durchmesser des Kreises mit diesem Umfang. Misst man außen um ein Rohr, erhält man den Außendurchmesser; das hilft, wenn man an den Durchmesser selbst nicht herankommt, z. B. bei eingebauten Leitungen."
+      }
     }
   ]
 }

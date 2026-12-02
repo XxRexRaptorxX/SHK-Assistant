@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Kreisringfläche",
   "description": "Berechnet die Fläche eines Kreisrings aus Außen- und Innendurchmesser.\n\n**Praxis:** Wandquerschnitt eines Rohrs, Querschnitt einer Rohrdämmung oder Ringspalt zwischen Innen- und Außenrohr, z. B. bei konzentrischen Abgasleitungen.",
+  "explanation": {
+    "working": "Ein Kreisring ist ein großer Kreis, aus dem ein kleiner, mittiger Kreis herausgeschnitten ist. Seine Fläche ist deshalb die Differenz der beiden Kreisflächen:\n\n1. Fläche des Außenkreises: π / 4 · D².\n2. Fläche des Innenkreises: π / 4 · d².\n3. Subtrahieren und π / 4 ausklammern: A = π / 4 · (D² − d²).\n\nErst quadrieren, dann subtrahieren: (D − d)² ergäbe ein falsches Ergebnis. Einheit: mm² bei Eingabe in mm.",
+    "meaning": "A ist die Fläche des Rings zwischen Außen- und Innendurchmesser, z. B. die Querschnittsfläche einer Rohrwand oder einer Dämmschale. Bei einem Ringspalt zwischen Innen- und Außenrohr ist das der freie Strömungsquerschnitt im Spalt."
+  },
   "category": "Geometrie",
   "subcategory": "Kreis",
   "tags": [

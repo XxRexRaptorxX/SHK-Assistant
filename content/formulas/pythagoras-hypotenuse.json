@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Satz des Pythagoras: Hypotenuse",
   "description": "Berechnet im rechtwinkligen Dreieck die Hypotenuse (längste Seite) aus den beiden Katheten.\n\nSatz des Pythagoras: a² + b² = c².\n\n**Praxis:** Diagonalmaße im Rohrleitungsbau, z. B. die Länge einer Rohretage aus Versatz und Baulänge; Rechtwinkligkeit prüfen.",
+  "explanation": {
+    "working": "Im rechtwinkligen Dreieck gilt der Satz des Pythagoras: Die Quadrate über den beiden Katheten (den Seiten am rechten Winkel) sind zusammen genauso groß wie das Quadrat über der Hypotenuse (der Seite gegenüber dem rechten Winkel): a² + b² = c².\n\n1. Beide Katheten quadrieren: a² und b².\n2. Addieren: a² + b².\n3. Wurzel ziehen: c = √(a² + b²).\n\nDie Wurzel darf nicht auf die einzelnen Summanden verteilt werden: √(a² + b²) ist nicht a + b. Die Hypotenuse ist immer länger als jede Kathete, aber kürzer als beide zusammen.",
+    "meaning": "c ist die Länge der schrägen, längsten Seite. Bei einer Rohretage ist das die Länge des schrägen Stücks aus Versatz und Baulänge. Stimmt ein nachgemessenes Diagonalmaß nicht mit c überein, ist die Ecke nicht rechtwinklig."
+  },
   "category": "Geometrie",
   "subcategory": "Dreieck und Winkel",
   "tags": [

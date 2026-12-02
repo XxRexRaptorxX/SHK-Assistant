@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Mischtemperatur verschiedener Stoffe",
   "description": "Berechnet die Mischtemperatur zweier Stoffe mit unterschiedlicher spezifischer Wärmekapazität aus Masse, spezifischer Wärmekapazität und Temperatur beider Stoffe.\n\nGewichtet wird mit Masse mal spezifischer Wärmekapazität: Ein Stoff mit hoher Wärmekapazität wie Wasser bestimmt die Mischtemperatur stärker.\n\n**Wichtig:** Ohne Wärmeverluste an die Umgebung und ohne Schmelzen oder Verdampfen.\n\n**Praxis:** Temperatur nach dem Mischen verschiedener Medien, z. B. Wasser und Frostschutzgemisch, oder Ausgleichstemperatur zwischen Medium und Behälterwerkstoff.",
+  "explanation": {
+    "working": "Wie bei gleichen Stoffen gilt die Wärmebilanz: Der warme Stoff gibt so viel Wärme ab, wie der kalte aufnimmt.\n\nm_w · c_w · (T_w − T_m) = m_k · c_k · (T_m − T_k)\n\nWeil die spezifischen Wärmekapazitäten verschieden sind, kürzen sie sich nicht heraus. Nach T_m aufgelöst:\n\n1. Für jeden Stoff Masse mal spezifische Wärmekapazität: m_k · c_k und m_w · c_w (die Wärme je Kelvin).\n2. Jeweils mit der Temperatur multiplizieren und addieren: m_k · c_k · T_k + m_w · c_w · T_w.\n3. Durch die Summe m_k · c_k + m_w · c_w teilen.\n\nGewichtet wird also nicht nur nach der Masse, sondern nach Masse mal spezifischer Wärmekapazität.",
+    "meaning": "T_m ist die gemeinsame Temperatur nach dem Temperaturausgleich. Sie liegt näher an der Temperatur des Stoffes, der mehr Wärme speichern kann (größeres m · c). Wärmeverluste an die Umgebung sind nicht berücksichtigt."
+  },
   "category": "Thermodynamik",
   "subcategory": "Mischtemperatur",
   "tags": [

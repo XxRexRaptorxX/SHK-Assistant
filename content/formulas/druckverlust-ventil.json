@@ -7,16 +7,24 @@
   "verifiedAt": "2026-11-18",
   "title": "Druckverlust an einem Ventil",
   "description": "Berechnet den Druckabfall an einem Ventil, Strangregulierventil oder Mischer aus Volumenstrom und kv-Wert.\n\nDer Druckabfall steigt mit dem Quadrat des Volumenstroms: Doppelter Volumenstrom ergibt vierfachen Druckabfall.\n\n**Wichtig:** Gilt für Wasser.\n\n**Praxis:** Hydraulischer Abgleich und Auslegung von Regel- und Strangregulierventilen: prüfen, welchen Druckverlust ein Ventil beim Auslegungsvolumenstrom verursacht.",
+  "explanation": {
+    "working": "Der kv-Wert ist der Volumenstrom Wasser in m³/h, der bei genau 1 bar Druckabfall durch das Ventil fließt. Der Druckabfall steigt mit dem Quadrat des Volumenstroms. Deshalb:\n\n1. Verhältnis bilden: V̇ / k_v (beide in m³/h, das Ergebnis hat keine Einheit). Es sagt, wie viel mehr oder weniger fließt als beim Bezugspunkt.\n2. Quadrieren: (V̇ / k_v)².\n3. Mit dem Bezugsdruckabfall von 1 bar multiplizieren.\n\nZur Vorstellung: Fließt doppelt so viel wie der kv-Wert, beträgt der Druckabfall 2² · 1 bar = 4 bar.",
+    "meaning": "Δp ist der Druck, der beim angegebenen Volumenstrom am Ventil verloren geht. Die Pumpe muss ihn zusätzlich aufbringen; beim hydraulischen Abgleich ist er der Wert, über den das Ventil den Volumenstrom begrenzt. 1 bar = 1000 mbar = 100 kPa."
+  },
   "category": "Hydraulik",
   "subcategory": "Druckverlust und Ventile",
-  "tags": ["heizung"],
+  "tags": [
+    "heizung"
+  ],
   "variables": [
     {
       "symbol": "Vdot",
       "label": "V̇",
       "name": "Volumenstrom",
       "unit": "m^3/h",
-      "units": ["l/h"]
+      "units": [
+        "l/h"
+      ]
     },
     {
       "symbol": "kv",
@@ -41,7 +49,10 @@
     "name": "Druckabfall am Ventil",
     "term": "Druck",
     "unit": "bar",
-    "units": ["mbar", "kPa"],
+    "units": [
+      "mbar",
+      "kPa"
+    ],
     "decimals": 3
   },
   "expression": "dp0 * (Vdot / kv) ^ 2",

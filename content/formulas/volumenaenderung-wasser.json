@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Volumenänderung",
   "description": "Berechnet die Volumenänderung eines Stoffes aus Masse und Differenz des spezifischen Volumens.\n\n**Wichtig:** Die spezifischen Volumen für Anfangs- und Endtemperatur aus Stoffwerttabellen nehmen.\n\n**Praxis:** Ausdehnung von Heiz- und Trinkwasser beim Erwärmen, z. B. für Ausdehnungsgefäße und Sicherheitsventile an Speichern.",
+  "explanation": {
+    "working": "Das spezifische Volumen gibt das Volumen je Kilogramm an. Ändert es sich beim Erwärmen um Δv, ändert sich das Volumen jedes Kilogramms um Δv, bei m Kilogramm also um m · Δv:\n\n1. Δv aus den spezifischen Volumen für End- und Anfangstemperatur bestimmen (siehe „Differenz des spezifischen Volumens“).\n2. Mit der Masse multiplizieren: ΔV = m · Δv (kg · dm³/kg = dm³ = Liter).",
+    "meaning": "ΔV ist das Volumen, um das sich der Stoff insgesamt ausdehnt (positiv) oder zusammenzieht (negativ). In einem geschlossenen Speicher oder einer Heizungsanlage muss ein Ausdehnungsgefäß dieses Volumen aufnehmen, sonst steigt der Druck bis zum Ansprechen des Sicherheitsventils."
+  },
   "category": "Thermodynamik",
   "subcategory": "Ausdehnung und Volumen",
   "tags": [

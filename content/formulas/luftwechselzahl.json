@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Luftwechselzahl",
   "description": "Berechnet die Luftwechselzahl aus Luftvolumenstrom und Raumvolumen.\n\nDas Ergebnis gibt an, wie oft die Raumluft pro Stunde ausgetauscht wird.\n\n**Praxis:** Prüfen, ob eine Lüftungsanlage oder ein Ventilator für einen Raum ausreicht, z. B. bei Bädern, Küchen oder Aufstellräumen.",
+  "explanation": {
+    "working": "Die Luftwechselzahl setzt den Luftvolumenstrom ins Verhältnis zum Raumvolumen:\n\n1. Raumvolumen bestimmen.\n2. Luftvolumenstrom (m³/h) durch das Raumvolumen (m³) teilen: n = V̇ / V.\n\nEinheit: m³/h / m³ = 1/h, gelesen „pro Stunde“. Zur Vorstellung: 50 m³/h in einem Raum mit 100 m³ ergeben 0,5 1/h; die Raumluft wird rechnerisch alle zwei Stunden einmal ausgetauscht.",
+    "meaning": "n sagt, wie oft die Luft im Raum pro Stunde rechnerisch vollständig ersetzt wird. Es ist ein Mittelwert: In Wirklichkeit mischt sich die frische Luft mit der vorhandenen, deshalb ist nach einem rechnerischen Luftwechsel nicht die gesamte alte Luft verschwunden. Den Wert mit den Anforderungen für die Raumnutzung vergleichen."
+  },
   "category": "Lüftung",
   "tags": [
     "lueftung",

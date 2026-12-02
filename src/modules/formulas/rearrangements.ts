@@ -34,6 +34,8 @@ export function rearrangedFormula(base: FormulaEntry, item: FormulaRearrangement
     id: rearrangedId(base, item.symbol),
     title: item.title ?? base.title,
     description: item.description ?? defaultDescription(base, target.name),
+    // Die Erklärung der Ausgangsformel passt nicht: eigener Rechenweg, anderes Ergebnis
+    explanation: item.explanation,
     variables: [
       {
         symbol: result.symbol,

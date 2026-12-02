@@ -23,6 +23,7 @@ falschem Präfix, Verweisen auf nicht vorhandene IDs und unregistrierten Ordnern
 |---------------|------------------------------------------------------------------------|
 | `title`       | Name der Formel                                                        |
 | `description` | Eigene Erklärung nach dem Schema unten (Pflicht, ein Test prüft den Aufbau) |
+| `explanation` | Ausführliche Erklärung im eingeklappten Block „So funktioniert die Formel“ unter dem Ergebnis: `working` und `meaning`, Aufbau siehe unten (Pflicht für jede Formel, ein Test prüft das) |
 | `category`    | Gruppe in der Liste, z. B. „Hydraulik“ (leer = „Allgemein“)            |
 | `subcategory` | Optional: Unterkategorie in der Liste, z. B. „Pumpen“; hat eine Formel der Kategorie eine, brauchen alle eine (ein Test prüft das). Kleine Kategorien bleiben ungeteilt |
 | `tags`        | Themen-Tags wie bei den Tools (siehe dort), mindestens einer; bestimmen, in welchen Modi die Formel erscheint, und filtern die Suche |
@@ -50,6 +51,20 @@ falschem Präfix, Verweisen auf nicht vorhandene IDs und unregistrierten Ordnern
 Dasselbe gilt für `description` einer Umstellung (`rearrangements`). Hat eine Umstellung keine eigene Beschreibung,
 erzeugt die App „Umgestellte Form von …“ und übernimmt die Absätze „Wichtig“ und „Praxis“ der Ausgangsformel.
 Keine Grenzwerte oder Normverweise ohne Quelle (siehe CLAUDE.md).
+
+**Aufbau der Erklärung (`explanation`):** Der Block unter dem Ergebnis ist standardmäßig eingeklappt und hat drei Teile:
+
+1. **Rechenweg (`working`):** warum die Formel so aussieht (Herleitung bzw. physikalischer Hintergrund in Worten)
+   und die Rechenschritte als nummerierte Liste („1. …\n2. …“, einfache Zeilenumbrüche bleiben erhalten),
+   mit Einheitenrechnung, wo die App Einheiten umrechnet (z. B. bar → Pa, m³/h → m³/s).
+2. **Rechenbeispiel:** erzeugt die App aus dem ersten Testbeispiel (Formel mit eingesetzten Werten und Ergebnis),
+   damit die Zahlen immer zum geprüften Beispiel passen. Deshalb im Text keine Zahlen aus dem Testbeispiel wiederholen.
+3. **Was das Ergebnis aussagt (`meaning`):** was die berechnete Größe bedeutet und wie man sie liest.
+
+Formatierung wie bei `description` (Absätze und `**fett**`); Formelzeichen mit Index wie in `label` schreiben
+(z. B. `ΔT_1`, `p_dy`, keine Unicode-Indizes wie ₁), die App stellt den Index tief. Auch hier keine Grenzwerte, Normverweise oder
+Stoffwerte ohne Quelle. Jede Umstellung mit eigenem `expression` braucht eine eigene `explanation`
+(Umstellungsschritte und Bedeutung der neuen Ergebnisgröße); die der Ausgangsformel wird nicht übernommen.
 
 In der Legende einer Formel sind Name und Einheit mit dem Lexikon verlinkt, wenn es dort einen
 Eintrag mit genau diesem Begriff oder Synonym gibt. Ist der Name genauer als der Lexikon-Begriff

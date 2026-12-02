@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Elektrische Arbeit aus Leistung und Stunden",
   "description": "Berechnet die elektrische Arbeit aus Leistung und Betriebszeit.\n\n**Praxis:** Stromverbrauch und Betriebskosten von Pumpen, Heizstäben, Wärmepumpen oder Lüftungsgeräten abschätzen.",
+  "explanation": {
+    "working": "Arbeit ist Leistung mal Zeit. Ein Verbraucher mit 50 W, der 10 Stunden läuft, setzt 500 Wh = 0,5 kWh um.\n\n1. Leistung in W und Zeit in Stunden nehmen (die App rechnet andere Einheiten selbst um).\n2. Multiplizieren: W = P · t (W · h = Wh); 1000 Wh = 1 kWh.",
+    "meaning": "W ist die verbrauchte elektrische Energie, wie sie der Stromzähler misst. Mit dem Strompreis je kWh multipliziert ergeben sich die Betriebskosten. Bei Geräten mit wechselnder Leistung (z. B. geregelten Pumpen) die mittlere Leistung einsetzen."
+  },
   "category": "Elektrotechnik",
   "subcategory": "Leistung und Arbeit",
   "tags": [
@@ -48,7 +52,11 @@
       "expression": "E / t",
       "title": "Leistung aus elektrischer Arbeit und Zeit",
       "decimals": 2,
-      "description": "Berechnet die mittlere elektrische Leistung aus verbrauchter elektrischer Arbeit und Zeit.\n\n**Praxis:** Mittlere Leistungsaufnahme eines Geräts aus zwei Zählerständen und der Zeit dazwischen ermitteln."
+      "description": "Berechnet die mittlere elektrische Leistung aus verbrauchter elektrischer Arbeit und Zeit.\n\n**Praxis:** Mittlere Leistungsaufnahme eines Geräts aus zwei Zählerständen und der Zeit dazwischen ermitteln.",
+      "explanation": {
+        "working": "Ausgangspunkt ist W = P · t. Beide Seiten durch t geteilt ergibt P = W / t.\n\n1. Verbrauchte Energie bestimmen, z. B. aus zwei Zählerständen.\n2. Durch die Laufzeit in Stunden teilen (Wh / h = W).",
+        "meaning": "P ist die mittlere Leistung im betrachteten Zeitraum, z. B. die durchschnittliche Leistungsaufnahme einer Pumpe aus Zählerständen und Laufzeit."
+      }
     }
   ]
 }

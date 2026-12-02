@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Kreisfläche",
   "description": "Berechnet die Fläche eines Kreises aus dem Durchmesser.\n\n**Praxis:** Querschnitte von Rohren, Kanälen und Öffnungen, z. B. für Volumenstrom, Fließgeschwindigkeit oder Lüftungsquerschnitte.",
+  "explanation": {
+    "working": "Die Kreisfläche wird oft als A = π · r² angegeben. Weil der Radius der halbe Durchmesser ist (r = d / 2), gilt r² = d² / 4 und damit A = π · d² / 4. Mit dem Durchmesser zu rechnen ist praktischer, weil man ihn direkt messen kann.\n\n1. Durchmesser quadrieren: d².\n2. Mit π (≈ 3,14159) multiplizieren.\n3. Durch 4 teilen.\n\nDie Fläche wächst mit dem Quadrat des Durchmessers: doppelter Durchmesser, vierfache Fläche. Einheit: m · m = m².",
+    "meaning": "A ist die Fläche des Kreises. Bei Rohren mit dem Innendurchmesser gerechnet ist das der freie Querschnitt, durch den das Medium strömt; daraus folgen z. B. Volumenstrom, Fließgeschwindigkeit und Rohrinhalt."
+  },
   "category": "Geometrie",
   "subcategory": "Kreis",
   "tags": [

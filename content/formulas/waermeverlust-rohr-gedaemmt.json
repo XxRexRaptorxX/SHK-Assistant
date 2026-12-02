@@ -7,6 +7,10 @@
   "verifiedAt": "",
   "title": "Wärmeverlust einer gedämmten Rohrleitung",
   "description": "Berechnet den Wärmeverlust je Meter einer gedämmten Rohrleitung aus Medium- und Raumtemperatur, Rohr- und Dämmdurchmesser, Wärmeleitfähigkeit der Dämmung und Wärmeübergang außen.\n\n**Wichtig:** Rohrwand und Wärmeübergang im Medium werden vernachlässigt.\n\n**Praxis:** Wärmeverluste von Heizungs-, Warmwasser- und Zirkulationsleitungen abschätzen und Dämmdicken vergleichen.",
+  "explanation": {
+    "working": "Die Wärme muss vom Medium bis zur Raumluft zwei Widerstände nacheinander überwinden (Rohrwand und Übergang im Medium werden vernachlässigt):\n– die Dämmschale: ln(d_a / d_i) / (2 · π · λ),\n– den Übergang an die Luft: 1 / (π · d_a · α_a).\n\nWie elektrische Widerstände in Reihe werden sie addiert; der Wärmestrom je Meter ist Temperaturdifferenz durch Gesamtwiderstand. Zähler und Nenner mit π multipliziert ergibt die Form der Formel:\n\nq = π · (ϑ_M − ϑ_L) / (ln(d_a / d_i) / (2 · λ) + 1 / (α_a · d_a))\n\n1. Temperaturdifferenz Medium – Raumluft bilden.\n2. Anteil der Dämmung: ln(d_a / d_i) / (2 · λ).\n3. Anteil des Übergangs: 1 / (α_a · d_a).\n4. Beide addieren und π · (ϑ_M − ϑ_L) durch die Summe teilen (W/m).",
+    "meaning": "q ist die Wärmeleistung, die jeder Meter der gedämmten Leitung verliert. Mit Leitungslänge und Betriebszeit multipliziert ergibt sich der Energieverlust. Rechnet man zwei Dämmdicken, zeigt der Unterschied, was die dickere Dämmung einspart."
+  },
   "category": "Thermodynamik",
   "subcategory": "Rohrleitungen und Dämmung",
   "tags": [

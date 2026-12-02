@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Wärmedurchlasswiderstand einer Schicht",
   "description": "Berechnet den Wärmedurchlasswiderstand einer Bauteilschicht aus Dicke und Wärmeleitfähigkeit.\n\n**Wichtig:** Bei mehreren Schichten werden die Werte addiert.\n\n**Praxis:** Zwischenschritt für den U-Wert mehrschichtiger Bauteile; Dämmstoffe vergleichen.",
+  "explanation": {
+    "working": "Die Wärmeleitfähigkeit λ gibt an, wie viel Wärme (W) durch einen Quadratmeter einer 1 m dicken Schicht bei 1 K Temperaturunterschied geht. Je dicker die Schicht und je kleiner λ, desto schwerer kommt die Wärme hindurch:\n\n1. Schichtdicke in Meter (die App rechnet z. B. cm oder mm um).\n2. Durch die Wärmeleitfähigkeit teilen: R = d / λ (m / (W/(m·K)) = m²·K/W).",
+    "meaning": "R ist der Wärmedurchlasswiderstand der Schicht: wie viele Kelvin Temperaturunterschied nötig sind, damit 1 W durch 1 m² geht. Je größer, desto besser dämmt die Schicht. Bei mehreren Schichten werden die R-Werte addiert; daraus folgt der U-Wert."
+  },
   "category": "Thermodynamik",
   "subcategory": "Wärmedurchgang durch Bauteile",
   "tags": [
@@ -51,7 +55,11 @@
       "expression": "R * lambda",
       "title": "Schichtdicke für einen Wärmedurchlasswiderstand",
       "decimals": 3,
-      "description": "Berechnet die nötige Dicke einer Schicht, z. B. einer Dämmung, für einen gewünschten Wärmedurchlasswiderstand.\n\n**Praxis:** Dämmstärke für einen geforderten Wärmedurchlasswiderstand bestimmen."
+      "description": "Berechnet die nötige Dicke einer Schicht, z. B. einer Dämmung, für einen gewünschten Wärmedurchlasswiderstand.\n\n**Praxis:** Dämmstärke für einen geforderten Wärmedurchlasswiderstand bestimmen.",
+      "explanation": {
+        "working": "Ausgangspunkt ist R = d / λ. Beide Seiten mal λ ergibt d = R · λ.\n\n1. Gewünschten Wärmedurchlasswiderstand mit der Wärmeleitfähigkeit des Dämmstoffs multiplizieren (m²·K/W · W/(m·K) = m).",
+        "meaning": "d ist die Dicke, die eine Schicht mit dieser Wärmeleitfähigkeit für den gewünschten Wärmedurchlasswiderstand braucht. Ein Dämmstoff mit kleinerem λ erreicht denselben Widerstand mit geringerer Dicke."
+      }
     }
   ]
 }

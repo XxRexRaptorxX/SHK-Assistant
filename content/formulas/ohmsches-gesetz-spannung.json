@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Ohmsches Gesetz: Spannung",
   "description": "Berechnet die elektrische Spannung aus Widerstand und Stromstärke.\n\n**Praxis:** Spannungsfall an Leitungen oder Bauteilen abschätzen; Fehlersuche an Fühlern und Steuerleitungen.",
+  "explanation": {
+    "working": "Das ohmsche Gesetz besagt: Bei einem ohmschen Widerstand ist der Strom proportional zur Spannung; der Widerstand ist der feste Faktor dazwischen (R = U / I). Nach der Spannung umgestellt:\n\n1. Widerstand mal Stromstärke: U = R · I (Ω · A = V).\n\nAnschaulich: Um denselben Strom durch einen größeren Widerstand zu treiben, braucht es mehr Spannung.",
+    "meaning": "U ist die Spannung, die am Widerstand anliegt bzw. an ihm abfällt, während der Strom fließt. Bei einer Leitung ist das der Spannungsfall, der am Verbraucher fehlt."
+  },
   "category": "Elektrotechnik",
   "subcategory": "Ohmsches Gesetz und Widerstand",
   "tags": [

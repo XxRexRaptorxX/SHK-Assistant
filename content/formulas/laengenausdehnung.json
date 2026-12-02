@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Längenausdehnung",
   "description": "Berechnet die Längenänderung eines Bauteils wie eines Rohrs aus Längenausdehnungskoeffizient, Ausgangslänge und Temperaturänderung.\n\n**Wichtig:** Der Längenausdehnungskoeffizient hängt vom Werkstoff ab; Kunststoffrohre dehnen sich deutlich stärker aus als Metallrohre.\n\n**Praxis:** Planung von Festpunkten, Gleitschellen, Dehnungsbögen und Kompensatoren in Heizungs-, Warmwasser- und Solarleitungen.",
+  "explanation": {
+    "working": "Feste Stoffe dehnen sich beim Erwärmen aus; bei langen, dünnen Bauteilen wie Rohren zählt vor allem die Länge. Der Längenausdehnungskoeffizient α gibt an, um welchen Bruchteil seiner Länge sich ein Werkstoff je Kelvin Temperaturänderung verlängert.\n\n1. Koeffizient mal Ausgangslänge: α · l_0 ist die Längenänderung je Kelvin.\n2. Mit der Temperaturänderung multiplizieren: Δl = α · l_0 · ΔT.\n3. Einheit: 1/K · m · K = m; die App gibt das Ergebnis in mm aus (1 m = 1000 mm).\n\nDie Längenänderung wächst im gleichen Verhältnis wie Länge und Temperaturänderung: doppelte Rohrlänge, doppelte Ausdehnung.",
+    "meaning": "Δl ist das Maß, um das sich das Bauteil bei der Temperaturänderung verlängert (beim Abkühlen entsprechend verkürzt). Diese Bewegung muss die Rohrführung aufnehmen, z. B. über Dehnungsbögen, Kompensatoren oder passend gesetzte Fest- und Gleitpunkte; sonst entstehen Spannungen, Geräusche oder Schäden."
+  },
   "category": "Thermodynamik",
   "subcategory": "Ausdehnung und Volumen",
   "tags": [
@@ -66,7 +70,11 @@
       "expression": "dl / (alpha * dT)",
       "title": "Rohrlänge für eine zulässige Längenänderung",
       "decimals": 2,
-      "description": "Berechnet, welche Länge ein Rohr höchstens haben darf, damit die Längenänderung bei gegebener Temperaturänderung einen zulässigen Wert nicht übersteigt.\n\n**Wichtig:** Der Längenausdehnungskoeffizient hängt vom Werkstoff ab.\n\n**Praxis:** Abstand zwischen Festpunkten oder Kompensatoren festlegen."
+      "description": "Berechnet, welche Länge ein Rohr höchstens haben darf, damit die Längenänderung bei gegebener Temperaturänderung einen zulässigen Wert nicht übersteigt.\n\n**Wichtig:** Der Längenausdehnungskoeffizient hängt vom Werkstoff ab.\n\n**Praxis:** Abstand zwischen Festpunkten oder Kompensatoren festlegen.",
+      "explanation": {
+        "working": "Ausgangspunkt ist Δl = α · l_0 · ΔT. Beide Seiten durch α · ΔT geteilt ergibt l_0 = Δl / (α · ΔT).\n\n1. Längenänderung je Meter berechnen: α · ΔT (Meter pro Meter).\n2. Die zulässige Längenänderung durch diesen Wert teilen. Die App rechnet mm und m selbst um.",
+        "meaning": "l_0 ist die Rohrlänge, die sich bei dieser Temperaturänderung genau um die zulässige Längenänderung ausdehnt, z. B. die größte Länge, deren Ausdehnung ein Dehnungsausgleich mit bekanntem Ausgleichsweg noch aufnehmen kann."
+      }
     }
   ]
 }

@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "U-Wert einer einschichtigen Wand",
   "description": "Berechnet den Wärmedurchgangskoeffizienten (U-Wert) einer einschichtigen Wand aus den Wärmeübergangswiderständen innen und außen sowie Dicke und Wärmeleitfähigkeit der Schicht.\n\nDer U-Wert ist der Kehrwert aller Widerstände von innen nach außen: Je größer der Gesamtwiderstand, desto kleiner der U-Wert.\n\n**Wichtig:** Die Übergangswiderstände sind einzusetzen, wie sie für das Bauteil gelten.\n\n**Praxis:** Heizlastberechnung und Energieberatung: Wärmeverlust einfacher Bauteile abschätzen.",
+  "explanation": {
+    "working": "Die Wärme muss auf dem Weg von innen nach außen drei Widerstände nacheinander überwinden:\n– den Übergang von der Raumluft auf die Innenoberfläche (R_si),\n– die Leitung durch die Wand selbst (d / λ),\n– den Übergang von der Außenoberfläche an die Außenluft (R_se).\n\nHintereinanderliegende Widerstände werden addiert, wie elektrische Widerstände in Reihe.\n\n1. Wärmedurchlasswiderstand der Schicht: d / λ (m / (W/(m·K)) = m²·K/W).\n2. Gesamtwiderstand: R_si + d / λ + R_se.\n3. Kehrwert bilden: U = 1 / (R_si + d / λ + R_se) (W/(m²·K)).\n\nEine dickere Schicht oder eine kleinere Wärmeleitfähigkeit vergrößert den Widerstand und verkleinert den U-Wert.",
+    "meaning": "U gibt an, wie viel Wärme (in Watt) je Quadratmeter Bauteilfläche und je Kelvin Temperaturunterschied zwischen innen und außen durch das Bauteil geht. Je kleiner der U-Wert, desto besser dämmt das Bauteil. Mit Fläche und Temperaturdifferenz multipliziert ergibt er den Wärmestrom (siehe „Wärmestrom durch ein Bauteil“)."
+  },
   "category": "Thermodynamik",
   "subcategory": "Wärmedurchgang durch Bauteile",
   "tags": [
@@ -69,7 +73,11 @@
       "decimals": 3,
       "min": 0,
       "minMessage": "Der gewünschte U-Wert ist schon mit den Übergangswiderständen allein erreicht oder überschritten.",
-      "description": "Berechnet die nötige Dicke einer einschichtigen Wand oder Dämmung für einen gewünschten U-Wert.\n\n**Wichtig:** Die Übergangswiderstände sind einzusetzen, wie sie für das Bauteil gelten.\n\n**Praxis:** Dämmstärke für einen angestrebten U-Wert abschätzen, z. B. bei der Sanierungsberatung."
+      "description": "Berechnet die nötige Dicke einer einschichtigen Wand oder Dämmung für einen gewünschten U-Wert.\n\n**Wichtig:** Die Übergangswiderstände sind einzusetzen, wie sie für das Bauteil gelten.\n\n**Praxis:** Dämmstärke für einen angestrebten U-Wert abschätzen, z. B. bei der Sanierungsberatung.",
+      "explanation": {
+        "working": "Ausgangspunkt ist U = 1 / (R_si + d / λ + R_se):\n\n1. Kehrwert auf beiden Seiten: 1 / U = R_si + d / λ + R_se; das ist der nötige Gesamtwiderstand.\n2. Übergangswiderstände abziehen: d / λ = 1 / U − R_si − R_se; das muss die Schicht selbst leisten.\n3. Mit λ multiplizieren: d = λ · (1 / U − R_si − R_se).",
+        "meaning": "d ist die Dicke, die eine Schicht mit dieser Wärmeleitfähigkeit haben muss, damit das Bauteil den gewünschten U-Wert erreicht. In der Praxis die nächstgrößere lieferbare Dicke wählen."
+      }
     }
   ]
 }

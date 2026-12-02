@@ -7,23 +7,87 @@
   "verifiedAt": "",
   "title": "Sinus: Gegenkathete aus Hypotenuse und Winkel",
   "description": "Berechnet im rechtwinkligen Dreieck die Gegenkathete a aus der Hypotenuse c und dem Winkel α, der der Kathete a gegenüberliegt.\n\nEs gilt sin α = Gegenkathete ÷ Hypotenuse.\n\n**Praxis:** Höhenunterschied einer schrägen Leitung oder Rohretage aus Länge und Winkel bestimmen.",
+  "explanation": {
+    "working": "Im rechtwinkligen Dreieck ist der Sinus eines Winkels als Seitenverhältnis festgelegt: sin α = Gegenkathete / Hypotenuse = a / c. Die Gegenkathete liegt dem Winkel α gegenüber.\n\n1. Sinus des Winkels bilden: sin α (auf dem Taschenrechner im Grad-Modus; die App rechnet Grad selbst um).\n2. Mit der Hypotenuse multiplizieren: a = c · sin α.\n\nDer Sinus liegt zwischen 0 (bei 0°) und 1 (bei 90°); a ist deshalb nie länger als c. Bei 30° ist sin α = 0,5, die Gegenkathete also halb so lang wie die Hypotenuse.",
+    "meaning": "a ist die dem Winkel gegenüberliegende Kathete, z. B. der Höhenunterschied, den eine schräge Leitung mit bekannter Länge und bekanntem Winkel zur Waagerechten überwindet."
+  },
   "category": "Geometrie",
   "subcategory": "Dreieck und Winkel",
-  "tags": ["allgemein"],
+  "tags": [
+    "allgemein"
+  ],
   "variables": [
-    { "symbol": "c", "name": "Hypotenuse", "term": "Rechtwinkliges Dreieck", "unit": "m", "min": 0 },
-    { "symbol": "alpha", "label": "α", "name": "Winkel α", "term": "Winkel", "unit": "deg", "min": 0, "max": 90, "description": "Spitzer Winkel gegenüber der Kathete a" }
+    {
+      "symbol": "c",
+      "name": "Hypotenuse",
+      "term": "Rechtwinkliges Dreieck",
+      "unit": "m",
+      "min": 0
+    },
+    {
+      "symbol": "alpha",
+      "label": "α",
+      "name": "Winkel α",
+      "term": "Winkel",
+      "unit": "deg",
+      "min": 0,
+      "max": 90,
+      "description": "Spitzer Winkel gegenüber der Kathete a"
+    }
   ],
   "constants": [],
-  "result": { "symbol": "a", "name": "Gegenkathete a", "term": "Rechtwinkliges Dreieck", "unit": "m", "min": 0, "decimals": 3 },
+  "result": {
+    "symbol": "a",
+    "name": "Gegenkathete a",
+    "term": "Rechtwinkliges Dreieck",
+    "unit": "m",
+    "min": 0,
+    "decimals": 3
+  },
   "expression": "c * sin(alpha)",
   "examples": [
-    { "inputs": { "c": 6, "alpha": 30 }, "expected": 3, "note": "Eigenes Rechenbeispiel zur Kontrolle (nicht vom Inhaber): sin 30° = 0,5" },
-    { "inputs": { "c": 2, "alpha": 45 }, "expected": 1.41421, "note": "Eigenes Rechenbeispiel zur Kontrolle (nicht vom Inhaber): 2 m · sin 45°" }
+    {
+      "inputs": {
+        "c": 6,
+        "alpha": 30
+      },
+      "expected": 3,
+      "note": "Eigenes Rechenbeispiel zur Kontrolle (nicht vom Inhaber): sin 30° = 0,5"
+    },
+    {
+      "inputs": {
+        "c": 2,
+        "alpha": 45
+      },
+      "expected": 1.41421,
+      "note": "Eigenes Rechenbeispiel zur Kontrolle (nicht vom Inhaber): 2 m · sin 45°"
+    }
   ],
   "figure": "figure.rechtwinkliges-dreieck",
   "rearrangements": [
-    { "symbol": "c", "expression": "a / sin(alpha)", "title": "Sinus: Hypotenuse aus Gegenkathete und Winkel", "decimals": 3, "min": 0, "minMessage": "Bei 0° ist keine Hypotenuse bestimmbar." },
-    { "symbol": "alpha", "expression": "unit(asin(a / c), \"rad\")", "title": "Arkussinus: Winkel aus Gegenkathete und Hypotenuse", "decimals": 2, "min": 0, "minMessage": "Die Gegenkathete darf nicht länger als die Hypotenuse sein." }
+    {
+      "symbol": "c",
+      "expression": "a / sin(alpha)",
+      "title": "Sinus: Hypotenuse aus Gegenkathete und Winkel",
+      "explanation": {
+        "working": "Ausgangspunkt ist sin α = a / c. Beide Seiten mal c und durch sin α ergibt c = a / sin α.\n\n1. Sinus des Winkels bilden.\n2. Gegenkathete durch diesen Wert teilen.\n\nWeil sin α höchstens 1 ist, wird c immer mindestens so lang wie a.",
+        "meaning": "c ist die Länge der schrägen Seite (Hypotenuse), z. B. wie lang eine Leitung mit bekanntem Steigungswinkel sein muss, um einen bestimmten Höhenunterschied zu überwinden."
+      },
+      "decimals": 3,
+      "min": 0,
+      "minMessage": "Bei 0° ist keine Hypotenuse bestimmbar."
+    },
+    {
+      "symbol": "alpha",
+      "expression": "unit(asin(a / c), \"rad\")",
+      "title": "Arkussinus: Winkel aus Gegenkathete und Hypotenuse",
+      "explanation": {
+        "working": "Ausgangspunkt ist sin α = a / c. Den Winkel selbst erhält man mit der Umkehrfunktion des Sinus, dem Arkussinus:\n\n1. Verhältnis bilden: a / c (liegt zwischen 0 und 1).\n2. Arkussinus anwenden: α = arcsin(a / c).\n\nDie App gibt den Winkel in Grad aus. Die Gegenkathete darf nicht länger als die Hypotenuse sein, sonst gibt es keinen Winkel.",
+        "meaning": "α ist der Winkel, der der Gegenkathete gegenüberliegt, z. B. der Steigungswinkel einer schrägen Leitung aus ihrer Länge und dem überwundenen Höhenunterschied."
+      },
+      "decimals": 2,
+      "min": 0,
+      "minMessage": "Die Gegenkathete darf nicht länger als die Hypotenuse sein."
+    }
   ]
 }

@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Satz des Pythagoras: Kathete",
   "description": "Berechnet im rechtwinkligen Dreieck eine Kathete aus der Hypotenuse und der anderen Kathete.\n\n**Praxis:** Fehlendes Maß einer Rohretage oder Schräge aus Diagonale und bekannter Seite ermitteln.",
+  "explanation": {
+    "working": "Das ist der umgestellte Satz des Pythagoras: Aus a² + b² = c² folgt a² = c² − b².\n\n1. Hypotenuse und bekannte Kathete quadrieren: c² und b².\n2. Subtrahieren: c² − b².\n3. Wurzel ziehen: a = √(c² − b²).\n\nDie Hypotenuse muss länger sein als die bekannte Kathete, sonst wird der Wert unter der Wurzel negativ und es gibt kein solches Dreieck.",
+    "meaning": "a ist die fehlende Seite am rechten Winkel, z. B. der Versatz oder die Baulänge einer Rohretage, wenn die schräge Länge und das andere Maß bekannt sind."
+  },
   "category": "Geometrie",
   "subcategory": "Dreieck und Winkel",
   "tags": [

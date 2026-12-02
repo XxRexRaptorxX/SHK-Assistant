@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Volumenstrom",
   "description": "Berechnet den Volumenstrom aus Strömungsquerschnitt und mittlerer Strömungsgeschwindigkeit.\n\n**Praxis:** Rohr- und Kanalberechnungen in Heizung, Trinkwasser und Lüftung, z. B. Luftvolumenstrom aus der gemessenen Luftgeschwindigkeit an einem Auslass.",
+  "explanation": {
+    "working": "Strömt ein Medium mit der Geschwindigkeit v durch einen Querschnitt A, schiebt sich pro Sekunde eine Säule der Länge v durch den Querschnitt. Ihr Volumen ist Querschnitt mal Länge:\n\n1. Strömungsquerschnitt bestimmen (z. B. Kreis: π · d² / 4, Rechteckkanal: Breite · Höhe).\n2. Mit der mittleren Geschwindigkeit multiplizieren: V̇ = A · v (m² · m/s = m³/s).\n\nFür m³/h mit 3600 multiplizieren; die App rechnet in die gewählte Einheit um.",
+    "meaning": "V̇ ist das Volumen, das pro Zeit durch den Querschnitt fließt. Für ein richtiges Ergebnis muss v der Mittelwert über den ganzen Querschnitt sein; eine einzelne Messung in der Kanal- oder Rohrmitte liegt meist darüber."
+  },
   "category": "Hydraulik",
   "subcategory": "Volumenstrom und Strömung",
   "tags": [
@@ -51,12 +55,20 @@
       "symbol": "v",
       "expression": "Vdot / A",
       "title": "Strömungsgeschwindigkeit aus Volumenstrom und Querschnitt",
+      "explanation": {
+        "working": "Ausgangspunkt ist V̇ = A · v. Beide Seiten durch A geteilt ergibt v = V̇ / A.\n\n1. Volumenstrom in m³/s (die App rechnet z. B. m³/h selbst um).\n2. Durch den Querschnitt in m² teilen (m³/s / m² = m/s).",
+        "meaning": "v ist die mittlere Geschwindigkeit, mit der der Volumenstrom durch den Querschnitt fließt, z. B. um zu prüfen, ob ein Kanal oder Rohr für den geplanten Volumenstrom groß genug ist."
+      },
       "decimals": 2
     },
     {
       "symbol": "A",
       "expression": "Vdot / v",
       "title": "Strömungsquerschnitt aus Volumenstrom und Geschwindigkeit",
+      "explanation": {
+        "working": "Ausgangspunkt ist V̇ = A · v. Beide Seiten durch v geteilt ergibt A = V̇ / v.\n\n1. Volumenstrom in m³/s.\n2. Durch die zulässige bzw. gewünschte Geschwindigkeit in m/s teilen (m³/s / (m/s) = m²).",
+        "meaning": "A ist der freie Querschnitt, den Rohr, Kanal oder Öffnung mindestens brauchen, damit der Volumenstrom mit dieser Geschwindigkeit fließt. Aus der Fläche ergeben sich die Abmessungen, z. B. der Durchmesser über „Kreisdurchmesser aus Fläche“."
+      },
       "decimals": 4
     }
   ]

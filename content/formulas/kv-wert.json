@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-18",
   "title": "kv-Wert eines Ventils",
   "description": "Berechnet den kv-Wert eines Ventils aus Volumenstrom und Druckabfall am Ventil.\n\nDer kv-Wert ist der Volumenstrom Wasser in m³/h, der bei 1 bar Druckabfall durch das Ventil fließt.\n\n**Wichtig:** Gilt für Wasser (Dichte etwa 1000 kg/m³). Der kvs-Wert ist der kv-Wert des voll geöffneten Ventils laut Hersteller.\n\n**Praxis:** Auswahl von Regel-, Thermostat- und Strangregulierventilen sowie Mischern und Einstellen beim hydraulischen Abgleich.",
+  "explanation": {
+    "working": "Der kv-Wert beschreibt die Durchlässigkeit eines Ventils: Er ist der Volumenstrom Wasser in m³/h, der bei genau 1 bar Druckabfall fließt. Weil der Druckabfall mit dem Quadrat des Volumenstroms steigt, steigt der Volumenstrom nur mit der Wurzel des Druckabfalls. Um einen gemessenen Betriebspunkt auf 1 bar umzurechnen:\n\n1. Druckabfall durch den Bezugsdruck teilen: Δp / 1 bar (ohne Einheit).\n2. Wurzel ziehen: √(Δp / 1 bar).\n3. Volumenstrom durch diesen Wert teilen: k_v = V̇ / √(Δp / 1 bar).\n\nZur Vorstellung: Fließen 3 m³/h bei 0,25 bar, würde bei 1 bar (vierfacher Druckabfall) doppelt so viel fließen; der kv-Wert ist 6 m³/h.",
+    "meaning": "k_v ist die Durchlässigkeit des Ventils im betrachteten Zustand. Ein großer kv-Wert bedeutet wenig Widerstand. Für die Auswahl vergleicht man den nötigen kv-Wert mit dem kvs-Wert (voll geöffnet) des Herstellers; an voreinstellbaren Ventilen wird über die Voreinstellung ein bestimmter kv-Wert eingestellt."
+  },
   "category": "Hydraulik",
   "subcategory": "Druckverlust und Ventile",
   "tags": [
@@ -70,7 +74,11 @@
       "expression": "kv * sqrt(dp / dp0)",
       "title": "Volumenstrom durch ein Ventil",
       "decimals": 3,
-      "description": "Berechnet den Volumenstrom Wasser durch ein Ventil aus kv-Wert und Druckabfall.\n\n**Wichtig:** Gilt für Wasser.\n\n**Praxis:** Durchfluss an Strangregulier- oder Thermostatventilen aus gemessenem Differenzdruck und eingestelltem kv-Wert bestimmen, z. B. beim hydraulischen Abgleich."
+      "description": "Berechnet den Volumenstrom Wasser durch ein Ventil aus kv-Wert und Druckabfall.\n\n**Wichtig:** Gilt für Wasser.\n\n**Praxis:** Durchfluss an Strangregulier- oder Thermostatventilen aus gemessenem Differenzdruck und eingestelltem kv-Wert bestimmen, z. B. beim hydraulischen Abgleich.",
+      "explanation": {
+        "working": "Ausgangspunkt ist k_v = V̇ / √(Δp / 1 bar). Beide Seiten mal der Wurzel ergibt V̇ = k_v · √(Δp / 1 bar).\n\n1. Druckabfall durch 1 bar teilen.\n2. Wurzel ziehen.\n3. Mit dem kv-Wert multiplizieren.\n\nDoppelter Druckabfall ergibt also nicht den doppelten, sondern nur den etwa 1,41-fachen Volumenstrom.",
+        "meaning": "V̇ ist der Volumenstrom, der bei diesem Druckabfall durch das Ventil fließt, z. B. um zu prüfen, ob ein Ventil mit einem bestimmten kv-Wert beim verfügbaren Differenzdruck genug durchlässt."
+      }
     }
   ]
 }

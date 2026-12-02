@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-18",
   "title": "Luftzahl λ aus dem O₂-Gehalt",
   "description": "Berechnet die Luftzahl λ (Verbrennungsluftverhältnis) näherungsweise aus dem gemessenen O₂-Gehalt im trockenen Abgas.\n\n**Wichtig:** λ = 1 bedeutet stöchiometrische Verbrennung, größere Werte Luftüberschuss. Die Formel ist eine Näherung.\n\n**Praxis:** Abgasmessung und Brennereinstellung an Öl- und Gasfeuerungen bei Inbetriebnahme und Wartung.",
+  "explanation": {
+    "working": "Für eine vollständige Verbrennung braucht der Brennstoff eine bestimmte Mindestluftmenge; bei genau dieser Menge ist λ = 1. Wird mehr Luft zugeführt, bleibt der Sauerstoff der überschüssigen Luft unverbraucht im Abgas. Aus dem gemessenen Restsauerstoff lässt sich deshalb zurückrechnen, wie viel Luft zugeführt wurde:\n\n1. Sauerstoffgehalt der Luft minus gemessener Restsauerstoff: 21 − O_2.\n2. 21 durch diesen Wert teilen: λ = 21 / (21 − O_2).\n\nBei O_2 = 0 ergibt sich λ = 1. Die Formel vernachlässigt, dass sich das Gasvolumen bei der Verbrennung etwas ändert; deshalb ist sie eine Näherung.",
+    "meaning": "λ gibt an, wie viel Luft im Verhältnis zur theoretisch nötigen Mindestluftmenge zugeführt wird; λ = 1,2 bedeutet 20 % Luftüberschuss. Zu viel Luft erhöht den Abgasverlust, weil die überschüssige Luft mit erwärmt wird; zu wenig Luft führt zu unvollständiger Verbrennung."
+  },
   "category": "Abgastechnik",
   "tags": [
     "heizung",
@@ -53,7 +57,11 @@
       "expression": "O2L * (1 - 1 / lambda)",
       "title": "Sauerstoffgehalt aus der Luftzahl λ",
       "decimals": 1,
-      "description": "Berechnet näherungsweise den O₂-Gehalt im trockenen Abgas, der sich bei einer gewünschten Luftzahl λ einstellt.\n\n**Wichtig:** Die Formel ist eine Näherung.\n\n**Praxis:** Sollwert für die Abgasmessung beim Einstellen eines Brenners abschätzen."
+      "description": "Berechnet näherungsweise den O₂-Gehalt im trockenen Abgas, der sich bei einer gewünschten Luftzahl λ einstellt.\n\n**Wichtig:** Die Formel ist eine Näherung.\n\n**Praxis:** Sollwert für die Abgasmessung beim Einstellen eines Brenners abschätzen.",
+      "explanation": {
+        "working": "Ausgangspunkt ist λ = 21 / (21 − O_2):\n\n1. Kehrwert auf beiden Seiten: 1 / λ = (21 − O_2) / 21 = 1 − O_2 / 21.\n2. Umstellen: O_2 / 21 = 1 − 1 / λ.\n3. Mit 21 multiplizieren: O_2 = 21 · (1 − 1 / λ).",
+        "meaning": "O_2 ist der Restsauerstoffgehalt, der im trockenen Abgas bei der angegebenen Luftzahl zu erwarten ist. So lässt sich eine gewünschte Luftzahl in den Messwert übersetzen, den das Abgasmessgerät anzeigt."
+      }
     }
   ]
 }

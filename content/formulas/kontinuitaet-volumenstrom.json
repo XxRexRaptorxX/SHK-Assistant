@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Kontinuitätsgesetz: Volumenstrom",
   "description": "Zeigt das Kontinuitätsgesetz: Der Volumenstrom im zweiten Querschnitt entspricht dem Volumenstrom im ersten.\n\nÄndert sich der Querschnitt, ändert sich die Geschwindigkeit, nicht der Volumenstrom (A1 · v1 = A2 · v2).\n\n**Wichtig:** Gilt für Flüssigkeiten wie Wasser; bei Luft nur näherungsweise, solange sich Druck und Temperatur wenig ändern.\n\n**Praxis:** Grundlage für Rohr- und Kanaldimensionierung: Was in einen Strang hineinfließt, fließt auch wieder heraus.",
+  "explanation": {
+    "working": "Das Kontinuitätsgesetz beruht darauf, dass keine Masse verloren geht. Eine Flüssigkeit wie Wasser lässt sich praktisch nicht zusammendrücken, ihre Dichte bleibt gleich. Deshalb muss durch jeden Querschnitt einer unverzweigten Leitung in derselben Zeit dasselbe Volumen fließen:\n\nV̇_2 = V̇_1\n\nÄndert sich der Querschnitt, passt sich die Geschwindigkeit an: A_1 · v_1 = A_2 · v_2. Erst an einer Verzweigung teilt sich der Volumenstrom auf; die Summe der Teilströme ist dann wieder gleich dem Gesamtstrom.",
+    "meaning": "V̇_2 ist der Volumenstrom im zweiten Querschnitt; er ist genauso groß wie im ersten. Das Ergebnis zeigt: Eine Reduzierung oder Erweiterung ändert nicht, wie viel fließt, sondern nur, wie schnell es fließt."
+  },
   "category": "Hydraulik",
   "subcategory": "Volumenstrom und Strömung",
   "tags": [

@@ -7,6 +7,10 @@
   "verifiedAt": "2026-11-03",
   "title": "Elektrische Leistung aus Spannung und Strom",
   "description": "Berechnet die elektrische Leistung aus Spannung und Stromstärke.\n\n**Wichtig:** Gilt für Gleichstrom und für Wechselstrom bei ohmscher Last (cos φ = 1), z. B. Heizstäbe. Bei Motoren den Leistungsfaktor berücksichtigen.\n\n**Praxis:** Leistung von Heizstäben, Begleitheizungen oder anderen ohmschen Verbrauchern aus gemessenem Strom bestimmen.",
+  "explanation": {
+    "working": "Die Spannung gibt an, wie viel Energie jede Ladung mitbringt (1 V = 1 J/C), der Strom, wie viele Ladungen pro Sekunde fließen (1 A = 1 C/s). Ihr Produkt ist Energie pro Sekunde, also Leistung:\n\n1. Spannung mal Strom: P = U · I (J/C · C/s = J/s = W).",
+    "meaning": "P ist die Leistung, die der Verbraucher aufnimmt. Bei ohmschen Verbrauchern wie Heizstäben wird sie vollständig in Wärme umgesetzt. Bei Motoren und anderen induktiven Lasten ist U · I nur die Scheinleistung; die Wirkleistung ist um den Leistungsfaktor kleiner."
+  },
   "category": "Elektrotechnik",
   "subcategory": "Leistung und Arbeit",
   "tags": [
@@ -48,7 +52,11 @@
       "expression": "P / U",
       "title": "Stromstärke aus Leistung und Spannung",
       "decimals": 2,
-      "description": "Berechnet den Strom eines Verbrauchers aus Leistung und Spannung.\n\n**Wichtig:** Gilt für Gleichstrom und ohmsche Last.\n\n**Praxis:** Stromaufnahme eines Heizstabs oder einer Begleitheizung am Wechselstromnetz abschätzen, z. B. für die Abstimmung mit dem Elektrofachbetrieb."
+      "description": "Berechnet den Strom eines Verbrauchers aus Leistung und Spannung.\n\n**Wichtig:** Gilt für Gleichstrom und ohmsche Last.\n\n**Praxis:** Stromaufnahme eines Heizstabs oder einer Begleitheizung am Wechselstromnetz abschätzen, z. B. für die Abstimmung mit dem Elektrofachbetrieb.",
+      "explanation": {
+        "working": "Ausgangspunkt ist P = U · I. Beide Seiten durch U geteilt ergibt I = P / U.\n\n1. Leistung durch Spannung teilen (W / V = A).",
+        "meaning": "I ist der Strom, den ein ohmscher Verbraucher dieser Leistung an dieser Spannung zieht, z. B. um Absicherung und Leitungsquerschnitt für einen Heizstab abzuschätzen."
+      }
     }
   ]
 }

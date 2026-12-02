@@ -7,6 +7,10 @@
   "source": "Wikipedia „Zustandszahl“, https://de.wikipedia.org/wiki/Zustandszahl",
   "title": "Mittlerer Luftdruck aus der Höhe",
   "description": "Schätzt den mittleren Luftdruck (Jahresmittelwert) am Aufstellort aus der geodätischen Höhe.\n\nLineare Näherung: Je Meter Höhe sinkt der mittlere Luftdruck um einen festen Betrag.\n\n**Wichtig:** Das Ergebnis ist ein Mittelwert; der tatsächliche Luftdruck schwankt mit dem Wetter.\n\n**Praxis:** Eingabe für die Zustandszahl bei der Gasabrechnung und bei der Gasleistungsmessung mit dem Zähler.",
+  "explanation": {
+    "working": "Der Luftdruck entsteht durch das Gewicht der darüberliegenden Luft. Je höher ein Ort liegt, desto weniger Luft liegt darüber und desto niedriger ist der Druck. Die Formel nähert diese Abnahme durch eine Gerade an:\n\n1. Höhe über dem Meer mit der Luftdruckabnahme je Meter multiplizieren: 0,12 hPa/m · h.\n2. Vom Bezugswert abziehen: p_amb = 1016 hPa − 0,12 hPa/m · h.\n\nBezugswert und Abnahme je Meter sind die Konstanten der hinterlegten Quelle.",
+    "meaning": "p_amb ist der zu erwartende mittlere Luftdruck am Aufstellort (Jahresmittel) in hPa; 1 hPa = 1 mbar. Er geht in die Zustandszahl ein, mit der das Gasvolumen am Zähler auf den Normzustand umgerechnet wird. Der Luftdruck an einem bestimmten Tag weicht wetterbedingt davon ab."
+  },
   "category": "Gastechnik",
   "tags": [
     "heizung",

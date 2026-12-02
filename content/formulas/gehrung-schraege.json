@@ -7,9 +7,15 @@
   "verifiedAt": "",
   "title": "Länge einer Schräge (Gehrung)",
   "description": "Berechnet die Länge einer Schräge aus der Breite bzw. Dicke des Materials und dem Schnittwinkel α.\n\n**Wichtig:** Der Winkel liegt zwischen Schnittfläche und Oberfläche.\n\n**Praxis:** Zuschnitt von Dämmung, Blechen oder Verkleidungen auf Gehrung, damit der Schnitt genau unter dem gewünschten Winkel liegt.",
+  "explanation": {
+    "working": "Schneidet man ein Material der Dicke b schräg unter dem Winkel α zur Oberfläche, bilden Dicke, Schnittfläche und Oberfläche ein rechtwinkliges Dreieck:\n– die Dicke b steht senkrecht zur Oberfläche und liegt dem Winkel α gegenüber (Gegenkathete),\n– die gesuchte Länge L liegt auf der Oberfläche und am Winkel α an (Ankathete),\n– die schräge Schnittfläche ist die Hypotenuse.\n\nIm rechtwinkligen Dreieck gilt tan α = Gegenkathete / Ankathete = b / L. Nach L umgestellt:\n\n1. Tangens des Schnittwinkels bilden: tan α.\n2. Dicke durch diesen Wert teilen: L = b / tan α.\n\nBei 45° ist tan α = 1, die Länge ist dann genau so groß wie die Dicke. Ein flacherer Winkel (kleineres α) hat einen kleineren Tangens und ergibt eine längere Schräge.",
+    "meaning": "L ist das Maß, um das der Schnitt auf der Oberfläche gegenüber der anderen Seite versetzt ist, also wie lang die Schräge auf der Oberfläche angerissen werden muss. Die schräge Schnittfläche selbst ist als Hypotenuse länger: √(b² + L²)."
+  },
   "category": "Geometrie",
   "subcategory": "Dreieck und Winkel",
-  "tags": ["allgemein"],
+  "tags": [
+    "allgemein"
+  ],
   "variables": [
     {
       "symbol": "b",
@@ -38,12 +44,18 @@
   "expression": "b / tan(alpha)",
   "examples": [
     {
-      "inputs": { "b": 40, "alpha": 45 },
+      "inputs": {
+        "b": 40,
+        "alpha": 45
+      },
       "expected": 40,
       "note": "Eigenes Rechenbeispiel zur Kontrolle (nicht vom Inhaber): bei 45° ist die Schräge so lang wie das Material breit"
     },
     {
-      "inputs": { "b": 40, "alpha": 30 },
+      "inputs": {
+        "b": 40,
+        "alpha": 30
+      },
       "expected": 69.282,
       "note": "Eigenes Rechenbeispiel zur Kontrolle (nicht vom Inhaber): 40 mm ÷ tan 30°"
     }
