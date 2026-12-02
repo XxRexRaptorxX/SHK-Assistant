@@ -666,6 +666,30 @@ Thema. Unten stehen die Grundpflichten des Betriebs. Beispiel: UVV-Helfer. Felde
 Der Build prüft doppelte Schlüssel, unbekannte Quellen, Gruppen, Stücke, Fragen, Optionen und Tätigkeiten, ungenutzte
 Fragen, Stücke und Quellen, Gruppen ohne Tätigkeit und Tätigkeiten ohne Vorgaben und ohne TODO.
 
+**Flüssiggasprüfungs-Tools** (`"kind": "lpgInspection"`): Regelwerk (z. B. DVGW G 607 für privat genutzte
+Freizeitfahrzeuge, DGUV/BetrSichV für gewerblich genutzte Fahrzeuge) und Prüfanlass wählen, die eingebauten Bauteile
+antippen. Das Tool zeigt die Eckdaten des Regelwerks, einen Prüfablauf zum Abhaken, gesammelt die abweichenden
+Bestimmungen für Altanlagen unter „Bestandsschutz“ und je Bauteil aufklappbar die Vorgaben. Beispiel: Flüssiggasprüfung
+an Fahrzeugen. Felder: `title`, `summary`, `description`, `category`, `keywords`, `closingNote`, `related` und:
+
+- `sources` und Fundstellen (`ref`) wie bei der Absturzsicherung.
+- `regimes`: Regelwerke als Leiste (das erste ist vorausgewählt), je `key`, `label`, `note` (für wen), `edition`
+  (Fassung, klein unter der Beschriftung), `facts` (Eckdaten, je `label`, `text`, `ref`) und `legacyNote` (steht über dem
+  Bestandsschutz, z. B. was als Altanlage gilt).
+- `occasions`: Prüfanlässe, je `key`, `label`, optional `regimes` (leer = alle).
+- `groups`: Gruppen der Bauteile, je `key`, `label`.
+- `components`: je `key`, `group`, `label`, optional `note`, `aliases`, `regimes` (wählbar nur dort; leer = alle),
+  `always` (immer dabei, nicht wählbar, z. B. „Gesamte Anlage“), `related`, `todo` (beginnt mit „TODO: Inhalt fehlt“,
+  bei `verified` nicht erlaubt), `questions` (wie beim UVV-Helfer) und `rules`.
+- `rules`: je `topic` (`task` = Prüfschritt im Prüfablauf, `rule` = Vorgabe, `legacy` = abweichende Bestimmung für
+  Altanlagen), `level` (`required`, `forbidden`, `exception`, `note`; Vorgabe `required`), `text` als eigene Kurzfassung,
+  `ref`, optional `regimes`, `occasions` (leer = alle) und `when` wie beim UVV-Helfer. Fragen erscheinen nur, wenn sie
+  bei Regelwerk und Anlass etwas ein- oder ausblenden.
+
+Der Build prüft doppelte Schlüssel, unbekannte Quellen, Regelwerke, Anlässe, Gruppen, Fragen und Optionen, ungenutzte
+Fragen und Quellen, Regelwerke ohne Anlass oder ohne Bauteil mit `always`, Angaben für Regelwerke, in denen das Bauteil
+nicht wählbar ist, und Bauteile ohne Angaben (je Regelwerk) und ohne TODO.
+
 **Wärmeverlust-Tools** (`"kind": "pipeHeatLoss"`): Rohr (Reihe und Abmessung oder eigener Außendurchmesser),
 Verlegung, Temperaturen und Oberfläche wählen; das Tool vergleicht den Wärmeverlust je Meter ohne Dämmung mit
 mehreren Dämmstärken, optional hochgerechnet auf Leitungslänge, Betriebsstunden und Wärmepreis. Beispiel: Wärmeverlust

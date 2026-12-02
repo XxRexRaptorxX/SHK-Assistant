@@ -37,6 +37,7 @@ import { workHoursToolSchema, type WorkHoursTool } from './workHoursTool.ts'
 import { checkWorkSafetyTool, workSafetyReferences, workSafetyToolSchema, type WorkSafetyTool } from './workSafetyTool.ts'
 import { checkChimneySweepTool, chimneySweepToolSchema, type ChimneySweepTool } from './chimneySweepTool.ts'
 import { checkFlueClearanceTool, flueClearanceToolSchema, type FlueClearanceTool } from './flueClearanceTool.ts'
+import { checkLpgInspectionTool, lpgInspectionReferences, lpgInspectionToolSchema, type LpgInspectionTool } from './lpgInspectionTool.ts'
 
 // Tools sind Rechenhelfer für die Praxis. Zwei Arten:
 // - Formel-Tools (ohne "kind"): Aufbau und Prüfung wie bei den Formeln.
@@ -90,6 +91,8 @@ import { checkFlueClearanceTool, flueClearanceToolSchema, type FlueClearanceTool
 //   Bundeslands mit übergebener Adresse (siehe chimneySweepTool.ts).
 // - Abstands-Tools ("kind": "flueClearances"): Feuerstätte bzw. Abgasanlage und angrenzendes Bauteil wählen, Abstände
 //   aus dem Regelwerk mit Bedingung und Fundstelle; Filter nach Abgastemperatur (siehe flueClearanceTool.ts).
+// - Flüssiggasprüfungs-Tools ("kind": "lpgInspection"): Regelwerk, Prüfanlass und eingebaute Bauteile wählen; Prüfablauf
+//   zum Abhaken, Vorgaben je Bauteil und Bestandsschutz für Altanlagen mit Fundstelle (siehe lpgInspectionTool.ts).
 
 const formulaToolSchema = defineEntrySchema({
   ...formulaShape,
@@ -266,6 +269,7 @@ export const toolEntrySchema = z.discriminatedUnion('kind', [
   chimneySweepToolSchema,
   pipeHeatLossToolSchema,
   flueClearanceToolSchema,
+  lpgInspectionToolSchema,
 ])
 
 export type FormulaTool = z.output<typeof formulaToolSchema>
@@ -310,7 +314,8 @@ export type ToolEntry =
   | ChimneySweepTool
   | PipeHeatLossTool
   | FlueClearanceTool
-export type { FlueClearanceTool, PipeHeatLossTool }
+  | LpgInspectionTool
+export type { FlueClearanceTool, LpgInspectionTool, PipeHeatLossTool }
 export type { ChimneySweepTool, CombustionAirTool, FlueTypeTool, GasSizingTool, HeatingCurveTool, HeatPumpTool, MetalTool, PressureSwitchTool, WorkSafetyTool }
 export type { CableTool, DrainageSizingTool, ClassificationTool, FallProtectionTool, FactorTool, LoadSecuringTool, HazmatPointsTool, HeatingCostToolEntry, MaterialListTool, NormFinderTool, PipeMaterialTool, PlacementTool, RadiatorSurveyTool, RefrigerantTool, SensorTool, SequenceTool, SymbolTool, ValveSurveyTool, VariantTool, VentilationRiserTool, WireColorTool, WorkHoursTool }
 
@@ -333,7 +338,8 @@ export const relatedTools = (entry: ToolEntry): string[] =>
   entry.kind === 'workSafety' ||
   entry.kind === 'heatingCurve' ||
   entry.kind === 'pipeHeatLoss' ||
-  entry.kind === 'flueClearances'
+  entry.kind === 'flueClearances' ||
+  entry.kind === 'lpgInspection'
     ? entry.related
     : []
 export const isFactorTool = (entry: ToolEntry): entry is FactorTool => entry.kind === 'factor'
@@ -368,6 +374,7 @@ export const isWorkSafetyTool = (entry: ToolEntry): entry is WorkSafetyTool => e
 export const isChimneySweepTool = (entry: ToolEntry): entry is ChimneySweepTool => entry.kind === 'chimneySweepFinder'
 export const isPipeHeatLossTool = (entry: ToolEntry): entry is PipeHeatLossTool => entry.kind === 'pipeHeatLoss'
 export const isFlueClearanceTool = (entry: ToolEntry): entry is FlueClearanceTool => entry.kind === 'flueClearances'
+export const isLpgInspectionTool = (entry: ToolEntry): entry is LpgInspectionTool => entry.kind === 'lpgInspection'
 export const isClassificationTool =(entry: ToolEntry): entry is ClassificationTool => entry.kind === 'classification'
 export const isFormulaTool =(entry: ToolEntry): entry is FormulaTool => entry.kind === undefined
 
@@ -563,6 +570,8 @@ export const toolCollection = defineCollection({
                                                   ? checkPipeHeatLossTool(entry)
                                                 : isFlueClearanceTool(entry)
                                                   ? checkFlueClearanceTool(entry)
+                                                : isLpgInspectionTool(entry)
+                                                  ? checkLpgInspectionTool(entry)
                                                 : formulaCollection.check!(entry as FormulaEntry),
   references: (entry) => [
     ...relatedTools(entry),
@@ -570,6 +579,7 @@ export const toolCollection = defineCollection({
     ...(isFactorTool(entry) && entry.figure ? [entry.figure] : []),
     ...(isFactorTool(entry) && entry.guideFigure ? [entry.guideFigure] : []),
     ...(isWorkSafetyTool(entry) ? workSafetyReferences(entry) : []),
+    ...(isLpgInspectionTool(entry) ? lpgInspectionReferences(entry) : []),
     ...(isPipeHeatLossTool(entry) ? pipeHeatLossFormulaIds(entry) : []),
     ...(isFormulaTool(entry)
       ? formulaCollection.references!(entry as FormulaEntry)

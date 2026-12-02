@@ -1,0 +1,1242 @@
+{
+  "id": "tool.fluessiggaspruefung",
+  "visibility": "public",
+  "status": "draft",
+  "source": "Auszug aus DVGW-Arbeitsblatt G 607 und Prüfliste im Muster der DVFG-Prüfbescheinigung (DVFG-2021-1-120T-St), https://www.rheingas.de/fileadmin/user_upload/rheingas/dokumente/Fluessiggas/Pruefkriterien_G_607.pdf; DGUV Regel 110-010 „Verwendung von Flüssiggas“, Ausgabe Dezember 2022, aktualisierte Fassung November 2024, Abschn. 5.1.8, 5.1.9, 5.1.16, 5.2.8, 6 (https://vorschriften.bgn-branchenwissen.de/daten/dguv/110_010/inhalt.htm); DGUV Grundsatz 310-003, Ausgabe Juni 2023 (https://vorschriften.bgn-branchenwissen.de/daten/pdf/310_003.pdf); § 60 StVZO (https://www.gesetze-im-internet.de/stvzo_2012/__60.html). Alle abgerufen am 02.12.2026. Vorgaben eigenständig zusammengefasst; Zuordnung zu Bauteilen, Prüfanlässen und Fragen ist eine eigene Einordnung und noch nicht vom Inhaber geprüft.",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "kind": "lpgInspection",
+  "title": "Flüssiggasprüfung an Fahrzeugen (G 607 / DGUV)",
+  "summary": "Führt durch die Gasprüfung an Wohnmobil, Wohnwagen oder Imbisswagen: eingebaute Bauteile antippen, Prüfschritte abhaken, Vorgaben und Bestandsschutz für Altanlagen sehen.",
+  "description": "Wähle das Regelwerk – DVGW G 607 für privat genutzte Freizeitfahrzeuge oder DGUV Regel 110-010 mit BetrSichV für gewerblich genutzte Fahrzeuge –, den Prüfanlass und die eingebauten Bauteile. Das Tool stellt den Prüfablauf zum Abhaken zusammen, zeigt je Bauteil die Vorgaben mit Fundstelle und sammelt die abweichenden Bestimmungen für Altanlagen unter „Bestandsschutz“. Manche Angaben hängen von der Ausführung ab, z. B. vom Betriebsdruck; dafür gibt es die Fragen unter „Angaben zur Anlage“.",
+  "category": "Wartung",
+  "tags": ["sanitaer", "kundendienst"],
+  "keywords": [
+    "Gasprüfung",
+    "Gasprüfung Wohnmobil",
+    "Gasprüfung Wohnwagen",
+    "Gasprüfung Caravan",
+    "G 607",
+    "G607",
+    "Flüssiggasanlage Fahrzeug",
+    "Prüfbescheinigung",
+    "Prüfplakette",
+    "Gasplakette",
+    "Imbisswagen",
+    "Verkaufswagen",
+    "Food Truck",
+    "Foodtruck",
+    "DGUV 110-010",
+    "310-003",
+    "BetrSichV",
+    "Bestandsschutz",
+    "Altanlage",
+    "Propan",
+    "Camping"
+  ],
+  "closingNote": "„Pflicht“, „Verboten“, „Ausnahme“ und „Hinweis“ geben die Wortwahl der jeweiligen Quelle wieder, nicht ihren Rechtsrang. Der G-607-Teil beruht auf dem Auszug im DVFG-Muster der Prüfbescheinigung; § 60 StVZO verweist auf die G 607 vom August 2022, und die Ausgabe 2026-06 ist hier noch nicht ausgewertet. Die Prüfung selbst ist Sachkundigen bzw. zur Prüfung befähigten Personen vorbehalten; maßgeblich sind die Originaltexte in der aktuellen Fassung und die Anleitungen der Hersteller. Bauteile mit dem Hinweis „unvollständig“ sind noch nicht ausgewertet.",
+  "sources": [
+    {
+      "key": "g607",
+      "name": "DVGW G 607 (Auszug)",
+      "source": "Auszug aus DVGW-Arbeitsblatt G 607 „Flüssiggas-Anlagen mit einem Höchstverbrauch von 1,5 kg/h zu Wohnzwecken in Straßenfahrzeugen und in Wohneinheiten zur vorübergehenden Nutzung – Betrieb und Prüfung“, abgedruckt im Muster der Prüfbescheinigung des Deutschen Verbands Flüssiggas (DVFG-2021-1-120T-St), https://www.rheingas.de/fileadmin/user_upload/rheingas/dokumente/Fluessiggas/Pruefkriterien_G_607.pdf, abgerufen am 02.12.2026"
+    },
+    {
+      "key": "dvfg",
+      "name": "DVFG-Prüfbescheinigung G 607",
+      "source": "Prüfbescheinigung nach DVGW-Arbeitsblatt G 607, Muster des Deutschen Verbands Flüssiggas (DVFG-2021-1-120T-St), Teil A (Neuinstallation) und Teil B (Wiederholungsprüfung, Prüfliste), https://www.rheingas.de/fileadmin/user_upload/rheingas/dokumente/Fluessiggas/Pruefkriterien_G_607.pdf, abgerufen am 02.12.2026"
+    },
+    {
+      "key": "stvzo",
+      "name": "StVZO § 60",
+      "source": "Straßenverkehrs-Zulassungs-Ordnung, § 60 „Flüssiggasanlagen in Fahrzeugen“, https://www.gesetze-im-internet.de/stvzo_2012/__60.html, abgerufen am 02.12.2026"
+    },
+    {
+      "key": "r110010",
+      "name": "DGUV Regel 110-010",
+      "source": "DGUV Regel 110-010 „Verwendung von Flüssiggas“, Ausgabe Dezember 2022, aktualisierte Fassung November 2024, Kapitel 5 und 6, https://vorschriften.bgn-branchenwissen.de/daten/dguv/110_010/5.htm und https://vorschriften.bgn-branchenwissen.de/daten/dguv/110_010/6.htm, abgerufen am 02.12.2026"
+    },
+    {
+      "key": "g310003",
+      "name": "DGUV Grundsatz 310-003",
+      "source": "DGUV Grundsatz 310-003 „Prüfaufzeichnung über die Prüfung von Flüssiggasanlagen zu Brennzwecken in oder an Fahrzeugen“, Ausgabe Juni 2023, https://vorschriften.bgn-branchenwissen.de/daten/pdf/310_003.pdf, abgerufen am 02.12.2026"
+    }
+  ],
+  "regimes": [
+    {
+      "key": "g607",
+      "label": "DVGW G 607",
+      "note": "Privat genutzte Wohnmobile, Wohnwagen und andere Fahrzeuge zu Wohnzwecken",
+      "edition": "Fassung Auszug im DVFG-Muster 2021",
+      "facts": [
+        {
+          "label": "Gilt für",
+          "text": "Flüssiggasanlagen bis 1,5 kg/h, Entnahme aus der Gasphase, in bewohnbaren Freizeitfahrzeugen und zu Wohnzwecken in anderen Straßenfahrzeugen. Nicht für gewerblich genutzte Fahrzeuge, Antriebsanlagen und Boote.",
+          "ref": { "source": "g607", "where": "Abschn. 1" }
+        },
+        {
+          "label": "Prüfpflicht und Frist",
+          "text": "Der Halter lässt die Anlage prüfen: vor der ersten Inbetriebnahme, vor Wiederinbetriebnahme nach prüfpflichtigen Änderungen und danach alle 24 Monate. Die Frist endet mit Ablauf des 24. Monats.",
+          "ref": { "source": "stvzo", "where": "Abs. 1" }
+        },
+        {
+          "label": "Wer prüft",
+          "text": "Sachkundige, insbesondere die vom DVFG anerkannten.",
+          "ref": { "source": "g607", "where": "Abschn. 5, Fußnote zu Sachkundigen" }
+        },
+        {
+          "label": "Nachweis",
+          "text": "Ergebnis in einer Prüfbescheinigung festhalten. Ohne Mängel wird eine Prüfplakette vergeben.",
+          "ref": { "source": "g607", "where": "Abschn. 5.1 und 5.2" }
+        }
+      ],
+      "legacyNote": "Die G 607 nennt für einige Bauteile „abweichende Betriebsbestimmungen für Altanlagen“. Was genau als Altanlage gilt, steht im Auszug nicht; der Anwendungsbereich nennt Anlagen, die nach DIN EN 1949 oder nach DVGW G 607:1996-03 und früher installiert sind."
+    },
+    {
+      "key": "dguv",
+      "label": "DGUV / BetrSichV",
+      "note": "Gewerblich genutzte Fahrzeuge mit Flüssiggas zu Brennzwecken, z. B. Imbiss- und Verkaufswagen",
+      "edition": "Ausgabe Dezember 2022, aktualisiert November 2024",
+      "facts": [
+        {
+          "label": "Gilt für",
+          "text": "Flüssiggasanlagen zum Kochen, Grillen, Backen, Heizen, Beleuchten und Kühlen in oder an Fahrzeugen und Anhängern, versorgt aus Flaschen oder fest eingebauten Brenngastanks. Fahrzeugaufbauten, die nur gelegentlich bewegt werden, zählen dazu, Baucontainer nicht.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8" }
+        },
+        {
+          "label": "Prüfpflicht und Frist",
+          "text": "Prüfung nach § 14 und Anhang 3 Abschn. 2 BetrSichV: vor der ersten Inbetriebnahme, wiederkehrend mindestens alle 2 Jahre, nach prüfpflichtigen Änderungen und nach außergewöhnlichen Ereignissen, z. B. Brand oder Betriebsunterbrechung von mehr als einem Jahr. Kürzere Fristen legt der Arbeitgeber in der Gefährdungsbeurteilung fest, wenn besondere Betriebsbedingungen vorliegen.",
+          "ref": { "source": "r110010", "where": "Abschn. 6.5, Tabelle 13" }
+        },
+        {
+          "label": "Wer prüft",
+          "text": "Eine zur Prüfung befähigte Person für Flüssiggasanlagen (Anforderungen in TRBS 1203, Ziffer 4.2) oder eine zugelassene Überwachungsstelle.",
+          "ref": { "source": "r110010", "where": "Abschn. 6.2 und 6.3" }
+        },
+        {
+          "label": "Was geprüft wird",
+          "text": "Sichere Installation, Aufstellung, Dichtheit und sichere Funktion.",
+          "ref": { "source": "r110010", "where": "Abschn. 6.5" }
+        },
+        {
+          "label": "Nachweis",
+          "text": "Prüfaufzeichnung mit den Vorlagen des DGUV Grundsatzes 310-003 (Stammblatt und Prüfbefund). Sie wird über die gesamte Verwendungsdauer aufbewahrt, bei wechselnden Einsatzorten an oder nahe der Verwendungsstelle.",
+          "ref": { "source": "g310003", "where": "Abschn. 2" }
+        }
+      ],
+      "legacyNote": "In den ausgewerteten Abschnitten der DGUV Regel 110-010 (5 und 6) steht keine allgemeine Übergangsregel für bestehende Fahrzeuganlagen. Abweichungen für ältere Geräte sind beim jeweiligen Bauteil genannt."
+    }
+  ],
+  "occasions": [
+    { "key": "first", "label": "Erstprüfung" },
+    { "key": "recurring", "label": "Wiederholungsprüfung" },
+    { "key": "change", "label": "Nach Änderung" },
+    { "key": "event", "label": "Nach außergewöhnlichem Ereignis", "regimes": ["dguv"] }
+  ],
+  "groups": [
+    { "key": "system", "label": "Gesamte Anlage" },
+    { "key": "supply", "label": "Gasversorgung" },
+    { "key": "distribution", "label": "Regler und Leitungen" },
+    { "key": "appliances", "label": "Gasgeräte" }
+  ],
+  "components": [
+    {
+      "key": "system",
+      "group": "system",
+      "label": "Gesamte Anlage",
+      "note": "Gehört zu jeder Prüfung",
+      "always": true,
+      "questions": [
+        {
+          "key": "whileDriving",
+          "text": "Wird ein Gerät auch während der Fahrt betrieben, z. B. Kühlschrank oder Heizung?",
+          "label": "Betrieb während der Fahrt"
+        }
+      ],
+      "rules": [
+        {
+          "topic": "task",
+          "text": "Anlage auf Übereinstimmung mit DIN EN 1949 und G 607 prüfen, danach Dichtheitsprüfung und Brennprobe. Liegt eine Herstellerbescheinigung nach DIN EN 1949 vor, können diese Prüfungen entfallen.",
+          "ref": { "source": "g607", "where": "Abschn. 5.1" },
+          "regimes": ["g607"],
+          "occasions": ["first"]
+        },
+        {
+          "topic": "task",
+          "text": "Geänderte, instand gesetzte oder getauschte Teile auf ordnungsgemäßen Zustand prüfen; danach Dichtheitsprüfung der Anlage. Erst dann wieder in Betrieb nehmen.",
+          "ref": { "source": "g607", "where": "Abschn. 5.3" },
+          "regimes": ["g607"],
+          "occasions": ["change"]
+        },
+        {
+          "topic": "task",
+          "text": "Vor jedem Gerät eine Absperreinrichtung (Schnellschlussventil); Anschluss mit Schlauch- oder Rohrleitung, Zustand und Funktion einwandfrei.",
+          "ref": { "source": "dvfg", "where": "Teil B, Nr. 6" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "task",
+          "text": "Nennanschlussdruck der Geräte entspricht dem Betriebsdruck der Anlage.",
+          "ref": { "source": "dvfg", "where": "Teil B, Nr. 7" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "task",
+          "text": "Dichtheitsprüfung mit Prüfgerät bei 150 mbar: 5 Minuten Wartezeit, anschließend 5 Minuten Prüfdauer.",
+          "ref": { "source": "dvfg", "where": "Teil B, Nr. 8" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "task",
+          "text": "Schlauchanschluss am Druckregler mit Lecksuchmittel prüfen.",
+          "ref": { "source": "dvfg", "where": "Teil B, Nr. 9" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "task",
+          "text": "Brennprobe an allen Geräten; Funktion der Zündsicherung prüfen.",
+          "ref": { "source": "g607", "where": "Abschn. 5.2; Prüfliste Teil B, Nr. 10" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "task",
+          "text": "Zustand in der Prüfbescheinigung festhalten. Ohne Mängel Prüfplakette vergeben, sonst Mängel beschreiben.",
+          "ref": { "source": "g607", "where": "Abschn. 5.1 bis 5.3; Prüfliste Teil B, Nr. 11" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "task",
+          "text": "In der Prüfbescheinigung auf die Frist der nächsten Wiederholungsprüfung hinweisen.",
+          "ref": { "source": "g607", "where": "Abschn. 5.2" },
+          "regimes": ["g607"],
+          "occasions": ["recurring"]
+        },
+        {
+          "topic": "task",
+          "text": "Eigentümer in die Anlage einweisen, Betriebsanleitungen der Anlage und der Geräte übergeben und die Einweisung bestätigen lassen (Prüfung alle 2 Jahre und nach Änderungen, Bescheinigungen aufbewahren).",
+          "ref": { "source": "dvfg", "where": "Teil 3" },
+          "regimes": ["g607"],
+          "occasions": ["first"]
+        },
+        {
+          "level": "forbidden",
+          "topic": "rule",
+          "text": "Zur Lecksuche keine ammoniakhaltigen Lecksuchmittel und keine offenen Flammen.",
+          "ref": { "source": "g607", "where": "Abschn. 5" },
+          "regimes": ["g607"]
+        },
+        {
+          "level": "note",
+          "topic": "rule",
+          "text": "Das Wechseln der Flüssiggasflaschen ist keine Änderung der Anlage.",
+          "ref": { "source": "g607", "where": "Abschn. 5.3" },
+          "regimes": ["g607"],
+          "occasions": ["change"]
+        },
+        {
+          "topic": "rule",
+          "text": "Gasgeräte nur, wenn der Hersteller sie für diesen Zweck bestimmt hat.",
+          "ref": { "source": "g607", "where": "Abschn. 4.6" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "task",
+          "text": "Dichtheit: Rohrleitungen von den Anschlussstellen der Druckregeleinrichtung bzw. den Prüfanschlüssen bis zu den geschlossenen Mehrfachstellgeräten mit Luft beaufschlagen (bei wiederkehrender Prüfung auch Flüssiggas) – mit dem 1,1-fachen Betriebsdruck, bei Betriebsdrücken bis 50 mbar mit 150 mbar. Nach 5 Minuten Temperaturausgleich darf der Druck während 5 Minuten Prüfdauer nicht abfallen.",
+          "ref": { "source": "r110010", "where": "Abschn. 6.5, Nr. 3" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "task",
+          "text": "Anschlüsse, die der Prüfdruck nicht erfasst hat (z. B. Verschraubung Druckregler–Schlauchleitung, Verschraubungen vor dem Prüfanschluss), unter Betriebsdruck mit schaumbildendem Mittel prüfen.",
+          "ref": { "source": "r110010", "where": "Abschn. 6.5, Nr. 3" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "task",
+          "text": "Brennprobe im Anschluss an die Dichtheitsprüfung: jedes Gerät mindestens 5 Minuten bei Nennwärmebelastung betreiben, es muss störungsfrei brennen.",
+          "ref": { "source": "r110010", "where": "Abschn. 6.5, Nr. 4" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "task",
+          "text": "Zündeinrichtungen und weitere Sicherheitseinrichtungen prüfen, z. B. Flammenüberwachung und Schlauchbruchsicherung.",
+          "ref": { "source": "r110010", "where": "Abschn. 6.5, Nr. 4" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "task",
+          "text": "Alter und Zustand von Schlauchleitungen, Druckregeleinrichtungen und weiteren Sicherheitseinrichtungen prüfen.",
+          "ref": { "source": "r110010", "where": "Abschn. 6.5, Nr. 4" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "task",
+          "text": "Je Gerät im Stammblatt erfassen: Hersteller, Herstelldatum, Typ, Seriennummer, Anschlusswert, ob Flammenüberwachung, CE-Kennzeichen mit Kennnummer der notifizierten Stelle und Konformitätserklärung vorhanden sind.",
+          "ref": { "source": "g310003", "where": "Anhang, Blatt I, Nr. 4" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "task",
+          "text": "Prüfbefund (Blatt II) ausfüllen: Anlass, Abgleich mit dem Stammblatt, Befund und Maßnahmen, Ergebnis und spätester Termin der nächsten wiederkehrenden Prüfung; Datum, Stempel, Unterschrift der befähigten Person.",
+          "ref": { "source": "g310003", "where": "Anhang, Blatt II" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Betrieb nur mit ausreichender Luftzufuhr und sicherer Abgasabführung, z. B. über geöffnete Verkaufsklappen, Fenster, Zwangslüftung oder Dachluken.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Im Fahrzeuginnenraum muss im Bodenbereich eine ständig offene Lüftungsöffnung von mindestens 100 cm² vorhanden sein.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 19" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Läuft ein Gerät bestimmungsgemäß auch während der Fahrt, braucht es eine Einrichtung, die bei einem Unfall die Gaszufuhr stoppt.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 26" },
+          "regimes": ["dguv"],
+          "when": [{ "question": "whileDriving", "is": ["yes"] }]
+        },
+        {
+          "topic": "rule",
+          "text": "Vor dem Verfahren die Absperreinrichtungen der Flaschen und Geräte schließen – außer bei Geräten, die während der Fahrt versorgt werden müssen. Behälter mit heißem Fett, z. B. Fritteusen, brauchen einen dicht schließenden Deckel.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 25" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Sicher abstellen: ausreichend belüftet, über Erdgleiche, Entnahmeventil geschlossen; im Gefahrenbereich keine Kelleröffnungen, Gruben, Kanaleinläufe ohne Flüssigkeitsverschluss, Luft- und Lichtschächte und kein brennbares Material.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 24" },
+          "regimes": ["dguv"]
+        },
+        {
+          "level": "note",
+          "topic": "rule",
+          "text": "Festigkeitsprüfungen sind bei Niederdruck-Rohrleitungen in Fahrzeugen grundsätzlich nicht durchzuführen.",
+          "ref": { "source": "r110010", "where": "Abschn. 6.4" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Ersatzteile: Originalteile, nach den Unterlagen des Herstellers gefertigte Teile oder andere Teile mit anschließender Prüfung durch die befähigte Person.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.1.16" },
+          "regimes": ["dguv"],
+          "occasions": ["change", "event"]
+        },
+        {
+          "topic": "rule",
+          "text": "Geräte ohne CE-Kennzeichnung bzw. DVGW-Zulassung dürfen nicht eingesetzt werden.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.1.9" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "legacy",
+          "text": "Geräte, die vor dem 01.01.1996 in Verkehr gebracht wurden, brauchen statt der CE-Kennzeichnung eine DVGW-Zulassung.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.1.9" },
+          "regimes": ["dguv"]
+        }
+      ]
+    },
+    {
+      "key": "cylinderBox",
+      "group": "supply",
+      "label": "Flaschen im Flaschenkasten",
+      "note": "Gasflaschen im Kasten oder Schrank am Fahrzeug",
+      "aliases": ["Gasflasche", "Flaschenkasten", "Flaschenschrank", "Gaskasten"],
+      "questions": [
+        {
+          "key": "access",
+          "text": "Wie ist der Flaschenkasten zugänglich?",
+          "label": "Flaschenkasten",
+          "options": [
+            { "key": "outside", "label": "Von außen" },
+            { "key": "outerWall", "label": "Schrank an der Außenwand" },
+            { "key": "inside", "label": "Vom Innenraum aus" }
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "topic": "task",
+          "text": "Be- und Entlüftung des Flaschenaufstellraums vorhanden, unverschließbar und nicht verdeckt.",
+          "ref": { "source": "dvfg", "where": "Teil B, Nr. 2.1" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "task",
+          "text": "Keine Zündquellen im Flaschenaufstellraum, z. B. elektrische.",
+          "ref": { "source": "g607", "where": "Abschn. 5.2; Prüfliste Teil B, Nr. 2.1" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "task",
+          "text": "Flaschenhalterung: Flaschen stehen aufrecht und sind mit Transporthalterungen fest mit dem Fahrzeug verbunden.",
+          "ref": { "source": "g607", "where": "Abschn. 4.2.2" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "task",
+          "text": "„Camping-Flaschen“ mit Sicherheitsentnahmeventil ausgerüstet.",
+          "ref": { "source": "dvfg", "where": "Teil B, Nr. 2.1" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "task",
+          "text": "Abstand zur Auspuffanlage eingehalten.",
+          "ref": { "source": "dvfg", "where": "Teil B, Nr. 2.1" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "rule",
+          "text": "Flaschen und ihre Absperrventile nach Richtlinie 1999/36/EG (Kennzeichen „π“) oder nach Druckbehälterverordnung bzw. ADR (Prüfstempel der Überwachungsstelle) hergestellt und geprüft.",
+          "ref": { "source": "g607", "where": "Abschn. 4.2.1.1" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "rule",
+          "text": "Nach dem Anschließen einer Flasche die Anschlussverbindung auf Dichtheit prüfen, z. B. mit schaumbildendem Mittel.",
+          "ref": { "source": "g607", "where": "Abschn. 4.2.2" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "legacy",
+          "text": "Altanlagen: keine Nachrüstpflicht für einen Hitzeschutz nach DIN EN 1949, Abschn. 5.1. Eine Lüftungsöffnung von 100 cm² im Flaschenaufstellraum reicht.",
+          "ref": { "source": "g607", "where": "Abschn. 4.2.2, Altanlagen" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "task",
+          "text": "Kasten zum Fahrzeuginneren mindestens 20 Minuten feuerwiderstandsfähig (auch an Rohr- und Bohrdurchführungen), gasdicht zum Innenraum und frei von Zündquellen.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 4" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "task",
+          "text": "Lüftungsöffnung in der Unterseite oder direkt über dem Boden, direkt ins Freie: mindestens 1 % der Bodenfläche, nicht kleiner als 100 cm²; innen und außen frei (Flasche steht nicht auf dem Lüftungsgitter).",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 4" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "task",
+          "text": "Flaschen fest mit dem Fahrzeug verbunden und gegen Verdrehen gesichert, z. B. mit Spannvorrichtungen.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 6" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "task",
+          "text": "Im Stammblatt Anzahl und Füllgewicht der Flaschen und die Art der Aufstellung erfassen.",
+          "ref": { "source": "g310003", "where": "Anhang, Blatt I, Nr. 1.1" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Gleichzeitig zur Entnahme angeschlossen: höchstens 4 Flaschen bis 16 kg oder 2 Flaschen über 16 kg bis 33 kg. Beim Feldkochherd höchstens 4 Flaschen bis 33 kg.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 1 und 2" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Schrank direkt an der Fahrzeugaußenwand: allseitig, auch an der Rückwand, aus nichtbrennbarem Werkstoff, z. B. verzinktem Stahlblech.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 4" },
+          "regimes": ["dguv"],
+          "when": [{ "question": "access", "is": ["outerWall"] }]
+        },
+        {
+          "level": "exception",
+          "topic": "rule",
+          "text": "Kasten vom Innenraum aus zugänglich: nur eine angeschlossene und eine Reserveflasche bis 16 kg. Feuerwiderstand, Zündquellenfreiheit, Lüftung und Dichtheit zum Innenraum gelten weiter; dicht ist der Kasten, wenn nur der obere Deckel beweglich ist, z. B. mit Scharnier.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 5" },
+          "regimes": ["dguv"],
+          "when": [{ "question": "access", "is": ["inside"] }]
+        },
+        {
+          "topic": "rule",
+          "text": "Flaschenventile vom Innenraum aus nur bedienbar, wenn das Fahrzeug keine Personen befördert und die Bedienungsöffnung über dem Ventil mit einer selbsttätig schließenden Klappe gesichert ist.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 7" },
+          "regimes": ["dguv"],
+          "when": [{ "question": "access", "is": ["inside"] }]
+        },
+        {
+          "level": "exception",
+          "topic": "rule",
+          "text": "Serienmäßige Wohnmobile und Wohnwagen, die gewerblich als Büro oder vorübergehende Unterkunft genutzt werden: ein Flaschenkasten nach DIN EN 1949 reicht.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 4" },
+          "regimes": ["dguv"]
+        },
+        {
+          "level": "forbidden",
+          "topic": "rule",
+          "text": "Keine Flaschen oder Kartuschen im Führerhaus und keine Öffnungen vom Führerhaus zum Flaschenaufstellraum.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 8" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Flaschen so anordnen, dass sie keiner Wärme über 40 °C ausgesetzt sind.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 13" },
+          "regimes": ["dguv"]
+        }
+      ]
+    },
+    {
+      "key": "externalSupply",
+      "group": "supply",
+      "label": "Externe Versorgung",
+      "note": "Flasche außerhalb des Fahrzeugs oder zentrale Gasversorgung",
+      "aliases": ["Außenflasche", "Gasflasche außen", "Zweitflasche"],
+      "rules": [
+        {
+          "topic": "task",
+          "text": "Im Abstand von 0,5 m um das Flaschenventil keine Zündquellen; im Radius von 0,5 m um die Flasche keine Fahrzeugöffnungen, Kanaleinläufe, Luft-, Licht- oder Kellerschächte.",
+          "ref": { "source": "g607", "where": "Abschn. 4.2.2.3" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "rule",
+          "text": "Versorgungsschlauch von außerhalb des Fahrzeugs höchstens 150 cm lang und eingangsseitig mit Schlauchbruchsicherung.",
+          "ref": { "source": "g607", "where": "Abschn. 4.2.2.3" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "rule",
+          "text": "Werden einzelne Versorgungsquellen länger nicht genutzt, offene Leitungsanschlüsse dicht verschließen, z. B. mit Sicherheitsanschlusskupplung oder Verschlussstopfen.",
+          "ref": { "source": "g607", "where": "Abschn. 4.2.2.3" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "rule",
+          "text": "Versorgung über eine zentrale Gasversorgung: Anschluss durch den Betreiber der zentralen Anlage.",
+          "ref": { "source": "g607", "where": "Abschn. 4.2.2.3" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "legacy",
+          "text": "Altanlagen: Bei Schlauchleitungen bis 100 cm darf die Schlauchbruchsicherung entfallen.",
+          "ref": { "source": "g607", "where": "Abschn. 4.2.2.3, Altanlagen" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "rule",
+          "text": "Flaschen außerhalb des Fahrzeugs: höchstens 8 Flaschen gleichzeitig zur Entnahme angeschlossen.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 3" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Schlauchleitungen über 0,4 m nur aus besonderen betrieblichen Gründen, dann mit auf den Betriebsdruck abgestimmter Schlauchbruchsicherung und gegen Beschädigung geschützt verlegt.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.1.8" },
+          "regimes": ["dguv"]
+        }
+      ]
+    },
+    {
+      "key": "tank",
+      "group": "supply",
+      "label": "Fest eingebauter Gastank",
+      "note": "Brenngastank, dauernd mit dem Fahrzeug verbunden",
+      "aliases": ["Gastank", "Brenngastank", "Unterflurtank"],
+      "questions": [
+        {
+          "key": "withCylinders",
+          "text": "Kann die Anlage wahlweise auch aus Flaschen versorgt werden?",
+          "label": "Zusätzlich Flaschen"
+        }
+      ],
+      "rules": [
+        {
+          "topic": "task",
+          "text": "Tankbefestigung und Abstand zu Zündquellen einwandfrei.",
+          "ref": { "source": "dvfg", "where": "Teil B, Nr. 2.2" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "task",
+          "text": "Ausrüstungsteile vorhanden, besonders für die Versorgung aus der Gasphase und die Befüllung außerhalb des Fahrzeuginnenraums.",
+          "ref": { "source": "dvfg", "where": "Teil B, Nr. 2.2" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "task",
+          "text": "Sichtprüfung des Tanks (z. B. Korrosion, Einbaulage, Beschädigungen), wiederkehrende Prüffrist des Tanks eingehalten.",
+          "ref": { "source": "g607", "where": "Abschn. 5.2; Prüfliste Teil B, Nr. 2.2" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "rule",
+          "text": "Tank und Ausrüstungsteile nach DIN EN 1949:2013, Abschn. 12.",
+          "ref": { "source": "g607", "where": "Abschn. 4.2.1.2" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "task",
+          "text": "Prüfaufzeichnung bzw. Bescheinigung für den Brenngastank nach § 17 und Anhang 2 BetrSichV liegt vor; die Prüfung des Tanks selbst gehört nicht zu dieser Prüfung.",
+          "ref": { "source": "g310003", "where": "Abschn. 1 und Anhang, Blatt II" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "task",
+          "text": "Tank korrosionsfrei; spätesten Termin der Auswechslung im Prüfbefund eintragen.",
+          "ref": { "source": "g310003", "where": "Anhang, Blatt II" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Nur Tanks mit Entnahme aus der Gasphase; je Tank bis 200 l. Einbaulage nach Herstellerkennzeichnung für gasförmige Entnahme (UN/ECE R 67-01; Beschleunigungskräfte z. B. nach EN 12979 Anhang B). Nicht überfüllen.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 1, 9, 11 und 12" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Tank im Kasten: Zugriff nur von außen, zum Fahrzeuginneren mindestens 20 Minuten feuerwiderstandsfähig, gasdicht zum Innenraum, Lüftungsöffnung von mindestens 100 cm² unten direkt ins Freie, keine Zündquellen.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 10" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Betanken: genug Platz um den Füllanschluss; Gas darf beim Betanken oder aus Sicherheitsventilen nicht in den Innenraum gelangen; Lüftungsöffnungen zum Innenraum mindestens 0,5 m vom Füllanschluss entfernt.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 10" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Wechselweise Versorgung aus Flaschen und Tank: ein Umschaltventil muss die gleichzeitige Entnahme ausschließen.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 1 und 10" },
+          "regimes": ["dguv"],
+          "when": [{ "question": "withCylinders", "is": ["yes"] }]
+        },
+        {
+          "topic": "rule",
+          "text": "Hinter der Druckregeleinrichtung eine Absperreinrichtung mit Prüfanschluss, damit der Regler bei der Dichtheitsprüfung keinen Prüfdruck bekommt.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 14" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Tank so anordnen, dass er keiner Wärme über 40 °C ausgesetzt ist.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 13" },
+          "regimes": ["dguv"]
+        }
+      ]
+    },
+    {
+      "key": "tankCylinder",
+      "group": "supply",
+      "label": "Tankflasche",
+      "note": "Fest eingebaute, an der Tankstelle befüllbare Flasche",
+      "aliases": ["Gastankflasche", "Tankflasche Wohnmobil"],
+      "regimes": ["g607"],
+      "todo": "TODO: Inhalt fehlt – Anforderungen an Einbau und Prüfung von Tankflaschen aus der G 607, Ausgabe 2026-06 (z. B. Versiegelung im Flaschenkasten, Entnahme ohne Werkzeug); der Volltext lag nicht vor."
+    },
+    {
+      "key": "changeover",
+      "group": "supply",
+      "label": "Automatische Umschaltanlage",
+      "note": "Schaltet bei leerer Flasche auf die Reserve um",
+      "aliases": ["Umschaltventil", "Duo-Control", "Umschalter"],
+      "regimes": ["g607"],
+      "rules": [
+        {
+          "topic": "task",
+          "text": "Herstelldatum ablesen: automatische Umschalteinrichtungen spätestens 10 Jahre danach gegen neue tauschen.",
+          "ref": { "source": "g607", "where": "Abschn. 4.7" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "rule",
+          "text": "Geeignet für Fahrzeuge sind automatische Umschalteinrichtungen nach DIN EN 13786, Anhang B.",
+          "ref": { "source": "g607", "where": "Abschn. 4.3" },
+          "regimes": ["g607"]
+        }
+      ]
+    },
+    {
+      "key": "regulator",
+      "group": "distribution",
+      "label": "Druckregler",
+      "note": "An der Flasche oder an der Wand",
+      "aliases": ["Gasdruckregler", "Druckminderer", "Regler"],
+      "questions": [
+        {
+          "key": "pressure",
+          "text": "Mit welchem Betriebsdruck arbeitet die Anlage?",
+          "label": "Betriebsdruck",
+          "note": "Steht auf dem Betriebsdruck-Hinweisschild bzw. auf dem Regler.",
+          "options": [
+            { "key": "p30", "label": "30 mbar" },
+            { "key": "p50", "label": "50 mbar" }
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "topic": "task",
+          "text": "Betriebsdruck-Hinweisschild (Aufkleber) vorhanden und lesbar.",
+          "ref": { "source": "dvfg", "where": "Teil B, Nr. 3" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "task",
+          "text": "Sicherheitseinrichtung gegen unzulässigen Druckanstieg vorhanden; Zustand und Funktion einwandfrei.",
+          "ref": { "source": "dvfg", "where": "Teil B, Nr. 3" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "task",
+          "text": "Herstelldatum ablesen: Druckregeleinrichtungen spätestens 10 Jahre danach gegen neue tauschen.",
+          "ref": { "source": "g607", "where": "Abschn. 4.7" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "rule",
+          "text": "Betriebsdruck für Fahrzeuge 30 mbar. Geeignet sind Druckregelgeräte nach DIN EN 16129, Anhang D oder M, bzw. DIN EN 12864, Anhang D; montiert direkt an der Flasche oder an der Wand.",
+          "ref": { "source": "g607", "where": "Abschn. 4.3" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "legacy",
+          "text": "Altanlagen dürfen mit 50 mbar betrieben werden. Geeignet sind dann Druckregelgeräte mit Druckabsicherung, die einen Druckanstieg in der Verbrauchsanlage über 150 mbar verhindert, nach DIN EN 12864 (3B/P) oder DIN 4811-7:1990-05.",
+          "ref": { "source": "g607", "where": "Abschn. 4.3, Altanlagen" },
+          "regimes": ["g607"],
+          "when": [{ "question": "pressure", "is": ["p50"] }]
+        },
+        {
+          "topic": "legacy",
+          "text": "Altanlagen mit 30 mbar: beim Austausch Druckregelgeräte nach DIN EN 12864, Anhang D, oder Umschaltanlagen nach DIN EN 13786, Anhang B, verwenden.",
+          "ref": { "source": "g607", "where": "Abschn. 4.3, Altanlagen" },
+          "regimes": ["g607"],
+          "when": [{ "question": "pressure", "is": ["p30"] }]
+        },
+        {
+          "topic": "task",
+          "text": "Im Stammblatt erfassen: Hersteller, Typ, Herstelldatum, Ausgangsdruck, maximaler Durchfluss und die Einrichtung gegen unzulässigen Druckanstieg oder -abfall (z. B. OPSO/UPSO mit PRV oder zweistufige Sicherheitsdruckregeleinrichtung S2SR).",
+          "ref": { "source": "g310003", "where": "Anhang, Blatt I, Nr. 2" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Druckregeleinrichtungen nach Gefährdungsbeurteilung, spätestens aber nach 10 Jahren austauschen; Herstellerangaben zur Nutzungsdauer beachten.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.1.16" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Nach dem Austausch einer Druckregeleinrichtung ist vor der Wiederinbetriebnahme grundsätzlich eine Prüfung durch die befähigte Person nötig.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.1.16" },
+          "regimes": ["dguv"],
+          "occasions": ["change"]
+        },
+        {
+          "topic": "rule",
+          "text": "Wandmontierter (fester) Regler: direkt dahinter eine Absperreinrichtung mit Prüfanschluss, damit der Regler bei der Dichtheitsprüfung keinen Prüfdruck bekommt.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 14" },
+          "regimes": ["dguv"]
+        }
+      ]
+    },
+    {
+      "key": "hoses",
+      "group": "distribution",
+      "label": "Schlauchleitungen",
+      "note": "Zwischen Flasche, Regler und Rohrleitung",
+      "aliases": ["Gasschlauch", "Hochdruckschlauch", "Schlauch"],
+      "questions": [
+        {
+          "key": "pullout",
+          "text": "Stehen die Flaschen auf einer Auszugsvorrichtung?",
+          "label": "Flaschenauszug"
+        },
+        {
+          "key": "tilting",
+          "text": "Ist der Aufbau kippbar oder anhebbar?",
+          "label": "Kippbarer Aufbau"
+        }
+      ],
+      "rules": [
+        {
+          "topic": "task",
+          "text": "Zustand einwandfrei, Anschlüsse fest eingebunden, Installation einwandfrei.",
+          "ref": { "source": "dvfg", "where": "Teil B, Nr. 4" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "task",
+          "text": "Herstelldatum ablesen: Schlauchleitungen spätestens 10 Jahre danach gegen neue tauschen.",
+          "ref": { "source": "g607", "where": "Abschn. 4.7" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "rule",
+          "text": "Nur werksseitig fest eingebundene Schlauchleitungen mit genormten Anschlüssen und Druckklassen.",
+          "ref": { "source": "g607", "where": "Abschn. 4.4" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "rule",
+          "text": "Schlauchlänge bei Flaschen in Schränken und Kästen 400 ± 50 mm.",
+          "ref": { "source": "g607", "where": "Abschn. 4.4" },
+          "regimes": ["g607"],
+          "when": [{ "question": "pullout", "is": ["no"] }]
+        },
+        {
+          "topic": "rule",
+          "text": "Mit Auszugsvorrichtung für die Flaschen ist eine Schlauchlänge von höchstens 750 mm zulässig.",
+          "ref": { "source": "g607", "where": "Abschn. 4.4" },
+          "regimes": ["g607"],
+          "when": [{ "question": "pullout", "is": ["yes"] }]
+        },
+        {
+          "level": "forbidden",
+          "topic": "rule",
+          "text": "Schlauchleitungen nicht durch Wände o. Ä. führen.",
+          "ref": { "source": "g607", "where": "Abschn. 4.4" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "task",
+          "text": "Auf Brüchigkeit, Risse, Aufquellen, sonstige Beschädigungen und bestimmungsgemäßes Bewegen prüfen.",
+          "ref": { "source": "r110010", "where": "Abschn. 6.5" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "task",
+          "text": "Im Stammblatt je Verbindung Druckklasse, Herstelldatum, Länge, Anzahl und Herstellnorm erfassen.",
+          "ref": { "source": "g310003", "where": "Anhang, Blatt I, Nr. 3.2" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Zwischen Regler und Gerät mindestens Klasse 2 (bis 10 bar), zwischen Flaschenventil und Regler Klasse 3 (bis 30 bar). Klasse 1 ist nicht zulässig.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.1.8" },
+          "regimes": ["dguv"]
+        },
+        {
+          "level": "forbidden",
+          "topic": "rule",
+          "text": "Selbst konfektionierte Schlauchleitungen mit Schlauchtüllen und Schlauchschellen.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.1.8" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Länger als 0,4 m nur aus besonderen betrieblichen Gründen, dann mit auf den Betriebsdruck abgestimmter Schlauchbruchsicherung und geschützter Verlegung.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.1.8" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Schlauchleitungen nach Gefährdungsbeurteilung, spätestens aber nach 10 Jahren austauschen; Herstellerangaben zur Nutzungsdauer beachten.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.1.16" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Nach prüfpflichtigen Änderungen und außergewöhnlichen Ereignissen die Schlauchleitung durch eine neue ersetzen.",
+          "ref": { "source": "r110010", "where": "Abschn. 6.4" },
+          "regimes": ["dguv"],
+          "occasions": ["change", "event"]
+        },
+        {
+          "level": "exception",
+          "topic": "rule",
+          "text": "Austausch gegen eine identische oder baugleiche Schlauchleitung ist keine prüfpflichtige Änderung, wenn sich an Sicherheit, Montage-, Installations- und Aufstellbedingungen und Funktion nichts ändert, fachkundige, unterwiesene und beauftragte Personen montieren und der Unternehmer das über festgelegte Abläufe sicherstellt. Eine Kontrolle vor der Wiederverwendung bleibt nötig.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.1.16" },
+          "regimes": ["dguv"],
+          "occasions": ["change"]
+        },
+        {
+          "topic": "rule",
+          "text": "Kippbarer oder anhebbarer Aufbau: Schlauchleitungen gegen Zugbelastung schützen, z. B. mit Schlauchabreißkupplung mit Rückschlagventil.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 17" },
+          "regimes": ["dguv"],
+          "when": [{ "question": "tilting", "is": ["yes"] }]
+        }
+      ]
+    },
+    {
+      "key": "pipes",
+      "group": "distribution",
+      "label": "Rohrleitungen",
+      "note": "Fest verlegte Gasleitung im Fahrzeug",
+      "aliases": ["Gasleitung", "Kupferrohr", "Stahlrohr"],
+      "questions": [
+        {
+          "key": "copperCompression",
+          "text": "Kupferrohr mit Schneidringverschraubungen, das nicht der Spezifikation R 290 entspricht?",
+          "label": "Kupferrohr ohne R 290"
+        }
+      ],
+      "rules": [
+        {
+          "topic": "task",
+          "text": "Zustand einwandfrei, Korrosionsschutz in Ordnung.",
+          "ref": { "source": "dvfg", "where": "Teil B, Nr. 5" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "task",
+          "text": "Befestigungsabstand höchstens 100 cm bei Stahl, 50 cm bei Kupfer.",
+          "ref": { "source": "dvfg", "where": "Teil B, Nr. 5" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "rule",
+          "text": "Kupferrohr nach DIN EN 1057 mit Schneidringverschraubungen, das nicht der Spezifikation R 290 entspricht: Der Errichter bestätigt die Verwendung von Einsteckhülsen schriftlich.",
+          "ref": { "source": "g607", "where": "Abschn. 4.5" },
+          "regimes": ["g607"],
+          "when": [{ "question": "copperCompression", "is": ["yes"] }]
+        },
+        {
+          "topic": "task",
+          "text": "Im Stammblatt Werkstoff, Durchmesser, Länge und Druck der fest verlegten Leitungen erfassen.",
+          "ref": { "source": "g310003", "where": "Anhang, Blatt I, Nr. 3.1" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Werkstoffe und Verbindungen müssen für Fahrzeuge geeignet sein, z. B. die in DIN EN 1949 bzw. G 607 gelisteten. Die Fahrbeanspruchung darf Leitungen nicht beschädigen oder undicht machen; in Radkästen ist mit Beschädigungen zu rechnen.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 15 und 16" },
+          "regimes": ["dguv"]
+        }
+      ]
+    },
+    {
+      "key": "coupling",
+      "group": "distribution",
+      "label": "Gassteckdose / Sicherheitsanschlusskupplung",
+      "note": "Außenanschluss, z. B. für Grill",
+      "aliases": ["Gassteckdose", "Außensteckdose", "Gasaußensteckdose", "Schnellkupplung"],
+      "rules": [
+        {
+          "topic": "task",
+          "text": "Sicherheitsanschlusskupplung und Betriebsdruck-Hinweisschild vorhanden.",
+          "ref": { "source": "dvfg", "where": "Teil B, Nr. 5" },
+          "regimes": ["g607"]
+        },
+        {
+          "level": "note",
+          "topic": "rule",
+          "text": "Eine Sicherheitsanschlusskupplung hat eine eingebaute Absperrung, die beim Trennen selbsttätig schließt. Trennen lässt sie sich erst nach dem Schließen einer zweiten, handbetätigten Absperrung, öffnen nur mit angeschlossenem Schlauch.",
+          "ref": { "source": "g607", "where": "Abschn. 3.1" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "task",
+          "text": "Im Stammblatt Einbauort, Hersteller, Typ und zulässigen Betriebsdruck der Schlauchkupplungen erfassen.",
+          "ref": { "source": "g310003", "where": "Anhang, Blatt I, Nr. 3.3" },
+          "regimes": ["dguv"]
+        }
+      ]
+    },
+    {
+      "key": "cooker",
+      "group": "appliances",
+      "label": "Kocher, Grill, Backofen",
+      "aliases": ["Gaskocher", "Herd", "Backofen", "Grill", "Kochfeld", "Fritteuse"],
+      "questions": [
+        {
+          "key": "extraVent",
+          "text": "Verlangt der Hersteller eine zusätzliche Lüftungsöffnung?",
+          "label": "Zusätzliche Lüftung laut Hersteller"
+        },
+        {
+          "key": "rating",
+          "text": "Welchen Anschlusswert hat das Gerät?",
+          "label": "Anschlusswert",
+          "options": [
+            { "key": "upTo50", "label": "bis 50 g/h" },
+            { "key": "over50", "label": "über 50 g/h" }
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "topic": "task",
+          "text": "Warnhinweis vorhanden und lesbar.",
+          "ref": { "source": "dvfg", "where": "Teil B, Nr. 7.1" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "task",
+          "text": "Brennerdeckel nicht abnehmbar.",
+          "ref": { "source": "dvfg", "where": "Teil B, Nr. 7.1" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "task",
+          "text": "Wärmeschutz an gefährdeten Bau- und Einrichtungsteilen vorhanden.",
+          "ref": { "source": "dvfg", "where": "Teil B, Nr. 7.1" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "rule",
+          "text": "Nur betreiben, wenn eine ausreichende Belüftung nach DIN EN 721 sichergestellt ist.",
+          "ref": { "source": "g607", "where": "Abschn. 4.6.1" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "rule",
+          "text": "Verlangt der Hersteller eine zusätzliche Lüftungsöffnung: mit Warnhinweis B.1 (G 607, Anhang B) auf die Öffnung von mindestens 150 cm² hinweisen.",
+          "ref": { "source": "g607", "where": "Abschn. 4.6.1" },
+          "regimes": ["g607"],
+          "when": [{ "question": "extraVent", "is": ["yes"] }]
+        },
+        {
+          "topic": "legacy",
+          "text": "Altanlagen: Mit einer zusätzlichen Lüftungsöffnung von 150 cm² ins Freie gilt die Belüftung als ausreichend; Warnhinweis B.1 oder B.3 (G 607, Anhang B) anbringen.",
+          "ref": { "source": "g607", "where": "Abschn. 4.6.1, Altanlagen" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "rule",
+          "text": "Geräte unverrückbar anbringen und spannungsfrei an die Rohrleitung anschließen; Einbauvorschriften des Herstellers beachten.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 18" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Bis 50 g/h: nur mit einer unverschließbaren Lüftungsöffnung von mindestens 100 cm² in der Nähe.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 20" },
+          "regimes": ["dguv"],
+          "when": [{ "question": "rating", "is": ["upTo50"] }]
+        },
+        {
+          "level": "exception",
+          "topic": "rule",
+          "text": "Koch- und Grillgeräte mit offener Flamme über 50 g/h dürfen ohne Abgasleitung betrieben werden, wenn Be- und Entlüftungsöffnungen von je 50 cm² pro 100 g/h Anschlusswert vorhanden sind, mindestens aber 150 cm². Die Öffnung für Dunstschwaden kommt hinzu.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 22" },
+          "regimes": ["dguv"],
+          "when": [{ "question": "rating", "is": ["over50"] }]
+        },
+        {
+          "level": "forbidden",
+          "topic": "rule",
+          "text": "Kochgeräte nicht zum Heizen des Fahrzeuginnenraums benutzen.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 23" },
+          "regimes": ["dguv"]
+        }
+      ]
+    },
+    {
+      "key": "fridge",
+      "group": "appliances",
+      "label": "Kühlschrank",
+      "aliases": ["Absorberkühlschrank", "Gaskühlschrank", "Kühlbox"],
+      "questions": [
+        {
+          "key": "flueOutside",
+          "text": "Werden die Abgase des Kühlschranks nach außen geführt?",
+          "label": "Abgas nach außen"
+        }
+      ],
+      "rules": [
+        {
+          "topic": "task",
+          "text": "Verbrennungsluftzufuhr und Abgasführung dicht gegenüber dem Innenraum.",
+          "ref": { "source": "dvfg", "where": "Teil B, Nr. 7.2" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "rule",
+          "text": "Nur betreiben, wenn die Verbrennungsluft aus dem Freien kommt und die Abgase ins Freie geführt werden.",
+          "ref": { "source": "g607", "where": "Abschn. 4.6.2" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "legacy",
+          "text": "Altanlagen: Werden die Abgase nicht nach außen geführt, braucht jeder Kühlschrank unverschließbare Lüftungsöffnungen zur Außenluft von mindestens 10 cm².",
+          "ref": { "source": "g607", "where": "Abschn. 4.6.2, Altanlagen; Prüfliste Teil B, Nr. 7.2" },
+          "regimes": ["g607"],
+          "when": [{ "question": "flueOutside", "is": ["no"] }]
+        },
+        {
+          "topic": "rule",
+          "text": "Gerät unverrückbar anbringen und spannungsfrei an die Rohrleitung anschließen.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 18" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Über 50 g/h Anschlusswert nur mit Verbrennungsluft ausschließlich aus dem Freien und Abgas unmittelbar ins Freie; bis 50 g/h nur mit einer unverschließbaren Lüftungsöffnung von mindestens 100 cm² in der Nähe.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 20" },
+          "regimes": ["dguv"]
+        }
+      ]
+    },
+    {
+      "key": "heater",
+      "group": "appliances",
+      "label": "Heizung",
+      "note": "Raumheizer, z. B. Warmluftheizung",
+      "aliases": ["Gasheizung", "Truma", "Raumheizer", "Laderaumheizung"],
+      "questions": [
+        {
+          "key": "after2007",
+          "text": "Wurde die Heizung nach dem 1. Januar 2007 in Verkehr gebracht?",
+          "label": "In Verkehr gebracht nach 01.01.2007"
+        }
+      ],
+      "rules": [
+        {
+          "topic": "task",
+          "text": "Verbrennungskreislauf dicht gegenüber dem Innenraum.",
+          "ref": { "source": "dvfg", "where": "Teil B, Nr. 7.3" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "task",
+          "text": "Zulassung prüfen: in Reisemobilen nach StVZO zugelassen (DVGW-Prüfzeichen oder CE-Ident-Nr., Prüfzeichen oder e-Zeichen nach EG-Heizanlagen-Richtlinie und EMV-Richtlinie); in Caravans DVGW-Prüfzeichen oder CE-Ident-Nr., e-Zeichen nach EG-Heizanlagen-Richtlinie.",
+          "ref": { "source": "dvfg", "where": "Teil B, Nr. 7.3" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "rule",
+          "text": "Nur betreiben, wenn Verbrennungsluftzuführung und Abgasabführung dicht gegenüber dem Innenraum sind und die Heizgeräte eine CE-Kennzeichnung und eine Typgenehmigungsnummer haben. Die Richtlinien 2001/56/EG und 2004/78/EG sind zu berücksichtigen.",
+          "ref": { "source": "g607", "where": "Abschn. 4.6.4" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "rule",
+          "text": "Heizanlage nach dem 1. Januar 2007 in Verkehr gebracht: Sicherheitseinrichtung vorhanden oder Hinweisschild (G 607, Anhang D), dass das Heizen während der Fahrt untersagt ist.",
+          "ref": { "source": "g607", "where": "Abschn. 4.6.4" },
+          "regimes": ["g607"],
+          "when": [{ "question": "after2007", "is": ["yes"] }]
+        },
+        {
+          "topic": "legacy",
+          "text": "Altanlagen: Heizanlagen dürfen nur betrieben werden, wenn die Heizgeräte zusätzlich ein ABG-Prüfzeichen haben.",
+          "ref": { "source": "g607", "where": "Abschn. 4.6.4, Altanlagen" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "rule",
+          "text": "Über 50 g/h Anschlusswert: Verbrennungsluft ausschließlich aus dem Freien, Abgas unmittelbar ins Freie, Abgasrohre nach Herstellervorgabe, in der Regel in allen Teilen steigend.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 20" },
+          "regimes": ["dguv"]
+        },
+        {
+          "level": "exception",
+          "topic": "rule",
+          "text": "Transportable Laderaumheizungen dürfen ohne Abgasleitung betrieben werden, wenn Be- und Entlüftungsöffnungen von je 50 cm² pro 100 g/h Anschlusswert vorhanden sind, mindestens aber 150 cm².",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 22" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Gerät unverrückbar anbringen und spannungsfrei an die Rohrleitung anschließen.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 18" },
+          "regimes": ["dguv"]
+        }
+      ]
+    },
+    {
+      "key": "waterHeater",
+      "group": "appliances",
+      "label": "Warmwasserbereiter",
+      "note": "Gasboiler",
+      "aliases": ["Boiler", "Gasboiler", "Wasserheizer", "Durchlauferhitzer"],
+      "questions": [
+        {
+          "key": "roomSealed",
+          "text": "Ist das Gerät raumluftunabhängig?",
+          "label": "Raumluftunabhängig"
+        }
+      ],
+      "rules": [
+        {
+          "topic": "task",
+          "text": "Verbrennungskreislauf dicht gegenüber dem Innenraum.",
+          "ref": { "source": "dvfg", "where": "Teil B, Nr. 7.3" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "rule",
+          "text": "Nur raumluftunabhängige Geräte mit Abgasführung dicht gegenüber dem Innenraum.",
+          "ref": { "source": "g607", "where": "Abschn. 4.6.5" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "legacy",
+          "text": "Altanlagen: Raumluftabhängige Wasserheizer nur, wenn sie in Kästen sitzen, die zum Innenraum dicht sind, Zu- und Abgasführung nach außen gehen und die Bedienung nur von außen möglich ist.",
+          "ref": { "source": "g607", "where": "Abschn. 4.6.5, Altanlagen" },
+          "regimes": ["g607"],
+          "when": [{ "question": "roomSealed", "is": ["no"] }]
+        },
+        {
+          "topic": "rule",
+          "text": "Über 50 g/h Anschlusswert: Verbrennungsluft ausschließlich aus dem Freien, Abgas unmittelbar ins Freie, Abgasrohre nach Herstellervorgabe, in der Regel in allen Teilen steigend.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 20" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Gerät unverrückbar anbringen und spannungsfrei an die Rohrleitung anschließen.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 18" },
+          "regimes": ["dguv"]
+        }
+      ]
+    },
+    {
+      "key": "flue",
+      "group": "appliances",
+      "label": "Abgasrohre",
+      "note": "Von Heizung oder Warmwasserbereiter",
+      "aliases": ["Abgasleitung", "Kamin", "Abgaskamin", "Dachkamin", "Wandkamin"],
+      "questions": [
+        {
+          "key": "nearWindow",
+          "text": "Liegt eine Abgasöffnung in der Nähe eines Fensters?",
+          "label": "Abgasöffnung am Fenster"
+        }
+      ],
+      "rules": [
+        {
+          "topic": "task",
+          "text": "Verbrennungsluftzuführung und Abgasabführung prüfen.",
+          "ref": { "source": "g607", "where": "Abschn. 5.2" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "task",
+          "text": "Werkstoff der Abgasrohre (Aluminium oder Edelstahl) und Mündung (Dach bzw. Fahrzeugwand oder unter dem Boden) in der Prüfbescheinigung festhalten.",
+          "ref": { "source": "dvfg", "where": "Teil A, Nr. 6" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "rule",
+          "text": "Geräte über 30 g/h und Abgasanlagen nur, wenn die Anordnung der Abgasführung bzw. -öffnung sicherstellt, dass keine Abgase ins Fahrzeuginnere gelangen.",
+          "ref": { "source": "g607", "where": "Abschn. 4.6" },
+          "regimes": ["g607"]
+        },
+        {
+          "topic": "legacy",
+          "text": "Altanlagen: Liegt eine Abgasöffnung in Fensternähe, muss der Betreiber darauf hingewiesen werden, dieses Fenster beim Betrieb zu schließen.",
+          "ref": { "source": "g607", "where": "Abschn. 4.6, Altanlagen" },
+          "regimes": ["g607"],
+          "when": [{ "question": "nearWindow", "is": ["yes"] }]
+        },
+        {
+          "topic": "task",
+          "text": "Abgasrohre prüfen: dicht, freier Durchgang, in allen Teilen steigend verlegt, mit Rohrschellen befestigt.",
+          "ref": { "source": "r110010", "where": "Abschn. 6.5, Nr. 4" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "task",
+          "text": "Im Stammblatt Größe der Be- und Entlüftungsöffnungen sowie Werkstoff, Durchmesser und Querschnitt der Abgasleitung erfassen.",
+          "ref": { "source": "g310003", "where": "Anhang, Blatt I, Nr. 5" },
+          "regimes": ["dguv"]
+        },
+        {
+          "topic": "rule",
+          "text": "Geeignet sind z. B. Edelstahlabgasrohre bzw. die vom Gerätehersteller vorgesehenen Abgasleitungen.",
+          "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 21" },
+          "regimes": ["dguv"]
+        }
+      ]
+    }
+  ],
+  "related": ["tool.normenfinder", "tool.uvv-arbeiten", "tool.abgasanlagen-arten"]
+}

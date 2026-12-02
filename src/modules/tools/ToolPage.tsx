@@ -45,8 +45,10 @@ import {
   isChimneySweepTool,
   isPipeHeatLossTool,
   isFlueClearanceTool,
+  isLpgInspectionTool,
   type ToolEntry,
 } from './schema'
+import { LpgInspection } from './LpgInspection'
 import { PipeHeatLossComparison } from './PipeHeatLoss'
 import { CableLookup } from './CableLookup'
 import { DrainageSizing } from './DrainageSizing'
@@ -136,6 +138,8 @@ export default function ToolPage({ entries = toolEntries }: { entries?: ToolEntr
         <LoadSecuringLookup tool={tool} />
       ) : isWorkSafetyTool(tool) ? (
         <WorkSafetyLookup tool={tool} entries={entries} />
+      ) : isLpgInspectionTool(tool) ? (
+        <LpgInspection tool={tool} entries={entries} />
       ) : isChimneySweepTool(tool) ? (
         <ChimneySweepFinder tool={tool} />
       ) : isPipeHeatLossTool(tool) ? (

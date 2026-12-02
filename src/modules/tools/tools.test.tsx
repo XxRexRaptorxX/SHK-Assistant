@@ -68,6 +68,7 @@ describe('Tools', () => {
       'Brennstofflagerung',
       'Dampfdrucktabelle Kältemittel',
       'Edle und unedle Metalle',
+      'Flüssiggasprüfung an Fahrzeugen (G 607 / DGUV)',
       'Gasleitung und Gasströmungswächter bemessen',
       'Gebäudeklasse',
       'Gefahrgut: 1000-Punkte-Regel',
