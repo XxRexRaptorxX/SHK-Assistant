@@ -703,7 +703,7 @@ Rohrzuschnitt mit Z-Maßen.
   Vorderkante wird statt des Z-Maßes die Einschubtiefe addiert. Beim T-Stück wählt man erst die
   Größe, dann Durchgang oder Mitte; am Anfang ergibt sich daraus die Rohrgröße, am Ende stehen nur passende T-Stücke.
 
-Elemente (`ELEMENTS` in `pipeCutTool.ts`) und Skizzen (`PipeCutSketch.tsx`) stehen im Code, alle Maße im Inhalt. Felder:
+Elemente (`SHAPES` in `PipeCut.tsx`) und Skizzen (`PipeCutSketch.tsx`) stehen im Code, alle Maße im Inhalt. Felder:
 `title`, `summary`, `description`, `category`, `keywords`, `related`, `closingNote`, `todos` (wie beim Abstands-Tool) und:
 
 - `sources`: je Katalogseite `key`, `name`, `source` (Link mit Abrufdatum); Fundstellen `ref` mit `source` und `where`.

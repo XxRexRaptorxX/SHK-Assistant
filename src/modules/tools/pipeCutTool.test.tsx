@@ -108,7 +108,7 @@ describe('Rohrzuschnitt mit Z-Maßen', () => {
     )
 
   const lookup = (props: Partial<Parameters<typeof PipeCut>[0]> = {}) =>
-    renderToStaticMarkup(<PipeCut tool={tool} initialSystem="viegaProfipress" initialSize="22" {...props} />)
+    renderToStaticMarkup(<PipeCut tool={tool} initialMode="lookup" initialSystem="viegaProfipress" initialSize="22" {...props} />)
 
   it('zeigt je nach Wahl Z-Maß oder Einschubtiefe in den Kacheln, unten alle Maße des Fittings', () => {
     const z = lookup()
@@ -143,7 +143,7 @@ describe('Rohrzuschnitt mit Z-Maßen', () => {
     expect(reduced).toContain('Alle Maße: T-Stück 22 × 15 × 18')
     for (const value of ['Z = 17', 'Z = 22', 'e = 24', 'e = 22', 'Art.-Nr. 315 078']) expect(reduced).toContain(value)
     // Ungültige Kombination fällt auf den ersten passenden Durchgang zurück
-    expect(renderToStaticMarkup(<PipeCut tool={tool} initialSystem="viegaProfipress" initialSize="22" initialTee={['28', '15']} />)).toContain(
+    expect(renderToStaticMarkup(<PipeCut tool={tool} initialMode="lookup" initialSystem="viegaProfipress" initialSize="22" initialTee={['28', '15']} />)).toContain(
       'T-Stück 22 × 28 × 22',
     )
   })
@@ -184,23 +184,27 @@ describe('Rohrzuschnitt mit Z-Maßen', () => {
 
   it('zeigt im Rechner Anfangs- und Endelement mit den nötigen Parametern', () => {
     const elbows = calculate({})
-    for (const option of ['Mitte Bogen', 'Mitte T-Stück', 'Anschlag', 'Vorderkante Bogen', 'Vorderkante T-Stück']) {
-      expect(elbows.match(new RegExp(`>${option}</option>`, 'g'))?.length, option).toBe(2)
+    for (const option of ['Bogen', 'T-Stück', 'Anschlag', 'Mitte', 'Vorderkante']) {
+      expect(elbows.match(new RegExp(`>${option}</button>`, 'g'))?.length, option).toBe(2)
     }
-    expect(elbows.match(/>Gradzahl</g)?.length).toBe(2)
+    expect(elbows.match(/aria-label="Gradzahl"/g)?.length).toBe(2)
     expect(elbows.match(/>Größe</g)?.length).toBe(1)
     expect(elbows).not.toContain('Genutzter Abgang')
     // Umschalter oben ohne sichtbare Überschrift, Name nur für Screenreader
     expect(elbows).toContain('aria-label="Ansicht"')
     expect(elbows).not.toContain('>Ansicht<')
+    // Rohrlänge berechnen steht vorn und ist vorausgewählt
+    expect(elbows.indexOf('Rohrlänge berechnen')).toBeLessThan(elbows.indexOf('Maße nachschlagen'))
+    expect(renderToStaticMarkup(<PipeCut tool={tool} />)).toContain('aria-label="Anfangselement"')
     // Länge und Wandabstand stehen zusammen zwischen Anfangs- und Endelement
-    expect([...elbows.matchAll(/<legend[^>]*>([^<]+)</g)].map((match) => match[1])).toEqual(['Anfangselement', 'Zwischenelement', 'Endelement'])
-    const between = elbows.slice(elbows.indexOf('Zwischenelement'), elbows.indexOf('>Endelement</legend>'))
+    expect([...elbows.matchAll(/<section role="group" aria-label="([^"]+)"/g)].map((match) => match[1])).toEqual(['Anfangselement', 'Zwischenelement', 'Endelement'])
+    const between = elbows.slice(elbows.indexOf('Zwischenelement'), elbows.indexOf('>Endelement</h3>'))
     expect(between).toContain('Gemessene Länge (L)')
-    expect(between).toContain('Wandabstand abziehen?')
+    expect(between).toContain('Zur Wand gemessen?')
     // Anschlag braucht außer der Größe nichts
     const stops = calculate({ start: { kind: 'stop', angle: 90 }, end: { kind: 'stop', angle: 90 }, measure: '500' })
     expect(stops).not.toContain('>Gradzahl<')
+    expect(stops).not.toContain('>Vorderkante<')
     expect(stops).toContain('>500 mm</p>')
   })
 

@@ -20,7 +20,6 @@ import {
 import {
   elbowAngles,
   elbowPick,
-  ELEMENTS,
   endChoices,
   endZ,
   endZPrevious,
@@ -597,20 +596,115 @@ function SelectField({
   children: ReactNode
 }) {
   return (
-    <div className="mt-3">
-      <label htmlFor={id} className="block font-semibold">
+    <div className="min-w-0">
+      <label htmlFor={id} className="block text-sm font-semibold text-muted">
         {label}
       </label>
-      <select id={id} value={value} onChange={(event) => onChange(event.target.value)} className={`${fieldBase} mt-1 w-full max-w-xs`}>
+      <select id={id} value={value} onChange={(event) => onChange(event.target.value)} className={`${fieldBase} mt-1 w-full`}>
         {children}
       </select>
     </div>
   )
 }
 
-/** Dropdown für Anfangs- oder Endelement mit den Parametern, die dazu nötig sind */
+/** Kompakte Umschaltleiste für wenige Möglichkeiten */
+function Segments<T extends string | number>({
+  label,
+  hideLabel = false,
+  options,
+  selected,
+  onSelect,
+  className = '',
+}: {
+  label: string
+  hideLabel?: boolean
+  options: { key: T; label: string; icon?: ReactNode }[]
+  selected: T | undefined
+  onSelect: (key: T) => void
+  className?: string
+}) {
+  return (
+    <div className={`min-w-0 ${className}`}>
+      {!hideLabel && <p className="text-sm font-semibold text-muted">{label}</p>}
+      <div role="group" aria-label={label} className={`flex gap-1 rounded-xl border-2 border-line p-0.5 ${hideLabel ? '' : 'mt-1'}`}>
+        {options.map((option) => {
+          const active = option.key === selected
+          return (
+            <button
+              key={option.key}
+              type="button"
+              aria-pressed={active}
+              onClick={() => onSelect(option.key)}
+              className={`flex min-h-12 min-w-0 flex-1 flex-col items-center justify-center rounded-lg px-1 text-center text-base leading-tight font-bold ${
+                active ? 'bg-accent text-accent-ink' : ''
+              }`}
+            >
+              {option.icon}
+              {option.label}
+            </button>
+          )
+        })}
+      </div>
+    </div>
+  )
+}
+
+/** Abschnitt der Strecke: Nummer links, daneben die Eingaben; der gelbe Strang verbindet die Abschnitte wie das Rohr */
+function Step({ number, name, note, last = false, children }: { number: number; name: string; note?: string; last?: boolean; children: ReactNode }) {
+  return (
+    <section role="group" aria-label={name} className="flex gap-3">
+      <div aria-hidden="true" className="flex w-8 shrink-0 flex-col items-center">
+        <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-accent font-bold text-accent-ink">{number}</span>
+        {!last && <span className="w-1.5 flex-1 bg-accent" />}
+      </div>
+      <div className={`min-w-0 flex-1 space-y-3 ${last ? '' : 'pb-6'}`}>
+        <div className="flex min-h-8 items-center justify-between gap-2">
+          <h3 className="text-lg font-bold">{name}</h3>
+          {note && <span className="text-sm font-semibold text-muted">{note}</span>}
+        </div>
+        {children}
+      </div>
+    </section>
+  )
+}
+
+type ElementShapeKey = 'elbow' | 'tee' | 'stop'
+
+const SHAPE_PATHS: Record<ElementShapeKey, string> = {
+  elbow: 'M 10 2 L 10 14 L 30 14',
+  tee: 'M 4 14 L 30 14 M 17 14 L 17 2',
+  // Rohr stößt mit Abstand sichtbar gegen eine schraffierte Kante (Schraffur unten), damit es nicht wie ein T-Stück aussieht
+  stop: 'M 15 10 L 32 10',
+}
+
+const SHAPES: { key: ElementShapeKey; label: string; icon: ReactNode }[] = (
+  [
+    ['elbow', 'Bogen'],
+    ['tee', 'T-Stück'],
+    ['stop', 'Anschlag'],
+  ] as const
+).map(([key, label]) => ({
+  key,
+  label,
+  icon: (
+    <svg viewBox="0 0 34 20" className="h-5 w-9" aria-hidden="true" focusable="false">
+      <path d={SHAPE_PATHS[key]} fill="none" stroke="currentColor" strokeWidth={key === 'stop' ? 6 : 4} strokeLinejoin="round" />
+      {key === 'stop' && (
+        <path d="M 12 1 V 19 M 12 2 L 6 7 M 12 7 L 6 12 M 12 12 L 6 17 M 12 17 L 9 19.5" fill="none" stroke="currentColor" strokeWidth={1.5} />
+      )}
+    </svg>
+  ),
+}))
+
+const elementKind = (shape: ElementShapeKey, front: boolean): ElementKind =>
+  shape === 'stop' ? 'stop' : shape === 'elbow' ? (front ? 'elbowFront' : 'elbowCenter') : front ? 'teeFront' : 'teeCenter'
+
+/** Anfangs- oder Endelement mit den Parametern, die dazu nötig sind */
 function ElementInputs({
+  number,
   name,
+  note,
+  last,
   system,
   size,
   element,
@@ -619,7 +713,10 @@ function ElementInputs({
   onSize,
   children,
 }: {
+  number: number
   name: string
+  note?: string
+  last?: boolean
   system: PipeCutSystem
   size: string
   element: ResolvedElement
@@ -632,6 +729,7 @@ function ElementInputs({
 }) {
   const id = useId()
   const available = elementAvailable(system, size, element.kind)
+  const shape: ElementShapeKey = element.kind === 'stop' ? 'stop' : isElbowElement(element.kind) ? 'elbow' : 'tee'
   const { tee: currentTee } = element
   // Am Anfang alle T-Stücke nach Durchgang d1 geordnet, am Ende die zum Rohr passenden
   const tees = !currentTee ? [] : onSize ? teesWith(system) : element.tees
@@ -653,63 +751,68 @@ function ElementInputs({
     selectLeg(tee, (options.find((option) => option.leg === element.leg) ?? options[0]!).leg)
   }
   return (
-    <fieldset className="mt-4 rounded-2xl border-2 border-line bg-surface p-3">
-      <legend className="px-1 text-lg font-bold">{name}</legend>
-      <label htmlFor={`${id}-kind`} className="sr-only">
-        {name}
-      </label>
-      <select
-        id={`${id}-kind`}
-        value={element.kind}
-        onChange={(event) => onChange({ ...state, kind: event.target.value as ElementKind })}
-        className={`${fieldBase} w-full max-w-xs`}
-      >
-        {ELEMENTS.map((option) => (
-          <option key={option.key} value={option.key}>
-            {option.label}
-          </option>
-        ))}
-      </select>
-      {children}
+    <Step number={number} name={name} note={note} last={last}>
+      <Segments
+        label="Element"
+        hideLabel
+        options={SHAPES}
+        selected={shape}
+        onSelect={(key) => onChange({ ...state, kind: elementKind(key, element.front) })}
+      />
+      {shape !== 'stop' && (
+        <Segments
+          label="Gemessen ab"
+          hideLabel
+          options={[
+            { key: 'center', label: 'Mitte' },
+            { key: 'front', label: 'Vorderkante' },
+          ]}
+          selected={element.front ? 'front' : 'center'}
+          onSelect={(key) => onChange({ ...state, kind: elementKind(shape, key === 'front') })}
+        />
+      )}
       {!available && (
         <p role="alert" className={warning}>
           Dieses Fitting ist in {sizeText(system, size)} nicht hinterlegt. Bitte eine andere Größe oder ein anderes Element wählen.
         </p>
       )}
-      {element.angles.length > 1 && (
-        <SelectField id={`${id}-angle`} label="Gradzahl" value={element.angle} onChange={(angle) => onChange({ ...state, angle: Number(angle) })}>
-          {element.angles.map((angle) => (
-            <option key={angle} value={angle}>
-              {angle}°
-            </option>
-          ))}
-        </SelectField>
-      )}
-      {currentTee && (
-        <>
-          <SelectField id={`${id}-tee`} label="Größe (Durchgang × Mitte × Durchgang)" value={currentTee.key} onChange={selectTee}>
-            {groups.map((group) => (
-              <optgroup key={group} label={group}>
-                {tees
-                  .filter((tee) => groupOf(tee) === group)
-                  .map((tee) => (
-                    <option key={tee.key} value={tee.key}>
-                      {tee.label}
-                    </option>
-                  ))}
-              </optgroup>
-            ))}
-          </SelectField>
-          <SelectField id={`${id}-leg`} label="Genutzter Abgang" value={element.leg} onChange={(leg) => selectLeg(currentTee, Number(leg))}>
-            {legs.map(({ leg, label }) => (
-              <option key={leg} value={leg}>
-                {label}
-              </option>
-            ))}
-          </SelectField>
-        </>
-      )}
-    </fieldset>
+      <div className={`grid gap-3 ${currentTee ? 'sm:grid-cols-2' : 'grid-cols-2'}`}>
+        {children}
+        {element.angles.length > 0 && (
+          <Segments
+            label="Gradzahl"
+            options={element.angles.map((angle) => ({ key: angle, label: `${angle}°` }))}
+            selected={element.angle}
+            onSelect={(angle) => onChange({ ...state, angle })}
+            className={element.angles.length > 2 || !children ? 'col-span-2' : ''}
+          />
+        )}
+        {currentTee && (
+          <>
+            <SelectField id={`${id}-tee`} label="Größe (Durchgang × Mitte × Durchgang)" value={currentTee.key} onChange={selectTee}>
+              {groups.map((group) => (
+                <optgroup key={group} label={group}>
+                  {tees
+                    .filter((tee) => groupOf(tee) === group)
+                    .map((tee) => (
+                      <option key={tee.key} value={tee.key}>
+                        {tee.label}
+                      </option>
+                    ))}
+                </optgroup>
+              ))}
+            </SelectField>
+            <Segments
+              label="Genutzter Abgang"
+              options={legs.map(({ leg, label }) => ({ key: leg, label }))}
+              selected={element.leg}
+              onSelect={(leg) => selectLeg(currentTee, leg)}
+              className={legs.length > 2 ? 'sm:col-span-2' : ''}
+            />
+          </>
+        )}
+      </div>
+    </Step>
   )
 }
 
@@ -785,63 +888,71 @@ function Calculator({
 
   return (
     <>
-      <ElementInputs
-        name="Anfangselement"
-        system={system}
-        size={size}
-        element={start}
-        state={state.start}
-        onChange={(next) => set('start', next)}
-        onSize={onSize}
-      >
-        {!start.tee && <SelectField id={`${id}-size`} label="Größe" value={size} onChange={onSize}>
-          {sizes.map((candidate) => (
-            <option key={candidate} value={candidate}>
-              {sizeText(system, candidate)}
-            </option>
-          ))}
-        </SelectField>}
-      </ElementInputs>
+      <div className="mt-6 rounded-2xl border-2 border-line bg-surface p-3">
+        <ElementInputs
+          number={1}
+          name="Anfangselement"
+          system={system}
+          size={size}
+          element={start}
+          state={state.start}
+          onChange={(next) => set('start', next)}
+          onSize={onSize}
+        >
+          {!start.tee && (
+            <SelectField id={`${id}-size`} label="Größe" value={size} onChange={onSize}>
+              {sizes.map((candidate) => (
+                <option key={candidate} value={candidate}>
+                  {sizeText(system, candidate)}
+                </option>
+              ))}
+            </SelectField>
+          )}
+        </ElementInputs>
 
-      <fieldset className="mt-4 rounded-2xl border-2 border-line bg-surface p-3">
-        <legend className="px-1 text-lg font-bold">Zwischenelement</legend>
-        <LengthField
-          id={`${id}-measure`}
-          label="Gemessene Länge (L)"
-          hint={`${pointNames[start.kind]} bis ${target}`}
-          value={state.measure}
-          unit={state.unit}
-          onChange={(measure) => set('measure', measure)}
-          onUnitChange={(unit) => set('unit', unit)}
-        />
-        <SelectionBar
-          bar={{
-            key: 'wall',
-            name: 'Wandabstand abziehen?',
-            options: [
-              { key: 'no', label: 'Nein', note: 'gemessen bis Endelement' },
-              { key: 'yes', label: 'Ja', note: 'gemessen bis Wand' },
-            ],
-          }}
-          selected={state.atWall ? 'yes' : 'no'}
-          onSelect={(key) => set('atWall', key === 'yes')}
-        />
-        {state.atWall && (
+        <Step number={2} name="Zwischenelement" note={`Rohr ${sizeText(system, size)}`}>
           <LengthField
-            id={`${id}-wall`}
-            label="Wandabstand (a)"
-            hint={`Wand bis ${pointNames[end.kind]}`}
-            value={state.wall}
-            unit={state.wallUnit}
-            onChange={(value) => set('wall', value)}
-            onUnitChange={(unit) => set('wallUnit', unit)}
+            id={`${id}-measure`}
+            label="Gemessene Länge (L)"
+            hint={`${pointNames[start.kind]} bis ${target}`}
+            value={state.measure}
+            unit={state.unit}
+            onChange={(measure) => set('measure', measure)}
+            onUnitChange={(unit) => set('unit', unit)}
           />
-        )}
-      </fieldset>
+          <Segments
+            label="Zur Wand gemessen?"
+            options={[
+              { key: 'no', label: 'Nein' },
+              { key: 'yes', label: 'Ja' },
+            ]}
+            selected={state.atWall ? 'yes' : 'no'}
+            onSelect={(key) => set('atWall', key === 'yes')}
+          />
+          {state.atWall && (
+            <LengthField
+              id={`${id}-wall`}
+              label="Wandabstand (a)"
+              hint={`Wand bis ${pointNames[end.kind]}`}
+              value={state.wall}
+              unit={state.wallUnit}
+              onChange={(value) => set('wall', value)}
+              onUnitChange={(unit) => set('wallUnit', unit)}
+            />
+          )}
+        </Step>
 
-      <ElementInputs name="Endelement" system={system} size={size} element={end} state={state.end} onChange={(next) => set('end', next)}>
-        <p className="mt-1 text-sm text-muted">Rohrgröße wie am Anfang: {sizeText(system, size)}</p>
-      </ElementInputs>
+        <ElementInputs
+          number={3}
+          name="Endelement"
+          last
+          system={system}
+          size={size}
+          element={end}
+          state={state.end}
+          onChange={(next) => set('end', next)}
+        />
+      </div>
 
       <div className="mt-6 rounded-2xl border-2 border-line bg-surface p-2">
         <CutSketch
@@ -917,7 +1028,7 @@ const DEFAULT_SIZE = '22'
 /** Z-Maße der Fittings nachschlagen oder die Rohrlänge zwischen zwei Fittings berechnen */
 export function PipeCut({
   tool,
-  initialMode = 'lookup',
+  initialMode = 'calculate',
   initialSystem,
   initialSize,
   initialCalc,
@@ -956,8 +1067,8 @@ export function PipeCut({
           key: 'mode',
           name: 'Ansicht',
           options: [
-            { key: 'lookup', label: 'Maße nachschlagen', note: 'Z-Maß und Einschubtiefe' },
             { key: 'calculate', label: 'Rohrlänge berechnen', note: 'aus Maß und Z-Maßen' },
+            { key: 'lookup', label: 'Maße nachschlagen', note: 'Z-Maß und Einschubtiefe' },
           ],
         }}
         selected={mode}

@@ -249,14 +249,6 @@ export function elbowPick(system: PipeCutSystem, size: string, angle: number): F
 /** Anfangs- bzw. Endelement im Rechner: woran das Maß beginnt oder endet */
 export type ElementKind = 'elbowCenter' | 'teeCenter' | 'stop' | 'elbowFront' | 'teeFront'
 
-export const ELEMENTS: { key: ElementKind; label: string }[] = [
-  { key: 'elbowCenter', label: 'Mitte Bogen' },
-  { key: 'teeCenter', label: 'Mitte T-Stück' },
-  { key: 'stop', label: 'Anschlag' },
-  { key: 'elbowFront', label: 'Vorderkante Bogen' },
-  { key: 'teeFront', label: 'Vorderkante T-Stück' },
-]
-
 export const isElbowElement = (kind: ElementKind) => kind === 'elbowCenter' || kind === 'elbowFront'
 export const isTeeElement = (kind: ElementKind) => kind === 'teeCenter' || kind === 'teeFront'
 export const isFrontElement = (kind: ElementKind) => kind === 'elbowFront' || kind === 'teeFront'
