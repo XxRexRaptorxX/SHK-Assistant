@@ -1,0 +1,520 @@
+{
+  "id": "error-codes.buderus-logamax-plus-gb172",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Montage- und Wartungsanleitung Gas-Brennwertgerät Logamax plus GB172 (6 720 619 596), 02/2011, S. 68–72",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Buderus",
+  "deviceType": "Gas-Brennwertgerät (Wandgerät)",
+  "series": [
+    "Logamax plus GB172-14, GB172-20, GB172-24, GB172-24K"
+  ],
+  "controller": "Basiscontroller Logamatic BC25 mit Kesselidentifikationsmodul (KIM); Anzeige Störungscode + Betriebscode",
+  "validity": "Montage- und Wartungsanleitung 6 720 619 596 (02/2011), DE/AT/CH/LU. Die Datei stammt von einer Drittanbieter-Webseite, nicht direkt von Buderus.",
+  "documents": [
+    {
+      "title": "Montage- und Wartungsanleitung Gas-Brennwertgerät Logamax plus GB172",
+      "number": "6 720 619 596",
+      "edition": "02/2011",
+      "url": "https://www.kesselheld.de/content/uploads/2019/07/wartungsanleitung-buderus-logamax-plus.pdf",
+      "pages": "68–72"
+    }
+  ],
+  "codes": [
+    {
+      "code": "-A",
+      "subCode": "208",
+      "meaning": "Schornsteinfegerbetrieb aktiv (endet automatisch nach 30 Minuten)",
+      "behavior": "Betriebsmeldung (keine Störung)",
+      "causes": [],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "-H",
+      "subCode": "200",
+      "meaning": "Heizbetrieb",
+      "behavior": "Betriebsmeldung (keine Störung)",
+      "causes": [],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "=H",
+      "subCode": "201",
+      "meaning": "Warmwasserbetrieb",
+      "behavior": "Betriebsmeldung (keine Störung)",
+      "causes": [],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "0A",
+      "subCode": "202",
+      "meaning": "Taktsperre aktiv: Wiedereinschaltintervall des Brenners noch nicht abgelaufen (Servicefunktion 2.3b)",
+      "behavior": "Betriebsmeldung (keine Störung)",
+      "causes": [],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "0A",
+      "subCode": "305",
+      "meaning": "GB172-24K: Warmhaltedauer noch nicht abgelaufen (Servicefunktion 2.3F)",
+      "behavior": "Betriebsmeldung (keine Störung)",
+      "causes": [],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "0C",
+      "subCode": "283",
+      "meaning": "Brenner startet",
+      "behavior": "Betriebsmeldung (keine Störung)",
+      "causes": [],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "0E",
+      "subCode": "265",
+      "meaning": "Wärmebedarf kleiner als minimale Heizleistung, Gerät taktet (Ein/Aus)",
+      "behavior": "Betriebsmeldung (keine Störung)",
+      "causes": [],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "0H",
+      "subCode": "203",
+      "meaning": "Betriebsbereit, kein Wärmebedarf",
+      "behavior": "Betriebsmeldung (keine Störung)",
+      "causes": [],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "0L",
+      "subCode": "284",
+      "meaning": "Gasarmatur öffnet, erste Sicherheitszeit",
+      "behavior": "Betriebsmeldung (keine Störung)",
+      "causes": [],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "0U",
+      "subCode": "270",
+      "meaning": "Gerät fährt hoch",
+      "behavior": "Betriebsmeldung (keine Störung)",
+      "causes": [],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "0Y",
+      "subCode": "204",
+      "meaning": "Vorlauftemperatur über dem Sollwert, Kessel schaltet ab",
+      "behavior": "Betriebsmeldung (keine Störung)",
+      "causes": [],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "2E",
+      "subCode": "357",
+      "meaning": "Entlüftungsfunktion aktiv",
+      "behavior": "Betriebsmeldung (keine Störung)",
+      "causes": [],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "2H",
+      "subCode": "358",
+      "meaning": "Blockierschutz für Heizungspumpe und Dreiwegeventil aktiv",
+      "behavior": "Betriebsmeldung (keine Störung)",
+      "causes": [],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "2P",
+      "subCode": "342",
+      "meaning": "Temperatur steigt im Warmwasserbetrieb zu schnell (Gradientenbegrenzung)",
+      "behavior": "Betriebsmeldung (keine Störung)",
+      "causes": [],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "2Y",
+      "subCode": "282",
+      "meaning": "Keine Drehzahlrückmeldung der Heizungspumpe",
+      "behavior": "Betriebsmeldung (keine Störung)",
+      "causes": [],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "5H",
+      "subCode": "268",
+      "meaning": "Heizgerätetest des Regelsystems",
+      "behavior": "Betriebsmeldung (keine Störung)",
+      "causes": [],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "0Y",
+      "subCode": "276",
+      "meaning": "Vorlauftemperatur über 95 °C",
+      "behavior": "Blockierende Störung: Anlage läuft wieder an, sobald die Störung nicht mehr vorhanden ist",
+      "causes": [],
+      "remedies": [
+        "Hinweis: Meldung kann ohne echte Störung erscheinen, wenn plötzlich alle Heizkörperventile schließen oder beim GB172-24K nach einer Warmwasserzapfung",
+        "Betriebsdruck der Heizungsanlage prüfen",
+        "Wartungshähne vollständig öffnen",
+        "Heizungspumpe elektrisch an Basiscontroller BC25 anschließen",
+        "Heizungspumpe anwerfen oder tauschen",
+        "Pumpenleistung oder Pumpenkennfeld korrekt einstellen und auf maximale Leistung anpassen",
+        "Vorlauftemperaturfühler und Anschlusskabel auf Unterbrechung oder Kurzschluss prüfen, ggf. tauschen"
+      ],
+      "page": "69"
+    },
+    {
+      "code": "0Y",
+      "subCode": "359",
+      "meaning": "Temperatur am Warmwasserfühler zu hoch",
+      "behavior": "Blockierende Störung: Anlage läuft wieder an, sobald die Störung nicht mehr vorhanden ist",
+      "causes": [],
+      "remedies": [
+        "Korrekte Einbaulage des Temperaturfühlers prüfen",
+        "Temperaturfühler und Anschlusskabel auf Unterbrechung oder Kurzschluss prüfen, ggf. tauschen",
+        "KIM richtig aufstecken, ggf. tauschen"
+      ],
+      "page": "69"
+    },
+    {
+      "code": "2P",
+      "subCode": "341",
+      "meaning": "Temperatur steigt im Heizbetrieb zu schnell (Gradientenbegrenzung)",
+      "behavior": "Blockierende Störung: Anlage läuft wieder an, sobald die Störung nicht mehr vorhanden ist",
+      "causes": [],
+      "remedies": [
+        "Betriebsdruck der Heizungsanlage prüfen",
+        "Wartungshähne vollständig öffnen",
+        "Heizungspumpe elektrisch an Basiscontroller BC25 anschließen",
+        "Heizungspumpe anwerfen oder tauschen",
+        "Pumpenleistung oder Pumpenkennfeld korrekt einstellen und auf maximale Leistung anpassen"
+      ],
+      "page": "69"
+    },
+    {
+      "code": "2Y",
+      "subCode": "281",
+      "meaning": "Heizungspumpe baut keinen Differenzdruck auf",
+      "behavior": "Blockierende Störung: Anlage läuft wieder an, sobald die Störung nicht mehr vorhanden ist",
+      "causes": [],
+      "remedies": [
+        "Betriebsdruck der Heizungsanlage prüfen",
+        "Gerät entlüften",
+        "Heizungspumpe anwerfen oder tauschen"
+      ],
+      "page": "69"
+    },
+    {
+      "code": "3A",
+      "subCode": "264",
+      "meaning": "Gebläse im Betrieb ausgefallen",
+      "behavior": "Blockierende Störung: Anlage läuft wieder an, sobald die Störung nicht mehr vorhanden ist",
+      "causes": [],
+      "remedies": [
+        "Gebläsekabel mit Stecker und Gebläse prüfen, ggf. tauschen"
+      ],
+      "page": "69"
+    },
+    {
+      "code": "3F",
+      "subCode": "273",
+      "meaning": "Brenner und Gebläse nach 24 h Dauerbetrieb kurz zur Sicherheitskontrolle abgeschaltet",
+      "behavior": "Blockierende Störung: Anlage läuft wieder an, sobald die Störung nicht mehr vorhanden ist",
+      "causes": [],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "4U",
+      "subCode": "350",
+      "meaning": "Vorlauffühler: Kurzschluss (Vorstufe)",
+      "behavior": "Blockierende Störung: Anlage läuft wieder an, sobald die Störung nicht mehr vorhanden ist; bleibt sie länger bestehen, erscheint 4U/222",
+      "causes": [],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "4Y",
+      "subCode": "351",
+      "meaning": "Vorlauffühler: Unterbrechung (Vorstufe)",
+      "behavior": "Blockierende Störung: Anlage läuft wieder an, sobald die Störung nicht mehr vorhanden ist; bleibt sie länger bestehen, erscheint 4Y/223",
+      "causes": [],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "6L",
+      "subCode": "229",
+      "meaning": "Kein Ionisationssignal während des Brennerbetriebs",
+      "behavior": "Blockierende Störung: Brenner startet neu; misslingt das, folgt 6A/227",
+      "causes": [],
+      "remedies": [],
+      "page": "70"
+    },
+    {
+      "code": "8Y",
+      "subCode": "232",
+      "meaning": "Externer Temperaturwächter AT90 bzw. Kondensatpumpe meldet Störung",
+      "behavior": "Blockierende Störung: Anlage läuft wieder an, sobald die Störung nicht mehr vorhanden ist",
+      "causes": [
+        {
+          "text": "Temperaturwächter AT90 hat ausgelöst",
+          "remedy": "Einstellung des Temperaturwächters AT90 und der Heizungsregelung prüfen"
+        },
+        {
+          "text": "Temperaturwächter AT90 defekt",
+          "remedy": "Temperaturfühler und Anschlusskabel auf Unterbrechung oder Kurzschluss prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Brücke an den Klemmen für den externen Temperaturwächter AT90 fehlt",
+          "remedy": "Ohne angeschlossenen Temperaturwächter: Brücke einbauen"
+        },
+        {
+          "text": "Temperaturwächter verriegelt, Kondensatpumpe ausgefallen",
+          "remedy": "Temperaturwächter entriegeln, Kondensatabführung prüfen, Kondensatpumpe tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "70"
+    },
+    {
+      "code": "EL",
+      "subCode": "290",
+      "meaning": "Basiscontroller BC25 defekt",
+      "behavior": "Blockierende Störung: Anlage läuft wieder an, sobald die Störung nicht mehr vorhanden ist",
+      "causes": [],
+      "remedies": [
+        "Basiscontroller BC25 tauschen"
+      ],
+      "page": "70"
+    },
+    {
+      "code": "3C",
+      "subCode": "217",
+      "meaning": "Gebläse läuft nicht",
+      "behavior": "Verriegelnde Störung: Reset erforderlich",
+      "causes": [],
+      "remedies": [
+        "Gebläsekabel mit Stecker und Gebläse prüfen, ggf. tauschen"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "3L",
+      "subCode": "214",
+      "meaning": "Gebläse wird in der Sicherheitszeit abgeschaltet",
+      "behavior": "Verriegelnde Störung: Reset erforderlich",
+      "causes": [],
+      "remedies": [
+        "Gebläsekabel mit Stecker und Gebläse prüfen, ggf. tauschen"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "3P",
+      "subCode": "216",
+      "meaning": "Gebläse zu langsam",
+      "behavior": "Verriegelnde Störung: Reset erforderlich",
+      "causes": [],
+      "remedies": [
+        "Gebläsekabel mit Stecker und Gebläse prüfen, ggf. tauschen"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "3Y",
+      "subCode": "215",
+      "meaning": "Gebläse zu schnell",
+      "behavior": "Verriegelnde Störung: Reset erforderlich",
+      "causes": [],
+      "remedies": [
+        "Gebläsekabel mit Stecker und Gebläse prüfen, ggf. tauschen",
+        "Abgassystem prüfen, ggf. reinigen oder instandsetzen"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "4C",
+      "subCode": "224",
+      "meaning": "Wärmeblock-Temperaturbegrenzer oder Abgastemperaturbegrenzer hat ausgelöst",
+      "behavior": "Zunächst blockierende, bei längerem Bestehen verriegelnde Störung",
+      "causes": [],
+      "remedies": [
+        "Wärmeblock-Temperaturbegrenzer und Anschlusskabel auf Unterbrechung oder Kurzschluss prüfen, ggf. tauschen",
+        "Abgastemperaturbegrenzer und Anschlusskabel auf Unterbrechung oder Kurzschluss prüfen, ggf. tauschen",
+        "Betriebsdruck der Heizungsanlage prüfen",
+        "Temperaturbegrenzer prüfen, ggf. tauschen",
+        "Pumpenanlauf prüfen, ggf. Pumpe tauschen",
+        "Gerät entlüften",
+        "Wärmeblock wasserseitig prüfen, ggf. tauschen",
+        "Bei Geräten mit Verdrängungskörper im Wärmeblock: prüfen, ob Verdrängungskörper eingebaut sind"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "4U",
+      "subCode": "222",
+      "meaning": "Vorlauffühler: Kurzschluss",
+      "behavior": "Verriegelnde Störung: Reset erforderlich",
+      "causes": [],
+      "remedies": [
+        "Temperaturfühler und Anschlusskabel auf Unterbrechung oder Kurzschluss prüfen, ggf. tauschen"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "4Y",
+      "subCode": "223",
+      "meaning": "Vorlauffühler: Unterbrechung",
+      "behavior": "Verriegelnde Störung: Reset erforderlich",
+      "causes": [],
+      "remedies": [
+        "Temperaturfühler und Anschlusskabel auf Unterbrechung oder Kurzschluss prüfen, ggf. tauschen"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "6A",
+      "subCode": "227",
+      "meaning": "Keine Flamme erkannt",
+      "behavior": "Zunächst blockierende, nach dem 4. Zündversuch verriegelnde Störung",
+      "causes": [],
+      "remedies": [
+        "Schutzleiter auf wirksamen Anschluss prüfen",
+        "Prüfen, ob Gashahn geöffnet",
+        "Gas-Anschlussdruck prüfen (→ Seite 56)",
+        "Netzanschluss prüfen",
+        "Elektroden mit Kabel prüfen, ggf. tauschen",
+        "Abgassystem prüfen, ggf. reinigen oder instandsetzen",
+        "Gas-Luft-Verhältnis prüfen, ggf. korrigieren",
+        "Bei Erdgas: externen Gasströmungswächter prüfen, ggf. tauschen",
+        "Bei raumluftabhängiger Betriebsweise den Raumluftverbund oder die Lüftungsöffnungen überprüfen",
+        "Abfluss des Kondensatsiphons reinigen",
+        "Membran aus Ansaugstutzen des Gebläses ausbauen und auf Risse oder Verschmutzung prüfen",
+        "Wärmeblock reinigen",
+        "Gasarmatur prüfen, ggf. tauschen",
+        "KIM richtig aufstecken, ggf. tauschen",
+        "Zweiphasennetz (IT): 2 M Ω - Widerstand zwischen PE und N am Netzanschluss der Leiterplatte einbauen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "6C",
+      "subCode": "228",
+      "meaning": "Flamme erkannt, obwohl der Brenner aus ist",
+      "behavior": "Verriegelnde Störung: Reset erforderlich",
+      "causes": [],
+      "remedies": [
+        "Elektroden prüfen, ggf. tauschen",
+        "Abgassystem prüfen, ggf. reinigen oder instandsetzen",
+        "Leiterplatte auf Feuchtigkeit prüfen, ggf. trocknen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "6C",
+      "subCode": "306",
+      "meaning": "Nach Gasabschaltung wird noch eine Flamme erkannt",
+      "behavior": "Verriegelnde Störung: Reset erforderlich",
+      "causes": [],
+      "remedies": [
+        "Gasarmatur prüfen, ggf. tauschen",
+        "Kondensatsiphon reinigen",
+        "Elektroden und Anschlusskabel prüfen, ggf. tauschen",
+        "Abgassystem prüfen, ggf. reinigen oder instandsetzen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "7L",
+      "subCode": "261",
+      "meaning": "Zeitfehler bei der ersten Sicherheitszeit",
+      "behavior": "Verriegelnde Störung: Reset erforderlich",
+      "causes": [],
+      "remedies": [
+        "Basiscontroller BC25 tauschen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "7L",
+      "subCode": "280",
+      "meaning": "Zeitfehler beim Wiederanlaufversuch",
+      "behavior": "Verriegelnde Störung: Reset erforderlich",
+      "causes": [],
+      "remedies": [
+        "Basiscontroller BC25 tauschen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "9L",
+      "subCode": "234",
+      "meaning": "Gasarmatur, deren Anschlusskabel oder Basiscontroller BC25 defekt",
+      "behavior": "Verriegelnde Störung: Reset erforderlich",
+      "causes": [],
+      "remedies": [
+        "Verkabelung prüfen, ggf. tauschen",
+        "Basiscontroller BC25 tauschen",
+        "Gasarmatur tauschen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "9L",
+      "subCode": "238",
+      "meaning": "Gasarmatur, deren Anschlusskabel oder Basiscontroller BC25 defekt",
+      "behavior": "Verriegelnde Störung: Reset erforderlich",
+      "causes": [],
+      "remedies": [
+        "Verkabelung prüfen, ggf. tauschen",
+        "Basiscontroller BC25 tauschen",
+        "Gasarmatur tauschen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "9P",
+      "subCode": "239",
+      "meaning": "Kesselidentifikationsmodul (KIM) nicht erkannt",
+      "behavior": "Verriegelnde Störung: Reset erforderlich",
+      "causes": [],
+      "remedies": [
+        "KIM richtig aufstecken, ggf. tauschen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "EL",
+      "subCode": "259",
+      "meaning": "KIM oder Basiscontroller BC25 defekt",
+      "behavior": "Verriegelnde Störung: Reset erforderlich",
+      "causes": [],
+      "remedies": [
+        "KIM tauschen",
+        "Basiscontroller BC25 tauschen"
+      ],
+      "page": "72"
+    }
+  ]
+}

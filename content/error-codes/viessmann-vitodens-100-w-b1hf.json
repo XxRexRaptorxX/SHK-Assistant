@@ -1,0 +1,1891 @@
+{
+  "id": "error-codes.viessmann-vitodens-100-w-b1hf",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Montage- und Serviceanleitung Vitodens 100-W Typ B1HF, B1KF (6137287 DE), 12/2022, S. 68–90",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Viessmann",
+  "deviceType": "Gas-Brennwert-Wandgerät",
+  "series": [
+    "Vitodens 100-W Typ B1HF, B1KF, 3,2 bis 32 kW",
+    "Vitodens 100-W Typ B1HF-M, B1KF-M (Mehrfachbelegung), 5,7 bis 32 kW"
+  ],
+  "controller": "",
+  "validity": "Montage- und Serviceanleitung 6137287, Ausgabe 12/2022. Codes in der Schreibweise der Anleitung (ohne „F.“). Bei Code 579 nennt die Anleitung Heizkreis 1, vermutlich ist Heizkreis 2 gemeint. Die Datei stammt von einem Händler-Server, nicht direkt von Viessmann.",
+  "documents": [
+    {
+      "title": "Montage- und Serviceanleitung Vitodens 100-W Typ B1HF, B1KF",
+      "number": "6137287 DE",
+      "edition": "12/2022",
+      "url": "https://www.heizman24.de/media/pdf/53/f9/cd/Viessmann-Installationsanleitung-Vitodens-100-W.pdf",
+      "pages": "68–90"
+    }
+  ],
+  "codes": [
+    {
+      "code": "7",
+      "meaning": "Speichertemperaturfühler: Unterbrechung",
+      "behavior": "Keine Trinkwassererwärmung",
+      "causes": [],
+      "remedies": [
+        "Einstellung Warmwasser im Inbetriebnahme-Assistenten prüfen, ggf. korrigieren",
+        "Speichertemperatursensor prüfen (Anschlussklemme 2)",
+        "Spannung am Sensoreingang am Zentral-Elektronikmodul HBMU messen",
+        "Sollwert: 3,3 V bei abgeklemmtem Sensor",
+        "Ggf. defektes Bauteil ersetzen"
+      ],
+      "page": "68"
+    },
+    {
+      "code": "8",
+      "meaning": "Speichertemperaturfühler: Kurzschluss",
+      "behavior": "Keine Trinkwassererwärmung",
+      "causes": [],
+      "remedies": [
+        "Speichertemperatursensor prüfen (Anschlussklemme 2)",
+        "Ggf. defektes Bauteil ersetzen"
+      ],
+      "page": "68"
+    },
+    {
+      "code": "11",
+      "meaning": "Kollektortemperaturfühler: Unterbrechung",
+      "behavior": "Keine solare Trinkwassererwärmung oder Heizungsunterstützung",
+      "causes": [],
+      "remedies": [
+        "Kollektortemperatursensor prüfen",
+        "Spannung am Sensoreingang am Elektronikmodul (ADIO) messen",
+        "Sollwert: 3,3 V bei abgeklemmtem Sensor"
+      ],
+      "page": "68"
+    },
+    {
+      "code": "12",
+      "meaning": "Kollektortemperaturfühler: Kurzschluss",
+      "behavior": "Keine solare Trinkwassererwärmung",
+      "causes": [],
+      "remedies": [
+        "Kollektortemperatursensor prüfen",
+        "Spannung am Sensoreingang am Elektronikmodul (ADIO) messen",
+        "Sollwert: 3,3 V bei abgeklemmtem Sensor"
+      ],
+      "page": "68"
+    },
+    {
+      "code": "13",
+      "meaning": "Außentemperaturfühler: Unterbrechung",
+      "behavior": "Regelt nach 0 °C Außentemperatur",
+      "causes": [],
+      "remedies": [
+        "Einstellung Inbetriebnahme-Assistent Betriebsart prüfen, ggf. beheben",
+        "Außentemperatursensor und Verbindung zum Sensor (Anschlussklemme 4) prüfen",
+        "Spannung am Sensoreingang am Zentral-Elektronikmodul HBMU messen",
+        "Sollwert: 3,3 V bei abgeklemmtem Sensor",
+        "Ggf. defektes Bauteil ersetzen"
+      ],
+      "page": "68"
+    },
+    {
+      "code": "14",
+      "meaning": "Außentemperaturfühler: Kurzschluss",
+      "behavior": "Regelt nach 0 °C Außentemperatur",
+      "causes": [],
+      "remedies": [
+        "Außentemperatursensor und Verbindung zum Sensor (Anschlussklemme 4) prüfen",
+        "Ggf. defekte Bauteile austauschen"
+      ],
+      "page": "68"
+    },
+    {
+      "code": "15",
+      "meaning": "Speichertemperaturfühler Solar (unten): Unterbrechung",
+      "behavior": "Keine solare Trinkwassererwärmung",
+      "causes": [],
+      "remedies": [
+        "Speichertemperatursensor prüfen",
+        "Spannung am Sensoreingang am Elektronikmodul ADIO messen",
+        "Sollwert: 3,3 V bei abgeklemmtem Sensor"
+      ],
+      "page": "68"
+    },
+    {
+      "code": "16",
+      "meaning": "Speichertemperaturfühler Solar (unten): Kurzschluss",
+      "behavior": "Keine solare Trinkwassererwärmung",
+      "causes": [],
+      "remedies": [
+        "Speichertemperatursensor prüfen",
+        "Spannung am Sensoreingang am Elektronikmodul ADIO messen",
+        "Sollwert: 3,3 V bei abgeklemmtem Sensor"
+      ],
+      "page": "68"
+    },
+    {
+      "code": "29",
+      "meaning": "Sensor hydraulische Weiche: Unterbrechung",
+      "behavior": "Regelt ohne Vorlauftemperatursensor hydraulische Weiche",
+      "causes": [],
+      "remedies": [
+        "Einstellung Inbetriebnahme-Assistent hydraulische Weiche prüfen",
+        "Vorlauftemperatursensor hydraulische Weiche prüfen",
+        "Spannung am Sensoreingang am Elektronikmodul messen",
+        "Sollwert: 3,3 V bei abgeklemmtem Sensor"
+      ],
+      "page": "69"
+    },
+    {
+      "code": "30",
+      "meaning": "Sensor hydraulische Weiche: Kurzschluss",
+      "behavior": "Regelt ohne Vorlauftemperatursensor hydraulische Weiche",
+      "causes": [],
+      "remedies": [
+        "Vorlauftemperatursensor hydraulische Weiche prüfen",
+        "Spannung am Sensoreingang am Elektronikmodul messen",
+        "Sollwert: 3,3 V bei abgeklemmtem Sensor"
+      ],
+      "page": "69"
+    },
+    {
+      "code": "49",
+      "meaning": "Abgastemperaturfühler: Unterbrechung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Abgastemperatursensor prüfen",
+        "Gerät entriegeln"
+      ],
+      "page": "69"
+    },
+    {
+      "code": "50",
+      "meaning": "Abgastemperaturfühler: Kurzschluss",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Abgastemperatursensor prüfen",
+        "Gerät entriegeln"
+      ],
+      "page": "69"
+    },
+    {
+      "code": "57",
+      "meaning": "Raumtemperaturfühler: Unterbrechung",
+      "behavior": "Regelbetrieb ohne Raumeinfluss",
+      "causes": [],
+      "remedies": [
+        "Inbetriebnahme Einstellung der Fernbedienung prüfen",
+        "Stecker und Leitung externen Raumtemperatursensor Heizkreis prüfen",
+        "Falls kein externer Raumtemperatursensor vorhanden, Bedienteil der Vitotrol ersetzen"
+      ],
+      "page": "69"
+    },
+    {
+      "code": "58",
+      "meaning": "Raumtemperaturfühler: Kurzschluss",
+      "behavior": "Regelbetrieb ohne Raumeinfluss",
+      "causes": [],
+      "remedies": [
+        "Stecker und Leitung externen Raumtemperatursensor Heizkreis prüfen",
+        "Falls kein externer Raumtemperatursensor vorhanden, Bedienteil der Vitotrol ersetzen"
+      ],
+      "page": "69"
+    },
+    {
+      "code": "59",
+      "meaning": "Unterspannung Stromversorgung",
+      "behavior": "Brenner blockiert, Kesselkreispumpe aus. Keine Raumbeheizung, keine Trinkwassererwärmung",
+      "causes": [],
+      "remedies": [
+        "Netzspannung prüfen",
+        "Falls Spannung in Ordnung und der Fehler wiederholt auftritt, Gebläseeinheit austauschen"
+      ],
+      "page": "69"
+    },
+    {
+      "code": "62",
+      "meaning": "Sicherheitstemperaturbegrenzer hat ausgelöst",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Füllstand der Heizungsanlage prüfen",
+        "Vordruck im MAG prüfen",
+        "An erforderlichen Anlagendruck anpassen",
+        "Prüfen, ob ausreichend Volumenstrom vorliegt (Umwälzpumpe)",
+        "Funktion 3-Wege-Umschaltventil prüfen",
+        "Anlage entlüften",
+        "Gerät entriegeln"
+      ],
+      "page": "69"
+    },
+    {
+      "code": "63",
+      "meaning": "Abgastemperaturbegrenzer hat ausgelöst",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Füllstand der Heizungsanlage prüfen",
+        "Vordruck im MAG prüfen",
+        "An erforderlichen Anlagendruck anpassen",
+        "Prüfen, ob ausreichend Volumenstrom vorliegt (Umwälzpumpe)",
+        "Funktion 3-Wege-Umschaltventil prüfen",
+        "Anlage entlüften",
+        "Nach Abkühlen der Abgasanlage Gerät entriegeln"
+      ],
+      "page": "70"
+    },
+    {
+      "code": "64",
+      "meaning": "Flammenverlust in der Stabilisierungs- oder Betriebsphase",
+      "behavior": "Regelbetrieb, Brenner startet neu",
+      "causes": [],
+      "remedies": [
+        "Gasversorgung (Gasdruck und Gasströmungswächter) prüfen",
+        "Abgas-/Zuluftanlage auf Abgasrezirkulation prüfen",
+        "Ionisationselektrode prüfen (ggf. austauschen)",
+        "Abstand zum Flammkörper und Verschmutzung der Elektrode prüfen"
+      ],
+      "page": "70"
+    },
+    {
+      "code": "65",
+      "meaning": "Flammensignal bei Brennerstart nicht vorhanden oder zu gering",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gasversorgung (Gasdruck und Gasströmungswächter) prüfen",
+        "Gaskombiregler prüfen",
+        "Anlage auf Kondenswasserstau prüfen, Kondenswasserablauf prüfen",
+        "Hinweis Wasserschäden vermeiden",
+        "Gebläseeinheit vor Ausbau des Brenners abbauen",
+        "Ionisationselektrode und Verbindungsleitung prüfen",
+        "Zündung prüfen",
+        "Verbindungsleitungen Zündbaustein und Zündelektrode",
+        "Zündelektrode Abstand und Verschmutzung: Siehe auch Kapitel „Zündund Ionisationselektrode prüfen und einstellen“. Zündelektrode auf gebrochene Isolierung prüfen",
+        "Gerät entriegeln"
+      ],
+      "page": "70"
+    },
+    {
+      "code": "67",
+      "meaning": "Ionisationsstrom nicht im gültigen Bereich",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gasversorgung (Gasdruck und Gasströmungswächter) prüfen, Gaskombiregler und Eingangssieb prüfen",
+        "Ionisationselektrode prüfen:",
+        "Abstand zum Flammkörper",
+        "Elektrode/Flammkörper auf Verschmutzung prüfen",
+        "Falls genannte Maßnahmen nicht helfen, Gebläseeinheit austauschen",
+        "Gerät entriegeln"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "68",
+      "meaning": "Flammensignal ist beim Brennerstart bereits vorhanden",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gasabsperrhahn schließen",
+        "Verbindungsleitung der Ionisationselektrode abziehen",
+        "Gerät entriegeln",
+        "Falls der Fehler weiterhin vorliegt, Zentral-Elektronikmodul HBMU austauschen:"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "69",
+      "meaning": "Ionisationsstrom nicht im gültigen Bereich",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Ionisationselektrode prüfen:",
+        "Prüfen, ob Dämmblock an Elektrodenkeramik anliegt",
+        "Gaskombiregler prüfen: Im Service-Menü unter „b.6“ Brennerleistung ca. 4 min auf untere Wärmeleistung einstellen",
+        "Falls Fehler auftritt Zentral-Elektronikmodul HBMU austauschen",
+        "Im Service-Menü unter „b.6“ Brennerleistung von untere auf obere Wärmeleistung ändern",
+        "Falls bei der Modulation dieser Fehler auftritt, Eingangssieb auf Verschmutzung prüfen",
+        "Ggf",
+        "Gebläseeinheit austauschen"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "70",
+      "meaning": "Interner Fehler Zentral-Elektronikmodul HBMU",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Zentral-Elektronikmodul HBMU austauschen:"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "71",
+      "meaning": "Gebläsedrehzahl zu niedrig",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gebläse auf Blockade prüfen",
+        "Einstellung Gasart und Abgassystem prüfen",
+        "Gerät entriegeln"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "72",
+      "meaning": "Gebläsestillstand nicht erreicht",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Falls der Fehler mehrfach auftritt, Gebläseeinheit austauschen"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "73",
+      "meaning": "Interner Kommunikationsfehler",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Falls Fehler wiederholt auftritt, Zentral-Elektronikmodul HBMU austauschen:"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "74",
+      "meaning": "Anlagendruck zu niedrig",
+      "behavior": "Brenner blockiert. Interne Umwälzpumpe aus. Keine Raumbeheizung und keine Trinkwassererwärmung",
+      "causes": [],
+      "remedies": [
+        "Wasser nachfüllen",
+        "Anlage entlüften",
+        "Bei wiederholtem Auftreten:",
+        "Anlagendrucksensor mit externem Manometer prüfen",
+        "MAG-Vordruck prüfen",
+        "Einstellung Anlagendruck Sollwert und Bereich prüfen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "75",
+      "meaning": "Kein Volumenstrom",
+      "behavior": "Anlage auf Störung",
+      "causes": [],
+      "remedies": [
+        "Wasser nachfüllen",
+        "Anlage entlüften",
+        "Bei wiederholtem Auftreten:",
+        "KFE Hähne prüfen/öffnen",
+        "Volumenstromsensor (falls vorhanden) prüfen/austauschen",
+        "Umwälzpumpe prüfen/austauschen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "77",
+      "meaning": "Fehler im Datenspeicher: Zentral-Elektronikmodul HBMU",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Falls Fehler wiederholt auftritt, Zentral-Elektronikmodul HBMU austauschen:"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "78",
+      "meaning": "Keine Kommunikation zwischen Zentral-Elektronikmodul und Bedieneinheit",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Leitungen und Steckverbindungen zwischen Zentralsteuergerät und Bedieneinheit prüfen",
+        "Leitungen auf richtige Führung und Position prüfen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "87",
+      "meaning": "Anlagendruck zu hoch",
+      "behavior": "Brenner blockiert. Interne Pumpe aus. Keine Raumbeheizung und keine Trinkwassererwärmung",
+      "causes": [],
+      "remedies": [
+        "Anlagendruck prüfen, ggf. korrigieren",
+        "MAG-Vordruck prüfen",
+        "Prüfen, ob KFE-Hähne geöffnet sind",
+        "Anlagendrucksensor mit externen Manometer prüfen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "89",
+      "meaning": "Interne Umwälzpumpe blockiert",
+      "behavior": "Keine Raumbeheizung und keine Trinkwassererwärmung",
+      "causes": [],
+      "remedies": [
+        "Umwälzpumpe prüfen",
+        "Ggf. austauschen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "91",
+      "meaning": "Kommunikationsfehler Elektronikmodul DIO",
+      "behavior": "Funktion der betroffenen Erweiterung im Notbetrieb",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse an Elektronikmodul DIO und Verbindung zum Zentral- Elektronikmodul HBMU prüfen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "92",
+      "meaning": "Kommunikationsfehler Elektronikmodul ADIO",
+      "behavior": "Funktion des betroffenen Elektronikmoduls im Notbetrieb",
+      "causes": [],
+      "remedies": [
+        "Einstellung im Inbetriebnahme- Assistenten prüfen ggf. korrigieren",
+        "Anschlüsse und Leitungen zum Elektronikmodul ADIO prüfen",
+        "PlusBus Spannungspegel (24 bis 28 V) prüfen",
+        "Teilnehmernummer am Drehschalter S1 prüfen ggf. korrigieren"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "95",
+      "meaning": "Open Therm Fernbedienung nicht verbunden",
+      "behavior": "Brenner außer Betrieb",
+      "causes": [],
+      "remedies": [
+        "Verbindung zur Open Therm Fernbedienung prüfen",
+        "Falls Open Therm nicht gewünscht ist, C.7 im Inbetriebnahme-Assistenten auf einen Wert ungleich 14 stellen"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "100",
+      "meaning": "Spannungsfehler PlusBus",
+      "behavior": "Funktion der am PlusBus angeschlossenen Elektronikmodule außer Funktion",
+      "causes": [],
+      "remedies": [
+        "Prüfen, ob die PlusBus-Spannungsversorgung am Zentral-Elektronikmodul HBMU in Ordnung ist: Alle angeschlossenen PlusBus Komponenten abziehen und nacheinander wieder anschließen",
+        "Prüfen, dass nicht mehr als 1 Vitotrol 200-E am HBMU angeschlossen ist",
+        "Prüfen, ob ein Kurzschluss an der PlusBus-Leitung vorliegt"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "102",
+      "meaning": "Fehler bei Kommunikationsmodul",
+      "behavior": "Keine Internetverbindung",
+      "causes": [],
+      "remedies": [
+        "Leitungen und Steckverbindungen zwischen Zentral-Elektronikmodul und Kommunikationsmodul prüfen"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "103",
+      "meaning": "Interner Kommunikationsfehler Bedieneinheit",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Leitungen und Steckverbindungen zwischen Zentral-Elektronikmodul und Bedieneinheit HMI prüfen"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "104",
+      "meaning": "Externer Störmeldeeingang aktiv",
+      "behavior": "Abhängig von Konfigurierung Erweiterung EM-EA1 (Elektronikmodul DIO)",
+      "causes": [],
+      "remedies": [
+        "Aufgeschaltetes externes Gerät prüfen"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "142",
+      "meaning": "Kommunikationseinschränkung auf CAN-BUS. INR",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gebläseeinheit auf Funktion prüfen, dazu Schrittmotor der Gebläseeinheit prüfen (Referenzfahrt bei Netz-Ein)",
+        "Falls Fehler trotzdem anliegt Steckverbindungen und Leitungen des CAN-BUS prüfen",
+        "Weitere CAN-BUS Teilnehmer prüfen",
+        "Falls Fehler wiederholt auftritt, Gebläseeinheit austauschen"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "161",
+      "meaning": "Zugriffsfehler Datenspeicher Zentral-Elektronikmodul HBMU",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Falls Fehler wiederholt auftritt, Zentral-Elektronikmodul HBMU austauschen:"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "162",
+      "meaning": "Unterspannung Prozessor",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Falls Fehler wiederholt auftritt, Zentral-Elektronikmodul HBMU austauschen:"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "163",
+      "meaning": "Prüfsummenfehler Datenspeicher-Zugriff Zentral-Elektronikmodul HBMU",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Falls Fehler wiederholt auftritt, Zentral-Elektronikmodul HBMU austauschen:"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "176",
+      "meaning": "Kondenswasserstau in der Wärmezelle",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Kondenswasserstau beseitigen",
+        "Dämmblöcke, Elektroden und Flammkörper austauschen",
+        "Hinweis Gebläseeinheit vor Öffnen des Brenners abbauen",
+        "Elektronik vor Wasserschäden schützen"
+      ],
+      "page": "74"
+    },
+    {
+      "code": "182",
+      "meaning": "Auslauftemperaturfühler (falls vorhanden): Kurzschluss",
+      "behavior": "Keine Trinkwassererwärmung",
+      "causes": [],
+      "remedies": [
+        "Auslauftemperatursensor (Stecker X7, Adern 3 und 4) prüfen",
+        "Sensoreingang am Zentral-Elektronikmodul HBMU messen",
+        "Sollwert: 3,3 V bei abgeklemmtem Sensor"
+      ],
+      "page": "74"
+    },
+    {
+      "code": "183",
+      "meaning": "Auslauftemperaturfühler (falls vorhanden): Unterbrechung",
+      "behavior": "Keine Trinkwassererwärmung",
+      "causes": [],
+      "remedies": [
+        "Auslauftemperatursensor (Stecker X7, Adern 3 und 4) prüfen"
+      ],
+      "page": "74"
+    },
+    {
+      "code": "184",
+      "meaning": "Vorlauftemperaturfühler/Sicherheitstemperaturbegrenzer: Kurzschluss",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Vorlauftemperatursensor/Sicherheitstemperaturbegrenzer prüfen",
+        "Leitung zum Sensor prüfen",
+        "Ggf. defektes Bauteil ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "74"
+    },
+    {
+      "code": "185",
+      "meaning": "Vorlauftemperaturfühler/Sicherheitstemperaturbegrenzer: Unterbrechung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Vorlauftemperatursensor/Sicherheitstemperaturbegrenzer prüfen",
+        "Ggf. defektes Bauteil ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "74"
+    },
+    {
+      "code": "299",
+      "meaning": "Fehler Echtzeituhr",
+      "behavior": "Datum/Uhrzeit falsch",
+      "causes": [],
+      "remedies": [
+        "Datum und Uhrzeit prüfen, ggf. einstellen"
+      ],
+      "page": "74"
+    },
+    {
+      "code": "345",
+      "meaning": "Temperaturwächter hat ausgelöst",
+      "behavior": "Brenner blockiert, automatische Freigabe nach Geräteabkühlung. Selbstständiger Wiederanlauf",
+      "causes": [],
+      "remedies": [
+        "Für ausreichende Wärmeabnahme sorgen",
+        "Füllstand der Heizungsanlage prüfen",
+        "Vordruck im MAG prüfen",
+        "An erforderlichen Anlagendruck anpassen",
+        "Prüfen, ob ausreichender Volumenstrom vorliegt (Pumpe)",
+        "Funktion 3-Wege-Umschaltventil prüfen",
+        "Anlage entlüften",
+        "Falls der Fehler während der Trinkwassererwärmung auftritt: Speicher-Wassererwärmer oder Plattenwärmetauscher auf Verschmutzung und Verkalkung prüfen"
+      ],
+      "page": "74"
+    },
+    {
+      "code": "346",
+      "meaning": "Kalibrierungsfehler Ionisationsstrom",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gasanschlussdruck prüfen",
+        "Eingangsseitiges Sieb am Gaskombiregler auf Verschmutzung prüfen",
+        "Ionisationselektrode auf Verschmutzung prüfen",
+        "Abgassystem prüfen",
+        "Ggf",
+        "Abgasrezirkulation beseitigen",
+        "Kondenswasserablauf prüfen (Kondenswasserstau)",
+        "Gerät entriegeln"
+      ],
+      "page": "74"
+    },
+    {
+      "code": "347",
+      "meaning": "Abgasrezirkulation",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Abgassystem auf Undichtheit prüfen, ggf. beseitigen",
+        "Abgassystem auf Abgasstau prüfen/beseitigen, z. B. hervorgerufen durch zu geringem Gefälle des Abgassystems, Verengung, Verstopfung",
+        "Gerät entriegeln"
+      ],
+      "page": "75"
+    },
+    {
+      "code": "348",
+      "meaning": "Fehler am Gasmodulationsventil",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Falls mehrere Wärmeerzeuger an einem gemeinsamen Abgassystem angeschlossen sind: Prüfen, ob im Inbetriebnahme-Assistenten „Mehrfachbelegung“ eingestellt ist",
+        "Abgassystem auf freien Durchgang prüfen",
+        "Falls Fehler weiterhin vorhanden, Gasgebläseeinheit ersetzen"
+      ],
+      "page": "75"
+    },
+    {
+      "code": "349",
+      "meaning": "Luftmassestrom in Gebläseeinheit wird nicht korrekt erkannt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Staubbelastung in der Zuluft prüfen",
+        "Flammkörper auf Verschmutzung prüfen",
+        "Gerät entriegeln",
+        "Bei wiederholtem Auftreten Gasgebläseeinheit ersetzen"
+      ],
+      "page": "75"
+    },
+    {
+      "code": "350",
+      "meaning": "Ionisationsstrom nicht im gültigen Bereich",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Zentral-Elektronikmodul HBMU ersetzen:"
+      ],
+      "page": "75"
+    },
+    {
+      "code": "351",
+      "meaning": "Ionisationsstrom nicht im gültigen Bereich",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Zentral-Elektronikmodul HBMU ersetzen:"
+      ],
+      "page": "75"
+    },
+    {
+      "code": "352",
+      "meaning": "CO-Grenzwert der Verbrennung überschritten",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gesamten Abgasweg prüfen auf:",
+        "Undichtheit",
+        "Abgasstau hervorgerufen durch Wassersack (bei zu geringem Gefälle des Abgassystems)",
+        "Verengung",
+        "Verstopfung Falls erforderlich, Abgassystem instand setzen",
+        "Gerät entriegeln"
+      ],
+      "page": "75"
+    },
+    {
+      "code": "353",
+      "meaning": "Unzureichende Gasversorgung, Brennerleistung reduziert",
+      "behavior": "Außerbetriebsetzung mit Wiederanlauf bei bestehender Anforderung",
+      "causes": [],
+      "remedies": [
+        "Gasversorgung prüfen",
+        "Eingangsseitiges Sieb im Gaskombiregler optisch auf Verschmutzung prüfen",
+        "Gerät entriegeln"
+      ],
+      "page": "75"
+    },
+    {
+      "code": "354",
+      "meaning": "Gasmodulationsventil Toleranz nicht im gültigen Bereich",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gasgebläseeinheit ersetzen"
+      ],
+      "page": "75"
+    },
+    {
+      "code": "355",
+      "meaning": "Analogsignal Referenzprüfung: Flammensignal ist bei Brennerstart bereits vorhanden",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Zentral-Elektronikmodul HBMU ersetzen:"
+      ],
+      "page": "75"
+    },
+    {
+      "code": "357",
+      "meaning": "Unzureichende Gasversorgung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Prüfen, ob der Hauptgashahn und Gasabsperrhahn offen sind",
+        "Gasruhedruck und Gasfließdruck messen",
+        "Bauseitige Gasleitung und Gasströmungswächter auf korrekte Dimensionierung prüfen",
+        "Hinweis Falls der Hausdruckregler undicht ist, kann bei Brennerstillstand ein ansteigender Druck beobachtet werden",
+        "Bei erneutem Start der Anlage wird eventuell der Gasströmungswächter ausgelöst",
+        "Falls der Ruhedruck nicht abfällt, Leitung zur Gebläseeinheit prüfen",
+        "Prüfen, ob am Brennstoffventil der Spulenwiderstand ca. 4 kΩ beträgt",
+        "Zündelektrode auf Beschädigung der Isolierung prüfen",
+        "Gerät entriegeln"
+      ],
+      "page": "76"
+    },
+    {
+      "code": "359",
+      "meaning": "Kein Zündfunke vorhanden",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Prüfen, ob die Isolierung der Zündelektrode beschädigt ist",
+        "Prüfen, ob in der Zündphase am Zündbaustein 230 V∼ anliegt",
+        "Falls nicht Zentral-Elektronikmodul HBMU austauschen",
+        "Falls 230 V~ am Zündbausteineingang anliegen, aber trotzdem Fehler vorliegt, Zündbaustein ersetzen",
+        "Anschluss- und Verbindungsleitungen von Zündbaustein und Zündelektrode prüfen",
+        "Gerät entriegeln"
+      ],
+      "page": "76"
+    },
+    {
+      "code": "361",
+      "meaning": "Flammensignal ist bei Brennerstart nicht vorhanden oder zu gering",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Ionisationselektrode und Verbindungsleitung prüfen",
+        "Steckverbindungen auf Wackelkontakte prüfen",
+        "Hinweis Ablagerungen auf den Elektroden weisen auf Fremdstoffe aus der Verbrennungsluft hin",
+        "Aufstellraum und Abgassystem auf Ursachen der Ablagerungen prüfen, wie z. B. Waschmittel, Reinigungsmittel, Körperpflegemittel, Ablagerungen im Zuluftweg (Schornstein)",
+        "Gerät entriegeln"
+      ],
+      "page": "76"
+    },
+    {
+      "code": "364",
+      "meaning": "Interner Fehler",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Zentral-Elektronikmodul HBMU austauschen"
+      ],
+      "page": "76"
+    },
+    {
+      "code": "365",
+      "meaning": "Rückmeldung Relaiskontakt Gasventil unplausibel (Relaiskontakt ist „verschweißt“)",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Zentral-Elektronikmodul HBMU austauschen"
+      ],
+      "page": "77"
+    },
+    {
+      "code": "366",
+      "meaning": "Stromversorgung zum Gasventil schaltet nicht aus",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Zentral-Elektronikmodul HBMU austauschen:"
+      ],
+      "page": "77"
+    },
+    {
+      "code": "367",
+      "meaning": "Stromversorgung zum Gasventil schaltet nicht aus",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Zentral-Elektronikmodul HBMU austauschen:"
+      ],
+      "page": "77"
+    },
+    {
+      "code": "368",
+      "meaning": "Fehler Gasdruckwächter. Zwangsbelüftungszeit abgelaufen",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Gasversorgung (Gasdruck) prüfen",
+        "Falls vorhanden: Gasdruckwächter auf korrekte Funktion prüfen",
+        "Ggf",
+        "Verbinder Gasdruckwächter trennen und prüfen, ob Brenner startet"
+      ],
+      "page": "77"
+    },
+    {
+      "code": "369",
+      "meaning": "Flammenverlust direkt nach Flammenbildung (während der Sicherheitszeit)",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gasversorgung (Gasdruck und Gasströmungswächter) prüfen",
+        "Abgas-/Zuluftanlage auf Abgasrezirkulation prüfen",
+        "Ionisationselektrode prüfen:",
+        "Abstand zum Flammkörper",
+        "Verschmutzung der Elektrode",
+        "Gerät entriegeln"
+      ],
+      "page": "77"
+    },
+    {
+      "code": "370",
+      "meaning": "Gasventil oder Modulationsventil schließt nicht",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Falls Fehler wiederholt auftritt, Gebläseeinheit austauschen"
+      ],
+      "page": "77"
+    },
+    {
+      "code": "371",
+      "meaning": "Gebläsedrehzahl zu niedrig",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gebläse prüfen",
+        "Verbindungsleitungen zum Gebläse prüfen",
+        "Spannungsversorgung am Gebläse prüfen",
+        "Gerät entriegeln"
+      ],
+      "page": "77"
+    },
+    {
+      "code": "372",
+      "meaning": "Wiederholter Flammenverlust während der Kalibrierung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Ionisationselektrode und Verbindungsleitung prüfen",
+        "Steckverbindungen auf Wackelkontakte prüfen",
+        "Abgassystem prüfen",
+        "Ggf",
+        "Abgasrezirkulation beseitigen",
+        "Anlage auf Kondenswasserstau prüfen",
+        "Eingang Gaskombiregler und eingangsseitiges Sieb optisch auf Verschmutzung prüfen",
+        "Hinweis Um Wasserschäden zu vermeiden Gebläseeinheit vor Ausbau des Brenners abbauen",
+        "Ablagerungen auf den Elektroden weisen auf Fremdstoffe aus der Verbrennungsluft hin",
+        "Aufstellraum und Abgassystem auf Ursachen der Ablagerungen prüfen, wie z. B. Waschmittel, Reinigungsmittel, Körperpflegemittel, Ablagerungen im Zuluftweg (Schornstein)",
+        "Falls Flammkörper und Ionisationselektrode ausgetauscht werden, zusätzlich Gebläseeinheit, Gas-Luft-Kanal und Venturiverlängerung reinigen",
+        "Gerät entriegeln"
+      ],
+      "page": "78"
+    },
+    {
+      "code": "373",
+      "meaning": "Zu geringe Wärmeabnahme während der Kalibrierung Temperaturwächter hat ausgeschaltet",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Für ausreichende Wärmeabnahme sorgen",
+        "Umwälzpumpe auf Defekt, Verkalkung oder Blockade prüfen",
+        "Funktion 3-Wege-Umschaltventil prüfen",
+        "Anlage entlüften",
+        "Volumenstromsensor auf Funktion prüfen",
+        "Gerät entriegeln"
+      ],
+      "page": "78"
+    },
+    {
+      "code": "374",
+      "meaning": "Vorbereitung Ionisationsstrom Kalibrierung: Stabilisierungsbedingungen für Vorkalibrierung nicht erreicht",
+      "behavior": "Brenner startet neu",
+      "causes": [],
+      "remedies": [
+        "Ionisationselektrode und Verbindungsleitung prüfen",
+        "Steckverbindungen auf Wackelkontakte prüfen",
+        "Abgassystem prüfen, ggf. Abgasrezirkulation beseitigen",
+        "Anlage auf Kondenswasserstau prüfen",
+        "Eingang Gaskombiregler und eingangsseitiges Sieb optisch auf Verschmutzung prüfen",
+        "Hinweis Um Wasserschäden zu vermeiden Gebläseeinheit vor Ausbau des Brenners abbauen",
+        "Ablagerungen auf den Elektroden weisen auf Fremdstoffe aus der Verbrennungsluft hin",
+        "Aufstellraum und Abgassystem auf Ursachen der Ablagerungen prüfen, wie z. B. Waschmittel, Reinigungsmittel, Körperpflegemittel, Ablagerungen im Zuluftweg (Schornstein)",
+        "Falls Flammkörper und Ionisationselektrode ausgetauscht werden, zusätzlich Gebläseeinheit, Gas- Luft-Kanal und Venturiverlängerung reinigen",
+        "Gerät entriegeln"
+      ],
+      "page": "79"
+    },
+    {
+      "code": "375",
+      "meaning": "Ausführung Ionisationsstrom Kalibrierung: Kalibrierung nicht ausgeführt. Mindestwert oder Abbruchkriterium nicht erreicht",
+      "behavior": "Brenner startet neu",
+      "causes": [],
+      "remedies": [
+        "Ionisationselektrode und Verbindungsleitung prüfen",
+        "Steckverbindungen auf Wackelkontakte prüfen",
+        "Abgassystem prüfen, ggf. Abgasrezirkulation beseitigen",
+        "Anlage auf Kondenswasserstau prüfen",
+        "Eingang Gaskombiregler und eingangsseitiges Sieb optisch auf Verschmutzung prüfen",
+        "Hinweis Um Wasserschäden zu vermeiden Gebläseeinheit vor Ausbau des Brenners abbauen",
+        "Ablagerungen auf den Elektroden weisen auf Fremdstoffe aus der Verbrennungsluft hin",
+        "Aufstellraum und Abgassystem auf Ursachen der Ablagerungen prüfen, wie z. B. Waschmittel, Reinigungsmittel, Körperpflegemittel, Ablagerungen im Zuluftweg (Schornstein)",
+        "Falls Flammkörper und Ionisationselektrode ausgetauscht werden, zusätzlich Gebläseeinheit, Gas- Luft-Kanal und Venturiverlängerung reinigen",
+        "Gerät entriegeln"
+      ],
+      "page": "80"
+    },
+    {
+      "code": "376",
+      "meaning": "Ionisationsstrom Differenz zum Vorgängerwert nicht plausibel",
+      "behavior": "Brenner startet neu",
+      "causes": [],
+      "remedies": [
+        "Ionisationselektrode und Verbindungsleitung prüfen",
+        "Steckverbindungen auf Wackelkontakte prüfen",
+        "Abgassystem prüfen, ggf. Abgasrezirkulation beseitigen",
+        "Anlage auf Kondenswasserstau prüfen",
+        "Eingang Gaskombiregler und eingangsseitiges Sieb optisch auf Verschmutzung prüfen",
+        "Hinweis Um Wasserschäden zu vermeiden Gebläseeinheit vor Ausbau des Brenners abbauen",
+        "Ablagerungen auf den Elektroden weisen auf Fremdstoffe aus der Verbrennungsluft hin",
+        "Aufstellraum und Abgassystem auf Ursachen der Ablagerungen prüfen, wie z. B. Waschmittel, Reinigungsmittel, Körperpflegemittel, Ablagerungen im Zuluftweg (Schornstein)",
+        "Falls Flammkörper und Ionisationselektrode ausgetauscht werden, zusätzlich Gebläseeinheit, Gas- Luft-Kanal und Venturiverlängerung reinigen",
+        "Gerät entriegeln"
+      ],
+      "page": "81"
+    },
+    {
+      "code": "377",
+      "meaning": "Nachbereitung Ionisationsstrom Kalibrierung: Stabilisierungsbedingungen für Nachkalibrierung nicht erreicht",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gasarteinstellung prüfen",
+        "Bei wiederholtem Auftreten Zentral-Elektronikmodul HBMU austauschen",
+        "Gerät entriegeln"
+      ],
+      "page": "81"
+    },
+    {
+      "code": "378",
+      "meaning": "Flammenverlust in der Stabilisierungs- oder Betriebsphase",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gasversorgung (Gasdruck und Gasströmungswächter) prüfen",
+        "Abgasrezirkulation prüfen",
+        "Verschmutzung von Ionisationselektrode und Flammkörper prüfen",
+        "Gerät entriegeln"
+      ],
+      "page": "81"
+    },
+    {
+      "code": "379",
+      "meaning": "Flammensignal nicht vorhanden oder zu gering",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Verbindungsleitung Ionisationselektrode auf Beschädigung und festen Sitz prüfen",
+        "Ionisationselektrode prüfen, ggf. ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "81"
+    },
+    {
+      "code": "380",
+      "meaning": "Flammenverlust direkt nach Flammenbildung (während der Sicherheitszeit)",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gasversorgung (Gasdruck und Gasströmungswächter) prüfen",
+        "Abgas-/Zuluftanlage auf Abgasrezirkulation prüfen",
+        "Ionisationselektrode, Flammkörper prüfen:",
+        "Abstand zum Flammkörper",
+        "Verschmutzung der Elektrode",
+        "Gerät entriegeln"
+      ],
+      "page": "82"
+    },
+    {
+      "code": "381",
+      "meaning": "Flammenverlust in der Betriebsphase",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gasversorgung (Gasdruck und Gasströmungswächter) prüfen",
+        "Abgas-/Zuluftanlage auf Abgasrezirkulation prüfen",
+        "Ionisationselektrode, Flammkörper prüfen:",
+        "Abstand zum Flammkörper",
+        "Verschmutzung der Elektrode",
+        "Gerät entriegeln"
+      ],
+      "page": "82"
+    },
+    {
+      "code": "382",
+      "meaning": "Fehlerzähler hat Grenzwert überschritten",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Fehleranalyse anhand Fehlerhistorie abarbeiten"
+      ],
+      "page": "82"
+    },
+    {
+      "code": "383",
+      "meaning": "Mögliche Verschmutzung der Gasleitung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gasleitung auf Verunreinigung prüfen",
+        "Gasanschlussdruck prüfen",
+        "Ggf",
+        "Gasgebläse ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "82"
+    },
+    {
+      "code": "384",
+      "meaning": "Mögliche Verschmutzung der Gasleitung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gasleitung auf Verunreinigung prüfen",
+        "Gasanschlussdruck prüfen",
+        "Ggf",
+        "Gasgebläse ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "82"
+    },
+    {
+      "code": "385",
+      "meaning": "Kurzschluss Signal 1 Ionisationsstrom Zentral-Elektronikmodul HBMU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Masseschluss IO-Elektrode prüfen",
+        "Falls Fehler weiterhin besteht, Zentral-Elektronikmodul HBMU ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "82"
+    },
+    {
+      "code": "386",
+      "meaning": "Zentral-Elektronikmodul HBMU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Zentral-Elektronikmodul HBMU ersetzen: Gerät entriegeln"
+      ],
+      "page": "82"
+    },
+    {
+      "code": "387",
+      "meaning": "Masseschluss Ionisationsstrom. Zentral-Elektronikmodul HBMU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Ionisationselektrode und Verbindungsleitung prüfen",
+        "Falls Fehler weiterhin besteht, Zentral-Elektronikmodul HBMU ersetzen: Gerät entriegeln"
+      ],
+      "page": "82"
+    },
+    {
+      "code": "388",
+      "meaning": "Zentral-Elektronikmodul HBMU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Zentral-Elektronikmodul HBMU ersetzen: Gerät entriegeln"
+      ],
+      "page": "82"
+    },
+    {
+      "code": "393",
+      "meaning": "zweiter Abgastemperaturfühler: Kurzschluss",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Sensor und Leitungen zum Sensor prüfen",
+        "Ggf",
+        "Sensor ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "82"
+    },
+    {
+      "code": "394",
+      "meaning": "zweiter Abgastemperaturfühler: Unterbrechung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Sensor und Leitungen zum Sensor prüfen",
+        "Ggf",
+        "Sensor ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "83"
+    },
+    {
+      "code": "395",
+      "meaning": "Masseschluss Ionisationselektrode, Zentral-Elektronikmodul HBMU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Masseschluss Zündelektrode prüfen",
+        "Falls Fehler weiterhin besteht, Zentral-Elektronikmodul HBMU ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "83"
+    },
+    {
+      "code": "396",
+      "meaning": "Zentral-Elektronikmodul HBMU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Zentral-Elektronikmodul HBMU ersetzen: Gerät entriegeln"
+      ],
+      "page": "83"
+    },
+    {
+      "code": "399",
+      "meaning": "Masseschluss Ionisationselektrode, Zentral-Elektronikmodul HBMU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Masseschluss IO-Elektrode prüfen",
+        "Falls Fehler weiterhin besteht, Zentral-Elektronikmodul HBMU ersetzen: Gerät entriegeln"
+      ],
+      "page": "83"
+    },
+    {
+      "code": "400",
+      "meaning": "Zentral-Elektronikmodul HBMU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Zentral-Elektronikmodul HBMU ersetzen: Gerät entriegeln"
+      ],
+      "page": "83"
+    },
+    {
+      "code": "401",
+      "meaning": "Masseschluss Ionisationselektrode, Zentral-Elektronikmodul HBMU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Masseschluss IO-Elektrode prüfen",
+        "Falls Fehler weiterhin besteht, Zentral-Elektronikmodul HBMU ersetzen: Gerät entriegeln"
+      ],
+      "page": "83"
+    },
+    {
+      "code": "402",
+      "meaning": "Zentral-Elektronikmodul HBMU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Zentral-Elektronikmodul HBMU ersetzen: Gerät entriegeln"
+      ],
+      "page": "83"
+    },
+    {
+      "code": "403",
+      "meaning": "Masseschluss Ionisationselektrode, Zentral-Elektronikmodul HBMU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Masseschluss IO-Elektrode prüfen",
+        "Falls Fehler weiterhin besteht, Zentral-Elektronikmodul HBMU ersetzen: Gerät entriegeln"
+      ],
+      "page": "83"
+    },
+    {
+      "code": "404",
+      "meaning": "Zentral-Elektronikmodul HBMU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Zentral-Elektronikmodul HBMU ersetzen: Gerät entriegeln"
+      ],
+      "page": "83"
+    },
+    {
+      "code": "405",
+      "meaning": "Masseschluss Ionisationselektrode, Zentral-Elektronikmodul HBMU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Masseschluss IO-Elektrode prüfen",
+        "Falls Fehler weiterhin besteht, Zentral-Elektronikmodul HBMU ersetzen: Gerät entriegeln"
+      ],
+      "page": "84"
+    },
+    {
+      "code": "406",
+      "meaning": "Zentral-Elektronikmodul HBMU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Zentral-Elektronikmodul HBMU ersetzen: Gerät entriegeln"
+      ],
+      "page": "84"
+    },
+    {
+      "code": "408",
+      "meaning": "Zentral-Elektronikmodul HBMU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Zentral-Elektronikmodul HBMU ersetzen: Gerät entriegeln"
+      ],
+      "page": "84"
+    },
+    {
+      "code": "410",
+      "meaning": "Zentral-Elektronikmodul HBMU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Zentral-Elektronikmodul HBMU ersetzen: Gerät entriegeln"
+      ],
+      "page": "84"
+    },
+    {
+      "code": "416",
+      "meaning": "Abgastemperatursensor nicht richtig positioniert",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Abgastemperatursensor richtig einbauen",
+        "Nach Fehlerbehebung Netzreset durchführen"
+      ],
+      "page": "84"
+    },
+    {
+      "code": "417",
+      "meaning": "Zentral-Elektronikmodul HBMU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Zentral-Elektronikmodul HBMU ersetzen: Gerät entriegeln"
+      ],
+      "page": "84"
+    },
+    {
+      "code": "418",
+      "meaning": "Zentral-Elektronikmodul HBMU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Zentral-Elektronikmodul HBMU ersetzen: Gerät entriegeln"
+      ],
+      "page": "84"
+    },
+    {
+      "code": "425",
+      "meaning": "Zeitsynchronisierung fehlgeschlagen",
+      "behavior": "Anlage im Regelbetrieb, Bilanzierung außer Betrieb. Bilanzwerte über Software- Tool einsehbar",
+      "causes": [],
+      "remedies": [
+        "Uhrzeit einstellen"
+      ],
+      "page": "84"
+    },
+    {
+      "code": "446",
+      "meaning": "Abweichung Vorlauftemperatursensor/Sicherheitstemperaturbegrenzer Wärmeerzeuger",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Vorlauftemperatursensor/Sicherheitstemperaturbegrenzer prüfen",
+        "Steckverbindung und Leitung zum Sensor prüfen",
+        "Gerät entriegeln"
+      ],
+      "page": "84"
+    },
+    {
+      "code": "447",
+      "meaning": "Abweichung Signal Ionisationsspannung/Ionisationsstrom",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Zentral-Elektronikmodul HBMU ersetzen: Gerät entriegeln"
+      ],
+      "page": "84"
+    },
+    {
+      "code": "448",
+      "meaning": "Abweichung Signal Ionisationsspannung/Ionisationsstrom",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Zentral-Elektronikmodul HBMU ersetzen: Gerät entriegeln"
+      ],
+      "page": "84"
+    },
+    {
+      "code": "449",
+      "meaning": "Fehler in zeitlicher Programmlaufüberwachung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Bei wiederholtem Auftreten Zentral-Elektronikmodul HBMU ersetzen:"
+      ],
+      "page": "84"
+    },
+    {
+      "code": "451",
+      "meaning": "Fehler in zeitlicher Programmlaufüberwachung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Bei wiederholtem Auftreten Zentral-Elektronikmodul HBMU ersetzen:"
+      ],
+      "page": "84"
+    },
+    {
+      "code": "452",
+      "meaning": "Fehler in zeitlicher Programmlaufüberwachung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Bei wiederholtem Auftreten Zentral-Elektronikmodul HBMU ersetzen:"
+      ],
+      "page": "84"
+    },
+    {
+      "code": "453",
+      "meaning": "Synchronisationsfehler Ablauffolge",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Bei wiederholtem Auftreten Zentral-Elektronikmodul HBMU ersetzen:"
+      ],
+      "page": "84"
+    },
+    {
+      "code": "454",
+      "meaning": "Falscher Parametersatz des Zentral-Elektronikmoduls HBMU",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Korrekte Parameter Zentral-Elektronikmodul HBMU flashen"
+      ],
+      "page": "84"
+    },
+    {
+      "code": "455",
+      "meaning": "Fehler in Programmlaufüberwachung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Bei wiederholtem Auftreten Zentral-Elektronikmodul HBMU ersetzen:"
+      ],
+      "page": "84"
+    },
+    {
+      "code": "456",
+      "meaning": "Fehler in Programmlaufüberwachung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Bei wiederholtem Auftreten Zentral-Elektronikmodul HBMU ersetzen:"
+      ],
+      "page": "84"
+    },
+    {
+      "code": "457",
+      "meaning": "Gebläse schwergängig oder blockiert",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Gebläse auf Schwergängigkeit prüfen",
+        "Bei starker Verschmutzung oder Schleifgeräuschen Gebläseeinheit ersetzen"
+      ],
+      "page": "85"
+    },
+    {
+      "code": "458",
+      "meaning": "Fehlerhafte Entriegelungssequenz",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Verbindungsleitung zwischen Zentral-Elektronikmodul HBMU und Bedieneinheit HMI prüfen",
+        "Gerät entriegeln"
+      ],
+      "page": "85"
+    },
+    {
+      "code": "461",
+      "meaning": "Fehler Abgasklappe",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Abgasklappe prüfen"
+      ],
+      "page": "85"
+    },
+    {
+      "code": "462",
+      "meaning": "Rückmeldeeingang des externen Gas-Sicherheitsventils führt zum Abbruch des Brennerstarts",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Externes Gas-Sicherheitsventil und Anschluss prüfen"
+      ],
+      "page": "85"
+    },
+    {
+      "code": "463",
+      "meaning": "Unsaubere Verbrennungsluft, Abgasrezirkulation",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Abgassystem auf Verschmutzung und Abgasrezirkulation prüfen",
+        "Ggf",
+        "Abgassystem reinigen",
+        "Brenner entriegeln",
+        "Hinweis Ablagerungen auf den Elektroden weisen auf Fremdstoffe aus der Verbrennungsluft hin",
+        "Aufstellraum und Abgassystem auf Ursachen der Ablagerungen prüfen, wie z. B. Waschmittel, Reinigungsmittel, Körperpflegemittel, Ablagerungen im Zuluftweg (Schornstein)",
+        "Falls Flammkörper und Ionisationselektrode ausgetauscht werden, zusätzlich Gebläseeinheit, Gas- Luft-Kanal und Venturiverlängerung reinigen",
+        "Gerät entriegeln"
+      ],
+      "page": "85"
+    },
+    {
+      "code": "464",
+      "meaning": "Ionisationsstrom während der Kalibrierung zu niedrig. Differenz zum Vorgängerwert nicht plausibel",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Ionisationselektrode und Verbindungsleitung prüfen",
+        "Steckverbindungen auf Wackelkontakte prüfen",
+        "Prüfen, ob hohe Staubbelastung in der Zuluft vorhanden (z. B. durch Bauarbeiten)",
+        "Abgassystem prüfen",
+        "Ggf",
+        "Abgasrezirkulation beseitigen",
+        "Anlage auf Kondenswasserstau prüfen",
+        "Gerät entriegeln",
+        "Hinweis Um Wasserschäden zu vermeiden Gebläseeinheit vor Ausbau des Brenners abbauen",
+        "Falls Störung permanent vorhanden, Zentral-Elektronikmodul HBMU ersetzen: Hinweis Ablagerungen auf den Elektroden weisen auf Fremdstoffe aus der Verbrennungsluft hin",
+        "Aufstellraum und Abgassystem auf Ursachen der Ablagerungen prüfen, wie z. B. Waschmittel, Reinigungsmittel, Körperpflegemittel, Ablagerungen im Zuluftweg (Schornstein)",
+        "Falls Flammkörper und Ionisationselektrode ausgetauscht werden, zusätzlich Gebläseeinheit, Gas- Luft-Kanal und Venturiverlängerung reinigen"
+      ],
+      "page": "86"
+    },
+    {
+      "code": "467",
+      "meaning": "Gasversorgung während der Kalibrierung unzureichend. Verschmutzte oder zu gering dimensionierte Gasleitung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gasruhedruck und Gasfließdruck prüfen",
+        "Bauseitige Gasleitung und Gasströmungswächter auf korrekte Dimensionierung prüfen",
+        "Eingang Gaskombiregler und eingangsseitiges Sieb optisch auf Verschmutzung prüfen",
+        "Gerät entriegeln",
+        "Hinweis Verunreinigungen, z. B. durch eine hartgelötete Gasleitung, können das eingangsseitige Sieb des Gaskombireglers zusetzen"
+      ],
+      "page": "86"
+    },
+    {
+      "code": "468",
+      "meaning": "Ionisationsstrom während der Kalibrierung zu hoch",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Abstand der Ionisationselektrode zum Flammkörper prüfen",
+        "Prüfen, ob hohe Staubbelastung in der Zuluft vorhanden (z. B. durch Bauarbeiten)",
+        "Gerät entriegeln",
+        "Hinweis Ablagerungen auf den Elektroden weisen auf Fremdstoffe aus der Zuluft hin",
+        "Aufstellraum und Abgassystem auf Ursachen der Ablagerungen prüfen, wie z. B. Waschmittel, Reinigungsmittel, Körperpflegemittel, Ablagerungen im Zuluftweg (Schornstein)",
+        "Falls Flammkörper und Ionisationselektrode ausgetauscht werden, zusätzlich Gebläseeinheit, Gas- Luft-Kanal und Venturiverlängerung reinigen"
+      ],
+      "page": "87"
+    },
+    {
+      "code": "471",
+      "meaning": "Anlagendrucksensor nicht verfügbar, unterbrochen oder Kurzschluss",
+      "behavior": "Keine Wärmeanforderung",
+      "causes": [],
+      "remedies": [
+        "Anlagendrucksensor (Stecker aND) prüfen",
+        "Leitung und Steckverbindung prüfen",
+        "Messen, ob Versorgungsspannung zum Sensor 5 V beträgt"
+      ],
+      "page": "87"
+    },
+    {
+      "code": "474",
+      "meaning": "Fehler in zeitlicher Programmlaufüberwachung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Falls Fehler wiederholt auftritt, Zentral-Elektronikmodul HBMU ersetzen:"
+      ],
+      "page": "87"
+    },
+    {
+      "code": "517",
+      "meaning": "Unterbrechung PlusBus-Leitung falsche Geräteadresse eingestellt Fernbedienung defekt",
+      "behavior": "Regelbetrieb, Fernbedienung ohne Funktion",
+      "causes": [],
+      "remedies": [
+        "Einstellung im Inbetriebnahme Assistent prüfen, ggf. korrigieren",
+        "Leitung zur Fernbedienung prüfen",
+        "Teilnehmernummer der Fernbedienung prüfen",
+        "Ggf. defekte Fernbedienung ersetzen"
+      ],
+      "page": "87"
+    },
+    {
+      "code": "527",
+      "meaning": "Falscher Parametersatz Zentral-Elektronikmodul HBMU",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Zentral-Elektronikmodul HBMU mit dem korrekten Parametersatz überschreiben (flashen)"
+      ],
+      "page": "87"
+    },
+    {
+      "code": "528",
+      "meaning": "Falscher Parametersatz Zentral-Elektronikmodul HBMU",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Zentral-Elektronikmodul HBMU mit dem korrekten Parametersatz überschreiben (flashen)"
+      ],
+      "page": "87"
+    },
+    {
+      "code": "540",
+      "meaning": "Kondenswasserstau in der Wärmezelle",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Anlage auf Kondenswasserstau prüfen",
+        "Kondenswasserablauf und Siphon prüfen",
+        "Ggf",
+        "Dämmblöcke, Elektroden und Flammkörper austauschen",
+        "Hinweis Um Wasserschäden zu vermeiden, Gebläseeinheit vor Ausbau des Brenners abbauen",
+        "Gerät entriegeln"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "544",
+      "meaning": "Unterbrechung Vorlauftemperatursensor Heizkreis 2 mit Mischer. Einstellung bei Inbetriebnahme falsch",
+      "behavior": "Für Heizkreis 2 wird Betriebszustand Notfunktion aktiviert: Mischer fährt zu. Heizkreispumpe ist in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Vorlauftemperatursensor Mischer 2 prüfen",
+        "Spannung am Sensoreingang am Elektronikmodul messen",
+        "Sollwert: 3,3 V bei abgeklemmtem Sensor",
+        "Einstellung im Inbetriebnahme-Assistent prüfen, ggf. korrigieren",
+        "Einstellung Drehschalter ADIO prüfen"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "545",
+      "meaning": "Vorlauftemperaturfühler Heizkreis 2 mit Mischer: Kurzschluss",
+      "behavior": "Für Heizkreis 2 wird Betriebszustand Notfunktion aktiviert: Mischer fährt zu. Heizkreispumpe ist in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Vorlauftemperatursensor Mischer 2 prüfen",
+        "Spannung am Sensoreingang am Elektronikmodul messen",
+        "Sollwert: 3,3 V bei abgeklemmtem Sensor"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "574",
+      "meaning": "Raumtemperatursensor Heizkreis 1 nicht vorhanden",
+      "behavior": "Regelbetrieb ohne Raumeinfluss",
+      "causes": [],
+      "remedies": [
+        "Externen Raumtemperatursensor Heizkreis oder Raumtemperatursensor bei Fernbedienung prüfen"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "575",
+      "meaning": "Raumtemperaturfühler Heizkreis 1: Unterbrechung",
+      "behavior": "Regelbetrieb ohne Raumeinfluss",
+      "causes": [],
+      "remedies": [
+        "Externen Raumtemperatursensor Heizkreis oder Raumtemperatursensor bei Fernbedienung prüfen"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "576",
+      "meaning": "Raumtemperaturfühler Heizkreis 1: Kurzschluss",
+      "behavior": "Regelbetrieb ohne Raumeinfluss",
+      "causes": [],
+      "remedies": [
+        "Externen Raumtemperatursensor Heizkreis oder Raumtemperatursensor bei Fernbedienung prüfen"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "577",
+      "meaning": "Raumtemperatursensor Heizkreis 2 nicht vorhanden",
+      "behavior": "Regelbetrieb ohne Raumeinfluss",
+      "causes": [],
+      "remedies": [
+        "Externen Raumtemperatursensor Heizkreis oder Raumtemperatursensor bei Fernbedienung prüfen"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "578",
+      "meaning": "Raumtemperaturfühler Heizkreis 2: Unterbrechung",
+      "behavior": "Regelbetrieb ohne Raumeinfluss",
+      "causes": [],
+      "remedies": [
+        "Externen Raumtemperatursensor Heizkreis oder Raumtemperatursensor bei Fernbedienung prüfen"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "579",
+      "meaning": "Raumtemperaturfühler Heizkreis 1: Kurzschluss",
+      "behavior": "Regelbetrieb ohne Raumeinfluss",
+      "causes": [],
+      "remedies": [
+        "Externen Raumtemperatursensor Heizkreis oder Raumtemperatursensor bei Fernbedienung prüfen"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "682",
+      "meaning": "Luftmassenstromsensor nicht vorhanden",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Luftmassenstromsensor prüfen"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "683",
+      "meaning": "Luftmassenstromsensor defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Luftmassenstromsensor prüfen"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "684",
+      "meaning": "Rückströmsicherung defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Rückströmsicherung prüfen"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "694",
+      "meaning": "Signalvergleich Abweichung Sicherheitsabgastemperaturbegrenzer",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Stechverbindung und Leitung zum Sensor prüfen",
+        "Sensor prüfen",
+        "Ggf",
+        "Sensor austauschen",
+        "Gerät entriegeln"
+      ],
+      "page": "89"
+    },
+    {
+      "code": "738",
+      "meaning": "Open Therm Fernbedienung verbunden aber nicht konfiguriert",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "C.7 im Inbetriebnahme-Assistenten auf Wert 14 einstellen"
+      ],
+      "page": "89"
+    },
+    {
+      "code": "799",
+      "meaning": "Zentrale Heizkreispumpe meldet elektrischen Fehler. Kein Volumenstrom vorhanden",
+      "behavior": "Keine Trinkwassererwärmung, keine Heizung",
+      "causes": [],
+      "remedies": [
+        "Spannungsreset durchführen",
+        "Bei wiederholtem Auftreten Heizkreispumpe ersetzen"
+      ],
+      "page": "89"
+    },
+    {
+      "code": "979",
+      "meaning": "Beide Eingänge Stecker 96 und Open Therm belegt, melden Wärmeanforderung",
+      "behavior": "Dauernd Wärmeanforderung. Raumtemperatur-Sollwert wird überschritten",
+      "causes": [],
+      "remedies": [
+        "Hinweis Es darf nur ein Eingang benutzt werden",
+        "Entweder Stecker 96 oder Open Therm",
+        "Externe Geräte oder Drahtbrücke von einem der Eingänge entfernen"
+      ],
+      "page": "89"
+    },
+    {
+      "code": "980",
+      "meaning": "Mindestanlagendruck vor dem Beginn der Trinkwassererwärmung ist zu gering",
+      "behavior": "Keine Trinkwassererwärmung",
+      "causes": [
+        {
+          "text": "Absperrung"
+        },
+        {
+          "text": "Drosselung zu stark"
+        },
+        {
+          "text": "Verkalkung"
+        },
+        {
+          "text": "Verschlammung"
+        },
+        {
+          "text": "Falsche Hydraulikkonfiguration"
+        },
+        {
+          "text": "Umwälzpumpe defekt"
+        },
+        {
+          "text": "Luft im Heizkreis"
+        },
+        {
+          "text": "Anlagendruck instabil oder zu niedrig"
+        }
+      ],
+      "remedies": [
+        "Prüfen, ob der Speichervorlauf und -rücklauf geöffnet sind",
+        "Sicherstellen, dass alle geräteseitigen Schnellentlüfter permanent geöffnet sind",
+        "Entlüftungsprogramm des Heizkreises erneut komplett durchlaufen lassen (Auswahl über Service-Menü)",
+        "Wichtig: Schnellentlüfter im Kesselkreis muss permanent geöffnet sein!",
+        "Eingestelltes Hydraulikschema prüfen, ggf. korrigieren",
+        "Externes MAG hinsichtlich Dimensionierung und Vordruck prüfen",
+        "Eingestellten Anlagendruck prüfen (zu geringer Anlagendruck kann diesen Fehler begünstigen)",
+        "Schnellentlüfter auf Undichtheiten prüfen, ggf. ersetzen",
+        "Umwälzpumpe prüfen, ggf. ersetzen",
+        "Pausenzeit Trinkwassererwärmung kann durch Netzreset des Elektronikmoduls HMU abgebrochen werden",
+        "Gerät am Geräteschalter aus- und wieder einschalten"
+      ],
+      "page": "89"
+    },
+    {
+      "code": "981",
+      "meaning": "Mindestanlagendruck während der Trinkwassererwärmung ist zu gering",
+      "behavior": "Keine Trinkwassererwärmung",
+      "causes": [
+        {
+          "text": "Absperrung"
+        },
+        {
+          "text": "Drosselung zu stark"
+        },
+        {
+          "text": "Verkalkung"
+        },
+        {
+          "text": "Verschlammung"
+        },
+        {
+          "text": "Falsche Hydraulikkonfiguration"
+        },
+        {
+          "text": "Umwälzpumpe defekt"
+        },
+        {
+          "text": "Luft im Heizkreis"
+        },
+        {
+          "text": "Anlagendruck instabil oder zu niedrig"
+        }
+      ],
+      "remedies": [
+        "Prüfen, ob der Speichervorlauf und -rücklauf geöffnet sind",
+        "Sicherstellen, dass alle geräteseitigen Schnellentlüfter permanent geöffnet sind",
+        "Entlüftungsprogramm des Heizkreises erneut komplett durchlaufen lassen (Auswahl über Service-Menü)",
+        "Wichtig: Schnellentlüfter im Kesselkreis muss permanent geöffnet sein!",
+        "Eingestelltes Hydraulikschema prüfen, ggf. korrigieren",
+        "Externes MAG hinsichtlich Dimensionierung und Vordruck prüfen",
+        "Eingestellten Anlagendruck prüfen (zu geringer Anlagendruck kann diesen Fehler begünstigen)",
+        "Schnellentlüfter auf Undichtheiten prüfen, ggf. ersetzen",
+        "Umwälzpumpe prüfen, ggf. ersetzen",
+        "Pausenzeit Trinkwassererwärmung kann durch Netzreset des Elektronikmoduls HMU abgebrochen werden",
+        "Gerät am Geräteschalter aus- und wieder einschalten"
+      ],
+      "page": "90"
+    },
+    {
+      "code": "982",
+      "meaning": "Trockenlauf Umwälzpumpe Heizkreis 1",
+      "behavior": "Keine Heizung, keine Trinkwasserwärmung",
+      "causes": [],
+      "remedies": [
+        "MAG prüfen, Umwälzpumpe prüfen"
+      ],
+      "page": "90"
+    }
+  ]
+}

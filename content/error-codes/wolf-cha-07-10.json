@@ -1,0 +1,462 @@
+{
+  "id": "error-codes.wolf-cha-07-10",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Betriebsanleitung für die Fachkraft CHA-07 / CHA-10 400 V (3066072_202407), 07/2024, S. 110–114",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Wolf",
+  "deviceType": "Luft/Wasser-Wärmepumpe (Monoblock)",
+  "series": [
+    "CHA-07 / 400 V",
+    "CHA-10 / 400 V"
+  ],
+  "controller": "",
+  "validity": "Betriebsanleitung für die Fachkraft 3066072_202407. IDU = Inneneinheit, ODU = Außeneinheit. Die Datei stammt von einem Händler-Server, nicht direkt von Wolf.",
+  "documents": [
+    {
+      "title": "Betriebsanleitung für die Fachkraft CHA-07 / CHA-10 400 V",
+      "number": "3066072_202407",
+      "edition": "07/2024",
+      "url": "https://www.immotecshop24.de/mediafiles/anleitung_prospekte/wolf/CHA-Monoblock-10400V.pdf",
+      "pages": "110–114"
+    }
+  ],
+  "codes": [
+    {
+      "code": "12",
+      "meaning": "Kesselfühler defekt bzw. Vorlauftemperatur außerhalb des zulässigen Bereichs",
+      "causes": [
+        {
+          "text": "Vorlauftemperatur (Kesseltemperatur, T_Kessel) außerhalb zulässigem Wertebereich",
+          "remedy": "Vorlauftemperatur (Kesseltemperatur, T_Kessel) prüfen"
+        },
+        {
+          "text": "Zuleitung zum Fühler defekt",
+          "remedy": "Zuleitung und Steckverbindung prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler prüfen / tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "110"
+    },
+    {
+      "code": "14",
+      "meaning": "Warmwasserfühler defekt",
+      "causes": [
+        {
+          "text": "Warmwassertemperatur (T_Warmwasser) außerhalb zulässigem Wertebereich",
+          "remedy": "Warmwassertemperatur (T_Warmwasser) prüfen"
+        },
+        {
+          "text": "Fühler sitzt nicht ordnungsgemäß an Messstelle",
+          "remedy": "Position des Fühlers prüfen und ggf. korrigieren"
+        },
+        {
+          "text": "Zuleitung zum Fühler defekt",
+          "remedy": "Zuleitung und Steckverbindung prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler prüfen / tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "111"
+    },
+    {
+      "code": "15",
+      "meaning": "Außentemperatur außerhalb des zulässigen Bereichs",
+      "causes": [
+        {
+          "text": "Außentemperatur außerhalb zulässigem Wertebereich",
+          "remedy": "Außentemperatur prüfen"
+        },
+        {
+          "text": "Zuleitung zum Fühler defekt",
+          "remedy": "Zuleitung und Steckverbindung prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler prüfen / tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "111"
+    },
+    {
+      "code": "16",
+      "meaning": "Rücklauftemperatur außerhalb des zulässigen Bereichs",
+      "behavior": "Verriegelnde Störung",
+      "causes": [
+        {
+          "text": "Rücklauftemperatur außerhalb zulässigem Wertebereich",
+          "remedy": "Rücklauftemperatur prüfen"
+        },
+        {
+          "text": "Zuleitung zum Fühler defekt",
+          "remedy": "Zuleitung und Steckverbindung prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler prüfen / tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "111"
+    },
+    {
+      "code": "37",
+      "meaning": "BCC nicht kompatibel: unbekannte oder nicht passende Komponenten",
+      "behavior": "Verriegelnde Störung",
+      "causes": [
+        {
+          "text": "Unbekannte oder nicht dem Gerätetyp entsprechende Komponenten vorhanden",
+          "remedy": "Verwendete Ersatzteile prüfen und ggf. korrigieren; Konfiguration der verwendeten Ersatzteile prüfen und ggf. korrigieren"
+        }
+      ],
+      "remedies": [],
+      "page": "111"
+    },
+    {
+      "code": "78",
+      "meaning": "Sammlertemperatur außerhalb des zulässigen Bereichs",
+      "causes": [
+        {
+          "text": "Sammlertemperatur außerhalb zulässigem Wertebereich",
+          "remedy": "Sammlertemperatur (T_Sammler) prüfen"
+        },
+        {
+          "text": "Sammlertemperatur Kühlen an parametrierbarem Eingang E1 oder E3 oder E4) außerhalb zulässigem Wertebereich",
+          "remedy": "Sammlertemperatur Kühlen prüfen"
+        },
+        {
+          "text": "Fühler sitzt nicht ordnungsgemäß an Messstelle",
+          "remedy": "Position des Fühlers prüfen und ggf. korrigieren"
+        },
+        {
+          "text": "Zuleitung zum Fühler defekt",
+          "remedy": "Zuleitung und Steckverbindung prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler prüfen / tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "111"
+    },
+    {
+      "code": "101",
+      "meaning": "Störung der Elektroheizung",
+      "behavior": "Verriegelnde Störung",
+      "causes": [
+        {
+          "text": "Elektroheizelement-Test ist 2 x fehlgeschlagen",
+          "remedy": "Verlauf der Vorlauftemperatur (Kesseltemperatur/T_Kessel) bei Elektroheizelement-Test (startet bei Anforderung der Elektroheizelement) prüfen"
+        },
+        {
+          "text": "Elektroheizelement nicht angeschlossen",
+          "remedy": "Zuleitung und Steckverbindung prüfen; Fachmannparameter WP094 (Typ Elektroheizelement) prüfen"
+        },
+        {
+          "text": "Sicherheitstemperaturbegrenzer des Elektroheizelements hat ausgelöst. Vor Inbetriebnahme der Wärmepumpe",
+          "remedy": "STB-Reset am Elektroheizelement der IDU durchführen"
+        },
+        {
+          "text": "Sicherheitstemperaturbegrenzer des Elektroheizelements hat ausgelöst Durch Verkalkung des Elektroheizelements",
+          "remedy": "Wurden die Angaben zur Heizwasserbehandlung in der Betriebsanleitung für die Fachkraft beachtet?; Sicherheitstemperaturbegrenzer-Reset an Elektroheizelement durchführen, nach max. 3 x Reset das Elektroheizelement tauschen!"
+        },
+        {
+          "text": "Sicherheitstemperaturbegrenzer des Elektroheizelements hat ausgelöst durch Luft in der E-Heizung",
+          "remedy": "Trockenbrand, das Elektroheizelement tauschen!"
+        }
+      ],
+      "remedies": [],
+      "page": "111"
+    },
+    {
+      "code": "102",
+      "meaning": "Netzstörung (Meldung der Außeneinheit)",
+      "causes": [
+        {
+          "text": "Meldung der ODU (Netz-Spannungsschwankung/-Frequenzschwankung/-Phasenausfall/...)",
+          "remedy": "Einzelmeldungen im Normalbetrieb möglich, bei gehäuftem Auftreten Fachkraft / WOLF‑Kundendienst kontaktieren"
+        }
+      ],
+      "remedies": [],
+      "page": "112"
+    },
+    {
+      "code": "103",
+      "meaning": "Störung der Leistungselektronik (Meldung der Außeneinheit)",
+      "causes": [
+        {
+          "text": "Meldung der ODU (Inverter-Kommunikations-Unterbrechung/-Überstrom/-Übertemperatur/-Steuerungskasten-Übertemperatur/...)",
+          "remedy": "Einzelmeldungen im Normalbetrieb möglich, bei gehäuftem Auftreten Fachkraft / WOLF‑Kundendienst kontaktieren"
+        }
+      ],
+      "remedies": [],
+      "page": "112"
+    },
+    {
+      "code": "104",
+      "meaning": "Störung des Ventilators (Meldung der Außeneinheit)",
+      "behavior": "Verriegelnde Störung (bei 4x innerhalb 10 h)",
+      "causes": [
+        {
+          "text": "Meldung der ODU (Ventilator-Kommunikations-Unterbrechung/-Übertemperatur/-Blockade/...)",
+          "remedy": "Einzelmeldungen im Normalbetrieb möglich, bei gehäuftem Auftreten Fachkraft / WOLF‑Kundendienst kontaktieren"
+        }
+      ],
+      "remedies": [],
+      "page": "112"
+    },
+    {
+      "code": "105",
+      "meaning": "Hochdrucksensor: Wert außerhalb des zulässigen Bereichs",
+      "causes": [
+        {
+          "text": "Meldung der ODU (Sensor-Wert außerhalb zulässigem Wertebereich/...)",
+          "remedy": "Fachkraft / WOLF‑Kundendienst kontaktieren"
+        }
+      ],
+      "remedies": [],
+      "page": "112"
+    },
+    {
+      "code": "107",
+      "meaning": "Druck im Heizkreis außerhalb des zulässigen Bereichs",
+      "causes": [
+        {
+          "text": "Druck im Heizkreis außerhalb zulässigem Wertebereich (0,5 ... 3,6 bar)",
+          "remedy": "Druck im Heizkreis prüfen"
+        },
+        {
+          "text": "Zuleitung zum Drucksensor defekt",
+          "remedy": "Zuleitung und Steckverbindung prüfen"
+        },
+        {
+          "text": "Drucksensor defekt",
+          "remedy": "Drucksensor tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "112"
+    },
+    {
+      "code": "108",
+      "meaning": "Niederdruck: Sensorwert außerhalb des zulässigen Bereichs",
+      "behavior": "Verriegelnde Störung (bei 4x innerhalb 10 h)",
+      "causes": [
+        {
+          "text": "Meldung der ODU (Sensor-Wert außerhalb zulässigem Wertebereich)",
+          "remedy": "Fachkraft / WOLF‑Kundendienst kontaktieren"
+        }
+      ],
+      "remedies": [],
+      "page": "113"
+    },
+    {
+      "code": "109",
+      "meaning": "Hochdruckschalter hat die Sicherheitskette ausgelöst",
+      "causes": [
+        {
+          "text": "Meldung der ODU (Sicherheitskette durch Hochdruck-Schalter ausgelöst)",
+          "remedy": "Fachkraft / WOLF‑Kundendienst kontaktieren"
+        }
+      ],
+      "remedies": [],
+      "page": "113"
+    },
+    {
+      "code": "110",
+      "meaning": "Sauggastemperatur außerhalb des zulässigen Bereichs",
+      "behavior": "Verriegelnde Störung",
+      "causes": [
+        {
+          "text": "Meldung der ODU (Sensor-Wert außerhalb zulässigem Wertebereich)",
+          "remedy": "Einzelmeldungen im Normalbetrieb möglich, bei gehäuftem Auftreten Fachkraft / WOLF‑Kundendienst kontaktieren; Sauggastemperatur (T_Sauggas) prüfen"
+        },
+        {
+          "text": "Fühler sitzt nicht ordnungsgemäß an Messstelle",
+          "remedy": "Position des Fühlers prüfen und ggf. korrigieren"
+        },
+        {
+          "text": "Zuleitung zum Fühler defekt",
+          "remedy": "Zuleitung und Steckverbindung prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler prüfen / tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "113"
+    },
+    {
+      "code": "111",
+      "meaning": "Heißgastemperatur außerhalb des zulässigen Bereichs",
+      "behavior": "Verriegelnde Störung (bei 4x innerhalb 10 h)",
+      "causes": [
+        {
+          "text": "Meldung der ODU (Sensor-Wert außerhalb zulässigem Wertebereich)",
+          "remedy": "Einzelmeldungen im Normalbetrieb möglich, bei gehäuftem Auftreten Fachkraft / WOLF‑Kundendienst kontaktieren; Heißgastemperatur (T_Heißgas) prüfen"
+        },
+        {
+          "text": "Fühler sitzt nicht ordnungsgemäß an Messstelle",
+          "remedy": "Position des Fühlers prüfen und ggf. korrigieren"
+        },
+        {
+          "text": "Zuleitung zum Fühler defekt",
+          "remedy": "Zuleitung und Steckverbindung prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler prüfen / tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "113"
+    },
+    {
+      "code": "112",
+      "meaning": "Zulufttemperatur außerhalb des zulässigen Bereichs",
+      "causes": [
+        {
+          "text": "Meldung der ODU (Sensor-Wert außerhalb zulässigem Wertebereich)",
+          "remedy": "Zulufttemperatur (T_Zuluft) prüfen"
+        },
+        {
+          "text": "Fühler sitzt nicht ordnungsgemäß an Messstelle",
+          "remedy": "Position des Fühlers prüfen und ggf. korrigieren"
+        },
+        {
+          "text": "Zuleitung zum Fühler defekt",
+          "remedy": "Zuleitung und Steckverbindung prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler prüfen / tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "113"
+    },
+    {
+      "code": "116",
+      "meaning": "Externe Störung an einem parametrierbaren Eingang",
+      "causes": [
+        {
+          "text": "Meldung einer externen Störung an parametrierbarem Eingang E1 oder E3 oder E4",
+          "remedy": "Externe Störung beheben; Zuleitung und Steckverbindung prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "113"
+    },
+    {
+      "code": "118",
+      "meaning": "Busverbindung zwischen Innen- und Außeneinheit unterbrochen",
+      "behavior": "Verriegelnde Störung (bei 4x innerhalb 10 h)",
+      "causes": [
+        {
+          "text": "Busverbindung zwischen IDU und ODU unterbrochen",
+          "remedy": "Busleitung und Steckverbindungen zwischen den Geräten prüfen; Busleitung und Steckverbindungen in den Geräten prüfen, HCM-4-Platine und CWO-Board prüfen (IDU), Anschlusskasten und HPM-2-Platine prüfen (ODU)"
+        },
+        {
+          "text": "ODU ohne Spannungsversorgung",
+          "remedy": "Spannungsversorgung ODU prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "114"
+    },
+    {
+      "code": "119",
+      "meaning": "Abtauenergie aus dem Heizkreis zu gering",
+      "behavior": "Verriegelnde Störung (bei 3x innerhalb 10 h)",
+      "causes": [
+        {
+          "text": "Abtauenergie in Heizkreis zu gering während Abtauung (Vorlauftemperatur/ Rücklauftemperatur/ Durchfluss zu gering)",
+          "remedy": "Vorlauftemperatur (Kesseltemperatur, T_Kessel) prüfen, Rücklauftemperatur prüfen, E-Heizung prüfen, Durchfluss prüfen → Durchfluss zu gering → Schmutzsieb (in der ODU) und Schmutzfänger (im Rücklauf zur ODU) prüfen; Anlage entlüften; System mit E‑Heizung auf Rücklauftemperatur >20 °C hochheizen, ggf. kurzzeitig Heizkreisvolumen reduzieren"
+        }
+      ],
+      "remedies": [],
+      "page": "114"
+    },
+    {
+      "code": "120",
+      "meaning": "Maximale Abtauzeit überschritten",
+      "behavior": "Verriegelnde Störung (bei 3x innerhalb 10 h)",
+      "causes": [
+        {
+          "text": "Meldung der ODU (max. Abtauzeit überschritten)",
+          "remedy": "Einzelmeldungen im Normalbetrieb möglich, bei gehäuftem Auftreten Fachkraft / WOLF‑Kundendienst kontaktieren"
+        }
+      ],
+      "remedies": [],
+      "page": "114"
+    },
+    {
+      "code": "125",
+      "meaning": "Kesseltemperatur 2 außerhalb des zulässigen Bereichs",
+      "causes": [
+        {
+          "text": "Vorlauftemperatur (Kesseltemperatur 2 / T_Kessel 2) außerhalb zulässigem Wertebereich",
+          "remedy": "Vorlauftemperatur (Kesseltemperatur 2 / T_Kessel 2) prüfen"
+        },
+        {
+          "text": "Zuleitung zum Fühler defekt",
+          "remedy": "Zuleitung und Steckverbindung prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler prüfen / tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "114"
+    },
+    {
+      "code": "128",
+      "meaning": "Sammelstörmeldung der Außeneinheit",
+      "causes": [
+        {
+          "text": "Meldung der ODU (Sammelstörmeldung)",
+          "remedy": "Einzelmeldungen im Normalbetrieb möglich, bei gehäuftem Auftreten Fachkraft / WOLF‑Kundendienst kontaktieren"
+        }
+      ],
+      "remedies": [],
+      "page": "114"
+    },
+    {
+      "code": "129",
+      "meaning": "Verdichterstörung (Meldung der Außeneinheit)",
+      "behavior": "Verriegelnde Störung (bei 4x innerhalb 10 h)",
+      "causes": [
+        {
+          "text": "Meldung der ODU (Verdichter-Überstrom/-Übertemperatur/ Einsatzgrenze erreicht/...)",
+          "remedy": "Einzelmeldungen im Normalbetrieb möglich, bei gehäuftem Auftreten Fachkraft / WOLF‑Kundendienst kontaktieren"
+        }
+      ],
+      "remedies": [],
+      "page": "114"
+    },
+    {
+      "code": "133",
+      "meaning": "Kaskadenmodul mit nicht kompatibler Version",
+      "causes": [
+        {
+          "text": "Nicht kompatible Version des Kaskadenmoduls vorhanden",
+          "remedy": "Fachkraft/WOLF-Kundendienst kontaktieren"
+        }
+      ],
+      "remedies": [],
+      "page": "114"
+    }
+  ]
+}

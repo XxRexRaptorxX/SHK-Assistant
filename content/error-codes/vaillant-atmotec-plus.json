@@ -1,0 +1,680 @@
+{
+  "id": "error-codes.vaillant-atmotec-plus",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Installations- und Wartungsanleitung atmoTEC plus VC, VCW (0020214273_07), 29.11.2023, S. 32–33",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Vaillant",
+  "deviceType": "Gas-Wandheizgerät mit Strömungssicherung (atmoTEC)",
+  "series": [
+    "atmoTEC plus VC AT 104/4-5 A-H",
+    "atmoTEC plus VCW AT 174/4-5 A-H, VCW AT 194/4-5 A-H"
+  ],
+  "controller": "",
+  "validity": "Österreichische Ausgabe 0020214273_07 vom 29.11.2023.",
+  "documents": [
+    {
+      "title": "Installations- und Wartungsanleitung atmoTEC plus VC, VCW",
+      "number": "0020214273_07",
+      "edition": "29.11.2023",
+      "url": "https://www.vaillant.at/api/download/product/de/_atmotec-plus-vcw_1365536.pdf",
+      "pages": "32–33"
+    }
+  ],
+  "codes": [
+    {
+      "code": "F.0",
+      "meaning": "Vorlauffühler: Unterbrechung",
+      "causes": [
+        {
+          "text": "NTC-Stecker nicht gesteckt oder lose"
+        },
+        {
+          "text": "Vielfachstecker auf der Leiterplatte nicht korrekt gesteckt"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum"
+        },
+        {
+          "text": "NTC defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.1",
+      "meaning": "Rücklauffühler: Unterbrechung",
+      "causes": [
+        {
+          "text": "NTC-Stecker nicht gesteckt oder lose"
+        },
+        {
+          "text": "Vielfachstecker auf der Leiterplatte nicht korrekt gesteckt"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum"
+        },
+        {
+          "text": "NTC defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.2",
+      "meaning": "Warmwasser-Auslauffühler: Unterbrechung",
+      "causes": [
+        {
+          "text": "NTC defekt"
+        },
+        {
+          "text": "NTC Kabel defekt"
+        },
+        {
+          "text": "Defekte Steckverbindung am NTC"
+        },
+        {
+          "text": "Defekte Steckverbindung an der Speicher-Elektronik"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.3",
+      "meaning": "Speicher- bzw. Warmstartfühler: Unterbrechung",
+      "causes": [
+        {
+          "text": "NTC defekt"
+        },
+        {
+          "text": "NTC Kabel defekt"
+        },
+        {
+          "text": "Defekte Steckverbindung am NTC"
+        },
+        {
+          "text": "Defekte Steckverbindung an der Speicher-Elektronik"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.5",
+      "meaning": "Abgassensor außen: Unterbrechung",
+      "causes": [
+        {
+          "text": "Sensor defekt"
+        },
+        {
+          "text": "Stecker nicht verbunden"
+        },
+        {
+          "text": "Kabel defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.6",
+      "meaning": "Abgassensor innen: Unterbrechung",
+      "causes": [
+        {
+          "text": "Sensor defekt"
+        },
+        {
+          "text": "Stecker nicht verbunden"
+        },
+        {
+          "text": "Kabel defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.10",
+      "meaning": "Vorlauffühler: Kurzschluss",
+      "causes": [
+        {
+          "text": "NTC defekt"
+        },
+        {
+          "text": "Kurzschluss im Kabelbaum"
+        },
+        {
+          "text": "Kurzschluss zwischen Kabel und Gehäuse"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.11",
+      "meaning": "Rücklauffühler: Kurzschluss",
+      "causes": [
+        {
+          "text": "NTC defekt"
+        },
+        {
+          "text": "Kurzschluss im Kabelbaum"
+        },
+        {
+          "text": "Kurzschluss zwischen Kabel und Gehäuse"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.12",
+      "meaning": "Warmwasser-Auslauffühler: Kurzschluss",
+      "causes": [
+        {
+          "text": "NTC defekt"
+        },
+        {
+          "text": "Kurzschluss im Kabelbaum"
+        },
+        {
+          "text": "Kurzschluss zwischen Kabel und Gehäuse"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.13",
+      "meaning": "Speicher- bzw. Warmstartfühler: Kurzschluss",
+      "causes": [
+        {
+          "text": "NTC defekt"
+        },
+        {
+          "text": "Kurzschluss im Kabelbaum"
+        },
+        {
+          "text": "Kurzschluss zwischen Kabel und Gehäuse"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.15",
+      "meaning": "Abgassensor außen: Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss zwischen Kabel und Gehäuse"
+        },
+        {
+          "text": "Sensor defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.16",
+      "meaning": "Abgassensor innen: Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss zwischen Kabel und Gehäuse"
+        },
+        {
+          "text": "Sensor defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.20",
+      "meaning": "Sicherheitsabschaltung durch den Sicherheitstemperaturbegrenzer",
+      "causes": [
+        {
+          "text": "Masseverbindung des Kabelbaums zum Gerät nicht korrekt"
+        },
+        {
+          "text": "Vor- oder Rücklauf-NTC defekt (Wackelkontakt)"
+        },
+        {
+          "text": "Schwarzentladung über Zündkabel, Zündstecker oder Zündelektrode"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.22",
+      "meaning": "Sicherheitsabschaltung wegen Wassermangel",
+      "causes": [
+        {
+          "text": "Kein oder zu wenig Wasser im Produkt"
+        },
+        {
+          "text": "Wasserdrucksensor defekt"
+        },
+        {
+          "text": "Kabel zur Pumpe oder zum Wasserdrucksensor lose/nicht gesteckt/defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.23",
+      "meaning": "Sicherheitsabschaltung: Spreizung Vor-/Rücklauf zu groß",
+      "causes": [
+        {
+          "text": "Pumpe blockiert"
+        },
+        {
+          "text": "Minderleistung der Pumpe"
+        },
+        {
+          "text": "Luft im Produkt"
+        },
+        {
+          "text": "Vor- und Rücklauf-NTC verwechselt"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.24",
+      "meaning": "Sicherheitsabschaltung: Temperatur steigt zu schnell",
+      "causes": [
+        {
+          "text": "Pumpe blockiert"
+        },
+        {
+          "text": "Minderleistung der Pumpe"
+        },
+        {
+          "text": "Luft im Produkt"
+        },
+        {
+          "text": "Anlagendruck zu gering"
+        },
+        {
+          "text": "Schwerkraftbremse blockiert/falsch eingebaut"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.25",
+      "meaning": "Abgasaustritt erkannt",
+      "causes": [
+        {
+          "text": "Schornsteinzug nicht ausreichend"
+        },
+        {
+          "text": "Abgas tritt an der Strömungssicherung aus (vor allem bei hoher Heizleistung oder Warmwasserbereitung)"
+        },
+        {
+          "text": "Verhältnis von waagerechtem zu senkrechtem Teil der Abgasführung nicht korrekt"
+        },
+        {
+          "text": "Abgasweg verstopft oder ungünstiger Wind"
+        },
+        {
+          "text": "Stecker nicht gesteckt oder lose"
+        },
+        {
+          "text": "Stecker des Sicherheitstemperaturbegrenzers nicht gesteckt oder lose"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.26",
+      "meaning": "Strom des Gasventil-Schrittmotors unplausibel",
+      "causes": [
+        {
+          "text": "Gasventil Schrittmotor nicht angeschlossen"
+        },
+        {
+          "text": "Gasventil Schrittmotor defekt"
+        },
+        {
+          "text": "Leiterplatte defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.27",
+      "meaning": "Sicherheitsabschaltung: Flammensignal ohne Flamme (Flammenvortäuschung)",
+      "causes": [
+        {
+          "text": "Feuchtigkeit auf der Elektronik"
+        },
+        {
+          "text": "Elektronik (Flammenwächter) defekt"
+        },
+        {
+          "text": "Gasmagnetventil undicht"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.28",
+      "meaning": "Zündung beim Anlauf erfolglos",
+      "causes": [
+        {
+          "text": "Gaszähler defekt oder Gasdruckwächter hat ausgelöst"
+        },
+        {
+          "text": "Luft im Gas"
+        },
+        {
+          "text": "Gasfließdruck zu gering"
+        },
+        {
+          "text": "Thermische Absperreinrichtung (TAE) hat ausgelöst"
+        },
+        {
+          "text": "Falsche Gasdüse"
+        },
+        {
+          "text": "Falsche ET-Gasarmatur"
+        },
+        {
+          "text": "Fehler an der Gasarmatur"
+        },
+        {
+          "text": "Vielfachstecker auf der Leiterplatte nicht korrekt gesteckt"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum"
+        },
+        {
+          "text": "Zündanlage (Zündtransformator, Zündkabel, Zündstecker, Zündelektrode) defekt"
+        },
+        {
+          "text": "Unterbrechung des Ionisationsstroms (Kabel, Elektrode)"
+        },
+        {
+          "text": "Fehlerhafte Erdung des Produkts"
+        },
+        {
+          "text": "Elektronik defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.29",
+      "meaning": "Wiederzündung im Betrieb erfolglos",
+      "causes": [
+        {
+          "text": "Gaszufuhr zeitweise unterbrochen"
+        },
+        {
+          "text": "Abgasrezirkulation"
+        },
+        {
+          "text": "Fehlerhafte Erdung des Produkts"
+        },
+        {
+          "text": "Zündtransformator hat Zündaussetzer"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.36",
+      "meaning": "Abgasaustritt erkannt",
+      "causes": [
+        {
+          "text": "Abgasführung fehlerhaft oder verstopft"
+        },
+        {
+          "text": "Zuluftversorgung unzureichend"
+        },
+        {
+          "text": "Rückstrom durch Abluftventilator bzw. Dunstabzugshaube"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.49",
+      "meaning": "eBUS-Fehler",
+      "causes": [
+        {
+          "text": "Kurzschluss am eBUS"
+        },
+        {
+          "text": "eBUS-Überlastung oder zwei Spannungsversorgungen mit verschiedenen Polaritäten am eBUS"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.61",
+      "meaning": "Gasarmatur lässt sich nicht ansteuern",
+      "causes": [
+        {
+          "text": "Kurz- oder Masseschluss im Kabelbaum zur Gasarmatur"
+        },
+        {
+          "text": "Gasarmatur defekt (Masseschluss der Spulen)"
+        },
+        {
+          "text": "Elektronik defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.62",
+      "meaning": "Gasarmatur schaltet verzögert ab",
+      "causes": [
+        {
+          "text": "Gasarmatur schaltet verzögert ab"
+        },
+        {
+          "text": "Flammensignal erlischt verzögert"
+        },
+        {
+          "text": "Gasarmatur undicht"
+        },
+        {
+          "text": "Elektronik defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.63",
+      "meaning": "EEPROM-Fehler",
+      "causes": [
+        {
+          "text": "Elektronik defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.64",
+      "meaning": "Fehler Elektronik bzw. NTC",
+      "causes": [
+        {
+          "text": "Kurzschluss Vorlauf- oder Rücklauf-NTC"
+        },
+        {
+          "text": "Elektronik defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.65",
+      "meaning": "Elektronik zu heiß",
+      "causes": [
+        {
+          "text": "Elektronik durch äußere Einwirkung zu heiß"
+        },
+        {
+          "text": "Elektronik defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.67",
+      "meaning": "Elektronik: Flammensignal unplausibel",
+      "causes": [
+        {
+          "text": "Unplausibles Flammensignal"
+        },
+        {
+          "text": "Elektronik defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.70",
+      "meaning": "Gerätekennung (DSN) ungültig",
+      "causes": [
+        {
+          "text": "Display und Leiterplatte gleichzeitig getauscht, Gerätekennung nicht neu eingestellt"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "F.71",
+      "meaning": "Vorlauffühler meldet konstanten Wert",
+      "causes": [
+        {
+          "text": "Vorlauffühler liegt nicht richtig am Vorlaufrohr an"
+        },
+        {
+          "text": "Vorlauffühler defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "F.72",
+      "meaning": "Vor-/Rücklauffühler: Temperaturdifferenz zu groß",
+      "causes": [
+        {
+          "text": "Vorlauf- und/oder Rücklauffühler defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "F.73",
+      "meaning": "Wasserdrucksensor: Unterbrechung oder Kurzschluss",
+      "causes": [
+        {
+          "text": "Unterbrechung oder Kurzschluss des Wasserdrucksensors"
+        },
+        {
+          "text": "Unterbrechung oder Kurzschluss nach GND in der Zuleitung zum Wasserdrucksensor"
+        },
+        {
+          "text": "Wasserdrucksensor defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "F.74",
+      "meaning": "Wasserdrucksensor: Kurzschluss nach 5 V/24 V oder interner Sensorfehler",
+      "causes": [
+        {
+          "text": "Kurzschluss der Leitung zum Wasserdrucksensor nach 5 V/24 V"
+        },
+        {
+          "text": "Interner Fehler im Wasserdrucksensor"
+        }
+      ],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "F.75",
+      "meaning": "Kein Drucksprung beim Start der Pumpe erkannt",
+      "causes": [
+        {
+          "text": "Wasserdrucksensor und/oder Pumpe defekt"
+        },
+        {
+          "text": "Luft in der Heizungsanlage"
+        },
+        {
+          "text": "Zu wenig Wasser im Gerät"
+        }
+      ],
+      "remedies": [
+        "Einstellbaren Bypass prüfen",
+        "Externes Ausdehnungsgefäß am Rücklauf anschließen"
+      ],
+      "page": "33"
+    },
+    {
+      "code": "F.77",
+      "meaning": "Abgasklappe meldet Fehler",
+      "causes": [
+        {
+          "text": "Keine Rückmeldung der Abgasklappe"
+        },
+        {
+          "text": "Verbindung zur Abgasklappe defekt"
+        },
+        {
+          "text": "Abgasklappe defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "con",
+      "meaning": "Keine Kommunikation mit der Leiterplatte",
+      "causes": [
+        {
+          "text": "Kommunikationsfehler zwischen dem Display und der Leiterplatte im Schaltkasten"
+        }
+      ],
+      "remedies": [],
+      "page": "33"
+    }
+  ]
+}

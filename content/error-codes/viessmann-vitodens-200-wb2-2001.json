@@ -1,0 +1,555 @@
+{
+  "id": "error-codes.viessmann-vitodens-200-wb2-2001",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Serviceanleitung für die Fachkraft Vitodens 200 Typ WB2, 4 bis 32 kW (5681 389), 2/2001, S. 24–29",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Viessmann",
+  "deviceType": "Gas-Brennwert-Wandgerät bzw. -Kombigerät",
+  "series": [
+    "Vitodens 200 Typ WB2, 4 bis 32 kW (Heiz- und Kombigerät)"
+  ],
+  "controller": "Eingebaute Regelung für angehobenen oder witterungsgeführten Betrieb (Standard-Bedieneinheit oder Comfortrol)",
+  "validity": "Serviceanleitung 5681 389, Ausgabe 2/2001; laut Gültigkeitshinweis ab Herstell-Nr. 7143471 100001 bis 7143476 100001 (je Leistung). „code“ ist die Anzeige der witterungsgeführten Regelung ohne Störungssymbol und Doppelpunkte; die Comfortrol zeigt Fühlerstörungen als Klartext. Die abweichende Anzeige der Regelung für angehobenen Betrieb steht in Klammern („≡“ = drei Querstriche, „=“ = Querstriche oben und unten, „↯“ = Störungssymbol). Die Datei stammt aus der Viessmann-Community (Anhang eines Forenbeitrags).",
+  "documents": [
+    {
+      "title": "Serviceanleitung für die Fachkraft Vitodens 200 Typ WB2, 4 bis 32 kW",
+      "number": "5681 389",
+      "edition": "2/2001",
+      "url": "https://community.viessmann.de/viessmann/attachments/viessmann/customers-gas/113565/2/5681389VSA00001_1.pdf",
+      "pages": "24–29"
+    }
+  ],
+  "codes": [
+    {
+      "code": "10",
+      "meaning": "Außentemperaturfühler: Kurzschluss (nur witterungsgeführte Regelung)",
+      "behavior": "Fährt nach 0 °C Außentemperatur. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Außentemperaturfühler prüfen (S. 32)"
+      ],
+      "page": "24–25"
+    },
+    {
+      "code": "18",
+      "meaning": "Außentemperaturfühler: Unterbrechung (nur witterungsgeführte Regelung)",
+      "behavior": "Fährt nach 0 °C Außentemperatur. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Außentemperaturfühler prüfen (S. 32)"
+      ],
+      "page": "24–25"
+    },
+    {
+      "code": "20",
+      "meaning": "Vorlauftemperaturfühler hydraulische Weiche: Kurzschluss (nur witterungsgeführte Regelung)",
+      "behavior": "Vorlauftemperatur der Heizkreise zu niedrig. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Vorlauftemperaturfühler prüfen (S. 34)"
+      ],
+      "page": "24–25"
+    },
+    {
+      "code": "28",
+      "meaning": "Vorlauftemperaturfühler hydraulische Weiche: im Original „Kurzschluss“ wie bei Code 20, vermutlich Druckfehler für Unterbrechung (nur witterungsgeführte Regelung)",
+      "behavior": "Vorlauftemperatur der Heizkreise zu niedrig. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Vorlauftemperaturfühler prüfen (S. 34)"
+      ],
+      "page": "24–25"
+    },
+    {
+      "code": "30",
+      "meaning": "Kesseltemperaturfühler: Kurzschluss (angehobener Betrieb: „1 ≡ 3“)",
+      "behavior": "Heizkessel kühlt aus. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Kesseltemperaturfühler prüfen (S. 32)"
+      ],
+      "page": "24–25"
+    },
+    {
+      "code": "38",
+      "meaning": "Kesseltemperaturfühler: Unterbrechung (angehobener Betrieb: „≡ 3“)",
+      "behavior": "Heizkessel kühlt aus. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Kesseltemperaturfühler prüfen (S. 32)"
+      ],
+      "page": "24–25"
+    },
+    {
+      "code": "40",
+      "meaning": "Vorlauftemperaturfühler: Kurzschluss (nur witterungsgeführte Regelung)",
+      "behavior": "Mischer wird aufgefahren. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Montageanleitung Mischer-Motor beachten"
+      ],
+      "page": "24–25"
+    },
+    {
+      "code": "48",
+      "meaning": "Vorlauftemperaturfühler: Unterbrechung (nur witterungsgeführte Regelung)",
+      "behavior": "Mischer wird zugefahren. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Montageanleitung Mischer-Motor beachten"
+      ],
+      "page": "24–25"
+    },
+    {
+      "code": "50",
+      "meaning": "Speichertemperaturfühler: Kurzschluss (angehobener Betrieb: „1 ≡ 5“)",
+      "behavior": "Speicher-Wassererwärmer kühlt aus. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Speichertemperaturfühler prüfen (S. 34)"
+      ],
+      "page": "24–25"
+    },
+    {
+      "code": "58",
+      "meaning": "Speichertemperaturfühler: Unterbrechung (angehobener Betrieb: „≡ 5“)",
+      "behavior": "Speicher-Wassererwärmer kühlt aus. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Speichertemperaturfühler prüfen (S. 34)"
+      ],
+      "page": "24–25"
+    },
+    {
+      "code": "60",
+      "meaning": "Codieradresse 27 falsch codiert (Standard-Bedieneinheit) (angehobener Betrieb: „1 ≡ 6“)",
+      "behavior": "Heizkessel kühlt aus. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Codieradresse 27 auf 0 stellen"
+      ],
+      "page": "24–25"
+    },
+    {
+      "code": "68",
+      "meaning": "Codieradresse 27 falsch codiert (Standard-Bedieneinheit) (angehobener Betrieb: „≡ 6“)",
+      "behavior": "Heizkessel kühlt aus. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Codieradresse 27 auf 0 stellen"
+      ],
+      "page": "24–25"
+    },
+    {
+      "code": "61",
+      "meaning": "Codieradresse 31 falsch codiert (Standard-Bedieneinheit) (angehobener Betrieb: „1 = 6“)",
+      "behavior": "Heizkessel kühlt aus. Anzeige Brennerstörung: Aus/Ein",
+      "causes": [],
+      "remedies": [
+        "Codieradresse 31 auf 0 stellen"
+      ],
+      "page": "24–25"
+    },
+    {
+      "code": "69",
+      "meaning": "Codieradresse 31 falsch codiert (Standard-Bedieneinheit) (angehobener Betrieb: „= 6“)",
+      "behavior": "Heizkessel kühlt aus. Anzeige Brennerstörung: Aus/Ein",
+      "causes": [],
+      "remedies": [
+        "Codieradresse 31 auf 0 stellen"
+      ],
+      "page": "24–25"
+    },
+    {
+      "code": "1 ≡ 7",
+      "meaning": "Uhrenthermostat-M: Kurzschluss (nur Regelung für angehobenen Betrieb)",
+      "behavior": "Kein Heizbetrieb. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Uhrenthermostat-M prüfen (Bedienungsanleitung Uhrenthermostat-M)"
+      ],
+      "page": "24–25"
+    },
+    {
+      "code": "≡ 7",
+      "meaning": "Uhrenthermostat-M: Unterbrechung (nur Regelung für angehobenen Betrieb)",
+      "behavior": "Kein Heizbetrieb. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Uhrenthermostat-M prüfen (Bedienungsanleitung Uhrenthermostat-M)"
+      ],
+      "page": "26–27"
+    },
+    {
+      "code": "70",
+      "meaning": "Fernbedienungsgerät-WS/-RS: Kurzschluss (nur witterungsgeführte Regelung)",
+      "behavior": "Regelt nach 20 °C Tag- und 14 °C Nachtsollwert. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Fernbedienungsgerät-WS/-RS prüfen (S. 39)"
+      ],
+      "page": "26–27"
+    },
+    {
+      "code": "78",
+      "meaning": "Fernbedienungsgerät-WS/-RS: Unterbrechung (nur witterungsgeführte Regelung)",
+      "behavior": "Regelt nach 20 °C Tag- und 14 °C Nachtsollwert. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Fernbedienungsgerät-WS/-RS prüfen (S. 39)"
+      ],
+      "page": "26–27"
+    },
+    {
+      "code": "A1",
+      "meaning": "BUS-Verbindung zum Brennersteuergerät gestört (angehobener Betrieb: „A ≡ 1“)",
+      "behavior": "Anzeige Brennerstörung blinkt: Notbetrieb des Heizkessels (nach 30 Minuten BUS-Störung). Anzeige Brennerstörung aus: Heizkessel kühlt aus",
+      "causes": [
+        {
+          "text": "Anzeige blinkt: BUS-Störung",
+          "remedy": "Leiterplatte VR 20 oder Leiterplatte Brennersteuergerät LGM 29 tauschen"
+        },
+        {
+          "text": "Anzeige aus: interne BUS-Verbindung unterbrochen",
+          "remedy": "Leiterplatte VR 20 oder Leiterplatte Brennersteuergerät LGM 29 tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "26–27"
+    },
+    {
+      "code": "A2",
+      "meaning": "KM-BUS-Fehler zur Vitocom (nur witterungsgeführte Regelung)",
+      "behavior": "Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Anschluss oder Vitocom prüfen"
+      ],
+      "page": "26–27"
+    },
+    {
+      "code": "A4",
+      "meaning": "BUS-Verbindung zur drehzahlgeregelten Heizkreispumpe unterbrochen (angehobener Betrieb: „A ≡ 4“)",
+      "behavior": "Pumpe läuft mit max. Drehzahl. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Leitungsverbindungen zur drehzahlgeregelten Heizkreispumpe prüfen",
+        "Montageanleitung Leiterplatte Brennersteuergerät LGM 29 beachten"
+      ],
+      "page": "26–27"
+    },
+    {
+      "code": "A5",
+      "meaning": "BUS-Verbindung zum Erweiterungssatz Heizkreis mit Mischer: Kurzschluss oder Unterbrechung (angehobener Betrieb: „A ≡ 5“)",
+      "behavior": "Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Anschluss des Erweiterungssatzes prüfen (S. 18)"
+      ],
+      "page": "26–27"
+    },
+    {
+      "code": "b2",
+      "meaning": "Sensoreingänge werden nicht richtig eingelesen (angehobener Betrieb: „b ≡ 2“)",
+      "behavior": "Heizkessel kühlt aus. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Leiterplatte VR 20 tauschen"
+      ],
+      "page": "26–27"
+    },
+    {
+      "code": "b3",
+      "meaning": "Datenpunkte werden nicht gespeichert (angehobener Betrieb: „b ≡ 3“)",
+      "behavior": "Einstellung über Serviceebene nicht möglich. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Leiterplatte VR 20 tauschen"
+      ],
+      "page": "26–27"
+    },
+    {
+      "code": "b6",
+      "meaning": "AD-Wandler im Brennersteuergerät defekt (angehobener Betrieb: „↯ b6“)",
+      "behavior": "Heizkessel kühlt aus. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Leiterplatte Brennersteuergerät LGM 29 tauschen (Montageanleitung der Leiterplatte beachten)"
+      ],
+      "page": "26–27"
+    },
+    {
+      "code": "CC",
+      "meaning": "Interner Fehler oder Störung bei der internen Datensicherung (angehobener Betrieb: „↯ CC“; im Störstellenspeicher der Comfortrol: 204)",
+      "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
+      "causes": [],
+      "remedies": [
+        "Brennersteuergerät entriegeln"
+      ],
+      "page": "26–27"
+    },
+    {
+      "code": "E4",
+      "meaning": "Fehler an der nachgeschalteten Heizkreisregelung Dekamatik-HK (Standard-Bedieneinheit auch „E“ mit Strichen) (nur witterungsgeführte Regelung)",
+      "behavior": "Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Dekamatik-HK und Datenverbindung prüfen"
+      ],
+      "page": "26–27"
+    },
+    {
+      "code": "F2",
+      "meaning": "Fehlermeldung zur Vitocom (nur witterungsgeführte Regelung)",
+      "behavior": "Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Vitocom prüfen"
+      ],
+      "page": "26–27"
+    },
+    {
+      "code": "F5",
+      "meaning": "Fehlermeldung des Erweiterungssatzes Heizkreis mit Mischer (nur witterungsgeführte Regelung)",
+      "behavior": "Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Codierung des Erweiterungssatzes und Erweiterungssatz prüfen"
+      ],
+      "page": "26–27"
+    },
+    {
+      "code": "F9",
+      "meaning": "Parametrierung des Brennersteuergeräts fehlerhaft (angehobener Betrieb: „↯ F9“; im Störstellenspeicher der Comfortrol: 249)",
+      "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Aus/Ein",
+      "causes": [],
+      "remedies": [
+        "Leiterplatte Brennersteuergerät LGM 29 tauschen (Montageanleitung der Leiterplatte beachten)"
+      ],
+      "page": "26–27"
+    },
+    {
+      "code": "Fd",
+      "meaning": "Parametrierung des Brennersteuergeräts fehlerhaft (angehobener Betrieb: „↯ Fd“; im Störstellenspeicher der Comfortrol: 253)",
+      "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
+      "causes": [],
+      "remedies": [
+        "Leiterplatte Brennersteuergerät LGM 29 tauschen (Montageanleitung der Leiterplatte beachten)"
+      ],
+      "page": "26–27"
+    },
+    {
+      "code": "FE",
+      "meaning": "Interner Fehler im Brennersteuergerät oder Störeinkopplung (angehobener Betrieb: „↯ FE“; im Störstellenspeicher der Comfortrol: 254)",
+      "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
+      "causes": [],
+      "remedies": [
+        "Brennersteuergerät entriegeln",
+        "Nach mehreren erfolglosen Versuchen: Leiterplatte Brennersteuergerät LGM 29 tauschen (Montageanleitung der Leiterplatte beachten)"
+      ],
+      "page": "26–27"
+    },
+    {
+      "code": "02",
+      "meaning": "Sicherheitskette hat ausgelöst (angehobener Betrieb: „↯ 02“; im Störstellenspeicher der Comfortrol: 002)",
+      "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
+      "causes": [],
+      "remedies": [
+        "Thermoschalter prüfen (S. 38)"
+      ],
+      "page": "26–27"
+    },
+    {
+      "code": "04",
+      "meaning": "Gebläsedrehzahl beim Start zu hoch (angehobener Betrieb: „↯ 04“; im Störstellenspeicher der Comfortrol: 004)",
+      "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
+      "causes": [],
+      "remedies": [
+        "Leiterplatte Brennersteuergerät LGM 29 tauschen (Montageanleitung der Leiterplatte beachten)"
+      ],
+      "page": "28–29"
+    },
+    {
+      "code": "05",
+      "meaning": "Gebläsedrehzahl beim Start zu niedrig (angehobener Betrieb: „↯ 05“; im Störstellenspeicher der Comfortrol: 005)",
+      "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
+      "causes": [],
+      "remedies": [
+        "Leiterplatte Brennersteuergerät LGM 29 tauschen (Montageanleitung der Leiterplatte beachten)"
+      ],
+      "page": "28–29"
+    },
+    {
+      "code": "06",
+      "meaning": "Luftdruckschwelle für das Zündniveau nicht erreicht (angehobener Betrieb: „↯ 06“; im Störstellenspeicher der Comfortrol: 006)",
+      "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
+      "causes": [],
+      "remedies": [
+        "Differenzdrucksensor prüfen (S. 34)",
+        "Luftklappe prüfen"
+      ],
+      "page": "28–29"
+    },
+    {
+      "code": "07",
+      "meaning": "Gebläsedrehzahl fehlerhaft (im Original nur „Gebläsedrehzahl“) (angehobener Betrieb: „↯ 07“; im Störstellenspeicher der Comfortrol: 007)",
+      "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
+      "causes": [],
+      "remedies": [
+        "Leiterplatte Brennersteuergerät LGM 29 tauschen (Montageanleitung der Leiterplatte beachten)"
+      ],
+      "page": "28–29"
+    },
+    {
+      "code": "08",
+      "meaning": "Gebläsedrehzahl vor der Zündung zu hoch (angehobener Betrieb: „↯ 08“; im Störstellenspeicher der Comfortrol: 008)",
+      "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
+      "causes": [],
+      "remedies": [
+        "Leiterplatte Brennersteuergerät LGM 29 tauschen (Montageanleitung der Leiterplatte beachten)"
+      ],
+      "page": "28–29"
+    },
+    {
+      "code": "14",
+      "meaning": "Kein Flammensignal (angehobener Betrieb: „↯ 14“; im Störstellenspeicher der Comfortrol: 021 (so im Original; als Hex-Wert wäre es 020))",
+      "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
+      "causes": [],
+      "remedies": [
+        "Elektrischen Anschluss prüfen (S. 5)",
+        "Ionisationsstrom messen (S. 17)",
+        "Gasdruck prüfen (S. 9)",
+        "Gaskombiregler prüfen (S. 9)",
+        "Zündung und Zündbaustein prüfen (S. 79/80)",
+        "Zündelektroden prüfen (S. 14)",
+        "Kondenswasserablauf prüfen (S. 14)"
+      ],
+      "page": "28–29"
+    },
+    {
+      "code": "0A",
+      "meaning": "Grundniveau der Luftdruckschwelle in Warteposition nicht in Ordnung (angehobener Betrieb: „↯ 0A“; im Störstellenspeicher der Comfortrol: 010)",
+      "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
+      "causes": [],
+      "remedies": [
+        "Differenzdrucksensor prüfen (S. 34)"
+      ],
+      "page": "28–29"
+    },
+    {
+      "code": "0b",
+      "meaning": "Gebläse steht nach dem Heimlauf nicht still (angehobener Betrieb: „↯ 0b“; im Störstellenspeicher der Comfortrol: 011)",
+      "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
+      "causes": [],
+      "remedies": [
+        "Leiterplatte Brennersteuergerät LGM 29 tauschen (Montageanleitung der Leiterplatte beachten)"
+      ],
+      "page": "28–29"
+    },
+    {
+      "code": "0C",
+      "meaning": "Flammensignal nach dem Abschalten noch vorhanden (angehobener Betrieb: „↯ 0C“; im Störstellenspeicher der Comfortrol: 012)",
+      "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
+      "causes": [],
+      "remedies": [
+        "Gaskombiregler prüfen (S. 9)",
+        "Elektrodenblock prüfen (S. 14)",
+        "Leiterplatte Brennersteuergerät LGM 29 tauschen (Montageanleitung der Leiterplatte beachten)"
+      ],
+      "page": "28–29"
+    },
+    {
+      "code": "0d",
+      "meaning": "Gerät ist noch verriegelt (angehobener Betrieb: „↯ 0d“; im Störstellenspeicher der Comfortrol: 013)",
+      "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
+      "causes": [],
+      "remedies": [
+        "Entstörtaste einmal drücken"
+      ],
+      "page": "28–29"
+    },
+    {
+      "code": "25",
+      "meaning": "Schornsteinfeger-Prüfschalter steht bereits 30 Minuten auf Hand (angehobener Betrieb: „↯ 25“)",
+      "behavior": "Heizkessel fährt mit hoher Kesselwassertemperatur. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Schornsteinfeger-Prüfschalter auf Automatik stellen"
+      ],
+      "page": "28–29"
+    },
+    {
+      "code": "26",
+      "meaning": "Einstellmodus für obere oder untere Nenn-Wärmeleistung bereits 30 Minuten aktiv (angehobener Betrieb: „↯ 26“)",
+      "behavior": "Heizkessel fährt mit stetiger Modulation. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Betriebsprogramm-Wahlschalter auf gewünschte Betriebsart stellen bzw. Klappe der Comfortrol schließen"
+      ],
+      "page": "28–29"
+    },
+    {
+      "code": "35",
+      "meaning": "Schornsteinfeger-Prüfschalter auf Hand und Entstörtaste betätigt (angehobener Betrieb: „↯ 35“)",
+      "behavior": "Heizkessel schaltet nicht ein. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Schornsteinfeger-Prüfschalter auf Automatik stellen",
+        "Entstörtaste einmal drücken"
+      ],
+      "page": "28–29"
+    },
+    {
+      "code": "95",
+      "meaning": "Startverhinderung (angehobener Betrieb: „↯ 95“)",
+      "behavior": "Heizkessel schaltet nicht ein. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Verdrahtung prüfen"
+      ],
+      "page": "28–29"
+    },
+    {
+      "code": "51",
+      "meaning": "Auslauftemperaturfühler: Kurzschluss (Anzeige beim angehobenen Betrieb wie bei Code 50) (angehobener Betrieb: „1 ≡ 5“)",
+      "behavior": "Keine Trinkwassererwärmung. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Fühler und Verdrahtung prüfen"
+      ],
+      "page": "28–29"
+    },
+    {
+      "code": "59",
+      "meaning": "Auslauftemperaturfühler: Unterbrechung (Anzeige beim angehobenen Betrieb wie bei Code 58) (angehobener Betrieb: „≡ 5“)",
+      "behavior": "Keine Trinkwassererwärmung. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Fühler und Verdrahtung prüfen"
+      ],
+      "page": "28–29"
+    },
+    {
+      "code": "C8",
+      "meaning": "Luftdrucksensor: Unterbrechung (angehobener Betrieb: „1 ≡ C“)",
+      "behavior": "Heizkessel schaltet nicht ein. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Verdrahtung prüfen"
+      ],
+      "page": "28–29"
+    },
+    {
+      "code": "C0",
+      "meaning": "Luftdrucksensor: Kurzschluss (angehobener Betrieb: „≡ C“)",
+      "behavior": "Heizkessel schaltet nicht ein. Anzeige Brennerstörung: Aus",
+      "causes": [],
+      "remedies": [
+        "Sensor tauschen"
+      ],
+      "page": "28–29"
+    }
+  ]
+}

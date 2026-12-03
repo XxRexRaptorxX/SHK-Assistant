@@ -1,0 +1,2549 @@
+{
+  "id": "error-codes.buderus-logatherm-wlw176i-186i",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Servicehandbuch Compress 5800i/6800i AW, Logatherm WLW176i/186i (AW semi monobloc), 24.02.2023 (engl. Fassung), S. 17–55",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Buderus",
+  "deviceType": "Luft/Wasser-Wärmepumpe (Semi-Monoblock)",
+  "series": [
+    "Logatherm WLW176i",
+    "Logatherm WLW186i",
+    "Bosch Compress 5800i AW / 6800i AW (im selben Handbuch)"
+  ],
+  "controller": "Die Tabelle nennt je Störung einen Fehlercode und teils einen Anzeigecode (z. B. Anzeigecode A01, Fehlercode 810)",
+  "validity": "Servicehandbuch „AW semi monobloc“ (deutsche Übersetzung der englischen Fassung vom 24.02.2023), offizieller Download von buderus.de. Anzeigecode „--“: in der Tabelle ist kein Anzeigecode angegeben.",
+  "documents": [
+    {
+      "title": "Servicehandbuch Compress 5800i/6800i AW, Logatherm WLW176i/186i (AW semi monobloc)",
+      "number": "",
+      "edition": "24.02.2023 (engl. Fassung)",
+      "url": "https://www.buderus.de/resource/blob/43040/2eb983f5edd38723b876cf1973ad0eba/Servicehandbuch_CS_5800_6800i_AW-_Logatherm_WLW176i.pdf",
+      "pages": "17–55"
+    }
+  ],
+  "codes": [
+    {
+      "code": "A01",
+      "subCode": "810",
+      "meaning": "Warmwasser bleibt kalt (tägliche Aufheizung auf 60 °C nicht erreicht)",
+      "causes": [
+        {
+          "text": "Heißes Wasser wird ständig vom Zylinder abgezapft, sodass das System nicht mithalten kann",
+          "remedy": "Kein Handlungsbedarf; Weitere Nutzung einstellen und den täglichen Aufheizvorgang durchlaufen lassen"
+        },
+        {
+          "text": "Luft in der Heizspirale",
+          "remedy": "Die Heizspirale entlüften"
+        },
+        {
+          "text": "Der Sensor TW1 liest die falsche Temperatur aus",
+          "remedy": "Den Temperatursensor von der XCU- THH-Platine trennen und den gemessenen Wert auslesen; Sensor wenn nötig ersetzen"
+        },
+        {
+          "text": "Warmwassersensor ist falsch platziert oder hat sich vom Zylinder gelöst",
+          "remedy": "Sensorposition überprüfen und ggf. anpassen"
+        },
+        {
+          "text": "Die Rohrleitungen am DHW sind nicht richtig angeschlossen",
+          "remedy": "Die problematische Rohrverbindung instandsetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "17"
+    },
+    {
+      "code": "A01",
+      "subCode": "1010",
+      "meaning": "Keine Kommunikation über den EMS-BUS",
+      "causes": [
+        {
+          "text": "Fehlerhafte Verbindung des EMS-Kabels",
+          "remedy": "Überprüfen, ob alle EMS-Bus-Kabel richtig verbunden sind"
+        },
+        {
+          "text": "Defekte EMS-Bus-Verkabelung",
+          "remedy": "Erweiterungsmodule vom EMS-Bus trennen und das System neu starten; Überprüfen, ob die Fehlerursache im Modul oder im Kabel zu finden ist"
+        }
+      ],
+      "remedies": [],
+      "page": "17"
+    },
+    {
+      "code": "A01",
+      "subCode": "1017",
+      "meaning": "Hinweis: Betriebsdruck zu niedrig",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Das Heizsystem wurde entlüftet ohne den Wasserstand danach wieder anzupassen",
+          "remedy": "Das System bis zu einem passenden Druck auffüllen"
+        },
+        {
+          "text": "Im Ausdehnungsgefäß herrscht kein Vorfülldruck mehr",
+          "remedy": "Ein Ausdehnungsgefäß ist nicht vollständig diffusionsdicht und kann über einen gewissen Zeitraum kleinere Mengen an Druck verlieren; Eine geringe Menge Wasser aus dem Heizsystem ablassen und den Vorfülldruck am Ausdehnungsgefäß messen; Ein Druckverlust kleiner als 2% im Monat wird nicht von der Garantie abgedeckt; Definierten Vorfülldruck im Expansionsgefäß herstellen; Das System dann wiederauffüllen und entlüften"
+        },
+        {
+          "text": "Ausdehnungsgefäß ist für das System zu klein gewählt",
+          "remedy": "Das Ausdehnungsgefäß muss dazu in der Lage sein, die Ausdehnung des gesamtem Heizsystems aufzunehmen; Wenn das integrierte Ausdehnungsgefäß für das Heizszstem zu klein ist, muss ein zusätzliches externes Ausdehnungsgefäß montiert werden"
+        },
+        {
+          "text": "Heizungsüberdruckventil nicht dicht",
+          "remedy": "Überdruckventil ersetzen"
+        },
+        {
+          "text": "Leck im Heizsystem",
+          "remedy": "Leck lokalisieren und verschließen"
+        },
+        {
+          "text": "Schmutzablagerungen am Prüfpunkt im Drucksensor",
+          "remedy": "Drucksensor ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "18"
+    },
+    {
+      "code": "A01",
+      "subCode": "2971",
+      "meaning": "Betriebsdruck zu niedrig",
+      "causes": [
+        {
+          "text": "Das Heizsystem wurde entlüftet ohne den Wasserstand danach wieder anzupassen",
+          "remedy": "Das System bis zu einem passenden Druck auffüllen"
+        },
+        {
+          "text": "Im Expansionsgefäß herrscht kein Vorfülldruck mehr",
+          "remedy": "Ein Ausdehnungsgefäß ist nicht vollständig diffusionsdicht und kann über einen gewissen Zeitraum kleinere Mengen an Druck verlieren; Eine geringe Menge Wasser aus dem Heizsystem ablassen und den Vorfülldruck am Expansionsgefäß messen; Ein Druckverlust kleiner als 2% im Monat wird nicht von der Garantie abgedeckt; Definierten Vorfülldruck im Ausdehnungsgefäß herstellen; Das System dann wiederauffüllen und entlüften"
+        },
+        {
+          "text": "Expansionsgefäß ist für das System zu klein gewählt",
+          "remedy": "Das Ausdehnungsgefäß muss dazu in der Lage sein, die Ausdehnung des gesamtem Heizsystems aufzunehmen; Wenn das integrierte Ausdehnungsgefäß für das Heizszstem zu klein ist, muss ein zusätzliches externes Ausdehnungsgefäß montiert werden"
+        },
+        {
+          "text": "Heizungsüberdruckventil nicht dicht",
+          "remedy": "Überdruckventil ersetzen"
+        },
+        {
+          "text": "Leck im Heizsystem",
+          "remedy": "Leck lokalisieren und verschließen"
+        },
+        {
+          "text": "Schmutzablagerungen am Prüfpunkt im Drucksensor",
+          "remedy": "Drucksensor ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "19"
+    },
+    {
+      "code": "--",
+      "subCode": "5100",
+      "meaning": "4-Wege-Ventil schaltet nicht in Kühl- bzw. Abtaubetrieb um",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Fehlerhafte Messung oder fehlerhafte Positionierung des Temperatursensors",
+          "remedy": "Position des Temperatursensors überprüfen; Die Temperaturmessungen jedes sensors mit denen eines externen Sensors vergleichen; Sollte die Messung falsch sein, den entsprechenden Sensor ersetzen"
+        },
+        {
+          "text": "Defekte Magnetspule am 4-Wege-Ventil oder fehlerhafte Kabelverbindung",
+          "remedy": "Den Widerstand der Magnetenspule messen; Es ist ein Widerstand von 1,3-1,5 kOhm zu erwarten; Weicht er stark von diesem empfohlenen Wert ab, ersetzen Sie die Magnetspule"
+        },
+        {
+          "text": "Die Verbindung zwischen XCU-SRH- Platine und dem 4-Wege-Ventil hat Unterbrechungen oder es wird kein Signal von der XCU-SRH-Platine gesendet",
+          "remedy": "Funktionstest der Wärmepume aktivieren; Überprüfen, ob das Steuersignal an der Anschlussklemme VR4 während des Prüfzyklus zwischen 0 und 230 VAC wechselt"
+        },
+        {
+          "text": "Festsitzendes oder defektes Ventil",
+          "remedy": "4-Wege-Ventil austauschen"
+        },
+        {
+          "text": "Der Verdichter kann keinen ausreichenden Kühlmittelmassenstrom liefern um das korrekte Schalten des 4- Wege-Ventils zu ermöglichen",
+          "remedy": "Druckdifferenz im Kältemittelkreislauf bei laufendem Verdichter prüfen; Bei einem Defekt den Verdichter austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "20"
+    },
+    {
+      "code": "--",
+      "subCode": "5101",
+      "meaning": "4-Wege-Ventil schaltet nicht in Heizbetrieb um",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Fehlerhafte Messung oder fehlerhafte Positionierung des Temperatursensors",
+          "remedy": "Position des Temperatursensors überprüfen; Die Temperaturmessungen jedes Sensors mit denen eines externen sensors vergleichen; Sollte die Messung falsch sein, den entsprechenden Sensor ersetzen"
+        },
+        {
+          "text": "Defekte Magnetspule am 4-Wege-Ventil",
+          "remedy": "Den Widerstand der Magnetenspule messen; Es ist ein Widerstand von 1,3-1,5 kOhm zu erwarten; Weicht er stark von diesem empfohlenen Wert ab, ersetzen Sie die Magnetspule"
+        },
+        {
+          "text": "Die Verbindung zwischen XCU-SRH- Platine und dem 4-Wege-Ventil hat Unterbrechungen oder es wird kein Signal von der XCU-SRH-Platine gesendet",
+          "remedy": "Funktionstest der Wärmepume aktivieren; Überprüfen, ob das Steuersignal an der Anschlussklemme VR4 während des Prüfzyklus zwischen 0 und 230 VAC wechselt"
+        },
+        {
+          "text": "Festsitzendes oder defektes Ventil",
+          "remedy": "4-Wege-Ventil austauschen"
+        },
+        {
+          "text": "Der Verdichter kann keinen ausreichenden Kühlmittelmassenstrom liefern um das korrekte Schalten des 4- Wege-Ventils zu ermöglichen",
+          "remedy": "Druckdifferenz im Kältemittelkreislauf bei laufendem Verdichter prüfen; Bei einem Defekt den Verdichter austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "20"
+    },
+    {
+      "code": "--",
+      "subCode": "5102",
+      "meaning": "Druck am Hochdrucksensor JR1 zu hoch",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Verschmutzung im Systemfilter oder im Filterkugelhahn SC1",
+          "remedy": "Den Filter reinigen"
+        },
+        {
+          "text": "Schlechte Zirkulation im Heiz- /Kühlsystem",
+          "remedy": "Ausreichenden Durchfluss sicherstellen"
+        },
+        {
+          "text": "Luft im Heiz-/Kühlsystem",
+          "remedy": "Heiz-/Kühlsystem entlüften; Wasserstand wenn nötig berichtigen"
+        }
+      ],
+      "remedies": [],
+      "page": "21"
+    },
+    {
+      "code": "--",
+      "subCode": "5103",
+      "meaning": "Druck am Hochdrucksensor JR1 wiederholt zu hoch",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Verschmutzung im Systemfilter oder im Filterkugelhahn SC1",
+          "remedy": "Den Filter reinigen"
+        },
+        {
+          "text": "Schlechte Zirkulation im Heiz- /Kühlsystem",
+          "remedy": "Ausreichenden Durchfluss sicherstellen"
+        },
+        {
+          "text": "Luft im Heiz-/Kühlsystem",
+          "remedy": "Heiz-/Kühlsystem entlüften; Wasserstand wenn nötig berichtigen"
+        },
+        {
+          "text": "Fehlerhafte Messung an den Temperatursensoren TC3, TC0, T0 oder TR6",
+          "remedy": "Die Messung jedes Temperatursensors in der HMI mit der Messung eines externen sensors vergleichen; Den Sensor wenn nötig austauschen"
+        },
+        {
+          "text": "Das Umschaltventil VW1 schaltet nicht von der Warmwasserbereitung auf das Heiz-/Kühlsystem um",
+          "remedy": "Das Ventil VW1 manuell über das HMI ansteuern und überprüfen, ob das Ventil vom Heizmodus in den DHW-Modus und zurück schaltet"
+        },
+        {
+          "text": "VW1 erhält kein Signal von der XCU- SRH-Platine",
+          "remedy": "Das Ventil VW1 manuell über das HMI ansteuern und überprüfen, ob das VW1- Signal zwischen 0 VAC (im Heiz- /Kühlmodus) und 230 VAC (im DHW- Modus) wechselt. Fehlt das Signal ist die XCU-SRH-Platine zu ersetzen; Ist ein Signal vorhanden, aber das Ventil bewegt sich nicht, ist das Ventil zu ersetzen"
+        },
+        {
+          "text": "Umwälzpumpe PC0 ist defekt",
+          "remedy": "Es ist wahrscheinlich, dass in diesem Fall ein Alarm durch die Umwälzpumpe ausgelöst wird, welche Hinweise auf die Fehlerursache gibt"
+        }
+      ],
+      "remedies": [],
+      "page": "21"
+    },
+    {
+      "code": "--",
+      "subCode": "5104",
+      "meaning": "Temperatur am Heißgasfühler TR6 zu hoch",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Fehlerhafte Messung vom Temperatursensor TR6",
+          "remedy": "Ein Thermometer verwenden, um die korrekte Funktion des Temperatursensors sicherzustellen"
+        },
+        {
+          "text": "Die Überhitzung des Ansauggases ist zu hoch",
+          "remedy": "Ein Thermometer und ein Manometer verwenden, um die korrekte Funktion des Sensors sicherzustellen"
+        },
+        {
+          "text": "Schlechtes Kontrollsignals zwischen XCU- SRH und EEV VR1 aufgrund unzureichender Verbindung",
+          "remedy": "Korrekte Verbindung sicherstellen"
+        },
+        {
+          "text": "Sollten weder JR0 noch TR5 fehlerhaft sein, könnte ein nicht richtig regulierendes EEV VR1 die Ursache sein",
+          "remedy": "Einen Magnet verwenden, um die Position des EEV während des Betriebs manuell zu verändern; So kann sichergestellt werden, dass das Ventil nicht festsitzt"
+        }
+      ],
+      "remedies": [],
+      "page": "22"
+    },
+    {
+      "code": "--",
+      "subCode": "5105",
+      "meaning": "Temperatur am Heißgasfühler TR6 wiederholt zu hoch",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Fehlerhafte Messung vom Temperatursensor TR6",
+          "remedy": "Ein Thermometer verwenden, um die korrekte Funktion des Temperatursensors sicherzustellen; Sensor wenn nötig ersetzen"
+        },
+        {
+          "text": "Die Überhitzung des Ansauggases ist zu hoch",
+          "remedy": "Ein Thermometer und ein Manometer verwenden, um die korrekte Funktion des Sensors sicherzustellen; Sensor wenn nötig ersetzen"
+        },
+        {
+          "text": "Schlechtes Kontrollsignals zwischen XCU- SRH und EEV VR1 aufgrund unzureichender Verbindung",
+          "remedy": "Korrekte Verbindung sicherstellen"
+        },
+        {
+          "text": "Sollten weder JR0 noch TR5 fehlerhaft sein, könnte ein nicht richtig regulierendes EEV VR1 die Ursache sein",
+          "remedy": "Einen Magnet verwenden, um die Position des EEV während des Betriebs manuell zu verändern; So kann sichergestellt werden, dass das Ventil nicht festsitzt; VR1 wenn nötig ersetzen"
+        },
+        {
+          "text": "Fehlendes Kältemittel, entweder aufgrund eines ungenügenden Füllstandes oder eines Lecks",
+          "remedy": "Falls nötg undichte Stelle lokalisieren und abdichten; Kältemittel wiederauffüllen"
+        }
+      ],
+      "remedies": [],
+      "page": "22"
+    },
+    {
+      "code": "--",
+      "subCode": "5106",
+      "meaning": "Lufteintrittsfühler TL2 (Verdampfer): Signal außerhalb des zulässigen Bereichs",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Defekter Sensor, gebrochenes/kurzgeschlossenes Sensorkabel oder schlechte Verbindung zur XCU-SRH-Platine",
+          "remedy": "Korrekte Verbindung herstellen; Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen; Sensor wenn nötig ersetzen"
+        },
+        {
+          "text": "Fehlerhafte Signalauswertung in der XCU- SRH-Platine",
+          "remedy": "Wenn sichergestellt wurde, dass der Sensor funktioniert und richtig verbunden ist, der Fehler aber weiterhin besteht, ist die XCU-SRH-Platine auszutauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "23"
+    },
+    {
+      "code": "--",
+      "subCode": "5107",
+      "meaning": "Fühler TA4 (Kondensatwanne): Signal außerhalb des zulässigen Bereichs",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Defekter Sensor, gebrochenes/kurzgeschlossenes Sensorkabel oder schlechte Verbindung zur XCU-SRH-Platine",
+          "remedy": "Korrekte Verbindung herstellen; Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen; Sensor wenn nötig ersetzen"
+        },
+        {
+          "text": "Fehlerhafte Signalauswertung in der XCU- SRH-Platine",
+          "remedy": "Wenn sichergestellt wurde, dass der Sensor funktioniert und richtig verbunden ist, der Fehler aber weiterhin besteht, ist die XCU-SRH-Platine auszutauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "23"
+    },
+    {
+      "code": "--",
+      "subCode": "5108",
+      "meaning": "Fühler TR1 (Kompressor): Signal außerhalb des zulässigen Bereichs",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Defekter Sensor, gebrochenes/kurzgeschlossenes Sensorkabel oder schlechte Verbindung zur XCU-SRH-Platine",
+          "remedy": "Korrekte Verbindung herstellen; Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "23"
+    },
+    {
+      "code": "--",
+      "subCode": "5109",
+      "meaning": "Fühler TR1 (Kompressor): Signal wiederholt außerhalb des zulässigen Bereichs",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Defekter Sensor, gebrochenes/kurzgeschlossenes Sensorkabel oder schlechte Verbindung zur XCU-SRH-Platine",
+          "remedy": "Korrekte Verbindung herstellen; Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen; Sensor wenn nötig ersetzen"
+        },
+        {
+          "text": "Fehlerhafte Signalauswertung in der XCU- SRH-Platine",
+          "remedy": "Wenn sichergestellt wurde, dass der Sensor funktioniert und richtig verbunden ist, der Fehler aber weiterhin besteht, ist die XCU-SRH-Platine auszutauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "23"
+    },
+    {
+      "code": "--",
+      "subCode": "5110",
+      "meaning": "Fühler TR3 (Kondensatleitung, Heizbetrieb): Signal außerhalb des zulässigen Bereichs",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Defekter Sensor TR3, gebrochenes/kurzgeschlossenes Sensorkabel oder schlechte Verbindung zur XCU-SRH-Platine",
+          "remedy": "Korrekte Verbindung herstellen; Falls der Versuch nicht erfolgreich sein sollte, den Sensor TR3 von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen; Sensor TR3 wenn nötig ersetzen"
+        },
+        {
+          "text": "Fehlerhafte Signalauswertung in der XCU- SRH-Platine",
+          "remedy": "Wenn sichergestellt wurde, dass der Sensor TR3 funktioniert und richtig verbunden ist, der Fehler aber weiterhin besteht, ist die XCU-SRH-Platine auszutauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "24"
+    },
+    {
+      "code": "--",
+      "subCode": "5111",
+      "meaning": "Fühler TC3 (Verflüssiger): Signal außerhalb des zulässigen Bereichs",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Defekter Sensor, gebrochenes/kurzgeschlossenes Sensorkabel oder schlechte Verbindung zur XCU-SRH-Platine",
+          "remedy": "Korrekte Verbindung herstellen; Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "24"
+    },
+    {
+      "code": "--",
+      "subCode": "5112",
+      "meaning": "Fühler TR4 (Kondensatleitung, Kühlbetrieb): Signal außerhalb des zulässigen Bereichs",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Defekter Sensor TR4, gebrochenes/kurzgeschlossenes Sensorkabel oder schlechte Verbindung zur XCU-SRH-Platine",
+          "remedy": "Korrekte Verbindung herstellen; Falls der Versuch nicht erfolgreich sein sollte, den Sensor TR4 von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen; Sensor TR4 wenn nötig ersetzen"
+        },
+        {
+          "text": "Fehlerhafte Signalauswertung in der XCU- SRH-Platine",
+          "remedy": "Wenn sichergestellt wurde, dass der Sensor TR4 funktioniert und richtig verbunden ist, der Fehler aber weiterhin besteht, ist die XCU-SRH-Platine auszutauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "24"
+    },
+    {
+      "code": "--",
+      "subCode": "5113",
+      "meaning": "Fühler TR5 (Saugseite Kompressor): Signal außerhalb des zulässigen Bereichs",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Defekter Sensor, gebrochenes/kurzgeschlossenes Sensorkabel oder schlechte Verbindung zur XCU-SRH-Platine",
+          "remedy": "Korrekte Verbindung herstellen; Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen; Sensor wenn nötig ersetzen"
+        },
+        {
+          "text": "Fehlerhafte Signalauswertung in der XCU- SRH-Platine",
+          "remedy": "Wenn sichergestellt wurde, dass der Sensor funktioniert und richtig verbunden ist, der Fehler aber weiterhin besteht, ist die XCU-SRH-Platine auszutauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "24"
+    },
+    {
+      "code": "--",
+      "subCode": "5114",
+      "meaning": "Fühler TR6 (Austritt Kompressor): Signal außerhalb des zulässigen Bereichs",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Defekter Sensor, gebrochenes/kurzgeschlossenes Sensorkabel oder schlechte Verbindung zur XCU-SRH-Platine",
+          "remedy": "Korrekte Verbindung herstellen; Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen; Sensor wenn nötig ersetzen"
+        },
+        {
+          "text": "Fehlerhafte Signalauswertung in der XCU- SRH-Platine",
+          "remedy": "Wenn sichergestellt wurde, dass der Sensor funktioniert und richtig verbunden ist, der Fehler aber weiterhin besteht, ist die XCU-SRH-Platine auszutauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "25"
+    },
+    {
+      "code": "--",
+      "subCode": "5115",
+      "meaning": "Niederdrucksensor JR0: Signal außerhalb des zulässigen Bereichs",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Die Verbindung zwischen XCU-SRH- Platine und dem Sensor JR0 hat Unterbrechungen",
+          "remedy": "Korrekte Verbindung gewährleisten"
+        }
+      ],
+      "remedies": [],
+      "page": "25"
+    },
+    {
+      "code": "--",
+      "subCode": "5116",
+      "meaning": "Niederdrucksensor JR0: Signal wiederholt außerhalb des zulässigen Bereichs",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Die Verbindung zwischen XCU-SRH- Platine und dem Sensor JR0 hat Unterbrechungen",
+          "remedy": "Korrekte Verbindung gewährleisten"
+        },
+        {
+          "text": "Gebrochenes oder kurzgeschlossenes Kabel zwischen XCU-SRH-Platine und Drucksensor JR0",
+          "remedy": "Reparieren oder ersetzen"
+        },
+        {
+          "text": "Defekte XCU-SRH-Platine",
+          "remedy": "XCU-THH sendet 5 VDC an JR0 und empfängt eine niedrigere Spannung zurück; Dieses Signal darf nie unter 0,5 VDC fallen; Wenn die Spannung von XCU-THH 5 VDC beträgt und JR0 im zulässigen Bereich {0,5 ... 4,5} VDC liegt und der Alarm weiterhin besteht, ist die XCU-SRH-Platine auszutauschen"
+        },
+        {
+          "text": "Defekter Niederdrucksensor JR0",
+          "remedy": "Sollte die Spannung von JR0 niedriger als 0.5 VDC liegen, ist JR0 zu ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "25"
+    },
+    {
+      "code": "--",
+      "subCode": "5117",
+      "meaning": "Hochdrucksensor JR1: Signal außerhalb des zulässigen Bereichs",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Vorübergehender Fehler im Hochdrucksensor JR1 oder in der XCU- SRH-Platine",
+          "remedy": "Kein Handlungsbedarf; Sollte der Fehler weiterhin bestehen, wird dies den Fehlercode 5118 zur Folge haben, welcher das Ersetzen eines Bauteils nötig machen könnte"
+        }
+      ],
+      "remedies": [],
+      "page": "25"
+    },
+    {
+      "code": "--",
+      "subCode": "5118",
+      "meaning": "Hochdrucksensor JR1: Signal wiederholt außerhalb des zulässigen Bereichs",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Defekte XCU-SRH-Platine",
+          "remedy": "XCU-THH sendet 5 VDC an JR1 und empfängt eine niedrigere Spannung zurück; Dieses Signal darf nie 4,5 VDC übersteigen; Wenn die Spannung von XCU-THH 5 VDC beträgt und JR1 im zulässigen Bereich {0,5 ... 4,5} VDC liegt und der Alarm weiterhin besteht, ist die XCU-SRH-Platine auszutauschen"
+        },
+        {
+          "text": "Defekter Niederdrucksensor JR1",
+          "remedy": "Sollte die Spannung von JR1 höher als 4.5 VDC liegen, ist JR1 zu ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "26"
+    },
+    {
+      "code": "--",
+      "subCode": "5119",
+      "meaning": "Inverter: Überstrom",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Kurzgeschlossene Verkabelung zwischen dem Wechselrichter und dem Verdichter",
+          "remedy": "Verkabelung zwischen Wechselrichter und Verdichter überprüfen"
+        },
+        {
+          "text": "Verdichter ist blockiert",
+          "remedy": "Den Druck im Kältemittelkreislauf ausgleichen und einen Neustart versuchen"
+        }
+      ],
+      "remedies": [],
+      "page": "26"
+    },
+    {
+      "code": "--",
+      "subCode": "5120",
+      "meaning": "Inverter: Überstrom",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Gebrochene/kurzgeschlossene Verkabelung zwischen dem Wechselrichter und dem Verdichter",
+          "remedy": "Verkabelung zwischen Wechselrichter und Verdichter überprüfen"
+        },
+        {
+          "text": "Verdichter ist blockiert",
+          "remedy": "Den Druck im Kältemittelkreislauf ausgleichen und einen Neustart versuchen"
+        },
+        {
+          "text": "Erdungsfehler im Verdichter",
+          "remedy": "Den Wiederstand zwischen Verdichterwindungen und Erde messen; Der Wert sollte größer als 10 kOhm sein"
+        },
+        {
+          "text": "Kurzgeschlossene Motorwindung im Verdichter",
+          "remedy": "Den Widerstand zwischen den Wicklungen messen; Es ist zu erwarten, dass die Widerstandswerte sehr klein sind; Der Widerstand zwischen den Leitungen beträgt 0,502 Ohm bei 20°C (der Widerstand variiert mit der Temperatur); Bei der Messung auf gute Anschlussflächen und auf eine ausreichende Genauigkeit der Prüfgeräte achten"
+        },
+        {
+          "text": "Verdichter ist blockiert",
+          "remedy": "Wenn der Druckausgleich durchgeführt wurde und die elektrischen Messungen keinen Fehler anzeigten, der Kompressor sich aber immer noch nicht starten lässt, den Kompressor ersetzen"
+        },
+        {
+          "text": "Defekter Wechselrichter",
+          "remedy": "Wenn der Fehlercode immer wieder auftritt und die anderen möglichen Ursachen bereits geprüft wurden, den Wechselrichter ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "26"
+    },
+    {
+      "code": "--",
+      "subCode": "5121",
+      "meaning": "Steuerungsfehler am Kompressor",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Hohes Drehmoment am Verdichter",
+          "remedy": "Bei sporadischem Auftreten der Meldung starten Sie das Gerät neu; Weitere Maßnahmen sind nur erforderlich, wenn das Problem immer wieder auftritt. (s. Fehlercode 5122 für weitere Informationen)"
+        }
+      ],
+      "remedies": [],
+      "page": "27"
+    },
+    {
+      "code": "--",
+      "subCode": "5122",
+      "meaning": "Steuerungsfehler am Kompressor",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Gebrochene/kurzgeschlossene Verbindung zwischen dem Wechselrichter und dem Verdichter",
+          "remedy": "Verbindung überprüfen"
+        },
+        {
+          "text": "Gebrochene oder kurzgeschlossene Windung im Verdichter",
+          "remedy": "Den Widerstand zwischen den Wicklungen des Verdichters und der Erde messen; Wenn der Widerstand < 10 kOhm ist, den Verdichter ersetzen"
+        },
+        {
+          "text": "Festsitzender Rotor im Verdichter",
+          "remedy": "Sollten alle der oben genannten Möglichkeiten fehlgeschlagen sein, kann ein zu hohes Drehmoment bzw. ein festsitzender Rotor einen Austausch des Verdichters rechtfertigen"
+        },
+        {
+          "text": "Defekter Wechselrichter",
+          "remedy": "Wechselrichter ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "27"
+    },
+    {
+      "code": "--",
+      "subCode": "5123",
+      "meaning": "Stromaufnahme des Kompressors zu hoch",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Hohes Drehmoment am Verdichter",
+          "remedy": "Bei sporadischem Auftreten der Meldung starten Sie das Gerät neu; Weitere Maßnahmen sind nur erforderlich, wenn das Problem immer wieder auftritt. (s. Fehlercode 5124 für weitere Informationen)"
+        }
+      ],
+      "remedies": [],
+      "page": "27"
+    },
+    {
+      "code": "--",
+      "subCode": "5124",
+      "meaning": "Stromaufnahme des Kompressors zu hoch",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Gebrochene oder kurzgeschlossene Windung im Verdichter",
+          "remedy": "Den Widerstand zwischen den Wicklungen des Verdichters und der Erde messen; Wenn der Widerstand < 10 kOhm ist, den Verdichter ersetzen"
+        },
+        {
+          "text": "Festsitzender Rotor im Verdichter",
+          "remedy": "Sollten alle der oben genannten Möglichkeiten fehlgeschlagen sein, kann ein zu hohes Drehmoment bzw. ein festsitzender Rotor einen Austausch des Verdichters rechtfertigen"
+        },
+        {
+          "text": "Defekter Wechselrichter",
+          "remedy": "Wechselrichter ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "27"
+    },
+    {
+      "code": "--",
+      "subCode": "5125",
+      "meaning": "Inverter: Überstrom",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Vorübergehende Überlast oder Überwachungsfehler im Wechselrichter",
+          "remedy": "Die Stromversorgung aus- und wieder einschalten und einen neuen Startversuch durchführen"
+        }
+      ],
+      "remedies": [],
+      "page": "27"
+    },
+    {
+      "code": "--",
+      "subCode": "5126",
+      "meaning": "Inverter: Überstrom",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Defekter Wechselrichter",
+          "remedy": "Wechselrichter ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "28"
+    },
+    {
+      "code": "--",
+      "subCode": "5127",
+      "meaning": "Inverter zu heiß",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Die Kühlung des Wechselrichters kann eingeschränkt sein, weil der Luftkanal des ODU blockiert oder durch Ablagerungen verschmutzt ist",
+          "remedy": "Sicherstellen, dass genug Luft durch den Luftkanal strömen kann; Kühlkörper an der Unterseite des Wechselrichters reinigen, falls erforderlich"
+        }
+      ],
+      "remedies": [],
+      "page": "28"
+    },
+    {
+      "code": "--",
+      "subCode": "5128",
+      "meaning": "Inverter wiederholt zu heiß",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Die Kühlung des Wechselrichters kann eingeschränkt sein, weil der Luftkanal des ODU blockiert oder durch Ablagerungen verschmutzt ist",
+          "remedy": "Sicherstellen, dass genug Luft durch den Luftkanal strömen kann; Kühlkörper an der Unterseite des Wechselrichters reinigen, falls erforderlich"
+        },
+        {
+          "text": "Der Lüfter läuft nicht",
+          "remedy": "Überprüfen, ob Verunreinigungen die Drehung der Lüfterflügel blockieren könnten; Spannungsversorgung und Signalverkabelung prüfen; Den Lüfter durch manuelles Starten überprüfen"
+        },
+        {
+          "text": "Defekter Wechselrichter, d.h. die interne Temperaturüberwachung überschätzt die Temperatur",
+          "remedy": "Wechselrichter ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "28"
+    },
+    {
+      "code": "--",
+      "subCode": "5129",
+      "meaning": "Inverter falsch parametriert",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Die weitaus wahrscheinlichste Ursache ist, dass die XCU-SRH-Platine eine SW für ein anderes Wärmepumpenmodell/eine andere Größe enthält",
+          "remedy": "Sicherstellen, dass die richtige XCU-SRH- Software für diese spezifische Wärmepumpe installiert wurde"
+        },
+        {
+          "text": "Es wurde der falsche Wechselrichter installiert oder der Wechselrichter ist defekt",
+          "remedy": "Den Wechselrichter ersetzen, falls es sich um den falschen Typ für diese spezifische Wärmepumpe handelt"
+        },
+        {
+          "text": "Es wurde das falsche Verdichtermodell auf der ODU installiert",
+          "remedy": "Sicherstellen, dass der richtige Verdichter installiert ist"
+        }
+      ],
+      "remedies": [],
+      "page": "28"
+    },
+    {
+      "code": "--",
+      "subCode": "5130",
+      "meaning": "Sicherheitskette des Inverters unterbrochen",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Der thermische Wächter FE3 auf dem Verdichter ist nicht richtig verbunden oder defekt",
+          "remedy": "Verbindung und Funktion des thermischen Wächters überprüfen"
+        },
+        {
+          "text": "Hochdruckschalter MR1 im Kältemittelkreislauf ist nicht richtig verbunden oder defekt",
+          "remedy": "Verbindung und Funktion des Hochdruckschalters MR1 überprüfen"
+        },
+        {
+          "text": "Kein oder schlechter Durchfluss durch den Plattenwärmetauscher im Kältemittelkreislauf",
+          "remedy": "Ausreichenden Durchfluss sicherstellen"
+        },
+        {
+          "text": "Falscher Messwert des Heißgastemperatursensor TR6 am Verdichterausgang",
+          "remedy": "Die tatsächliche Heißgastemperatur mit einem externen Thermometer messen und den Wert mit dem vom HMI angezeigten Wert vergleichen; TR6 falls erforderlich ersetzen"
+        },
+        {
+          "text": "Das Kabel zum Expansionsventil VR1 hat eine schlechte Verbindung",
+          "remedy": "Die Verbindung von VR1 überprüfen"
+        },
+        {
+          "text": "Festsitzendes Expansionsventil VR1",
+          "remedy": "Die Funktion von VR1 überprüfen"
+        },
+        {
+          "text": "Das Signalkabel zum 4-Wege-Ventil VR4 hat eine schlechte Verbindung",
+          "remedy": "Die Kabelverbindung überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "29"
+    },
+    {
+      "code": "--",
+      "subCode": "5131",
+      "meaning": "Sicherheitskette des Inverters unterbrochen",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Der thermische Wächter FE3 auf dem Verdichter ist nicht richtig verbunden oder defekt",
+          "remedy": "Verbindung und Funktion des thermischen Wächters überprüfen"
+        },
+        {
+          "text": "Hochdruckschalter MR1 im Kältemittelkreislauf ist nicht richtig verbunden oder defekt",
+          "remedy": "Verbindung und Funktion des Hochdruckschalters MR1 überprüfen"
+        },
+        {
+          "text": "Kein oder schlechter Durchfluss durch den Plattenwärmetauscher im Kältemittelkreislauf",
+          "remedy": "Ausreichenden Durchfluss sicherstellen"
+        },
+        {
+          "text": "Falscher Messwert des Heißgastemperatursensors TR6 am Verdichterausgang",
+          "remedy": "Die tatsächliche Heißgastemperatur mit einem externen Thermometer messen und den Wert mit dem vom HMI angezeigten Wert vergleichen; TR6 falls erforderlich ersetzen"
+        },
+        {
+          "text": "Das Kabel zum Expansionsventil VR1 hat eine schlechte Verbindung",
+          "remedy": "Die Verbindung von VR1 überprüfen"
+        },
+        {
+          "text": "Festsitzendes Expansionsventil VR1",
+          "remedy": "Die Funktion von VR1 überprüfen"
+        },
+        {
+          "text": "Das Signalkabel zum 4-Wege-Ventil VR4 hat eine schlechte Verbindung",
+          "remedy": "Die Kabelverbindung überprüfen"
+        },
+        {
+          "text": "Festsitzendes Expansionsventil VR1",
+          "remedy": "Die Funktion von VR1 überprüfen"
+        },
+        {
+          "text": "Festsitzender Rotor im Verdichter",
+          "remedy": "Den Druck im Kältemittelkreislauf ausgleichen lassen und einen neuen Startversuch unternehmen; Wenn der Rotor immer noch blockiert ist, den Verdichter ersetzen"
+        },
+        {
+          "text": "Das 4-Wege-Ventil VR4 im Kältemittelkreislauf ist defekt",
+          "remedy": "Replace 4-way valve VR4"
+        },
+        {
+          "text": "Interner Fehler im Wechselrichter, d.h. die Überwachung des STO-Eingangs erkennt fälschlicherweise einen offenen Stromkreis, obwohl der Stromkreis eigentlich geschlossen ist",
+          "remedy": "Wechselrichter ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "30"
+    },
+    {
+      "code": "--",
+      "subCode": "5132",
+      "meaning": "Interner Inverterfehler",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Interner Fehler im Programmablauf des Wechselrichters im ODU",
+          "remedy": "Wechselrichter ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "31"
+    },
+    {
+      "code": "--",
+      "subCode": "5134",
+      "meaning": "Kommunikationsfehler des Inverters",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Fehlerhafte Modbus-Kabelverbindung zwischen XCU-SRH und Wechselrichter",
+          "remedy": "Anschlussstecker an XCU-SRH-Platine und Wechselrichter prüfen und wieder einstecken; Wenn der Fehler weiterhin besteht, das Modbus-Kabel ersetzen"
+        },
+        {
+          "text": "Internal Fehler in der XCU-SRH-Platine, im Bezug auf die Modbus-Kommunikation",
+          "remedy": "XCU-SRH ersetzen"
+        },
+        {
+          "text": "Fehlerhafte Modbus-Kabelverbindung zwischen XCU-SRH und Lüfter",
+          "remedy": "Anschlussstecker an XCU-SRH-Platine und Lüfter prüfen und wieder einstecken; Wenn der Fehler weiterhin besteht, das Modbus-Kabel ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "31"
+    },
+    {
+      "code": "--",
+      "subCode": "5135",
+      "meaning": "Unterspannung der Inverter-Stromversorgung",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Fehlerhafte Spannungsversorgung am Wechselrichter",
+          "remedy": "Korrekte Verbindung sicherstellen"
+        },
+        {
+          "text": "Bleibt der Alarm bestehen, kann die Ursache eine gelegentlich zu geringe Spannung des Stromnetzes sein",
+          "remedy": "An den Energieversorger wenden und eine protokollierte Messung der Spannung durchführen; Das Abtastintervall muss kürzer sein als die für diesen Alarm festgelegte Verzögerung"
+        }
+      ],
+      "remedies": [],
+      "page": "31"
+    },
+    {
+      "code": "--",
+      "subCode": "5136",
+      "meaning": "Überspannung der Inverter-Stromversorgung",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Vorübergehender Spannungsstoß von mehr als 30 s in der Elektroinstallation",
+          "remedy": "An den Energieversorger wenden und eine protokollierte Messung der Spannung durchführen; Das Abtastintervall muss kürzer sein als die für diesen Alarm festgelegte Verzögerung"
+        }
+      ],
+      "remedies": [],
+      "page": "31"
+    },
+    {
+      "code": "--",
+      "subCode": "5137",
+      "meaning": "Phasenüberwachung hat ausgelöst",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Eine Phase fehlt",
+          "remedy": "Die Spannung zwischen jeder Phase und dem Nullleiter messen; Sicherstellen, dass die Verbindungen zum Wechselrichter in Ordnung sind"
+        },
+        {
+          "text": "Phasenfolge ist vertauscht",
+          "remedy": "Zwei beliebige der drei Phasen am Wechselrichter vertauschen (Jede Paarung ist möglich - L1 und L2, oder L2 und L3, oder L1 und L3.)"
+        }
+      ],
+      "remedies": [],
+      "page": "31"
+    },
+    {
+      "code": "--",
+      "subCode": "5138",
+      "meaning": "Fehler am Gebläse der Wärmepumpe",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Der Lüfter im ODU ist mechanisch blockiert und/oder überhitzt",
+          "remedy": "Alle Verunreinigungen entfernen, die die Drehung der Lüfterflügel blockieren könnten"
+        },
+        {
+          "text": "Schlechte Modbus-Signalverbindung zwischen XCU-SRH-Platine and Lüfter",
+          "remedy": "Verbindungen überprüfen"
+        },
+        {
+          "text": "Schlechte Verbindung der 230 VAC Spannungsversorgung am Lüfter",
+          "remedy": "Verbindungen überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "--",
+      "subCode": "5139",
+      "meaning": "Fehler am Gebläse der Wärmepumpe",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Der Lüfter im ODU ist mechanisch blockiert und/oder überhitzt",
+          "remedy": "Alle Verunreinigungen entfernen, die die Drehung der Lüfterflügel blockieren könnten"
+        },
+        {
+          "text": "Schlechte Modbus-Signalverbindung zwischen XCU-SRH-Platine and Lüfter",
+          "remedy": "Verbindungen überprüfen"
+        },
+        {
+          "text": "Schlechte Verbindung der 230 VAC Spannungsversorgung am Lüfter",
+          "remedy": "Verbindungen überprüfen"
+        },
+        {
+          "text": "Defekter Lüfter",
+          "remedy": "Lüfter ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "--",
+      "subCode": "5140",
+      "meaning": "Einfriergefahr im Kondensator (Kühl- oder Abtaubetrieb)",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Unzureichende oder fehlende Zirkulation im Wärmeübertragungs-/Heizungssystem",
+          "remedy": "Einstellventile/Radiator-Thermostate überprüfen"
+        },
+        {
+          "text": "Verschmutzung im Systemfilter oder im Filterkugelhahn",
+          "remedy": "Den Filter reinigen"
+        },
+        {
+          "text": "Luft im Wärmeübertragungs- /Heizungssystem",
+          "remedy": "Das Heizsystem entlüften; Wasser wiederauffüllen"
+        },
+        {
+          "text": "Die im Heizträger verfügbar gebundene Energiemenge reicht für eine Abtauung nicht aus",
+          "remedy": "Das Volumen des Wärmeträgers erweitern, indem ein oder mehrere geschlossene Kreisläufe geöffnet werden oder durch den Einbau eines Pufferspeichers in das System; Manchmal besteht eine alternative Lösung darin, die maximale Leistung für die Zusatzheizung zu erhöhen"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "--",
+      "subCode": "5141",
+      "meaning": "Einfriergefahr im Kondensator (Kühl- oder Abtaubetrieb)",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Unzureichende oder fehlende Zirkulation im Wärmeübertragungs-/Heizungssystem",
+          "remedy": "Einstellventile/Radiator-Thermostate überprüfen"
+        },
+        {
+          "text": "Verschmutzung im Systemfilter oder im Filterkugelhahn",
+          "remedy": "Den Filter reinigen"
+        },
+        {
+          "text": "Luft im Wärmeübertragungs- /Heizungssystem",
+          "remedy": "Das Heizsystem entlüften; Wasser wiederauffüllen"
+        },
+        {
+          "text": "Die im Heizträger verfügbar gebundene Energiemenge reicht für eine Abtauung nicht aus",
+          "remedy": "Das Volumen des Wärmeträgers erweitern, indem ein oder mehrere geschlossene Kreisläufe geöffnet werden oder durch den Einbau eines Pufferspeichers in das System; Manchmal besteht eine alternative Lösung darin, die maximale Leistung für die Zusatzheizung zu erhöhen"
+        },
+        {
+          "text": "Fehlerhafte Druckmessung vom Sensor JR0",
+          "remedy": "Zur Bestätigung ein Manometer an den Kältemittelkreislauf anschließen; Den Sensor JR0 wenn nötig ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "--",
+      "subCode": "5142",
+      "meaning": "Notlauf des Kältekreises für Gerätefrostschutz aktiv",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Unzureichende oder fehlende Zirkulation im Hydrauliksystem",
+          "remedy": "Ausreichenden Durchfluss sicherstellen; Partikelfilter und Ventile überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "--",
+      "subCode": "5143",
+      "meaning": "Vor- und Rücklauf zwischen Innen- und Außeneinheit vertauscht",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Schläuche für Vor- und Rücklauf zwischen Wärmepumpe und Innengerät sind vertauscht",
+          "remedy": "Schläuche an den richtigen Stellen anschließen"
+        },
+        {
+          "text": "Defekter Sensor TC3 oder TC0",
+          "remedy": "Platzierung der Sensoren überprüfen; Angezeigte Temperaturen für TC3 und TC0 mit einem externen Thermometer an diesen Positionen vergleichen; Den/die Fühler ersetzen, wenn Abweichungen festgestellt werden"
+        }
+      ],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "--",
+      "subCode": "5145",
+      "meaning": "Kältemittelmenge zu gering",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Möglicherweise ein zu geringer Kältemittelfüllstand oder ein Leck im Kältemittelkreislauf",
+          "remedy": "Einen Lecksucher verwenden, um das Leck zu lokalisieren; Evakuieren, reparieren und/oder neu befüllen"
+        }
+      ],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "--",
+      "subCode": "5146",
+      "meaning": "Zu viel Kältemittel im Kältekreis",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Die zulässige Füllmenge für das Kältemittel im Außengerät wurde überschritten",
+          "remedy": "Füllstand des Kältemittels. (Falls ein Nachfüllen erforderlich ist, daran denken, die Funktion \"Evakuieren/Füllen\" zu aktivieren) prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "--",
+      "subCode": "5147",
+      "meaning": "Enteisung fehlgeschlagen",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Zu niedriges Volumen oder zu niedrige Temperatur im Heizsystem",
+          "remedy": "Weitere Thermostate im Heizsystem öffnen"
+        },
+        {
+          "text": "Die ODU ist starkem Wind ausgesetzt",
+          "remedy": "Windschutzmaßnahmen in Erwägung ziehen"
+        },
+        {
+          "text": "Möglicherweise ein zu geringer Kältemittelfüllstand oder ein Leck im Kältemittelkreislauf",
+          "remedy": "Einen Lecksucher verwenden, um das Leck zu lokalisieren; Evakuieren, reparieren und/oder neu befüllen"
+        }
+      ],
+      "remedies": [],
+      "page": "34"
+    },
+    {
+      "code": "--",
+      "subCode": "5148",
+      "meaning": "Verdampfungstemperatur zu niedrig (Heizbetrieb)",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Die Lamellen des Luftwärmetauschers sind verschmutzt",
+          "remedy": "Den Luftwärmetauscher reinigen"
+        },
+        {
+          "text": "Der Servomotor des elektronischen Expansionsventils VR1 ist nicht richtig am unteren Teil des Ventils montiert",
+          "remedy": "Position überprüfen"
+        },
+        {
+          "text": "Der Servomotor des elektronischen Expansionsventils VR1 ist defekt",
+          "remedy": "Für weitere Informationen über die Fehlerbehebung am Expansionsventil den separaten Bereich im Servicehandbuch zu Rate ziehen"
+        },
+        {
+          "text": "Elektronisches Expansionsventil VR1 im Kältemittelkreislauf ist defekt",
+          "remedy": "Für weitere Informationen über die Fehlerbehebung am Expansionsventil den separaten Bereich im Servicehandbuch zu Rate ziehen"
+        }
+      ],
+      "remedies": [],
+      "page": "34"
+    },
+    {
+      "code": "--",
+      "subCode": "5149",
+      "meaning": "Kondensationstemperatur zu hoch (Kühlbetrieb; Text im Handbuch englisch)",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Der Luftwärmetauscher im Kältemittelkreislauf ist verschmutzt und verhindert so einen ordnungsgemäßen Luftstrom",
+          "remedy": "Den Luftwärmetauscher reinigen"
+        },
+        {
+          "text": "Der Lüfter läuft nicht richtig",
+          "remedy": "Lüfterfunktion überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "34"
+    },
+    {
+      "code": "--",
+      "subCode": "5150",
+      "meaning": "Kondensationstemperatur zu hoch (Kühlbetrieb)",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Der Luftwärmetauscher im Kältemittelkreislauf ist verschmutzt und verhindert so einen ordnungsgemäßen Luftstrom",
+          "remedy": "Den Luftwärmetauscher reinigen"
+        },
+        {
+          "text": "Der Lüfter läuft nicht richtig",
+          "remedy": "Lüfterfunktion überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "34"
+    },
+    {
+      "code": "--",
+      "subCode": "5151",
+      "meaning": "Kondensationstemperatur zu niedrig",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Kalter Hydraulikkreislauf, z",
+          "remedy": "Die elektrische Heizung die Temperatur des Hydrauliksystems anheben lassen; Die Wärmepumpe wird einen neuen Startversuch unternehmen"
+        }
+      ],
+      "remedies": [],
+      "page": "35"
+    },
+    {
+      "code": "--",
+      "subCode": "5152",
+      "meaning": "Kondensationstemperatur zu hoch",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Verschmutzung im Systemfilter oder im Filterkugelhahn SC1",
+          "remedy": "Filter reinigen"
+        },
+        {
+          "text": "Schlechte Zirkulation im Heiz- /Kühlsystem",
+          "remedy": "Ausreichenden Durchfluss sicherstellen"
+        },
+        {
+          "text": "Luft im Heiz-/Kühlsystem",
+          "remedy": "Heiz-/Kühlsystem entlüften; Wasserstand wenn nötig berichtigen"
+        }
+      ],
+      "remedies": [],
+      "page": "35"
+    },
+    {
+      "code": "--",
+      "subCode": "5154",
+      "meaning": "Druck am Niederdruckfühler JR0 zu niedrig",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Die Lamellen am Wärmetauscher des Luftwärmetauschers sind verschmutzt",
+          "remedy": "Den Luftwärmetauscher reinigen"
+        },
+        {
+          "text": "Der Servomotor des elektronischen Expansionsventils VR1 ist nicht richtig am unteren Teil des Ventils montiert",
+          "remedy": "Position überprüfen"
+        },
+        {
+          "text": "Der Servomotor des elektronischen Expansionsventils VR1 ist defekt",
+          "remedy": "Für weitere Informationen über die Fehlerbehebung am Expansionsventil den separaten Bereich im Servicehandbuch zu Rate ziehen"
+        },
+        {
+          "text": "Elektronisches Expansionsventil VR1 im Kältemittelkreislauf ist defekt",
+          "remedy": "Für weitere Informationen über die Fehlerbehebung am Expansionsventil den separaten Bereich im Servicehandbuch zu Rate ziehen"
+        }
+      ],
+      "remedies": [],
+      "page": "35"
+    },
+    {
+      "code": "--",
+      "subCode": "5155",
+      "meaning": "Druck am Niederdruckfühler JR0 zu niedrig (Kühlbetrieb)",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Zirkulation durch den Plattenwärmetauscher zu gering",
+          "remedy": "Ausreichenden Durchfluss sicherstellen; Filter und Ventile überprüfen"
+        },
+        {
+          "text": "Der Servomotor des elektronischen Expansionsventils VR1 ist nicht richtig am unteren Teil des Ventils montiert",
+          "remedy": "Position überprüfen"
+        },
+        {
+          "text": "Der Servomotor des elektronischen Expansionsventils VR1 ist defekt",
+          "remedy": "Für weitere Informationen über die Fehlerbehebung am Expansionsventil den separaten Bereich im Servicehandbuch zu Rate ziehen"
+        },
+        {
+          "text": "Elektronisches Expansionsventil VR1 im Kältemittelkreislauf ist defekt",
+          "remedy": "Für weitere Informationen über die Fehlerbehebung am Expansionsventil den separaten Bereich im Servicehandbuch zu Rate ziehen"
+        }
+      ],
+      "remedies": [],
+      "page": "35"
+    },
+    {
+      "code": "--",
+      "subCode": "5156",
+      "meaning": "Verdampfungstemperatur zu hoch",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Der Servomotor des elektronischen Expansionsventils VR1 ist nicht richtig am unteren Teil des Ventils montiert",
+          "remedy": "Position überprüfen"
+        },
+        {
+          "text": "Der Servomotor des elektronischen Expansionsventils VR1 ist defekt",
+          "remedy": "Für weitere Informationen über die Fehlerbehebung am Expansionsventil den separaten Bereich im Servicehandbuch zu Rate ziehen"
+        },
+        {
+          "text": "Elektronisches Expansionsventil VR1 im Kältemittelkreislauf ist defekt",
+          "remedy": "Für weitere Informationen über die Fehlerbehebung am Expansionsventil den separaten Bereich im Servicehandbuch zu Rate ziehen"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "--",
+      "subCode": "5157",
+      "meaning": "Überhitzung des Kältemittels zu gering",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Der Motor am Ventils VR1 ist nicht richtig montiert",
+          "remedy": "Motorposition überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "--",
+      "subCode": "5158",
+      "meaning": "Überhitzung des Kältemittels zu gering",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Der Motor am Ventil VR1 ist nicht richtig montiert",
+          "remedy": "Motorposition überprüfen"
+        },
+        {
+          "text": "Der Servomotor des Expansionsventils VR1 ist defekt",
+          "remedy": "Für weitere Informationen über die Fehlerbehebung am Expansionsventil den separaten Bereich im Servicehandbuch zu Rate ziehen; Motor des Expansionsventils wenn nötig ersetzen"
+        },
+        {
+          "text": "Expansionsventil VR1 sitzt fest",
+          "remedy": "Für weitere Informationen über die Fehlerbehebung am Expansionsventil den separaten Bereich im Servicehandbuch zu Rate ziehen; Expansionsventil wenn nötig ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "--",
+      "subCode": "5159",
+      "meaning": "Überhitzung des Kältemittels zu hoch",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Der Motor am Ventil VR1 ist nicht richtig montiert",
+          "remedy": "Motorposition überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "--",
+      "subCode": "5160",
+      "meaning": "Heizelement der Kondensatwanne funktioniert nicht",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Auffangwannenheizung hat eine schlechte Verbindung",
+          "remedy": "Anschluss prüfen; Ausgang im manuellen Modus messen, um den ordnungsgemäßen Betrieb sicherzustellen"
+        },
+        {
+          "text": "Die Sicherung F1 für die Spannungsversorgung der Auffangwannenheizung und des Heizkabels im Klemmkasten ist defekt",
+          "remedy": "Sicherung überprüfen; Vor dem Ersetzen ggf. erst nach einem möglichen Kurzschluss suchen"
+        },
+        {
+          "text": "Fehlerhaftes Ausgangsrelais für die Auffangwannenheizung, in der XCU-SRH- Platine",
+          "remedy": "Prüfen, ob der Servomotor richtig am Ventil befestigt ist; S. separater Abschnitt im Wartungshandbuch zum Testen des Expansionsventils"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "--",
+      "subCode": "5161",
+      "meaning": "Kein Druckaufbau bei laufendem Kompressor",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Das elektronische Expansionventil VR1 sitzt in geöffneter Position fest",
+          "remedy": "Sicherstellen dass der Motor richtig am Ventil montiert ist; S. separater Abschnitt im Wartungshandbuch zum Testen des Expansionsventils"
+        },
+        {
+          "text": "Das 4-Wege-Ventil VR4 im Kältemittelkreislauf hat sich in einer mittleren Position verklemmt, was zu einem ungewollten Druckausgleich führt",
+          "remedy": "Elektrische Verbindung und Signal zum Magneten am Ventil prüfen; Versuchen Sie, es im Handbetrieb hin und her zu schalten"
+        },
+        {
+          "text": "Die Messung vom Niederdrucksensor JR0 ist fehlerhaft",
+          "remedy": "Den tatsächlichen Druck mit einem Manometer messen"
+        },
+        {
+          "text": "Die Messung vom Hochdrucksensor JR1 ist fehlerhaft",
+          "remedy": "Den tatsächlichen Druck mit einem Manometer messen"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "--",
+      "subCode": "5162",
+      "meaning": "Druckdifferenz Hoch-/Niederdruck zu gering zum Umschalten des 4-Wege-Ventils",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Expansionsventil VR1 verbleibt ungewollt in geöffneter Stellung",
+          "remedy": "Motorposition sowie elektrische Verbindung zur Platine überprüfen"
+        },
+        {
+          "text": "Das 4-Wege-Ventil VR4 im Kältemittelkreislauf hat sich in einer mittleren Position verklemmt, was zu einem ungewollten Druckausgleich führt",
+          "remedy": "Elektrische Verbindung und Signal zum Magneten am Ventil prüfen; Versuchen Sie, es im Handbetrieb hin und her zu schalten"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "--",
+      "subCode": "5163",
+      "meaning": "Druckdifferenz Hoch-/Niederdruck zu gering zum Umschalten des 4-Wege-Ventils",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Expansionsventil VR1 verbleibt ungewollt in geöffneter Stellung",
+          "remedy": "Motorposition sowie elektrische Verbindung zur Platine überprüfen"
+        },
+        {
+          "text": "Das 4-Wege-Ventil VR4 im Kältemittelkreislauf hat sich in einer mittleren Position verklemmt, was zu einem ungewollten Druckausgleich führt",
+          "remedy": "Elektrische Verbindung und Signal zum Magneten am Ventil prüfen; Versuchen Sie, es im Handbetrieb hin und her zu schalten"
+        },
+        {
+          "text": "Die Messung vom Niederdrucksensor JR0 ist fehlerhaft",
+          "remedy": "Den tatsächlichen Druck mit einem Manometer messen; JR0 wenn nötig ersetzen"
+        },
+        {
+          "text": "Die Messung vom Hochdrucksensor JR1 ist fehlerhaft",
+          "remedy": "Den tatsächlichen Druck mit einem Manometer messen; Jr1 wenn nötig ersetzen"
+        },
+        {
+          "text": "Defektes Expansionsventil VR1 (Ventil klemmt oder Motor ist defekt)",
+          "remedy": "VR1 ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "38"
+    },
+    {
+      "code": "--",
+      "subCode": "5164",
+      "meaning": "Zu wenig Luftdurchsatz durch den Verdampfer",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Der Verdampfer ist mit Verunreinigungen zugesetzt",
+          "remedy": "Den Verdampfer reinigen"
+        },
+        {
+          "text": "Schmutzablagerungen an den Lüfterflügeln",
+          "remedy": "Den Lüfter säubern"
+        },
+        {
+          "text": "Die zulässige Minimaldistanz zwischen ODU und Gebäudewand wurde unterschritten",
+          "remedy": "Platzierungsanforderungen der ODU im Installationshandbuch zu Rate ziehen"
+        }
+      ],
+      "remedies": [],
+      "page": "38"
+    },
+    {
+      "code": "--",
+      "subCode": "5171",
+      "meaning": "Lufteintrittsfühler TL2 (Verdampfer): Signal außerhalb des zulässigen Bereichs",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Defekter Sensor, gebrochenes/kurzgeschlossenes Sensorkabel oder schlechte Verbindung zur XCU-SRH-Platine",
+          "remedy": "Korrekte Verbindung herstellen; Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen; Sensor wenn nötig ersetzen"
+        },
+        {
+          "text": "Fehlerhafte Signalauswertung in der XCU- SRH-Platine",
+          "remedy": "Wenn sichergestellt wurde, dass der Sensor funktioniert und richtig verbunden ist, der Fehler aber weiterhin besteht, ist die XCU-SRH-Platine auszutauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "39"
+    },
+    {
+      "code": "--",
+      "subCode": "5172",
+      "meaning": "Fühler TC3 (Verflüssiger): Signal außerhalb des zulässigen Bereichs",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Defekter Sensor, gebrochenes/kurzgeschlossenes Sensorkabel oder schlechte Verbindung zur XCU-SRH-Platine",
+          "remedy": "Korrekte Verbindung herstellen; Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen; Sensor wenn nötig ersetzen"
+        },
+        {
+          "text": "Fehlerhafte Signalauswertung in der XCU- SRH-Platine",
+          "remedy": "Wenn sichergestellt wurde, dass der Sensor funktioniert und richtig verbunden ist, der Fehler aber weiterhin besteht, ist die XCU-SRH-Platine auszutauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "39"
+    },
+    {
+      "code": "--",
+      "subCode": "5173",
+      "meaning": "Fühler TR6 (Austritt Kompressor): Signal außerhalb des zulässigen Bereichs",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Defekte Sensoren, gebrochenes/kurzgeschlossenes Sensorkabel oder schlechte Verbindung zur XCU-SRH-Platine",
+          "remedy": "Korrekte Verbindung herstellen; Falls der Versuch nicht erfolgreich sein sollte, die Sensoren von der XCU-SRH-Platine trennen und die Widerstand messen, um die Integrität des Kabels und der Sensoren zu überprüfen; Sensoren wenn nötig ersetzen"
+        },
+        {
+          "text": "Fehlerhafte Signalauswertung in der XCU- SRH-Platine",
+          "remedy": "Wenn sichergestellt wurde, dass die Sensoren funktionieren und richtig verbunden sind, der Fehler aber weiterhin besteht, ist die XCU-SRH-Platine auszutauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "39"
+    },
+    {
+      "code": "--",
+      "subCode": "5174",
+      "meaning": "Kondensationstemperatur zu niedrig",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Kalter Hydraulikkreislauf, z",
+          "remedy": "Es kann nötig sein, die Temperatur temporär durch einen Zusatzheizer zu erhöhen, um den aktiven Betrieb zu ermöglichen; Danach den Alarm zurücksetzen und einen neuen Versuch starten"
+        },
+        {
+          "text": "Außentemperatur ist zu niedrig",
+          "remedy": "Kein Handlungsbedarf; Die Wärmepumpe kann wieder in Betrieb genommen werden, sobald die Außentemperatur gestiegen ist"
+        },
+        {
+          "text": "Kältemittelfüllstand ist zu gering",
+          "remedy": "Nach einem möglichen Leck suchen; Das Leck abdichten und Kältemittelstand berichtigen"
+        }
+      ],
+      "remedies": [],
+      "page": "39"
+    },
+    {
+      "code": "--",
+      "subCode": "5175",
+      "meaning": "Invertertemperatur zu hoch",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Starke Sonneneinwirkung auf die ODU während des Standby-Modus",
+          "remedy": "Auf Abkühlen des Wechselrichters warten und ggf. die Errichtung eines Sonnenschutzes in Erwägung ziehen"
+        },
+        {
+          "text": "Der Kühlkörper für den Wechselrichter im Luftkasten des Außengeräts ist durch Ablagerungen verstopft, oder die Wärmeleitung zwischen Wechselrichter und Kühlkörper ist schlecht",
+          "remedy": "Korrekte montage von Wechselrichter und Kühlkörper überprüfen; Den Kühlkörper reinigen"
+        }
+      ],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "--",
+      "subCode": "5177",
+      "meaning": "EEPROM-Fehler im Steuergerät des Kältekreises",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Defekte XCU-SRH-Platine",
+          "remedy": "XCU-SRH-Platine ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "--",
+      "subCode": "5178",
+      "meaning": "Watchdog-Fehler im Steuergerät des Kältekreises",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Defekte XCU-SRH-Platine",
+          "remedy": "Ein Unterbrechen und Wiedereinschalten der Stromversorgung versuchen; Sollte der Fehlercode weiterhin vorhanden sein, die XCU-SRH-Platine ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "--",
+      "subCode": "5181",
+      "meaning": "Verdampfungstemperatur deutlich zu hoch",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Die Umgebungstemperatur ist mit großer Wahrscheinlichkeit zu hoch",
+          "remedy": "Kein Handlungsbedarf; Die Wärmepumpe kann wieder in Betrieb genommen werden, wenn die Verdampfungstemperatur sinkt"
+        }
+      ],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "--",
+      "subCode": "5182",
+      "meaning": "Verdampfungstemperatur deutlich zu niedrig",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Zu niedrige Umgebungstemperatur",
+          "remedy": "Kein Handlungsbedarf; Die Wärmepumpe kann wieder in Betrieb genommen werden, wenn die Verdampfungstemperatur steigt"
+        },
+        {
+          "text": "Blockierter oder geringer Luftstrom durch den Luftwärmetauscher der Wärmepumpe",
+          "remedy": "Ausreichenden Durchstrom sicherstellen"
+        },
+        {
+          "text": "Die Luft kann vom Luftauslass zum Lufteinlass zurück gelangen, wenn die Wärmepumpe in einem kleinen Raum untergebracht ist, was zu einem vorzeitigen Stopp führen kann",
+          "remedy": "Die Lufteintrittstemperatur TL2 mit der Außentemperatur T1 vergleichen; Wenn TL2 deutlich niedriger ist, z. B. 2 oder mehr Grad niedriger als T1, kann dies ein Zeichen für eine schlechte Platzierung der Wärmepumpe sein"
+        }
+      ],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "--",
+      "subCode": "5183",
+      "meaning": "Kondensationstemperatur deutlich zu niedrig",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Temperatur des Heizsystems zu niedrig",
+          "remedy": "Kein Handlungsbedarf; Die Wärmepumpe kann wieder in Betrieb genommen werden, sobald die Zusatzheizung die Wärmeträgertemperatur auf ein geeignetes Niveau angehoben hat"
+        },
+        {
+          "text": "Außentemperatur zu niedrig",
+          "remedy": "Kein Handlungsbedarf; Die Wärmepumpe kann wieder in Betrieb genommen werden, sobald die Außentemperatur steigt"
+        }
+      ],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "--",
+      "subCode": "5184",
+      "meaning": "Kein Druckaufbau bei laufendem Kompressor",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Das elektronische Expansionventil VR1 sitzt in geöffneter Position fest",
+          "remedy": "Sicherstellen dass der Motor richtig am Ventil montiert ist; S. separater Abschnitt im Wartungshandbuch zum Testen des Expansionsventils"
+        },
+        {
+          "text": "Das 4-Wege-Ventil VR4 im Kältemittelkreislauf hat sich in einer mittleren Position verklemmt, was zu einem ungewollten Druckausgleich führt",
+          "remedy": "Elektrische Verbindung und Signal zum Magneten am Ventil prüfen; Versuchen Sie, es im Handbetrieb hin und her zu schalten"
+        },
+        {
+          "text": "Die Messung vom Niederdrucksensor JR0 ist fehlerhaft",
+          "remedy": "Den tatsächlichen Druck mit einem Manometer messen"
+        },
+        {
+          "text": "Die Messung vom Hochdrucksensor JR1 ist fehlerhaft",
+          "remedy": "Den tatsächlichen Druck mit einem Manometer messen"
+        }
+      ],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "--",
+      "subCode": "5185",
+      "meaning": "Heizung der Kondensatwanne überhitzt",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Der Ausgang für die Auffangwannenheizung ist ständig eingeschaltet",
+          "remedy": "Das System in den manuellen Betrieb umschalten und den Ausgang der Auffangwannenheizung auf aus stellen; Die Ausgangsspannung messen; Wenn der Ausgang immer noch aktiv ist, die XCU-SRH-Platine ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "A01",
+      "subCode": "5284",
+      "meaning": "Letzte thermische Desinfektion nicht durchgeführt",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Dem Zylindern wird kontinuierlich Wasser entnommen, d.h. die eingestellte Tageszeit für die thermische Desinfektion ist schlecht auf das Nutzerprofil abgestimmt",
+          "remedy": "Einen besseren Zeitpunkt wählen, der nicht mit einem hohen Warmwasserverbrauch zusammenfällt. Alternativ kann man die maximale Dauer der thermischen Desinfektion erhöhen"
+        },
+        {
+          "text": "Die Leistung der elektrischen Heizung ist im Verhältnis zur Warmwassermenge zu niedrig eingestellt",
+          "remedy": "Sollte die Sicherung die Leistung der elektrischen Heizung limitieren, könnte es nötig sein die maximale Dauer der thermischen Desinfektion zu erhöhen"
+        },
+        {
+          "text": "Warmwassersensor TW2 (falls zutreffend) ist nicht richtig auf dem Zylinder angebracht oder hat sich gelöst",
+          "remedy": "Den Sensor korrekt positionieren"
+        },
+        {
+          "text": "Ungültiger Messwert von den DHW- Sensoren",
+          "remedy": "Sensoren TW1 und TW2 überprüfen"
+        },
+        {
+          "text": "Umschaltventil VW1 schaltet nicht von Heizen auf DHW",
+          "remedy": "Umschaltventil im Handbetrieb testen; Sicherstellen, dass die Signalverkabelung für den Schrittmotor ordnungsgemäß angeschlossen ist"
+        },
+        {
+          "text": "Elektrische Heizung ist defekt",
+          "remedy": "Leistung der elektrischen Heizung im manuellen Betrieb überprüfen"
+        },
+        {
+          "text": "Erhebliche Wärmeverluste an den Rohren, wenn die DHW-Zirkulation genutzt wird",
+          "remedy": "Isolierung optimieren"
+        }
+      ],
+      "remedies": [],
+      "page": "42"
+    },
+    {
+      "code": "--",
+      "subCode": "6230",
+      "meaning": "Außenfühler T1: Signal außerhalb der Kennlinie",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Gebrochenes oder Kurzgeschlossenes Kabel zwischen XCU-THH und Sensor T1",
+          "remedy": "Kabel reparieren oder Sensor ersetzen"
+        },
+        {
+          "text": "Defekter Sensor",
+          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen; Den gemessenen Wert mit einem Tabellenwert vergleichen; Sensor wenn nötig ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "42"
+    },
+    {
+      "code": "--",
+      "subCode": "6231",
+      "meaning": "Außenfühler T1: Signal außerhalb der Kennlinie",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Gebrochenes oder Kurzgeschlossenes Kabel zwischen XCU-THH und Sensor T1",
+          "remedy": "Kabel reparieren oder Sensor ersetzen"
+        },
+        {
+          "text": "Defekter Sensor",
+          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen; Den gemessenen Wert mit einem Tabellenwert vergleichen; Sensor wenn nötig ersetzen"
+        },
+        {
+          "text": "Defekte XCU-THH-Platine",
+          "remedy": "Wenn der Fehler trotz eines intakten Sensors weiterhin auftritt, ist die XCU- THH-Platine möglicherweise defekt und könnte ersetzt werden müssen"
+        }
+      ],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "--",
+      "subCode": "6232",
+      "meaning": "Vorlauffühler T0: Signal außerhalb der Kennlinie",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Gebrochenes oder Kurzgeschlossenes Kabel zwischen XCU-THH und Sensor T0",
+          "remedy": "Kabel reparieren oder Sensor ersetzen"
+        },
+        {
+          "text": "Defekter Sensor",
+          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen; Den gemessenen Wert mit einem Tabellenwert vergleichen; Sensor wenn nötig ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "--",
+      "subCode": "6233",
+      "meaning": "Vorlauffühler T0: Signal außerhalb der Kennlinie",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Gebrochenes oder Kurzgeschlossenes Kabel zwischen XCU-THH und Sensor T0",
+          "remedy": "Kabel reparieren oder Sensor ersetzen"
+        },
+        {
+          "text": "Defekter Sensor",
+          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen; Den gemessenen Wert mit einem Tabellenwert vergleichen; Sensor wenn nötig ersetzen"
+        },
+        {
+          "text": "Defekte XCU-THH-Platine",
+          "remedy": "Wenn der Fehler trotz eines intakten Sensors weiterhin auftritt, ist die XCU- THH-Platine möglicherweise defekt und muss ersetzt werden"
+        }
+      ],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "--",
+      "subCode": "6234",
+      "meaning": "Rücklauffühler TC0: Signal außerhalb der Kennlinie",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Gebrochenes oder Kurzgeschlossenes Kabel zwischen XCU-THH und Sensor TC0",
+          "remedy": "Kabel reparieren oder Sensor ersetzen"
+        },
+        {
+          "text": "Defekter Sensor",
+          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen; Den gemessenen Wert mit einem Tabellenwert vergleichen; Sensor wenn nötig ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "--",
+      "subCode": "6235",
+      "meaning": "Rücklauffühler TC0: Signal außerhalb der Kennlinie",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Gebrochenes oder Kurzgeschlossenes Kabel zwischen XCU-THH und Sensor TC0",
+          "remedy": "Kabel reparieren oder Sensor ersetzen"
+        },
+        {
+          "text": "Defekter Sensor",
+          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen; Den gemessenen Wert mit einem Tabellenwert vergleichen; Sensor wenn nötig ersetzen"
+        },
+        {
+          "text": "Defekte XCU-THH-Platine",
+          "remedy": "Wenn der Fehler trotz eines intakten Sensors weiterhin auftritt, ist die XCU- THH-Platine möglicherweise defekt und muss ersetzt werden"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "--",
+      "subCode": "6236",
+      "meaning": "Interner Vorlauffühler TC1: Signal außerhalb der Kennlinie",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Gebrochenes oder Kurzgeschlossenes Kabel zwischen XCU-THH und Sensor TC1",
+          "remedy": "Kabel reparieren oder Sensor ersetzen"
+        },
+        {
+          "text": "Defekter Sensor",
+          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen; Den gemessenen Wert mit einem Tabellenwert vergleichen; Sensor wenn nötig ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "--",
+      "subCode": "6237",
+      "meaning": "Interner Vorlauffühler TC1: Signal außerhalb der Kennlinie",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Gebrochenes oder Kurzgeschlossenes Kabel zwischen XCU-THH und Sensor TC1",
+          "remedy": "Kabel reparieren oder Sensor ersetzen"
+        },
+        {
+          "text": "Defekter Sensor",
+          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen; Den gemessenen Wert mit einem Tabellenwert vergleichen; Sensor wenn nötig ersetzen"
+        },
+        {
+          "text": "Defekte XCU-THH-Platine",
+          "remedy": "Wenn der Fehler trotz eines intakten Sensors weiterhin auftritt, ist die XCU- THH-Platine möglicherweise defekt und muss ersetzt werden"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "--",
+      "subCode": "6238",
+      "meaning": "Speicherfühler TW1: Signal außerhalb der Kennlinie (System mit zwei Speicherfühlern)",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Gebrochenes oder Kurzgeschlossenes Kabel zwischen XCU-THH und Sensor TW1",
+          "remedy": "Kabel reparieren oder Sensor ersetzen"
+        },
+        {
+          "text": "Defekter Sensor",
+          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen; Den gemessenen Wert mit einem Tabellenwert vergleichen; Sensor wenn nötig ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "--",
+      "subCode": "6239",
+      "meaning": "Speicherfühler TW1: Signal außerhalb der Kennlinie (System mit zwei Speicherfühlern)",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Gebrochenes oder Kurzgeschlossenes Kabel zwischen XCU-THH und Sensor TW1",
+          "remedy": "Kabel reparieren oder Sensor ersetzen"
+        },
+        {
+          "text": "Defekter Sensor",
+          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen; Den gemessenen Wert mit einem Tabellenwert vergleichen; Sensor wenn nötig ersetzen"
+        },
+        {
+          "text": "Defekte XCU-THH-Platine",
+          "remedy": "Wenn der Fehler trotz eines intakten Sensors weiterhin auftritt, ist die XCU- THH-Platine möglicherweise defekt und muss ersetzt werden"
+        }
+      ],
+      "remedies": [],
+      "page": "45"
+    },
+    {
+      "code": "--",
+      "subCode": "6240",
+      "meaning": "Speicherfühler TW2: Signal außerhalb der Kennlinie",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Gebrochenes oder Kurzgeschlossenes Kabel zwischen XCU-THH und Sensor TW1",
+          "remedy": "Kabel reparieren oder Sensor ersetzen"
+        },
+        {
+          "text": "Defekter Sensor",
+          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen; Den gemessenen Wert mit einem Tabellenwert vergleichen; Sensor wenn nötig ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "45"
+    },
+    {
+      "code": "--",
+      "subCode": "6241",
+      "meaning": "Speicherfühler TW2: Signal außerhalb der Kennlinie",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Gebrochenes oder Kurzgeschlossenes Kabel zwischen XCU-THH und Sensor TW2",
+          "remedy": "Kabel reparieren oder Sensor ersetzen"
+        },
+        {
+          "text": "Defekter Sensor",
+          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen; Den gemessenen Wert mit einem Tabellenwert vergleichen; Sensor wenn nötig ersetzen"
+        },
+        {
+          "text": "Defekte XCU-THH-Platine",
+          "remedy": "Wenn der Fehler trotz eines intakten Sensors weiterhin auftritt, ist die XCU- THH-Platine möglicherweise defekt und muss ersetzt werden"
+        }
+      ],
+      "remedies": [],
+      "page": "45"
+    },
+    {
+      "code": "--",
+      "subCode": "6242",
+      "meaning": "Sicherheitstemperaturwächter FE am elektrischen Zuheizer hat ausgelöst",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Überhitzungsschutz wurde ausgelöst",
+          "remedy": "Den Überhitzungsschutz zurücksetzen; Bitte bachten, dass der Knopf stark gedrückt werden muss; Beim Reset ist ein Klicken zu hören"
+        },
+        {
+          "text": "Niedriger Systemdruck",
+          "remedy": "Heizsystem nach Anleitung im Installationshandbuch entlüften; Heizsystem neu befüllen"
+        },
+        {
+          "text": "Zugesetzter Filterkugelhahn an der Wärmeträger-Rücklaufleitung",
+          "remedy": "Filterkugelhahn reinigen"
+        },
+        {
+          "text": "Bad circulation in the heating carrier/heating system",
+          "remedy": "Einstellventile/Thermostate für das Heizsystem prüfen"
+        },
+        {
+          "text": "Defekter Überhitzungsschutz",
+          "remedy": "Grenztemperatur von 96°C für den Überhitzungsschutz überprüfen; Überhitzungsschutz, wenn er zu früh auslöst ersetzen"
+        },
+        {
+          "text": "Umwälzpumpe PC0 läuft nicht",
+          "remedy": "Das Alarmprotokoll überprüfen, um festzustellen, ob PC0 in Verbindung mit diesem Fehler einen Alarm ausgelöst hat, und die Hinweise zur Fehlerbehebung für diesen Code befolgen; Da PC0 keinen Alarm auslösen kann, wenn seine Versorgungsspannung fehlt, muss auch die Versorgungsspannung überprüft werden"
+        },
+        {
+          "text": "Defekte Umwälzpumpe",
+          "remedy": "Wenn PC0 an die Versorgungsspannung angeschlossen ist und keine Alarme ausgelöst hat, aber trotzdem nicht läuft, muss die Umwälzpumpe ersetzt werden"
+        },
+        {
+          "text": "Defekte XCU-SEH-Platine",
+          "remedy": "Jeden elektrischen Heizungsausgang einzeln über die HMI im manuellen Modus aus- und wieder einschalten; Das entsprechende Steuersignal an der XCU- SEH-Platine messen; Wenn ein Ausgang unabhängig von der Einstellung ständig aktiv ist, die XCU-SEH-Platine ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "46"
+    },
+    {
+      "code": "--",
+      "subCode": "6243",
+      "meaning": "Hohe Temperaturdifferenz zwischen Vor- und Rücklauffühler der Wärmepumpe (TC1–TC0)",
+      "behavior": "Warnung",
+      "causes": [
+        {
+          "text": "Schmutzablagerungen im Hydrauliksystem",
+          "remedy": "Den Filterkugelhahn in der Rücklaufleitung prüfen und reinigen"
+        },
+        {
+          "text": "Geschlossene(s) Einstellventil(e) oder blockiertes Rückschlagventil",
+          "remedy": "Einstellventile und Thermostate der Kreisläufe überprüfen"
+        },
+        {
+          "text": "Luft im Hydrauliksystem",
+          "remedy": "Wenn nötig eine Entlüftung durchführen"
+        }
+      ],
+      "remedies": [],
+      "page": "46"
+    },
+    {
+      "code": "--",
+      "subCode": "6244",
+      "meaning": "Wasserdrucksensor JC0: unzulässiges Signal",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Schlechte Signalverbingung zwischen XCU-THH-Platine und Drucksensor JR0 für das Heizsystem",
+          "remedy": "Die Stecker und Kabel zwischen Platine und Sensor überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "--",
+      "subCode": "6246",
+      "meaning": "Wasserdrucksensor JC0: unzulässiges Signal",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Schlechte Signalverbingung zwischen XCU-THH-Platine und Drucksensor JR0 für das Heizsystem",
+          "remedy": "Die Stecker und Kabel zwischen Platine und Sensor überprüfen"
+        },
+        {
+          "text": "Drucksensor JR0 liefert ein schlechtes Signal",
+          "remedy": "Drucksensor JR0 ersetzen"
+        },
+        {
+          "text": "Fehlerhafte Signalauswertung vom Drucksensor JR0 in der XCU-THH- Platine",
+          "remedy": "Wenn der Fehler trotz eines funktionierenden bzw. neuen Sensors weiterhin besteht, die XCU-THH-Platine ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "--",
+      "subCode": "6247",
+      "meaning": "Frostgefahr in der Außeneinheit oder im Trinkwasserspeicher",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Defekter Sensor",
+          "remedy": "Sicherstellen, dass die Temperaturmesswerte sinnvoll sind; Die verschiedenen Sensoren überprüfen und ihre Messwerte mit denen eines externen Thermometers vergleichen"
+        }
+      ],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "--",
+      "subCode": "6248",
+      "meaning": "Temperaturbegrenzer der Fußbodenheizung hat ausgelöst",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Schaltpunkt des externen Übertemperaturschalters am Fußbodenheizkreis ist zu niedrig eingestellt",
+          "remedy": "Schaltpunkt überprüfen und wenn nötig korrigieren; Sicherstellen, dass die Maximaltemperatur für den entsprechenden Fußbodentyp nicht überschritten wird"
+        },
+        {
+          "text": "Falsche Konfiguration oder externer Eingang für den Übertemperaturschalter verwendet",
+          "remedy": "Einstellung im HMI überprüfen und ggf. anpassen"
+        },
+        {
+          "text": "Defekter Temperaturbegrenzer oder schlechte Verbindung",
+          "remedy": "Signalweg zwischen externem Eingang und Temperaturbegrenzer überprüfen"
+        },
+        {
+          "text": "Die Vorlauftemperatur T0 für das Heizsystem ist nicht an der richtigen Messstelle installiert, was zu einer Übertemperatur führen kann",
+          "remedy": "Den Vorlaufsensor T0 wie im Installationshandbuch beschrieben positionieren"
+        },
+        {
+          "text": "Zu geringer Volumenstrom Wärmeträger",
+          "remedy": "Das Wärmeträgerdelta überprüfen; Sollten weitere Fehlercodes mit Bezug auf die Umwälzpumpe PC0 im Protokoll vorhanden sein, die Hinweise zur Fehlerbehebung dieser Alarmcodes befolgen"
+        }
+      ],
+      "remedies": [],
+      "page": "48"
+    },
+    {
+      "code": "--",
+      "subCode": "6249",
+      "meaning": "BUS-Kommunikation zwischen Innen- und Außeneinheit gestört",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Es gibt Aussetzer in der CAN-Bus Verbindung zwischen den Platinen XCU- THH (IDU) und XCU-SRH (ODU)",
+          "remedy": "Integrität des Kabels überprüfen; Lösen und neues Verbinden des Kabels versuchen"
+        },
+        {
+          "text": "Mögliche Störung des CAN-Busses durch unzureichenden Abstand zwischen CAN- Bus-Kabel und Stromkabeln",
+          "remedy": "Ein Abstand von 10 cm zwischen CAN- Bus Kabel und Stromkabel ist anzuraten; Für weitere Informationen das Installationshandbuch zu Rate ziehen"
+        }
+      ],
+      "remedies": [],
+      "page": "48"
+    },
+    {
+      "code": "--",
+      "subCode": "6250",
+      "meaning": "BUS-Kommunikation zwischen Innen- und Außeneinheit unterbrochen",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "CAN-Bus Verbindung zwischen den Platinen XCU-THH (IDU) und XCU-SRH (ODU) hat Aussetzer oder wurde unterbrochen",
+          "remedy": "Integrität des Kabels überprüfen; Lösen und neues Verbinden des Kabels versuchen"
+        },
+        {
+          "text": "Mögliche Störung des CAN-Busses durch unzureichenden Abstand zwischen CAN- Bus-Kabel und Stromkabeln",
+          "remedy": "Ein Abstand von 10 cm zwischen CAN- Bus Kabel und Stromkabel ist anzuraten; Für weitere Informationen das Installationshandbuch zu Rate ziehen"
+        }
+      ],
+      "remedies": [],
+      "page": "48"
+    },
+    {
+      "code": "--",
+      "subCode": "6251",
+      "meaning": "Temperaturgradient am Fühler TC1 zu hoch",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Luft in der elektrischen Zusatzheizung oder in den Leitungen zwischen IDU und ODU",
+          "remedy": "Entlüftung durchführen"
+        }
+      ],
+      "remedies": [],
+      "page": "49"
+    },
+    {
+      "code": "--",
+      "subCode": "6252",
+      "meaning": "Temperaturgradient am Fühler TC1 zu hoch",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Luft in der elektrischen Zusatzheizung oder in den Leitungen zwischen IDU und ODU",
+          "remedy": "Entlüftung durchführen"
+        }
+      ],
+      "remedies": [],
+      "page": "49"
+    },
+    {
+      "code": "--",
+      "subCode": "6253",
+      "meaning": "Temperatur im elektrischen Zuheizer EE zu hoch",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Luft in der elektrischen Zusatzheizung oder in den Leitungen zwischen IDU und ODU",
+          "remedy": "Entlüftung durchführen"
+        },
+        {
+          "text": "Schütz/Relais der elektrischen Heizung hängt in einer aktiven Stellung fest",
+          "remedy": "Die elektrische Heizung manuell über die HMI bedienen; Jede Stufe einzeln ein- /ausschalten und die Leistung an jedem Schalter messen; Wenn ein Schütz unabhängig vom Aktivierungssignal aktiv ist, das Schütz ersetzen; Wenn Relais auf der XCU-SEH-Platine anstelle von Schützen verwendet werden, XCU-SEH austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "49"
+    },
+    {
+      "code": "--",
+      "subCode": "6254",
+      "meaning": "Taupunktwächter hat angesprochen",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Die minimale Vorlauftemperatur für den Kühlkreislauf ist zu niedrig eingestellt",
+          "remedy": "Die Einstellung der Kühlung im HMI überprüfen"
+        },
+        {
+          "text": "Kurzschluss des Taupunktwächters, entweder aufgrund von Kondensat auf dem Sensor (beabsichtigte Funktion) oder aufgrund eines beschädigten Kabels/Schutzes",
+          "remedy": "Integrität des Kabels überprüfen; Taupunktsensor wenn nötig ersetzten"
+        }
+      ],
+      "remedies": [],
+      "page": "49"
+    },
+    {
+      "code": "--",
+      "subCode": "6255",
+      "meaning": "Taupunktwächter hat mehrfach ausgelöst",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Die minimale Vorlauftemperatur für den Kühlkreislauf ist zu niedrig eingestellt",
+          "remedy": "Die Einstellung der Kühlung im HMI überprüfen"
+        },
+        {
+          "text": "Kurzschluss des Taupunktwächters, entweder aufgrund von Kondensat auf dem Sensor (beabsichtigte Funktion) oder aufgrund eines beschädigten Kabels/Schutzes",
+          "remedy": "Integrität des Kabels überprüfen; Taupunktsensor wenn nötig ersetzten"
+        }
+      ],
+      "remedies": [],
+      "page": "50"
+    },
+    {
+      "code": "--",
+      "subCode": "6256",
+      "meaning": "Vorlauftemperatur zu hoch",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Der Vorlaufsensor TC1 für den Auslass der elektrischen Heizung ist nicht richtig im Sensorschacht des Elektroheizers montiert",
+          "remedy": "Die Sensorposition überprüfen und bei Bedarf anpassen"
+        },
+        {
+          "text": "Falscher Messwert vom Sensor TC3/TC1/T0",
+          "remedy": "Temperaturanzeige im Display mit separater Messung durch einen externen Sensor/Thermometer vergleichen; Den Sensor falls nötig ersetzen"
+        },
+        {
+          "text": "Das System befindet sich im Heizmodus, aber das Umschaltventil hat nicht wie vorgesehen von der DHW-Position umgeschalten",
+          "remedy": "Umschaltventil VW1 im manuellen Modus über das HMI testen; Sicherstellen, dass der Schrittmotor ordnungsgemäß auf dem Ventil angebracht ist und dass die Kabel richtig angeschlossen sind; Den Schrittmotor oder die Verkabelung falls nötig ersetzen"
+        },
+        {
+          "text": "Das Schütz der elektischen Heizung hängt in der aktiven Position fest",
+          "remedy": "Elektrischen Zuheizer manuell über das HMI bedienen und jede Stufe einzeln ein-/ausschalten; Leistung an jedem Schalter messen; Wenn ein Schütz unabhängig vom Aktivierungssignal aktiv ist, das Schütz ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "50"
+    },
+    {
+      "code": "--",
+      "subCode": "6257",
+      "meaning": "Kein Volumenstrom durch die Umwälzpumpe PC0",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Luft im System",
+          "remedy": "Heizsystem überprüfen, entlüften und wiederauffüllen"
+        },
+        {
+          "text": "Der Schmutzfilter in den Verbindungsleitungen zwischen IDU und ODU ist durch Ablagerungen zugesetzt",
+          "remedy": "Den Filter reinigen"
+        },
+        {
+          "text": "Absperrventil(e) in den Verbindungsleitungen zwischen IDU und ODU sind geschlossen",
+          "remedy": "Absperrventile öffnen"
+        },
+        {
+          "text": "Rückschlagventil in den Verbindungsleitungen zwischen IDU und ODU ist blockiert",
+          "remedy": "Rückschlagventil überprüfen.Möglicherweise ist der Öffnungswiderstand des Rückschlagventils zu hoch; Falls nötig Ventil ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "50"
+    },
+    {
+      "code": "--",
+      "subCode": "6258",
+      "meaning": "Kommunikationsstörung zur Umwälzpumpe PC0",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Unterbrochene LIN-Bus Kabelverbindung zwischen XCU-THH-Platine und Umwälzpumpe PC0",
+          "remedy": "Auf nicht korrekt sitzende Verbindung sowie Kabelbruch untersuchen"
+        }
+      ],
+      "remedies": [],
+      "page": "51"
+    },
+    {
+      "code": "--",
+      "subCode": "6259",
+      "meaning": "Keine Kommunikation mit der Umwälzpumpe PC0",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Unterbrochene LIN-Bus Kabelverbindung zwischen XCU-THH-Platine und Umwälzpumpe PC0",
+          "remedy": "Auf nicht korrekt sitzende Verbindung sowie Kabelbruch untersuchen"
+        }
+      ],
+      "remedies": [],
+      "page": "51"
+    },
+    {
+      "code": "--",
+      "subCode": "6260",
+      "meaning": "Versorgungsspannung der Umwälzpumpe PC0 zu gering",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Temporäre Schwankungen im Stromnetz",
+          "remedy": "Spannung überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "51"
+    },
+    {
+      "code": "--",
+      "subCode": "6261",
+      "meaning": "Luft in der Umwälzpumpe PC0",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Luft im Hydrauliksystem",
+          "remedy": "System entlüften und wiederauffüllen"
+        }
+      ],
+      "remedies": [],
+      "page": "51"
+    },
+    {
+      "code": "--",
+      "subCode": "6262",
+      "meaning": "Umwälzpumpe PC0 blockiert",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Umwälzpumpe ist durch Verschmutzungen zugesetzt",
+          "remedy": "Umwälzpumpe ersetzen; Zustand des Partikelfilters überprüfen; Sicherstellen, dass die im Installationshandbuch beschrieben Anforderungen an die Wasserqualität erfüllt sind"
+        }
+      ],
+      "remedies": [],
+      "page": "51"
+    },
+    {
+      "code": "--",
+      "subCode": "6263",
+      "meaning": "Versorgungsspannung der Umwälzpumpe PC0 zu gering",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Spannungsversorgung ist zu niedrig",
+          "remedy": "Spannung messen; Wenn die Spannungsversorgung im Allgemeinen niedrig ist, den Energieversorger kontaktieren"
+        }
+      ],
+      "remedies": [],
+      "page": "52"
+    },
+    {
+      "code": "--",
+      "subCode": "6264",
+      "meaning": "Interner Fehler im Steuergerät der Umwälzpumpe PC0",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Defekte Umwälzpumpe",
+          "remedy": "Stromzufuhr aus- und wiedereinschalten; Sollte der Alarm weiterhin auftreten, die Umwälzpumpe PC0 ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "52"
+    },
+    {
+      "code": "--",
+      "subCode": "6265",
+      "meaning": "Umwälzpumpe PC0 läuft trocken",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Große Mengen an Luft im Hydrauliksystem, oder das System ist noch nicht befüllt worden",
+          "remedy": "Hydrauliksystem entlüften und auffüllen"
+        }
+      ],
+      "remedies": [],
+      "page": "52"
+    },
+    {
+      "code": "--",
+      "subCode": "6266",
+      "meaning": "Kommunikationsstörung zur Umwälzpumpe PC1 (Heizkreis 1)",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Unterbrochene LIN-Bus Kabelverbindung zwischen XCU-THH-Platine und Umwälzpumpe PC1",
+          "remedy": "Auf nicht korrekt sitzende Verbindung sowie Kabelbruch untersuchen"
+        }
+      ],
+      "remedies": [],
+      "page": "52"
+    },
+    {
+      "code": "--",
+      "subCode": "6267",
+      "meaning": "Keine Kommunikation mit der Umwälzpumpe PC1 (Heizkreis 1)",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Unterbrochene LIN-Bus Kabelverbindung zwischen XCU-THH-Platine und Umwälzpumpe PC1",
+          "remedy": "Auf nicht korrekt sitzende Verbindung sowie Kabelbruch untersuchen"
+        }
+      ],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "--",
+      "subCode": "6268",
+      "meaning": "Versorgungsspannung der Umwälzpumpe PC1 zu gering",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Temporäre Schwankungen im Stromnetz",
+          "remedy": "Spannung überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "--",
+      "subCode": "6269",
+      "meaning": "Luft in der Umwälzpumpe PC1",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Luft im Hydrauliksystem",
+          "remedy": "System entlüften und wiederauffüllen"
+        }
+      ],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "--",
+      "subCode": "6270",
+      "meaning": "Umwälzpumpe PC1 blockiert",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Umwälzpumpe ist durch Verschmutzungen zugesetzt",
+          "remedy": "Umwälzpumpe ersetzen; Zustand des Partikelfilters überprüfen; Sicherstellen, dass die im Installationshandbuch beschrieben Anforderungen an die Wasserqualität erfüllt sind"
+        }
+      ],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "--",
+      "subCode": "6271",
+      "meaning": "Versorgungsspannung der Umwälzpumpe PC1 zu gering",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Spannungsversorgung ist zu niedrig",
+          "remedy": "Spannung messen; Wenn die Spannungsversorgung im Allgemeinen niedrig ist, den Energieversorger kontaktieren"
+        }
+      ],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "--",
+      "subCode": "6272",
+      "meaning": "Fehler im Steuergerät der Umwälzpumpe PC1",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Defekte Umwälzpumpe",
+          "remedy": "Stromzufuhr aus- und wiedereinschalten; Sollte der Alarm weiterhin auftreten, die Umwälzpumpe PC1 ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "54"
+    },
+    {
+      "code": "--",
+      "subCode": "6273",
+      "meaning": "Umwälzpumpe PC1 läuft trocken",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Große Mengen an Luft im Hydrauliksystem, oder das System ist noch nicht befüllt worden",
+          "remedy": "Hydrauliksystem entlüften und auffüllen"
+        }
+      ],
+      "remedies": [],
+      "page": "54"
+    },
+    {
+      "code": "--",
+      "subCode": "6287",
+      "meaning": "Softwarestände von Innen- und Außeneinheit passen nicht zusammen",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Falsche Versionsnummer in einer der Steuerplatinen",
+          "remedy": "Die Software mithilfe des Ixxat Feldaktualisierungstools aktualisieren"
+        }
+      ],
+      "remedies": [],
+      "page": "54"
+    },
+    {
+      "code": "--",
+      "subCode": "6288",
+      "meaning": "Sicherheitstemperaturwächter FE am elektrischen Zuheizer nicht angeschlossen",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung zwischen Sicherheitstemperaturschalter FE und XCU-THH-Platine",
+          "remedy": "Verbindung überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "54"
+    },
+    {
+      "code": "--",
+      "subCode": "6289",
+      "meaning": "EEPROM-Fehler im Steuergerät der Inneneinheit",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Defekte XCU-THH-Platine",
+          "remedy": "Versuchen, SW neu zu laden; Besteht der Fehler weiterhin, die XCU-THH-Platine ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "54"
+    },
+    {
+      "code": "--",
+      "subCode": "6290",
+      "meaning": "Watchdog-Fehler im Steuergerät der Inneneinheit",
+      "behavior": "Information: früher Hinweis für den Techniker auf mögliche spätere Problemursachen",
+      "causes": [
+        {
+          "text": "Vorübergehend hohe Arbeitsbelastung für den Controller",
+          "remedy": "Das Problem sollte innerhalb von 5 Minuten von selbst verschwinden; Wenn eine neuere Software verfügbar ist, sollte diese aktualisiert werden"
+        }
+      ],
+      "remedies": [],
+      "page": "55"
+    }
+  ]
+}

@@ -1,0 +1,788 @@
+{
+  "id": "error-codes.viessmann-vitocal-200-g-222-g-300-g-333-g-kaeltekreisregler-4-6-4-7",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Serviceanleitung Vitotronic 200, Typ WO1C (5841005 DE), 9/2020, S. 178–184",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Viessmann",
+  "deviceType": "Sole/Wasser-Wärmepumpe",
+  "series": [
+    "Vitocal 300-G, 333-G",
+    "Vitocal 200-G, 222-G"
+  ],
+  "controller": "Kältekreisregler [4-6] und [4-7] (Vitotronic 200, Typ WO1C)",
+  "validity": "Serviceanleitung 5841005 DE, Ausgabe 9/2020. Die Datei stammt aus der Viessmann-Community (Anhang eines Forenbeitrags). Codes aus der Meldungshistorie des Kältekreisreglers („Diagnose“ → „Kältekreis“ → „Meldungshistorie“), nicht die Meldungen der Wärmepumpenregelung. Meldungsart am Anfang des Verhaltens: „Störung“ (S) erscheint an der Wärmepumpenregelung als „05 Kältekreis“, „Hinweis“ (H) als „07 Kältekreis“; ohne Angabe = im Original „―“. „Experte“ in der Anleitung: von Viessmann zertifizierter Heizungsfachbetrieb für Wärmepumpen; einige Störungen darf nur er beheben. Regler [4-6]: Vitocal 300-G und 333-G, Regler [4-7]: Vitocal 200-G und 222-G; gemeinsame Tabelle, Codes nur für 300-G/333-G sind in der Bedeutung gekennzeichnet. Im Original sind 06 und 0E sowie 43 und 70 gleich beschrieben.",
+  "documents": [
+    {
+      "title": "Serviceanleitung Vitotronic 200, Typ WO1C, Wärmepumpenregelung",
+      "number": "5841005 DE",
+      "edition": "9/2020",
+      "url": "https://community.viessmann.de/viessmann/attachments/viessmann/customers-heatpump-hybrid/33274/1/Vitotronic%20200%20WO1C_2020.PDF",
+      "pages": "178–184"
+    }
+  ],
+  "codes": [
+    {
+      "code": "01",
+      "meaning": "Vorlauftemperaturfühler Primärkreis (Soleeintritt Wärmepumpe): Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) am Anschluss J13 (T5) der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [4-6] / [4-7]“)"
+      ],
+      "page": "178"
+    },
+    {
+      "code": "03",
+      "meaning": "Sauggastemperaturfühler: Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) am Anschluss J13 (T4) der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [4-6] / [4-7]“)"
+      ],
+      "page": "178"
+    },
+    {
+      "code": "04",
+      "meaning": "Heißgastemperaturfühler: Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) am Anschluss J13 (T6) der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [4-6] / [4-7]“)"
+      ],
+      "page": "178"
+    },
+    {
+      "code": "05",
+      "meaning": "Hochdrucksensor (Drucksensor Flüssiggas): Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Strom am Anschluss J10 (P2) der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [4-6] / [4-7]“), Kältemittel R410A berücksichtigen"
+      ],
+      "page": "178"
+    },
+    {
+      "code": "06",
+      "meaning": "Flüssiggastemperaturfühler: Kurzschluss oder Unterbrechung (Wortlaut und Anschluss wie bei Code 0E)",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) am Anschluss J13 (T7) der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [4-6] / [4-7]“)"
+      ],
+      "page": "178"
+    },
+    {
+      "code": "0A",
+      "meaning": "Niederdrucksensor (Drucksensor Sauggas): Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Strom am Anschluss J10 (P1) der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [4-6] / [4-7]“), Kältemittel R410A berücksichtigen"
+      ],
+      "page": "178"
+    },
+    {
+      "code": "0E",
+      "meaning": "Flüssiggastemperaturfühler: Kurzschluss oder Unterbrechung (Wortlaut und Anschluss wie bei Code 06)",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) am Anschluss J13 (T7) der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [4-6] / [4-7]“)"
+      ],
+      "page": "179"
+    },
+    {
+      "code": "10",
+      "meaning": "Verdichter ausgeschaltet",
+      "behavior": "Hinweis",
+      "causes": [],
+      "remedies": [
+        "Keine Maßnahme erforderlich"
+      ],
+      "page": "179"
+    },
+    {
+      "code": "13",
+      "meaning": "Vitocal 300-G/333-G: Kommunikationsfehler",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Modbus-Verbindungsleitung zwischen Inverter und EEV-Leiterplatte prüfen"
+      ],
+      "page": "179"
+    },
+    {
+      "code": "15",
+      "meaning": "Vitocal 300-G/333-G: Inverter und Verdichter passen nicht zusammen",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Prüfen, ob die Codierschalter an der EEV-Leiterplatte richtig eingestellt sind (Einstellung laut Aufkleber)"
+      ],
+      "page": "179"
+    },
+    {
+      "code": "18",
+      "meaning": "Vitocal 300-G/333-G: Verdichter gestört (allgemeine Meldung)",
+      "behavior": "Störung: Abhängig von weiteren Meldungen",
+      "causes": [],
+      "remedies": [
+        "Weitere Meldungen zu Verdichter und Inverter beachten (ab Meldungscode „80“)"
+      ],
+      "page": "179"
+    },
+    {
+      "code": "1A",
+      "meaning": "Sicherheitskette unterbrochen, Verdichter gesperrt",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Sicherheitskette prüfen (Anschluss- und Verdrahtungsplan)",
+        "Stecker für Ansteuerung Verdichter auf der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [4-6] / [4-7]“)"
+      ],
+      "page": "179"
+    },
+    {
+      "code": "1E",
+      "meaning": "EEV-Leiterplatte defekt",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "EEV-Leiterplatte tauschen"
+      ],
+      "page": "179"
+    },
+    {
+      "code": "1F",
+      "meaning": "Parameter „Leistung Verdichterstufe 5030“ nicht korrekt eingestellt",
+      "behavior": "Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Parameter „Leistung Verdichterstufe 5030“ laut Typenschild einstellen",
+        "Danach Wärmepumpenregelung ausschalten, 1 min warten, wieder einschalten"
+      ],
+      "page": "179"
+    },
+    {
+      "code": "20",
+      "meaning": "Verflüssigungsdruck zu hoch (Regelhochdruck)",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Vorgehen wie bei Meldung „D4 Regelhochdruck“ der Wärmepumpenregelung"
+      ],
+      "page": "179"
+    },
+    {
+      "code": "21",
+      "meaning": "Verdampfungsdruck zu gering (Niederdruckstörung)",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Vorgehen wie bei Meldung „D3 Niederdruck“ der Wärmepumpenregelung"
+      ],
+      "page": "179"
+    },
+    {
+      "code": "22",
+      "meaning": "Heißgastemperatur zu hoch",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Parameter Verdichter („5xxx“) durch „Experten“ prüfen lassen",
+        "Prüfen, ob der Codierstecker zur Wärmepumpe passt (Abfrage über „Systeminformation“)"
+      ],
+      "page": "179"
+    },
+    {
+      "code": "24",
+      "meaning": "Verdichter konnte nicht starten: Meldung „88“ 3-mal hintereinander aufgetreten",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Verdichterantrieb prüfen",
+        "Vitocal 300-G/333-G: Inverter prüfen"
+      ],
+      "page": "179"
+    },
+    {
+      "code": "29",
+      "meaning": "Verflüssigungstemperatur zu hoch",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Vorgehen wie bei Meldung „D4 Regelhochdruck“ der Wärmepumpenregelung"
+      ],
+      "page": "179"
+    },
+    {
+      "code": "2B",
+      "meaning": "Max. Sauggasdruck überschritten",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Kältemittelmenge prüfen, bei Bedarf anpassen",
+        "Bleibt die Störung bestehen: „Experten“ informieren"
+      ],
+      "page": "179"
+    },
+    {
+      "code": "2E",
+      "meaning": "Min. erforderlicher Hochdruck unterschritten",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Hochdrucksensor prüfen, siehe Meldungscode „05“",
+        "Kältemittelmenge prüfen, bei Bedarf anpassen"
+      ],
+      "page": "180"
+    },
+    {
+      "code": "33",
+      "meaning": "Raumbeheizung/Trinkwassererwärmung: Vorlauftemperatur Sekundärkreis zu niedrig",
+      "behavior": "Hinweis: Verdichter läuft weiter, startet aber nicht erneut",
+      "causes": [],
+      "remedies": [
+        "Hydraulik im Sekundärkreis prüfen, z. B. ob alle Absperrhähne vollständig geöffnet sind",
+        "Volumenstrom im Sekundärkreis prüfen",
+        "Vorlauf- und Rücklauftemperatur im Sekundärkreis prüfen",
+        "Vorlauf- und Rücklauffühler Sekundärkreis prüfen",
+        "Kältemittelmenge prüfen, bei Bedarf anpassen",
+        "Temperaturfühler im Kältekreis prüfen"
+      ],
+      "page": "180"
+    },
+    {
+      "code": "3A",
+      "meaning": "Sicherheitshochdruckschalter hat ausgelöst",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Vorgehen wie bei Meldung „C9 Kältekreis (SHD)“ der Wärmepumpenregelung"
+      ],
+      "page": "180"
+    },
+    {
+      "code": "43",
+      "meaning": "Vorlauftemperaturfühler Sekundärkreis (nach Heizwasser-Durchlauferhitzer): Kurzschluss oder Unterbrechung (gleicher Fühler und Anschluss wie bei Code 70)",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) am Anschluss J21 (T2) der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [4-6] / [4-7]“)"
+      ],
+      "page": "180"
+    },
+    {
+      "code": "44",
+      "meaning": "Vorlauftemperaturfühler Sekundärkreis (vor Heizwasser-Durchlauferhitzer): Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) am Anschluss J21 (T1) der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [4-6] / [4-7]“)"
+      ],
+      "page": "180"
+    },
+    {
+      "code": "48",
+      "meaning": "Überhitzung des Sauggases zu gering",
+      "behavior": "Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Prüfen, ob der richtige Codierstecker eingesetzt ist (Abfrage über „Systeminformation“)",
+        "Bei mehrmaligem Auftreten Kältekreis durch einen Kältetechniker prüfen lassen"
+      ],
+      "page": "180"
+    },
+    {
+      "code": "49",
+      "meaning": "Max. Betriebsdruck Verdampfer (MOP) erreicht, Umschaltung von Überhitzungs- auf Druckregelung des Sauggases",
+      "behavior": "Verdichter bleibt in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Keine Maßnahme erforderlich"
+      ],
+      "page": "180"
+    },
+    {
+      "code": "4A",
+      "meaning": "Verdampfungstemperatur zu niedrig",
+      "behavior": "Verdichter bleibt in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Primärpumpe prüfen"
+      ],
+      "page": "180"
+    },
+    {
+      "code": "4C",
+      "meaning": "Überhitzung des Sauggases zu hoch",
+      "behavior": "Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Prüfen, ob der richtige Codierstecker eingesetzt ist (Abfrage über „Systeminformation“)",
+        "Bei mehrmaligem Auftreten Kältekreis durch einen Kältetechniker prüfen lassen"
+      ],
+      "page": "180"
+    },
+    {
+      "code": "54",
+      "meaning": "Min. Vorlauftemperatur Primärkreis (Soleeintritt) unterschritten",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Volumenstrom im Primärkreis prüfen"
+      ],
+      "page": "180"
+    },
+    {
+      "code": "55",
+      "meaning": "Kältemittelmenge zu gering",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Kältemittelmenge prüfen, bei Bedarf anpassen"
+      ],
+      "page": "180"
+    },
+    {
+      "code": "56",
+      "meaning": "Frostgefahr Verflüssiger",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Hydraulik im Sekundärkreis prüfen, z. B. ob alle Absperrhähne vollständig geöffnet sind",
+        "Volumenstrom im Sekundärkreis prüfen",
+        "Vorlauf- und Rücklauffühler Sekundärkreis prüfen (Plan „Regler- und Sensorleiterplatte“)",
+        "Kältemittelmenge prüfen, bei Bedarf anpassen",
+        "Temperaturfühler im Kältekreis prüfen (Plan „EEV-Leiterplatte [4-6] / [4-7]“)"
+      ],
+      "page": "181"
+    },
+    {
+      "code": "59",
+      "meaning": "Elektronisches Expansionsventil defekt",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Stecker am Anschluss J7 prüfen (Plan „EEV-Leiterplatte [4-6] / [4-7]“)",
+        "Schrittmotor des elektronischen Expansionsventils prüfen"
+      ],
+      "page": "181"
+    },
+    {
+      "code": "5D",
+      "meaning": "Überhitzung des Heißgases zu gering",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Heißgastemperaturfühler prüfen, siehe Meldungscode „04“"
+      ],
+      "page": "181"
+    },
+    {
+      "code": "69",
+      "meaning": "Berechnungsfehler Kältekreis",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Keine Maßnahme erforderlich, Verdichter geht wieder in Betrieb"
+      ],
+      "page": "181"
+    },
+    {
+      "code": "6A",
+      "meaning": "Primäreintrittstemperatur (Soleeintritt) zu niedrig",
+      "behavior": "Hinweis: Verdichter startet nicht",
+      "causes": [],
+      "remedies": [
+        "Vorgehen wie bei Meldung „CB Vorlauftemp. primär“ der Wärmepumpenregelung"
+      ],
+      "page": "181"
+    },
+    {
+      "code": "6B",
+      "meaning": "Primäreintrittstemperatur (Soleeintritt) zu hoch",
+      "behavior": "Hinweis: Verdichter startet nicht",
+      "causes": [],
+      "remedies": [
+        "Primärkreis prüfen"
+      ],
+      "page": "181"
+    },
+    {
+      "code": "6C",
+      "meaning": "Vorlauftemperatur Sekundärkreis zu hoch",
+      "behavior": "Hinweis: Verdichter startet nicht",
+      "causes": [],
+      "remedies": [
+        "Temperatur-Sollwerte aller Wärmequellen der Heizungsanlage prüfen, bei Bedarf anpassen"
+      ],
+      "page": "181"
+    },
+    {
+      "code": "6D",
+      "meaning": "Raumkühlung: Vorlauftemperatur Sekundärkreis zu niedrig",
+      "behavior": "Hinweis: Verdichter startet nicht",
+      "causes": [],
+      "remedies": [
+        "Parameter Kühlen („71xx“) prüfen, z. B. „Min. Vorlauftemperatur Kühlung 7103“"
+      ],
+      "page": "181"
+    },
+    {
+      "code": "6F",
+      "meaning": "Vitocal 300-G/333-G: Verdichterdrehzahl für 90 s unter der min. Drehzahl",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Softwarestand des Kältekreisreglers prüfen („Systeminformation“)"
+      ],
+      "page": "181"
+    },
+    {
+      "code": "70",
+      "meaning": "Vorlauftemperaturfühler Sekundärkreis nach Heizwasser-Durchlauferhitzer: Kurzschluss oder Unterbrechung (gleicher Fühler und Anschluss wie bei Code 43)",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) am Anschluss J21 (T2) der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [4-6] / [4-7]“)"
+      ],
+      "page": "181"
+    },
+    {
+      "code": "71",
+      "meaning": "Rücklauftemperaturfühler Sekundärkreis: Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) am Anschluss J21 (T3) der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [4-6] / [4-7]“)"
+      ],
+      "page": "181"
+    },
+    {
+      "code": "80",
+      "meaning": "Vitocal 300-G/333-G: Max. Verdichterstrom überschritten",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)"
+      ],
+      "page": "181"
+    },
+    {
+      "code": "81",
+      "meaning": "Vitocal 300-G/333-G: Drehmoment des Verdichterantriebs zu hoch",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)"
+      ],
+      "page": "182"
+    },
+    {
+      "code": "82",
+      "meaning": "Vitocal 300-G/333-G: Netzspannung oder Zwischenkreisspannung zu hoch",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Netzspannung an den Netzanschlussklemmen messen; zu hoch (+10 %): Ursache mit dem Energieversorger klären"
+      ],
+      "page": "182"
+    },
+    {
+      "code": "83",
+      "meaning": "Vitocal 300-G/333-G: Netzspannung oder Zwischenkreisspannung zu niedrig",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Netzspannung an den Netzanschlussklemmen messen; zu niedrig (–10 %): Ursache mit dem Energieversorger klären"
+      ],
+      "page": "182"
+    },
+    {
+      "code": "84",
+      "meaning": "Vitocal 300-G/333-G: Temperatur am Inverter (IGBT-Modul) zu hoch",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Kühlkörper des Inverters auf Verschmutzung prüfen",
+        "Bei Bedarf Inverter tauschen"
+      ],
+      "page": "182"
+    },
+    {
+      "code": "86",
+      "meaning": "Vitocal 300-G/333-G: Stromaufnahme des Inverters (IGBT-Modul) permanent zu hoch",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)"
+      ],
+      "page": "182"
+    },
+    {
+      "code": "88",
+      "meaning": "Vitocal 300-G/333-G: Verdichterantrieb länger als 5 s blockiert",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)",
+        "Bei Bedarf Verdichter und/oder Inverter tauschen"
+      ],
+      "page": "182"
+    },
+    {
+      "code": "89",
+      "meaning": "Vitocal 300-G/333-G: Prozessor oder Datenspeicher des Inverters defekt, AD-Wandler gestört oder Messwandler defekt",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Inverter tauschen"
+      ],
+      "page": "182"
+    },
+    {
+      "code": "8F",
+      "meaning": "Vitocal 300-G/333-G: Inverter ausgeschaltet",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Elektrische Verbindungsleitung Inverter – Verdichter prüfen, bei Bedarf tauschen („Anschluss- und Verdrahtungsplan“)"
+      ],
+      "page": "182"
+    },
+    {
+      "code": "99",
+      "meaning": "Vitocal 300-G/333-G: Stromdifferenz der einzelnen Phasen am Verdichter zu hoch",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Elektrische Verbindungsleitung Inverter – Verdichter prüfen, bei Bedarf tauschen („Anschluss- und Verdrahtungsplan“)",
+        "Achtung, 400-V-Geräte: Ein falsches Drehfeld zerstört den Verdichter. Beim Austausch der Verbindungsleitung auf phasenrichtigen Anschluss achten"
+      ],
+      "page": "183"
+    },
+    {
+      "code": "9B",
+      "meaning": "Vitocal 300-G/333-G: Temperatur des Leistungsfaktor-Korrekturfilters zu hoch",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)",
+        "Bei Bedarf Inverter tauschen"
+      ],
+      "page": "183"
+    },
+    {
+      "code": "9E",
+      "meaning": "Vitocal 300-G/333-G: 1 Phase der Versorgungsspannung des Inverters fehlt",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Spannungsversorgung des Inverters prüfen"
+      ],
+      "page": "183"
+    },
+    {
+      "code": "A0",
+      "meaning": "Vitocal 300-G/333-G: Stromsensor Phase L1 der Versorgungsspannung des Verdichters defekt",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Inverter tauschen"
+      ],
+      "page": "183"
+    },
+    {
+      "code": "A1",
+      "meaning": "Vitocal 300-G/333-G: Stromsensor Phase L2 der Versorgungsspannung des Verdichters defekt",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Inverter tauschen"
+      ],
+      "page": "183"
+    },
+    {
+      "code": "A2",
+      "meaning": "Vitocal 300-G/333-G: Stromsensor Phase L3 der Versorgungsspannung des Verdichters defekt",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Inverter tauschen"
+      ],
+      "page": "183"
+    },
+    {
+      "code": "A3",
+      "meaning": "Vitocal 300-G/333-G: Stromsensor des Leistungsfaktor-Korrekturfilters defekt",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Inverter tauschen"
+      ],
+      "page": "183"
+    },
+    {
+      "code": "A4",
+      "meaning": "Vitocal 300-G/333-G: Temperaturfühler des Inverters (IGBT-Modul) defekt",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Inverter tauschen"
+      ],
+      "page": "183"
+    },
+    {
+      "code": "A5",
+      "meaning": "Vitocal 300-G/333-G: Temperaturfühler des Leistungsfaktor-Korrekturfilters defekt",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Inverter tauschen"
+      ],
+      "page": "183"
+    },
+    {
+      "code": "A8",
+      "meaning": "Vitocal 300-G/333-G: Verdichterantrieb überhitzt",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)",
+        "Bei Bedarf Verdichter und/oder Inverter tauschen"
+      ],
+      "page": "184"
+    },
+    {
+      "code": "A9",
+      "meaning": "Vitocal 300-G/333-G: Strom Phase L1 des Verdichters zu hoch",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)",
+        "Bei Bedarf Verdichter und/oder Inverter tauschen"
+      ],
+      "page": "184"
+    },
+    {
+      "code": "AA",
+      "meaning": "Vitocal 300-G/333-G: Strom Phase L2 des Verdichters zu hoch",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)",
+        "Bei Bedarf Verdichter und/oder Inverter tauschen"
+      ],
+      "page": "184"
+    },
+    {
+      "code": "AB",
+      "meaning": "Vitocal 300-G/333-G: Strom Phase L3 des Verdichters zu hoch",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)",
+        "Bei Bedarf Verdichter und/oder Inverter tauschen"
+      ],
+      "page": "184"
+    },
+    {
+      "code": "AC",
+      "meaning": "Vitocal 300-G/333-G: Strom des Leistungsfaktor-Korrekturfilters zu hoch (über Sensor ermittelt)",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Inverter tauschen"
+      ],
+      "page": "184"
+    },
+    {
+      "code": "AD",
+      "meaning": "Vitocal 300-G/333-G: Strom des Leistungsfaktor-Korrekturfilters zu hoch (über Software ermittelt)",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Inverter tauschen"
+      ],
+      "page": "184"
+    },
+    {
+      "code": "AE",
+      "meaning": "Vitocal 300-G/333-G: Spannung des Leistungsfaktor-Korrekturfilters zu hoch",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Inverter tauschen"
+      ],
+      "page": "184"
+    },
+    {
+      "code": "B9",
+      "meaning": "Sekundärpumpe blockiert",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Sekundärpumpe prüfen, bei Bedarf tauschen"
+      ],
+      "page": "184"
+    },
+    {
+      "code": "BA",
+      "meaning": "Sekundärpumpe elektrisch gestört",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Sekundärpumpe elektrisch prüfen",
+        "Vitocal 200-G/222-G: Spannung am Anschluss J5 und J17 auf der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [4-6] / [4-7]“)",
+        "Vitocal 300-G/333-G: Spannung am Anschluss J20 auf der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [4-6] / [4-7]“)",
+        "Sekundärpumpe bei Bedarf tauschen"
+      ],
+      "page": "184"
+    },
+    {
+      "code": "BB",
+      "meaning": "PWM-Signal von der Sekundärpumpe (Drehzahl-Istwert) gestört",
+      "behavior": "Störung: Verdichter bleibt in Betrieb. Sekundärpumpe läuft ohne Überwachung mit der zuvor eingestellten Drehzahl weiter",
+      "causes": [],
+      "remedies": [
+        "PWM-Signal an der Sekundärpumpe prüfen",
+        "Signal am Anschluss J26 auf der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [4-6] / [4-7]“)",
+        "Sekundärpumpe bei Bedarf tauschen"
+      ],
+      "page": "184"
+    },
+    {
+      "code": "BC",
+      "meaning": "Trockenlauf der Sekundärpumpe",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Sekundärkreis füllen und entlüften"
+      ],
+      "page": "184"
+    },
+    {
+      "code": "C4",
+      "meaning": "Vitocal 300-G/333-G: Schlupf des Verdichterantriebs zu hoch",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Keine Maßnahme erforderlich"
+      ],
+      "page": "184"
+    },
+    {
+      "code": "8C",
+      "meaning": "Vitocal 300-G/333-G: Kommunikationsfehler Modbus",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Modbus-Verbindungsleitung zwischen Inverter und EEV-Leiterplatte prüfen"
+      ],
+      "page": "184"
+    }
+  ]
+}

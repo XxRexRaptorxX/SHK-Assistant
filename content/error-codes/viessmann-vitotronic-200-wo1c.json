@@ -1,0 +1,1692 @@
+{
+  "id": "error-codes.viessmann-vitotronic-200-wo1c",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Serviceanleitung Vitotronic 200, Typ WO1C (5841005 DE), 9/2020, S. 87–115",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Viessmann",
+  "deviceType": "Luft/Wasser- und Sole/Wasser-Wärmepumpe",
+  "series": [
+    "Vitocal 100-S, 111-S",
+    "Vitocal 200-A Typ AWCI-AC 201.A",
+    "Vitocal 200-A Typ AWO(-M), AWO(-M)-E, AWO(-M)-E-AC 201.A",
+    "Vitocal 222-A",
+    "Vitocal 200-S, 222-S",
+    "Vitocal 300-A Typ AWO-AC 301.B, AWO 302.B",
+    "Vitocal 200-G, 222-G",
+    "Vitocal 300-G, 333-G"
+  ],
+  "controller": "Vitotronic 200, Typ WO1C",
+  "validity": "Serviceanleitung 5841005 DE, Ausgabe 9/2020. Die Datei stammt aus der Viessmann-Community (Anhang eines Forenbeitrags). Meldungen der Wärmepumpenregelung. Welche Meldungen auftreten können, hängt vom Wärmepumpentyp und der Ausstattung ab. Die Codes der Kältekreisregler und der Lüftungsgeräte (Vitovent) stehen in eigenen Codesätzen. Code 03: Zusatzcode aus 2 Stellen, jede Stelle getrennt auswerten. „Experte“ in der Anleitung: von Viessmann zertifizierter Heizungsfachbetrieb für Wärmepumpen; einige Störungen darf nur er beheben.",
+  "documents": [
+    {
+      "title": "Serviceanleitung Vitotronic 200, Typ WO1C, Wärmepumpenregelung",
+      "number": "5841005 DE",
+      "edition": "9/2020",
+      "url": "https://community.viessmann.de/viessmann/attachments/viessmann/customers-heatpump-hybrid/33274/1/Vitotronic%20200%20WO1C_2020.PDF",
+      "pages": "87–115"
+    }
+  ],
+  "codes": [
+    {
+      "code": "02",
+      "meaning": "Datenfehler erkannt, Regelung wurde auf den Auslieferungszustand gesetzt (Anzeige „Datenfehler Grundeinst“)",
+      "causes": [],
+      "remedies": [
+        "Anlage neu konfigurieren"
+      ],
+      "page": "87"
+    },
+    {
+      "code": "03",
+      "meaning": "Anlage fehlerhaft konfiguriert, Einzelheiten stehen im Zusatzcode (Anzeige „Konfigurationsfehler“)",
+      "behavior": "Wärmepumpe und/oder Heizungsanlage arbeiten eingeschränkt oder gar nicht",
+      "causes": [],
+      "remedies": [
+        "2-stelligen Zusatzcode (hexadezimal) ablesen und jede Stelle getrennt auswerten",
+        "Zusatzmeldungen je Wert: 0 = keine, 1 = 1, 2 = 2, 3 = 1+2, 4 = 4, 5 = 1+4, 6 = 2+4, 7 = 1+2+4, 8 = 8, 9 = 1+8, A = 2+8, B = 1+2+8, C = 4+8, D = 1+4+8, E = 2+4+8, F = 1+2+4+8",
+        "Beispiel Zusatzcode 3C: 1. Stelle Zusatzmeldungen 1 und 2, 2. Stelle Zusatzmeldungen 4 und 8",
+        "Bedeutung der Zusatzmeldungen: siehe Einträge „1. Stelle“ und „2. Stelle“ zu Code 03"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "03",
+      "subCode": "1. Stelle: 1",
+      "meaning": "Konfigurationsfehler: Anlagenschema passt nicht zur Raumbeheizung über das Lüftungsgerät",
+      "causes": [],
+      "remedies": [
+        "Zugehörige Parameter prüfen und anpassen",
+        "Bei Bedarf Auslieferungszustand herstellen (Reset) und Anlage neu konfigurieren",
+        "Bleibt die Ursache bestehen: von Viessmann zertifizierten Heizungsfachbetrieb für Wärmepumpen benachrichtigen"
+      ],
+      "page": "89"
+    },
+    {
+      "code": "03",
+      "subCode": "1. Stelle: 2",
+      "meaning": "Konfigurationsfehler: „Min. Saugdruck 5086“ steht höher als „Grenzwert Niederdruck 5099“",
+      "causes": [],
+      "remedies": [
+        "Zugehörige Parameter prüfen und anpassen",
+        "Bei Bedarf Auslieferungszustand herstellen (Reset) und Anlage neu konfigurieren",
+        "Bleibt die Ursache bestehen: von Viessmann zertifizierten Heizungsfachbetrieb für Wärmepumpen benachrichtigen"
+      ],
+      "page": "89"
+    },
+    {
+      "code": "03",
+      "subCode": "1. Stelle: 4",
+      "meaning": "Konfigurationsfehler: „Bivalenztemperatur externer Wärmeerzeuger 7B02“ steht niedriger als „Ausschaltgrenze Wärmepumpe bivalenter Betrieb 7B0F“",
+      "causes": [],
+      "remedies": [
+        "Zugehörige Parameter prüfen und anpassen",
+        "Bei Bedarf Auslieferungszustand herstellen (Reset) und Anlage neu konfigurieren",
+        "Bleibt die Ursache bestehen: von Viessmann zertifizierten Heizungsfachbetrieb für Wärmepumpen benachrichtigen"
+      ],
+      "page": "89"
+    },
+    {
+      "code": "03",
+      "subCode": "1. Stelle: 8",
+      "meaning": "Konfigurationsfehler: Parameter für Eisspeicher/Solar-Luftabsorber nicht korrekt",
+      "causes": [
+        {
+          "text": "Falsche Solarregelung eingestellt („Typ Solarregelung 7A00“)"
+        },
+        {
+          "text": "Erweiterung AM1 nicht freigegeben („Externe Erweiterung 7010“)"
+        },
+        {
+          "text": "Kühlwasser-Pufferspeicher gleichzeitig freigegeben"
+        }
+      ],
+      "remedies": [
+        "Zugehörige Parameter prüfen und anpassen",
+        "Bei Bedarf Auslieferungszustand herstellen (Reset) und Anlage neu konfigurieren",
+        "Bleibt die Ursache bestehen: von Viessmann zertifizierten Heizungsfachbetrieb für Wärmepumpen benachrichtigen"
+      ],
+      "page": "89"
+    },
+    {
+      "code": "03",
+      "subCode": "2. Stelle: 1",
+      "meaning": "Konfigurationsfehler: Anlagenschema enthält einen nicht unterstützten Heizkreis",
+      "causes": [],
+      "remedies": [
+        "Zugehörige Parameter prüfen und anpassen",
+        "Bei Bedarf Auslieferungszustand herstellen (Reset) und Anlage neu konfigurieren",
+        "Bleibt die Ursache bestehen: von Viessmann zertifizierten Heizungsfachbetrieb für Wärmepumpen benachrichtigen"
+      ],
+      "page": "89"
+    },
+    {
+      "code": "03",
+      "subCode": "2. Stelle: 2",
+      "meaning": "Konfigurationsfehler: Parameter für den Kühlkreis nicht korrekt",
+      "causes": [
+        {
+          "text": "Raumtemperatursensor Kühlung auf eine nicht vorhandene Fernbedienung eingestellt"
+        },
+        {
+          "text": "„Max. Vorlauftemperatur Heizkreis 200E“ kleiner als „Min. Vorlauftemperatur Kühlung 7103“"
+        },
+        {
+          "text": "Kühlen für einen nicht vorhandenen Heiz-/Kühlkreis eingestellt"
+        },
+        {
+          "text": "Vorlauftemperatursensor Kühlkreis nicht freigegeben"
+        },
+        {
+          "text": "„Active cooling“ eingestellt, obwohl die Wärmepumpe es nicht unterstützt"
+        },
+        {
+          "text": "Kühlung für einen Heiz-/Kühlkreis eingestellt, dessen über KM-BUS angesteuerter Mischer nicht für Kühlbetrieb geeignet ist"
+        }
+      ],
+      "remedies": [
+        "Zugehörige Parameter prüfen und anpassen",
+        "Bei Bedarf Auslieferungszustand herstellen (Reset) und Anlage neu konfigurieren",
+        "Bleibt die Ursache bestehen: von Viessmann zertifizierten Heizungsfachbetrieb für Wärmepumpen benachrichtigen"
+      ],
+      "page": "89"
+    },
+    {
+      "code": "03",
+      "subCode": "2. Stelle: 4",
+      "meaning": "Konfigurationsfehler: Einstellungen der Kaskade über LON passen nicht zusammen",
+      "causes": [
+        {
+          "text": "„Kaskadenansteuerung 700A“ auf „2“, aber „Freigabe Kommunikationsmodul LON 7710“ nicht auf „1“"
+        },
+        {
+          "text": "4 Folge-Wärmepumpen („Anzahl Folge-Wärmepumpen 7029“ auf „4“) und zugleich externer Wärmeerzeuger über LON („Ansteuerung ext. WE 7B12“ auf „1“ oder „2“) eingestellt"
+        }
+      ],
+      "remedies": [
+        "Zugehörige Parameter prüfen und anpassen",
+        "Bei Bedarf Auslieferungszustand herstellen (Reset) und Anlage neu konfigurieren",
+        "Bleibt die Ursache bestehen: von Viessmann zertifizierten Heizungsfachbetrieb für Wärmepumpen benachrichtigen"
+      ],
+      "page": "89"
+    },
+    {
+      "code": "03",
+      "subCode": "2. Stelle: 8",
+      "meaning": "Konfigurationsfehler: Parameter für Umwälzpumpen mit PWM-Ansteuerung nicht korrekt eingestellt",
+      "causes": [],
+      "remedies": [
+        "Zugehörige Parameter prüfen und anpassen",
+        "Bei Bedarf Auslieferungszustand herstellen (Reset) und Anlage neu konfigurieren",
+        "Bleibt die Ursache bestehen: von Viessmann zertifizierten Heizungsfachbetrieb für Wärmepumpen benachrichtigen"
+      ],
+      "page": "89"
+    },
+    {
+      "code": "04",
+      "meaning": "Heizwasser-Durchlauferhitzer nicht freigegeben (Anzeige „E-Heizung gesperrt“)",
+      "behavior": "Heizwasser-Durchlauferhitzer schaltet nicht ein, auch nicht zum Frostschutz. Achtung: Schaltet auch der Verdichter nicht ein, ist der Frostschutz der Anlage ggf. nicht gewährleistet; Frostschutz bauseits sicherstellen",
+      "causes": [
+        {
+          "text": "Abfrage „Sekundärkreis befüllt?“ bei der Freigabe mit „Nein“ beantwortet; „Freigabe Heizwasser-Durchlauferhitzer 7900“ steht dann automatisch auf „2“"
+        }
+      ],
+      "remedies": [
+        "Sekundärkreis füllen und entlüften",
+        "Danach „Freigabe Heizwasser-Durchlauferhitzer 7900“ auf „1“ stellen und „Sekundärkreis befüllt?“ mit „Ja“ bestätigen"
+      ],
+      "page": "90"
+    },
+    {
+      "code": "05",
+      "meaning": "Fehlermeldung vom Kältekreisregler (dort Meldungsart „Störung“) (Anzeige „Kältekreis“)",
+      "causes": [],
+      "remedies": [
+        "Zusatzcode = letzte Meldung aus der Meldungshistorie des Kältekreises",
+        "„Diagnose“ → „Kältekreis“ → „Meldungshistorie“ beachten (Codes je Kältekreisregler siehe eigene Codesätze)"
+      ],
+      "page": "90"
+    },
+    {
+      "code": "07",
+      "meaning": "Meldung vom Kältekreisregler der Wärmepumpe 1. Stufe (dort Meldungsart „Hinweis“) (Anzeige „Kältekreis“)",
+      "causes": [],
+      "remedies": [
+        "Zusatzcode = letzte Meldung aus der Meldungshistorie des Kältekreises",
+        "„Diagnose“ → „Kältekreis“ → „Meldungshistorie“ beachten (Codes je Kältekreisregler siehe eigene Codesätze)"
+      ],
+      "page": "90"
+    },
+    {
+      "code": "09",
+      "subCode": "01",
+      "meaning": "Störung am angeschlossenen Energiezähler, Phase 1 (Anzeige „Energiezaehler PV“)",
+      "behavior": "Eigenstromnutzung über die Photovoltaikanlage nicht möglich",
+      "causes": [],
+      "remedies": [
+        "Energiezähler durch Elektrofachkraft prüfen lassen"
+      ],
+      "page": "90"
+    },
+    {
+      "code": "09",
+      "subCode": "02",
+      "meaning": "Störung am angeschlossenen Energiezähler, Phase 2 (Anzeige „Energiezaehler PV“)",
+      "behavior": "Eigenstromnutzung über die Photovoltaikanlage nicht möglich",
+      "causes": [],
+      "remedies": [
+        "Energiezähler durch Elektrofachkraft prüfen lassen"
+      ],
+      "page": "90"
+    },
+    {
+      "code": "09",
+      "subCode": "03",
+      "meaning": "Störung am angeschlossenen Energiezähler, Phasen 1 und 2 (Anzeige „Energiezaehler PV“)",
+      "behavior": "Eigenstromnutzung über die Photovoltaikanlage nicht möglich",
+      "causes": [],
+      "remedies": [
+        "Energiezähler durch Elektrofachkraft prüfen lassen"
+      ],
+      "page": "90"
+    },
+    {
+      "code": "09",
+      "subCode": "04",
+      "meaning": "Störung am angeschlossenen Energiezähler, Phase 3 (Anzeige „Energiezaehler PV“)",
+      "behavior": "Eigenstromnutzung über die Photovoltaikanlage nicht möglich",
+      "causes": [],
+      "remedies": [
+        "Energiezähler durch Elektrofachkraft prüfen lassen"
+      ],
+      "page": "90"
+    },
+    {
+      "code": "09",
+      "subCode": "05",
+      "meaning": "Störung am angeschlossenen Energiezähler, Phasen 1 und 3 (Anzeige „Energiezaehler PV“)",
+      "behavior": "Eigenstromnutzung über die Photovoltaikanlage nicht möglich",
+      "causes": [],
+      "remedies": [
+        "Energiezähler durch Elektrofachkraft prüfen lassen"
+      ],
+      "page": "90"
+    },
+    {
+      "code": "09",
+      "subCode": "06",
+      "meaning": "Störung am angeschlossenen Energiezähler, Phasen 2 und 3 (Anzeige „Energiezaehler PV“)",
+      "behavior": "Eigenstromnutzung über die Photovoltaikanlage nicht möglich",
+      "causes": [],
+      "remedies": [
+        "Energiezähler durch Elektrofachkraft prüfen lassen"
+      ],
+      "page": "90"
+    },
+    {
+      "code": "09",
+      "subCode": "07",
+      "meaning": "Störung am angeschlossenen Energiezähler, Phasen 1, 2 und 3 (Anzeige „Energiezaehler PV“)",
+      "behavior": "Eigenstromnutzung über die Photovoltaikanlage nicht möglich",
+      "causes": [],
+      "remedies": [
+        "Energiezähler durch Elektrofachkraft prüfen lassen"
+      ],
+      "page": "90"
+    },
+    {
+      "code": "0E",
+      "meaning": "Störung am Lüftungsgerät (dort Meldungsart „Störung“) (Anzeige „Lüftungsgerät“)",
+      "behavior": "Je nach Ursache schaltet das Lüftungsgerät auf „Grundbetrieb“ oder aus",
+      "causes": [
+        {
+          "text": "Kurzschluss/Unterbrechung an Temperatursensoren des Lüftungsgeräts"
+        },
+        {
+          "text": "Erfassung des CO2-Signals gestört"
+        },
+        {
+          "text": "Kommunikation mit dem Lüftungsgerät gestört"
+        }
+      ],
+      "remedies": [
+        "Zusatzcode = letzte Meldung aus der Meldungshistorie der Lüftung",
+        "„Diagnose“ → „Lüftung“ → „Meldungshistorie“ beachten (Codes siehe Codesätze Vitovent)"
+      ],
+      "page": "90–91"
+    },
+    {
+      "code": "0F",
+      "meaning": "Meldung vom Lüftungsregler des Lüftungsgeräts (dort Meldungsart „Hinweis“) (Anzeige „Lüftungsgerät“)",
+      "causes": [],
+      "remedies": [
+        "Zusatzcode = letzte Meldung aus der Meldungshistorie der Lüftung",
+        "„Diagnose“ → „Lüftung“ → „Meldungshistorie“ beachten (Codes siehe Codesätze Vitovent)"
+      ],
+      "page": "91"
+    },
+    {
+      "code": "10",
+      "meaning": "Außentemperaturfühler: Kurzschluss (Anzeige „Außentemp.sensor“)",
+      "behavior": "Vorlauf-Sollwert wird mit –40 °C Außentemperatur berechnet",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) an Stecker F0 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "91"
+    },
+    {
+      "code": "18",
+      "meaning": "Außentemperaturfühler: Unterbrechung (Anzeige „Außentemp.sensor“)",
+      "behavior": "Vorlauf-Sollwert wird mit –40 °C Außentemperatur berechnet",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) an Stecker F0 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "91"
+    },
+    {
+      "code": "20",
+      "meaning": "Vorlauftemperaturfühler Sekundärkreis: Kurzschluss (Anzeige „Vorlaufsens. Sekundär“)",
+      "behavior": "Weiterbetrieb mit Rücklauftemperatur Sekundärkreis plus 5 K. Sind Vorlauf- und Rücklauffühler des Sekundärkreises gleichzeitig defekt, schaltet die Wärmepumpe aus und „A9 Wärmepumpe“ erscheint",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (Pt500A) an Stecker F8 oder an Klemmen X25.9/X25.10 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "91"
+    },
+    {
+      "code": "21",
+      "meaning": "Rücklauftemperaturfühler Sekundärkreis: Kurzschluss (Anzeige „Rücklaufsens. Sekundär“)",
+      "behavior": "Weiterbetrieb mit Vorlauftemperatur Sekundärkreis minus 5 K. Sind Vorlauf- und Rücklauffühler des Sekundärkreises gleichzeitig defekt, schaltet die Wärmepumpe aus; nach 24 h erscheint „A9 Wärmepumpe“",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (Pt500A) an Klemmen X25.11/X25.12 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "91–92"
+    },
+    {
+      "code": "24",
+      "meaning": "Sauggastemperaturfühler reversibel: Kurzschluss (Anzeige „Sauggas Revers. Temp.“)",
+      "behavior": "Heizbetrieb: Wärmepumpe läuft weiter. Kühlbetrieb: Verdichter schaltet aus",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (Pt500A) an Klemmen X25.15/X25.16 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "92"
+    },
+    {
+      "code": "25",
+      "meaning": "Flüssiggastemperaturfühler: Kurzschluss (Anzeige „Flüssiggastemp.sensor“)",
+      "behavior": "Verdichter schaltet aus",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (Pt500A) an Klemmen X25.17/X25.18 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "92"
+    },
+    {
+      "code": "28",
+      "meaning": "Vorlauftemperaturfühler Sekundärkreis: Unterbrechung (Anzeige „Vorlaufsens. Sekundär“)",
+      "behavior": "Weiterbetrieb mit dem Vorlauffühler Sekundärkreis im Gerät (falls vorhanden, z. B. Vitocal 300-A, Typ AWO 302.B25 bis B60) oder mit Rücklauftemperatur Sekundärkreis plus 5 K. Sind Vorlauf- und Rücklauffühler des Sekundärkreises gleichzeitig defekt, schaltet die Wärmepumpe aus und „A9 Wärmepumpe“ erscheint",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (Pt500A) an Stecker F8 oder an Klemmen X25.9/X25.10 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "92"
+    },
+    {
+      "code": "29",
+      "meaning": "Rücklauftemperaturfühler Sekundärkreis: Unterbrechung (Anzeige „Rücklaufsens. Sekundär“)",
+      "behavior": "Weiterbetrieb mit Vorlauftemperatur Sekundärkreis minus 5 K. Sind Vorlauf- und Rücklauffühler des Sekundärkreises gleichzeitig defekt, schaltet die Wärmepumpe aus; nach 24 h erscheint „A9 Wärmepumpe“",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (Pt500A) an Klemmen X25.11/X25.12 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "92"
+    },
+    {
+      "code": "2C",
+      "meaning": "Sauggastemperaturfühler reversibel: Unterbrechung (Anzeige „Sauggas Revers. Temp.“)",
+      "behavior": "Heizbetrieb: Wärmepumpe läuft weiter. Kühlbetrieb: Verdichter schaltet aus",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (Pt500A) an Klemmen X25.15/X25.16 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "93"
+    },
+    {
+      "code": "2D",
+      "meaning": "Flüssiggastemperaturfühler: Unterbrechung (Anzeige „Flüssiggastemp.sensor“)",
+      "behavior": "Verdichter schaltet aus",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (Pt500A) an Klemmen X25.17/X25.18 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "93"
+    },
+    {
+      "code": "30",
+      "meaning": "Vorlauftemperaturfühler Primärkreis (Luft- oder Soleeintritt): Kurzschluss (Anzeige „Vorlaufsensor primär“)",
+      "behavior": "Weiterbetrieb mit Rücklauftemperatur Primärkreis plus 3 K. Sind Vorlauf- und Rücklauffühler des Primärkreises gleichzeitig defekt, erscheint „A9 Wärmepumpe“ und die Wärmepumpe schaltet aus",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (Pt500A) an Klemmen X25.1/X25.2 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "93"
+    },
+    {
+      "code": "31",
+      "meaning": "Rücklauftemperaturfühler Primärkreis (Luft- oder Soleaustritt): Kurzschluss (Anzeige „Rücklaufsensor primär“)",
+      "behavior": "Weiterbetrieb mit Vorlauftemperatur Primärkreis minus 2 K. Sind Vorlauf- und Rücklauffühler des Primärkreises gleichzeitig defekt, erscheint „A9 Wärmepumpe“ und die Wärmepumpe schaltet aus",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (Pt500A) an Klemmen X25.3/X25.4 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "93"
+    },
+    {
+      "code": "32",
+      "meaning": "Lufteintrittstemperaturfühler Verdampfer: Kurzschluss (Anzeige „Verdampfertmp.sensor“)",
+      "behavior": "Keine Raumbeheizung und Raumkühlung, nur Abtauen. Zum Abtauen dient ersatzweise der Luftaustrittstemperaturfühler",
+      "causes": [],
+      "remedies": [
+        "Vitocal 200-A, Typ AWCI-AC 201.A: Widerstandswert (Pt500A) am Anschluss auf der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [2]“)",
+        "Vitocal 100-S/111-S: Widerstandswert (NTC 15 kΩ) am Anschluss auf der Hauptleiterplatte der Außeneinheit prüfen (Plan „Hauptleiterplatte [7] / [7-1]“)"
+      ],
+      "page": "93–94"
+    },
+    {
+      "code": "36",
+      "meaning": "Ausschaltgrenze der Heißgastemperatur an Verdichter 1 überschritten (Anzeige „Heißgastemp.sensor 1“)",
+      "behavior": "Verdichter 1 im 2-stufigen Kältekreis wird ausgeschaltet",
+      "causes": [],
+      "remedies": [
+        "Ölstand im Verdichter prüfen, bei Bedarf Öl nachfüllen",
+        "Prüfen, ob zu viel Öl im Ölabscheider ist; Kältekreis ggf. durch Kältetechniker prüfen lassen"
+      ],
+      "page": "94"
+    },
+    {
+      "code": "37",
+      "meaning": "Ausschaltgrenze der Heißgastemperatur an Verdichter 2 überschritten (Anzeige „Heißgastemp.sensor 2“)",
+      "behavior": "Verdichter 2 im 2-stufigen Kältekreis wird ausgeschaltet",
+      "causes": [],
+      "remedies": [
+        "Ölstand im Verdichter prüfen, bei Bedarf Öl nachfüllen",
+        "Prüfen, ob zu viel Öl im Ölabscheider ist; Kältekreis ggf. durch Kältetechniker prüfen lassen"
+      ],
+      "page": "94"
+    },
+    {
+      "code": "38",
+      "meaning": "Vorlauftemperaturfühler Primärkreis (Luft- oder Soleeintritt): Unterbrechung (Anzeige „Vorlaufsensor Primär“)",
+      "behavior": "Weiterbetrieb mit Rücklauftemperatur Primärkreis plus 3 K. Sind Vorlauf- und Rücklauffühler des Primärkreises gleichzeitig defekt, erscheint „A9 Wärmepumpe“ und die Wärmepumpe schaltet aus",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (Pt500A) an Klemmen X25.1/X25.2 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "94"
+    },
+    {
+      "code": "39",
+      "meaning": "Rücklauftemperaturfühler Primärkreis (Luft- oder Soleaustritt): Unterbrechung (Anzeige „Rücklaufsensor Primär“)",
+      "behavior": "Weiterbetrieb mit Vorlauftemperatur Primärkreis minus 2 K. Sind Vorlauf- und Rücklauffühler des Primärkreises gleichzeitig defekt, erscheint „A9 Wärmepumpe“ und die Wärmepumpe schaltet aus",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (Pt500A) an Klemmen X25.3/X25.4 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "94–95"
+    },
+    {
+      "code": "3A",
+      "meaning": "Lufteintrittstemperaturfühler Verdampfer: Unterbrechung (Anzeige „Verdampfersensor“)",
+      "behavior": "Keine Raumbeheizung und Raumkühlung, nur Abtauen. Zum Abtauen dient ersatzweise der Luftaustrittstemperaturfühler",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (Pt500A) am Anschluss auf der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [2]“; die Anleitung nennt hier kein Gerät, bei Meldung 32 ist es Vitocal 200-A, Typ AWCI-AC 201.A)",
+        "Vitocal 100-S/111-S: Widerstandswert (NTC 15 kΩ) am Anschluss auf der Hauptleiterplatte der Außeneinheit prüfen (Plan „Hauptleiterplatte [7] / [7-1]“)"
+      ],
+      "page": "95"
+    },
+    {
+      "code": "40",
+      "meaning": "Vorlauftemperaturfühler Heizkreis mit Mischer M2/HK2: Kurzschluss (Anzeige „Vorlaufsensor HK2“)",
+      "behavior": "Mischer Heizkreis M2/HK2 wird zugefahren",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) an Stecker F12 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "95"
+    },
+    {
+      "code": "41",
+      "meaning": "Vorlauftemperaturfühler Heizkreis mit Mischer M3/HK3: Kurzschluss (Anzeige „Vorlaufsensor HK3“)",
+      "behavior": "Mischer Heizkreis M3/HK3 wird zugefahren",
+      "causes": [],
+      "remedies": [
+        "Fühler nach der Montageanleitung Erweiterungssatz Mischer prüfen"
+      ],
+      "page": "95"
+    },
+    {
+      "code": "43",
+      "meaning": "Vorlauftemperaturfühler Anlage (nach Pufferspeicher): Kurzschluss (Anzeige „Vorlaufsensor Anlage“)",
+      "behavior": "Vorlauftemperatur Heizkreis ohne Mischer A1/HK1 wird über den Rücklauffühler der Wärmepumpe geregelt, kein Frostschutz für diesen Heizkreis. Regelung der Vorlauftemperatur des externen Wärmeerzeugers: ersatzweise mit dem Pufferspeicherfühler",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) an Stecker F13 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "95"
+    },
+    {
+      "code": "44",
+      "meaning": "Vorlauftemperaturfühler Kühlkreis: Kurzschluss (Anzeige „Vorlaufsensor Kühlung“)",
+      "behavior": "Steht „Freigabe Vorlauftemperatursensor Kühlkreis 7109“ auf „0“, ist Kühlbetrieb möglich, sonst keine Kühlung",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) an Stecker F14 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "95–96"
+    },
+    {
+      "code": "48",
+      "meaning": "Vorlauftemperaturfühler Heizkreis mit Mischer M2/HK2: Unterbrechung (Anzeige „Vorlaufsensor HK2“)",
+      "behavior": "Mischer Heizkreis M2/HK2 wird zugefahren",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) an Stecker F12 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "96"
+    },
+    {
+      "code": "49",
+      "meaning": "Vorlauftemperaturfühler Heizkreis mit Mischer M3/HK3: Unterbrechung (Anzeige „Vorlaufsensor HK3“)",
+      "behavior": "Mischer Heizkreis M3/HK3 wird zugefahren",
+      "causes": [],
+      "remedies": [
+        "Fühler nach der Montageanleitung Erweiterungssatz Mischer prüfen"
+      ],
+      "page": "96"
+    },
+    {
+      "code": "4B",
+      "meaning": "Vorlauftemperaturfühler Anlage (nach Pufferspeicher): Unterbrechung (Anzeige „Vorlaufsensor Anlage“)",
+      "behavior": "Vorlauftemperatur Heizkreis ohne Mischer A1/HK1 wird über den Rücklauffühler der Wärmepumpe geregelt, kein Frostschutz für diesen Heizkreis. Mischer des externen Wärmeerzeugers öffnet nicht",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) an Stecker F13 prüfen (Plan „Regler- und Sensorleiterplatte“)",
+        "Wird der Fühler nicht gebraucht: prüfen, ob er versehentlich aktiviert ist („Gemeinsamer Vorlauftemperatursensor Anlage 701B“)"
+      ],
+      "page": "96"
+    },
+    {
+      "code": "4C",
+      "meaning": "Vorlauftemperaturfühler Kühlkreis: Unterbrechung (Anzeige „Vorlaufsensor Kühlung“)",
+      "behavior": "Steht „Freigabe Vorlauftemperatursensor Kühlkreis 7109“ auf „0“, ist Kühlbetrieb möglich, sonst keine Kühlung",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) an Stecker F14 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "96"
+    },
+    {
+      "code": "50",
+      "meaning": "Speichertemperaturfühler oben: Kurzschluss (Anzeige „Speichersensor oben“)",
+      "behavior": "Nur oberer Speicherfühler vorhanden: keine Trinkwassererwärmung. Zusätzlicher unterer Fühler eingebaut: Trinkwassererwärmung möglich, Ein- und Ausschalten über diesen Fühler",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) an Stecker F6 oder an Klemmen X25.5/X25.6 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "96–97"
+    },
+    {
+      "code": "52",
+      "meaning": "Speichertemperaturfühler unten: Kurzschluss (Anzeige „Speichersensor unten“)",
+      "behavior": "Nur unterer Speicherfühler vorhanden: keine Trinkwassererwärmung. Zusätzlicher oberer Fühler eingebaut: Trinkwassererwärmung möglich, Ein- und Ausschalten über diesen Fühler",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) an Stecker F7 oder an Klemmen X25.7/X25.8 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "97"
+    },
+    {
+      "code": "58",
+      "meaning": "Speichertemperaturfühler oben: Unterbrechung (Anzeige „Speichersensor oben“)",
+      "behavior": "Nur oberer Speicherfühler vorhanden: keine Trinkwassererwärmung. Zusätzlicher unterer Fühler eingebaut: Trinkwassererwärmung möglich, Ein- und Ausschalten über diesen Fühler",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) an Stecker F6 oder an Klemmen X25.5/X25.6 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "97"
+    },
+    {
+      "code": "5A",
+      "meaning": "Speichertemperaturfühler unten: Unterbrechung (Anzeige „Speichersensor unten“)",
+      "behavior": "Nur unterer Speicherfühler vorhanden: keine Trinkwassererwärmung. Zusätzlicher oberer Fühler eingebaut: Trinkwassererwärmung möglich, Ein- und Ausschalten über diesen Fühler",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) an Stecker F7 oder an Klemmen X25.7/X25.8 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "97"
+    },
+    {
+      "code": "60",
+      "meaning": "Puffertemperaturfühler: Kurzschluss (Anzeige „Heizpuffertemp.sensor“)",
+      "behavior": "Raumbeheizung: Pufferspeicher wird 1-mal pro Stunde beheizt, bis der Rücklauffühler Sekundärkreis den Sollwert der Pufferbeheizung erreicht. Raumkühlung mit Heiz-/Kühlwasser-Pufferspeicher: 1-mal pro Stunde Kühlung, bis der Rücklauffühler Sekundärkreis den Sollwert der Pufferkühlung erreicht",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) an Stecker F4 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "97–98"
+    },
+    {
+      "code": "63",
+      "meaning": "Kesseltemperaturfühler externer Wärmeerzeuger: Kurzschluss (Anzeige „Kesselsensor ext. WE“)",
+      "behavior": "Mischer des externen Wärmeerzeugers öffnet sofort nach dessen Einschalten vollständig. Frostschutzüberwachung des externen Wärmeerzeugers nicht aktiv",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) an Stecker F20 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "98"
+    },
+    {
+      "code": "65",
+      "meaning": "Pufferauslauftemperaturfühler: Kurzschluss oder Unterbrechung (Anzeige „Pufferauslauftemp.“)",
+      "behavior": "Betrieb mit dem Wert des Vorlauffühlers Sekundärkreis der Führungs-Wärmepumpe",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) an Stecker F23 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "98"
+    },
+    {
+      "code": "66",
+      "meaning": "Vorlauftemperaturfühler Schwimmbad: Kurzschluss oder Unterbrechung (Anzeige „Schwimmbad Vorlauft.“)",
+      "behavior": "Betrieb mit dem Wert des Vorlauffühlers Sekundärkreis der Führungs-Wärmepumpe",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 20 kΩ) an Stecker F21 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "98"
+    },
+    {
+      "code": "68",
+      "meaning": "Puffertemperaturfühler: Unterbrechung (Anzeige „Heizpuffertemp.sensor“)",
+      "behavior": "Raumbeheizung: Pufferspeicher wird 1-mal pro Stunde beheizt, bis der Rücklauffühler Sekundärkreis den Sollwert der Pufferbeheizung erreicht. Raumkühlung mit Heiz-/Kühlwasser-Pufferspeicher: 1-mal pro Stunde Kühlung, bis der Rücklauffühler Sekundärkreis den Sollwert der Pufferkühlung erreicht",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) an Stecker F4 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "98"
+    },
+    {
+      "code": "6B",
+      "meaning": "Kesseltemperaturfühler externer Wärmeerzeuger: Unterbrechung (Anzeige „Kesseltemp.sensor ext.“)",
+      "behavior": "Mischer des externen Wärmeerzeugers öffnet sofort nach dessen Einschalten vollständig. Frostschutzüberwachung des externen Wärmeerzeugers nicht aktiv",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) an Stecker F20 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "99"
+    },
+    {
+      "code": "6E",
+      "meaning": "Vorlauftemperaturfühler Sekundärkreis vor Heizwasser-Durchlauferhitzer: Kurzschluss oder Unterbrechung (Anzeige „Vorl.sens. Verflüssiger“)",
+      "behavior": "Keine Raumkühlung, kein Abtauen. Vorlauftemperatur im Sekundärkreis auf Rücklauftemperatur plus 5 K begrenzt",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (Pt500A) am Anschluss X25.3/X25.4 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+      ],
+      "page": "99"
+    },
+    {
+      "code": "70",
+      "meaning": "Raumtemperaturfühler Heizkreis ohne Mischer A1/HK1: Kurzschluss (Anzeige „Raumtemp.sensor HK1“)",
+      "behavior": "Kein Frostschutz über den Raumtemperaturfühler, keine Raumtemperatur-Aufschaltung, keine raumtemperaturgeführte Regelung",
+      "causes": [],
+      "remedies": [
+        "Fernbedienung prüfen, bei Bedarf tauschen (Montage- und Serviceanleitung „Vitotrol“)"
+      ],
+      "page": "99"
+    },
+    {
+      "code": "71",
+      "meaning": "Raumtemperaturfühler Heizkreis mit Mischer M2/HK2: Kurzschluss (Anzeige „Raumtemp.sensor HK2“)",
+      "behavior": "Kein Frostschutz über den Raumtemperaturfühler, keine Raumtemperatur-Aufschaltung, keine raumtemperaturgeführte Regelung",
+      "causes": [],
+      "remedies": [
+        "Fernbedienung prüfen, bei Bedarf tauschen (Montage- und Serviceanleitung „Vitotrol“)"
+      ],
+      "page": "99"
+    },
+    {
+      "code": "72",
+      "meaning": "Raumtemperaturfühler Heizkreis mit Mischer M3/HK3: Kurzschluss (Anzeige „Raumtemp.sensor HK3“)",
+      "behavior": "Kein Frostschutz über den Raumtemperaturfühler, keine Raumtemperatur-Aufschaltung, keine raumtemperaturgeführte Regelung",
+      "causes": [],
+      "remedies": [
+        "Fernbedienung prüfen, bei Bedarf tauschen (Montage- und Serviceanleitung „Vitotrol“)"
+      ],
+      "page": "99"
+    },
+    {
+      "code": "73",
+      "meaning": "Raumtemperaturfühler Kühlkreis: Kurzschluss (Anzeige „Raumtemp.sensor SKK“)",
+      "behavior": "Kein Kühlbetrieb",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) an Stecker F16 (Plan „Regler- und Sensorleiterplatte“) oder an der Fernbedienung prüfen"
+      ],
+      "page": "100"
+    },
+    {
+      "code": "78",
+      "meaning": "Raumtemperaturfühler Heizkreis ohne Mischer A1/HK1: Unterbrechung (Anzeige „Raumtemp.sensor HK1“)",
+      "behavior": "Kein Frostschutz über den Raumtemperaturfühler, keine Raumtemperatur-Aufschaltung, keine raumtemperaturgeführte Regelung",
+      "causes": [],
+      "remedies": [
+        "Fernbedienung prüfen, bei Bedarf tauschen (Montage- und Serviceanleitung „Vitotrol“)"
+      ],
+      "page": "100"
+    },
+    {
+      "code": "79",
+      "meaning": "Raumtemperaturfühler Heizkreis mit Mischer M2/HK2: Unterbrechung (Anzeige „Raumtemp.sensor HK2“)",
+      "behavior": "Kein Frostschutz über den Raumtemperaturfühler, keine Raumtemperatur-Aufschaltung, keine raumtemperaturgeführte Regelung",
+      "causes": [],
+      "remedies": [
+        "Fernbedienung prüfen, bei Bedarf tauschen (Montage- und Serviceanleitung „Vitotrol“)"
+      ],
+      "page": "100"
+    },
+    {
+      "code": "7A",
+      "meaning": "Raumtemperaturfühler Heizkreis mit Mischer M3/HK3: Unterbrechung (Anzeige „Raumtemp.sensor HK3“)",
+      "behavior": "Kein Frostschutz über den Raumtemperaturfühler, keine Raumtemperatur-Aufschaltung, keine raumtemperaturgeführte Regelung",
+      "causes": [],
+      "remedies": [
+        "Fernbedienung prüfen, bei Bedarf tauschen (Montage- und Serviceanleitung „Vitotrol“)"
+      ],
+      "page": "100"
+    },
+    {
+      "code": "7B",
+      "meaning": "Raumtemperaturfühler Kühlkreis: Unterbrechung (Anzeige „Raumtemp.sensor SKK“)",
+      "behavior": "Kein Kühlbetrieb",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) an Stecker F16 (Plan „Regler- und Sensorleiterplatte“) oder an der Fernbedienung prüfen"
+      ],
+      "page": "100"
+    },
+    {
+      "code": "90",
+      "meaning": "Temperaturfühler 7 am Solarregelungsmodul, Typ SM1: Kurzschluss (Anzeige „Solarmodul Sensor 7“)",
+      "behavior": "Das an Stecker 22 des Solarregelungsmoduls, Typ SM1 angeschlossene Gerät (Umwälzpumpe oder 3-Wege-Umschaltventil) wird nicht angesteuert",
+      "causes": [],
+      "remedies": [
+        "Fühler 7 nach der Montage- und Serviceanleitung Solarregelungsmodul, Typ SM1 prüfen"
+      ],
+      "page": "101"
+    },
+    {
+      "code": "91",
+      "meaning": "Temperaturfühler 10 am Solarregelungsmodul, Typ SM1: Kurzschluss (Anzeige „Solarmodul Sensor 10“)",
+      "behavior": "Das an Stecker 22 des Solarregelungsmoduls, Typ SM1 angeschlossene Gerät (Umwälzpumpe oder 3-Wege-Umschaltventil) wird nicht angesteuert",
+      "causes": [],
+      "remedies": [
+        "Fühler 10 nach der Montage- und Serviceanleitung Solarregelungsmodul, Typ SM1 prüfen"
+      ],
+      "page": "101"
+    },
+    {
+      "code": "94",
+      "meaning": "Speichertemperaturfühler am Solarregelungsmodul, Typ SM1: Kurzschluss (Anzeige „Speichersensor Solar“)",
+      "behavior": "Keine solare Trinkwassererwärmung mit Solarregelungsmodul, Typ SM1",
+      "causes": [],
+      "remedies": [
+        "Fühler 5 nach der Montage- und Serviceanleitung Solarregelungsmodul, Typ SM1 prüfen"
+      ],
+      "page": "101"
+    },
+    {
+      "code": "98",
+      "meaning": "Temperaturfühler 7 am Solarregelungsmodul, Typ SM1: Unterbrechung (Anzeige „Solarmodul Sensor 7“)",
+      "behavior": "Das an Stecker 22 des Solarregelungsmoduls, Typ SM1 angeschlossene Gerät (Umwälzpumpe oder 3-Wege-Umschaltventil) wird nicht angesteuert",
+      "causes": [],
+      "remedies": [
+        "Fühler 7 nach der Montage- und Serviceanleitung Solarregelungsmodul, Typ SM1 prüfen"
+      ],
+      "page": "101"
+    },
+    {
+      "code": "99",
+      "meaning": "Temperaturfühler 10 am Solarregelungsmodul, Typ SM1: Unterbrechung (Anzeige „Solarmodul Sensor 10“)",
+      "behavior": "Das an Stecker 22 des Solarregelungsmoduls, Typ SM1 angeschlossene Gerät (Umwälzpumpe oder 3-Wege-Umschaltventil) wird nicht angesteuert",
+      "causes": [],
+      "remedies": [
+        "Fühler 10 nach der Montage- und Serviceanleitung Solarregelungsmodul, Typ SM1 prüfen"
+      ],
+      "page": "101"
+    },
+    {
+      "code": "9A",
+      "meaning": "Kollektortemperaturfühler am Solarregelungsmodul, Typ SM1: Unterbrechung (Anzeige „Kollektortemp.sensor“)",
+      "behavior": "Keine solare Trinkwassererwärmung mit Solarregelungsmodul, Typ SM1",
+      "causes": [],
+      "remedies": [
+        "Fühler 6 nach der Montage- und Serviceanleitung Solarregelungsmodul, Typ SM1 prüfen"
+      ],
+      "page": "102"
+    },
+    {
+      "code": "9C",
+      "meaning": "Speichertemperaturfühler am Solarregelungsmodul, Typ SM1: Unterbrechung (Anzeige „Speichersensor Solar“)",
+      "behavior": "Keine solare Trinkwassererwärmung mit Solarregelungsmodul, Typ SM1",
+      "causes": [],
+      "remedies": [
+        "Fühler 5 nach der Montage- und Serviceanleitung Solarregelungsmodul, Typ SM1 prüfen"
+      ],
+      "page": "102"
+    },
+    {
+      "code": "9E",
+      "meaning": "Temperaturdifferenz-Überwachung im Solarkreis hat angesprochen (Anzeige „Delta-T Überw. Solar“)",
+      "behavior": "Keine solare Trinkwassererwärmung mit Solarregelungsmodul, Typ SM1",
+      "causes": [
+        {
+          "text": "Zu geringer oder kein Volumenstrom im Solarkreis"
+        },
+        {
+          "text": "Temperaturwächter hat ausgelöst"
+        }
+      ],
+      "remedies": [
+        "Solarkreispumpe 24 nach der Montage- und Serviceanleitung Solarregelungsmodul, Typ SM1 prüfen"
+      ],
+      "page": "102"
+    },
+    {
+      "code": "9F",
+      "meaning": "Solarregelungsmodul, Typ SM1 gestört (Anzeige „Interner Fehler Solar“)",
+      "behavior": "Keine solare Trinkwassererwärmung mit Solarregelungsmodul, Typ SM1",
+      "causes": [],
+      "remedies": [
+        "Solarregelungsmodul, Typ SM1 tauschen"
+      ],
+      "page": "102"
+    },
+    {
+      "code": "A0",
+      "meaning": "Filter am Lüftungsgerät prüfen (dort Meldungsart „Warnung“) (Anzeige „Lüftung. Filter prüfen“)",
+      "behavior": "Wohnungslüftung im Regelbetrieb",
+      "causes": [
+        {
+          "text": "Außenluft- und Abluftfilter am Lüftungsgerät verschmutzt"
+        },
+        {
+          "text": "Letzter Filterwechsel länger als 1 Jahr her"
+        }
+      ],
+      "remedies": [
+        "Vitovent 200-C/300-F: Außenluft- und Abluftfilter tauschen, Filter nicht reinigen",
+        "Vitovent 200-W/300-C/300-W: Außenluft- und Abluftfilter reinigen; bei starker Verschmutzung beide tauschen, mindestens 1-mal jährlich"
+      ],
+      "page": "102"
+    },
+    {
+      "code": "A1",
+      "meaning": "Verdichter 1 abgeschaltet: eines der als Ursache genannten Ereignisse ist 9-mal eingetreten (Anzeige „Verdichter 1“)",
+      "behavior": "Verdichter 1 im 2-stufigen Kältekreis wird ausgeschaltet",
+      "causes": [
+        {
+          "text": "Hochdruckgrenze überschritten"
+        },
+        {
+          "text": "Hochdruckgrenze unterschritten (so im Original)"
+        },
+        {
+          "text": "Heißgastemperatur zu hoch"
+        },
+        {
+          "text": "Niederdruckgrenze unterschritten"
+        },
+        {
+          "text": "Strömungswächter hat ausgelöst"
+        },
+        {
+          "text": "Sauggasüberhitzung zu gering"
+        },
+        {
+          "text": "Motorschutz hat ausgelöst"
+        },
+        {
+          "text": "Verdichter wurde vom Kältekreisregler ausgeschaltet"
+        }
+      ],
+      "remedies": [
+        "Weitere Meldungen der Wärmepumpe abfragen: „Meldungshistorie“",
+        "Meldungen des Kältekreisreglers beachten: „Diagnose“ → „Kältekreis“ → „Meldungshistorie“",
+        "Volumenströme prüfen",
+        "Motorströme/Motorschutz prüfen",
+        "Sicherheitshochdruckschalter prüfen",
+        "Ölstand im Verdichter prüfen, bei Bedarf Öl nachfüllen",
+        "Prüfen, ob zu viel Öl im Ölabscheider ist; Kältekreis ggf. durch Kältetechniker prüfen lassen",
+        "Nach Beheben der Störung Gerät aus- und wieder einschalten",
+        "Hinweis: Der Ereigniszähler wird zurückgesetzt, sobald der Verdichter einmal durchgehend für „Optimale Laufzeit Verdichter 500A“ gelaufen ist"
+      ],
+      "page": "103"
+    },
+    {
+      "code": "A2",
+      "meaning": "Verdichter 2 abgeschaltet: eines der als Ursache genannten Ereignisse ist 9-mal eingetreten (Anzeige „Verdichter 2“)",
+      "behavior": "Verdichter 2 im 2-stufigen Kältekreis wird ausgeschaltet",
+      "causes": [
+        {
+          "text": "Hochdruckgrenze überschritten"
+        },
+        {
+          "text": "Hochdruckgrenze unterschritten (so im Original)"
+        },
+        {
+          "text": "Heißgastemperatur zu hoch"
+        },
+        {
+          "text": "Niederdruckgrenze unterschritten"
+        },
+        {
+          "text": "Strömungswächter hat ausgelöst"
+        },
+        {
+          "text": "Sauggasüberhitzung zu gering"
+        },
+        {
+          "text": "Motorschutz hat ausgelöst"
+        },
+        {
+          "text": "Verdichter wurde vom Kältekreisregler ausgeschaltet"
+        }
+      ],
+      "remedies": [
+        "Weitere Meldungen der Wärmepumpe abfragen: „Meldungshistorie“",
+        "Meldungen des Kältekreisreglers beachten: „Diagnose“ → „Kältekreis“ → „Meldungshistorie“",
+        "Volumenströme prüfen",
+        "Motorströme/Motorschutz prüfen",
+        "Sicherheitshochdruckschalter prüfen",
+        "Ölstand im Verdichter prüfen, bei Bedarf Öl nachfüllen",
+        "Prüfen, ob zu viel Öl im Ölabscheider ist; Kältekreis ggf. durch Kältetechniker prüfen lassen",
+        "Nach Beheben der Störung Gerät aus- und wieder einschalten",
+        "Hinweis: Der Ereigniszähler wird zurückgesetzt, sobald der Verdichter einmal durchgehend für „Optimale Laufzeit Verdichter 500A“ gelaufen ist"
+      ],
+      "page": "103"
+    },
+    {
+      "code": "A6",
+      "meaning": "Sekundärpumpe gestört (Anzeige „Sekundärpumpe“)",
+      "behavior": "Kein Volumenstrom im Sekundärkreis, Sekundärpumpe außer Betrieb. Vorlauftemperatur Sekundärkreis ändert sich bei Raumbeheizung/-kühlung zu wenig",
+      "causes": [
+        {
+          "text": "Mechanische Störung der Sekundärpumpe"
+        },
+        {
+          "text": "Elektrische Störung der Sekundärpumpe"
+        },
+        {
+          "text": "Trockenlauf der Sekundärpumpe"
+        }
+      ],
+      "remedies": [
+        "Sekundärpumpe mechanisch prüfen",
+        "Vitocal 200-G/222-G: Spannung an Anschlüssen J5 und J17 auf der EEV-Leiterplatte messen (Plan „EEV-Leiterplatte [4-6] / [4-7]“)",
+        "Vitocal 300-G/333-G: Spannung an Anschluss J5 und J20 auf der EEV-Leiterplatte messen (Plan „EEV-Leiterplatte [4-6] / [4-7]“)",
+        "Übrige Wärmepumpen: Spannung an Anschluss 211.2 messen (Plan „Grundleiterplatte“)",
+        "Bei Bedarf Sekundärpumpe tauschen"
+      ],
+      "page": "103–104"
+    },
+    {
+      "code": "A8",
+      "meaning": "Kein Volumenstrom im Heizkreis ohne Mischer A1/HK1 (Umwälzpumpe außer Betrieb) (Anzeige „Heizkreispumpe HK1“)",
+      "behavior": "Temperaturerhöhung im Heizkreis ohne Mischer A1/HK1 zu gering",
+      "causes": [],
+      "remedies": [
+        "Spannung am Anschluss 212.2 messen (Plan „Grundleiterplatte“)",
+        "Pumpe mechanisch prüfen, bei Bedarf tauschen"
+      ],
+      "page": "104"
+    },
+    {
+      "code": "A9",
+      "meaning": "Wärmepumpe gestört, Verdichter abgeschaltet (Anzeige „Wärmepumpe“)",
+      "behavior": "Verdichter wird ausgeschaltet. Raumbeheizung und Trinkwassererwärmung laufen über andere freigegebene Wärmequellen (z. B. externer Wärmeerzeuger, Heizwasser-Durchlauferhitzer), abhängig von „Betriebsstatus nach Meldung A9, C9 701C“",
+      "causes": [
+        {
+          "text": "Wärmepumpe defekt"
+        },
+        {
+          "text": "Sicherheitshochdruckschalter hat ausgelöst: siehe „C9 Kältekreis (SHD)“"
+        },
+        {
+          "text": "Nur Vitocal 100-S/111-S: Hochdruckgrenze 3-mal innerhalb von 60 min überschritten"
+        },
+        {
+          "text": "Nur Vitocal 100-S/111-S: Niederdruckgrenze 2-mal innerhalb von 40 min unterschritten"
+        },
+        {
+          "text": "Strömungswächter hat 9-mal ausgelöst"
+        },
+        {
+          "text": "Verdichter wurde vom Kältekreisregler 9-mal ausgeschaltet"
+        },
+        {
+          "text": "Abtauvorgang wurde abgebrochen"
+        },
+        {
+          "text": "Sicherheitskette länger als 24 h unterbrochen"
+        },
+        {
+          "text": "Ereignis, das den Verdichter ausschaltet, länger als 24 h aktiv"
+        },
+        {
+          "text": "Vorlauf- und Rücklauffühler Primär-/Sekundärkreis länger als 24 h gleichzeitig defekt"
+        }
+      ],
+      "remedies": [
+        "Weitere Meldungen der Wärmepumpe abfragen: „Meldungshistorie“",
+        "Meldungen des Kältekreisreglers beachten: „Diagnose“ → „Kältekreis“ → „Meldungshistorie“",
+        "Volumenströme prüfen",
+        "Sicherheitshochdruckschalter prüfen",
+        "Vorlauf- und Rücklauffühler Primär-/Sekundärkreis prüfen",
+        "Nach Beheben der Störung Gerät aus- und wieder einschalten",
+        "Hinweis: Der Ereigniszähler wird zurückgesetzt, sobald der Verdichter einmal durchgehend für „Optimale Laufzeit Verdichter 500A“ gelaufen ist"
+      ],
+      "page": "104–105"
+    },
+    {
+      "code": "AA",
+      "meaning": "Abtauen wurde abgebrochen (Anzeige „Abbruch Abtauung“)",
+      "behavior": "Luft/Wasser-Wärmepumpen mit getrennter Innen- und Außeneinheit: Verdichter bleibt aus, bis die Vorlauftemperatur im Sekundärkreis 15 °C erreicht, dafür schalten ggf. die Zusatzheizungen ein (Heizwasser-Durchlauferhitzer oder externer Wärmeerzeuger). Luft/Wasser-Wärmepumpen für Innen- oder Außenaufstellung (Monoblock): Wechsel zu Raumbeheizung/Trinkwassererwärmung",
+      "causes": [
+        {
+          "text": "Vorlauf- oder Rücklauftemperatur Sekundärkreis beim Abtauen zu gering"
+        },
+        {
+          "text": "Ggf. Volumen der Rohrleitungen zu gering"
+        }
+      ],
+      "remedies": [
+        "Zusätzlichen Heizwasser-Pufferspeicher im Rücklauf des Sekundärkreises vorsehen",
+        "Achtung: Bei zu geringer Temperatur im Sekundärkreis kann der Verflüssiger einfrieren oder sich viel Eis am Verdampfer bilden. Meldung erst quittieren, wenn die Vorlauftemperatur im Sekundärkreis min. 15 °C erreicht hat"
+      ],
+      "page": "105"
+    },
+    {
+      "code": "AB",
+      "meaning": "Heizwasser-Durchlauferhitzer gestört (Anzeige „Heizw.-Durchlauferh.“)",
+      "behavior": "Heizwasser-Durchlauferhitzer wird nicht eingeschaltet",
+      "causes": [
+        {
+          "text": "Heizwasser-Durchlauferhitzer defekt"
+        },
+        {
+          "text": "Sicherheitstemperaturbegrenzer hat ausgelöst"
+        },
+        {
+          "text": "Kein Temperaturhub innerhalb von 24 h"
+        }
+      ],
+      "remedies": [
+        "Gefahr: Das Berühren spannungsführender Bauteile kann zu gefährlichen Verletzungen durch elektrischen Strom führen. Vor Beginn der Arbeiten Gerät spannungsfrei schalten",
+        "Netzanschluss, Verbindungsleitung und Stecker zum Heizwasser-Durchlauferhitzer prüfen",
+        "Ansteuersignal an Anschluss 211.3 (Stufe 1, Plan „Grundleiterplatte“) und 224.4 (Stufe 2, Plan „Erweiterungsleiterplatte“) messen",
+        "Sicherheitstemperaturbegrenzer (STB) prüfen, bei Bedarf entriegeln",
+        "Heizwasser-Durchlauferhitzer prüfen"
+      ],
+      "page": "105"
+    },
+    {
+      "code": "AC",
+      "meaning": "Verdichter zum Schutz vor Geräteschäden dauerhaft gesperrt (Anzeige „Verdichtersperre“)",
+      "behavior": "Verdichter schaltet dauerhaft aus. Raumbeheizung und Trinkwassererwärmung nur mit Zusatzheizungen",
+      "causes": [
+        {
+          "text": "Temperaturfühler im Kältekreis defekt"
+        },
+        {
+          "text": "Drucksensor defekt"
+        },
+        {
+          "text": "Sicherheitshochdruckschalter hat ausgelöst"
+        },
+        {
+          "text": "Elektronisches Expansionsventil defekt"
+        },
+        {
+          "text": "Verdichterantrieb defekt"
+        },
+        {
+          "text": "Luft/Wasser-Wärmepumpen mit getrennter Innen- und Außeneinheit: Ventilator defekt"
+        }
+      ],
+      "remedies": [
+        "Weitere Meldungen der Wärmepumpe abfragen: „Meldungshistorie“",
+        "Meldungen des Kältekreisreglers beachten: „Diagnose“ → „Kältekreis“ → „Meldungshistorie“",
+        "Temperaturfühler im Kältekreis prüfen",
+        "Drucksensor prüfen",
+        "Sicherheitshochdruckschalter prüfen",
+        "Elektronisches Expansionsventil prüfen",
+        "Verdichterantrieb prüfen"
+      ],
+      "page": "105–106"
+    },
+    {
+      "code": "AD",
+      "meaning": "3-Wege-Umschaltventil „Heizen/Trinkwassererwärmung“ defekt (Anzeige „Mischer Heizen/WW“)",
+      "behavior": "Keine Umschaltung zwischen Heizbetrieb und Trinkwassererwärmung",
+      "causes": [],
+      "remedies": [
+        "Funktion des 3-Wege-Umschaltventils prüfen („Funktionskontrolle“)",
+        "Spannung am Anschluss 211.4 messen (Plan „Grundleiterplatte“), Ventil bei Bedarf tauschen"
+      ],
+      "page": "106"
+    },
+    {
+      "code": "AE",
+      "meaning": "Oberer und unterer Temperaturfühler im Speicher-Wassererwärmer vertauscht (Anzeige „Speichersens. o./u.“)",
+      "causes": [],
+      "remedies": [
+        "Keine Maßnahme erforderlich, die Wärmepumpenregelung tauscht die Fühler intern"
+      ],
+      "page": "106"
+    },
+    {
+      "code": "AF",
+      "meaning": "Speicherbeheizung gestört (Anzeige „Speicherladepumpe“)",
+      "behavior": "Temperaturänderung im Speicher-Wassererwärmer zu gering",
+      "causes": [
+        {
+          "text": "Umwälzpumpe zur Speicherbeheizung defekt"
+        },
+        {
+          "text": "Volumenstrom im Speicherladesystem zu gering, Speicherladepumpe oder 2-Wege-Ventil am Speicherladesystem defekt"
+        }
+      ],
+      "remedies": [
+        "Vitocal 300-A: Spannung am Anschluss 224.6 messen (Plan „Erweiterungsleiterplatte“)",
+        "Übrige Wärmepumpen: Spannung am Anschluss 211.4 messen (Plan „Grundleiterplatte“)",
+        "Umwälzpumpen und 2-Wege-Ventil mechanisch prüfen, bei Bedarf tauschen"
+      ],
+      "page": "106"
+    },
+    {
+      "code": "B0",
+      "meaning": "Geräteerkennung fehlerhaft (Anzeige „Gerätekennung“)",
+      "behavior": "Kältekreisregler [7-1]: Wärmepumpe geht in Betrieb, Kältekreis läuft mit verminderter Effizienz. Übrige Wärmepumpen: Wärmepumpe geht nicht in Betrieb",
+      "causes": [
+        {
+          "text": "Parameter „5030 Leistung Verdichterstufe“ falsch eingestellt"
+        },
+        {
+          "text": "Gerätevariante nicht erkannt, falscher Codierstecker oder Leiterplatten defekt"
+        },
+        {
+          "text": "Vitocal 300-A, Typ AWO-AC 301.B: Leitungsbaum für Drucksensor und Füllstandssensor Kältemittelsammler defekt"
+        },
+        {
+          "text": "Vitocal 300-A, Typ AWO-AC 301.B: Füllstandssensor Kältemittelsammler defekt"
+        }
+      ],
+      "remedies": [
+        "Einstellung „5030 Leistung Verdichterstufe“ korrigieren",
+        "Codierstecker prüfen (Plan „Regler- und Sensorleiterplatte“), bei Bedarf tauschen",
+        "Leiterplatten prüfen, bei Bedarf tauschen",
+        "Vitocal 100-S/111-S: Kennung der Steckbrücke (blau) auf der Hauptleiterplatte der Außeneinheit prüfen (Kapitel „Hauptleiterplatte [7] / [7-1]“)",
+        "Vitocal 200-A/200-S/222-A/222-S: Codierschalter auf der EEV-Leiterplatte an der Außeneinheit prüfen (Kapitel „EEV-Leiterplatte [4-3] / [4-4]“)",
+        "Vitocal 200-G/222-G/300-G/333-G: Codierschalter auf der EEV-Leiterplatte prüfen (Kapitel „EEV-Leiterplatte [4-6] / [4-7]“)",
+        "Vitocal 300-A, Typ AWO-AC 301.B: Leitungsbaum und/oder Füllstandssensor Kältemittelsammler prüfen (Kapitel „EEV-Leiterplatte [4]“)",
+        "Nach Beheben der Störung Gerät aus- und wieder einschalten"
+      ],
+      "page": "106–107"
+    },
+    {
+      "code": "B4",
+      "meaning": "Interner Fehler Analog-Digital-Konverter (ADC, Referenz) (Anzeige „AD-Konverter“)",
+      "behavior": "Wärmepumpe geht nicht in Betrieb",
+      "causes": [
+        {
+          "text": "Interner Fehler ADC (Referenz)"
+        },
+        {
+          "text": "Flachbandleitung zwischen Sensor- und Grundleiterplatte defekt"
+        },
+        {
+          "text": "Leiterplatten defekt"
+        }
+      ],
+      "remedies": [
+        "Leiterplatte prüfen, bei Bedarf in dieser Reihenfolge tauschen: Regler- und Sensorleiterplatte, Grundleiterplatte",
+        "Nach Beheben der Störung Gerät einmal aus- und wieder einschalten"
+      ],
+      "page": "107"
+    },
+    {
+      "code": "B5",
+      "subCode": "DF",
+      "meaning": "Flash-Speicher der Grundleiterplatte gestört (Anzeige „Hardware“)",
+      "behavior": "Wärmepumpe geht nicht in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Grundleiterplatte tauschen (Plan „Grundleiterplatte“)"
+      ],
+      "page": "107"
+    },
+    {
+      "code": "BF",
+      "meaning": "Kommunikationsmodul LON passt nicht oder LON-Verdrahtung fehlerhaft (Anzeige „Kommunikationsmodul“)",
+      "behavior": "Keine Kommunikation über LON",
+      "causes": [
+        {
+          "text": "Falsches Kommunikationsmodul LON",
+          "remedy": "Kommunikationsmodul LON tauschen"
+        },
+        {
+          "text": "Fehlerhafte Verdrahtung im LON",
+          "remedy": "Verdrahtung im LON prüfen, bei Bedarf korrigieren"
+        }
+      ],
+      "remedies": [],
+      "page": "107"
+    },
+    {
+      "code": "C2",
+      "meaning": "Spannungsversorgung des Verdichters gestört oder Phasenwächter defekt (Anzeige „Spannungsversorgung“)",
+      "behavior": "Verdichter schaltet aus",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse, Versorgungsspannung und Phasenlage prüfen",
+        "Phasenwächter prüfen",
+        "Schaltsignal des Phasenwächters am Anschluss 215.2 messen (Plan „Grundleiterplatte“): 0 V = Störung, 230 V~ = keine Störung"
+      ],
+      "page": "108"
+    },
+    {
+      "code": "C3",
+      "meaning": "Druck im Primärkreis zu gering (Anzeige „Druckwächter Primär“)",
+      "behavior": "Verdichter schaltet aus",
+      "causes": [],
+      "remedies": [
+        "Primärkreis auf Druck, Durchfluss und Dichtheit prüfen, bei Bedarf Wärmeträgermedium nachfüllen",
+        "Kein Druckwächter im Primärkreis vorhanden: Brücke zwischen X3.8/X3.9 einbauen (Plan „Lüsterklemmen“)",
+        "Signal des Druckwächters an X3.8/X3.9 gegen X2.N messen: 0 V = hat ausgelöst, 230 V~ = hat nicht ausgelöst"
+      ],
+      "page": "108"
+    },
+    {
+      "code": "C5",
+      "meaning": "EVU-Sperre aktiv, ausgelöst vom Energieversorgungsunternehmen (Anzeige „EVU Sperre“)",
+      "behavior": "Verdichter schaltet aus",
+      "causes": [],
+      "remedies": [
+        "Keine Maßnahme erforderlich",
+        "Liegt die Meldung dauerhaft an: erst Klemme X3.7 (Einspeisung), dann Klemme X3.6 (230 V~) prüfen (Plan „Rangierleiterplatte“/„Lüsterklemmen“)"
+      ],
+      "page": "108"
+    },
+    {
+      "code": "C9",
+      "meaning": "Störung im Kältekreis (Anzeige „Kältekreis (SHD)“)",
+      "behavior": "Verdichter wird ausgeschaltet. Raumbeheizung und Trinkwassererwärmung laufen über andere freigegebene Wärmequellen (z. B. externer Wärmeerzeuger, Heizwasser-Durchlauferhitzer), abhängig von „Betriebsstatus nach Meldung A9, C9 701C“",
+      "causes": [
+        {
+          "text": "Sicherheitshochdruckschalter hat ausgelöst"
+        },
+        {
+          "text": "Ventilator defekt"
+        },
+        {
+          "text": "Primärpumpe defekt"
+        }
+      ],
+      "remedies": [
+        "Vor- und Rücklauffühler Primär- und Sekundärkreis prüfen",
+        "Primär- und Sekundärkreis auf Druck und Durchfluss prüfen, siehe „A9 Wärmepumpe“",
+        "Wärmepumpe durch Kältetechniker prüfen lassen",
+        "Ventilator oder Primärpumpe prüfen",
+        "Sicherheitshochdruckschalter prüfen",
+        "Vitocal 100-S/111-S: Schaltsignal am Anschluss „H_Press“ der Hauptleiterplatte der Außeneinheit messen (Plan „Hauptleiterplatte [7] / [7-1]“): 0 V = Hochdruckschalter hat ausgelöst, 230 V~ = nicht ausgelöst. Im Original unklar: Der Plan auf S. 334 zeigt an H_PRESS den Hochdrucksensor, der Hochdruckschalter liegt dort an HPP",
+        "Vitocal 200-A/200-S/222-A/222-S/300-G/333-G: Durchgang des Sicherheitshochdruckschalters am Inverter prüfen",
+        "Vitocal 200-A, Typ AWCI-AC 201.A, Vitocal 200-G/222-G, Vitocal 300-A, Typ AWO-AC 301.B: Schaltsignal am Anschluss 215.4 messen (Plan „Grundleiterplatte“): 0 V = Hochdruckschalter hat ausgelöst, 230 V~ = nicht ausgelöst",
+        "Vitocal 300-A, Typ AWO 302.B: Anschlüsse XF4.1/XF4.2, siehe separater Schaltplan",
+        "Nach Beheben der Störung Wärmepumpe aus- und wieder einschalten"
+      ],
+      "page": "108–109"
+    },
+    {
+      "code": "CA",
+      "meaning": "Schutzeinrichtung im Primärkreis hat angesprochen (Anzeige „Schutzeinricht. Primär“)",
+      "behavior": "Verdichter schaltet aus",
+      "causes": [
+        {
+          "text": "Sole/Wasser-Wärmepumpen: Druckwächter oder Frostschutzwächter Primärkreis haben ausgelöst"
+        },
+        {
+          "text": "Luft/Wasser-Wärmepumpen für Innen- oder Außenaufstellung (Monoblock): Spannungsversorgung Ventilator fehlerhaft"
+        },
+        {
+          "text": "Luft/Wasser-Wärmepumpen für Innen- oder Außenaufstellung (Monoblock): Ventilator blockiert oder defekt"
+        },
+        {
+          "text": "Feuchteanbauschalter hat ausgelöst"
+        }
+      ],
+      "remedies": [
+        "Sicherheitselemente an X3.8 und X3.9 prüfen (Plan „Rangierleiterplatte“/„Lüsterklemmen“); ohne Sicherheitselemente oder mit Feuchteanbauschalter 24 V– an F11: Brücke zwischen X3.9/X3.8 prüfen",
+        "Brücke an Stecker F11 prüfen, falls für die Kühlung ein Feuchteanbauschalter 230 V~ an X3.8/X3.9 oder ein Feuchteanbauschalter 24 V– an der NC-Box verwendet wird",
+        "Sole/Wasser-Wärmepumpen: Primärkreis, Primärpumpe und/oder Brunnenpumpe prüfen, Pumpe bei Bedarf tauschen",
+        "Luft/Wasser-Wärmepumpen für Innen- oder Außenaufstellung (Monoblock): elektrische Anschlüsse am Ventilator prüfen, Ventilator mechanisch prüfen",
+        "Schaltsignal am Anschluss 215.3 messen (Plan „Grundleiterplatte“): 0 V = Störung, 230 V~ = keine Störung"
+      ],
+      "page": "109–110"
+    },
+    {
+      "code": "CB",
+      "meaning": "Min. Vorlauftemperatur Primärkreis (Sole-/Lufteintritt) unterschritten (Anzeige „Vorlauftemp. primär“)",
+      "behavior": "Verdichter schaltet sich aus",
+      "causes": [],
+      "remedies": [
+        "Sole/Wasser-Wärmepumpen: Primärkreis auf Durchfluss prüfen",
+        "Luft/Wasser-Wärmepumpen für Innen- oder Außenaufstellung (Monoblock): Außentemperatur außerhalb der Einsatzgrenzen, keine Maßnahme erforderlich"
+      ],
+      "page": "110"
+    },
+    {
+      "code": "CC",
+      "meaning": "Codierstecker kann nicht gelesen werden (Anzeige „Codierstecker“)",
+      "behavior": "Wärmepumpe geht nicht in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Wärmepumpe ausschalten, Sitz des Codiersteckers prüfen, bei Bedarf neu einstecken; hilft das nicht, Codierstecker tauschen",
+        "Regler- und Sensorleiterplatte prüfen, bei Bedarf tauschen"
+      ],
+      "page": "110"
+    },
+    {
+      "code": "CF",
+      "meaning": "Kommunikationsmodul LON nicht eingesteckt oder defekt (Anzeige „Kommunikationsmodul“)",
+      "behavior": "Keine Kommunikation über LON",
+      "causes": [],
+      "remedies": [
+        "Bei Bedarf in dieser Reihenfolge tauschen: Kommunikationsmodul LON, Regler- und Sensorleiterplatte"
+      ],
+      "page": "110"
+    },
+    {
+      "code": "D1",
+      "meaning": "Verdichterstörung: Motorschutz hat ausgelöst (Anzeige „Verdichter, Sicherh.“)",
+      "behavior": "Verdichter schaltet aus",
+      "causes": [
+        {
+          "text": "Separater Motorschutz am Verdichter (falls vorhanden) hat ausgelöst"
+        },
+        {
+          "text": "Motorschutzschalter hat ausgelöst"
+        }
+      ],
+      "remedies": [
+        "Elektrische Anschlüsse des Verdichters prüfen, Wicklungswiderstand des Verdichtermotors messen, Phasenfolge am Verdichter prüfen",
+        "Schaltsignal Motorschutz am Anschluss 215.7 messen (Plan „Grundleiterplatte“): 0 V = Motorschutz hat ausgelöst, 230 V~ = nicht ausgelöst",
+        "Hinweis: Bei Überhitzung gibt der interne Motorschutz den Verdichter erst nach 1 bis 3 h wieder frei"
+      ],
+      "page": "111"
+    },
+    {
+      "code": "D3",
+      "meaning": "Niederdruckstörung (Anzeige „Niederdruck“)",
+      "behavior": "Verdichter schaltet aus",
+      "causes": [
+        {
+          "text": "Wärmepumpe defekt"
+        },
+        {
+          "text": "Niederdruckschalter hat ausgelöst"
+        },
+        {
+          "text": "Niederdrucksensor hat Fehler gemeldet"
+        },
+        {
+          "text": "Niederdrucksensor defekt"
+        },
+        {
+          "text": "Luft/Wasser-Wärmepumpen mit getrennter Innen- und Außeneinheit: Ventilator blockiert oder defekt"
+        },
+        {
+          "text": "Verdampfer verschmutzt"
+        },
+        {
+          "text": "Sole/Wasser-Wärmepumpen: Primärpumpe defekt"
+        }
+      ],
+      "remedies": [
+        "Verdampfer reinigen",
+        "Luft/Wasser-Wärmepumpen mit getrennter Innen- und Außeneinheit: Ventilator prüfen",
+        "Sole/Wasser-Wärmepumpen: Manometer, Primärpumpe und Absperreinrichtungen prüfen",
+        "Niederdruckschalter/-sensor prüfen, Anschluss je Gerät:",
+        "Vitocal 100-S/111-S: Anschluss „LPP“ auf der Hauptleiterplatte (Plan „Hauptleiterplatte [7] / [7-1]“)",
+        "Vitocal 200-A/200-S/222-A/222-S: Anschluss J10 auf der EEV-Leiterplatte (Plan „EEV-Leiterplatte [4-3] / [4-4]“)",
+        "Vitocal 200-A, Typ AWCI-AC 201.A: Anschluss J4 auf der EEV-Leiterplatte (Plan „EEV-Leiterplatte [2]“)",
+        "Vitocal 200-G/222-G/300-G/333-G: Anschluss J10 auf der EEV-Leiterplatte (Plan „EEV-Leiterplatte [4-6] / [4-7]“)",
+        "Vitocal 300-A, Typ AWO-AC 301.B: Anschluss J10 auf der EEV-Leiterplatte (Plan „EEV-Leiterplatte [4]“)",
+        "Vitocal 300-A, Typ AWO 302.B: Anschlüsse J4 und J7 auf der Reglerleiterplatte (Plan „Reglerleiterplatte [6]“)",
+        "Leitung und Hauptleiterplatte/EEV-Leiterplatte prüfen, Leiterplatte bei Bedarf tauschen (Pläne „Hauptleiterplatte [7] / [7-1]“, „EEV-Leiterplatte [4-3] / [4-4]“ oder „EEV-Leiterplatte [4-6] / [4-7]“)",
+        "Wärmepumpe durch Kältetechniker prüfen lassen"
+      ],
+      "page": "111"
+    },
+    {
+      "code": "D4",
+      "meaning": "Hochdruckstörung (Anzeige „Regelhochdruck“)",
+      "behavior": "Verdichter schaltet aus",
+      "causes": [
+        {
+          "text": "Luft im Heizkreis"
+        },
+        {
+          "text": "Sekundärpumpe oder Heizkreispumpe blockiert"
+        },
+        {
+          "text": "Verflüssiger verschmutzt"
+        },
+        {
+          "text": "Hochdrucksensor defekt"
+        }
+      ],
+      "remedies": [
+        "Heizkreis entlüften",
+        "Anlagendruck prüfen",
+        "Sekundärpumpe und Heizkreispumpen prüfen",
+        "Heizkreise spülen",
+        "Speichertemperatur-Sollwert („Warmwassertemperatur-Sollwert 6000“, „Warmwassertemperatur-Sollwert 2 600C“) um 2 bis 3 K verringern",
+        "Hochdrucksensor prüfen, Anschluss an der Außeneinheit (so im Original) je Gerät:",
+        "Vitocal 100-S/111-S: Anschluss „H_PRESS“ auf der Hauptleiterplatte (Plan „Hauptleiterplatte [7] / [7-1]“)",
+        "Vitocal 200-A/200-S/222-A/222-S: Anschluss J10 auf der EEV-Leiterplatte (Plan „EEV-Leiterplatte [4-3] / [4-4]“)",
+        "Vitocal 200-A, Typ AWCI-AC 201.A: Anschluss J3 auf der EEV-Leiterplatte (Plan „EEV-Leiterplatte [2]“)",
+        "Vitocal 200-G/222-G/300-G/333-G: Anschluss J10 auf der EEV-Leiterplatte (Plan „EEV-Leiterplatte [4-6] / [4-7]“)",
+        "Vitocal 300-A, Typ AWO-AC 301.B: Anschluss J10 auf der EEV-Leiterplatte (Plan „EEV-Leiterplatte [4]“)",
+        "Vitocal 300-A, Typ AWO 302.B: Anschluss J5 auf der Reglerleiterplatte (Plan „Reglerleiterplatte [6]“)",
+        "Hinweis: Einzelne Hochdruckstörungen können selten vorkommen, z. B. bei der Trinkwassererwärmung. Bei mehrmaligem Auftreten in Folge Wärmepumpe und Kältekreis-Parameter prüfen"
+      ],
+      "page": "111–112"
+    },
+    {
+      "code": "D5",
+      "meaning": "Feuchteanbauschalter hat ausgelöst (Anzeige „Feuchteanbauschalter“)",
+      "behavior": "Verdichter schaltet aus",
+      "causes": [],
+      "remedies": [
+        "Feuchteanbauschalter 24 V– an Stecker F11 prüfen (Plan „Regler- und Sensorleiterplatte“): 0 V = Störung, 24 V– = keine Störung",
+        "Wird für die Kühlung ein Feuchteanbauschalter 230 V~ an X3.8/X3.9 verwendet: Brücke an Stecker F11 prüfen"
+      ],
+      "page": "112"
+    },
+    {
+      "code": "D6",
+      "meaning": "Mindestvolumenstrom im Sekundärkreis unterschritten (Wert: Technische Daten in der Montage- und Serviceanleitung der Wärmepumpe) (Anzeige „Strömungswächter“)",
+      "behavior": "Verdichter schaltet aus",
+      "causes": [],
+      "remedies": [
+        "Volumenstrom im Sekundärkreis prüfen",
+        "Sekundärpumpe prüfen",
+        "Kein Strömungswächter vorhanden: Brücke zwischen X3.3/X3.4 einbauen (Plan „Lüsterklemmen“ oder „Rangierleiterplatte“)",
+        "Signal am Anschluss 216.3 (Plan „Grundleiterplatte“) oder an X3.3/X3.4 gegen X2.N messen: 0 V = Strömungswächter hat ausgelöst, 230 V~ = nicht ausgelöst"
+      ],
+      "page": "112–113"
+    },
+    {
+      "code": "D7",
+      "meaning": "Strömungswächter Sekundärkreis gestört oder überbrückt (Anzeige „Strömungswächter“)",
+      "behavior": "Wärmepumpe geht nicht in Betrieb",
+      "causes": [
+        {
+          "text": "Strömungswächter Sekundärkreis defekt"
+        },
+        {
+          "text": "Strömungswächter Sekundärkreis hängt"
+        },
+        {
+          "text": "Zwischen X3.3/X3.4 ist eine Brücke eingelegt"
+        }
+      ],
+      "remedies": [
+        "Strömungswächter prüfen",
+        "Brücke zwischen X3.3/X3.4 entfernen und Strömungswächter anschließen (Plan „Rangierleiterplatte“ oder „Lüsterklemmen“)"
+      ],
+      "page": "113"
+    },
+    {
+      "code": "DF",
+      "meaning": "Strömungswächter Brunnenkreis hat angesprochen (Anzeige „Strömungswächter“)",
+      "behavior": "Wärmepumpe geht nicht in Betrieb",
+      "causes": [
+        {
+          "text": "Strömungswächter Brunnenkreis hat ausgelöst"
+        },
+        {
+          "text": "Strömungswächter Brunnenkreis hängt"
+        },
+        {
+          "text": "Umwälzpumpe Brunnenkreis defekt"
+        },
+        {
+          "text": "Zwischen X3.3/X3.4 ist keine Brücke eingelegt"
+        }
+      ],
+      "remedies": [
+        "Volumenstrom im Brunnenkreis prüfen",
+        "Brunnenpumpe prüfen",
+        "Kein Strömungswächter vorhanden: Brücke zwischen X3.3/X3.4 einbauen (Plan „Lüsterklemmen“)",
+        "Signal am Anschluss 215.5 (Plan „Grundleiterplatte“) oder an X3.3/X3.4 gegen X2.N messen: 0 V = Strömungswächter hat ausgelöst, 230 V~ = nicht ausgelöst"
+      ],
+      "page": "113"
+    },
+    {
+      "code": "E0",
+      "meaning": "Verbindung zum LON-Teilnehmer gestört (Anzeige „LON-Teilnehmer“)",
+      "behavior": "Keine Kommunikation über LON mit dem Teilnehmer",
+      "causes": [],
+      "remedies": [
+        "Teilnehmer-Check ausführen („LON-Teilnehmer-Check“)",
+        "Anlagen- und Teilnehmernummer prüfen („LON Anlagennummer 7798“, „LON Teilnehmernummer 7777“)",
+        "Anschlüsse und LON-Verbindungsleitungen prüfen"
+      ],
+      "page": "113"
+    },
+    {
+      "code": "E1",
+      "meaning": "Externer Wärmeerzeuger nicht verfügbar (Anzeige „Ext. Wärmeerzeuger“)",
+      "behavior": "Wärmepumpenregelung kann den externen Wärmeerzeuger nicht einschalten",
+      "causes": [
+        {
+          "text": "Externer Wärmeerzeuger gestört",
+          "remedy": "Externen Wärmeerzeuger prüfen"
+        },
+        {
+          "text": "Kesseltemperaturfühler externer Wärmeerzeuger: Kurzschluss oder Unterbrechung",
+          "remedy": "Widerstandswert (NTC 10 kΩ) an Stecker F20 prüfen (Plan „Regler- und Sensorleiterplatte“)"
+        }
+      ],
+      "remedies": [],
+      "page": "113–114"
+    },
+    {
+      "code": "E6",
+      "meaning": "Störung an einem LON-Teilnehmer (Anzeige „Störung an LON-Teiln.“)",
+      "behavior": "Keine Kommunikation über LON mit dem Teilnehmer, z. B. Folge-Wärmepumpe einer Kaskade",
+      "causes": [],
+      "remedies": [
+        "Meldungsspeicher am gestörten LON-Teilnehmer auslesen und Störung dort beheben"
+      ],
+      "page": "114"
+    },
+    {
+      "code": "E8",
+      "meaning": "Angaben für die Regelstrategie fehlen oder sind falsch (Anzeige „Wärmemanagement“)",
+      "behavior": "Strompreise nicht eingestellt: Regelstrategie „Ökonomisch“ steht nicht zur Verfügung. Primärenergiefaktoren nicht eingestellt: Regelstrategie „Ökologisch“ steht nicht zur Verfügung. Fehlen beide Angaben oder ist die Brennstoffart nicht eingestellt: bivalenter Betrieb mit festen Grenzen",
+      "causes": [
+        {
+          "text": "Primärenergiefaktoren oder Strompreise nicht angegeben",
+          "remedy": "Strompreise und/oder Primärenergiefaktoren einstellen"
+        },
+        {
+          "text": "Falscher Brennstoff eingestellt",
+          "remedy": "Brennstoff einstellen"
+        }
+      ],
+      "remedies": [],
+      "page": "114"
+    },
+    {
+      "code": "EE",
+      "meaning": "Kommunikation mit einem KM-BUS-Teilnehmer nicht möglich (Anzeige „KM-Bus Teilnehmer“)",
+      "causes": [],
+      "remedies": [
+        "Teilnehmerliste KM-BUS prüfen („Servicefunktionen“ → „Teilnehmer KM-Bus“)"
+      ],
+      "page": "114"
+    },
+    {
+      "code": "ED",
+      "meaning": "Lüftungsgerät nicht erreichbar (Anzeige „Kommunikation Lüftung“)",
+      "behavior": "Lüftungsgerät ist ausgeschaltet. Nach Ablauf von „Verzögerung TN-Ausfall Lüftung 7D90“ erscheint automatisch „EF Modbus-Teilnehmer“",
+      "causes": [
+        {
+          "text": "Lüftungsgerät durch eine Sicherheitseinrichtung ausgeschaltet, z. B. bei Unterdruck im Raum"
+        },
+        {
+          "text": "Verbindung zum Lüftungsgerät gestört"
+        },
+        {
+          "text": "Lüftungsgerät defekt"
+        }
+      ],
+      "remedies": [
+        "Unterdruck im Raum beseitigen, z. B. Fenster kurzzeitig öffnen",
+        "Verbindungsleitung zum Lüftungsgerät prüfen",
+        "Lüftungsgerät prüfen",
+        "Sicherungen am Lüftungsgerät prüfen, bei Bedarf tauschen",
+        "Reglerleiterplatte am Lüftungsgerät prüfen, bei Bedarf tauschen"
+      ],
+      "page": "114"
+    },
+    {
+      "code": "EF",
+      "meaning": "Kommunikation mit einem Modbus-Teilnehmer nicht möglich (Anzeige „Modbus-Teilnehmer“)",
+      "causes": [],
+      "remedies": [
+        "Teilnehmerlisten Modbus 1 und Modbus 2 prüfen („Servicefunktionen“ → „Teilnehmer Modbus1“/„Teilnehmer Modbus2“)"
+      ],
+      "page": "115"
+    },
+    {
+      "code": "F2",
+      "meaning": "Leistung des Verdichters nicht eingestellt (Anzeige „Parameter 5030/5130“)",
+      "behavior": "Energiebilanz wird nicht korrekt berechnet",
+      "causes": [],
+      "remedies": [
+        "Parameter „Leistung Verdichterstufe 5030/5130“ passend einstellen"
+      ],
+      "page": "115"
+    },
+    {
+      "code": "FE",
+      "meaning": "Inbetriebnahme nicht abgeschlossen: Abfrage der Mindestraumfläche offen (Anzeige „Mindestraumfläche“)",
+      "behavior": "Wärmepumpe mit brennbarem Kältemittel geht nicht in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Wärmepumpe aus- und wieder einschalten",
+        "Abfrage „Freie Mindestraumfläche eingehalten?“ mit „Ja“ bestätigen"
+      ],
+      "page": "115"
+    },
+    {
+      "code": "FF",
+      "meaning": "Wärmepumpe wurde neu gestartet (Anzeige „Neustart“)",
+      "behavior": "Informationsanzeige, keine Funktionseinschränkung",
+      "causes": [
+        {
+          "text": "Neustart der Wärmepumpenregelung",
+          "remedy": "Keine Maßnahme erforderlich"
+        },
+        {
+          "text": "Bei unerwartetem Auftreten: kurzzeitige Unterbrechungen der Spannungsversorgung, z. B. Wackelkontakt"
+        }
+      ],
+      "remedies": [
+        "Bei unerwartetem Auftreten: Spannungsversorgung der Wärmepumpenregelung prüfen",
+        "Bei unerwartetem Auftreten: Flachbandleitung in der Wärmepumpenregelung prüfen"
+      ],
+      "page": "115"
+    }
+  ]
+}

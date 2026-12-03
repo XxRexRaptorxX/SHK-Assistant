@@ -1,0 +1,2409 @@
+{
+  "id": "error-codes.vaillant-ecotec-plus-vc-vcw-1-5",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Installations- und Wartungsanleitung ecoTEC plus VC../VCW.. (0020282225_01), 24.05.2023, S. 53–68",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Vaillant",
+  "deviceType": "Gas-Brennwertgerät",
+  "series": [
+    "ecoTEC plus VC 15CS/1-5, VC 20CS/1-5, VC 25CS/1-5",
+    "ecoTEC plus VCW 26CS/1-5, VCW 32CS/1-5"
+  ],
+  "controller": "Geräteelektronik mit Sitherm Pro (3-stellige Codes F.000 …)",
+  "validity": "Österreichische Ausgabe (N-AT) vom 24.05.2023. Weitgehend gleich mit ecoTEC exclusive und ecoTEC plus VCI; einzelne Codes fehlen und einige Ursachen weichen ab. Nicht jeder Code kommt bei jedem Gerät vor. Baujahre nennt die Anleitung nicht.",
+  "documents": [
+    {
+      "title": "Installations- und Wartungsanleitung ecoTEC plus VC../VCW..",
+      "number": "0020282225_01",
+      "edition": "24.05.2023",
+      "url": "https://www.vaillant.at/api/download/product/de/_ecotec-plus-vcw-26cs1‑5-und-vcw-32cs1-5_1343467.pdf",
+      "pages": "53–68"
+    }
+  ],
+  "codes": [
+    {
+      "code": "F.000",
+      "meaning": "Vorlauffühler: Signal unterbrochen",
+      "causes": [
+        {
+          "text": "Fehler in der elektrischen Anbindung des Vorlauftemperatursensors",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Sensor inklusive aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Vorlauftemperatursensor defekt",
+          "remedy": "Vorlauftemperatursensor prüfen, ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "F.001",
+      "meaning": "Rücklauffühler: Signal unterbrochen",
+      "causes": [
+        {
+          "text": "Fehler in der elektrischen Anbindung des Rücklauftemperatursensors",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Sensor inklusive aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Rücklauftemperatursensor defekt",
+          "remedy": "Rücklauftemperatursensor prüfen, ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "F.002",
+      "meaning": "Fühler am Warmwasseranschluss: Signal unterbrochen",
+      "causes": [
+        {
+          "text": "Fehler in elektrischer Anbindung des Warmwasser-Temperatursensors",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Sensor inklusive aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Warmwasser-Temperatursensor defekt",
+          "remedy": "Warmwasser-Temperatursensor prüfen, ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "F.003",
+      "meaning": "Speicherfühler: Signal unterbrochen",
+      "causes": [
+        {
+          "text": "Fehler in elektrischer Anbindung des Speichertemperatursensors",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Sensor inklusive aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Speichertemperatursensor defekt",
+          "remedy": "Speichertemperatursensor prüfen, ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "F.010",
+      "meaning": "Vorlauffühler: Kurzschluss",
+      "causes": [
+        {
+          "text": "Fehler in der elektrischen Anbindung des Vorlauftemperatursensors",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Sensor inklusive aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Vorlauftemperatursensor defekt",
+          "remedy": "Vorlauftemperatursensor prüfen, ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "F.011",
+      "meaning": "Rücklauffühler: Kurzschluss",
+      "causes": [
+        {
+          "text": "Fehler in der elektrischen Anbindung des Rücklauftemperatursensors",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Sensor inklusive aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Rücklauftemperatursensor defekt",
+          "remedy": "Rücklauftemperatursensor prüfen, ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "F.012",
+      "meaning": "Fühler am Warmwasseranschluss: Kurzschluss",
+      "causes": [
+        {
+          "text": "Fehler in elektrischer Anbindung des Warmwasser-Temperatursensors",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Sensor inklusive aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Warmwasser-Temperatursensor defekt",
+          "remedy": "Warmwasser-Temperatursensor prüfen, ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "54"
+    },
+    {
+      "code": "F.013",
+      "meaning": "Speicherfühler: Kurzschluss",
+      "causes": [
+        {
+          "text": "Fehler in elektrischer Anbindung des Speichertemperatursensors",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Sensor inklusive aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Speichertemperatursensor defekt",
+          "remedy": "Speichertemperatursensor prüfen, ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "54"
+    },
+    {
+      "code": "F.020",
+      "meaning": "Sicherheitstemperaturbegrenzer hat ausgelöst: Vor- oder Rücklauftemperatur über dem Höchstwert, Gasventil geschlossen",
+      "causes": [
+        {
+          "text": "Im Produkt ist zu wenig/kein Wasser",
+          "remedy": "Heizungsanlage befüllen; Produkt und das System auf Leckagen prüfen"
+        },
+        {
+          "text": "Fehler in der elektrischen Anbindung des Vorlauftemperatursensors",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Sensor inklusive aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Fehler in der elektrischen Anbindung des Rücklauftemperatursensors",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Sensor inklusive aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Vorlauftemperatursensor defekt",
+          "remedy": "Vorlauftemperatursensor prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Rücklauftemperatursensor defekt",
+          "remedy": "Rücklauftemperatursensor prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Die Pumpe ist defekt",
+          "remedy": "Pumpe prüfen, ggf. austauschen"
+        },
+        {
+          "text": "3-Wege-Umschaltventil defekt oder blockiert",
+          "remedy": "3-Wege-Umschaltventil prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Wasserdrucksensor defekt",
+          "remedy": "Wasserdrucksensor prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Volumenstromsensor defekt",
+          "remedy": "Volumenstromsensor prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Schwarzentladung über Zündkabel, Zündstecker oder Zündelektrode",
+          "remedy": "Zündkabel, Zündstecker und Zündelektrode prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "54"
+    },
+    {
+      "code": "F.022",
+      "meaning": "Wassermangel bzw. Wasserdruck zu niedrig",
+      "causes": [
+        {
+          "text": "Im Produkt ist zu wenig/kein Wasser",
+          "remedy": "Heizungsanlage befüllen; Produkt und das System auf Leckagen prüfen"
+        },
+        {
+          "text": "Fehler in der elektrischen Anbindung des Wasserdrucksensors",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Sensor inklusive aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Kabel zur Pumpe/zum Wasserdrucksensor lose/nicht gesteckt/defekt",
+          "remedy": "Kabel zur Pumpe/zum Wasserdrucksensor prüfen"
+        },
+        {
+          "text": "Wasserdrucksensor defekt",
+          "remedy": "Wasserdrucksensor prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Pumpenbetrieb gestört",
+          "remedy": "Kabel zur Pumpe/zum Wasserdrucksensor prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Magnetventil der automatischen Fülleinrichtung defekt",
+          "remedy": "Automatische Fülleinrichtung prüfen; Fülleinrichtung ggf. austauschen"
+        },
+        {
+          "text": "Internes Ausdehnungsgefäß defekt",
+          "remedy": "Interne Ausdehnungsgefäß prüfen; Ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "54"
+    },
+    {
+      "code": "F.023",
+      "meaning": "Spreizung zwischen Vor- und Rücklauf zu groß",
+      "causes": [
+        {
+          "text": "Luft im Produkt",
+          "remedy": "Heizungsanlage entlüften"
+        },
+        {
+          "text": "Fehler in der elektrischen Anbindung des Vorlauftemperatursensors",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Sensor inklusive aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Fehler in der elektrischen Anbindung des Rücklauftemperatursensors",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Sensor inklusive aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Vorlauftemperatursensor defekt",
+          "remedy": "Vorlauftemperatursensor prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Rücklauftemperatursensor defekt",
+          "remedy": "Rücklauftemperatursensor prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Pumpe blockiert",
+          "remedy": "Pumpe auf Funktionsfähigkeit prüfen"
+        },
+        {
+          "text": "Pumpe läuft in Minderleistung",
+          "remedy": "Pumpe auf Funktionsfähigkeit prüfen"
+        },
+        {
+          "text": "3-Wege-Umschaltventil defekt oder blockiert",
+          "remedy": "3-Wege-Umschaltventil prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Internes Ausdehnungsgefäß defekt",
+          "remedy": "Interne Ausdehnungsgefäß prüfen; Ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "54"
+    },
+    {
+      "code": "F.024",
+      "meaning": "Temperatur steigt zu schnell",
+      "causes": [
+        {
+          "text": "Luft im Produkt",
+          "remedy": "Heizungsanlage entlüften"
+        },
+        {
+          "text": "Anlagendruck zu gering",
+          "remedy": "Anlagendruck prüfen"
+        },
+        {
+          "text": "Fehler in der elektrischen Anbindung des Vorlauftemperatursensors",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Sensor inklusive aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Fehler in der elektrischen Anbindung des Rücklauftemperatursensors",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Sensor inklusive aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Vorlauftemperatursensor defekt",
+          "remedy": "Vorlauftemperatursensor prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Rücklauftemperatursensor defekt",
+          "remedy": "Rücklauftemperatursensor prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Pumpe blockiert",
+          "remedy": "Pumpe auf Funktionsfähigkeit prüfen"
+        },
+        {
+          "text": "Pumpe läuft in Minderleistung",
+          "remedy": "Pumpe auf Funktionsfähigkeit prüfen"
+        },
+        {
+          "text": "3-Wege-Umschaltventil defekt oder blockiert",
+          "remedy": "3-Wege-Umschaltventil prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Internes Ausdehnungsgefäß defekt",
+          "remedy": "Interne Ausdehnungsgefäß prüfen; Ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "55"
+    },
+    {
+      "code": "F.025",
+      "meaning": "Abgastemperatur zu hoch",
+      "causes": [
+        {
+          "text": "Kabelbaum defekt",
+          "remedy": "Kabelbaum inkl. aller Steckverbindungen (Leiterplatte Stecker X20, Kontakt 14/15) prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Wenn vorhanden: Abgastemperaturwächter hat ausgelöst",
+          "remedy": "Abgastemperaturwächter prüfen, ggf. tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "55"
+    },
+    {
+      "code": "F.027",
+      "meaning": "Flammensignal erkannt, obwohl der Brenner aus ist",
+      "causes": [
+        {
+          "text": "Gasmagnetventil undicht",
+          "remedy": "Gasarmatur auf Funktion prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Leiterplatte defekt",
+          "remedy": "Leiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "55"
+    },
+    {
+      "code": "F.028",
+      "meaning": "Beim Zünden wird keine Flamme erkannt",
+      "causes": [
+        {
+          "text": "Harte Zündung erfolgt",
+          "remedy": "Wärmetauscher, Siphon, Siphonadapter, Siphonschlauch (Verbindung zwischen Primär-Wärmetauscher und Siphon, sowie Siphonschlauch außerhalb des Produkts), Abgasrohradapter, Gerätegehäuse, Frontverkleidung und Seitenteile auf mögliche Beschädigungen prüfen; Beschädigte Teile nach Bedarf unbedingt austauschen"
+        },
+        {
+          "text": "Gasabsperrhahn geschlossen",
+          "remedy": "Gasabsperrhahn öffnen"
+        },
+        {
+          "text": "Gasanschlussdruck zu gering",
+          "remedy": "Gasanschlussdruck prüfen"
+        },
+        {
+          "text": "Luft in der Gasleitung (z. B. bei Erstinbetriebnahme)",
+          "remedy": "Gerät einmalig entstören"
+        },
+        {
+          "text": "Falsche Gasart eingestellt",
+          "remedy": "Gasart und Gasarteneinstellung unter D.156 und D.157 prüfen"
+        },
+        {
+          "text": "Offset Gasarmatur in D.052 und ggf. D.182 falsch hinterlegt",
+          "remedy": "Offset-Einstellung der Gasarmatur prüfen"
+        },
+        {
+          "text": "Luftansaugrohr blockiert",
+          "remedy": "Luftansaugrohr prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Zündung fehlgeschlagen",
+          "remedy": "Zündung mit Prüfprogramm P.021 prüfen; Produkt startet: Zündelektrode, Zündtrafo, Gasarmatur und Lüfter funktionieren, Gas strömt und Gasmenge ist korrekt, keine Blockade oder Rezirkulation festzustellen; Produkt startet nicht und zeigt wieder F.028: Nächsten Ursachenprüfungen durchführen"
+        },
+        {
+          "text": "Gasfließdruck zu gering",
+          "remedy": "Gasfließdruck und den externen Gasdruckwächter prüfen"
+        },
+        {
+          "text": "Regelungselektrode hat Kontakt zum Brenner",
+          "remedy": "Abstand zwischen Regelungselektrode und Brenner prüfen; Regelungselektrode prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Zündelektrode defekt",
+          "remedy": "Zündelektrode prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Brenner defekt",
+          "remedy": "Brenner prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Kondensatpumpe (falls vorhanden) defekt",
+          "remedy": "Kondensatpumpe prüfen und reinigen; Kondensatpumpe ggf. austauschen"
+        },
+        {
+          "text": "Gasarmatur defekt/Falsche ET- Gasarmatur",
+          "remedy": "Gasarmatur prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum",
+          "remedy": "Kabelbaum inkl. aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Erdung fehlerhaft",
+          "remedy": "Erdung des Produkts prüfen"
+        },
+        {
+          "text": "Ionisationsstrom unterbrochen",
+          "remedy": "Regelungselektrode, das Verbindungskabel und die Steckverbindung prüfen"
+        },
+        {
+          "text": "Störung im Abgasweg durch Rezirkulation oder Abgasblockade",
+          "remedy": "Kompletten Abgasweg prüfen"
+        },
+        {
+          "text": "Zündtransformator nicht angeschlossen",
+          "remedy": "Stecker und die Steckverbindung prüfen"
+        },
+        {
+          "text": "Zündtransformator defekt",
+          "remedy": "Zündtransformator auf Funktionsfähigkeit prüfen; Ggf. austauschen"
+        },
+        {
+          "text": "Leiterplatte defekt",
+          "remedy": "Leiterplatte austauschen"
+        },
+        {
+          "text": "Kondensat in Brennkammer wegen eines verstopften Kondensatablaufs",
+          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen; Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen; Dämmmatten in der Brennkammer ggf. tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "55"
+    },
+    {
+      "code": "F.029",
+      "meaning": "Wiederzündung nach Flammenausfall im Betrieb erfolglos",
+      "causes": [
+        {
+          "text": "Gaszufuhr unterbrochen",
+          "remedy": "Gaszufuhr prüfen"
+        },
+        {
+          "text": "Störung im Abgasweg durch Rezirkulation oder Abgasblockade",
+          "remedy": "Kompletten Abgasweg prüfen"
+        },
+        {
+          "text": "Erdung fehlerhaft",
+          "remedy": "Erdung des Produkts prüfen"
+        },
+        {
+          "text": "Luftansaugrohr blockiert",
+          "remedy": "Luftansaugrohr prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Zündaussetzer",
+          "remedy": "Zündtransformator auf Funktionsfähigkeit prüfen"
+        },
+        {
+          "text": "Kondensatpumpe (falls vorhanden) defekt",
+          "remedy": "Kondensatpumpe prüfen und reinigen; Kondensatpumpe ggf. austauschen"
+        },
+        {
+          "text": "Regelungselektrode hat Kontakt zum Brenner",
+          "remedy": "Abstand zwischen Regelungselektrode und Brenner prüfen; Regelungselektrode prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Brenner defekt",
+          "remedy": "Brenner prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum",
+          "remedy": "Kabelbaum inkl. aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Zündelektrode defekt",
+          "remedy": "Zündelektrode prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Gasarmatur defekt/Falsche ET- Gasarmatur",
+          "remedy": "Gasarmatur prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Kondensat in Brennkammer wegen eines verstopften Kondensatablaufs",
+          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen; Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen; Dämmmatten in der Brennkammer ggf. tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "56"
+    },
+    {
+      "code": "F.032",
+      "meaning": "Gebläsedrehzahl außerhalb der Toleranz",
+      "causes": [
+        {
+          "text": "Fehler in der elektrischen Anbindung des Gebläses",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Gebläse inklusive aller Steckverbindungen prüfen"
+        },
+        {
+          "text": "Gebläse blockiert",
+          "remedy": "Gebläse auf Funktionsfähigkeit prüfen"
+        },
+        {
+          "text": "Gebläse defekt",
+          "remedy": "Gebläse prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Störung im Abgasweg durch Rezirkulation oder Abgasblockade",
+          "remedy": "Kompletten Abgasweg prüfen"
+        },
+        {
+          "text": "Leiterplatte defekt",
+          "remedy": "Leiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "56"
+    },
+    {
+      "code": "F.035",
+      "meaning": "Luft-Abgas-Führung blockiert",
+      "causes": [
+        {
+          "text": "Luft-Abgas-Führung bei Erstinbetriebnahme blockiert",
+          "remedy": "Kompletten Abgasweg prüfen; Anschließend D.145 deaktivieren"
+        },
+        {
+          "text": "Luftansaugrohr blockiert",
+          "remedy": "Luftansaugrohr prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Gasfließdruck zu gering",
+          "remedy": "Gasfließdruck und den externen Gasdruckwächter prüfen"
+        },
+        {
+          "text": "Störung im Abgasweg durch Rezirkulation oder Abgasblockade",
+          "remedy": "Kompletten Abgasweg prüfen"
+        },
+        {
+          "text": "Kondensat in Brennkammer wegen eines verstopften Kondensatablaufs",
+          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen; Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen; Dämmmatten in der Brennkammer ggf. tauschen"
+        },
+        {
+          "text": "Kondensatpumpe (falls vorhanden) defekt",
+          "remedy": "Kondensatpumpe prüfen und reinigen; Kondensatpumpe ggf. austauschen"
+        },
+        {
+          "text": "Verbrennungsluftzufuhr nicht ausreichend",
+          "remedy": "Verbrennungsluftzufuhr prüfen"
+        },
+        {
+          "text": "Regelungselektrode defekt",
+          "remedy": "Regelungselektrode prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Brenner defekt",
+          "remedy": "Brenner prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Gasarmatur defekt/Falsche ET- Gasarmatur",
+          "remedy": "Gasarmatur prüfen, ggf. tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "56"
+    },
+    {
+      "code": "F.040",
+      "meaning": "Luftzahl zu gering",
+      "causes": [
+        {
+          "text": "Störung im Abgasweg durch Rezirkulation oder Abgasblockade",
+          "remedy": "Kompletten Abgasweg prüfen"
+        },
+        {
+          "text": "Luftansaugrohr blockiert",
+          "remedy": "Luftansaugrohr prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Kondensat in Brennkammer wegen eines verstopften Kondensatablaufs",
+          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen; Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen; Dämmmatten in der Brennkammer ggf. tauschen"
+        },
+        {
+          "text": "Kondensatpumpe (falls vorhanden) defekt",
+          "remedy": "Kondensatpumpe prüfen und reinigen; Kondensatpumpe ggf. austauschen"
+        },
+        {
+          "text": "Falsche Gasart eingestellt",
+          "remedy": "Gasart und Gasarteneinstellung unter D.156 und D.157 prüfen"
+        },
+        {
+          "text": "Offset Gasarmatur in D.052 und ggf. D.182 falsch hinterlegt",
+          "remedy": "Offset-Einstellung der Gasarmatur prüfen"
+        },
+        {
+          "text": "Fehler in der elektrischen Anbindung der Gasarmatur",
+          "remedy": "Kabelbaum zur Gasarmatur prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Gasarmatur elektrisch nicht angeschlossen/fehlerhaft angeschlossen",
+          "remedy": "Elektrischen Anschluss der Gasarmatur prüfen"
+        },
+        {
+          "text": "Regelungselektrode defekt",
+          "remedy": "Regelungselektrode prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Brenner defekt",
+          "remedy": "Brenner prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Leiterplatte defekt",
+          "remedy": "Leiterplatte austauschen"
+        },
+        {
+          "text": "Gebläse defekt",
+          "remedy": "Gebläse prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Luftmassenstromsensor verschmutzt oder defekt (Nur in Verbindung mit dem Umbausatz Luftansaugrohr mit integrierter Rückströmsicherung und Luftmassenstromsensor)",
+          "remedy": "Luftmassenstromsensor auf Verschmutzung prüfen; Komplette Luftansaugrohr ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "57"
+    },
+    {
+      "code": "F.042",
+      "meaning": "Kodierwiderstand (Kabelbaum) bzw. Gasgruppenwiderstand (Leiterplatte) ungültig",
+      "causes": [
+        {
+          "text": "Unterbrechung im Kabelbaum zur Gasarmatur",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Gasarmatur inklusive aller Steckverbindungen (insbesondere auf der Leiterplatte) prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "57"
+    },
+    {
+      "code": "F.044",
+      "meaning": "Ionisationssignal der Regelungselektrode zu niedrig, Driftadaption fehlgeschlagen",
+      "causes": [
+        {
+          "text": "Störung im Abgasweg durch Rezirkulation oder Abgasblockade",
+          "remedy": "Kompletten Abgasweg prüfen"
+        },
+        {
+          "text": "Luftansaugrohr blockiert",
+          "remedy": "Luftansaugrohr prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Kondensat in Brennkammer wegen eines verstopften Kondensatablaufs",
+          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen; Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen; Dämmmatten in der Brennkammer ggf. tauschen"
+        },
+        {
+          "text": "Kondensatpumpe (falls vorhanden) defekt",
+          "remedy": "Kondensatpumpe prüfen und reinigen; Kondensatpumpe ggf. austauschen"
+        },
+        {
+          "text": "Gasfließdruck zu gering",
+          "remedy": "Gasfließdruck und den externen Gasdruckwächter prüfen"
+        },
+        {
+          "text": "Falsche Gasart eingestellt",
+          "remedy": "Gasart und Gasarteneinstellung unter D.156 und D.157 prüfen"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum",
+          "remedy": "Kabelbaum inkl. aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Brenner defekt",
+          "remedy": "Brenner prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Gasarmatur defekt/Falsche ET- Gasarmatur",
+          "remedy": "Gasarmatur prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Offset Gasarmatur in D.052 und ggf. D.182 falsch hinterlegt",
+          "remedy": "Offset-Einstellung der Gasarmatur prüfen"
+        },
+        {
+          "text": "Regelungselektrode defekt",
+          "remedy": "Regelungselektrode prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Gasarmatur defekt",
+          "remedy": "Gasarmatur austauschen"
+        },
+        {
+          "text": "Leiterplatte defekt",
+          "remedy": "Leiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "57"
+    },
+    {
+      "code": "F.047",
+      "meaning": "Warmwasserfühler am Ausgang des internen Speichers liefert unplausible Werte",
+      "causes": [
+        {
+          "text": "Fehler in der elektronischen Anbindung des Speicherauslauftemperatursensors",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Sensor inklusive aller Steckverbindungen prüfen"
+        },
+        {
+          "text": "Speicherauslauftemperatursensor defekt",
+          "remedy": "Speicherauslauftemperatursensor austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "58"
+    },
+    {
+      "code": "F.049",
+      "meaning": "eBUS-Kurzschluss oder zwei eBUS-Quellen mit vertauschter Polarität",
+      "causes": [
+        {
+          "text": "Kurzschluss am eBUS- Anschluss",
+          "remedy": "Alle eBUS-Anschlüsse prüfen"
+        },
+        {
+          "text": "Verschiedene Polaritäten am eBUS-Anschluss",
+          "remedy": "Polarität (+/-) der eBUS-Anschlüsse prüfen"
+        },
+        {
+          "text": "Leiterplatte defekt",
+          "remedy": "Leiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "58"
+    },
+    {
+      "code": "F.057",
+      "meaning": "Verbrennungsregelung ausgefallen, zugehöriger Notbetrieb fehlgeschlagen",
+      "causes": [
+        {
+          "text": "Notbetrieb fehlgeschlagen",
+          "remedy": "Notbetriebs- und Fehlerhistorie prüfen; Notwendigen Maßnahmen durchführen"
+        },
+        {
+          "text": "Störung im Abgasweg durch Rezirkulation oder Abgasblockade",
+          "remedy": "Kompletten Abgasweg prüfen"
+        },
+        {
+          "text": "Luftansaugrohr blockiert",
+          "remedy": "Luftansaugrohr prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Kondensat in Brennkammer wegen eines verstopften Kondensatablaufs",
+          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen; Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen; Dämmmatten in der Brennkammer ggf. tauschen"
+        },
+        {
+          "text": "Kondensatpumpe (falls vorhanden) defekt",
+          "remedy": "Kondensatpumpe prüfen und reinigen; Kondensatpumpe ggf. austauschen"
+        },
+        {
+          "text": "Gasfließdruck zu gering",
+          "remedy": "Gasfließdruck und den externen Gasdruckwächter prüfen"
+        },
+        {
+          "text": "Offset Gasarmatur in D.052 und ggf. D.182 falsch hinterlegt",
+          "remedy": "Offset-Einstellung der Gasarmatur prüfen"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum",
+          "remedy": "Kabelbaum inkl. aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Leiterplatte defekt",
+          "remedy": "Leiterplatte austauschen"
+        },
+        {
+          "text": "Gebläse defekt",
+          "remedy": "Über D.033 und D.034 prüfen, ob die Gebläsedrehzahl um mehr als 20–30 rpm abweicht"
+        },
+        {
+          "text": "Luftmassenstromsensor verschmutzt oder defekt (Nur in Verbindung mit dem Umbausatz Luftansaugrohr mit integrierter Rückströmsicherung und Luftmassenstromsensor)",
+          "remedy": "Luftmassenstromsensor auf Verschmutzung prüfen; Komplette Luftansaugrohr ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "58"
+    },
+    {
+      "code": "F.061",
+      "meaning": "ASIC bzw. Mikrocontroller hält die Zeitvorgaben nicht ein",
+      "causes": [
+        {
+          "text": "Fehler in der elektrischen Anbindung der Gasarmatur",
+          "remedy": "Kabelbaum zur Gasarmatur prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Leiterplatte defekt",
+          "remedy": "Leiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "58"
+    },
+    {
+      "code": "F.062",
+      "meaning": "Abschalten der Flamme wird verzögert erkannt",
+      "causes": [
+        {
+          "text": "Gasarmatur defekt",
+          "remedy": "Gasarmatur austauschen"
+        },
+        {
+          "text": "Leiterplatte defekt",
+          "remedy": "Leiterplatte austauschen"
+        },
+        {
+          "text": "Zündelektrode defekt",
+          "remedy": "Zündelektrode prüfen, ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "58"
+    },
+    {
+      "code": "F.063",
+      "meaning": "EEPROM-Fehler beim Lese-/Schreibtest",
+      "causes": [
+        {
+          "text": "Leiterplatte defekt",
+          "remedy": "Leiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "58"
+    },
+    {
+      "code": "F.064",
+      "meaning": "Fühlersignal konnte nicht korrekt gewandelt werden",
+      "causes": [
+        {
+          "text": "Sensor defekt",
+          "remedy": "Unter D.166 angezeigten Sensor prüfen"
+        },
+        {
+          "text": "Leiterplatte defekt",
+          "remedy": "Wenn der angezeigte Wert für D.166 > 20 und nicht gelistet ist: Leiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "58"
+    },
+    {
+      "code": "F.065",
+      "meaning": "Elektronikbauteil über zulässiger Betriebstemperatur",
+      "causes": [
+        {
+          "text": "Elektronik überhitzt",
+          "remedy": "Äußeren Wärmeeinwirkungen auf die Elektronik prüfen"
+        },
+        {
+          "text": "Leiterplatte defekt",
+          "remedy": "Leiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "58"
+    },
+    {
+      "code": "F.067",
+      "meaning": "Flammenwächter defekt",
+      "causes": [
+        {
+          "text": "Flammensignal unplausibel",
+          "remedy": "Flammensignal prüfen"
+        },
+        {
+          "text": "Leiterplatte defekt",
+          "remedy": "Leiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "58"
+    },
+    {
+      "code": "F.068",
+      "meaning": "Flammenwächter meldet instabiles Signal",
+      "causes": [
+        {
+          "text": "Leiterplatte defekt",
+          "remedy": "Leiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "59"
+    },
+    {
+      "code": "F.070",
+      "meaning": "Gerätekennung (DSN) falsch, fehlt oder passt nicht zum Kodierwiderstand",
+      "causes": [
+        {
+          "text": "Gerätekennung nach gleichzeitigem Austausch von Leiterplatte und Display nicht richtig eingestellt",
+          "remedy": "Richtige Gerätekennung einstellen; Nach gleichzeitigem Austausch von Leiterplatte und Display die Regelungselektrode austauschen"
+        },
+        {
+          "text": "Fehler in der elektrischen Anbindung der Gasarmatur",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Gasarmatur inklusive aller Steckverbindungen prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "59"
+    },
+    {
+      "code": "F.071",
+      "meaning": "Vorlauffühler liefert unplausible Werte",
+      "causes": [
+        {
+          "text": "Vorlauftemperatursensor falsche Position",
+          "remedy": "Positionierung des Vorlauftemperatursensor prüfen"
+        },
+        {
+          "text": "Vorlauftemperatursensor defekt",
+          "remedy": "Vorlauftemperatursensor prüfen, ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "59"
+    },
+    {
+      "code": "F.072",
+      "meaning": "Spreizung zwischen Vor- und Rücklauffühler ungültig",
+      "causes": [
+        {
+          "text": "Vorlauftemperatursensor defekt",
+          "remedy": "Vorlauftemperatursensor prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Fehler in der elektrischen Anbindung des Vorlauftemperatursensors",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Sensor inklusive aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Rücklauftemperatursensor defekt",
+          "remedy": "Rücklauftemperatursensor prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Fehler in der elektrischen Anbindung des Rücklauftemperatursensors",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Sensor inklusive aller Steckverbindungen prüfen, ggf. tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "59"
+    },
+    {
+      "code": "F.074",
+      "meaning": "Wasserdrucksensor: Signal unterbrochen",
+      "causes": [
+        {
+          "text": "Fehler in der elektrischen Anbindung des Wasserdrucksensors",
+          "remedy": "Kabelbaum inkl. aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Wasserdrucksensor defekt",
+          "remedy": "Wasserdrucksensor prüfen, ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "59"
+    },
+    {
+      "code": "F.075",
+      "meaning": "Zu geringer Drucksprung beim Anlauf der Heizungspumpe",
+      "causes": [
+        {
+          "text": "Wasserdrucksensor defekt",
+          "remedy": "Wasserdrucksensor prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Interne Heizungspumpe defekt",
+          "remedy": "Interne Heizungspumpe austauschen"
+        },
+        {
+          "text": "Anlagendruck zu gering",
+          "remedy": "Anlagendruck prüfen"
+        },
+        {
+          "text": "Internes Ausdehnungsgefäß defekt",
+          "remedy": "Interne Ausdehnungsgefäß prüfen; Ggf. austauschen"
+        },
+        {
+          "text": "Im Produkt ist zu wenig/kein Wasser",
+          "remedy": "Heizungsanlage befüllen; Produkt und das System auf Leckagen prüfen"
+        },
+        {
+          "text": "Luft im Produkt",
+          "remedy": "Heizungsanlage entlüften"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum (Lin-Kabel)",
+          "remedy": "Kabelbaum (Lin-Kabel) prüfen"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum",
+          "remedy": "Kabelbaum inkl. aller Steckverbindungen prüfen, ggf. tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "59"
+    },
+    {
+      "code": "F.076",
+      "meaning": "Überhitzungsschutz des Primär-Wärmetauschers aktiv",
+      "causes": [
+        {
+          "text": "Unterbrechung im Kabelbaum",
+          "remedy": "Kabelbaum inkl. aller Steckverbindungen (Leiterplatte Stecker X20, Kontakt 3/14) prüfen, ggf. tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "59"
+    },
+    {
+      "code": "F.077",
+      "meaning": "Kondensatpumpe oder externe Abgasklappe blockiert den Brenner",
+      "causes": [
+        {
+          "text": "Keine/fehlerhafte Rückmeldung der Abgasklappe",
+          "remedy": "Abgasklappe auf Funktionsfähigkeit prüfen"
+        },
+        {
+          "text": "Abgasklappe defekt",
+          "remedy": "Abgasklappe austauschen"
+        },
+        {
+          "text": "Fehler in der elektrischen Anbindung zur Kondensatpumpe",
+          "remedy": "Elektrische Anbindung zur Kondensatpumpe prüfen"
+        },
+        {
+          "text": "Kondensatpumpe defekt",
+          "remedy": "Kondensatpumpe austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "59"
+    },
+    {
+      "code": "F.078",
+      "meaning": "Regelungsmodul wird vom Gerät nicht unterstützt",
+      "causes": [
+        {
+          "text": "Falsches Regelungsmodul angeschlossen",
+          "remedy": "Prüfen, ob das Regelungsmodul mit dem Produkt kompatibel ist"
+        },
+        {
+          "text": "Fehler in der elektrischen Anbindung des Warmwasseranschluss-Temperatursensors",
+          "remedy": "Bei Produkten ohne integrierte Warmwasserbereitung: Prüfen, ob die Brücke am Stecker X2 zwischen den Kontakten 2 und 5 gesteckt und ohne Unterbrechung ist; Wenn die Brücke fehlerfrei ist: Kabelbaum zwischen Leiterplatte und Sensor prüfen, ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "59"
+    },
+    {
+      "code": "F.080",
+      "meaning": "Kaltwasser-Einlauffühler im internen Speicher defekt",
+      "causes": [
+        {
+          "text": "Einlauftemperatursensor defekt oder nicht angeschlossen",
+          "remedy": "NTC-Sensor, Stecker, Kabelbaum und die Leiterplatte prüfen, ggf. tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "59"
+    },
+    {
+      "code": "F.081",
+      "meaning": "Speicherladung fehlgeschlagen",
+      "causes": [
+        {
+          "text": "Unterbrechung im Kabelbaum",
+          "remedy": "Kabelbaum zum internen Speicher prüfen"
+        },
+        {
+          "text": "Sekundär-Wärmetauscher verstopft / blockiert",
+          "remedy": "Sekundär-Wärmetauscher auf Verschmutzung prüfen"
+        },
+        {
+          "text": "Rückschlagventil Pumpe blockiert",
+          "remedy": "Rückschlagventil der Pumpe im internen Speicher auf Funktionsfähigkeit prüfen"
+        },
+        {
+          "text": "Stecker Warmwasseranschluss- Temperatursensor nicht gesteckt/lose",
+          "remedy": "Stecker und die Steckverbindung des Warmwasseranschluss-Temperatursensors prüfen"
+        },
+        {
+          "text": "Warmwasseranschluss-Temperatursensor falsch montiert",
+          "remedy": "Prüfen, ob der Warmwasseranschluss-Temperatursensor korrekt am Rohr montiert ist"
+        },
+        {
+          "text": "Pumpe blockiert",
+          "remedy": "Pumpe im internen Speicher auf Funktionsfähigkeit prüfen"
+        },
+        {
+          "text": "Die Pumpe ist defekt",
+          "remedy": "Pumpe im internen Speicher austauschen"
+        },
+        {
+          "text": "3-Wege-Umschaltventil defekt oder blockiert",
+          "remedy": "3-Wege-Umschaltventil prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Flügelradsensor im Schichtladespeicher defekt",
+          "remedy": "Flügelradsensor im Schichtladespeichers prüfen, ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "60"
+    },
+    {
+      "code": "F.083",
+      "meaning": "Beim Brennerstart kein oder zu langsamer Temperaturanstieg an Vor- oder Rücklauffühler",
+      "causes": [
+        {
+          "text": "Anlagendruck zu gering",
+          "remedy": "Anlagendruck prüfen"
+        },
+        {
+          "text": "Vorlauftemperatursensor kein Kontakt",
+          "remedy": "Prüfen, ob der Vorlauftemperatursensor korrekt am Vorlaufrohr anliegt"
+        },
+        {
+          "text": "Fehler in der elektrischen Anbindung des Vorlauftemperatursensors",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Sensor inklusive aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Rücklauftemperatursensor kein Kontakt",
+          "remedy": "Prüfen, ob der Rücklauftemperatursensor korrekt am Rücklaufrohr anliegt"
+        },
+        {
+          "text": "Fehler in der elektrischen Anbindung des Rücklauftemperatursensors",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Sensor inklusive aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Im Produkt ist zu wenig/kein Wasser",
+          "remedy": "Heizungsanlage befüllen; Produkt und das System auf Leckagen prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "60"
+    },
+    {
+      "code": "F.084",
+      "meaning": "Temperaturdifferenz zwischen Vor- und Rücklauffühler unplausibel",
+      "causes": [
+        {
+          "text": "Vorlauftemperatursensor falsch montiert",
+          "remedy": "Prüfen, ob der Vorlauftemperatursensor korrekt montiert ist"
+        },
+        {
+          "text": "Rücklauftemperatursensor falsch montiert",
+          "remedy": "Prüfen, ob der Rücklauftemperatursensor korrekt montiert ist"
+        },
+        {
+          "text": "Vor- und Rücklauftemperatursensor vertauscht",
+          "remedy": "Prüfen, ob der Vor- und Rücklauftemperatursensor korrekt montiert ist"
+        }
+      ],
+      "remedies": [],
+      "page": "60"
+    },
+    {
+      "code": "F.085",
+      "meaning": "NTC-Fühler falsch montiert",
+      "causes": [
+        {
+          "text": "Vor-/Rücklauftemperatursensor auf demselben/falschen Rohr montiert",
+          "remedy": "Prüfen, ob die Vor- und Rücklauftemperatursensor am korrekten Rohr montiert sind"
+        }
+      ],
+      "remedies": [],
+      "page": "60"
+    },
+    {
+      "code": "F.087",
+      "meaning": "Zündtrafo nicht an der Leiterplatte angeschlossen",
+      "causes": [
+        {
+          "text": "Fehler in der elektrischen Anbindung des Zündtransformators",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Zündtransformator inklusive aller Steckverbindungen prüfen"
+        },
+        {
+          "text": "Zündtransformator defekt",
+          "remedy": "Zündtransformator auf Funktionsfähigkeit prüfen; Ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "60"
+    },
+    {
+      "code": "F.088",
+      "meaning": "Elektrische Verbindung zum Gasventil unterbrochen",
+      "causes": [
+        {
+          "text": "Gasarmatur nicht angeschlossen",
+          "remedy": "Anschluss der Gasarmatur prüfen"
+        },
+        {
+          "text": "Gasarmatur fehlerhaft angeschlossen",
+          "remedy": "Anschluss der Gasarmatur prüfen"
+        },
+        {
+          "text": "Kurzschluss im Kabelbaum",
+          "remedy": "Kabelbaum prüfen; Kabelbaum ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "60"
+    },
+    {
+      "code": "F.089",
+      "meaning": "Eingebaute Heizungspumpe passt nicht zum Gerätetyp",
+      "causes": [
+        {
+          "text": "Falsche Pumpe angeschlossen",
+          "remedy": "Prüfen, ob es sich bei der angeschlossenen Pumpe um die für das Produkt empfohlene Pumpe handelt"
+        }
+      ],
+      "remedies": [],
+      "page": "60"
+    },
+    {
+      "code": "F.090",
+      "meaning": "Kommunikation mit dem internen Speicher unterbrochen",
+      "causes": [
+        {
+          "text": "Unterbrechung im Kabelbaum",
+          "remedy": "Kabelbaum inkl. aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Stecker auf Leiterplatte nicht gesteckt/lose",
+          "remedy": "Stecker und die Steckverbindung prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "60"
+    },
+    {
+      "code": "F.092",
+      "meaning": "Gasartumstellung nicht korrekt abgeschlossen",
+      "causes": [
+        {
+          "text": "Gasumstellung in D.156 nicht abgeschlossen",
+          "remedy": "Einstellung in D.156 prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "60"
+    },
+    {
+      "code": "F.095",
+      "meaning": "Schrittmotor des Gasventils am unteren Grenzwert (minimale Schrittzahl)",
+      "causes": [
+        {
+          "text": "Störung im Abgasweg durch Rezirkulation oder Abgasblockade",
+          "remedy": "Kompletten Abgasweg prüfen"
+        },
+        {
+          "text": "Kondensat in Brennkammer wegen eines verstopften Kondensatablaufs",
+          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen; Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen; Dämmmatten in der Brennkammer ggf. tauschen"
+        },
+        {
+          "text": "Kondensatpumpe (falls vorhanden) defekt",
+          "remedy": "Kondensatpumpe prüfen und reinigen; Kondensatpumpe ggf. austauschen"
+        },
+        {
+          "text": "Falsche Gasart eingestellt",
+          "remedy": "Gasart und Gasarteneinstellung unter D.156 und D.157 prüfen"
+        },
+        {
+          "text": "Offset Gasarmatur in D.052 und ggf. D.182 falsch hinterlegt",
+          "remedy": "Offset-Einstellung der Gasarmatur prüfen"
+        },
+        {
+          "text": "Brenner defekt",
+          "remedy": "Brenner prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Gasarmatur defekt/Falsche ET- Gasarmatur",
+          "remedy": "Gasarmatur prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Fehler in der elektrischen Anbindung der Gasarmatur",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Gasarmatur inklusive aller Steckverbindungen prüfen"
+        },
+        {
+          "text": "Regelungselektrode defekt",
+          "remedy": "Regelungselektrode prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Leiterplatte defekt",
+          "remedy": "Leiterplatte austauschen"
+        },
+        {
+          "text": "Luftmassenstromsensor verschmutzt oder defekt (Nur in Verbindung mit dem Umbausatz Luftansaugrohr mit integrierter Rückströmsicherung und Luftmassenstromsensor)",
+          "remedy": "Luftmassenstromsensor auf Verschmutzung prüfen; Komplette Luftansaugrohr ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "61"
+    },
+    {
+      "code": "F.096",
+      "meaning": "Schrittmotor des Gasventils am oberen Grenzwert (maximale Schrittzahl)",
+      "causes": [
+        {
+          "text": "Gasanschlussdruck zu gering",
+          "remedy": "Gasanschlussdruck prüfen"
+        },
+        {
+          "text": "Störung im Abgasweg durch Rezirkulation oder Abgasblockade",
+          "remedy": "Kompletten Abgasweg prüfen"
+        },
+        {
+          "text": "Falsche Gasart eingestellt",
+          "remedy": "Gasart und Gasarteneinstellung unter D.156 und D.157 prüfen"
+        },
+        {
+          "text": "Offset Gasarmatur in D.052 und ggf. D.182 falsch hinterlegt",
+          "remedy": "Offset-Einstellung der Gasarmatur prüfen"
+        },
+        {
+          "text": "Kondensat in Brennkammer wegen eines verstopften Kondensatablaufs",
+          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen; Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen; Dämmmatten in der Brennkammer ggf. tauschen"
+        },
+        {
+          "text": "Kondensatpumpe (falls vorhanden) defekt",
+          "remedy": "Kondensatpumpe prüfen und reinigen; Kondensatpumpe ggf. austauschen"
+        },
+        {
+          "text": "Fehler in der elektrischen Anbindung der Gasarmatur",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Gasarmatur inklusive aller Steckverbindungen prüfen"
+        },
+        {
+          "text": "Regelungselektrode defekt",
+          "remedy": "Regelungselektrode prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Brenner defekt",
+          "remedy": "Brenner prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Gasarmatur defekt/Falsche ET- Gasarmatur",
+          "remedy": "Gasarmatur prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Leiterplatte defekt",
+          "remedy": "Leiterplatte austauschen"
+        },
+        {
+          "text": "Luftmassenstromsensor verschmutzt oder defekt (Nur in Verbindung mit dem Umbausatz Luftansaugrohr mit integrierter Rückströmsicherung und Luftmassenstromsensor)",
+          "remedy": "Luftmassenstromsensor auf Verschmutzung prüfen; Komplette Luftansaugrohr ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "61"
+    },
+    {
+      "code": "F.097",
+      "meaning": "Selbsttest der Hauptleiterplatte fehlgeschlagen",
+      "causes": [
+        {
+          "text": "Selbsttest Leiterplatte fehlgeschlagen (Leiterplatte defekt)",
+          "remedy": "Leiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "61"
+    },
+    {
+      "code": "F.105",
+      "meaning": "Gasarmatur-Offset nach Tausch von Gasarmatur bzw. Leiterplatte und Display nicht eingestellt",
+      "causes": [
+        {
+          "text": "Offset Gasarmatur in D.052 und ggf. D.182 falsch hinterlegt",
+          "remedy": "Offset-Einstellung der Gasarmatur prüfen"
+        },
+        {
+          "text": "Fehler in der elektrischen Anbindung der Gasarmatur",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Gasarmatur inkl. aller Steckverbindungen prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "62"
+    },
+    {
+      "code": "F.194",
+      "meaning": "Netzteil der Leiterplatte defekt",
+      "causes": [
+        {
+          "text": "Netzteil der Leiterplatte defekt",
+          "remedy": "Leiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "62"
+    },
+    {
+      "code": "F.195",
+      "meaning": "Deutliche Unterspannung der Stromversorgung",
+      "causes": [
+        {
+          "text": "Unterspannung in der Stromversorgung",
+          "remedy": "Netzspannung prüfen; Wenn die Netzspannung nicht in Ordnung ist: Energieversorger kontaktieren"
+        },
+        {
+          "text": "Pumpe defekt",
+          "remedy": "Wenn die Netzspannung in Ordnung ist (Messung über die Pumpenelektronik): Pumpe tauschen"
+        },
+        {
+          "text": "Fehler in der elektrischen Anbindung der Pumpe",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Pumpe inklusive aller Steckverbindungen prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "62"
+    },
+    {
+      "code": "F.196",
+      "meaning": "Deutliche Überspannung der Stromversorgung",
+      "causes": [
+        {
+          "text": "Überspannung in der Stromversorgung",
+          "remedy": "Wenn die Netzspannung nicht in Ordnung ist: Energieversorger kontaktieren"
+        },
+        {
+          "text": "Pumpe defekt",
+          "remedy": "Wenn die Netzspannung in Ordnung ist (Messung über die Pumpenelektronik): Pumpe tauschen"
+        },
+        {
+          "text": "Fehler in der elektrischen Anbindung der Pumpe",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Pumpe inklusive aller Steckverbindungen prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "62"
+    },
+    {
+      "code": "F.317",
+      "meaning": "Volumenstromsensor im Warmwasserkreis liefert unplausibles Signal",
+      "causes": [
+        {
+          "text": "Fehler in der elektrischen Anbindung des Volumenstromsensors im Warmwasserkreis",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Volumenstromsensor inklusive aller Steckverbindungen prüfen"
+        },
+        {
+          "text": "Volumenstromsensor im Warmwasserkreis defekt",
+          "remedy": "Volumenstromsensor im Warmwasserkreis austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "62"
+    },
+    {
+      "code": "F.318",
+      "meaning": "3-Wege-Ventil verfährt nicht",
+      "causes": [
+        {
+          "text": "Fehler in der elektrischen Anbindung des 3-Wege-Umschaltventils",
+          "remedy": "Kabelbaum zwischen Leiterplatte und 3-Wege- Umschaltventil inklusive aller Steckverbindungen prüfen"
+        },
+        {
+          "text": "3-Wege-Umschaltventil defekt oder blockiert",
+          "remedy": "3-Wege-Umschaltventil prüfen, ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "62"
+    },
+    {
+      "code": "F.320",
+      "meaning": "Heizungspumpe blockiert, Entblockieren erfolglos",
+      "causes": [
+        {
+          "text": "Verschmutzungen oder Fremdkörper in der Pumpe",
+          "remedy": "Pumpe reinigen, ggf. tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "62"
+    },
+    {
+      "code": "F.321",
+      "meaning": "Pumpenelektronik defekt",
+      "causes": [
+        {
+          "text": "Die Pumpe ist defekt",
+          "remedy": "Pumpe prüfen, ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "62"
+    },
+    {
+      "code": "F.322",
+      "meaning": "Heizungspumpe überhitzt, Notlaufbetrieb konnte die Temperatur nicht senken",
+      "causes": [
+        {
+          "text": "Pumpe meldet kurzzeitig zu hohe Temperaturen in der Elektronik",
+          "remedy": "Pumpe prüfen, ggf. tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "62"
+    },
+    {
+      "code": "F.323",
+      "meaning": "Heizungspumpe läuft trocken",
+      "causes": [
+        {
+          "text": "Luft im Produkt",
+          "remedy": "Heizungsanlage entlüften"
+        },
+        {
+          "text": "Pumpe ist trocken gelaufen",
+          "remedy": "Pumpe austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "62"
+    },
+    {
+      "code": "F.324",
+      "meaning": "Elektrische Verbindung zur Pumpe unterbrochen",
+      "causes": [
+        {
+          "text": "Kabel zur Pumpe ist defekt",
+          "remedy": "230-V-Versorgungskabel zur Pumpe prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Die Pumpe ist defekt",
+          "remedy": "Pumpe prüfen, ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "62"
+    },
+    {
+      "code": "F.325",
+      "meaning": "Fehler der Heizungspumpe",
+      "causes": [
+        {
+          "text": "Pumpe blockiert",
+          "remedy": "Pumpe auf Funktionsfähigkeit prüfen"
+        },
+        {
+          "text": "Die Pumpe ist defekt",
+          "remedy": "Pumpe prüfen, ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "62"
+    },
+    {
+      "code": "F.326",
+      "meaning": "Hydraulischer Sensor- und Aktortest: mindestens zwei Komponenten ohne Funktion",
+      "causes": [
+        {
+          "text": "3-Wege-Umschaltventil defekt oder blockiert",
+          "remedy": "3-Wege-Umschaltventil prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Stecker am 3-Wege-Motorventil nicht gesteckt/lose",
+          "remedy": "Stecker und die Steckverbindung am 3-Wege- Motorventil prüfen"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum",
+          "remedy": "Kabelbaum inkl. aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Warmwasserkreis nicht angeschlossen",
+          "remedy": "Warmwasserkreis anschließen"
+        },
+        {
+          "text": "Externe Pumpe läuft permanent",
+          "remedy": "Externe Pumpe und die Systemkonfiguration prüfen"
+        },
+        {
+          "text": "Die Pumpe ist defekt",
+          "remedy": "Pumpe prüfen, ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "62"
+    },
+    {
+      "code": "F.327",
+      "meaning": "Minimaler Heizungsvolumenstrom begrenzt, weil kein Warmwasserkreis angeschlossen ist",
+      "causes": [
+        {
+          "text": "Speicherbypass nicht angeschlossen",
+          "remedy": "Speicheranschlussrohre prüfen"
+        },
+        {
+          "text": "Warmwasserkreis verstopft / blockiert",
+          "remedy": "Sekundär-Wärmetauscher auf Verschmutzung prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "63"
+    },
+    {
+      "code": "F.330",
+      "meaning": "Pumpe reagiert im Hydrauliktest nicht auf Befehle",
+      "causes": [
+        {
+          "text": "Fehler in der elektrischen Anbindung der Pumpe",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Pumpe inklusive aller Steckverbindungen prüfen"
+        },
+        {
+          "text": "Die Pumpe ist defekt",
+          "remedy": "Pumpe prüfen, ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "63"
+    },
+    {
+      "code": "F.334",
+      "meaning": "Konfiguration der Abgasanlage nicht abgeschlossen",
+      "causes": [
+        {
+          "text": "Abgasanlagenkonfiguration nicht abgeschlossen",
+          "remedy": "Abgasanlagenkonfiguration prüfen; Konfiguration abschließen"
+        }
+      ],
+      "remedies": [],
+      "page": "63"
+    },
+    {
+      "code": "F.336",
+      "meaning": "Gerät in dieser Konfiguration nicht zugelassen",
+      "causes": [
+        {
+          "text": "Abgasanlagenkonfiguration falsch eingestellt",
+          "remedy": "Zugelassene Abgasanlagenkonfiguration einstellen"
+        },
+        {
+          "text": "Falsche Gasart eingestellt",
+          "remedy": "Gasart und Gasarteneinstellung unter D.156 und D.157 prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "63"
+    },
+    {
+      "code": "F.337",
+      "meaning": "Umrüstsatz für Mehrfachbelegung passt nicht zur Wärmezelle",
+      "causes": [
+        {
+          "text": "Umbausatz Mehrfachbelegung passt nicht zur Wärmezelle",
+          "remedy": "Umbausatz Luftansaugrohr mit integrierter Rückströmsicherung und Luftmassenstromsensor prüfen, ggf. tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "63"
+    },
+    {
+      "code": "F.338",
+      "meaning": "Einstellung für Mehrfachbelegung falsch",
+      "causes": [
+        {
+          "text": "Mehrfachbelegung falsch eingestellt",
+          "remedy": "Zugelassene Abgasanlagenkonfiguration einstellen"
+        }
+      ],
+      "remedies": [],
+      "page": "63"
+    },
+    {
+      "code": "F.342",
+      "meaning": "Luftmassenstrom außerhalb der zulässigen Grenzen",
+      "causes": [
+        {
+          "text": "Gebläsedrehzahl entspricht nicht dem Sollwert",
+          "remedy": "Über D.033 und D.034 prüfen, ob die Gebläsedrehzahl um mehr als 20–30 rpm abweicht"
+        },
+        {
+          "text": "Stecker auf Leiterplatte nicht gesteckt/lose",
+          "remedy": "Stecker und die Steckverbindung prüfen"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum",
+          "remedy": "Kabelbaum inkl. aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Stecker Luftmassenstromsensor nicht gesteckt/lose",
+          "remedy": "Stecker und die Steckverbindung des Luftmassenstromsensors prüfen"
+        },
+        {
+          "text": "Messbereich wird dauerhaft verlassen. Luftmassenstromsensor defekt",
+          "remedy": "Komplette Luftansaugrohr austauschen"
+        },
+        {
+          "text": "Abgasführung blockiert",
+          "remedy": "Gesamte Abgasführung prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "63"
+    },
+    {
+      "code": "F.343",
+      "meaning": "Luftmassenstromsensor liefert unplausibles Signal",
+      "causes": [
+        {
+          "text": "Stecker Luftmassenstromsensor nicht gesteckt/lose",
+          "remedy": "Stecker und die Steckverbindung des Luftmassenstromsensors prüfen"
+        },
+        {
+          "text": "Stecker auf Leiterplatte nicht gesteckt/lose",
+          "remedy": "Stecker und die Steckverbindung prüfen"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum",
+          "remedy": "Kabelbaum inkl. aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Messabweichung zu hoch. Luftmassenstromsensor verschmutzt",
+          "remedy": "Luftmassenstromsensor auf Verschmutzung prüfen"
+        },
+        {
+          "text": "Messbereich wird dauerhaft verlassen. Luftmassenstromsensor defekt",
+          "remedy": "Komplette Luftansaugrohr austauschen"
+        },
+        {
+          "text": "Leiterplatte defekt",
+          "remedy": "Leiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "63"
+    },
+    {
+      "code": "F.344",
+      "meaning": "Regelungselektrode verbraucht, nicht weiter verwendbar",
+      "causes": [
+        {
+          "text": "Übertragungsfehler Kalibrierwerte",
+          "remedy": "Regelungselektrode tauschen (D.146, D.147)"
+        }
+      ],
+      "remedies": [],
+      "page": "63"
+    },
+    {
+      "code": "F.347",
+      "meaning": "Kondensat in der Brennkammer erkannt, Brennerbetrieb unterbrochen",
+      "causes": [
+        {
+          "text": "Kondensat in Brennkammer wegen eines verstopften Kondensatablaufs",
+          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen; Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen; Dämmmatten in der Brennkammer ggf. tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "63"
+    },
+    {
+      "code": "F.363",
+      "meaning": "EEPROM-Fehler des Displays beim Lese-/Schreibtest",
+      "causes": [
+        {
+          "text": "Elektronik des Displays defekt",
+          "remedy": "Display austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "64"
+    },
+    {
+      "code": "F.707",
+      "meaning": "Keine Kommunikation zwischen Display und Leiterplatte",
+      "causes": [
+        {
+          "text": "Kommunikation zwischen Display und Leiterplatte ist gestört",
+          "remedy": "Verbindung zwischen Display und Leiterplatte prüfen; Kabel zwischen Display und Leiterplatte ggf. austauschen; Display oder die Leiterplatte ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "64"
+    },
+    {
+      "code": "F.905",
+      "meaning": "Kommunikationsschnittstelle abgeschaltet",
+      "causes": [
+        {
+          "text": "Überstrom an der Kommunikationsschnittstelle",
+          "remedy": "Verbindung zwischen Leiterplatte und den an der Schnittstelle angeschlossenen Modulen prüfen; Angeschlossenen Module prüfen; Ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "64"
+    },
+    {
+      "code": "I.003",
+      "meaning": "Wartungszeitpunkt erreicht",
+      "behavior": "Wartungscode",
+      "causes": [
+        {
+          "text": "Wartungsintervall abgelaufen",
+          "remedy": "Wartung durchführen; Serviceintervall zurücksetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "65"
+    },
+    {
+      "code": "I.020",
+      "meaning": "Wasserdruck im Heizungssystem an der unteren Grenze",
+      "behavior": "Wartungscode",
+      "causes": [
+        {
+          "text": "Fülldruck der Heizungsanlage niedrig",
+          "remedy": "Heizungsanlage nachfüllen"
+        }
+      ],
+      "remedies": [],
+      "page": "65"
+    },
+    {
+      "code": "I.144",
+      "meaning": "Elektroden-Drift-Test: Regelungselektrode fortgeschritten gealtert",
+      "behavior": "Wartungscode",
+      "causes": [
+        {
+          "text": "Der Elektroden Drift Test hat den maximal zulässigen Wert erreicht",
+          "remedy": "Regelungselektrode austauschen; Drift Korrekturwerte über D.146 und D.147 zurücksetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "65"
+    },
+    {
+      "code": "N.013",
+      "meaning": "Wasserdrucksensor: Signal ungültig",
+      "behavior": "Irreversibler Notbetrieb: hebt sich nicht selbst auf",
+      "causes": [
+        {
+          "text": "Wasserdrucksensor defekt",
+          "remedy": "Wasserdrucksensor prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum",
+          "remedy": "Kabelbaum inkl. aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Kurzschluss im Verbindungskabel",
+          "remedy": "Verbindungskabel prüfen; Ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "66"
+    },
+    {
+      "code": "N.027",
+      "meaning": "Fühler am Warmwasseranschluss liefert unplausibles Signal",
+      "behavior": "Irreversibler Notbetrieb: hebt sich nicht selbst auf",
+      "causes": [
+        {
+          "text": "Temperatursensor defekt",
+          "remedy": "Temperatursensor prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Kurzschluss im Verbindungskabel",
+          "remedy": "Prüfen, ob die unter D.003 angezeigte Auslauftemperatur 116 °C beträgt; Kabelbaum inkl. aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum",
+          "remedy": "Prüfen, ob die unter D.003 angezeigte Auslauftemperatur -13,5 °C beträgt; Kabelbaum inkl. aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Warmwasseranschluss-Temperatursensor falsch montiert",
+          "remedy": "Prüfen, ob der Warmwasseranschluss-Temperatursensor korrekt am Rohr montiert ist"
+        }
+      ],
+      "remedies": [],
+      "page": "66"
+    },
+    {
+      "code": "N.032",
+      "meaning": "Volumenstromsensor defekt oder Signal unplausibel",
+      "behavior": "Irreversibler Notbetrieb: hebt sich nicht selbst auf",
+      "causes": [
+        {
+          "text": "Luft im System",
+          "remedy": "System entlüften"
+        },
+        {
+          "text": "Volumenstromsensor defekt",
+          "remedy": "Volumenstromsensor prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Bypass ist blockiert (nur bei Produkt mit Bypass)",
+          "remedy": "Blockade aufheben"
+        },
+        {
+          "text": "Luft in Pumpe (nur bei Produkt mit Bypass)",
+          "remedy": "System entlüften"
+        },
+        {
+          "text": "Pumpe defekt (nur bei Produkt mit Bypass)",
+          "remedy": "Pumpe austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "66"
+    },
+    {
+      "code": "N.089",
+      "meaning": "Eingebaute Heizungspumpe passt nicht zum Gerätetyp",
+      "behavior": "Irreversibler Notbetrieb: hebt sich nicht selbst auf",
+      "causes": [
+        {
+          "text": "Falsche Pumpe angeschlossen",
+          "remedy": "Prüfen, ob es sich bei der angeschlossenen Pumpe um die für das Produkt empfohlene Pumpe handelt"
+        }
+      ],
+      "remedies": [],
+      "page": "66"
+    },
+    {
+      "code": "N.095",
+      "meaning": "Schrittmotor des Gasventils am unteren Grenzwert (minimale Schrittzahl)",
+      "behavior": "Irreversibler Notbetrieb: hebt sich nicht selbst auf",
+      "causes": [
+        {
+          "text": "Störung im Abgasweg durch Rezirkulation oder Abgasblockade",
+          "remedy": "Kompletten Abgasweg prüfen"
+        },
+        {
+          "text": "Kondensatablaufleitung verstopft",
+          "remedy": "Kondensatablaufleitung prüfen"
+        },
+        {
+          "text": "Falsche Gasart eingestellt",
+          "remedy": "Gasart und Gasarteneinstellung unter D.156 und D.157 prüfen"
+        },
+        {
+          "text": "Offset Gasarmatur in D.052 und ggf. D.182 falsch hinterlegt",
+          "remedy": "Offset-Einstellung der Gasarmatur prüfen"
+        },
+        {
+          "text": "Fehler in der elektrischen Anbindung der Gasarmatur",
+          "remedy": "Kabelbaum zur Gasarmatur prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Gasarmatur elektrisch nicht angeschlossen/fehlerhaft angeschlossen",
+          "remedy": "Elektrischen Anschluss der Gasarmatur prüfen"
+        },
+        {
+          "text": "Regelungselektrode defekt",
+          "remedy": "Regelungselektrode prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Leiterplatte defekt",
+          "remedy": "Leiterplatte austauschen"
+        },
+        {
+          "text": "Luftmassenstromsensor verschmutzt oder defekt (Nur in Verbindung mit dem Umbausatz Luftansaugrohr mit integrierter Rückströmsicherung und Luftmassenstromsensor)",
+          "remedy": "Luftmassenstromsensor auf Verschmutzung prüfen; Komplette Luftansaugrohr ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "66"
+    },
+    {
+      "code": "N.096",
+      "meaning": "Schrittmotor des Gasventils am oberen Grenzwert (maximale Schrittzahl)",
+      "behavior": "Irreversibler Notbetrieb: hebt sich nicht selbst auf",
+      "causes": [
+        {
+          "text": "Gasanschlussdruck zu gering",
+          "remedy": "Gasanschlussdruck prüfen"
+        },
+        {
+          "text": "Falsche Gasart eingestellt",
+          "remedy": "Gasart und Gasarteneinstellung unter D.156 und D.157 prüfen"
+        },
+        {
+          "text": "Offset Gasarmatur in D.052 und ggf. D.182 falsch hinterlegt",
+          "remedy": "Offset-Einstellung der Gasarmatur prüfen"
+        },
+        {
+          "text": "Fehler in der elektrischen Anbindung der Gasarmatur",
+          "remedy": "Kabelbaum zur Gasarmatur prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Gasarmatur elektrisch nicht angeschlossen/fehlerhaft angeschlossen",
+          "remedy": "Elektrischen Anschluss der Gasarmatur prüfen"
+        },
+        {
+          "text": "Leiterplatte defekt",
+          "remedy": "Leiterplatte austauschen"
+        },
+        {
+          "text": "Luftmassenstromsensor verschmutzt oder defekt (Nur in Verbindung mit dem Umbausatz Luftansaugrohr mit integrierter Rückströmsicherung und Luftmassenstromsensor)",
+          "remedy": "Luftmassenstromsensor auf Verschmutzung prüfen; Komplette Luftansaugrohr ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "66"
+    },
+    {
+      "code": "N.097",
+      "meaning": "Luftzahl zu gering",
+      "behavior": "Irreversibler Notbetrieb: hebt sich nicht selbst auf",
+      "causes": [
+        {
+          "text": "Störung im Abgasweg durch Rezirkulation oder Abgasblockade",
+          "remedy": "Kompletten Abgasweg prüfen"
+        },
+        {
+          "text": "Kondensatablaufleitung verstopft",
+          "remedy": "Kondensatablaufleitung prüfen"
+        },
+        {
+          "text": "Gasfließdruck zu gering",
+          "remedy": "Gasfließdruck und den externen Gasdruckwächter prüfen"
+        },
+        {
+          "text": "Falsche Gasart eingestellt",
+          "remedy": "Gasart und Gasarteneinstellung unter D.156 und D.157 prüfen"
+        },
+        {
+          "text": "Offset Gasarmatur in D.052 und ggf. D.182 falsch hinterlegt",
+          "remedy": "Offset-Einstellung der Gasarmatur prüfen"
+        },
+        {
+          "text": "Fehler in der elektrischen Anbindung der Gasarmatur",
+          "remedy": "Kabelbaum zur Gasarmatur prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Gasarmatur elektrisch nicht angeschlossen/fehlerhaft angeschlossen",
+          "remedy": "Elektrischen Anschluss der Gasarmatur prüfen"
+        },
+        {
+          "text": "Regelungselektrode defekt",
+          "remedy": "Regelungselektrode prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Leiterplatte defekt",
+          "remedy": "Leiterplatte austauschen"
+        },
+        {
+          "text": "Gebläse defekt",
+          "remedy": "Gebläse prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Luftmassenstromsensor verschmutzt oder defekt (Nur in Verbindung mit dem Umbausatz Luftansaugrohr mit integrierter Rückströmsicherung und Luftmassenstromsensor)",
+          "remedy": "Luftmassenstromsensor auf Verschmutzung prüfen; Komplette Luftansaugrohr ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "67"
+    },
+    {
+      "code": "N.100",
+      "meaning": "Außenfühler: Signal unterbrochen",
+      "behavior": "Irreversibler Notbetrieb: hebt sich nicht selbst auf",
+      "causes": [
+        {
+          "text": "Außentemperatursensor nicht verbunden",
+          "remedy": "Einstellungen am Regler prüfen"
+        },
+        {
+          "text": "Außentemperatursensor defekt",
+          "remedy": "Außentemperatursensor prüfen"
+        },
+        {
+          "text": "Außentemperatursensor nicht installiert",
+          "remedy": "Witterungsgeführte Regelung über D.162 deaktivieren"
+        }
+      ],
+      "remedies": [],
+      "page": "67"
+    },
+    {
+      "code": "N.144",
+      "meaning": "Ionisationssignal der Regelungselektrode zu niedrig, Driftadaption wiederholt fehlgeschlagen",
+      "behavior": "Irreversibler Notbetrieb: hebt sich nicht selbst auf",
+      "causes": [
+        {
+          "text": "Störung im Abgasweg durch Rezirkulation oder Abgasblockade",
+          "remedy": "Kompletten Abgasweg prüfen"
+        },
+        {
+          "text": "Kondensatablaufleitung verstopft",
+          "remedy": "Kondensatablaufleitung prüfen"
+        },
+        {
+          "text": "Gasfließdruck zu gering",
+          "remedy": "Gasfließdruck und den externen Gasdruckwächter prüfen"
+        },
+        {
+          "text": "Falsche Gasart eingestellt",
+          "remedy": "Gasart und Gasarteneinstellung unter D.156 und D.157 prüfen"
+        },
+        {
+          "text": "Regelungselektrode defekt",
+          "remedy": "Regelungselektrode prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Gasarmatur defekt",
+          "remedy": "Gasarmatur austauschen"
+        },
+        {
+          "text": "Leiterplatte defekt",
+          "remedy": "Leiterplatte austauschen"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum",
+          "remedy": "Kabelbaum inkl. aller Steckverbindungen prüfen, ggf. tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "67"
+    },
+    {
+      "code": "N.194",
+      "meaning": "Netzteil der Leiterplatte defekt",
+      "behavior": "Irreversibler Notbetrieb: hebt sich nicht selbst auf",
+      "causes": [
+        {
+          "text": "Netzteil der Leiterplatte defekt",
+          "remedy": "Leiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "67"
+    },
+    {
+      "code": "N.270",
+      "meaning": "Spreizung über den Sekundär-Wärmetauscher (Heizungsvorlauf – Warmwasseranschluss) zu hoch; Gerät steuert statt zu regeln, bis der Kundendienst die Ursache behebt",
+      "behavior": "Irreversibler Notbetrieb: hebt sich nicht selbst auf",
+      "causes": [
+        {
+          "text": "Sieb am Kaltwassereingang verschmutzt",
+          "remedy": "Sieb am Kaltwassereingang auf Verschmutzung prüfen und reinigen; Ggf. austauschen"
+        },
+        {
+          "text": "Kaltwasser-Einstellventil nicht installiert (nur bei Produkt ohne werksseitig montierten Durchfluss-Mengenbegrenzer)",
+          "remedy": "Kaltwasser-Einstellventil installieren"
+        },
+        {
+          "text": "Durchflussmenge am Kaltwasser-Einstellventil falsch eingestellt (nur bei Produkt ohne werksseitig montierten Durchfluss-Mengenbegrenzer)",
+          "remedy": "Durchflussmenge am Kaltwasser-Einstellventil einstellen"
+        },
+        {
+          "text": "Schrittmotor des Umschaltventils defekt",
+          "remedy": "Schrittmotor des Umschaltventils auf mögliche mechanische oder elektrische Beschädigungen prüfen"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum Umschaltventil",
+          "remedy": "Prüfen, ob der Kabelbaum zum Schrittmotor und zur Leiterplatte korrekt angeschlossen ist"
+        },
+        {
+          "text": "Kalk im Sekundär-Wärmetauscher",
+          "remedy": "Betroffenen Wärmetauscher entkalken oder ggf. tauschen"
+        },
+        {
+          "text": "3-Wege-Umschaltventil defekt",
+          "remedy": "3-Wege-Umschaltventil prüfen, ggf. austauschen"
+        },
+        {
+          "text": "Durchfluss-Mengenbegrenzer defekt",
+          "remedy": "Durchfluss-Mengenbegrenzer prüfen, ggf. austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "N.317",
+      "meaning": "Volumenstromsensor im Warmwasserkreis liefert unplausibles Signal",
+      "behavior": "Irreversibler Notbetrieb: hebt sich nicht selbst auf",
+      "causes": [
+        {
+          "text": "Unterbrechung im Kabelbaum",
+          "remedy": "Kabelbaum inkl. aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Volumenstromsensor im Warmwasserkreis defekt",
+          "remedy": "Volumenstromsensor im Warmwasserkreis austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "N.319",
+      "meaning": "Internes Überströmventil blockiert",
+      "behavior": "Irreversibler Notbetrieb: hebt sich nicht selbst auf",
+      "causes": [
+        {
+          "text": "Überströmventil verschmutzt",
+          "remedy": "Überströmventil reinigen"
+        },
+        {
+          "text": "Überströmventil defekt",
+          "remedy": "Überströmventil austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "N.324",
+      "meaning": "Elektrische Verbindung zur Pumpe unterbrochen",
+      "behavior": "Irreversibler Notbetrieb: hebt sich nicht selbst auf",
+      "causes": [
+        {
+          "text": "Unterbrechung im Kabelbaum (Lin-Kabel)",
+          "remedy": "Kabelbaum (Lin-Kabel) prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "N.343",
+      "meaning": "Luftmassenstromsensor liefert unplausible Werte, Gerät im Notlaufbetrieb",
+      "behavior": "Irreversibler Notbetrieb: hebt sich nicht selbst auf",
+      "causes": [
+        {
+          "text": "Stecker Luftmassenstromsensor nicht gesteckt/lose",
+          "remedy": "Stecker und die Steckverbindung des Luftmassenstromsensors prüfen"
+        },
+        {
+          "text": "Stecker auf Leiterplatte nicht gesteckt/lose",
+          "remedy": "Stecker und die Steckverbindung prüfen"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum",
+          "remedy": "Kabelbaum inkl. aller Steckverbindungen prüfen, ggf. tauschen"
+        },
+        {
+          "text": "Messabweichung zu hoch. Luftmassenstromsensor verschmutzt",
+          "remedy": "Luftmassenstromsensor auf Verschmutzung prüfen"
+        },
+        {
+          "text": "Messbereich wird dauerhaft verlassen. Luftmassenstromsensor defekt",
+          "remedy": "Komplette Luftansaugrohr austauschen"
+        },
+        {
+          "text": "Leiterplatte defekt",
+          "remedy": "Leiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "L.016",
+      "meaning": "Flammenverlust bei Minimalleistung erkannt",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf, kann Prüfprogramme und Aktortests vorübergehend sperren",
+      "causes": [],
+      "remedies": [],
+      "page": "65"
+    },
+    {
+      "code": "L.022",
+      "meaning": "Umlaufwassermenge im Heizkreis zu gering",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf, kann Prüfprogramme und Aktortests vorübergehend sperren",
+      "causes": [],
+      "remedies": [],
+      "page": "65"
+    },
+    {
+      "code": "L.025",
+      "meaning": "Kaltwasser-Einlauffühler: Kurzschluss",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf, kann Prüfprogramme und Aktortests vorübergehend sperren",
+      "causes": [],
+      "remedies": [],
+      "page": "65"
+    },
+    {
+      "code": "L.032",
+      "meaning": "Volumenstromsensor defekt oder Signal unplausibel",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf, kann Prüfprogramme und Aktortests vorübergehend sperren",
+      "causes": [],
+      "remedies": [],
+      "page": "65"
+    },
+    {
+      "code": "L.095",
+      "meaning": "Schrittmotor des Gasventils am unteren Grenzwert (minimale Schrittzahl)",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf, kann Prüfprogramme und Aktortests vorübergehend sperren",
+      "causes": [],
+      "remedies": [],
+      "page": "65"
+    },
+    {
+      "code": "L.096",
+      "meaning": "Schrittmotor des Gasventils am oberen Grenzwert (maximale Schrittzahl)",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf, kann Prüfprogramme und Aktortests vorübergehend sperren",
+      "causes": [],
+      "remedies": [],
+      "page": "65"
+    },
+    {
+      "code": "L.097",
+      "meaning": "Luftzahl zu gering",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf, kann Prüfprogramme und Aktortests vorübergehend sperren",
+      "causes": [],
+      "remedies": [],
+      "page": "65"
+    },
+    {
+      "code": "L.105",
+      "meaning": "Gerät nicht korrekt entlüftet, Entlüftungsprogramm nicht erfolgreich abgeschlossen",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf, kann Prüfprogramme und Aktortests vorübergehend sperren",
+      "causes": [],
+      "remedies": [],
+      "page": "65"
+    },
+    {
+      "code": "L.144",
+      "meaning": "Ionisationssignal der Regelungselektrode zu niedrig, Driftadaption fehlgeschlagen",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf, kann Prüfprogramme und Aktortests vorübergehend sperren",
+      "causes": [],
+      "remedies": [],
+      "page": "65"
+    },
+    {
+      "code": "L.194",
+      "meaning": "Netzteil der Leiterplatte fehlerhaft",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf, kann Prüfprogramme und Aktortests vorübergehend sperren",
+      "causes": [],
+      "remedies": [],
+      "page": "65"
+    },
+    {
+      "code": "L.195",
+      "meaning": "Unterspannung der Stromversorgung",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf, kann Prüfprogramme und Aktortests vorübergehend sperren",
+      "causes": [],
+      "remedies": [],
+      "page": "65"
+    },
+    {
+      "code": "L.196",
+      "meaning": "Überspannung der Stromversorgung",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf, kann Prüfprogramme und Aktortests vorübergehend sperren",
+      "causes": [],
+      "remedies": [],
+      "page": "65"
+    },
+    {
+      "code": "L.319",
+      "meaning": "Internes Überströmventil blockiert",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf, kann Prüfprogramme und Aktortests vorübergehend sperren",
+      "causes": [],
+      "remedies": [],
+      "page": "65"
+    },
+    {
+      "code": "L.320",
+      "meaning": "Heizungspumpe blockiert, Gerät versucht sie zu entblockieren",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf, kann Prüfprogramme und Aktortests vorübergehend sperren",
+      "causes": [],
+      "remedies": [],
+      "page": "65"
+    },
+    {
+      "code": "L.322",
+      "meaning": "Pumpenelektronik überhitzt",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf, kann Prüfprogramme und Aktortests vorübergehend sperren",
+      "causes": [],
+      "remedies": [],
+      "page": "65"
+    },
+    {
+      "code": "L.343",
+      "meaning": "Luftmassenstromsensor liefert unplausibles Signal",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf, kann Prüfprogramme und Aktortests vorübergehend sperren",
+      "causes": [],
+      "remedies": [],
+      "page": "65"
+    }
+  ]
+}

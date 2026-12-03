@@ -1,0 +1,337 @@
+{
+  "id": "error-codes.windhager-logwin-2-infowin-touch",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Bedienungsanleitung InfoWIN Touch LogWIN2 Deluxe / LogWIN2 Edel (024383/02), 01/2026, S. 36–39",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Windhager",
+  "deviceType": "Holzvergaserkessel",
+  "series": [
+    "LogWIN2 Deluxe",
+    "LogWIN2 Edel"
+  ],
+  "controller": "InfoWIN Touch",
+  "validity": "Bedienungsanleitung für Softwarestand v3.4.x. Verweise auf Abbildungen und Kapitel sind hier weggelassen.",
+  "documents": [
+    {
+      "title": "Bedienungsanleitung InfoWIN Touch LogWIN2 Deluxe / LogWIN2 Edel",
+      "number": "024383/02",
+      "edition": "01/2026",
+      "url": "https://www.windhager.com/fileadmin/user_upload/BA_LogWIN_2_EDEL__DELUXE_InfoWIN_Touch.pdf",
+      "pages": "36–39"
+    }
+  ],
+  "codes": [
+    {
+      "code": "Info 511",
+      "meaning": "Volumenstromsensor fehlerhaft",
+      "causes": [],
+      "remedies": [
+        "Volumenstromsensor und Anschlüsse überprüfen",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "Info 512",
+      "meaning": "Wärmemengenzähler fehlerhaft",
+      "causes": [],
+      "remedies": [
+        "Wärmemengenzähler und Anschlüsse überprüfen",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "Info 578",
+      "meaning": "Saugzuggebläse beim Holzkessel gesperrt – Holzkessel nicht anheizen",
+      "causes": [],
+      "remedies": [
+        "Der Pelletskessel befindet sich momentan in einer Betriebsart, in der der Holzkessel nicht in Betrieb genommen werden darf"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "Fehler 226",
+      "meaning": "Keine Flammenbildung beim Zünden",
+      "causes": [],
+      "remedies": [
+        "Kein Brennstoff vor der Zündöffnung. Anheizvorgang nicht nach Anleitung durchgeführt. Meldung zurücksetzen",
+        "Zündöffnung in der Anzündtür oder beim Stehrost mit Asche verlegt, reinigen",
+        "Zündelement defekt, Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "Fehler 298",
+      "meaning": "Minimaltemperatur des Kessels wird nicht erreicht",
+      "causes": [],
+      "remedies": [
+        "Meldung zurücksetzen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "Fehler 309",
+      "meaning": "Rücklauffühler defekt",
+      "causes": [],
+      "remedies": [
+        "Fällt der Rücklauffühler aus (Unterbruch, Kurzschluss), wird der Fehler 309 angezeigt",
+        "Für die Mischerregelung wird die Kesseltemperatur -10 K statt der Rücklauftemperatur verwendet",
+        "Die Pumpenregelung und die anderen Funktionen bleiben gleich",
+        "Ist der Fehler behoben, z.B. Fühler defekt, Kabel unterbrochen oder falsche Einstellung bei Modulfunktionen, wird der Fehler zurückgesetzt",
+        "Er muss weder entriegelt, noch gespeichert werden"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "Fehler 338",
+      "meaning": "Kommunikation zum Staubabscheider unterbrochen",
+      "causes": [],
+      "remedies": [
+        "Verbindungskabel bzw. Steckverbindung zum Staubabscheider überprüfen, Meldung zurücksetzen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "Fehler 372",
+      "meaning": "Anheizauswertung: Brennkammertemperatur beim Anheizen zu gering",
+      "causes": [],
+      "remedies": [
+        "Mit zu nassem Holz und/oder Holz minderer Qualität angeheizt",
+        "Anheizvorgang nicht nach Anleitung durchgeführt",
+        "Meldung zurücksetzen"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "Fehler 375",
+      "meaning": "Anheizen bei zu hoher Kessel- bzw. Puffertemperatur",
+      "causes": [],
+      "remedies": [
+        "Für Wärmeabnahme sorgen (Handmischer öffnen, Regelung auf Wärmeanforderung/Heizbetrieb stellen)",
+        "Meldung zurücksetzen",
+        "Wichtig: Fordert die Regelung keine Wärme an (Absenkung) und ist der Boiler oder Pufferspeicher geladen, nicht anheizen!"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "Fehler 396",
+      "meaning": "Verkleidungstür offen",
+      "causes": [],
+      "remedies": [
+        "Verkleidungstür schließen"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "Alarm 001",
+      "meaning": "Primärluftklappe blockiert oder defekt",
+      "causes": [],
+      "remedies": [
+        "Die Primärluftklappe erreicht die Position nicht mehr",
+        "Primärluftklappenmotor oder Endschalter defekt",
+        "Meldung zurücksetzen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen",
+        "Primärluftklappenmotor oder Endschalter tauschen, Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "Alarm 003",
+      "meaning": "Sekundärluftklappe blockiert oder defekt",
+      "causes": [],
+      "remedies": [
+        "Die Sekundärluftklappe erreicht die Position nicht mehr",
+        "Sekundärluftklappenmotor oder Endschalter defekt",
+        "Meldung zurücksetzen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen",
+        "Sekundärluftklappenmotor oder Endschalter tauschen, Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "Alarm 017",
+      "meaning": "Saugzuggebläse steckt",
+      "causes": [],
+      "remedies": [
+        "Das Gebläserad steckt bzw. bewegt sich nicht",
+        "Gebläserad ist verschmutzt, reinigen. Meldung zurücksetzen",
+        "Gebläsestecker locker bzw. nicht eingerastet, Stecker fest zusammen stecken",
+        "Motor-Saugzuggebläse tauschen, Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "Alarm 018",
+      "meaning": "Saugzuggebläse läuft instabil",
+      "behavior": "Kessel geht in den Ausbrand",
+      "causes": [],
+      "remedies": [
+        "Die tatsächliche Drehzahl ist abweichend von der Soll-Drehzahl",
+        "Gebläserad ist verschmutzt, reinigen. Meldung zurücksetzen",
+        "Gebläsestecker locker bzw. nicht eingerastet, Stecker fest zusammen stecken",
+        "Motor-Saugzuggebläse tauschen, Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "Alarm 068",
+      "meaning": "Verkleidungstürschalter defekt",
+      "causes": [],
+      "remedies": [
+        "Kessel ausbrennen lassen, Fehler muss behoben werden",
+        "Nach dem Ausbrand: Verkleidungstür offen – Gebläse muss laufen",
+        "Verkleidungstür schließen und Anheizabbruch drücken – Gebläse muss stoppen",
+        "Ist das nicht der Fall:",
+        "Verkleidungstürschalter Schaltweg (hörbares Klicken) kontrollieren bzw. einstellen",
+        "Verkleidungstürschalter defekt, Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "Alarm 073",
+      "meaning": "Interne Spannungsversorgung defekt",
+      "causes": [],
+      "remedies": [
+        "Geräte-Sicherung defekt – kontrollieren und ggf. ersetzen",
+        "Meldung zurücksetzen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "Alarm 076",
+      "meaning": "Kesselfühler defekt",
+      "behavior": "Kessel geht in den Ausbrand",
+      "causes": [],
+      "remedies": [
+        "Meldung zurücksetzen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen",
+        "Kesselfühler tauschen, Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "Alarm 078",
+      "meaning": "Thermocontrolfühler defekt",
+      "behavior": "Kessel geht in den Ausbrand",
+      "causes": [],
+      "remedies": [
+        "Thermocontrolfühler ist zu kalt < 0 °C. Fühler anwärmen",
+        "Meldung zurücksetzen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen",
+        "Thermocontrolfühler tauschen, Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "Alarm 081",
+      "meaning": "Abgastemperaturfühler defekt",
+      "behavior": "Kessel geht in den Ausbrand",
+      "causes": [],
+      "remedies": [
+        "Abgastemperaturfühler tauschen, Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "Alarm 082",
+      "meaning": "Maximale Abgastemperatur überschritten",
+      "causes": [],
+      "remedies": [
+        "Kessel ist verschmutzt, reinigen",
+        "Meldung zurücksetzen",
+        "Abgastemperaturfühler beim Wärmetauscher tauschen, Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "Alarm 088",
+      "meaning": "O2-Sonde defekt",
+      "causes": [],
+      "remedies": [
+        "Meldung zurücksetzen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen",
+        "O2-Sonde tauschen, Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "Alarm 089",
+      "meaning": "Heizung der O2-Sonde defekt",
+      "causes": [],
+      "remedies": [
+        "Meldung zurücksetzen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen",
+        "O2-Sonde oder/und Trafo tauschen, Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "Alarm 090",
+      "meaning": "O2-Messwert außerhalb der Grenzwerte",
+      "causes": [],
+      "remedies": [
+        "Reinigungsdeckel oben bei Nachheizflächen undicht, Kontrolle ob dieser fest verschlossen ist",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "Alarm 133",
+      "meaning": "Abschaltung wegen Sicherheitstemperatur",
+      "behavior": "Kesseltemperatur ist über 90 °C, Kessel geht in den Ausbrand, Saugzuggebläse wird sofort ausgeschaltet",
+      "causes": [],
+      "remedies": [
+        "Wasserstand bzw. Druck in der Heizungsanlage kontrollieren – nachfüllen, entlüften",
+        "Luft in der Heizungsanlage – entlüften",
+        "Heizungspumpe- oder Boilerladepumpe steckt bzw. ist defekt – Pumpe anwerfen oder reparieren",
+        "Mischer für Rücklaufhochaltung überprüfen – entlüften",
+        "Nach Absinken der Kesselwassertemperatur unter 80 °C, Abdeckkappe entfernen, Entriegelungsknopf B7.1 des Sicherheitsthermostates fest drücken. Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "Alarm 144",
+      "meaning": "Sicherheitseinrichtung unterbrochen",
+      "causes": [],
+      "remedies": [
+        "Sicherheitstemperaturbegrenzer oder externe Sicherheitseinrichtung hat ausgelöst",
+        "Wasserstand bzw. Druck in der Heizungsanlage kontrollieren – nachfüllen, entlüften",
+        "Luft in der Heizungsanlage – entlüften",
+        "Heizungspumpe- oder Boilerladepumpe steckt bzw. ist defekt – Pumpe anwerfen oder reparieren",
+        "Externe Sicherheitseinrichtung (z.B. Wassermangelsicherung usw.) kontrollieren",
+        "Nach Absinken der Kesselwassertemperatur unter 80 °C, Abdeckung hinten nehmen, Abdeckkappe entfernen, Entriegelungsknopf des Sicherheitstemperaturbegrenzers fest drücken. Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "Alarm 155",
+      "meaning": "Wassermangelsicherung hat angesprochen",
+      "causes": [],
+      "remedies": [
+        "Wasserstand bzw. Druck in der Heizungsanlage kontrollieren – nachfüllen, entlüften",
+        "Externe Sicherheitseinrichtung (z.B. Wassermangelsicherung usw.) kontrollieren",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "Alarm 187",
+      "meaning": "Keine Kommunikation mit dem Feuerungsautomaten",
+      "causes": [],
+      "remedies": [
+        "Verbindungskabel bzw. Steckverbindung InfoWIN Touch zu Feuerungsautomat überprüfen, Meldung zurücksetzen. Windhager-Kundendienst oder Heizungsfachmann verständigen",
+        "Feuerungsautomat „binden“. Meldung zurücksetzen. Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "39"
+    }
+  ]
+}

@@ -1,0 +1,593 @@
+{
+  "id": "error-codes.viessmann-vitocal-200-a-awci-kaeltekreisregler-2",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Serviceanleitung Vitotronic 200, Typ WO1C (5841005 DE), 9/2020, S. 161–165",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Viessmann",
+  "deviceType": "Luft/Wasser-Wärmepumpe",
+  "series": [
+    "Vitocal 200-A Typ AWCI-AC 201.A (Innenaufstellung, Monoblock)"
+  ],
+  "controller": "Kältekreisregler [2] (Vitotronic 200, Typ WO1C)",
+  "validity": "Serviceanleitung 5841005 DE, Ausgabe 9/2020. Die Datei stammt aus der Viessmann-Community (Anhang eines Forenbeitrags). Codes aus der Meldungshistorie des Kältekreisreglers („Diagnose“ → „Kältekreis“ → „Meldungshistorie“), nicht die Meldungen der Wärmepumpenregelung. Meldungsart am Anfang des Verhaltens: „Störung“ (S) erscheint an der Wärmepumpenregelung als „05 Kältekreis“, „Hinweis“ (H) als „07 Kältekreis“; ohne Angabe = im Original „―“. „Experte“ in der Anleitung: von Viessmann zertifizierter Heizungsfachbetrieb für Wärmepumpen; einige Störungen darf nur er beheben. Code 12 verweist im Original auf „80“ bis „93“, die Tabelle geht aber bis „98“.",
+  "documents": [
+    {
+      "title": "Serviceanleitung Vitotronic 200, Typ WO1C, Wärmepumpenregelung",
+      "number": "5841005 DE",
+      "edition": "9/2020",
+      "url": "https://community.viessmann.de/viessmann/attachments/viessmann/customers-heatpump-hybrid/33274/1/Vitotronic%20200%20WO1C_2020.PDF",
+      "pages": "161–165"
+    }
+  ],
+  "codes": [
+    {
+      "code": "00",
+      "meaning": "Keine Meldung",
+      "causes": [],
+      "remedies": [],
+      "page": "161"
+    },
+    {
+      "code": "01",
+      "meaning": "Lufteintrittstemperaturfühler: Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Betrieb mit Rücklauftemperatur Primärkreis plus 3 K",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (Pt500A) am Sensoranschluss der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [2]“)"
+      ],
+      "page": "161"
+    },
+    {
+      "code": "02",
+      "meaning": "Luftaustrittstemperaturfühler: Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Betrieb mit Vorlauftemperatur Primärkreis minus 2 K",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (Pt500A) am Sensoranschluss der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [2]“)"
+      ],
+      "page": "161"
+    },
+    {
+      "code": "03",
+      "meaning": "Sauggastemperaturfühler: Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (Pt500A) am Sensoranschluss der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [2]“)"
+      ],
+      "page": "161"
+    },
+    {
+      "code": "04",
+      "meaning": "Heißgastemperaturfühler: Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Verdichter bleibt in Betrieb, Energiebilanz wird nicht korrekt berechnet",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (Pt500A) am Sensoranschluss der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [2]“)"
+      ],
+      "page": "161"
+    },
+    {
+      "code": "05",
+      "meaning": "Hochdrucksensor: Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Verdichter bleibt in Betrieb, Energiebilanz wird nicht korrekt berechnet",
+      "causes": [],
+      "remedies": [
+        "Spannung am Anschluss des Hochdrucksensors messen (Plan „EEV-Leiterplatte [2]“): 0,5 V = 0 bar, 4,5 V = max. Druck laut Sensoraufdruck"
+      ],
+      "page": "161"
+    },
+    {
+      "code": "06",
+      "meaning": "Flüssiggastemperaturfühler 1 (vor EEV): Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Verdichter bleibt in Betrieb, Energiebilanz wird nicht korrekt berechnet",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (Pt500A) am Sensoranschluss der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [2]“)"
+      ],
+      "page": "161"
+    },
+    {
+      "code": "07",
+      "meaning": "Flüssiggastemperaturfühler 2 (nach EEV): Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Verdichter bleibt in Betrieb, Energiebilanz wird nicht korrekt berechnet",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (Pt500A) am Sensoranschluss der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [2]“)"
+      ],
+      "page": "161"
+    },
+    {
+      "code": "08",
+      "meaning": "Rücklauftemperaturfühler Sekundärkreis: Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Betrieb mit Vorlauftemperatur Sekundärkreis minus 5 K",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (Pt500A) am Sensoranschluss der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [2]“)"
+      ],
+      "page": "161"
+    },
+    {
+      "code": "09",
+      "meaning": "Verdampfertemperaturfühler: Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Verdichter kann sich wegen geänderter Kältekreisbedingungen ausschalten",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (Pt500A) am Sensoranschluss der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [2]“)"
+      ],
+      "page": "161"
+    },
+    {
+      "code": "0A",
+      "meaning": "Niederdrucksensor: Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Spannung am Anschluss des Niederdrucksensors messen (Plan „EEV-Leiterplatte [2]“): 0,5 V = 0 bar, 4,5 V = max. Druck laut Sensoraufdruck"
+      ],
+      "page": "161"
+    },
+    {
+      "code": "10",
+      "meaning": "Verdichter hat sich ausgeschaltet",
+      "behavior": "Hinweis",
+      "causes": [],
+      "remedies": [
+        "Keine Maßnahme erforderlich"
+      ],
+      "page": "161"
+    },
+    {
+      "code": "11",
+      "meaning": "Verdichter hat sich ausgeschaltet",
+      "behavior": "Hinweis",
+      "causes": [],
+      "remedies": [
+        "Keine Maßnahme erforderlich"
+      ],
+      "page": "161"
+    },
+    {
+      "code": "12",
+      "meaning": "Inverter gestört (allgemeine Meldung)",
+      "behavior": "Abhängig von weiteren Meldungen",
+      "causes": [],
+      "remedies": [
+        "Weitere Meldungen zum Inverter beachten (Meldungscode „80“ bis „93“)"
+      ],
+      "page": "161"
+    },
+    {
+      "code": "15",
+      "meaning": "Inverter und Verdichter passen nicht zusammen",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Prüfen, ob der Codierstecker zur Wärmepumpe passt (Abfrage über „Systeminformation“)"
+      ],
+      "page": "161"
+    },
+    {
+      "code": "1A",
+      "meaning": "Sicherheitskette unterbrochen, Verdichter gesperrt",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Sicherheitskette prüfen (Anschluss- und Verdrahtungsplan)",
+        "Stecker für Ansteuerung Verdichter auf der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [2]“)"
+      ],
+      "page": "162"
+    },
+    {
+      "code": "20",
+      "meaning": "Verflüssigungsdruck zu hoch (Regelhochdruck)",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Vorgehen wie bei Meldung „D4 Regelhochdruck“ der Wärmepumpenregelung"
+      ],
+      "page": "162"
+    },
+    {
+      "code": "21",
+      "meaning": "Verdampfungsdruck zu gering (Niederdruckstörung)",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Vorgehen wie bei Meldung „D3 Niederdruck“ der Wärmepumpenregelung"
+      ],
+      "page": "162"
+    },
+    {
+      "code": "26",
+      "meaning": "Max. Dauer für Abtauen überschritten",
+      "behavior": "Hinweis: Abtauen wird vorzeitig beendet",
+      "causes": [],
+      "remedies": [
+        "Parameter „Verdampfertemperatur für Abtauende 5010“ prüfen, bei Bedarf Auslieferungszustand herstellen",
+        "Funktion des 4-Wege-Umschaltventils im „Aktorentest“ prüfen",
+        "Bleibt die Störung bestehen: „Experten“ informieren"
+      ],
+      "page": "162"
+    },
+    {
+      "code": "27",
+      "meaning": "Verdichtungsverhältnis zu hoch",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Hoch- und Niederdrucksensor prüfen, siehe Meldungscodes „05“ und „0A“",
+        "Drucksensoren in Ordnung und Störung besteht weiter: Lage des Betriebspunkts prüfen („Verdichterlauffeld“, „Verdichterlaufpfad“)",
+        "Bei Bedarf Speichertemperatur-Sollwert niedriger einstellen"
+      ],
+      "page": "162"
+    },
+    {
+      "code": "28",
+      "meaning": "Max. Hochdruck (so im Original, ohne „überschritten“)",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Parameter Verdichter („5xxx“) durch „Experten“ prüfen lassen",
+        "Bei Bedarf Speichertemperatur-Sollwert niedriger einstellen"
+      ],
+      "page": "162"
+    },
+    {
+      "code": "2A",
+      "meaning": "Stromaufnahme des Inverters zu hoch",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)"
+      ],
+      "page": "162"
+    },
+    {
+      "code": "2B",
+      "meaning": "Max. Sauggasdruck überschritten",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Kältemittelmenge prüfen, bei Bedarf anpassen",
+        "Bleibt die Störung bestehen: „Experten“ informieren"
+      ],
+      "page": "162"
+    },
+    {
+      "code": "2C",
+      "meaning": "Min. Druckdifferenz zwischen Hoch- und Niederdruckseite nicht erreicht",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Hoch- und Niederdrucksensor prüfen, siehe Meldungscodes „05“ und „0A“",
+        "Drucksensoren in Ordnung und Störung besteht weiter: elektrische Anschlüsse am Inverter prüfen",
+        "Prüfen, ob der Verdichter nach dem Einschalten mit konstanter Drehzahl läuft („Kältekreisregler [2]“), Verdichter bei Bedarf tauschen"
+      ],
+      "page": "162"
+    },
+    {
+      "code": "2D",
+      "meaning": "Verdichtungsverhältnis zu gering",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Hoch- und Niederdrucksensor prüfen, siehe Meldungscodes „05“ und „0A“",
+        "Drucksensoren in Ordnung und Störung besteht weiter: elektrische Anschlüsse am Inverter prüfen",
+        "Prüfen, ob der Verdichter nach dem Einschalten mit konstanter Drehzahl läuft („Kältekreisregler [2]“), Verdichter bei Bedarf tauschen"
+      ],
+      "page": "162"
+    },
+    {
+      "code": "2E",
+      "meaning": "Min. erforderlicher Hochdruck unterschritten",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Hochdrucksensor prüfen, siehe Meldungscode „05“",
+        "Kältemittelmenge prüfen, bei Bedarf anpassen"
+      ],
+      "page": "163"
+    },
+    {
+      "code": "2F",
+      "meaning": "Min. erforderlicher Verdampfungsdruck unterschritten",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Niederdrucksensor prüfen, siehe Meldungscode „0A“",
+        "Kältemittelmenge prüfen, bei Bedarf anpassen"
+      ],
+      "page": "163"
+    },
+    {
+      "code": "30",
+      "meaning": "Betriebspunkt länger als die max. Dauer außerhalb der Verdichtereinsatzgrenzen",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Lage des Betriebspunkts prüfen („Verdichterlauffeld“, „Verdichterlaufpfad“)",
+        "Bleibt die Störung bestehen: „Experten“ informieren"
+      ],
+      "page": "163"
+    },
+    {
+      "code": "36",
+      "meaning": "Min. Druckdifferenz zwischen Hoch- und Niederdruckseite vor dem Verdichterstart überschritten",
+      "behavior": "Hinweis: Verdichter geht nicht in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Hoch- und Niederdrucksensor prüfen, siehe Meldungscodes „05“ und „0A“",
+        "Volumenstrom im Sekundärkreis und Sekundärpumpe prüfen",
+        "Druckausgleich zwischen Hoch- und Niederdruckseite herbeiführen, dazu 4-Wege-Umschaltventil mit „Aktorentest“ schalten"
+      ],
+      "page": "163"
+    },
+    {
+      "code": "48",
+      "meaning": "Überhitzung des Sauggases zu gering",
+      "behavior": "Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Prüfen, ob der richtige Codierstecker eingesetzt ist (Abfrage über „Systeminformation“)",
+        "Bei mehrmaligem Auftreten Kältekreis durch einen Kältetechniker prüfen lassen"
+      ],
+      "page": "163"
+    },
+    {
+      "code": "49",
+      "meaning": "Max. Betriebsdruck Verdampfer (MOP) erreicht, Umschaltung von Überhitzungs- auf Druckregelung des Sauggases",
+      "behavior": "Verdichter bleibt in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Keine Maßnahme erforderlich"
+      ],
+      "page": "163"
+    },
+    {
+      "code": "4A",
+      "meaning": "Verdampfungstemperatur zu niedrig",
+      "behavior": "Verdichter bleibt in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Ventilator prüfen",
+        "Verdampfer auf Eisbildung prüfen",
+        "Verdampfertemperaturfühler prüfen, siehe Meldungscode „09“"
+      ],
+      "page": "163"
+    },
+    {
+      "code": "80",
+      "meaning": "Max. Verdichterstrom überschritten",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)"
+      ],
+      "page": "163"
+    },
+    {
+      "code": "81",
+      "meaning": "Max. Verdichterleistung überschritten",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)"
+      ],
+      "page": "163"
+    },
+    {
+      "code": "82",
+      "meaning": "Netzspannung zu hoch",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Netzspannung an den Netzanschlussklemmen messen; zu hoch (+10 %): Ursache mit dem Energieversorger klären"
+      ],
+      "page": "163"
+    },
+    {
+      "code": "83",
+      "meaning": "Netzspannung zu niedrig",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Netzspannung an den Netzanschlussklemmen messen; zu niedrig (–10 %): Ursache mit dem Energieversorger klären"
+      ],
+      "page": "163"
+    },
+    {
+      "code": "84",
+      "meaning": "Temperatur am Inverter zu hoch",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Lüfter am Kühlkörper des Inverters prüfen",
+        "Bei Bedarf Inverter tauschen"
+      ],
+      "page": "163"
+    },
+    {
+      "code": "85",
+      "meaning": "Temperatur am Inverter wegen zu geringer Außentemperatur zu niedrig",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Keine Maßnahme erforderlich"
+      ],
+      "page": "164"
+    },
+    {
+      "code": "86",
+      "meaning": "Stromaufnahme des Inverters zu hoch",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)"
+      ],
+      "page": "164"
+    },
+    {
+      "code": "87",
+      "meaning": "Temperatur am Verdichtermotor zu hoch",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Wicklungswiderstand am Verdichter messen, alle Wicklungen müssen ähnliche Werte haben",
+        "Verdichter bei Bedarf tauschen"
+      ],
+      "page": "164"
+    },
+    {
+      "code": "88",
+      "meaning": "Verdichterantrieb gestört",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)",
+        "Bei Bedarf Verdichter und/oder Inverter tauschen"
+      ],
+      "page": "164"
+    },
+    {
+      "code": "89",
+      "meaning": "Interne Störung des Inverters",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Inverter tauschen"
+      ],
+      "page": "164"
+    },
+    {
+      "code": "8A",
+      "meaning": "Interne Störung des Inverters",
+      "behavior": "Störung: Verdichter wird ausgeschaltet oder läuft weiter",
+      "causes": [],
+      "remedies": [
+        "Bei mehrmaligem Auftreten Inverter tauschen"
+      ],
+      "page": "164"
+    },
+    {
+      "code": "8B",
+      "meaning": "Interne Störung des Inverters",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Spule am Inverter prüfen, bei Bedarf tauschen (Plan „EEV-Leiterplatte [2]“)",
+        "Bei Bedarf Inverter tauschen"
+      ],
+      "page": "164"
+    },
+    {
+      "code": "8C",
+      "meaning": "Kommunikationsfehler",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Inverter spannungsfrei schalten, danach Spannungsversorgung wiederherstellen",
+        "Bleibt die Störung bestehen: Inverter tauschen"
+      ],
+      "page": "164"
+    },
+    {
+      "code": "8D",
+      "meaning": "Temperaturfühler Inverter: Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Inverter tauschen"
+      ],
+      "page": "164"
+    },
+    {
+      "code": "8E",
+      "meaning": "Funktion „Autotuning“ deaktiviert",
+      "behavior": "Hinweis: Verdichter bleibt in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)",
+        "Bei Bedarf Verdichter und/oder Inverter tauschen"
+      ],
+      "page": "164"
+    },
+    {
+      "code": "8F",
+      "meaning": "Verdichterantrieb deaktiviert",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Brücken am Inverter prüfen, Klemmen 4 bis 10; Anschluss- und Verdrahtungsplan der Wärmepumpe beachten (Plan „EEV-Leiterplatte [2]“)",
+        "Bei Bedarf Inverter tauschen"
+      ],
+      "page": "164"
+    },
+    {
+      "code": "90",
+      "meaning": "Ansteuerung des Verdichters gestört",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Verbindungsleitung Inverter – Verdichter prüfen (Plan „EEV-Leiterplatte [2]“)",
+        "Achtung: Ein falsches Drehfeld zerstört den Verdichter. Beim Austausch der Verbindungsleitung auf phasenrichtigen Anschluss achten"
+      ],
+      "page": "165"
+    },
+    {
+      "code": "91",
+      "meaning": "Lüfter am Kühlkörper des Inverters gestört",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Lüfter am Kühlkörper des Inverters prüfen, bei Bedarf reinigen (Plan „EEV-Leiterplatte [2]“)"
+      ],
+      "page": "165"
+    },
+    {
+      "code": "92",
+      "meaning": "Verdichter erreicht den Drehzahl-Sollwert nicht",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Prüfen, ob der richtige Codierstecker eingesetzt ist",
+        "Bei mehrmaligem Auftreten Kältekreis durch einen Kältetechniker prüfen lassen"
+      ],
+      "page": "165"
+    },
+    {
+      "code": "93",
+      "meaning": "Verdichterantrieb gestört",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)",
+        "Bei Bedarf Verdichter und/oder Inverter tauschen"
+      ],
+      "page": "165"
+    },
+    {
+      "code": "94",
+      "meaning": "Kommunikation mit dem Inverter gestört",
+      "behavior": "Störung: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Inverter spannungsfrei schalten, danach Spannungsversorgung wiederherstellen",
+        "Bleibt die Störung bestehen: Inverter tauschen"
+      ],
+      "page": "165"
+    },
+    {
+      "code": "98",
+      "meaning": "Stromdifferenz der einzelnen Phasen zu hoch (> 5 A)",
+      "behavior": "Hinweis: Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Inverter tauschen"
+      ],
+      "page": "165"
+    }
+  ]
+}

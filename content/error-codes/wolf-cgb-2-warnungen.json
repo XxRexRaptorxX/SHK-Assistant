@@ -1,0 +1,268 @@
+{
+  "id": "error-codes.wolf-cgb-2-warnungen",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Betriebsanleitung für die Fachkraft Gasbrennwerttherme CGB-2-14, CGB-2K-20/-24 (3063421_202405), 05/2024, S. 103–104",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Wolf",
+  "deviceType": "Gas-Brennwerttherme",
+  "series": [
+    "CGB-2-14 (Heiztherme)",
+    "CGB-2K-20, CGB-2K-24 (Kombitherme)"
+  ],
+  "controller": "Warnungen · Regelungsplatine HCM-2, Platine GBC-e; Anzeige im Anzeigemodul AM oder Bedienmodul BM-2",
+  "validity": "Warnmeldungen aus der Betriebsanleitung für die Fachkraft 3063421_202405 (05/2024). Warnungen müssen nicht quittiert werden und schalten das Gerät nicht sofort ab; die Ursache sollte trotzdem behoben werden. Gleiche Nummern wie bei den Störungen haben hier eine eigene Bedeutung.",
+  "documents": [
+    {
+      "title": "Betriebsanleitung für die Fachkraft Gasbrennwerttherme CGB-2-14, CGB-2K-20/-24",
+      "number": "3063421_202405",
+      "edition": "05/2024",
+      "url": "https://www.immotecshop24.de/mediafiles/anleitung_prospekte/wolf/cgb-2-14-2k-20-24-be.pdf",
+      "pages": "103–104"
+    }
+  ],
+  "codes": [
+    {
+      "code": "1",
+      "meaning": "Warnung: Feuerungsautomat wurde gewechselt",
+      "causes": [
+        {
+          "text": "Regelungsplatine hat einen Wechsel des Feuerungsautomaten erkannt"
+        }
+      ],
+      "remedies": [
+        "Sicherstellen, dass der passende Parameterstecker aufgesteckt ist",
+        "Geräte-Parametereinstellung prüfen"
+      ],
+      "page": "103"
+    },
+    {
+      "code": "2",
+      "meaning": "Warnung: Wasserdruck unter der Warngrenze",
+      "causes": [
+        {
+          "text": "Wasserdruck unter die Warngrenze gefallen"
+        }
+      ],
+      "remedies": [
+        "Anlagendruck prüfen",
+        "Sensor prüfen"
+      ],
+      "page": "103"
+    },
+    {
+      "code": "3",
+      "meaning": "Warnung: Parameter neu ausgelesen (anderer Parameterstecker, Parameter auf Werkseinstellung)",
+      "causes": [
+        {
+          "text": "Anderer Parameterstecker aufgesteckt, alle Parameter wurden auf Werkseinstellung zurückgesetzt"
+        },
+        {
+          "text": "Platine HCM-2 oder GBC-e gewechselt"
+        }
+      ],
+      "remedies": [
+        "Sicherstellen, dass der passende Parameterstecker aufgesteckt ist",
+        "Geräte-Parametereinstellung prüfen"
+      ],
+      "page": "103"
+    },
+    {
+      "code": "4",
+      "meaning": "Warnung: beim letzten Brennerstart keine Flamme erkannt",
+      "causes": [
+        {
+          "text": "Beim letzten Startversuch keine Flamme erkannt"
+        }
+      ],
+      "remedies": [
+        "Weitere Startversuche abwarten",
+        "Zündelektrode und Zündtrafo prüfen",
+        "Überwachungselektrode prüfen",
+        "Gasanschlussdruck prüfen"
+      ],
+      "page": "103"
+    },
+    {
+      "code": "5",
+      "meaning": "Warnung: Flammenausfall während der Stabilisierungszeit bzw. nach der Sicherheitszeit",
+      "causes": [
+        {
+          "text": "Flammenausfall im Betrieb"
+        }
+      ],
+      "remedies": [
+        "Überwachungselektrode prüfen bzw. tauschen",
+        "Abgasweg auf Verstopfung prüfen",
+        "Kondensatablauf auf Verstopfung prüfen",
+        "Gasanschlussdruck prüfen"
+      ],
+      "page": "103"
+    },
+    {
+      "code": "24",
+      "meaning": "Warnung: Gebläse erreicht Soll-Drehzahl bzw. Stillstand nicht",
+      "causes": [
+        {
+          "text": "Gebläsedrehzahl erreicht Solldrehzahl bzw. Stillstand nicht"
+        }
+      ],
+      "remedies": [
+        "Abgassystem prüfen",
+        "PWM- und Netzzuleitung zum Gebläse prüfen",
+        "Verbindung zwischen GBC-e und HCM-2 prüfen"
+      ],
+      "page": "103"
+    },
+    {
+      "code": "43",
+      "meaning": "Warnung: sehr viele Brennerstarts",
+      "causes": [
+        {
+          "text": "Anzahl der Brennerstarts sehr hoch"
+        }
+      ],
+      "remedies": [
+        "Wärmeabnahme zu gering: Für ausreichend Wärmeabnahme sorgen (Heizkörper öffnen)",
+        "Brennertaktsperre höherstellen HG09"
+      ],
+      "page": "103"
+    },
+    {
+      "code": "53",
+      "meaning": "Warnung: Regelabweichung der Ionisationsregelung",
+      "causes": [
+        {
+          "text": "Gasarmatur defekt"
+        },
+        {
+          "text": "Gasanschlussdruck außerhalb Sollbereichs"
+        },
+        {
+          "text": "Ionisationselektrode korrodiert/verbogen"
+        },
+        {
+          "text": "Stromregler auf GBC-e defekt"
+        },
+        {
+          "text": "Spannungsversorgung Gasarmatur defekt"
+        },
+        {
+          "text": "Erdung des Brenners defekt"
+        }
+      ],
+      "remedies": [
+        "Gasarmatur: Kabel, Stecker, Spannungsversorgung und Ansteuerung prüfen",
+        "Gasdruck: Gasanschlussdruck prüfen (Fließdruck), falls i.O",
+        "Ionisationselektrode: Zustand der Elektrode prüfen, ggf. reinigen oder austauschen; Abstand und Position einstellen oder ggf. austauschen"
+      ],
+      "page": "103"
+    },
+    {
+      "code": "54",
+      "meaning": "Warnung: Aktoren im Gas-Luft-Verbund",
+      "causes": [
+        {
+          "text": "Abgasrezirkulation"
+        },
+        {
+          "text": "Falsche Einstellung Gasart"
+        },
+        {
+          "text": "Falsche Gasdrosselblende"
+        },
+        {
+          "text": "Gasarmatur defekt"
+        },
+        {
+          "text": "Gebläse defekt"
+        }
+      ],
+      "remedies": [
+        "Abgasrezirkulation: Abgasweg im Gerät und außerhalb prüfen (undicht, blockiert, verstopft); Windeinfluss prüfen",
+        "Einstellung Gasart",
+        "Gasarten Einstellung an der Gasarmatur und am AM/BM prüfen",
+        "Gasdrosselblende: Gasventilhalter demontieren; Prüfen ob die richtige Gasdrosselblende montiert ist; CGB-2-20/24: blau CGB-2-14: schwarz",
+        "Gasarmatur: Kabel, Stecker, Spannungsversorgung und Ansteuerung prüfen, bei Armaturen defekt ggf. tauschen",
+        "Gebläse: auf Lagerschaden prüfen; Kabel, Steckerverbindungen, Spannungsversorgung und Ansteuerung prüfen; Falls Gebläse defekt, tauschen"
+      ],
+      "page": "104"
+    },
+    {
+      "code": "55",
+      "meaning": "Warnung: Systemfehler Gas-Luft-Verbund (interne Plausibilitätsprüfung)",
+      "causes": [
+        {
+          "text": "Interne Plausibilitätsprüfung der GBC-e fehlgeschlagen"
+        }
+      ],
+      "remedies": [
+        "Systemfehler: Prüfen ob starkes elektromagnetisches Störfeld in der Umgebung; Netz Ein/Aus und ggf. entstören"
+      ],
+      "page": "104"
+    },
+    {
+      "code": "58",
+      "meaning": "Warnung: Kalibrierung nicht möglich (Zeitüberschreitung)",
+      "causes": [
+        {
+          "text": "Das Heizgerät kann die Kalibration nicht durchführen"
+        },
+        {
+          "text": "Abgasrezirkulation"
+        },
+        {
+          "text": "Gebläse defekt"
+        },
+        {
+          "text": "Wärmeabnahme zu gering"
+        }
+      ],
+      "remedies": [
+        "Abgasrezirkulation: Abgasweg im Gerät und außerhalb prüfen (undicht, blockiert, verstopft)",
+        "Gebläse: Prüfen ob Gebläse und dessen elektrische Verbindungen intakt sind",
+        "Wärmeabnahme zu gering: - Für ausreichend Wärmeabnahme sorgen, Heizkreise öffnen",
+        "Kontrolle IO-Elektrode"
+      ],
+      "page": "104"
+    },
+    {
+      "code": "68",
+      "meaning": "Warnung: unzulässiger Kennlinien-Offset der Gasarmatur",
+      "causes": [
+        {
+          "text": "Unzulässiger Kennlinien-Offset der Gasarmatur"
+        },
+        {
+          "text": "EEPROM-Wert fehlerhaft"
+        },
+        {
+          "text": "Gasarmatur defekt"
+        }
+      ],
+      "remedies": [
+        "Fehlerhafter EEPROM-Wert: Parameterstecker tauschen",
+        "Kabel und Steckverbindung prüfen; i. O. und keine Funktion: Gasarmatur tauschen"
+      ],
+      "page": "104"
+    },
+    {
+      "code": "69",
+      "meaning": "Warnung: Adaption nicht durchführbar",
+      "causes": [
+        {
+          "text": "Gebläse defekt (kein stabiler Zustand bei Minimalleistung)"
+        },
+        {
+          "text": "Starker Windeinfluss"
+        }
+      ],
+      "remedies": [
+        "Wind: Warnung kann bei starkem Wind auftreten",
+        "Gebläse prüfen, wenn die Warnung häufig auftritt"
+      ],
+      "page": "104"
+    }
+  ]
+}

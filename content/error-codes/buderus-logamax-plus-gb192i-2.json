@@ -1,0 +1,946 @@
+{
+  "id": "error-codes.buderus-logamax-plus-gb192i-2",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Installations- und Wartungsanleitung Logamax plus GB192i.2 (6721831082), 2023/04, S. 41–46",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Buderus",
+  "deviceType": "Gas-Brennwertgerät (Wandgerät)",
+  "series": [
+    "Logamax plus GB192i.2: GB(H)192i.2-15 (W) H, GB(H)192i.2-25 (W) H, GB192i.2-30 T40S H, GB(H)192i.2-35 (W) H, GB192i.2-50 W H"
+  ],
+  "controller": "Steuergerät/Feuerungsautomat mit Display; Anzeige als „--/Störungs-Code“, z. B. „--/224“",
+  "validity": "Installations- und Wartungsanleitung 6721831082 (2023/04). Die Datei stammt von einem Händler-Server, nicht direkt von Buderus.",
+  "documents": [
+    {
+      "title": "Installations- und Wartungsanleitung Logamax plus GB192i.2",
+      "number": "6721831082",
+      "edition": "2023/04",
+      "url": "https://www.intec-heizung.de/media/pdf/36/5d/c7/Buderus-Logamax-plus-GB192i-2-15-H-Installations-und-Wartungsanleitung.pdf",
+      "pages": "41–46"
+    }
+  ],
+  "codes": [
+    {
+      "code": "200",
+      "meaning": "Wärmeerzeuger im Heizbetrieb",
+      "behavior": "Störungsklasse O: Betriebs-Code, normaler Betriebszustand",
+      "causes": [],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "201",
+      "meaning": "Wärmeerzeuger im Warmwasserbetrieb",
+      "behavior": "Störungsklasse O: Betriebs-Code, normaler Betriebszustand",
+      "causes": [],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "202",
+      "meaning": "Schaltoptimierungsprogramm aktiv",
+      "behavior": "Störungsklasse O: Betriebs-Code, normaler Betriebszustand",
+      "causes": [],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "203",
+      "meaning": "Betriebsbereit, kein Wärmebedarf",
+      "behavior": "Störungsklasse O: Betriebs-Code, normaler Betriebszustand",
+      "causes": [],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "204",
+      "meaning": "Heizwassertemperatur höher als Sollwert",
+      "behavior": "Störungsklasse O: Betriebs-Code, normaler Betriebszustand",
+      "causes": [],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "208",
+      "meaning": "Wärmeanforderung durch Abgastest",
+      "behavior": "Störungsklasse O: Betriebs-Code, normaler Betriebszustand",
+      "causes": [],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "214",
+      "meaning": "Gebläse wird in der Sicherheitszeit abgeschaltet",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Anschlussstecker am Gebläse überprüfen",
+        "Anschlusskabel zum Gebläse überprüfen"
+      ],
+      "page": "41"
+    },
+    {
+      "code": "224",
+      "meaning": "Sicherheitstemperaturbegrenzer hat ausgelöst",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Heizkreis: Umlauf des Heizwassers sicherstellen",
+        "Heizkreis: geschlossenes Ventil öffnen",
+        "Heizkreis: Wasser bis zum Vorgabedruck nachfüllen",
+        "Heizkreis: Anschlussstecker am Wärmeblock-Temperaturbegrenzer korrekt aufstecken",
+        "Heizkreis: Wärmeblock-Temperaturbegrenzer prüfen, ggf. ersetzen",
+        "Trinkwasserkreis: Umlauf des Trinkwassers im Speicherkreis sicherstellen"
+      ],
+      "page": "41"
+    },
+    {
+      "code": "227",
+      "meaning": "Kein Flammensignal nach der Zündung",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Hauptabsperreinrichtung öffnen",
+        "Geräteabsperrhahn öffnen",
+        "Spannungsversorgung des Geräts unterbrechen und Gasleitung überprüfen",
+        "Anschlussdruck der Gasleitung prüfen",
+        "Brennerfunktion prüfen, ggf. Brenner einstellen",
+        "CO2-Gehalt der Verbrennungsluft prüfen, ggf. einstellen",
+        "Schutzleiteranschluss (PE) im Schaltkasten herstellen",
+        "Funktionstest für Zündung durchführen",
+        "Funktionstest für Ionisation durchführen",
+        "Anschlussstecker der Ionisationsstrecke und Zündstrecke korrekt aufstecken",
+        "Anschlussstecker der Gasarmatur korrekt aufstecken",
+        "Kondensatablauf prüfen",
+        "Abgasseite des Wärmetauschers auf Verschmutzung prüfen",
+        "Ionisationselektrode prüfen, ggf. ersetzen",
+        "Zündelektrode prüfen, ggf. ersetzen",
+        "Anschlusskabel zur Zündelektrode prüfen, ggf. ersetzen",
+        "Anschlusskabel zur Ionisationselektrode prüfen, ggf. ersetzen",
+        "Gasarmatur prüfen, ggf. ersetzen",
+        "Steuergerät/Feuerungsautomat prüfen, ggf. ersetzen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "228",
+      "meaning": "Flammensignal, obwohl keine Flamme vorhanden ist",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Ionisationskabel prüfen, ggf. ersetzen",
+        "Elektroden-Set prüfen, ggf. ersetzen",
+        "Steuergerät ersetzen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "229",
+      "meaning": "Flamme im Brennerbetrieb ausgefallen",
+      "behavior": "Störungsklasse B: blockierende Störung, Anlage läuft selbstständig wieder an, sobald die Störung weg ist",
+      "causes": [],
+      "remedies": [
+        "Hauptabsperreinrichtung öffnen",
+        "Geräteabsperrhahn öffnen",
+        "Gerät stilllegen und Gasleitung überprüfen",
+        "Signalauswertung auf Leiterplatte defekt",
+        "Ionisationselektrode austauschen",
+        "Schutzleiteranschluss (PE) im Stchaltkasten herstellen",
+        "Zündkabel austauschen",
+        "Anschlusskabel zur Ionisationselektrode austauschen",
+        "Gasarmatur austauschen",
+        "Brenner korrekt einstellen oder Brennerdüsen austauschen",
+        "Brenner bei minimaler Nennbelastung einstellen",
+        "Abgasanlage umbauen",
+        "Verbrennungsluftverbund zu klein oder zu geringe Größe der Lüftungsöffnung",
+        "Wärmeblock abgasseitig reinigen",
+        "Steuergerät/ Feuerungsautomat austauschen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "232",
+      "meaning": "Wärmeerzeuger durch externen Schaltkontakt verriegelt",
+      "behavior": "Störungsklasse B: blockierende Störung, Anlage läuft selbstständig wieder an, sobald die Störung weg ist",
+      "causes": [],
+      "remedies": [
+        "Anschlussstecker für den externen Schaltkontakt aufstecken",
+        "Brücke einbauen/ Kondensathebepumpe nach Herstellerangaben überprüfen",
+        "Schaltpunkt des externen Temperaturwächters an das System anpassen",
+        "Anschlusskabel zum externen Temperaturwächter austauschen",
+        "Externer Temperaturwächter austauschen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "233",
+      "meaning": "Störung Kesselidentifikationsmodul oder Geräteelektronik",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Kesselidentifikationsmodul/Kodierstecker einbauen",
+        "Anschlussstecker am Kesselidentifikationsmodul/Kodierstecker aufstecken",
+        "Kesselidentifikationsmodul/Kodierstecker austauschen (Buderus Kundendienst kontaktieren)"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "234",
+      "meaning": "Elektrische Störung der Gasarmatur",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Anschlusskabel austauschen und Reset nach dem Austausch",
+        "Gasarmatur austauschen und Reset nach dem Austausch"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "235",
+      "meaning": "Versionskonflikt zwischen Geräteelektronik und Kesselidentifikationsmodul",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Kesselidentifgikationsmodul/Kodierstecker prüfen",
+        "Gültige Kombination aus Steuergerät/Feuerungsautomat einbauen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "237",
+      "meaning": "Systemstörung",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Kesselidentifikationsmodul/Kodierstecker austauschen",
+        "Steuergerät/ Feuerungsautomat austauschen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "238",
+      "meaning": "Geräteelektronik defekt",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Steuergerät austauschen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "242–263",
+      "meaning": "Systemstörung Geräteelektronik bzw. Basiscontroller",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Kontaktproblem beseitigen",
+        "Ggf",
+        "Steuergerät oder Kesselidentifikationsmodul/Kodierstecker austauschen (Buderus Kundendienst kontaktieren)"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "265",
+      "meaning": "Wärmebedarf geringer als die gelieferte Energie",
+      "behavior": "Störungsklasse B: blockierende Störung, Anlage läuft selbstständig wieder an, sobald die Störung weg ist",
+      "causes": [],
+      "remedies": [],
+      "page": "42"
+    },
+    {
+      "code": "268",
+      "meaning": "Relaistest aktiv",
+      "behavior": "Störungsklasse O: Betriebs-Code, normaler Betriebszustand",
+      "causes": [],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "269",
+      "meaning": "Störung der Flammenüberwachung",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Steuergerät/Feuerungsautomat austauschen"
+      ],
+      "page": "43"
+    },
+    {
+      "code": "273",
+      "meaning": "Betriebsunterbrechung von Brenner und Gebläse",
+      "behavior": "Störungsklasse B: blockierende Störung, Anlage läuft selbstständig wieder an, sobald die Störung weg ist",
+      "causes": [],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "281",
+      "meaning": "Druckerhöhung der Pumpe zu gering",
+      "behavior": "Störungsklasse B: blockierende Störung, Anlage läuft selbstständig wieder an, sobald die Störung weg ist",
+      "causes": [],
+      "remedies": [
+        "Prüfen, ob die Pumpe blockiert ist, ggf. gangbar machen oder ersetzen",
+        "Heizwasserumlauf sicherstellen",
+        "Pumpe entlüften"
+      ],
+      "page": "43"
+    },
+    {
+      "code": "306",
+      "meaning": "Flammensignal nach dem Schließen der Brennstoffzufuhr",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Gasarmatur ersetzen",
+        "Ionisationskabel ersetzen",
+        "Steuergerät/Feuerungsautomat ersetzen"
+      ],
+      "page": "43"
+    },
+    {
+      "code": "358",
+      "meaning": "Blockierschutz aktiv",
+      "behavior": "Störungsklasse O: Betriebs-Code, normaler Betriebszustand",
+      "causes": [],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "360",
+      "meaning": "Systemstörung Geräteelektronik bzw. Basiscontroller",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Kesselidentifikationsmodul/Kodierstecker einbauen",
+        "Anschlussstecker am Kesselidentifikationsmodul/Kodierstecker aufstecken",
+        "Kesselidentifikationsmodul/Kodierstecker austauschen (Buderus Kundendienst kontaktieren)"
+      ],
+      "page": "43"
+    },
+    {
+      "code": "362",
+      "meaning": "Störung Kesselidentifikationsmodul oder Geräteelektronik",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Kesselidentifikationsmodul/Kodierstecker austauschen (Buderus Kundendienst kontaktieren)"
+      ],
+      "page": "43"
+    },
+    {
+      "code": "363",
+      "meaning": "Systemstörung Geräteelektronik bzw. Basiscontroller",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Steuergerät/Feuerungsautomat austauschen"
+      ],
+      "page": "43"
+    },
+    {
+      "code": "811",
+      "meaning": "Warmwasser: thermische Desinfektion fehlgeschlagen",
+      "behavior": "Störungsklasse A (in der Anleitung nicht erläutert)",
+      "causes": [],
+      "remedies": [
+        "Eventuell ständige Warmwasserentnahme unterbinden",
+        "Warmwasserfühler korrekt positionieren",
+        "Kontakt des Warmwasserspeicher-Temperaturfühlers zum Speicher prüfen",
+        "Speicherkreis entlüften",
+        "Warmwasserbereitung auf \"Vorrang\" einstellen",
+        "Plattenwärmetauscher auf Verkalkung prüfen",
+        "Dimensionierung Zirkulationsleitung und Wärmeverluste prüfen"
+      ],
+      "page": "43"
+    },
+    {
+      "code": "815",
+      "meaning": "Fühler hydraulische Weiche defekt (Pumpeneffizienzmodul)",
+      "behavior": "Störungsklasse W: Wartungsmeldung, Gerät läuft weiter (ggf. eingeschränkt)",
+      "causes": [],
+      "remedies": [
+        "Hydraulische Konfiguration prüfen, ggf. korrigieren",
+        "Fühler auf Kurzschluss oder Unterbrechung prüfen, ggf. ersetzen"
+      ],
+      "page": "43"
+    },
+    {
+      "code": "1000",
+      "meaning": "Systemkonfiguration nicht bestätigt",
+      "behavior": "Störungsklasse B: blockierende Störung, Anlage läuft selbstständig wieder an, sobald die Störung weg ist",
+      "causes": [],
+      "remedies": [
+        "System vollständig konfigurieren und bestätigen"
+      ],
+      "page": "43"
+    },
+    {
+      "code": "1010",
+      "meaning": "Keine Kommunikation über den EMS-BUS",
+      "behavior": "Störungsklasse O: Betriebs-Code, normaler Betriebszustand",
+      "causes": [],
+      "remedies": [
+        "Verdrahtungsfehler beseitigen und Regelgerät Aus- und wieder Einschalten",
+        "BUS-Leitung reparieren oder austauschen",
+        "Defekten EMS-BUS-Teilnehmer austauschen"
+      ],
+      "page": "43"
+    },
+    {
+      "code": "1013",
+      "meaning": "Maximale Brennerlaufzeit erreicht",
+      "behavior": "Störungsklasse W: Wartungsmeldung, Gerät läuft weiter (ggf. eingeschränkt)",
+      "causes": [],
+      "remedies": [
+        "Wartung durchführen",
+        "Wartungsmeldung zurücksetzen"
+      ],
+      "page": "43"
+    },
+    {
+      "code": "1017",
+      "meaning": "Hinweis: Betriebsdruck zu niedrig",
+      "behavior": "Störungsklasse W: Wartungsmeldung, Gerät läuft weiter (ggf. eingeschränkt)",
+      "causes": [],
+      "remedies": [
+        "Wasser nachfüllen und Anlage entlüften",
+        "Drucksensor prüfen, ggf. ersetzen"
+      ],
+      "page": "43"
+    },
+    {
+      "code": "1018",
+      "meaning": "Wartungsintervall abgelaufen",
+      "behavior": "Störungsklasse W: Wartungsmeldung, Gerät läuft weiter (ggf. eingeschränkt)",
+      "causes": [],
+      "remedies": [
+        "Wartung durchführen",
+        "Wartungsmeldung zurücksetzen"
+      ],
+      "page": "43"
+    },
+    {
+      "code": "1019",
+      "meaning": "Falscher Pumpentyp erkannt",
+      "behavior": "Störungsklasse W: Wartungsmeldung, Gerät läuft weiter (ggf. eingeschränkt)",
+      "causes": [],
+      "remedies": [
+        "Verkabelung der Pumpe prüfen",
+        "Korrekten Pumpentyp der Heizungspumpe im Gerät prüfen, ggf. ersetzen"
+      ],
+      "page": "43"
+    },
+    {
+      "code": "1022",
+      "meaning": "Speicherfühler defekt oder Kontaktproblem",
+      "behavior": "Störungsklasse W: Wartungsmeldung, Gerät läuft weiter (ggf. eingeschränkt)",
+      "causes": [],
+      "remedies": [
+        "Anschlussstecker am Temperaturfühler korrekt aufstecken",
+        "Anschlussstecker am Steuergerät korrekt aufstecken",
+        "Temperaturfühler prüfen, ggf. ersetzen",
+        "Anschlusskabel des Temperaturfühlers prüfen, ggf. ersetzen"
+      ],
+      "page": "43"
+    },
+    {
+      "code": "1023",
+      "meaning": "Maximale Betriebsdauer inklusive Standby erreicht",
+      "causes": [],
+      "remedies": [
+        "Wartung durchführen",
+        "Wartungsmeldung zurücksetzen"
+      ],
+      "page": "43"
+    },
+    {
+      "code": "1025",
+      "meaning": "Rücklauffühler defekt",
+      "behavior": "Störungsklasse W: Wartungsmeldung, Gerät läuft weiter (ggf. eingeschränkt)",
+      "causes": [
+        {
+          "text": "Anschlussstecker am Rücklauffühler nicht aufgesteckt"
+        },
+        {
+          "text": "Rücklauffühler defekt"
+        },
+        {
+          "text": "Anschlusskabel zum Rücklauffühler beschädigt"
+        },
+        {
+          "text": "Signalauswertung im Steuergerät defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "1037",
+      "meaning": "Außenfühler defekt, Ersatzbetrieb Heizung aktiv",
+      "behavior": "Störungsklasse W: Wartungsmeldung, Gerät läuft weiter (ggf. eingeschränkt)",
+      "causes": [],
+      "remedies": [
+        "Wenn kein Außenfühler gewünscht ist: im Regler raumtemperaturgeführte Konfiguration wählen",
+        "Fühlerleitung auf Durchgang prüfen, Unterbrechung beheben",
+        "Korrodierte Anschlussklemmen im Außenfühlergehäuse reinigen",
+        "Stimmen die Fühlerwerte nicht: Fühler tauschen",
+        "Stimmen die Fühlerwerte, aber nicht die Spannungswerte: Regelgerät tauschen"
+      ],
+      "page": "44"
+    },
+    {
+      "code": "1038",
+      "meaning": "Zeit bzw. Datum ungültig",
+      "behavior": "Störungsklasse W: Wartungsmeldung, Gerät läuft weiter (ggf. eingeschränkt)",
+      "causes": [],
+      "remedies": [
+        "Datum/Zeit einstellen",
+        "Spannungsausfälle vermeiden"
+      ],
+      "page": "44"
+    },
+    {
+      "code": "1039",
+      "meaning": "Ungemischte Heizkreise sind für die Estrichtrocknung nicht geeignet",
+      "behavior": "Störungsklasse W: Wartungsmeldung, Gerät läuft weiter (ggf. eingeschränkt)",
+      "causes": [],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "1040",
+      "meaning": "Estrichtrocknung mit ungemischten Heizkreisen nur mit der Gesamtanlage möglich",
+      "behavior": "Störungsklasse W: Wartungsmeldung, Gerät läuft weiter (ggf. eingeschränkt)",
+      "causes": [],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "1041",
+      "meaning": "Spannungsausfall während der Estrichtrocknung",
+      "behavior": "Störungsklasse B: blockierende Störung, Anlage läuft selbstständig wieder an, sobald die Störung weg ist",
+      "causes": [],
+      "remedies": [
+        "Spannungsausfälle vermeiden"
+      ],
+      "page": "44"
+    },
+    {
+      "code": "1042",
+      "meaning": "Interner Fehler: Zugriff auf den Uhrenbaustein blockiert",
+      "behavior": "Störungsklasse B: blockierende Störung, Anlage läuft selbstständig wieder an, sobald die Störung weg ist",
+      "causes": [],
+      "remedies": [
+        "HMI austauschen"
+      ],
+      "page": "44"
+    },
+    {
+      "code": "1065",
+      "meaning": "Wasserdruckfühler defekt oder nicht angeschlossen",
+      "behavior": "Störungsklasse W: Wartungsmeldung, Gerät läuft weiter (ggf. eingeschränkt)",
+      "causes": [],
+      "remedies": [
+        "Anschlussstecker am Drucksensor korrekt aufstecken",
+        "Anschlusskabel des Drucksensors prüfen, ggf. ersetzen",
+        "Drucksensor prüfen, ggf. ersetzen"
+      ],
+      "page": "44"
+    },
+    {
+      "code": "1068",
+      "meaning": "Außenfühler oder Lambdasonde defekt",
+      "behavior": "Störungsklasse W: Wartungsmeldung, Gerät läuft weiter (ggf. eingeschränkt)",
+      "causes": [],
+      "remedies": [
+        "Anschlussstecker am Temperaturfühler korrekt aufstecken",
+        "Anschlussstecker am Steuergerät korrekt aufstecken",
+        "Temperaturfühler korrekt anbringen",
+        "Temperaturfühler prüfen, ggf. ersetzen",
+        "Anschlusskabel des Temperaturfühlers prüfen, ggf. ersetzen"
+      ],
+      "page": "44"
+    },
+    {
+      "code": "1075",
+      "meaning": "Wärmeblock-Temperaturfühler: Kurzschluss",
+      "behavior": "Störungsklasse W: Wartungsmeldung, Gerät läuft weiter (ggf. eingeschränkt)",
+      "causes": [],
+      "remedies": [
+        "Anschlussstecker am Temperaturfühler korrekt aufstecken",
+        "Temperaturfühler prüfen, ggf. ersetzen",
+        "Anschlusskabel des Temperaturfühlers prüfen, ggf. ersetzen"
+      ],
+      "page": "44"
+    },
+    {
+      "code": "1076",
+      "meaning": "Wärmeblock-Temperaturfühler: kein Signal",
+      "behavior": "Störungsklasse W: Wartungsmeldung, Gerät läuft weiter (ggf. eingeschränkt)",
+      "causes": [],
+      "remedies": [
+        "Anschlussstecker am Temperaturfühler korrekt aufstecken",
+        "Temperaturfühler prüfen, ggf. ersetzen",
+        "Anschlusskabel des Temperaturfühlers prüfen, ggf. ersetzen"
+      ],
+      "page": "44"
+    },
+    {
+      "code": "2085",
+      "meaning": "Interner Fehler",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Entriegeln",
+        "Anlage für 30 Sekunden spannungsfrei schalten",
+        "Feuerungsautomat ersetzen"
+      ],
+      "page": "44"
+    },
+    {
+      "code": "2908",
+      "meaning": "Systemstörung Geräteelektronik bzw. Basiscontroller",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Bleibt die Störung nach Reset erhalten, ist der Feuerungsautomat defekt und muss ausgetauscht werden"
+      ],
+      "page": "44"
+    },
+    {
+      "code": "2910",
+      "meaning": "Fehler im Abgassystem",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Abgassystem montieren",
+        "Ablagerungen im Abgassystem entfernen"
+      ],
+      "page": "44"
+    },
+    {
+      "code": "2914–2916",
+      "meaning": "Systemstörung Geräteelektronik",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Bleibt die Störung nach Reset erhalten, ist das Steuergerät defekt und muss ausgetauscht werden"
+      ],
+      "page": "44"
+    },
+    {
+      "code": "2920",
+      "meaning": "Störung der Flammenüberwachung",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Steuergerät prüfen, ggf. ersetzen"
+      ],
+      "page": "44"
+    },
+    {
+      "code": "2923–2926",
+      "meaning": "Systemstörung Geräteelektronik",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Verkabelung zur Gasarmatur prüfen",
+        "Gasarmatur prüfen",
+        "Bleibt die Störung nach Reset erhalten, ist das Steuergerät oder die Gasarmatur defekt und muss ausgetauscht werden"
+      ],
+      "page": "44"
+    },
+    {
+      "code": "2927",
+      "meaning": "Kein Flammenerkennungssignal während der Zündung",
+      "behavior": "Störungsklasse B: blockierende Störung, Anlage läuft selbstständig wieder an, sobald die Störung weg ist",
+      "causes": [],
+      "remedies": [
+        "Hauptabsperreinrichtung öffnen",
+        "Geräteabsperrhahn öffnen",
+        "Spannungsversorgung des Geräts unterbrechen und Gasleitung überprüfen",
+        "Funktionstest für Zündung durchführen",
+        "Funktionstest für Ionisation durchführen",
+        "Anschlussstecker der Ionisationsstrecke und Zündstrecke korrekt aufstecken",
+        "Schutzleiteranschluss (PE) im Schaltkasten herstellen",
+        "Ionisationselektrode prüfen, ggf. ersetzen",
+        "Zündelektrode prüfen, ggf. ersetzen",
+        "Anschlusskabel der Zündelektrode prüfen, ggf. ersetzen",
+        "Anschlusskabel der Ionisationselektrode ersetzen",
+        "Brenner korrekt einstellen bzw. Brennerdüsen ersetzen",
+        "Brenner bei minimaler Nennbelastung einstellen",
+        "Gasarmatur prüfen, ggf. ersetzen",
+        "Abgasanlage prüfen, ggf. instandsetzen",
+        "Verbrennungsluftverbund zu klein bzw. zu geringe Größe der Lüftungsöffnung",
+        "Wärmeblock abgasseitig reinigen",
+        "Steuergerät/Feuerungsautomat prüfen, ggf. ersetzen"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "2928",
+      "meaning": "Interner Fehler",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Reset durchführen",
+        "Steuergerät/Feuerungsautomat austauschen"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "2931",
+      "meaning": "Systemstörung Geräteelektronik bzw. Basiscontroller",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Reset durchführen",
+        "Steuergerät/Feuerungsautomat austauschen"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "2940",
+      "meaning": "Systemstörung Feuerungsautomat",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Reset durchführen",
+        "Steuergerät/Feuerungsautomat austauschen"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "2946",
+      "meaning": "Falscher Kodierstecker erkannt",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Kesselidentifikationsmodul/Kodierstecker tauschen (Buderus Kundendienst kontaktieren)"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "2948",
+      "meaning": "Kein Flammensignal bei kleiner Leistung",
+      "behavior": "Störungsklasse B: blockierende Störung, Anlage läuft selbstständig wieder an, sobald die Störung weg ist",
+      "causes": [],
+      "remedies": [
+        "Brenner startet automatisch nach dem Spülen",
+        "Wenn dieser Fehler häufig vorkommt, CO2-Einstellung prüfen"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "2950",
+      "meaning": "Kein Flammensignal nach dem Startvorgang",
+      "behavior": "Störungsklasse B: blockierende Störung, Anlage läuft selbstständig wieder an, sobald die Störung weg ist",
+      "causes": [],
+      "remedies": [
+        "Brenner startet automatisch nach dem Spülen",
+        "Gas-Luft-Verhältnis korrekt einstellen"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "2951",
+      "meaning": "Zu viele Flammenabrisse",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Hauptabsperreinrichtung öffnen",
+        "Geräteabsperrhahn öffnen",
+        "Spannungsversorgung des Geräts unterbrechen und Gasleitung überprüfen",
+        "Funktionstest für Ionisation durchführen",
+        "Anschlussstecker der Ionisationsstrecke und Zündstrecke korrekt aufstecken",
+        "Schutzleiteranschluss (PE) im Schaltkasten herstellen",
+        "Ionisationselektrode prüfen, ggf. ersetzen",
+        "Zündelektrode prüfen, ggf. ersetzen",
+        "Anschlusskabel der Zündelektrode prüfen, ggf. ersetzen",
+        "Anschlusskabel der Ionisationselektrode prüfen, ggf. ersetzen",
+        "Brenner korrekt einstellen bzw. Brennerdüsen ersetzen",
+        "Brenner bei minimaler Nennbelastung einstellen",
+        "Gasarmatur prüfen, ggf. ersetzen",
+        "Abgasanlage prüfen, ggf. instandsetzen",
+        "Verbrennungsluftverbund zu klein bzw. zu geringe Größe der Lüftungsöffnung",
+        "Wärmeblock abgasseitig reinigen",
+        "Steuergerät/Feuerungsautomat prüfen, ggf. ersetzen"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "2952",
+      "meaning": "Interner Fehler beim Test des Ionisationssignals",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Reset durchführen",
+        "Steuergerät/Feuerungsautomat austauschen"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "2955",
+      "meaning": "Eingestellte Parameter der hydraulischen Konfiguration werden vom Wärmeerzeuger nicht unterstützt",
+      "behavior": "Störungsklasse B: blockierende Störung, Anlage läuft selbstständig wieder an, sobald die Störung weg ist",
+      "causes": [],
+      "remedies": [
+        "Hydraulikeinstellungen prüfen, ggf. ändern: hydraulische Weiche, interner Warmwasserkreis (Speicherladekreis), Heizkreis 1, Heizungspumpe im Gerät"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "2956",
+      "meaning": "Hydraulische Konfiguration am Wärmeerzeuger aktiviert",
+      "behavior": "Störungsklasse O: Betriebs-Code, normaler Betriebszustand",
+      "causes": [],
+      "remedies": [],
+      "page": "45"
+    },
+    {
+      "code": "2957",
+      "meaning": "Systemstörung Geräteelektronik",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Steuergerät/Feuerungsautomat zurücksetzen",
+        "Elektrische Anschlüsse an Steuergerät/Feuerungsautomat wieder richtig anschließen",
+        "Steuergerät/Feuerungsautomat ersetzen"
+      ],
+      "page": "46"
+    },
+    {
+      "code": "2961/2962",
+      "meaning": "Kein Gebläsesignal",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Gebläse und Anschlusskabel prüfen",
+        "Netzspannung prüfen"
+      ],
+      "page": "46"
+    },
+    {
+      "code": "2963",
+      "meaning": "Temperatur am Wärmeblock außerhalb des zulässigen Bereichs",
+      "behavior": "Störungsklasse B: blockierende Störung, Anlage läuft selbstständig wieder an, sobald die Störung weg ist",
+      "causes": [],
+      "remedies": [
+        "Anschlussstecker am Temperaturfühler korrekt aufstecken",
+        "Anschlussstecker am Steuergerät korrekt aufstecken",
+        "Temperaturfühler korrekt anbringen",
+        "Temperaturfühler prüfen, ggf. ersetzen",
+        "Anschlusskabel des Temperaturfühlers prüfen, ggf. ersetzen"
+      ],
+      "page": "46"
+    },
+    {
+      "code": "2965",
+      "meaning": "Vorlauftemperatur zu hoch",
+      "behavior": "Störungsklasse B: blockierende Störung, Anlage läuft selbstständig wieder an, sobald die Störung weg ist",
+      "causes": [],
+      "remedies": [
+        "Heizungsumlauf sicherstellen",
+        "Pumpeneinstellung prüfen, ggf. an Heizungsanlage anpassen",
+        "Anschlussstecker am Temperaturfühler korrekt aufstecken",
+        "Anschlussstecker am Steuergerät korrekt aufstecken",
+        "Temperaturfühler korrekt anbringen",
+        "Temperaturfühler prüfen, ggf. ersetzen",
+        "Anschlusskabel des Temperaturfühlers prüfen, ggf. ersetzen"
+      ],
+      "page": "46"
+    },
+    {
+      "code": "2966",
+      "meaning": "Vorlauftemperatur im Wärmeblock steigt zu schnell",
+      "behavior": "Störungsklasse B: blockierende Störung, Anlage läuft selbstständig wieder an, sobald die Störung weg ist",
+      "causes": [],
+      "remedies": [
+        "Heizungsumlauf sicherstellen",
+        "Pumpeneinstellung prüfen, ggf. an Heizungsanlage anpassen",
+        "Anschlussstecker am Temperaturfühler korrekt aufstecken",
+        "Anschlussstecker am Steuergerät korrekt aufstecken",
+        "Temperaturfühler korrekt anbringen",
+        "Temperaturfühler prüfen, ggf. ersetzen",
+        "Anschlusskabel des Temperaturfühlers prüfen, ggf. ersetzen"
+      ],
+      "page": "46"
+    },
+    {
+      "code": "2968",
+      "meaning": "Heizungswasser wird nachgefüllt",
+      "behavior": "Störungsklasse O: Betriebs-Code, normaler Betriebszustand",
+      "causes": [],
+      "remedies": [],
+      "page": "46"
+    },
+    {
+      "code": "2969",
+      "meaning": "Maximale Anzahl an Nachfüllvorgängen erreicht",
+      "behavior": "Störungsklasse O: Betriebs-Code, normaler Betriebszustand",
+      "causes": [],
+      "remedies": [],
+      "page": "46"
+    },
+    {
+      "code": "2970",
+      "meaning": "Zu häufiger Druckabfall im Heizsystem",
+      "behavior": "Störungsklasse B: blockierende Störung, Anlage läuft selbstständig wieder an, sobald die Störung weg ist",
+      "causes": [],
+      "remedies": [],
+      "page": "46"
+    },
+    {
+      "code": "2971",
+      "meaning": "Betriebsdruck zu niedrig",
+      "behavior": "Störungsklasse B: blockierende Störung, Anlage läuft selbstständig wieder an, sobald die Störung weg ist",
+      "causes": [],
+      "remedies": [
+        "Heizungsanlage entlüften",
+        "Heizungsanlage auf Dichtheit prüfen",
+        "Wasser nachfüllen, bis Solldruck erreicht ist",
+        "Drucksensor prüfen, ggf. ersetzen",
+        "Kabel zu Drucksensor prüfen, ggf. ersetzen"
+      ],
+      "page": "46"
+    },
+    {
+      "code": "2972",
+      "meaning": "Netzspannung zu niedrig",
+      "behavior": "Störungsklasse B: blockierende Störung, Anlage läuft selbstständig wieder an, sobald die Störung weg ist",
+      "causes": [],
+      "remedies": [
+        "Versorgungsspannung von mindestens 196 VAC herstellen",
+        "Feuerungsautomat austauschen"
+      ],
+      "page": "46"
+    },
+    {
+      "code": "2980",
+      "meaning": "Sicherheitssperre: mehr als 5 verriegelnde Störungen in 15 Minuten",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Störungsursache feststellen und beseitigen",
+        "Komplette Anlage einschließlich Sensoren und Kabelbäumen prüfen",
+        "Gerät aus- und wieder einschalten (danach erscheint 2981)",
+        "Die Sicherheitssperre darf nur ein Fachbetrieb oder der Kundendienst nach Behebung der Ursache und Anlagenprüfung vor Ort aufheben"
+      ],
+      "page": "46"
+    },
+    {
+      "code": "2981",
+      "meaning": "Maximale Anzahl verriegelnder Störungen erreicht (Gerät bei aktiver Sicherheitssperre aus- und eingeschaltet)",
+      "behavior": "Störungsklasse V: verriegelnde Störung, Anlage läuft erst nach einem Reset wieder an",
+      "causes": [],
+      "remedies": [
+        "Störung innerhalb von 10 Minuten nach dem Einschalten zurücksetzen",
+        "Nach 22 bis 28 Sekunden erneut zurücksetzen: Sperre wird aufgehoben, Gerät geht in Normalbetrieb",
+        "Die letzten 10 Störungen in der Störungshistorie prüfen, um sicherzugehen, dass alle Probleme behoben sind"
+      ],
+      "page": "46"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "id": "error-codes.viessmann-vitovent-200-c-300-f-wo1c",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Serviceanleitung Vitotronic 200, Typ WO1C (5841005 DE), 9/2020, S. 145–147",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Viessmann",
+  "deviceType": "Lüftungsgerät",
+  "series": [
+    "Vitovent 200-C",
+    "Vitovent 300-F"
+  ],
+  "controller": "Anzeige an Vitotronic 200, Typ WO1C",
+  "validity": "Serviceanleitung 5841005 DE, Ausgabe 9/2020. Die Datei stammt aus der Viessmann-Community (Anhang eines Forenbeitrags). Codes aus der Meldungshistorie des Lüftungsgeräts („Diagnose“ → „Lüftung“ → „Meldungshistorie“). Meldungsart am Anfang des Verhaltens: „Störung“ (S) erscheint an der Wärmepumpenregelung als „0E“, „Hinweis“ (H) als „0F“, „Warnung“ (W) als „A0“; ohne Angabe = im Original „―“.",
+  "documents": [
+    {
+      "title": "Serviceanleitung Vitotronic 200, Typ WO1C, Wärmepumpenregelung",
+      "number": "5841005 DE",
+      "edition": "9/2020",
+      "url": "https://community.viessmann.de/viessmann/attachments/viessmann/customers-heatpump-hybrid/33274/1/Vitotronic%20200%20WO1C_2020.PDF",
+      "pages": "145–147"
+    }
+  ],
+  "codes": [
+    {
+      "code": "01",
+      "meaning": "Nur Vitovent 300-F: Auslösewert eines oder beider Differenzdruckwächter überschritten",
+      "behavior": "Warnung: Lüftungsgerät läuft weiter, erhöhte elektrische Leistungsaufnahme",
+      "causes": [],
+      "remedies": [
+        "Außenluft- und Abluftfilter tauschen",
+        "Wartungsanzeige zurücksetzen"
+      ],
+      "page": "145"
+    },
+    {
+      "code": "02",
+      "meaning": "Nur Vitovent 300-F: Auslösewert eines oder beider Differenzdruckwächter überschritten",
+      "behavior": "Warnung: Lüftungsgerät läuft weiter, erhöhte elektrische Leistungsaufnahme",
+      "causes": [],
+      "remedies": [
+        "Außenluft- und Abluftfilter tauschen",
+        "Wartungsanzeige zurücksetzen"
+      ],
+      "page": "145"
+    },
+    {
+      "code": "03",
+      "meaning": "Zeitintervall für den Filterwechsel abgelaufen",
+      "behavior": "Warnung: Lüftungsgerät läuft weiter, erhöhte elektrische Leistungsaufnahme",
+      "causes": [],
+      "remedies": [
+        "Außenluft- und Abluftfilter tauschen",
+        "Wartungsanzeige zurücksetzen"
+      ],
+      "page": "145"
+    },
+    {
+      "code": "05",
+      "meaning": "Außenlufttemperaturfühler: Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Vitovent 200-C: Lüftungsgerät schaltet aus. Vitovent 300-F: „Grundbetrieb“ mit dem Wert des Fortluftfühlers minus 5 K",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) des Fühlers am Lüftungsgerät prüfen (Montage- und Serviceanleitung des Lüftungsgeräts beachten)"
+      ],
+      "page": "145"
+    },
+    {
+      "code": "06",
+      "meaning": "Zulufttemperaturfühler: Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Vitovent 200-C: Lüftungsgerät schaltet aus. Vitovent 300-F: „Grundbetrieb“",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) des Fühlers am Lüftungsgerät prüfen (Montage- und Serviceanleitung des Lüftungsgeräts beachten)"
+      ],
+      "page": "145"
+    },
+    {
+      "code": "07",
+      "meaning": "Ablufttemperaturfühler: Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Vitovent 200-C: Lüftungsgerät schaltet aus. Vitovent 300-F: „Grundbetrieb“",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) des Fühlers am Lüftungsgerät prüfen (Montage- und Serviceanleitung des Lüftungsgeräts beachten)"
+      ],
+      "page": "145"
+    },
+    {
+      "code": "08",
+      "meaning": "Nur Vitovent 300-F: Fortlufttemperaturfühler: Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: „Grundbetrieb“ mit dem Wert des Außenluftfühlers",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) des Fühlers am Lüftungsgerät prüfen (Montage- und Serviceanleitung des Lüftungsgeräts beachten)"
+      ],
+      "page": "145"
+    },
+    {
+      "code": "09",
+      "meaning": "Nur Vitovent 300-F: Erfassung des CO2-Signals gestört",
+      "behavior": "Störung: Lüftungsgerät läuft weiter, keine Regelung der CO2-Konzentration",
+      "causes": [],
+      "remedies": [
+        "CO2-/Feuchtesensor prüfen"
+      ],
+      "page": "146"
+    },
+    {
+      "code": "0A",
+      "meaning": "Nur Vitovent 300-F: Erfassung des Feuchtesignals gestört",
+      "behavior": "Störung: Lüftungsgerät läuft weiter, keine Regelung der Luftfeuchte",
+      "causes": [],
+      "remedies": [
+        "CO2-/Feuchtesensor prüfen"
+      ],
+      "page": "146"
+    },
+    {
+      "code": "0C",
+      "meaning": "Nur Vitovent 300-F: Luftfeuchte über der Grenze für die Erhöhung des Luftvolumenstroms",
+      "behavior": "Luftvolumenstrom wird erhöht",
+      "causes": [],
+      "remedies": [
+        "Keine Maßnahme erforderlich"
+      ],
+      "page": "146"
+    },
+    {
+      "code": "0D",
+      "meaning": "Nur Vitovent 300-F: CO2-Konzentration über der Grenze für die Erhöhung des Luftvolumenstroms",
+      "behavior": "Luftvolumenstrom wird erhöht",
+      "causes": [],
+      "remedies": [
+        "Keine Maßnahme erforderlich"
+      ],
+      "page": "146"
+    },
+    {
+      "code": "0E",
+      "meaning": "„Grundbetrieb“ wegen einer anderen Störung aktiv, z. B. Sensorstörung; tritt nicht allein auf",
+      "behavior": "Hinweis: „Grundbetrieb“ wird eingeschaltet, Bypass gesperrt",
+      "causes": [],
+      "remedies": [
+        "Maßnahmen der übrigen Meldungen ausführen"
+      ],
+      "page": "146"
+    },
+    {
+      "code": "0F",
+      "meaning": "Mehrere Temperaturfühler am Lüftungsgerät gestört",
+      "behavior": "Störung: Ventilatoren werden ausgeschaltet",
+      "causes": [
+        {
+          "text": "Vitovent 200-C: Außenluft-, Zuluft- und/oder Ablufttemperaturfühler: Kurzschluss oder Unterbrechung"
+        },
+        {
+          "text": "Vitovent 300-F: Außenluft- und Fortlufttemperaturfühler: Kurzschluss oder Unterbrechung"
+        },
+        {
+          "text": "Vitovent 300-F: Zulufttemperaturfühler: Kurzschluss oder Unterbrechung, falls die Zulufterwärmung über den Lüftungsheizkreis erfolgt"
+        }
+      ],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) des Fühlers am Lüftungsgerät prüfen (Montage- und Serviceanleitung des Lüftungsgeräts beachten)"
+      ],
+      "page": "146"
+    },
+    {
+      "code": "10",
+      "meaning": "Sicherheitstemperaturbegrenzer am elektrischen Vorheizregister hat ausgelöst",
+      "behavior": "Störung: Vitovent 200-C: Abtaufunktion ohne elektrisches Vorheizregister. Vitovent 300-F: Ventilatoren werden ausgeschaltet",
+      "causes": [],
+      "remedies": [
+        "Elektrisches Vorheizregister prüfen, bei Bedarf tauschen",
+        "Vitovent 200-C: Thermosicherungen tauschen",
+        "Vitovent 300-F: zum Wiedereinschalten Sicherheitstemperaturbegrenzer entriegeln, Lüftungsgerät am Netzschalter aus- und wieder einschalten"
+      ],
+      "page": "146"
+    },
+    {
+      "code": "11",
+      "meaning": "Nur Vitovent 300-F: Frostschutz für das hydraulische Nachheizregister aktiv",
+      "behavior": "Hinweis: Ventilatoren schalten aus und nach einer bestimmten Dauer wieder ein",
+      "causes": [],
+      "remedies": [
+        "Keine Maßnahme erforderlich",
+        "Tritt die Störung mehrmals auf: Bypassklappe mechanisch prüfen"
+      ],
+      "page": "146"
+    },
+    {
+      "code": "14",
+      "meaning": "Zuluftventilator: Blockade, Störung oder Signalunterbrechung",
+      "behavior": "Störung: Beide Ventilatoren werden ausgeschaltet",
+      "causes": [],
+      "remedies": [
+        "Ventilator auf Blockade oder Verschmutzung prüfen, Blockade entfernen, Ventilator reinigen",
+        "Elektrische Anschlüsse und Anschlussleitung des Ventilators prüfen",
+        "Ventilator mechanisch und elektrisch prüfen, bei Bedarf tauschen",
+        "Vitovent 300-F: Lüftungsgerät am Netzschalter aus- und wieder einschalten",
+        "Vitovent 200-C: Netzanschluss-Stecker herausziehen und wieder einstecken"
+      ],
+      "page": "147"
+    },
+    {
+      "code": "15",
+      "meaning": "Fortluftventilator: Blockade, Störung oder Signalunterbrechung",
+      "behavior": "Störung: Beide Ventilatoren werden ausgeschaltet",
+      "causes": [],
+      "remedies": [
+        "Ventilator auf Blockade oder Verschmutzung prüfen, Blockade entfernen, Ventilator reinigen",
+        "Elektrische Anschlüsse und Anschlussleitung des Ventilators prüfen",
+        "Ventilator mechanisch und elektrisch prüfen, bei Bedarf tauschen",
+        "Vitovent 300-F: Lüftungsgerät am Netzschalter aus- und wieder einschalten",
+        "Vitovent 200-C: Netzanschluss-Stecker herausziehen und wieder einstecken"
+      ],
+      "page": "147"
+    },
+    {
+      "code": "FF",
+      "meaning": "Keine Kommunikation mit dem Lüftungsgerät beim Einschalten der Wärmepumpenregelung, z. B. Lüftungsgerät nicht eingeschaltet oder falscher Typ bei „Freigabe Vitovent 7D00“",
+      "behavior": "Störung: Lüftungsgerät läuft mit den zuletzt eingestellten Vorgaben weiter oder schaltet auf „Grundbetrieb“",
+      "causes": [],
+      "remedies": [
+        "Lüftungsgerät bei Bedarf einschalten",
+        "Lüftungsgerät und Modbus-Leitung zur Wärmepumpe prüfen, bei Bedarf Reglerleiterplatte des Lüftungsgeräts tauschen",
+        "Parameter „Freigabe Vitovent 7D00“ prüfen, bei Bedarf korrigieren",
+        "Falls an der Wärmepumpenregelung angezeigt: Meldung „EF Modbus-Teilnehmer“ beachten"
+      ],
+      "page": "147"
+    }
+  ]
+}

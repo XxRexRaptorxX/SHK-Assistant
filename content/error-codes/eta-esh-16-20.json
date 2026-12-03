@@ -1,0 +1,53 @@
+{
+  "id": "error-codes.eta-esh-16-20",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Bedienungsanleitung Stückholzkessel eSH 16 - 20 kW (939234-002), 30.07.2025, SW 3.63.0, S. 84",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "ETA",
+  "deviceType": "Stückholzkessel",
+  "series": [
+    "eSH 16 – 20 kW"
+  ],
+  "controller": "ETAtouch",
+  "validity": "Die Regelung ETAtouch zeigt Klartextmeldungen ohne Codenummern. Die Bedienungsanleitung enthält keine Meldungsliste, nur einzelne Störungskapitel; „code“ ist hier eine Umschreibung, nicht der genaue Displaytext.",
+  "documents": [
+    {
+      "title": "Bedienungsanleitung Stückholzkessel eSH 16 - 20 kW",
+      "number": "939234-002",
+      "edition": "30.07.2025, SW 3.63.0",
+      "url": "https://portal.eta.co.at/api/v1/Downloads/GetFile?guid=2027efa4-186c-4ac9-869e-e5fb4598fd39",
+      "pages": "84"
+    }
+  ],
+  "codes": [
+    {
+      "code": "Zündung fehlgeschlagen",
+      "meaning": "Holz wurde innerhalb der maximalen Zünddauer nicht entzündet",
+      "behavior": "Zündung wird abgeschaltet, Warnung am Bildschirm, Kessel beendet die Bereitschaft",
+      "causes": [
+        {
+          "text": "Isoliertür geöffnet oder nicht richtig geschlossen",
+          "remedy": "Isoliertür öffnen und wieder schließen"
+        },
+        {
+          "text": "Holz nicht richtig positioniert, Abstand zu den Zündelementen zu groß",
+          "remedy": "Füllraumtür öffnen und Holzscheite etwas zurückschieben"
+        },
+        {
+          "text": "Holz zu feucht oder Reisig bzw. Grobhackgut vor der Zündung"
+        },
+        {
+          "text": "Durchbrandöffnung oder Luftkanal mit Asche oder Kohlestücken verschlossen"
+        }
+      ],
+      "remedies": [
+        "Gezündete Kaminanzünder oder Kartonrollen auf die Zündschürze vor die Zündung legen; keine Beimengungen vor oder über die Zündung stopfen",
+        "Füllraumtür und Isoliertür sofort schließen und geschlossen halten",
+        "Meldung bestätigen oder Kessel einschalten, um die Bereitschaft wiederherzustellen"
+      ],
+      "page": "84"
+    }
+  ]
+}

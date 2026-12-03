@@ -1,0 +1,3392 @@
+{
+  "id": "error-codes.buderus-logatherm-wsw196i-2",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Servicehandbuch CS 7800i LW / LW M, WSW196i.2/186, Stand 22.06.2023 (Dateiname), S. 8–42",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Buderus",
+  "deviceType": "Sole/Wasser-Wärmepumpe",
+  "series": [
+    "WSW196i.2/186 in den Größen 2, 6, 8, 12, 16 (mit und ohne T180)",
+    "Bosch CS 7800i LW / LW M 6, 8, 12, 16 (im selben Handbuch)"
+  ],
+  "controller": "",
+  "validity": "Servicehandbuch (Übersetzung der englischen Fassung vom 15.02.2023), offizieller Download von buderus.de. „code“ ist der Display-Code, „subCode“ der Fehlercode; „--“: in der Tabelle ist kein Display-Code angegeben.",
+  "documents": [
+    {
+      "title": "Servicehandbuch CS 7800i LW / LW M, WSW196i.2/186",
+      "number": "",
+      "edition": "Stand 22.06.2023 (Dateiname)",
+      "url": "https://www.buderus.de/resource/blob/43038/e8bd293964d56cfcb105333032d98bf2/Servicehandbuch_CS_7800i_LW_LWM-DE-20230622.pdf",
+      "pages": "8–42"
+    }
+  ],
+  "codes": [
+    {
+      "code": "A21/A22/A23/A24",
+      "subCode": "1001",
+      "meaning": "Keine Kommunikation zwischen Systemregler und Fernbedienung",
+      "causes": [
+        {
+          "text": "Schlechte EMS-Verbindung zwischen Display und Installationsleiterplatte",
+          "remedy": "EMS-Verdrahtung überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "8"
+    },
+    {
+      "code": "A11",
+      "subCode": "1010",
+      "meaning": "Keine Kommunikation über BUS-Verbindung EMS",
+      "causes": [
+        {
+          "text": "Unterbrechung der EMS-Verbindung",
+          "remedy": "Prüfen, ob das Zubehör für den EMS- Bus (Raumsteuerung, Mischermodul usw.) richtig angeschlossen ist; Auch die Verbindung zwischen dem Display und der Installationsleiterplatte prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "8"
+    },
+    {
+      "code": "--",
+      "subCode": "1037",
+      "meaning": "Außentemperaturfühler defekt, Ersatzbetrieb Heizung aktiv",
+      "causes": [
+        {
+          "text": "Der Alarm kann in Verbindung mit einem Alarm 1010 auftreten",
+          "remedy": "Siehe Maßnahme für Fehlercode 1010"
+        },
+        {
+          "text": "Wenn in der Alarmhistorie der Fehlercode 1037, aber nicht 1010 zu finden ist, kann ein Fehler im Mikrocontroller der Installationsleiterplatte vorliegen",
+          "remedy": "Installationsleiterplatte ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "8"
+    },
+    {
+      "code": "--",
+      "subCode": "1038",
+      "meaning": "Zeit/Datum ungültiger Wert",
+      "causes": [
+        {
+          "text": "Datum/Zeit nicht eingestellt",
+          "remedy": "Zeit und Datum erneut einstellen"
+        },
+        {
+          "text": "Längerer Stromausfall",
+          "remedy": "Zeit und Datum erneut einstellen"
+        }
+      ],
+      "remedies": [],
+      "page": "8"
+    },
+    {
+      "code": "--",
+      "subCode": "1041",
+      "meaning": "Spannungsausfall während Estrichtrocknung",
+      "causes": [
+        {
+          "text": "Stromausfall",
+          "remedy": "Sicherungen, mögliche fehlerhafte Anschlüsse, Verbindungen usw überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "8"
+    },
+    {
+      "code": "--",
+      "subCode": "1051",
+      "meaning": "Keine Kommunikation Modul externer Raumtemperaturfühler",
+      "causes": [
+        {
+          "text": "Falsche Einstellung in der Software. Servicemenü >> Heizen/Kühlen einstellen >> Heizkreis. 1 >> Externer Raumtemperaturfühler, muss immer auf “Nein” eingestellt sein",
+          "remedy": "Unter Servicemenü >> Heizung/Kühlung einstellen >> Heizkreislauf. 1, stellen Sie sicher, dass Ext; Raumtemp; Fühler = Nein, und dass Programmierung = RC100/CR10.. ist; Weitere Informationen finden Sie im Installationshandbuch der Raumfühler"
+        }
+      ],
+      "remedies": [],
+      "page": "8"
+    },
+    {
+      "code": "--",
+      "subCode": "1052",
+      "meaning": "Keine Kommunikation Modul externer Raumtemperaturfühler",
+      "causes": [
+        {
+          "text": "Falsche Einstellung in der Bedieneinheit. Servicemenü >> Heizen/Kühlen einstellen >> Heizkreis 2 >> Externer Raumtemperaturfühler, muss immer auf Nein eingestellt sein",
+          "remedy": "Unter Servicemenü >> Heizen/Kühlen einstellen >> Heizkreis 2, stellen Sie sicher, dass Externer Raumtemp; Fühler = Nein, und die Programmierung = RC100/CR10; Weitere Informationen finden Sie im Installationshandbuch der Raumfühler"
+        }
+      ],
+      "remedies": [],
+      "page": "9"
+    },
+    {
+      "code": "--",
+      "subCode": "1053",
+      "meaning": "Keine Kommunikation Modul externer Raumtemperaturfühler",
+      "causes": [
+        {
+          "text": "Falsche Einstellung in der Bedieneinheit. Servicemenü >> Heizen/Kühlen einstellen >> Heizkreis 3 >> Externer Raumtemperaturfühler, muss immer auf Nein eingestellt sein",
+          "remedy": "Unter Servicemenü >> Heizen/Kühlen einstellen >> Heizkreis 3, stellen Sie sicher, dass Externer Raumtemp; Fühler = Nein, und die Programmierung = RC100/CR10; Weitere Informationen finden Sie im Installationshandbuch der Raumfühler"
+        }
+      ],
+      "remedies": [],
+      "page": "9"
+    },
+    {
+      "code": "--",
+      "subCode": "1054",
+      "meaning": "Keine Kommunikation Modul externer Raumtemperaturfühler",
+      "causes": [
+        {
+          "text": "Falsche Einstellung in der Bedieneinheit. Servicemenü >> Heizen/Kühlen einstellen >> Heizkreis 4 >> Externer Raumtemperaturfühler, muss immer auf Nein eingestellt sein",
+          "remedy": "Unter Servicemenü >> Heizen/Kühlen einstellen >> Heizkreis 3, stellen Sie sicher, dass Externer Raumtemp; Fühler = Nein, und die Programmierung = RC100/CR10; Weitere Informationen finden Sie im Installationshandbuch der Raumfühler"
+        }
+      ],
+      "remedies": [],
+      "page": "9"
+    },
+    {
+      "code": "--",
+      "subCode": "1081",
+      "meaning": "Zwei Master-Bedieneinheiten im System",
+      "causes": [
+        {
+          "text": "Die Bedieneinheit in der Wärmepumpe ist immer der Regler des Systems und es darf nicht mehr als einer verwendet werden",
+          "remedy": "Konfigurieren Sie den Raumfühler für die Fernsteuerung \"Fb\". Weitere Informationen finden Sie in der Installationsanleitung der Raumfühler"
+        }
+      ],
+      "remedies": [],
+      "page": "9"
+    },
+    {
+      "code": "--",
+      "subCode": "1082",
+      "meaning": "Zwei Master-Bedieneinheiten im System",
+      "causes": [
+        {
+          "text": "Die Bedieneinheit in der Wärmepumpe ist immer der Regler des Systems und es darf nicht mehr als einer verwendet werden",
+          "remedy": "Konfigurieren Sie den Raumfühler für die Fernsteuerung \"Fb\". Weitere Informationen finden Sie in der Installationsanleitung der Raumfühler"
+        }
+      ],
+      "remedies": [],
+      "page": "9"
+    },
+    {
+      "code": "--",
+      "subCode": "1083",
+      "meaning": "Zwei Master-Bedieneinheiten im System",
+      "causes": [
+        {
+          "text": "Die Bedieneinheit in der Wärmepumpe ist immer der Regler des Systems und es darf nicht mehr als einer verwendet werden",
+          "remedy": "Konfigurieren Sie den Raumfühler für die Fernsteuerung \"Fb\". Weitere Informationen finden Sie in der Installationsanleitung der Raumfühler"
+        }
+      ],
+      "remedies": [],
+      "page": "9"
+    },
+    {
+      "code": "--",
+      "subCode": "1084",
+      "meaning": "Zwei Master-Bedieneinheiten im System",
+      "causes": [
+        {
+          "text": "Die Bedieneinheit in der Wärmepumpe ist immer der Regler des Systems und es darf nicht mehr als einer verwendet werden",
+          "remedy": "Konfigurieren Sie den Raumfühler für die Fernsteuerung \"Fb\". Weitere Informationen finden Sie in der Installationsanleitung der Raumfühler"
+        }
+      ],
+      "remedies": [],
+      "page": "9"
+    },
+    {
+      "code": "--",
+      "subCode": "3021",
+      "meaning": "Heizkreis Vorlauftemperaturfühler defekt - Ersatzbetrieb aktiv",
+      "causes": [
+        {
+          "text": "Kabelverbindung fehlerhaft",
+          "remedy": "Kabelverbindung und Kontakte prüfen"
+        },
+        {
+          "text": "Kurzschluss im Kabel / defekter Fühler",
+          "remedy": "Anschlusskabel vom Mischermodul abtrennen und den Fühler mit einem Multimeter prüfen; Wenn kurzgeschlossen (0 Ohm) oder Unterbrechung (unendlicher Widerstand), Fühler ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "10"
+    },
+    {
+      "code": "--",
+      "subCode": "3022",
+      "meaning": "Heizkreis 2 Vorlauftemperaturfühler defekt - Ersatzbetrieb aktiv",
+      "causes": [
+        {
+          "text": "Kabelverbindung fehlerhaft",
+          "remedy": "Kabelverbindung und Kontakte prüfen"
+        },
+        {
+          "text": "Kurzschluss im Kabel / defekter Fühler",
+          "remedy": "Kabel vom Mischermodul abklemmen und den Fühler mit einem Multimeter prüfen; Wenn kurzgeschlossen (0 Ohm) oder Unterbrechung unendlicher Widerstand), Fühler ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "10"
+    },
+    {
+      "code": "--",
+      "subCode": "3023",
+      "meaning": "Heizkreis 3 Vorlauftemperaturfühler defekt - Ersatzbetrieb aktiv",
+      "causes": [
+        {
+          "text": "Kabelverbindung fehlerhaft",
+          "remedy": "Kabelverbindung und Kontakte prüfen"
+        },
+        {
+          "text": "Kurzschluss im Kabel / defekter Fühler",
+          "remedy": "Kabel vom Mischermodul abklemmen und den Fühler mit einem Multimeter prüfen; Wenn kurzgeschlossen (0 Ohm) oder Unterbrechung (unendlicher Widerstand), Fühler ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "10"
+    },
+    {
+      "code": "--",
+      "subCode": "3024",
+      "meaning": "Heizkreis 4 Vorlauftemperaturfühler defekt - Ersatzbetrieb aktiv",
+      "causes": [
+        {
+          "text": "Kabelverbindung fehlerhaft",
+          "remedy": "Kabelverbindung und Kontakte prüfen"
+        },
+        {
+          "text": "Kurzschluss im Kabel / defekter Fühler",
+          "remedy": "Kabel vom Mischermodul abklemmen und den Fühler mit einem Multimeter prüfen; Wenn kurzgeschlossen (0 Ohm) oder Unterbrechung (unendlicher Widerstand), Fühler ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "10"
+    },
+    {
+      "code": "A11",
+      "subCode": "3061",
+      "meaning": "Keine Kommunikation mit Mischermodul",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung oder unsachgemäß installiertes EMS-Kabel zwischen Installationsleiterplatte und Mischermodul",
+          "remedy": "EMS Kabelverbindung und Kontakte prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "11"
+    },
+    {
+      "code": "A11",
+      "subCode": "3062",
+      "meaning": "Keine Kommunikation mit Mischermodul",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung oder unsachgemäß installiertes EMS-Kabel zwischen Installationsleiterplatte und Mischermodul",
+          "remedy": "EMS Kabelverbindung und Kontakte prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "11"
+    },
+    {
+      "code": "A11",
+      "subCode": "3063",
+      "meaning": "Keine Kommunikation mit Mischermodul",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung oder unsachgemäß installiertes EMS-Kabel zwischen Installationsleiterplatte und Mischermodul",
+          "remedy": "EMS Kabelverbindung und Kontakte prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "11"
+    },
+    {
+      "code": "A11",
+      "subCode": "3064",
+      "meaning": "Keine Kommunikation mit Mischermodul",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung oder unsachgemäß installiertes EMS-Kabel zwischen Installationsleiterplatte und Mischermodul",
+          "remedy": "EMS Kabelverbindung und Kontakte prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "11"
+    },
+    {
+      "code": "A11",
+      "subCode": "3071",
+      "meaning": "Keine Kommunikation mit Fernbedienung",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung oder unsachgemäß installiertes EMS-Kabel zwischen Installationsleiterplatte und Mischermodul",
+          "remedy": "EMS Kabelverbindung und Kontakte prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "11"
+    },
+    {
+      "code": "A11",
+      "subCode": "3072",
+      "meaning": "Keine Kommunikation mit Fernbedienung",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung oder unsachgemäß installiertes EMS-Kabel zwischen Installationsleiterplatte und Mischermodul",
+          "remedy": "EMS Kabelverbindung und Kontakte prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "11"
+    },
+    {
+      "code": "A11",
+      "subCode": "3073",
+      "meaning": "Keine Kommunikation mit Fernbedienung",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung oder unsachgemäß installiertes EMS-Kabel zwischen Installationsleiterplatte und Mischermodul",
+          "remedy": "EMS Kabelverbindung und Kontakte prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "12"
+    },
+    {
+      "code": "A11",
+      "subCode": "3074",
+      "meaning": "Keine Kommunikation mit Fernbedienung",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung oder unsachgemäß installiertes EMS-Kabel zwischen Installationsleiterplatte und Mischermodul",
+          "remedy": "EMS Kabelverbindung und Kontakte prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "12"
+    },
+    {
+      "code": "--",
+      "subCode": "3081",
+      "meaning": "Konfigurationsfehler: Fernbedienung nicht verwendet",
+      "causes": [
+        {
+          "text": "Der Raumfühler wurde so konfiguriert, dass er den Heizkreis 1 steuert, der nicht definiert ist",
+          "remedy": "Sicherstellen, dass der Raumfühler auf den richtigen Heizkreis verweist; Alternativ prüfen Sie die Konfiguration für Heizkreis 1"
+        }
+      ],
+      "remedies": [],
+      "page": "12"
+    },
+    {
+      "code": "--",
+      "subCode": "3082",
+      "meaning": "Konfigurationsfehler: Fernbedienung nicht verwendet",
+      "causes": [
+        {
+          "text": "Der Raumfühler wurde so konfiguriert, dass er den Heizkreis 2 steuert, der nicht definiert ist",
+          "remedy": "Sicherstellen, dass der Raumfühler auf den richtigen Heizkreis verweist; Alternativ prüfen Sie die Konfiguration für Heizkreis 2"
+        }
+      ],
+      "remedies": [],
+      "page": "12"
+    },
+    {
+      "code": "--",
+      "subCode": "3083",
+      "meaning": "Konfigurationsfehler: Fernbedienung nicht verwendet",
+      "causes": [
+        {
+          "text": "Der Raumfühler wurde so konfiguriert, dass er den Heizkreis 3 steuert, der nicht definiert ist",
+          "remedy": "Sicherstellen, dass der Raumfühler auf den richtigen Heizkreis verweist; Alternativ prüfen Sie die Konfiguration für Heizkreis 3"
+        }
+      ],
+      "remedies": [],
+      "page": "12"
+    },
+    {
+      "code": "--",
+      "subCode": "3084",
+      "meaning": "Konfigurationsfehler: Fernbedienung nicht verwendet",
+      "causes": [
+        {
+          "text": "Der Raumfühler wurde so konfiguriert, dass er den Heizkreis 4 steuert, der nicht definiert ist",
+          "remedy": "Sicherstellen, dass der Raumfühler auf den richtigen Heizkreis verweist; Alternativ prüfen Sie die Konfiguration für Heizkreis 4"
+        }
+      ],
+      "remedies": [],
+      "page": "12"
+    },
+    {
+      "code": "A11",
+      "subCode": "3091",
+      "meaning": "Raumtemperaturfühler defekt",
+      "causes": [
+        {
+          "text": "Falsche Konfiguration des externen Raumfühlers. (Dies führt auch zu Alarm 1051.)",
+          "remedy": "Sich, dass die Einstellung Servicemenü >> Heizung/Kühlung einstellen >> Heizkreis 1 >> Ext vergewissern; Raumtemp; Fühler = Nr"
+        },
+        {
+          "text": "Raumfühler defekt",
+          "remedy": "Der Raumfühler muss ausgetauscht werden"
+        }
+      ],
+      "remedies": [],
+      "page": "12"
+    },
+    {
+      "code": "A11",
+      "subCode": "3092",
+      "meaning": "Raumtemperaturfühler defekt",
+      "causes": [
+        {
+          "text": "Falsche Konfiguration des externen Raumfühlers. (Dies führt auch zu Alarm 1052.)",
+          "remedy": "Sich, dass die Einstellung Servicemenü >> Heizung/Kühlung einstellen >> Heizkreis 2 >> Ext vergewissern; Raumtemp; Fühler = Nr"
+        },
+        {
+          "text": "Raumfühler defekt",
+          "remedy": "Der Raumfühler muss ausgetauscht werden"
+        }
+      ],
+      "remedies": [],
+      "page": "12"
+    },
+    {
+      "code": "A11",
+      "subCode": "3093",
+      "meaning": "Raumtemperaturfühler defekt",
+      "causes": [
+        {
+          "text": "Falsche Konfiguration des externen Raumfühlers. (Dies führt auch zu Alarm 1053.)",
+          "remedy": "Sich, dass die Einstellung Servicemenü >> Heizung/Kühlung einstellen >> Heizkreis 3 >> Ext vergewissern; Raumtemp; Fühler = Nr"
+        },
+        {
+          "text": "Raumfühler defekt",
+          "remedy": "Der Raumfühler muss ausgetauscht werden"
+        }
+      ],
+      "remedies": [],
+      "page": "12"
+    },
+    {
+      "code": "A11",
+      "subCode": "3094",
+      "meaning": "Raumtemperaturfühler defekt",
+      "causes": [
+        {
+          "text": "Falsche Konfiguration des externen Raumfühlers. (Dies führt auch zu Alarm 1051.)",
+          "remedy": "Sich, dass die Einstellung Servicemenü >> Heizung/Kühlung einstellen >> Heizkreis 4 >> Ext vergewissern; Raumtemp; Fühler = Nr"
+        },
+        {
+          "text": "Raumfühler defekt",
+          "remedy": "Der Raumfühler muss ausgetauscht werden"
+        }
+      ],
+      "remedies": [],
+      "page": "13"
+    },
+    {
+      "code": "A11",
+      "subCode": "3111",
+      "meaning": "Konfigurationsfehler: Falsche Fernbedienung",
+      "causes": [
+        {
+          "text": "Der Alarm wird ausgelöst, wenn zuvor ein Raumfühler quittiert wurde, dieser aber später durch einen anderen Raumfühlertyp mit Hygrometer ersetzt wird - oder umgekehrt",
+          "remedy": "Konfigurationsassistenten im Menü Service / Inbetriebnahme, es identifiziert automatisch den Typ des verwendeten Raumfühlers starten"
+        }
+      ],
+      "remedies": [],
+      "page": "13"
+    },
+    {
+      "code": "--",
+      "subCode": "3121",
+      "meaning": "Temperaturbegrenzer ausgelöst",
+      "causes": [
+        {
+          "text": "Hohe Temperatur im Heizkreis",
+          "remedy": "Überprüfen Sie die Funktion des Mischventils und des Mischermoduls und Überprüfen Sie die Abschaltschwelle des Temperaturwächters"
+        },
+        {
+          "text": "Unterbrochene Verbindung in der Verdrahtung zwischen Temperaturwächter und MC1-Eingang des MM100",
+          "remedy": "Verdrahtung auf Durchgang prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "13"
+    },
+    {
+      "code": "--",
+      "subCode": "3122",
+      "meaning": "Temperaturbegrenzer ausgelöst",
+      "causes": [
+        {
+          "text": "Hohe Temperatur",
+          "remedy": "Überprüfen Sie die Funktion des Mischventils und des Mischermoduls und Überprüfen Sie die Abschaltschwelle des Temperaturwächters"
+        },
+        {
+          "text": "Unterbrochene Verbindung in der Verdrahtung zwischen Temperaturwächter und MC1-Eingang des MM100",
+          "remedy": "Verdrahtung auf Durchgang prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "13"
+    },
+    {
+      "code": "--",
+      "subCode": "3123",
+      "meaning": "Temperaturbegrenzer ausgelöst",
+      "causes": [
+        {
+          "text": "Hohe Temperatur",
+          "remedy": "Überprüfen Sie die Funktion des Mischventils und des Mischermoduls und Überprüfen Sie die Abschaltschwelle des Temperaturwächters"
+        },
+        {
+          "text": "Unterbrochene Verbindung in der Verdrahtung zwischen Temperaturwächter und MC1-Eingang des MM100",
+          "remedy": "Verdrahtung auf Durchgang prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "13"
+    },
+    {
+      "code": "--",
+      "subCode": "3124",
+      "meaning": "Temperaturbegrenzer ausgelöst",
+      "causes": [
+        {
+          "text": "Hohe Temperatur",
+          "remedy": "Überprüfen Sie die Funktion des Mischventils und des Mischermoduls und Überprüfen Sie die Abschaltschwelle des Temperaturwächters"
+        },
+        {
+          "text": "Unterbrochene Verbindung in der Verdrahtung zwischen Temperaturwächter und MC1-Eingang des MM100",
+          "remedy": "Verdrahtung auf Durchgang prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "13"
+    },
+    {
+      "code": "A21",
+      "subCode": "3141",
+      "meaning": "Feuchtigkeitsfühler defekt",
+      "causes": [
+        {
+          "text": "Fühler für relative Luftfeuchtigkeit im Raumregler ist defekt",
+          "remedy": "Raumregler ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "13"
+    },
+    {
+      "code": "A22",
+      "subCode": "3142",
+      "meaning": "Feuchtigkeitsfühler defekt",
+      "causes": [
+        {
+          "text": "Fühler für relative Luftfeuchtigkeit im Raumregler ist defekt",
+          "remedy": "Raumregler ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "13"
+    },
+    {
+      "code": "A23",
+      "subCode": "3143",
+      "meaning": "Feuchtigkeitsfühler defekt",
+      "causes": [
+        {
+          "text": "Fühler für relative Luftfeuchtigkeit im Raumregler ist defekt",
+          "remedy": "Raumregler ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "13"
+    },
+    {
+      "code": "A24",
+      "subCode": "3144",
+      "meaning": "Feuchtigkeitsfühler defekt",
+      "causes": [
+        {
+          "text": "Fühler für relative Luftfeuchtigkeit im Raumregler ist defekt",
+          "remedy": "Raumregler ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "13"
+    },
+    {
+      "code": "A71",
+      "subCode": "3171",
+      "meaning": "Niedrige Batteriespannung im Funk-Raumtemperaturfühler im Heizkreis 1",
+      "causes": [
+        {
+          "text": "Niedriger Batteriestand",
+          "remedy": "Batterie im Funk- Raumfühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "14"
+    },
+    {
+      "code": "A91",
+      "subCode": "3181",
+      "meaning": "Funk-Raumtemperaturfühler für Heizkreis 1 sendet kein Signal",
+      "causes": [
+        {
+          "text": "Niedriger Batteriestand im Funk- Raumfühler",
+          "remedy": "Measure the battery's voltage and replace it if the voltage is weak"
+        },
+        {
+          "text": "Der Abstand zum Raumfühler ist zu groß",
+          "remedy": "Platzierung des Funk- Raumfühlers zu optimieren versuchen; Zunächst in der Nähe des Reglers, um die Funktion zu überprüfen platzieren; Wenn in dieser Situation keine Verbindung hergestellt werden kann, ist der Raumfühler eventuell defekt und muss ersetzt werden"
+        }
+      ],
+      "remedies": [],
+      "page": "14"
+    },
+    {
+      "code": "A01",
+      "subCode": "5201",
+      "meaning": "Außentemperaturfühler T1 – Kabelbruch",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Der Außenfühler T1 ist nicht installiert",
+          "remedy": "Außenfühler installieren"
+        },
+        {
+          "text": "Unterbrechung des Signalkabels zwischen Installationsleiterplatte und Außenfühler",
+          "remedy": "Signalkabel und die Verbindung zur Installationsleiterplatte überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "14"
+    },
+    {
+      "code": "A01",
+      "subCode": "5202",
+      "meaning": "Außentemperaturfühler T1 – Kurzschluss",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Außenfühler T1/ Signalkabel kurzgeschlossen",
+          "remedy": "Signalkabel prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "14"
+    },
+    {
+      "code": "H01",
+      "subCode": "5203",
+      "meaning": "Außentemperaturfühler T1 Fehler",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für die Warnungen 5201 und 5202",
+          "remedy": "Siehe mögliche Maßnahmen für die Warnungen 5201 und 5202"
+        },
+        {
+          "text": "Der Wert des Außenfühlers T1 liegt außerhalb des Bereichs (> 179 kOhm oder < 824 Ohm)",
+          "remedy": "Widerstand des Temperaturfühlerss messen; Wenn der Wert außerhalb des Bereichs liegt, kann das Signalkabel einen Bruch oder Kurzschluss aufweisen; Signalkabel oder den Fühler T1 ggf. ersetzen"
+        },
+        {
+          "text": "Installationsleiterplatte defekt",
+          "remedy": "Wenn der Fühler T1 den richtigen Widerstandwert hat und die gleiche Warnung (5201/5202) beim Anschließen des Fühlers bestehen bleibt: Installationsleiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "14"
+    },
+    {
+      "code": "A01",
+      "subCode": "5204",
+      "meaning": "Vorlauftemperaturfühler T0 – Kabelbruch",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Unterbrechung des Signalkabels zwischen Installationsleiterplatte und Fühler",
+          "remedy": "Unterbrechung des Signalkabels zwischen Installationsleiterplatte und Fühler"
+        }
+      ],
+      "remedies": [],
+      "page": "14"
+    },
+    {
+      "code": "A01",
+      "subCode": "5205",
+      "meaning": "Vorlauftemperaturfühler T0 – Kurzschluss",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Vorlauffühler T0/ Signalkabel kurzgeschlossen",
+          "remedy": "Signalkabel prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "14"
+    },
+    {
+      "code": "H01",
+      "subCode": "5206",
+      "meaning": "Vorlauftemperaturfühler T0 Fehler",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für die Warnungen 5204 und 5205",
+          "remedy": "Siehe mögliche Ursachen für die Warnungen 5204 und 5205"
+        },
+        {
+          "text": "Der Wert des T0-Vorlauffühlers liegt außerhalb des Bereichs (> 15 kOhm oder < 300 Ohm)",
+          "remedy": "Widerstand des Temperaturfühlers messen; Wenn der Wert außerhalb des Bereichs liegt, kann das Signalkabel einen Bruch oder Kurzschluss haben; Signalkabel oder den Fühler T0, falls erforderlich ersetzen"
+        },
+        {
+          "text": "Defekte Installationsleiterplatte",
+          "remedy": "Wenn der Fühler T0 den korrekten Widerstandswert hat und die gleiche Warnung (5204/5205) beim Anschließen des Fühlers weiterhin erscheint, die Installationsleiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "15"
+    },
+    {
+      "code": "A01",
+      "subCode": "5207",
+      "meaning": "Temperaturfühler TC1 – Kabelbruch",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Schraubklemme auf der Installationsleiterplatte nicht richtig angezogen",
+          "remedy": "Schraubklemmen / Stecker für TC1 prüfen"
+        },
+        {
+          "text": "Wärmeträgerausgangsfühler TC1/Signalkabel offener Stromkreis",
+          "remedy": "Bei von der Installationsleiterplatte getrenntem TC1 den gemessenen Widerstandswert mit der Fühlertabelle in der Installationsanleitung vergleichen; Reparieren Sie das Fühlerkabel oder ersetzen Sie den Fühler, falls erforderlich"
+        },
+        {
+          "text": "Defekte Installationsleiterplatte",
+          "remedy": "Installationsleiterplatte ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "15"
+    },
+    {
+      "code": "A01",
+      "subCode": "5208",
+      "meaning": "Temperaturfühler TC1 – Kurzschluss",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Wärmeträger Austrittsfühler TC1/ Signalkabel kurzgeschlossen",
+          "remedy": "Bei von der Installationsleiterplatte getrenntem TC1 den gemessenen Widerstandswert mit der Fühlertabelle in der Installationsanleitung vergleichen; Reparieren Sie das Fühlerkabel oder ersetzen Sie den Fühler, falls erforderlich"
+        },
+        {
+          "text": "Defekte Installationsleiterplatte",
+          "remedy": "Installationsleiterplatte ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "15"
+    },
+    {
+      "code": "H01",
+      "subCode": "5209",
+      "meaning": "Temperaturfühler TC1 Fehler",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe Mögliche Ursachen für die Fehlercodes 5207 und 5208",
+          "remedy": "Siehe Maßnahmen für die Fehlercodes 5207 und 5208"
+        }
+      ],
+      "remedies": [],
+      "page": "15"
+    },
+    {
+      "code": "A01",
+      "subCode": "5213",
+      "meaning": "Eintrittstemperaturfühler TC0 – Kabelbruch",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Schraubklemme/ Stecker an der Installationsleiterplatte für den Wärmeträgerrücklauffühler TC0 nicht richtig angezogen",
+          "remedy": "Schraubklemme/Stecker für TC0 prüfen"
+        },
+        {
+          "text": "Wärmeträgerrücklauffühler TC0/ Signalkabel defekt",
+          "remedy": "Bei von der Installationsleiterplatte getrenntem Fühler den Ohm-Wert messen und mit dem Tabellenwert in der Installationsanleitung vergleichen; Reparieren Sie das Kabel oder ersetzen Sie den Fühler, falls erforderlich"
+        },
+        {
+          "text": "Defekte Installationsleiterplatte",
+          "remedy": "Installationsleiterplatte ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "15"
+    },
+    {
+      "code": "A01",
+      "subCode": "5214",
+      "meaning": "Eintrittstemperaturfühler TC0 – Kurzschluss",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Wärmeträgerrücklauffühler TC0/ Signalkabel kurzgeschlossen",
+          "remedy": "Bei von der Installationsleiterplatte getrenntem TC0 den gemessenen Widerstandswert mit der Fühlertabelle in der Installationsanleitung vergleichen; Reparieren Sie das Fühlerkabel oder ersetzen Sie den Fühler, falls erforderlich"
+        },
+        {
+          "text": "Defekte Installationsleiterplatte",
+          "remedy": "Installationsleiterplatte ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "16"
+    },
+    {
+      "code": "H01",
+      "subCode": "5215",
+      "meaning": "Eintrittstemperaturfühler TC0 Fehler",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für die Alarmcodes 5213, 5214",
+          "remedy": "Siehe Maßnahmen für die Alarmcodes 5213, 5214"
+        }
+      ],
+      "remedies": [],
+      "page": "16"
+    },
+    {
+      "code": "A01",
+      "subCode": "5234",
+      "meaning": "Pooltemperaturfühler TP1 – Kabelbruch",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Die Schraubklemme/ Stecker für TC1 am Poolmodul ist nicht richtig angezogen",
+          "remedy": "Anschlüsse prüfen"
+        },
+        {
+          "text": "Defekter Fühler oder gebrochenes Signalkabel",
+          "remedy": "Bei vom Poolmodul getrenntem Fühler „TC1“ den Widerstand messen und mit der Fühlertabelle vergleichen; Reparieren Sie das Kabel oder ersetzen Sie den Fühler, falls erforderlich"
+        },
+        {
+          "text": "Defektes Poolmodul",
+          "remedy": "Poolmodul ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "16"
+    },
+    {
+      "code": "A01",
+      "subCode": "5235",
+      "meaning": "Pooltemperaturfühler TP1 – Kurzschluss",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Die Schraubklemme/ Stecker für „TC1“ am Poolmodul ist nicht richtig angezogen",
+          "remedy": "Anschlüsse prüfen"
+        },
+        {
+          "text": "Pooltemperaturfühler TP1/ Signalkabel kurzgeschlossen",
+          "remedy": "Bei vom Poolmodul getrenntem Fühler TC1 den Widerstand messen und mit der Fühlertabelle vergleichen; Reparieren Sie das Kabel oder ersetzen Sie den Fühler, falls erforderlich"
+        },
+        {
+          "text": "Poolmodul defelkt",
+          "remedy": "Poolmodul ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "16"
+    },
+    {
+      "code": "H01",
+      "subCode": "5236",
+      "meaning": "Pooltemperaturfühler TP1 Fehler",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für die Codes 5234, 5235",
+          "remedy": "Siehe Hinweise zur Fehlerbehebung für die Codes 5234, 5235"
+        }
+      ],
+      "remedies": [],
+      "page": "16"
+    },
+    {
+      "code": "A01",
+      "subCode": "5237",
+      "meaning": "Warmwasserfühler TW1 – Kabelbruch",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Schraubklemme/Stecker für TW1 auf der Installationsleiterplatte nicht richtig angezogen",
+          "remedy": "Schraubklemme/ Stecker prüfen"
+        },
+        {
+          "text": "Fühler TW1 oder Signalkabel defekt",
+          "remedy": "Bei von der Installationsleiterplatte getrenntem TW1 Fühler den Widerstand messen und mit der Fühlertabelle in der Installationsanleitung vergleichen; Reparieren Sie das Kabel oder ersetzen Sie den Fühler, falls erforderlich"
+        },
+        {
+          "text": "Installationsleiterplatte defekt",
+          "remedy": "Installationsleiterplatte ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "17"
+    },
+    {
+      "code": "A01",
+      "subCode": "5238",
+      "meaning": "Warmwasserfühler TW1 – Kurzschluss",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Warmwasserfühler TW1/ Signalkabel kurzgeschlossen",
+          "remedy": "Bei abgezogenem Fühler von der Installationsleiterplatte den Widerstand messen und mit der Fühlertabelle in der Installationsanleitung vergleichen; Kabel reparieren oder Fühler ersetzen, falls erforderlich"
+        },
+        {
+          "text": "Installationsleiterplatte defekt",
+          "remedy": "Wenn der Fühler in Ordnung ist und die Warnung immer noch ausgelöst wird: Installationsleiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "17"
+    },
+    {
+      "code": "H01",
+      "subCode": "5239",
+      "meaning": "Kein Signal vom Warmwassertemperaturfühler TW1 vorhanden. Warmwasserbereitung ist blockiert",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für die Fehlercodes 5237 und 5238",
+          "remedy": "Siehe Maßnahmen für die Fehlercodes 5237 und 5238"
+        }
+      ],
+      "remedies": [],
+      "page": "17"
+    },
+    {
+      "code": "A01",
+      "subCode": "5240",
+      "meaning": "Austrittstemperaturfühler Kühlung TK1 – Kurzschluss",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Schraubklemme/ Stecker für TK1 nicht richtig angezogen",
+          "remedy": "Schraubklemme/ Stecker prüfen"
+        },
+        {
+          "text": "Fühler TK1 oder Signalkabel ist defekt",
+          "remedy": "Bei vom Anschluss abgezogenem Fühler den Widerstand messen und mit der Fühlertabelle in der Installationsanleitung vergleichen; Reparieren Sie das Kabel oder ersetzen Sie den Fühler, falls erforderlich"
+        }
+      ],
+      "remedies": [],
+      "page": "17"
+    },
+    {
+      "code": "A01",
+      "subCode": "5241",
+      "meaning": "Austrittstemperaturfühler Kühlung TK1 – Kabelbruch",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Fühler TK1 oder Signalkabel ist kurzgeschlossen",
+          "remedy": "Bei von der Installationsleiterplatte getrenntem Fühler den Widerstand messen und mit der Fühlertabelle in der Installationsanleitung vergleichen; Reparieren Sie das Kabel oder ersetzen Sie den Fühler, falls erforderlich"
+        }
+      ],
+      "remedies": [],
+      "page": "17"
+    },
+    {
+      "code": "H01",
+      "subCode": "5242",
+      "meaning": "Austrittstemperaturfühler Kühlung TK1 Fehler",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für die Fehlercodes 5240 und 5241",
+          "remedy": "Siehe mögliche Maßnahmen für die Fehlercodes 5240 und 5241"
+        },
+        {
+          "text": "Ist die Funktion von TK1 sichergestellt, könnte möglicherweise die Erweiterungsleiterplatte in der passiven Kühlstation defekt sein",
+          "remedy": "Erweiterungsleiterplatte ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "18"
+    },
+    {
+      "code": "A01",
+      "subCode": "5243",
+      "meaning": "Eintrittstemperaturfühler Kühlung TK2 – Kabelbruch",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Anschlussklemmen für TK2 nicht richtig angezogen",
+          "remedy": "Anschlussklemmen prüfen"
+        },
+        {
+          "text": "Fühler TK1 oder Signalkabel ist defekt",
+          "remedy": "Bei von der Installationsleiterplatte getrenntem Fühler den Widerstand messen und mit der Fühlertabelle in der Installationsanleitung vergleichen; Reparieren Sie das Kabel oder ersetzen Sie den Fühler, falls erforderlich"
+        }
+      ],
+      "remedies": [],
+      "page": "18"
+    },
+    {
+      "code": "A01",
+      "subCode": "5244",
+      "meaning": "Eintrittstemperaturfühler Kühlung TK2 – Kurzschluss",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Fühler TK2 oder Signalkabel ist kurzgeschlossen",
+          "remedy": "Bei von der Installationsleiterplatte getrenntem Fühler den Widerstand messen und mit der Fühlertabelle in der Installationsanleitung vergleichen; Reparieren Sie das Kabel oder ersetzen Sie den Fühler, falls erforderlich"
+        }
+      ],
+      "remedies": [],
+      "page": "18"
+    },
+    {
+      "code": "H01",
+      "subCode": "5245",
+      "meaning": "Eintrittstemperaturfühler Kühlung TK2 Fehler",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für die Fehlercodes 5243 und 5244",
+          "remedy": "Siehe mögliche Ursachen für die Fehlercodes 5243 und 5244"
+        },
+        {
+          "text": "Wenn die Funktion von TK2 überprüft wird, ist möglicherweise die Erweiterungsleiterplatte in der passiven Kühlstation defekt",
+          "remedy": "Erweiterungsleiterplatte ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "18"
+    },
+    {
+      "code": "A01",
+      "subCode": "5246",
+      "meaning": "Elektr. Zuheizer E2: STB oder Druckwächter hat ausgelöst",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Überhitzungsschutz ausgelöst (bei 95 °C)",
+          "remedy": "Überhitzungsschutz zurücksetzen (Knopf fest drücken, bis es klickt)"
+        },
+        {
+          "text": "Niedriger Systemdruck. Luft im Heizsystem",
+          "remedy": "Heizungsanlage entlüften und neu befüllen"
+        },
+        {
+          "text": "Filter an der Rücklaufleitung des Wärmeträgers verstopft",
+          "remedy": "Filter reinigen"
+        },
+        {
+          "text": "Schlechte Zirkulation im Heizsystem",
+          "remedy": "Einstellventile und Thermostate prüfen"
+        },
+        {
+          "text": "Überhitzungsschutz defekt",
+          "remedy": "Ausschalttemperatur (95 °C) prüfen, bei zu frühem Auslösen ersetzen"
+        },
+        {
+          "text": "Umwälzpumpe PC0 läuft nicht",
+          "remedy": "Alarmprotokoll auf PC0-Alarme prüfen (z. B. 5918), auch Versorgungsspannung prüfen"
+        },
+        {
+          "text": "Umwälzpumpe defekt",
+          "remedy": "Pumpe tauschen, wenn sie trotz Spannung und ohne Alarm nicht läuft"
+        },
+        {
+          "text": "Schütz der elektrischen Heizung bleibt geschlossen",
+          "remedy": "Stufen einzeln schalten, Steuer- und Ausgangsspannung je Schütz messen; Schütz ersetzen, wenn es ohne Steuerspannung aktiv ist; bleibt die Steuerspannung immer 0 V oder immer 230 V: Installationsleiterplatte tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "19"
+    },
+    {
+      "code": "H01",
+      "subCode": "5252",
+      "meaning": "Volumenstrom im Wärmeträger eingeschränkt (Filter prüfen)",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Schlechte Zirkulation im Wärmeträger/ Heizsystem",
+          "remedy": "Filter am Rücklaufrohr prüfen und reinigen; Einstellventile und Thermostate für die Heizungsanlage prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "20"
+    },
+    {
+      "code": "A01",
+      "subCode": "5265",
+      "meaning": "Platine nicht verbunden",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Schlechte CAN-Bus-Verbindungen mit der Installationsleiterplatte oder der Kältekreisleiterplatte",
+          "remedy": "CAN-Bus-Verbindungen prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "20"
+    },
+    {
+      "code": "H01",
+      "subCode": "5266",
+      "meaning": "Platine nicht verbunden",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für die Warnung 5265",
+          "remedy": "Siehe Maßnahmen für die Warnung 5265"
+        }
+      ],
+      "remedies": [],
+      "page": "20"
+    },
+    {
+      "code": "A01",
+      "subCode": "5269",
+      "meaning": "Elektrischer Zuheizer an EE zu hohe Temperatur",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Schmutz im Filter in der Rücklaufleitung",
+          "remedy": "System /Filter reinigen"
+        },
+        {
+          "text": "Schlechte Zirkulation im Wärmeübertragungssystem/ Heizungssystem. Eventuell zusätzliche Rückschlagventile in der Anlage vorhanden",
+          "remedy": "Einstellventile/ Thermostate für die Heizungsanlage prüfen; Auf ausreichenden Durchfluss achten; Rückschlagventile entfernen"
+        },
+        {
+          "text": "Fühler TC1 defekt",
+          "remedy": "Bei von der Installationsleiterplatte getrenntem TC1 dessen Messwert mit der Fühlertabelle in der Installationsanleitung vergleichen; TC1-Fühler, falls erforderlich ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "20"
+    },
+    {
+      "code": "A01",
+      "subCode": "5271",
+      "meaning": "Heizkreis 1 hohe Vorlauftemperatur",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Niedriger Systemdruck. Luft im Heizsystem",
+          "remedy": "Heizungsanlage gemäß den Anweisungen der Installationsanleitung entlüften; Heizungsanlage neu befüllen"
+        },
+        {
+          "text": "Geringer Durchfluss im Heizungssystem",
+          "remedy": "Filter am Rücklaufrohr reinigen; Einstellventile und Thermostate für die Heizungsanlage prüfen"
+        },
+        {
+          "text": "Fühler T0 defekt",
+          "remedy": "Bei von der Installationsleiterplatte getrenntem Fühler den Fühlerwiderstand mit den Tabellenwerten für T0 aus der Installationsanleitung vergleichen"
+        },
+        {
+          "text": "Die Anlage bleibt im Heizbetrieb, das Umschaltventil hat bei Anforderung nicht auf Warmwasserbetrieb umgeschaltet",
+          "remedy": "Betreiben Sie das 3-Wege-Ventil im Handbetrieb und prüfen Sie, ob im Warmwasserbetrieb 230 V an Klemme 53 (VW1) anliegen; Wenn dies der Fall ist, aber das Ventil nicht schaltet, den Motor/ das Kabel für das Umschaltventil austauschen; Wenn im Warmwasserbetrieb keine Spannung anliegt: Installationsleiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "20"
+    },
+    {
+      "code": "A01",
+      "subCode": "5273",
+      "meaning": "Phasenüberwachung",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Ausgelöste Sicherung für die Wärmepumpe",
+          "remedy": "Sicherung im Schaltschrank zurücksetzen"
+        },
+        {
+          "text": "Fehlende Phase(n) an den Klemmen für die Versorgungsspannung der Wärmepumpe",
+          "remedy": "Prüfen, ob alle Phasen richtig angeschlossen sind und ob jede Phase Spannung führt"
+        },
+        {
+          "text": "Fehlende Phase(n) an den Klemmen für die Versorgungsspannung am EMI-Filter im Inverter",
+          "remedy": "Prüfen, ob alle Phasen an den Klemmen für den EMI-Filter anliegen"
+        },
+        {
+          "text": "Wenn an allen Phasen, die an den EMI- Filter angeschlossen sind, Spannung anliegt und der Alarm bestehen bleibt, ist der Inverter defekt",
+          "remedy": "Inverter austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "21"
+    },
+    {
+      "code": "A01",
+      "subCode": "5276",
+      "meaning": "Zu niedriger Druck im Solekreis",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Leckage oder unzureichend gefüllter Kälteträger.- Solekreislauf. Ausdehnungsgefäß im Solekreislauf falsch positioniert",
+          "remedy": "Auf Leckagen prüfen; Kälteträger.- Solekreislauf auffüllen; Der empfohlene Druck beträgt 2,5-3,0 bar; Richtige Position des Ausdehnungsgefäßes in der Saugseite prüfen; Der Drucksensor ist direkt vor der Umwälzpumpe in Strömungsrichtung montiert; Wenn die Pumpe anläuft, kann es zu einem kurzen Druckabfall kommen, der das Öffnen der Schutzvorrichtung bewirkt; Aus diesem Grund ist es ratsam, den Druck > 2,5 bar zu halten"
+        },
+        {
+          "text": "Unterbrochener Stromkreis am Eingang \"I15\" (werkseitig montierter Druckwächter) oder am gewählten externen Eingang (externer Druckwächter)",
+          "remedy": "Prüfen, ob der Druckwächter funktioniert oder ob das Kabel richtig an den Eingang angeschlossen ist"
+        }
+      ],
+      "remedies": [],
+      "page": "21"
+    },
+    {
+      "code": "A01",
+      "subCode": "5284",
+      "meaning": "Letzte thermische Desinfektion konnte nicht durchgeführt werden",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Aus dem Warmwasserspeicher wird kontinuierlich Wasser entnommen",
+          "remedy": "Beenden Sie die Dauerentnahme oder ändern (verlängern) Sie die Zeit für die thermische Desinfektion"
+        },
+        {
+          "text": "Die Heizleistung des Zuheizers ist im Verhältnis zur Warmwassermenge zu niedrig eingestellt",
+          "remedy": "Wenn die Absicherung erfordert, dass das Heizgerät mit begrenzter Leistung läuft: Eventuell eine längere Zeit für die thermische Desinfektion einplanen müssen; Die Zeit kann unter [Servicemenü >> Warmwasser >> Maximale Zeit] eingestellt werden"
+        },
+        {
+          "text": "Der Warmwasserfühler ist falsch platziert oder hat keinen guten Kontakt zur Temperaturerfassung",
+          "remedy": "Warmwasserfühler in die richtige Position bringen"
+        },
+        {
+          "text": "Luft im Heizregister (Heizschlange)",
+          "remedy": "Heizregister entlüften"
+        },
+        {
+          "text": "Bei Verwendung einer Warmwasserzirkulation eventuell zu große Energieverluste in den Leitungen",
+          "remedy": "Sicherstellen, dass die Zirkulationsleitungen gut isoliert sind"
+        },
+        {
+          "text": "Falscher Messwert vom Temperaturfühler TW1",
+          "remedy": "Bei vom Installationsleiterplatte abgeklemmtem Fühler den Widerstand messen und mit dem Tabellenwert in der Installationsanleitung vergleichen; Ihn, wenn nötig ersetzen"
+        },
+        {
+          "text": "Vertauschte Rohrleitungen im Warmwasser-System",
+          "remedy": "Vertauschten Rohrverbindungen ändern"
+        }
+      ],
+      "remedies": [],
+      "page": "22"
+    },
+    {
+      "code": "H01",
+      "subCode": "5285",
+      "meaning": "Frostgefahr im Heizsystem",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Defekter Fühler (T0, TC1, TC0)",
+          "remedy": "Verschiedenen Fühler überprüfen; Ohm-Werte mit den Angaben in der Installationsanleitung vergleichen; Fühler, falls erforderlich ersetzen"
+        },
+        {
+          "text": "Spannungsversorgung (230 V) zu Umwälzpumpe PC0 nicht vorhanden",
+          "remedy": "Prüfen, ob an der Klemme PC0 (51, N) auf der Installationsleiterplatte 230V anliegen; Wenn nicht: Auch prüfen, ob die Sicherung auf der Installationsleiterplatte in Ordnung ist"
+        },
+        {
+          "text": "Von der Modbus-gesteuerten Pumpe PC0 ist ein anderer Fehler aufgetreten",
+          "remedy": "Prüfen, ob im Alarmprotokoll zusätzliche Fehlercodes im Zusammenhang mit der Umwälzpumpe vorhanden sind"
+        },
+        {
+          "text": "Defekte Installationsleiterplatte (liefert keine 230V für PC0, obwohl die Sicherung in Ordnung ist)",
+          "remedy": "Installationsleiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "22"
+    },
+    {
+      "code": "A01",
+      "subCode": "5294",
+      "meaning": "Taupunktwächter hat angesprochen",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Kurzschluss im Kabel/ Feuchtesensor",
+          "remedy": "Widerstand des Stromkreises ob gegebenenfalls ein Übergangswiderstand besteht messen"
+        }
+      ],
+      "remedies": [],
+      "page": "22"
+    },
+    {
+      "code": "H01",
+      "subCode": "5295",
+      "meaning": "Taupunktwächter hat angesprochen",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Kurzschluss im Kabel/ Feuchtesensor",
+          "remedy": "Widerstand des Stromkreises ob ein Übergangswiderstand besteht messen"
+        },
+        {
+          "text": "Installationsleiterplatte fehlerhaft",
+          "remedy": "Die Spannung an der Klemme MD1 (34, 35) auf der Installationsleiterplatte messen, wobei der Feuchtigkeitssensor abgeklemmt ist; Wenn die Spannung < 2,5 V DC liegt, ist die Installationsleiterplatte zu ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "23"
+    },
+    {
+      "code": "A01",
+      "subCode": "5298",
+      "meaning": "Hochdruckalarm JR1",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Schmutz im Systemfilter/Filterkugelventil SC1",
+          "remedy": "Filter reinigen"
+        },
+        {
+          "text": "Schlechte Zirkulation im Wärmeübertragungssystem/ Heizungssystem",
+          "remedy": "Ausreichenden Durchfluss sicherstellen"
+        },
+        {
+          "text": "Luft im Wärmeübertragungssystem / Heizungssystem",
+          "remedy": "Heizungsanlage gemäß den Anweisungen in der Installationsanleitung, anschließend gegebenenfalls nachfüllen entlüften"
+        },
+        {
+          "text": "Fühler TC3, TC0 oder T0 fehlerhaft",
+          "remedy": "Temperaturen an den Fühlerpositionen mit einem externen Thermometer messen; Mit den im HMI angezeigten Temperaturen vergleichen; Fühler aus, wenn eine erhebliche Abweichung festgestellt wird tauschen"
+        },
+        {
+          "text": "Umschaltventil VW1 schaltet nicht von Warmwasserbereitung auf Heizung um",
+          "remedy": "Position von VW1 prüfen; A=Warmwasser, B=Heizsystem"
+        },
+        {
+          "text": "Defekte Installationsleiterplatte, fehlerhaftes Steuersignal für Umschaltventil",
+          "remedy": "Prüfen, ob die Klemme 53 auf der Installationsleiterplatte nur im Warmwasserbetrieb 230V bereitstellt"
+        },
+        {
+          "text": "Die Umwälzpumpe PC0 läuft nicht",
+          "remedy": "Prüfen, ob die Versorgungsspannung an der Pumpe anliegt und ob das Alarmprotokoll Fehlercodes für die Umwälzpumpe enthält"
+        },
+        {
+          "text": "Defekte Installationsleiterplatte, Versorgungsspannung, 230 V, fehlt an der Umwälzpumpe PC0",
+          "remedy": "Spannung an Klemme 51-N messen; Wenn keine Spannung vorhanden ist, Installationsleiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "23"
+    },
+    {
+      "code": "H01",
+      "subCode": "5299",
+      "meaning": "Hochdruckalarm JR1",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für den Fehlercode 5298",
+          "remedy": "Siehe mögliche Maßnahmen für den Fehlercode 5298"
+        }
+      ],
+      "remedies": [],
+      "page": "23"
+    },
+    {
+      "code": "A01",
+      "subCode": "5302",
+      "meaning": "Zu hohe Temperatur an der Kompressorsteuerung",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Hohe Umgebungstemperatur oder schlechte Wärmeübertragung zwischen Inverter und Kühlschlange",
+          "remedy": "Bei vereinzeltem Auftreten dieses Fehlercodes wird empfohlen, das Gerät ohne weitere Maßnahmen neu zu starten; Sollte der Fehlercode häufiger auftreten, siehe Fehlercode 5303 für weitere Informationen"
+        }
+      ],
+      "remedies": [],
+      "page": "23"
+    },
+    {
+      "code": "H01",
+      "subCode": "5303",
+      "meaning": "Zu hohe Temperatur an der Kompressorsteuerung",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Schlechte Wärmeübertragung zur Kühlschlange",
+          "remedy": "Schraubbefestigungen für die Kühlschlange und die Aluminiumkühlplatte prüfen; Kontaktflächen mit Wärmeleitpaste versehen"
+        },
+        {
+          "text": "Bei häufigen Alarmen ist der Inverter gegebenenfalls defekt",
+          "remedy": "Inverter austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "24"
+    },
+    {
+      "code": "A01",
+      "subCode": "5310",
+      "meaning": "Zu hohe Heißgastemperatur",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Sauggasüberhitzung zu hoch. Die Sauggasüberhitzung wird über TR5 - JR0 berechnet und steuert die Stellung des elektronischen Expansionsventils. Daher sind korrekte Messwerte von diesen Sensoren / Fühern wichtig",
+          "remedy": "Abgelesenen Wert vom Fühler TR5 mit dem Wert des externen Thermometers vergleichen; Manometer an den Kältemittelkreislauf anschließen und den Niederdruck messen; Den Wert der Verdampfungstemperatur mit dem Messwert von JR0 vergleichen"
+        },
+        {
+          "text": "Wenn weder JR0 noch TR5 defekt sind, könnte eine mögliche Ursache das elektronisch regelnde Expansionsventil sein",
+          "remedy": "Funktionstest zum Prüfen des EEV. Dadurch kann geprüft werden, dass Ventil nicht festsitzt verwenden"
+        }
+      ],
+      "remedies": [],
+      "page": "24"
+    },
+    {
+      "code": "H01",
+      "subCode": "5311",
+      "meaning": "Zu hohe Heißgastemperatur",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Defekter Heißgastemperaturfühler TR6",
+          "remedy": "Tatsächliche Heißgastemperatur mit einem Thermometer messen; Mit dem von TR6 angezeigten Wert vergleichen"
+        },
+        {
+          "text": "Sauggasüberhitzung zu hoch. Die Sauggasüberhitzung wird über TR5 - JR0 berechnet und steuert die Stellung des elektronischen Expansionsventils. Es sind daher korrekte Messwerte von diesen Sensoren/ Fühlern notwendig",
+          "remedy": "Abgelesenen Wert vom Fühler TR5 mit dem Wert des externen Thermometers vergleichen; Manometer an den Kältemittelkreislauf anschließen und den Niederdruck messen; Den Wert der Verdampfungstemperatur mit dem Messwert von JR0 vergleichen"
+        },
+        {
+          "text": "Wenn weder JR0 noch TR5 defekt sind, könnte eine mögliche Ursache das elektronisch regelnde Expansionsventil sein",
+          "remedy": "Funktionstest zum Prüfen des EEV. Dadurch wird sichergestellt, dass das Ventil nicht festsitzt verwenden"
+        },
+        {
+          "text": "Kältemittelmangel, entweder unzureichende Befüllung oder Verlust durch Leckage",
+          "remedy": "Nach Leckagen suchen; Diese, falls erforderlich beseitigen; Kältemittelfüllmenge prüfen und Kältekreis gegebenenfalls neu befüllen"
+        }
+      ],
+      "remedies": [],
+      "page": "24"
+    },
+    {
+      "code": "A01",
+      "subCode": "5314",
+      "meaning": "Heißgastemperaturfühler TR6 – Kabelbruch",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Unterbrochener Stromkreis für den Heißgastemperaturfühler TR6",
+          "remedy": "Widerstand des Fühlers TR6 und des Signalkabels prüfen und mit dem Tabellenwert in der Installationsanleitung vergleichen; Die Messung wird bei von der Kältekreisleiterplatte getrenntem Fühler durchgeführt; Falls erforderlich, den Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "24"
+    },
+    {
+      "code": "A01",
+      "subCode": "5315",
+      "meaning": "Heißgastemperaturfühler TR6 – Kurzschluss",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Heißgasfühler TR6 oder Signalkabel ist kurzgeschlossen",
+          "remedy": "Widerstand des Fühlers TR6 und des Signalkabels prüfen und mit dem Tabellenwert in der Installationsanleitung vergleichen; Die Messung erfolgt bei von der Installationsleiterplatte getrenntem Fühler; Falls erforderlich, Signalkabel oder Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "25"
+    },
+    {
+      "code": "H01",
+      "subCode": "5316",
+      "meaning": "Heißgastemperaturfühler TR6 Fehler",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für die Fehlercodes 5314 und 5315",
+          "remedy": "Siehe mögliche Maßnahmen für die Fehlercodes 5314 und 5315"
+        },
+        {
+          "text": "Wenn der Heißgasfühler TR6 korrekte Werte hat, ist möglicherweise die Kältekreisleiterplatte defekt",
+          "remedy": "Kältekreisleiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "25"
+    },
+    {
+      "code": "A01",
+      "subCode": "5320",
+      "meaning": "Kondensatortemperaturfühler TC3 – Kabelbruch",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Unterbrechung des Kondensatorausgangsfühlers TC3/ Signalkabel",
+          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler den Widerstand des Fühlers-/ Signalkabels messen und mit den Tabellenwerten in der Installationsanleitung vergleichen"
+        },
+        {
+          "text": "Der Stecker sitzt nicht richtig auf der Installationsleiterplatte",
+          "remedy": "Stecker prüfen"
+        },
+        {
+          "text": "Fühler TC3/ Signalkabel unterbrochen",
+          "remedy": "Fühler TC3 austauschen"
+        },
+        {
+          "text": "Defekte Installationsleiterplatte",
+          "remedy": "Installationsleiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "25"
+    },
+    {
+      "code": "A01",
+      "subCode": "5321",
+      "meaning": "Kondensatortemperaturfühler TC3 – Kurzschluss",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Kurzschluss am Kondensator Austrittsfühler TC3 oder am Signalkabel",
+          "remedy": "Bei von der Installationsleiterplatte getrenntem Fühler den Widerstand von Fühler und Signalkabel messen; Mit den Tabellenwerten in der Installationsanleitung vergleichen; Signalkabel reparieren oder Fühler austauschen"
+        },
+        {
+          "text": "Defekte Installationsleiterplatte",
+          "remedy": "Installationsleiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "25"
+    },
+    {
+      "code": "H01",
+      "subCode": "5322",
+      "meaning": "Kondensatortemperaturfühler TC3 Fehler",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für die Fehlercodes 5320, 5321",
+          "remedy": "Siehe mögliche Maßnahmen für die Fehlercodes 5320, 5321"
+        }
+      ],
+      "remedies": [],
+      "page": "25"
+    },
+    {
+      "code": "A01",
+      "subCode": "5330",
+      "meaning": "Kommunikationsfehler der Kompressorsteuerung",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Fehlende Versorgungsspannung L3 für 1phasigen Wechselrichter oder L1/L3 für 3phasigen Wechselrichter",
+          "remedy": "Signalweg für die Versorgunsspannung des Wechselrichters überprüfen; Sicherungen der Phasen L1 und L3 überprüfen"
+        },
+        {
+          "text": "Modbus-Störung",
+          "remedy": "Modbus-Kabel/ Verbindungsklemmen zwischen Kältekreisleiterplatte und Wechselrichter prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "25"
+    },
+    {
+      "code": "H01",
+      "subCode": "5331",
+      "meaning": "Kommunikationsfehler der Kompressorsteuerung",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Fehlende Versorgungsspannung L3 bei 1phasigem Wechselrichter oder L1/L3 bei 3phasigem Wechselrichter",
+          "remedy": "Signalweg für die Versorgunsspannung des Wechselrichters überprüfen; Sicherungen der Phasen L1 und L3 überprüfen"
+        },
+        {
+          "text": "Störung des Modbus oder wiederkehrende Unterbrechungen in der Kabelverbindung",
+          "remedy": "Modbus-Kabel/ Verbindungsklemmen zwischen Kältekreisleiterplatte und Wechselrichter prüfen; Stecker an beiden Enden der Verdrahtung abziehen und prüfen, ob die Kontakte in Ordnung sind; Modbus-Verdrahtung, falls erforderlich ersetzen"
+        },
+        {
+          "text": "Kältekreisleiterplatte defekt",
+          "remedy": "Prüfen, ob 12 V DC zwischen den Modbus-Klemmen 31-34 auf der Kältekreisleiterplatte verfügbar sind; Wenn 12 V DC fehlen, Kältekreisleiterplatte austauschen"
+        },
+        {
+          "text": "Wechselrichter defekt",
+          "remedy": "Wechselrichter austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "26"
+    },
+    {
+      "code": "H01",
+      "subCode": "5347",
+      "meaning": "Unterspannung an Stromversorgung",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Niedrige Netzspannung. Dieser Alarm kann auch im Falle eines Stromausfalls registriert werden und wird angezeigt, wenn die Wärmepumpe wieder eingeschaltet wird",
+          "remedy": "Bei wiederholten Warnungen wenden Sie sich an den Stromversorger"
+        },
+        {
+          "text": "Schlechte Kabelverbindung in der Versorgungsspannung (230 VAC) zur Installationsleiterplatte",
+          "remedy": "Ordnungsgemäße Kabelverbindung sicher stellen"
+        },
+        {
+          "text": "Wenn der Fehlercode konstant angezeigt wird, während die Versorgungsspannung freigegeben ist, liegt möglicherweise eine fehlerhafte Spannungsmessung vor, die durch eine defekte Installationsleiterplatte verursacht wird",
+          "remedy": "Installationsleiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "26"
+    },
+    {
+      "code": "A01",
+      "subCode": "5350",
+      "meaning": "Steuerungsfehler am Kompressor",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Versorgungsspannung außerhalb des zulässigen Bereichs",
+          "remedy": "Spannung messen; Sie muss zwischen 195-253 VAC liegen; System neu starten"
+        },
+        {
+          "text": "Schlechte Kabelverbindungen zwischen Inverter und Kompressor",
+          "remedy": "Verdrahtung /Verbindungen zwischen Inverter und Kompressor prüfen"
+        },
+        {
+          "text": "Flüssigkeit im Kompressor beim Startversuch. Wenn der Kompressorfühler TR1 einen falschen Wert anzeigt, kann der Kompressorstart gewährt werden, bevor das Kältemittel verdampft ist",
+          "remedy": "Vergewissern Sie sich, dass Fühler TR1 die richtige Temperatur anzeigt, indem Sie das Kompressorgehäuse mit einem Thermometer messen und die Werte vergleichen"
+        },
+        {
+          "text": "Falsche Einstellung der Drehschalter auf der Kältekreisleiterplatte",
+          "remedy": "Prüfen, ob die A- und P-Einstellung (Drehgeber) gemäß dem Schaltplan eingestellt sind; Es ist ratsam, diese Einstellungen noch einmal zu überprüfen, wenn die Kältekreisleiterplatte zuvor ausgetauscht wurde"
+        }
+      ],
+      "remedies": [],
+      "page": "26"
+    },
+    {
+      "code": "H01",
+      "subCode": "5351",
+      "meaning": "Steuerungsfehler am Kompressor",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für den Fehlercode 5350",
+          "remedy": "Siehe mögliche Maßnahmen für den Fehlercode 5350"
+        }
+      ],
+      "remedies": [],
+      "page": "27"
+    },
+    {
+      "code": "A01",
+      "subCode": "5354",
+      "meaning": "Stromaufnahme am Kompressor zu hoch",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Unterbrochene/ kurzgeschlossene Verdrahtung zwischen Inverter und Kompressor",
+          "remedy": "Verdrahtung zwischen Inverter und Kompressor überprüfen"
+        },
+        {
+          "text": "Die Versorgungsspannung liegt nicht im zulässigen Bereich",
+          "remedy": "Versorgungsspannung messen; Sie muss zwischen 195-253 VAC liegen; System neu starten"
+        }
+      ],
+      "remedies": [],
+      "page": "27"
+    },
+    {
+      "code": "H01",
+      "subCode": "5355",
+      "meaning": "Stromaufnahme am Kompressor zu hoch",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Unterbrochene/ kurzgeschlossene Verdrahtung zwischen Inverter und Kompressor",
+          "remedy": "Verdrahtung zwischen Inverter und Kompressor prüfen"
+        },
+        {
+          "text": "Inverter defekt",
+          "remedy": "Inverter austauschen"
+        },
+        {
+          "text": "Elektrischer Fehler im Kompressor",
+          "remedy": "Den Widerstand zwischen den Wicklungen und der Erde messen; Wenn der Widerstand < 10 KOhm liegt, den Kompressor austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "27"
+    },
+    {
+      "code": "A01",
+      "subCode": "5362",
+      "meaning": "Überspannung",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Die häufigste Ursache ist, dass der Kompressor aufgrund interner Eigenschaften nicht anspringt. Der Inverter reagiert daraufhin mit einem Überspannungsalarm",
+          "remedy": "Gelegentliche fehlgeschlagene Startversuche sind als normal anzusehen und erfordern keine weiteren Maßnahmen; Wenn der Fehlercode sehr häufig auftritt, z. B. 4-5 Mal hintereinander, und der Kompressor für längere Zeit blockiert ist, muss die Funktionsstörung weiter untersucht werden"
+        },
+        {
+          "text": "Unterbrochene Verbindung zu den Netzsicherungen",
+          "remedy": "Netzsicherungen im Hinblick auf einen schlechten Kontakt überprüfen"
+        },
+        {
+          "text": "Zu hohe Versorgungsspannung am Inverter",
+          "remedy": "Achtung! Öffnen Sie den Inverter nicht, um die Zwischenkreisspannung zu messen! Messen Sie stattdessen die eingehende Versorgungsspannung des Inverters; Sie darf bei den 1-Phasen-Modellen höchstens 253 VAC und bei den 3-Phasen-Modellen höchstens 440 VAC betragen"
+        }
+      ],
+      "remedies": [],
+      "page": "27"
+    },
+    {
+      "code": "A01",
+      "subCode": "5366",
+      "meaning": "Zu geringe Überhitzung des Kältemittels",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Antriebsmotor nicht korrekt am elektronischen Expansionsventil montiert",
+          "remedy": "Antriebsmotor prüfen"
+        },
+        {
+          "text": "Prüfen Sie, ob die elektronischen Expansionsventile in der richtigen Reihenfolge öffnen/ schließen",
+          "remedy": "Funktionstest vom Kältekreismodul aktivieren"
+        },
+        {
+          "text": "Defekter Antriebsmotor des Expansionsventils",
+          "remedy": "Widerstand zwischen dem grauen Kabel und den orangen, roten, gelben und schwarzen Kabeln. 46 kOhm = OK. Wenn der Stromkreis unterbrochen oder kurzgeschlossen ist, Motor austauschen messen"
+        },
+        {
+          "text": "Expansionsventil VR1 öffnet zu stark/ bleibt in offener Stellung blockiert",
+          "remedy": "Bei wiederholten Warnungen ist das Expansionsventil auszutauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "28"
+    },
+    {
+      "code": "H01",
+      "subCode": "5367",
+      "meaning": "Zu geringe Überhitzung des Kältemittels",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für den Fehlercode 5366",
+          "remedy": "Siehe mögliche Maßnahmen bei Fehlercode 5366"
+        }
+      ],
+      "remedies": [],
+      "page": "28"
+    },
+    {
+      "code": "H01",
+      "subCode": "5370",
+      "meaning": "Kompressor läuft nicht an",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Verbindung zur Hauptsicherung unterbrochen",
+          "remedy": "Hauptsicherungen auf schlechten Kontakt überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "28"
+    },
+    {
+      "code": "H01",
+      "subCode": "5371",
+      "meaning": "Falsche Position des Mischventiles in der passiven Kühlstation",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Unterbrochene oder fehlende Kabelverbindung zum Mischventil VK1",
+          "remedy": "Kabelverbindung prüfen"
+        },
+        {
+          "text": "Der Motor des Mischventils ist falsch montiert",
+          "remedy": "Prüfen, ob der Motor richtig im Verhältnis zum Ventil montiert ist, so dass er vollständig schließen kann"
+        },
+        {
+          "text": "Defekter Mischermotor",
+          "remedy": "Motor des Ventils austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "28"
+    },
+    {
+      "code": "H01",
+      "subCode": "5387",
+      "meaning": "PFC Kompressorsteuerung überhitzt",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Schlechte Wärmeübertragung zur Kühlschlange",
+          "remedy": "Befestigungen für die Kühlschlange und die Aluminiumkühlplatte überprüfen; Wärmeleitpaste an Kontaktflächen prüfen"
+        },
+        {
+          "text": "Bei wiederholten Alarmen ist der Inverter gegebenenfalls defekt",
+          "remedy": "Inverter austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "28"
+    },
+    {
+      "code": "A01",
+      "subCode": "5394",
+      "meaning": "Interner Kompressorsteuerungsfehler 1",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Störungen in der Netzspannung",
+          "remedy": "Prüfen, ob die Netzspannung zwischen 195-253 VAC liegt"
+        },
+        {
+          "text": "Kurzschluss in der Verdrahtung",
+          "remedy": "Verdrahtung zwischen Inverter und Kompressor überprüfen"
+        },
+        {
+          "text": "Falsche Einstellung des Drehschalters (P- Wahlschalter) auf der Kältekreisleiterplatte. Eine falsche Einstellung kann zu einer falschen Modulation der Versorgungsspannungen des Kompressors durch den Inverter führen",
+          "remedy": "P-Auswahl mit der festgelegten Einstellung aus der Installationsanleitung vergleichen"
+        },
+        {
+          "text": "Hohes Drehmoment im Kompressor. (Sehr geringe Fehlerwahrscheinlichkeit im Inverter.)",
+          "remedy": "Bei sporadischem Auftreten der Meldung starten Sie das Gerät neu; Weitere Maßnahmen sollten nur erforderlich sein, wenn die Funktionsstörung immer wieder auftritt; Siehe Fehlercode 5395 für weitere Informationen"
+        }
+      ],
+      "remedies": [],
+      "page": "29"
+    },
+    {
+      "code": "H01",
+      "subCode": "5395",
+      "meaning": "Interner Kompressorsteuerungsfehler 1",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für den Fehlercode 5394",
+          "remedy": "Siehe mögliche Maßnahmen für den Fehlercode 5394"
+        },
+        {
+          "text": "Defekter Kompressor. (Sehr geringe Fehlerwahrscheinlichkeit im Inverter.)",
+          "remedy": "Den Widerstand zwischen den Wicklungen des Kompressors und der Erde messen; Wenn der Widerstand < 10 kOhm liegt, den Kompressor austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "29"
+    },
+    {
+      "code": "A01",
+      "subCode": "5414",
+      "meaning": "Kältemittelkondensatfühler TR3 Heizbetrieb – Kabelbruch",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Die Schraubverbindung auf der Kältekreisleiterplatte für den Fühler TR3 ist nicht richtig angezogen",
+          "remedy": "Schraubverbindung/ Stecker prüfen"
+        },
+        {
+          "text": "Fühler TR3/ Signalkabel ist defekt",
+          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler den Widerstand messen und mit den Werten in der Installationsanleitung vergleichen; Falls defekt, Fühler / Kabelverbindung austauschen"
+        },
+        {
+          "text": "Kältekreisleiterplatte defekt",
+          "remedy": "Wenn der Fühler korrekt misst, aber derselbe Fehlercode weiterhin auftritt: Kältekreisleiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "29"
+    },
+    {
+      "code": "A01",
+      "subCode": "5415",
+      "meaning": "Kältemittelkondensatfühler TR3 Heizbetrieb – Kurzschluss",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Fühler TR3/ Signalkabel kurzgeschlossen",
+          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler den Widerstand messen und mit den Werten in der Installationsanleitung vergleichen; Falls defekt Fühler/ Kabelverbindung austauschen"
+        },
+        {
+          "text": "Kältekreisleiterplatte defekt",
+          "remedy": "Prüfung mit getrenntem TR3 Fühler ausführen; Wenn der gleiche Fehlercode 5415 weiterhin auftritt: Kältekreisleiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "29"
+    },
+    {
+      "code": "H01",
+      "subCode": "5416",
+      "meaning": "Kältemittelkondensatfühler TR3 Heizbetrieb Fehler",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für die Fehlercodes 5414, 5415",
+          "remedy": "Siehe mögliche Maßnahmen für die Fehlercodes 5414, 5415"
+        }
+      ],
+      "remedies": [],
+      "page": "30"
+    },
+    {
+      "code": "A01",
+      "subCode": "5420",
+      "meaning": "Kältemittelkondensatfühler TR4 Kühlbetrieb – Kabelbruch",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Die Schraubklemme auf der Kältekreisleiterplatte für den Fühler TR4 ist nicht richtig angezogen",
+          "remedy": "Schraubklemme und Stecker an Kältekreisleiterplatte prüfen"
+        },
+        {
+          "text": "Fühler TR4/ Signalkabel Unterbrechung",
+          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler dessen Widerstand messen; Falls er defekt ist, Fühler austauschen"
+        },
+        {
+          "text": "Kältekreisleiterplatte defekt",
+          "remedy": "Wenn der Fühler korrekt misst, aber derselbe Fehlercode weiterhin auftritt: Kältekreisleiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "30"
+    },
+    {
+      "code": "A01",
+      "subCode": "5421",
+      "meaning": "Kältemittelkondensatfühler TR4 Kühlbetrieb – Kurzschluss",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Fühler TR4/ Signalkabel Kurzschluss",
+          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler dessen Widerstand messen; Falls ein Kurzschluss vorliegt, Fühler austauschen"
+        },
+        {
+          "text": "Kältekreisleiterplatte defekt",
+          "remedy": "Wenn der Fühler korrekt misst, aber derselbe Fehlercode weiterhin auftritt: Kältekreisleiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "30"
+    },
+    {
+      "code": "H01",
+      "subCode": "5422",
+      "meaning": "Kältemittelkondensatfühler TR4 Kühlbetrieb Fehler",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für die Fehlercodes 5420, 5421",
+          "remedy": "Siehe mögliche Maßnahmen für die Fehlercodes 5420, 5421"
+        }
+      ],
+      "remedies": [],
+      "page": "30"
+    },
+    {
+      "code": "A01",
+      "subCode": "5426",
+      "meaning": "Sauggastemperaturfühler TR5 – Kabelbruch",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Die Schraubklemme auf der Kältekreisleiterplatte für den Fühler TR5 ist nicht richtig angezogen",
+          "remedy": "Schraubklemme und Stecker an Kältekreisleiterplatte prüfen"
+        },
+        {
+          "text": "Fühler TR5/ Signalkabel Unterbrechung",
+          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler dessen Widerstand messen; Falls er defekt ist, Fühler austauschen"
+        },
+        {
+          "text": "Kältekreisleiterplatte defekt",
+          "remedy": "Wenn der Fühler korrekt misst, aber derselbe Fehlercode weiterhin auftritt: Kältekreisleiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "30"
+    },
+    {
+      "code": "A01",
+      "subCode": "5427",
+      "meaning": "Sauggastemperaturfühler TR5 – Kurzschluss",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Fühler TR5/ Signalkabel Kurzschluss",
+          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler dessen Widerstand messen; Falls ein Kurzschluss vorliegt, Fühler austauschen"
+        },
+        {
+          "text": "Kältekreisleiterplatte defekt",
+          "remedy": "Wenn der Fühler korrekt misst, aber derselbe Fehlercode weiterhin auftritt: Kältekreisleiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "30"
+    },
+    {
+      "code": "H01",
+      "subCode": "5428",
+      "meaning": "Sauggastemperaturfühler TR5 Fehler",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für die Fehlercodes 5426, 5427",
+          "remedy": "Siehe mögliche Maßnahmen für die Fehlercodes 5426, 5427"
+        }
+      ],
+      "remedies": [],
+      "page": "31"
+    },
+    {
+      "code": "A01",
+      "subCode": "5432",
+      "meaning": "Niederdrucksensor JR0 – Kabelbruch",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung in der Leitung/ Klemme 17,19 auf der Kältekreisleiterplatte",
+          "remedy": "Verbindung und Klemmenanschlüsse 17, 19 auf der Kältekreisleiterplatte prüfen"
+        },
+        {
+          "text": "Kältekreisleiterplatte defekt",
+          "remedy": "Prüfen, ob zwischen den Klemmen 19 und 24 (Signalmasse) 5V Gleichstrom anliegen, wobei der Drucksensor abgeklemmt ist; Wenn die Spannung <0,5 V ist, die Kältekreisleiterplatte austauschen"
+        },
+        {
+          "text": "Drucksensor JR0 ist defekt",
+          "remedy": "Prüfen, ob zwischen Klemme 19 und 24 (Signalmasse) 5 V DC anliegen; Wenn Spannung 5V , Drucksensor austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "31"
+    },
+    {
+      "code": "H01",
+      "subCode": "5434",
+      "meaning": "Niederdrucksensor JR0 Fehler",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für den Fehlercode 5432",
+          "remedy": "Siehe mögliche Maßnahmen bei Fehlercode 5432"
+        }
+      ],
+      "remedies": [],
+      "page": "31"
+    },
+    {
+      "code": "A01",
+      "subCode": "5438",
+      "meaning": "Hochdrucksensor JR1 – Kabelbruch",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Schlechte Kabelverbindung/ Klemme 16,18 an der Kältekreisleiterplatte",
+          "remedy": "Verdrahtung und Klemmenanschlüsse 16, 18 an der Kältekreisleiterplatte prüfen"
+        },
+        {
+          "text": "Kältekreisleiterplatte defekt",
+          "remedy": "Prüfen, ob zwischen den Klemmen 18 und 22 (Signalmasse) bei abgeklemmtem Drucksensor 5 V DC anliegen; Wenn die Spannung fehlt oder <0,5 V ist, Kältekreisleiterplatte austauschen"
+        },
+        {
+          "text": "Drucksensor JR1 ist defekt",
+          "remedy": "Prüfen, ob zwischen Klemme 18 und 22 (Signalmasse) bei abgeklemmtem Drucksensor 5 V DC anliegen; Wenn die Spannung = 5 V DC, Drucksensor ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "31"
+    },
+    {
+      "code": "H01",
+      "subCode": "5440",
+      "meaning": "Hochdrucksensor JR1 Fehler",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für den Fehlercode 5438",
+          "remedy": "Siehe mögliche Maßnahmen bei Fehlercode 5438"
+        }
+      ],
+      "remedies": [],
+      "page": "31"
+    },
+    {
+      "code": "H01",
+      "subCode": "5448",
+      "meaning": "Kältemittelmenge zu gering",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Zu wenig Kältemittel in der Wärmepumpe",
+          "remedy": "Kältemittelfüllung prüfen; Hinweis! Aktivieren Sie die Funktion \"Evakuieren/ Füllen\", wenn Sie Kältemittel evakuieren oder einfüllen"
+        },
+        {
+          "text": "Zu wenig Kältemittel in der Wärmepumpe",
+          "remedy": "Leckage analysieren/ Kältekreis reparieren"
+        }
+      ],
+      "remedies": [],
+      "page": "31"
+    },
+    {
+      "code": "A01",
+      "subCode": "5452",
+      "meaning": "Interner Fehler der Kompressorsteuerung",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Inverter defekt",
+          "remedy": "Inverter austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "31"
+    },
+    {
+      "code": "A01",
+      "subCode": "5453",
+      "meaning": "Keine Stromversorgung zur Außeneinheit",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Niedrige oder keine Spannung am Außengerät (Kältekreismodul) ",
+          "remedy": "Hauptsicherungen auf schlechten Kontakt und ausgelöste Sicherungen überprüfen"
+        },
+        {
+          "text": "Niedrige eingehende Netzspannung",
+          "remedy": "Bei wiederholten Warnungen wenden Sie sich an den Stromversorger"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "A01",
+      "subCode": "5500",
+      "meaning": "Temperaturbegrenzer der Fußbodenheizung hat ausgelöst",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Der Schutzthermostat für die Fußbodenheizung hat ausgelöst",
+          "remedy": "Thermostat zurücksetzen, ggf. Heizkurve und Einstellungen anpassen"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "A01",
+      "subCode": "5503",
+      "meaning": "Verbindung zur Stromüberwachung gestört",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Fehlerhafte Verdrahtung/ Verbindungen",
+          "remedy": "Verdrahtung/ Verbindungen prüfen"
+        },
+        {
+          "text": "Schlechte Verbindung der CAN-Bus- Anschlüsse auf der Installationsleiterplatte oder dem Leistungswächter (Power Guard)",
+          "remedy": "CAN-Bus-Verbindungen an der Installationsleiterplatte und am Leistungswächter (Power Guard) überprüfen"
+        },
+        {
+          "text": "Unterbrechung des CAN-Bus-Kabels zwischen der Installationsleiterplatte und dem Leistungswächter",
+          "remedy": "CAN-Bus-Kabel austauschen"
+        },
+        {
+          "text": "Falscher Typ des CAN-Bus-Kabels",
+          "remedy": "CAN-Bus-Kabel gegen den richtigen Typ austauschen; Installationsanleitung für weitere Informationen beachten"
+        },
+        {
+          "text": "Das CAN-Bus-Kabel ist direkt neben der Versorgungsspannung der Wärmepumpe verlegt",
+          "remedy": "CAN-Bus- und Stromkabel mindestens 100 mm voneinander, um Störungen zu vermeiden trennen"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "A01",
+      "subCode": "5504",
+      "meaning": "Verbindung zur Stromüberwachung gestört",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für den Fehlercode 5503",
+          "remedy": "Siehe mögliche Maßnahmen für den Fehlercode 5503"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "A01",
+      "subCode": "5506",
+      "meaning": "Kompressor startet nicht",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Unterbrechung in Kabelverbindung zwischen Inverter und Kompressor",
+          "remedy": "Ordnungsgemäße Verbindung sicher stellen"
+        },
+        {
+          "text": "Vorübergehende Störung im Inverter",
+          "remedy": "Stromzufuhr zur Wärmepumpe, danach wieder einschalten unterbrechen"
+        },
+        {
+          "text": "Interner Fehler im Inverter",
+          "remedy": "Inverter austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "A01",
+      "subCode": "5507",
+      "meaning": "MR1 Hochdruckwarnung",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Der Wärmeträgerstrom ist zu gering. Grund dafür können lange Rohrleitungen oder ein ganz oder teilweise geschlossenes Heizsystem sein",
+          "remedy": "Versuchen Sie, den Druckabfall im Heizsystem zu verringern; Eventuell sind zusätzliche Rückschlagklappen vorhanden"
+        },
+        {
+          "text": "Defekter Druckwächter, d.h. unterbrochener Stromkreis, obwohl der aktuelle Druck unter dem Grenzwert liegt",
+          "remedy": "Druckwächter auswechseln, wenn er zu früh auslöst; Der normale Ausschaltdruck beträgt 44 bar (R410A)"
+        },
+        {
+          "text": "Unterbrechung oder schlechte Verbindung in der Verdrahtung zwischen MR1 und Inverter",
+          "remedy": "Kabelverbindungen zwischen MR1 und Inverter überprüfen"
+        },
+        {
+          "text": "Das Expansionsventil VR0/ EEV0 bleibt geschlossen. (Aufgrund des Empfängers zwischen den beiden Expansionsventilen kann ein Hochdruckalarm vor einem Niederdruckalarm ausgelöst werden)",
+          "remedy": "Funktionstest aktivieren und Funktion des Expansionsventils überprüfen; Wenn es nicht regelt zuerst die Verdrahtung zwischen Kältekreis-LP und Spule bzw. die Spule selbst prüfen: Komplette Expansionsventil austauschen bevor"
+        }
+      ],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "H01",
+      "subCode": "5508",
+      "meaning": "MR1 Hochdruckalarm",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für den Fehlercode 5507 oben",
+          "remedy": "Siehe mögliche Maßnahmen für den Fehlercode 5507 oben"
+        }
+      ],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "A01",
+      "subCode": "5512",
+      "meaning": "Kondensationstemperatur außerhalb des Regelungsbereichs",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Zu niedrige Verdampfungstemperatur im Verhältnis zur Kondensationstemperatur",
+          "remedy": "Die wahrscheinlichste Ursache ist ein Betrieb im Grenzbereich des Kompressors; Siehe Diagramm in der Serviceanleitung"
+        }
+      ],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "H01",
+      "subCode": "5513",
+      "meaning": "Kondensationstemperatur zu hoch",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Zu niedrige Verdampfungstemperatur im Verhältnis zur Kondensationstemperatur",
+          "remedy": "Die wahrscheinlichste Ursache ist ein Betrieb im Grenzbereich des Kompressors; Siehe Envelope Diagramme in der Serviceanleitung"
+        },
+        {
+          "text": "Zu geringer Durchfluss oder zu hohe Temperaturspreizung in der Heizungsanlage",
+          "remedy": "Temperatureinstellungen / Durchfluss optimieren"
+        }
+      ],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "A01",
+      "subCode": "5514",
+      "meaning": "Verdampfungsdruck an JR0 zu niedrig",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Unzureichender Durchfluss im Kälteträger/ Sole-Kreislauf",
+          "remedy": "Funktion der Umwälzpumpe des Kälteträgers / Solekreislaufs prüfen"
+        },
+        {
+          "text": "Eines der Expansionsventile ist in der geschlossenen Position blockiert",
+          "remedy": "Steuerkabel zu den Expansionsventilen prüfen; Testzyklus für das Kältekreismodul durchführen und prüfen, ob sich die Expansionsventile öffnen"
+        },
+        {
+          "text": "Kältekreisleiterplatte defekt",
+          "remedy": "Wenn eine der Spannungen fehlt: Kältekreisleiterplatte wie oben beschrieben austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "A01",
+      "subCode": "5522",
+      "meaning": "Innen- und Außeneinheit passen nicht zueinander",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Falsche Kombination von P-Einstellungen auf der Installationsleiterplatte und/ oder der Kältekreisleiterplatte. In vielen Fällen kann es sein, dass eine Leiterplatte ausgetauscht und die neue nicht richtig konfiguriert wurde",
+          "remedy": "Wenn möglich: Einstellungen der alten Leiterplatte aus dem Gerät kopieren; Alternativ die Drehgebereinstellungen mit den zugelassenen Kombinationen, die in der Installationsanleitung angegeben sind vergleichen; In vielen Fällen kann es sein, dass eine Leiterplatte ausgetauscht wurde und die neue nicht richtig konfiguriert wurde"
+        }
+      ],
+      "remedies": [],
+      "page": "34"
+    },
+    {
+      "code": "A01",
+      "subCode": "5523",
+      "meaning": "Interner Fehler 3 der Kompressorsteuerung",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Eine oder mehrere Eingangsphasen zum Inverter fehlen",
+          "remedy": "Prüfen, ob alle Phasen angeschlossen und vorhanden sind"
+        },
+        {
+          "text": "Interner Fehler im Inverter",
+          "remedy": "Vorübergehende Störung; Weitere Alarme in der Kundenebene (Code 5524) abwarten, bis weitere Maßnahmen ergriffen werden"
+        }
+      ],
+      "remedies": [],
+      "page": "34"
+    },
+    {
+      "code": "H01",
+      "subCode": "5524",
+      "meaning": "Interner Fehler 3 der Kompressorsteuerung",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Interner Fehler im Inverter",
+          "remedy": "Inverter austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "34"
+    },
+    {
+      "code": "H01",
+      "subCode": "5527",
+      "meaning": "Zu viel Kältemittel im Kältekreis",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Wärmepumpe kältemittelseitig überfüllt",
+          "remedy": "Kältekreis evakuieren und die auf dem Typenschild angegebene Menge wieder einfüllen"
+        }
+      ],
+      "remedies": [],
+      "page": "34"
+    },
+    {
+      "code": "A01",
+      "subCode": "5531",
+      "meaning": "Kompressortemperaturfühler TR1 – Kabelbruch",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung zwischen Fühler TR1 und Kältekreisleiterplatte",
+          "remedy": "Kabelverbindungen und Stecker prüfen"
+        },
+        {
+          "text": "Unterbrechung am Temperaturfühler TR1 des Kompressors oder am Signalkabel",
+          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler den Widerstand messen; Wenn der Stromkreis unterbrochen ist (unendlicher Widerstand), den Fühler ersetzen"
+        },
+        {
+          "text": "Wenn der Fühler nachweislich funktioniert, der Fehlercode aber trotzdem erzeugt wird, kann die Kältekreisleiterplatte defekt sein",
+          "remedy": "Kältekreisleiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "34"
+    },
+    {
+      "code": "A01",
+      "subCode": "5532",
+      "meaning": "Kompressortemperaturfühler TR1 – Kurzschluss",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Kompressorfühler TR1/ Signalkabel ist kurzgeschlossen",
+          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler den Widerstand des Fühlers messen; Falls Kurzschluss, Fühler TR1 austauschen"
+        },
+        {
+          "text": "Wenn der Fühler nachweislich funktioniert, der Fehlercode aber trotzdem erzeugt wird, kann die Kältekreisleiterplatte defekt sein",
+          "remedy": "Kältekreisleiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "34"
+    },
+    {
+      "code": "H01",
+      "subCode": "5533",
+      "meaning": "Kompressortemperaturfühler TR1 Fehler",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für die Fehlercodes 5531, 5532",
+          "remedy": "Siehe mögliche Maßnahmen für die Fehlercodes 5531, 5532"
+        }
+      ],
+      "remedies": [],
+      "page": "35"
+    },
+    {
+      "code": "H01",
+      "subCode": "5541",
+      "meaning": "Keine Kommunikation mit Poolmodul",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung der CAN-Bus- Anschlüsse an der Installationsleiterplatte oder dem Poolmodul",
+          "remedy": "CAN-Bus-Verbindungen auf der Installationsleiterplatte und dem Poolmodul überprüfen"
+        },
+        {
+          "text": "Unterbrechung des CAN-Bus-Kabels zwischen Installationsleiterplatte und Poolmodul",
+          "remedy": "CAN-Bus-Kabel zwischen der Installationsleiterplatte und Poolmodul austauschen"
+        },
+        {
+          "text": "Ungeeignetes CAN-Bus-Kabel",
+          "remedy": "Zum passenden Kabeltyp wechseln; Weitere Informationen finden Sie in der Installationsanleitung"
+        },
+        {
+          "text": "Das CAN-Bus-Kabel ist direkt neben Spannungsversorgung der Wärmepumpe verlegt",
+          "remedy": "CAN-Bus- und spannungsführende Leitungen mindestens 100 mm voneinander um Störungen zu vermeiden trennen"
+        },
+        {
+          "text": "Unsachgemäße Erdung des CAN-Bus- Kabels",
+          "remedy": "Abschirmung des Kabels von/ an Erdung trennen/ anschließen"
+        }
+      ],
+      "remedies": [],
+      "page": "35"
+    },
+    {
+      "code": "A01",
+      "subCode": "5543",
+      "meaning": "Überhitzungstemperatur ist über dem Optimum",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Falscher Messwert vom Sauggastemperaturfühler TR5",
+          "remedy": "Temperatur mit einem externen Thermometer messen; Wenn der angezeigte Wert nicht mit dem gemessenen Wert übereinstimmt Fühler austauschen"
+        },
+        {
+          "text": "Falscher Messwert vom Niederdrucksensor JR0",
+          "remedy": "Manometer anschließen und den Druck auf der Niederdruckseite prüfen; Niederdrucksensor aus, wenn die Werte nicht übereinstimmen tauschen"
+        },
+        {
+          "text": "Fehlerhafter Anschluss am Steuersignalkabel für das Expansionsventil",
+          "remedy": "Prüfen, ob das Kabel an beiden Enden richtig befestigt ist"
+        },
+        {
+          "text": "Kältemittelmangel oder defektes Expansionsventil",
+          "remedy": "Eine Überhitzung des Sauggases unter 6 K für 10 Minuten kann ein Zeichen für einen Kältemittel Mangel sein, aber die Symptome können auch durch ein Expansionsventil verursacht werden, das nicht richtig öffnet; Kältekreis prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "35"
+    },
+    {
+      "code": "A01",
+      "subCode": "5547",
+      "meaning": "Sole-Eintrittstemperatur an TB0 ist zu niedrig",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Der Temperaturgrenzwert für TB0 kann eventuell niedriger eingestellt werden",
+          "remedy": "Eingestellte Temperaturgrenze für TB0 überprüfen"
+        },
+        {
+          "text": "Falscher Messwert vom Fühler TB0",
+          "remedy": "Messwert des Fühlers mit der tatsächlichen Temperatur vergleichen; Bei einer Abweichung den Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "35"
+    },
+    {
+      "code": "H01",
+      "subCode": "5549",
+      "meaning": "Sole-Eintrittstemperatur an TB0 ist zu niedrig",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für den Fehlercode 5547",
+          "remedy": "Siehe mögliche Maßnahmen bei Fehlercode 5547"
+        }
+      ],
+      "remedies": [],
+      "page": "35"
+    },
+    {
+      "code": "A01",
+      "subCode": "5551",
+      "meaning": "Sole-Austrittstemperatur an TB1 ist zu niedrig",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Falscher Messwert vom Fühler TB1",
+          "remedy": "Messwert des Fühlers mit der tatsächlichen Temperatur vergleichen; Bei einer Abweichung den Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "H01",
+      "subCode": "5553",
+      "meaning": "Sole-Austrittstemperatur an TB1 ist zu niedrig",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für den Fehlercode 5551",
+          "remedy": "Siehe mögliche Maßnahmen bei Fehlercode 5551"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "A01",
+      "subCode": "5555",
+      "meaning": "Sole-Eintrittstemperatur an TB0 ist zu hoch",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Falscher Messwert vom Fühler TB0",
+          "remedy": "Messwert des Fühlers mit der tatsächlichen Temperatur vergleichen; Bei einer Abweichung TB0 austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "H01",
+      "subCode": "5557",
+      "meaning": "Sole-Eintrittstemperatur an TB0 ist zu hoch",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für den Fehlercode 5555",
+          "remedy": "Siehe mögliche Maßnahmen bei Fehlercode 5555"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "A01",
+      "subCode": "5559",
+      "meaning": "Sole-Austrittstemperatur an TB1 ist zu hoch",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Falscher Messwert vom Fühler TB1",
+          "remedy": "Messwert des Fühlers mit der tatsächlichen Temperatur vergleichen; Bei einer Abweichung TB1 austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "H01",
+      "subCode": "5561",
+      "meaning": "Sole-Austrittstemperatur an TB1 ist zu hoch",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Falscher Messwert vom Fühler TB1",
+          "remedy": "Messwert des Fühlers mit der tatsächlichen Temperatur vergleichen; Bei einer Abweichung TB1 austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "A01",
+      "subCode": "5563",
+      "meaning": "Hohe Temperaturdifferenz zwischen TB0 und TB1",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Der Solekreisfilter ist verstopft",
+          "remedy": "Filter prüfen, falls nötig, reinigen"
+        },
+        {
+          "text": "Luft im Solekreis",
+          "remedy": "Solekreislauf gemäß den Anweisungen der Installationsanleitung entlüften"
+        },
+        {
+          "text": "Soleumwälzpumpe PB3 ist defekt",
+          "remedy": "Solepumpe PB3 durch manuelle Bedienung über das Display testen"
+        },
+        {
+          "text": "Falscher Messwert vom Solefühler TB0/TB1",
+          "remedy": "Angezeigten Werte mit den tatsächlichen Temperaturen, die mit einem externen Thermometer gemessen wurden vergleichen; Ersetzen Sie den/ die Fühler, wenn Sie eine Abweichung feststellen"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "H01",
+      "subCode": "5565",
+      "meaning": "Hohe Temperaturdifferenz zwischen TB0 und TB1",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Der Solekreisfilter ist verstopft",
+          "remedy": "Filter prüfen, falls nötig, reinigen"
+        },
+        {
+          "text": "Luft im Solekreis",
+          "remedy": "Solekreislauf gemäß den Anweisungen der Installationsanleitung entlüften"
+        },
+        {
+          "text": "Soleumwälzpumpe PB3 ist defekt",
+          "remedy": "Solepumpe PB3 durch manuelle Bedienung über das Display testen"
+        },
+        {
+          "text": "Falscher Messwert vom Solefühler TB0/ TB1",
+          "remedy": "Angezeigten Werte mit den tatsächlichen Temperaturen, die mit einem externen Thermometer gemessen wurden vergleichen; Ersetzen Sie den/ die Fühler, wenn Sie eine Abweichung feststellen"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "A01",
+      "subCode": "5571",
+      "meaning": "Sole-Eintrittstemperaturfühler TB0 – Kurzschluss",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Defekter Fühler TB0 oder kurzgeschlossenes Signalkabel",
+          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler den Widerstand des Fühlers messen; Falls Kurzschluss TB0 austauschen"
+        },
+        {
+          "text": "Wenn der Fühler nachweislich funktioniert, der Fehlercode aber trotzdem ausgegeben wird, ist möglicherweise die Kältekreisleiterplatte defekt",
+          "remedy": "Kältekreisleiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "A01",
+      "subCode": "5573",
+      "meaning": "Sole-Eintrittstemperaturfühler TB0 – Kabelbruch",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Soleeintrittsfühler TB0/Signalkabel Unterbrechung",
+          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler den Widerstand messen; Falls defekt, TB0 austauschen"
+        },
+        {
+          "text": "Schraubklemme für Solefühler TB0 nicht richtig angezogen, oder Stecker defekt",
+          "remedy": "Schraubklemme / Stecker prüfen"
+        },
+        {
+          "text": "Wenn der Fühler nachweislich funktioniert, der Fehlercode aber trotzdem auftritt, ist möglicherweise die Kältekreisleiterplatte defekt",
+          "remedy": "Kältekreisleiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "H01",
+      "subCode": "5575",
+      "meaning": "Sole-Eintrittstemperaturfühler TB0 Fehler",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für die Fehlercodes 5571, 5573",
+          "remedy": "Siehe mögliche Maßnahmen für die Fehlercodes 5571, 5573"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "A01",
+      "subCode": "5577",
+      "meaning": "Sole-Austrittstemperaturfühler TB1 – Kurzschluss",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Soleaustrittsfühler TB1/ Signalkabel ist kurzgeschlossen",
+          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler den Widerstand messen; Falls Kurzschluss, Fühler austauschen"
+        },
+        {
+          "text": "Wenn der Fühler nachweislich funktioniert, der Fehlercode aber trotzdem auftritt, ist möglicherweise die Kältekreisleiterplatte defekt",
+          "remedy": "Kältekreisleiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "A01",
+      "subCode": "5579",
+      "meaning": "Sole-Austrittstemperaturfühler TB1 – Kabelbruch",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Unterbrechung an Soleaustrittsfühler TB1/ Signalkabel",
+          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler den Widerstand messen; Falls Unterbrechung, Fühler austauschen"
+        },
+        {
+          "text": "Schraubklemme für Soleaustrittsfühler TB1 nicht richtig angezogen",
+          "remedy": "Schraubklemmen und Stecker prüfen"
+        },
+        {
+          "text": "Wenn der Fühler nachweislich funktioniert, der Fehlercode aber trotzdem auftritt, ist möglicherweise die Kältekreisleiterplatte defekt",
+          "remedy": "Kältekreisleiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "38"
+    },
+    {
+      "code": "H01",
+      "subCode": "5581",
+      "meaning": "Sole-Austrittstemperaturfühler TB1 Fehler",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für die Fehlercodes 5577, 5579",
+          "remedy": "Siehe mögliche Maßnahmen für die Fehlercodes 5577, 5579"
+        }
+      ],
+      "remedies": [],
+      "page": "38"
+    },
+    {
+      "code": "H01",
+      "subCode": "5585",
+      "meaning": "Niederdrucksensor detektiert Probleme im Solekreis",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für Fehlercode 5514",
+          "remedy": "Siehe mögliche Maßnahmen für Fehlercode 5514"
+        }
+      ],
+      "remedies": [],
+      "page": "38"
+    },
+    {
+      "code": "A01",
+      "subCode": "5593",
+      "meaning": "Keine Kommunikation mit Poolmodul",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "EMS-Kabel nicht angeschlossen oder unterbrochen",
+          "remedy": "EMS Verbindung prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "38"
+    },
+    {
+      "code": "A01",
+      "subCode": "5594",
+      "meaning": "Luft im System",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Der Durchfluss wird durch ein Ventil oder Filter blockiert",
+          "remedy": "Einige Minuten, bis das Gerät abgekühlt ist warten; Prüfen, ob der Durchfluss durch ein geschlossenes Ventil blockiert wird; Filter prüfen und bei Bedarf reinigen"
+        },
+        {
+          "text": "Der Durchfluss ist aufgrund einer schlechten elektrischen Verbindung zur Umwälzpumpe blockiert",
+          "remedy": "Sicherstellen, dass die Umwälzpumpe läuft"
+        },
+        {
+          "text": "Wenn der Durchfluss nicht blockiert wird, befindet sich eventuell Luft im Gerät",
+          "remedy": "Befüllung und Entlüftung gemäß der in der Installationsanleitung beschriebenen Vorgehensweise erneut durchführen; Sicherstellen, dass die gesamte Luft aus dem Gerät und dem Heizsystem entfernt wurde"
+        }
+      ],
+      "remedies": [],
+      "page": "38"
+    },
+    {
+      "code": "H01",
+      "subCode": "5900",
+      "meaning": "Interner Fehler im Steuergerät (HMI)",
+      "causes": [
+        {
+          "text": "Eine der Phasen ist nicht zwischen Inverter und Kompressor angeschlossen",
+          "remedy": "Phasenanschluss herstellen"
+        },
+        {
+          "text": "Wicklungsunterbrechung am Kompressor",
+          "remedy": "Widerstand der Wicklungen am Kompressor messen"
+        }
+      ],
+      "remedies": [],
+      "page": "38"
+    },
+    {
+      "code": "A01",
+      "subCode": "5902",
+      "meaning": "Überlast des Kompressormotors",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Niedrige Versorgungsspannung. Zwischen jeder Phase und dem Nullleiter müssen mindestens 195 VAC vorhanden sein",
+          "remedy": "Spannungen messen; Sich an den Stromversorger, um eine protokollierte Messung durchzuführen, wenn das Problem immer wieder auftritt wenden"
+        }
+      ],
+      "remedies": [],
+      "page": "38"
+    },
+    {
+      "code": "A01",
+      "subCode": "5903",
+      "meaning": "Fehler im Kompressormotor",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Dieser Alarm tritt oft in Verbindung mit anderen Alarmen hoher Priorität des Inverters auf",
+          "remedy": "Die Alarmprotokolle, um zu sehen prüfen, ob es weitere Alarme gibt, die im Zusammenhang mit dem Inverter stehen und Aufschluss über die Ursache des Fehlers geben könnten"
+        }
+      ],
+      "remedies": [],
+      "page": "39"
+    },
+    {
+      "code": "A01",
+      "subCode": "5904",
+      "meaning": "Externer Fehler am Inverter",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Inverter defekt",
+          "remedy": "Inverter austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "39"
+    },
+    {
+      "code": "A01",
+      "subCode": "5905",
+      "meaning": "Versorgungsspannung für die Invertersteuerung zu gering",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Die Versorgungsspannung ist niedriger als 195 VAC",
+          "remedy": "Phasen zum Inverter messen; Sich an den Stromversorger, wenn das Problem weiterhin besteht wenden"
+        }
+      ],
+      "remedies": [],
+      "page": "39"
+    },
+    {
+      "code": "A01",
+      "subCode": "5906",
+      "meaning": "Kurzzeitige starke Überlast des Kompressormotors",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Wenn das Problem immer wieder auftritt, ist es wahrscheinlich, dass der Rotor blockiert ist oder schwergängig ist",
+          "remedy": "Versorgung des Kompressors prüfen; Versorgung trennen; Wicklungen des Kompressors zwischen U-V, V-W, U-W messen"
+        }
+      ],
+      "remedies": [],
+      "page": "39"
+    },
+    {
+      "code": "A01",
+      "subCode": "5908",
+      "meaning": "Fehler bei der Initialisierung der Invertersteuerung",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Initialisierungsfehler",
+          "remedy": "Initialisierung beginnt neu"
+        }
+      ],
+      "remedies": [],
+      "page": "39"
+    },
+    {
+      "code": "A01",
+      "subCode": "5909",
+      "meaning": "Umwälzpumpe mit unbekannten Funktionen am Modbus angeschlossen",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Die Umwälzpumpe ist auf einer allgemeinen Adresse voreingestellt",
+          "remedy": "Zuletzt angeschlossene Umwälzpumpe entweder als PC0 oder PC1 konfigurieren"
+        }
+      ],
+      "remedies": [],
+      "page": "39"
+    },
+    {
+      "code": "A01",
+      "subCode": "5917",
+      "meaning": "Keine Kommunikation mit der Heizungspumpe PC0",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Fehlende Versorgungsspannung an der Umwälzpumpe",
+          "remedy": "Spannungsversorgung der Pumpe prüfen"
+        },
+        {
+          "text": "Das Kommunikationskabel für Modbus ist nicht richtig angeschlossen",
+          "remedy": "Kommunikationskabel und die Anschlüsse überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "39"
+    },
+    {
+      "code": "H01",
+      "subCode": "5918",
+      "meaning": "Volumenstrom für Umwälzpumpe PC0 zu gering",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Luft im System",
+          "remedy": "Heizungsanlage/ Hydraulik prüfen, Anlage entlüften und befüllen"
+        }
+      ],
+      "remedies": [],
+      "page": "39"
+    },
+    {
+      "code": "A01",
+      "subCode": "5919",
+      "meaning": "Umwälzpumpe PC0 ist blockiert",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Der Rotor ist blockiert, z. B. durch Fremdkörper oder Ablagerungen, die eine Drehung verhindern",
+          "remedy": "Filter und Wasserqualität prüfen; Pumpenmotor aus dem Pumpengehäuse entfernen, reinigen und instandsetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "39"
+    },
+    {
+      "code": "A01",
+      "subCode": "5920",
+      "meaning": "Versorgungsspannung für Umwälzpumpe PC0 zu gering",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Die Versorgungsspannung für PC0 ist niedriger als 195 V",
+          "remedy": "Netzspannung prüfen; Sicherungen prüfen; Wenn die Spannung zu niedrig ist: Sich an den Stromversorger wenden; Protokollierte Messung verlangen"
+        }
+      ],
+      "remedies": [],
+      "page": "39"
+    },
+    {
+      "code": "A01",
+      "subCode": "5921",
+      "meaning": "Interner Fehler in der Umwälzpumpe PC0",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Interner elektrischer Fehler",
+          "remedy": "Versorgungsspannung an PC0 unterbrechen; Wieder einschalten; Wenn die Fehlermeldung erneut auftritt: Umwälzpumpe austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "39"
+    },
+    {
+      "code": "A01",
+      "subCode": "5922",
+      "meaning": "Versorgungsspannung für Umwälzpumpe PC0 zu hoch",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Die Versorgungsspannung an PC0 ist zu hoch",
+          "remedy": "Netzspannung u; Sicherungen prüfen; Wenn die Spannung zu hoch ist: Sich an den Stromversorger wenden; Protokollierte Messung der Spannung verlangen"
+        }
+      ],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "A01",
+      "subCode": "5923",
+      "meaning": "Trockenlauf der Umwälzpumpe PC0",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Der Heizsystem ist nicht richtig gefüllt",
+          "remedy": "Heizsystem füllen und entlüften"
+        }
+      ],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "A01",
+      "subCode": "5937",
+      "meaning": "Volumenstrom von ext. Quelle durch die Umwälzpumpe PC0",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Es wurde eine zusätzliche Umwälzpumpe in den Kreislauf eingebaut, die nicht von der Wärmepumpe gesteuert wird",
+          "remedy": "Prüfen, ob eine zusätzliche Umwälzpumpe in Reihe mit PC0 eingebunden ist"
+        }
+      ],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "A01",
+      "subCode": "5938",
+      "meaning": "Temperatur im Steuergerät der Umwälzpumpe PC0 ist zu hoch",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Die Umgebungstemperatur im Aufstellungsraum ist zu hoch. Wie im Leitfaden für Installateure empfohlen, sollte die Raumtemperatur 35°C nicht überschreiten",
+          "remedy": "Warten Sie, bis die Temperatur gesunken ist; Umbebungstemperatur reduzieren"
+        },
+        {
+          "text": "Wenn die Umgebungstemperatur < 25°C ist und der Fehlercode weiterhin angezeigt wird, ist die Umwälzpumpe möglicherweise defekt",
+          "remedy": "Umwälzpumpe PC0 austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "A01",
+      "subCode": "5939",
+      "meaning": "Versorgungsspannung Umwälzpumpe PC0 zu gering",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Die Versorgungsspannung für PC0 ist niedriger als 195 V",
+          "remedy": "Netzspannung und Sicherungen prüfen; Wenn die Spannung zu niedrig ist: Sich an den Stromversorger wenden; Protokollierte Messung verlangen"
+        }
+      ],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "A01",
+      "subCode": "5940",
+      "meaning": "Luft in der Umwälzpumpe PC0",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Luft im hydraulischen System",
+          "remedy": "Entlüftung durchführen"
+        }
+      ],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "A01",
+      "subCode": "5980",
+      "meaning": "PWM - Signal liegt außerhalb des zulässigen Bereiches",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Konfigurationsfehler",
+          "remedy": "Inverter austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "A01",
+      "subCode": "5981",
+      "meaning": "Falsche Laufrichtung des Kompressors",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Falsche Drehrichtung im Kompressor",
+          "remedy": "Prüfen, ob der Kompressor richtig angeschlossen ist (rechte Drehfeldrichtung)"
+        }
+      ],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "A01",
+      "subCode": "5983",
+      "meaning": "Falsche Laufrichtung des Kompressors",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für den Fehlercode 5981",
+          "remedy": "Siehe mögliche Maßnahmen für den Fehlercode 5981"
+        }
+      ],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "A01",
+      "subCode": "5984",
+      "meaning": "Kein Kältemittel im Kältemittelkreis",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Die Erkennung erfolgt über die Drucksensoren JR0 und JR1 sowie die Temperaturfühler TB0 und TC0. Eine Möglichkeit ist, dass einer der Fühler , Drucksensoren einen Messfehler aufweist",
+          "remedy": "Genauigkeit der Sensoren mit einem Druckmesser und einem externen Thermometer überprüfen"
+        },
+        {
+          "text": "Leckage im Kältekreis",
+          "remedy": "Suchen Sie nach Lecks, reparieren Sie diese, falls erforderlich Kältemittel nachfüllen"
+        }
+      ],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "A01",
+      "subCode": "5987",
+      "meaning": "Kurzzeitige starke Überlast für den Kompressormotor",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Bei 3-phasigem Inverter fehlt die Versorgunsspannung L1 oder L3. (Eine fehlende L2 würde den Fehlercode 5273 auslösen)",
+          "remedy": "Den Signalweg zwischen Inverter und Versorungsspannung überprüfen; Sicherungen für L1/L3 überprüfen"
+        },
+        {
+          "text": "Schlechte Verbindung zwischen Inverter und Kompressor",
+          "remedy": "Anschlüsse prüfen"
+        },
+        {
+          "text": "Beschädigte Wicklungen im Kompressor",
+          "remedy": "Den Widerstand der Kompressorwicklungen (U-V, V-W, U-W) messen; Bei Kurzschluss oder Unterbrechung des Stromkreises den Kompressor austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "A01",
+      "subCode": "5988",
+      "meaning": "Fehler in der Invertersteuerung MCE",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Der Alarm tritt oft in Kombination mit anderen Inverter Alarmen auf",
+          "remedy": "Das Alarmprotokoll, um festzustellen überprüfen, ob weitere Inverter Alarme registriert worden sind"
+        }
+      ],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "A01",
+      "subCode": "5989",
+      "meaning": "Keine Phase zwischen Invertersteuerung und Kompressormotor vorhanden",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Schlechter elektr. Anschluss des Kompressors",
+          "remedy": "Anschlüsse prüfen"
+        },
+        {
+          "text": "Beschädigte Wicklungen im Kompressor",
+          "remedy": "Widerstand der Kompressorwicklungen (U-V, V-W, U-W) messen; Bei Kurzschluss oder Unterbrechung der Verbindung den Kompressor austauschen"
+        },
+        {
+          "text": "Inverter defekt",
+          "remedy": "Inverter aus, wenn keine der oben genannten möglichen Ursachen den Alarm erklärt tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "A01",
+      "subCode": "5990",
+      "meaning": "Überlast für den Kompressormotor",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Niedrige Versorgungsspannung. Zwischen jeder Phase und dem Nullleiter müssen mindestens 195 VAC vorhanden sein",
+          "remedy": "Spannungen messen; Sich an den Stromversorger, um eine protokollierte Messung durchzuführen, wenn das Problem immer wieder auftritt wenden"
+        }
+      ],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "A01",
+      "subCode": "5993",
+      "meaning": "Keine Kommunikation zwischen Invertersteuerung und Hauptsteuergerät",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Störungen in der Modbus-Kommunikation",
+          "remedy": "Modbus-Kabel überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "A01",
+      "subCode": "5994",
+      "meaning": "Geringer Druck im Solekreis",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Leckage oder unzureichend gefüllter Solekreislauf",
+          "remedy": "Auf Leckagen prüfen; Solekreislauf auffüllen; Der empfohlene Druck beträgt 2,5-3,0 bar"
+        }
+      ],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "H01",
+      "subCode": "6212",
+      "meaning": "Keine Kommunikation mit dem Modul für die passive Kühlung möglich",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Ungültige Konfiguration des Drehgebers auf der Erweiterungsplatine für die Kühlstation",
+          "remedy": "Einstellung des Drehgebers mit der Installationsanleitung vergleichen"
+        },
+        {
+          "text": "Fehlerhafte CAN-Bus Verdrahtung",
+          "remedy": "Anschlüsse überprüfen; Verdrahtung, falls erforderlich ersetzen"
+        },
+        {
+          "text": "Wenn die CAN-Bus Verdrahtung intakt und richtig angeschlossen ist, ist möglicherweise die Erweiterungsplatine defekt",
+          "remedy": "Erweiterungsplatine für die passive Kühlstation ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "42"
+    },
+    {
+      "code": "A01",
+      "subCode": "6213",
+      "meaning": "Keine Kommunikation mit dem Modul für die passive Kühlung möglich",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Ungültige Konfiguration des Drehgebers auf der Erweiterungsplatine für die Kühlstation",
+          "remedy": "Einstellung des Drehgebers mit der Installationsanleitung vergleichen"
+        },
+        {
+          "text": "Fehlerhafte CAN-Bus Verdrahtung",
+          "remedy": "Kabelverbindungen überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "42"
+    },
+    {
+      "code": "A01",
+      "subCode": "6216",
+      "meaning": "Signal vom oberen Warmwassertemperaturfühler TW 2 außerhalb des zulässigen Bereichs",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Defekter Fühler oder Kurzschluss im Signalkabel",
+          "remedy": "Widerstand des Fühlers, während er von der Installationsleiterplatte getrennt ist messen; Wenn ein Kurzschluss vorliegt, den Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "42"
+    },
+    {
+      "code": "A01",
+      "subCode": "6217",
+      "meaning": "Kein Signal vom oberen Warmwassertemperaturfühler TW2 vorhanden",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Fehlerhafter Anschluss des Fühlers",
+          "remedy": "Prüfen, ob der Fühler richtig angeschlossen ist"
+        },
+        {
+          "text": "Defekter Fühler oder Bruch im Signalkabel",
+          "remedy": "Widerstand des Fühlers, wenn er von der Installationsleiterplatte getrennt ist messen; Bei unterbrochenen Stromkreis Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "42"
+    },
+    {
+      "code": "H01",
+      "subCode": "6218",
+      "meaning": "Signal oberer Warmwassertemperaturfühler TW2 außerhalb des zulässigen Bereichs",
+      "behavior": "Alarm",
+      "causes": [
+        {
+          "text": "Siehe mögliche Ursachen für die Fehlercodes 6216 und 6217",
+          "remedy": "Siehe mögliche Maßnahmen für die Fehlercodes 6216 und 6217"
+        },
+        {
+          "text": "Wenn der Fühler nachweislich funktioniert, der Fehlercode aber trotzdem auftritt, ist möglicherweise die Installationsleiterplatte defekt",
+          "remedy": "Installationsleiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "42"
+    },
+    {
+      "code": "H01",
+      "subCode": "6219",
+      "meaning": "Wartung an der Wärmepumpe notwendig",
+      "behavior": "Information",
+      "causes": [
+        {
+          "text": "Siehe Beschreibung",
+          "remedy": "Wenn die Nachricht auf Kundenebene bestätigt wird, wird sie nach 24 Stunden ein zweites Mal angezeigt; Nach erneuter Bestätigung folgt nach weiteren 24 Stunden eine dritte und letzte Erinnerung; Wenn der Techniker den Fehlercode 6220 auf Installateursebene quittiert, werden weitere Mahnungen auf Kundenebene blockiert"
+        }
+      ],
+      "remedies": [],
+      "page": "42"
+    }
+  ]
+}

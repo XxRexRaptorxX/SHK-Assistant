@@ -1,0 +1,139 @@
+{
+  "id": "error-codes.viessmann-vitovent-200-w-300-c-300-w-wo1c",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Serviceanleitung Vitotronic 200, Typ WO1C (5841005 DE), 9/2020, S. 148–149",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Viessmann",
+  "deviceType": "Lüftungsgerät",
+  "series": [
+    "Vitovent 200-W",
+    "Vitovent 300-C",
+    "Vitovent 300-W"
+  ],
+  "controller": "Anzeige an Vitotronic 200, Typ WO1C",
+  "validity": "Serviceanleitung 5841005 DE, Ausgabe 9/2020. Die Datei stammt aus der Viessmann-Community (Anhang eines Forenbeitrags). Codes aus der Meldungshistorie des Lüftungsgeräts („Diagnose“ → „Lüftung“ → „Meldungshistorie“). Meldungsart am Anfang des Verhaltens: „Störung“ (S) erscheint an der Wärmepumpenregelung als „0E“, „Hinweis“ (H) als „0F“, „Warnung“ (W) als „A0“; ohne Angabe = im Original „―“. Geräte laut Überschrift der Tabelle; die Übersicht auf S. 85 nennt stattdessen 200-W/300-C/300-F.",
+  "documents": [
+    {
+      "title": "Serviceanleitung Vitotronic 200, Typ WO1C, Wärmepumpenregelung",
+      "number": "5841005 DE",
+      "edition": "9/2020",
+      "url": "https://community.viessmann.de/viessmann/attachments/viessmann/customers-heatpump-hybrid/33274/1/Vitotronic%20200%20WO1C_2020.PDF",
+      "pages": "148–149"
+    }
+  ],
+  "codes": [
+    {
+      "code": "03",
+      "meaning": "Zeitintervall für den Filterwechsel abgelaufen",
+      "behavior": "Warnung: Lüftungsgerät läuft weiter, erhöhte elektrische Leistungsaufnahme",
+      "causes": [],
+      "remedies": [
+        "Außenluft- und Abluftfilter reinigen; bei starker Verschmutzung beide tauschen, mindestens 1-mal jährlich",
+        "Wartungsanzeige zurücksetzen"
+      ],
+      "page": "148"
+    },
+    {
+      "code": "04",
+      "meaning": "Externer Temperaturfühler (Erdwärmetauscher): Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: 3-Wege-Umschaltklappe für den Erdwärmetauscher (bauseits) wird nicht geschaltet",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) am Anschluss X15.7/X15.8 auf der Reglerleiterplatte des Lüftungsgeräts prüfen (Montage- und Serviceanleitung des Lüftungsgeräts beachten)"
+      ],
+      "page": "148"
+    },
+    {
+      "code": "05",
+      "meaning": "Außenlufttemperaturfühler: Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Beide Ventilatoren und das Vorheizregister werden ausgeschaltet, Bypass gesperrt",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) am Anschluss X7.1/X7.2 auf der Reglerleiterplatte des Lüftungsgeräts prüfen (Montage- und Serviceanleitung des Lüftungsgeräts beachten)"
+      ],
+      "page": "148"
+    },
+    {
+      "code": "07",
+      "meaning": "Ablufttemperaturfühler: Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Bypass gesperrt",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) am Anschluss X17.1/X17.2 auf der Reglerleiterplatte des Lüftungsgeräts prüfen (Montage- und Serviceanleitung des Lüftungsgeräts beachten)"
+      ],
+      "page": "148"
+    },
+    {
+      "code": "0A",
+      "meaning": "Signal des zentralen Feuchtesensors gestört",
+      "behavior": "Störung: Lüftungsgerät läuft weiter, keine Regelung der Luftfeuchte",
+      "causes": [],
+      "remedies": [
+        "Zentralen Feuchtesensor prüfen",
+        "Lüftungsgerät spannungsfrei schalten, Feuchtesensor bei Bedarf tauschen"
+      ],
+      "page": "148"
+    },
+    {
+      "code": "14",
+      "meaning": "Zuluftventilator: Blockade, Störung oder Signalunterbrechung",
+      "behavior": "Störung: Beide Ventilatoren und die elektrischen Vorheizregister werden ausgeschaltet",
+      "causes": [],
+      "remedies": [
+        "Ventilator auf Blockade oder Verschmutzung prüfen, Blockade entfernen, Ventilator reinigen",
+        "Elektrische Anschlüsse und Anschlussleitung des Ventilators prüfen",
+        "Ventilator mechanisch und elektrisch prüfen, bei Bedarf tauschen"
+      ],
+      "page": "148"
+    },
+    {
+      "code": "15",
+      "meaning": "Fortluftventilator: Blockade, Störung oder Signalunterbrechung",
+      "behavior": "Störung: Beide Ventilatoren und die elektrischen Vorheizregister werden ausgeschaltet",
+      "causes": [],
+      "remedies": [
+        "Ventilator auf Blockade oder Verschmutzung prüfen, Blockade entfernen, Ventilator reinigen",
+        "Elektrische Anschlüsse und Anschlussleitung des Ventilators prüfen",
+        "Ventilator mechanisch und elektrisch prüfen, bei Bedarf tauschen"
+      ],
+      "page": "148"
+    },
+    {
+      "code": "1B",
+      "meaning": "Drucksensor Zuluftventilator defekt oder Druckschläuche (rot) verstopft oder geknickt",
+      "behavior": "Störung: Lüftung mit konstanter Ventilatordrehzahl. Bei Außenlufttemperatur < 0 °C schaltet das werkseitig eingebaute elektrische Vorheizregister ein",
+      "causes": [],
+      "remedies": [
+        "Druckschläuche (rot) auf Verschmutzung, Knicke und Beschädigung prüfen (Montage- und Serviceanleitung des Lüftungsgeräts beachten)",
+        "Drucksensor Zuluftventilator prüfen, Ventilator bei Bedarf tauschen"
+      ],
+      "page": "149"
+    },
+    {
+      "code": "1C",
+      "meaning": "Drucksensor Fortluftventilator defekt oder Druckschläuche (blau) verstopft oder geknickt",
+      "behavior": "Störung: Lüftung mit konstanter Ventilatordrehzahl. Bei Außenlufttemperatur < 0 °C schaltet das werkseitig eingebaute elektrische Vorheizregister ein",
+      "causes": [],
+      "remedies": [
+        "Druckschläuche (blau) auf Verschmutzung, Knicke und Beschädigung prüfen (Montage- und Serviceanleitung des Lüftungsgeräts beachten)",
+        "Drucksensor Fortluftventilator prüfen, Ventilator bei Bedarf tauschen"
+      ],
+      "page": "149"
+    },
+    {
+      "code": "FF",
+      "meaning": "Keine Kommunikation mit dem Lüftungsgerät beim Einschalten der Wärmepumpenregelung, z. B. Lüftungsgerät nicht eingeschaltet oder falscher Typ bei „Freigabe Vitovent 7D00“",
+      "behavior": "Störung: Lüftungsgerät läuft mit den zuletzt eingestellten Vorgaben weiter",
+      "causes": [],
+      "remedies": [
+        "Lüftungsgerät bei Bedarf einschalten",
+        "Lüftungsgerät und Modbus-Leitung zur Wärmepumpe prüfen, bei Bedarf Reglerleiterplatte des Lüftungsgeräts tauschen",
+        "Parameter „Freigabe Vitovent 7D00“ prüfen, bei Bedarf korrigieren",
+        "Falls an der Wärmepumpenregelung angezeigt: Meldung „EF Modbus-Teilnehmer“ beachten"
+      ],
+      "page": "149"
+    }
+  ]
+}

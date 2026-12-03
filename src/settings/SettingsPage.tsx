@@ -178,6 +178,9 @@ function AboutSection() {
     ['Umrechner', content.converter.length],
     ['Checklisten', content.checklists.length],
     ['Lexikon-Einträge', content.lexicon.length],
+    ...(isInternalEdition
+      ? ([['Fehlercodes', content.errorCodeSets.reduce((sum, set) => sum + set.codeCount, 0)]] satisfies [string, number][])
+      : []),
   ]
   return (
     <>

@@ -1,0 +1,82 @@
+{
+  "id": "error-codes.eta-hack-20-90",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Bedienung Hackgutkessel 20 - 90 kW (93526-001), 21.08.2018, SW 3.44.0, S. 89–90",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "ETA",
+  "deviceType": "Hackgutkessel",
+  "series": [
+    "HACK 20 – 90 kW (Anleitung 93526-001)"
+  ],
+  "controller": "ETAtouch",
+  "validity": "Die Regelung ETAtouch zeigt Klartextmeldungen ohne Codenummern. Die Bedienungsanleitung enthält keine Meldungsliste, nur einzelne Störungskapitel; „code“ ist hier eine Umschreibung, nicht der genaue Displaytext.",
+  "documents": [
+    {
+      "title": "Bedienung Hackgutkessel 20 - 90 kW",
+      "number": "93526-001",
+      "edition": "21.08.2018, SW 3.44.0",
+      "url": "https://portal.eta.co.at/api/v1/Downloads/GetFile?guid=04935cd4-7644-4afd-aab0-d6ad1a305dc6",
+      "pages": "89–90"
+    }
+  ],
+  "codes": [
+    {
+      "code": "Brennstofftransport: zu hohe Stromaufnahme",
+      "meaning": "Austrag- oder Stokerschnecke blockiert",
+      "behavior": "Regelung versucht 3-mal, die Blockierung durch Umkehren der Drehrichtung zu lösen; danach Glutabbrand und Betriebszustand „Störung“",
+      "causes": [
+        {
+          "text": "Einzelnes großes Holzstück oder Fremdkörper behindert die Austragschnecke"
+        }
+      ],
+      "remedies": [
+        "Vor dem Beheben den Kessel am Netzschalter ausschalten",
+        "Wartungsdeckel öffnen und Hindernis entfernen",
+        "Abdeckungen wieder anbringen und Kessel am Netzschalter einschalten"
+      ],
+      "page": "89"
+    },
+    {
+      "code": "Brennstofftransport: Überlast / Motorschutz",
+      "meaning": "Antrieb der Austragschnecke überlastet, Motorschutz hat abgeschaltet",
+      "behavior": "Regelung versucht 3-mal, die Blockierung durch Umkehren der Drehrichtung zu lösen; danach Glutabbrand und Betriebszustand „Störung“",
+      "causes": [
+        {
+          "text": "Hackgut zu fein"
+        },
+        {
+          "text": "Zu viele lange Holzstücke"
+        }
+      ],
+      "remedies": [
+        "Vor dem Beheben den Kessel am Netzschalter ausschalten",
+        "Wartungsdeckel öffnen und Hindernis entfernen",
+        "Abdeckungen wieder anbringen und Kessel am Netzschalter einschalten"
+      ],
+      "page": "89"
+    },
+    {
+      "code": "Ascheschnecke blockiert",
+      "meaning": "Ascheschnecke klemmt",
+      "causes": [
+        {
+          "text": "Aschebox voll",
+          "remedy": "Füllstand prüfen und Aschebox entleeren"
+        },
+        {
+          "text": "Fremdkörper blockiert den Kipprost",
+          "remedy": "Fremdkörper in der Brennkammer unter dem Kipprost suchen und entfernen"
+        }
+      ],
+      "remedies": [
+        "Heizbetrieb beenden, Zustand „Ausgeschaltet“ abwarten, dann Kessel am Netzschalter ausschalten",
+        "Aschebox abziehen und sichtbaren Bereich der Ascheschnecke prüfen",
+        "Danach Entaschung mit der Taste „Entaschen“ testen",
+        "Blockiert sie weiterhin: Ascheschnecke demontieren (Ablauf siehe Anleitung)"
+      ],
+      "page": "89–90"
+    }
+  ]
+}

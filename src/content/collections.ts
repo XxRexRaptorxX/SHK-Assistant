@@ -2,6 +2,8 @@ import type { z } from 'zod'
 // Wird auch von vite.config.ts geladen: Importe hier mit Dateiendung .ts.
 import { checklistCollection } from '../modules/checklists/schema.ts'
 import { converterCollection } from '../modules/converter/schema.ts'
+import { errorCodeCollection } from '../modules/errorcodes/schema.ts'
+import { summarizeErrorCodeSet, type ErrorCodeSetSummary } from '../modules/errorcodes/summary.ts'
 import { expertCodeCollection } from '../modules/expert/schema.ts'
 import { figureCollection } from '../modules/figures/schema.ts'
 import { formulaCollection } from '../modules/formulas/schema.ts'
@@ -25,6 +27,7 @@ export const collections = {
   checklists: checklistCollection,
   lexicon: lexiconCollection,
   expertCodes: expertCodeCollection,
+  errorCodes: errorCodeCollection,
   legal: legalCollection,
   newsFeeds: newsFeedCollection,
   materials: materialCollection,
@@ -35,6 +38,25 @@ export const collections = {
 
 export type CollectionName = keyof typeof collections
 
+// Große Sammlungen, die nicht in "virtual:content" stecken, sondern als eigenes Modul
+// "virtual:content/<name>" erst bei Bedarf geladen werden (offline trotzdem vorgecacht).
+export const lazyCollections = ['errorCodes'] as const satisfies readonly CollectionName[]
+
+export type LazyCollectionName = (typeof lazyCollections)[number]
+
+export type CollectionEntries<K extends CollectionName> = z.output<(typeof collections)[K]['schema']>[]
+
 export type ContentData = {
-  [K in CollectionName]: z.output<(typeof collections)[K]['schema']>[]
+  [K in Exclude<CollectionName, LazyCollectionName>]: CollectionEntries<K>
+} & {
+  /** Kurzangaben der nachgeladenen Fehlercodes, siehe contentSummaries */
+  errorCodeSets: ErrorCodeSetSummary[]
 }
+
+/**
+ * Kurzfassungen nachgeladener Sammlungen, die das Content-Plugin unter eigenem Namen in
+ * "virtual:content" ablegt: Name → Sammlung und Funktion je Eintrag.
+ */
+export const contentSummaries = {
+  errorCodeSets: { collection: 'errorCodes', summarize: summarizeErrorCodeSet },
+} as const

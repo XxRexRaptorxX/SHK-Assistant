@@ -5,6 +5,7 @@ import {
   ChecklistIcon,
   ClockIcon,
   ConvertIcon,
+  FaultSearchIcon,
   FormulaIcon,
   GearIcon,
   KeyIcon,
@@ -14,6 +15,7 @@ import {
   ToolsIcon,
   type IconProps,
 } from '../components/icons'
+import { isInternalEdition } from '../config/edition'
 
 export interface AppModule {
   path: string
@@ -55,6 +57,12 @@ export const modules = {
     title: 'Lexikon',
     description: 'Bauteile und Begriffe',
     icon: BookIcon,
+  },
+  errorCodes: {
+    path: '/fehlercodes',
+    title: 'Fehlerfinder',
+    description: 'Fehlercodes je Gerät nachschlagen',
+    icon: FaultSearchIcon,
   },
   calculator: {
     path: '/rechner',
@@ -123,6 +131,8 @@ export function visibleBottomNavModules(hasFavorites: boolean): AppModule[] {
 /** Kacheln auf der Startseite */
 export const homeTileModules: AppModule[] = [
   modules.tools,
+  // Alle Codesätze sind intern: in der öffentlichen Edition gibt es den Bereich nicht
+  ...(isInternalEdition ? [modules.errorCodes] : []),
   modules.formulas,
   modules.converter,
   modules.calculator,

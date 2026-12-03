@@ -1,0 +1,1003 @@
+{
+  "id": "error-codes.windhager-purowin-infowin-touch",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Bedienungsanleitung InfoWIN Touch PuroWIN (024292/12), 10/2024, S. 47–58",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Windhager",
+  "deviceType": "Hackgutvergaser- und Pelletskessel",
+  "series": [
+    "PuroWIN"
+  ],
+  "controller": "InfoWIN Touch",
+  "validity": "Bedienungsanleitung für Softwarestand v2.0.x (10/2024). Verweise auf Abbildungen und Kapitel sind hier weggelassen.",
+  "documents": [
+    {
+      "title": "Bedienungsanleitung InfoWIN Touch PuroWIN",
+      "number": "024292/12",
+      "edition": "10/2024",
+      "url": "https://www.windhager.com/fileadmin/PDF_Documents/Bedienungsanleitungen/BA_InfoWIN-Touch_PuroWIN_11.2024.pdf",
+      "pages": "47–58"
+    }
+  ],
+  "codes": [
+    {
+      "code": "Info 408",
+      "meaning": "Überwachung der Nachheizflächenreinigung defekt",
+      "causes": [],
+      "remedies": [
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "47"
+    },
+    {
+      "code": "Info 409",
+      "meaning": "Überwachung der Ascheaustragung defekt",
+      "causes": [],
+      "remedies": [
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "47"
+    },
+    {
+      "code": "Info 414",
+      "meaning": "Ascheförderer defekt",
+      "causes": [],
+      "remedies": [
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "47"
+    },
+    {
+      "code": "Info 445",
+      "meaning": "Eine Sonde ist leer",
+      "causes": [],
+      "remedies": [
+        "Eine Sonde im Lagerraum wurde als leer erkannt",
+        "Brennstoffvorrat im Lagerraum prüfen",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen"
+      ],
+      "page": "47"
+    },
+    {
+      "code": "Info 511",
+      "meaning": "Volumenstromsensor fehlerhaft",
+      "causes": [],
+      "remedies": [
+        "Volumenstromsensor und Anschlüsse überprüfen",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "47"
+    },
+    {
+      "code": "Info 512",
+      "meaning": "Wärmemengenzähler fehlerhaft",
+      "causes": [],
+      "remedies": [
+        "Wärmemengenzähler und Anschlüsse überprüfen",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "47"
+    },
+    {
+      "code": "Info 519",
+      "meaning": "Aschebox nicht vorhanden",
+      "causes": [],
+      "remedies": [
+        "Aschebox und Deckel von Aschebox auf richtige Position und Dichtheit kontrollieren – Gefahr von Falschluft"
+      ],
+      "page": "47"
+    },
+    {
+      "code": "Info 525",
+      "meaning": "Aschebox entleeren",
+      "causes": [],
+      "remedies": [
+        "Hinweis, dass die Aschebox in den nächsten 50 Betriebsstunden entleert werden muss",
+        "Nach erfolgter Entleerung muss diese Reinigung bestätigt werden"
+      ],
+      "page": "47"
+    },
+    {
+      "code": "Info 526",
+      "meaning": "Hauptreinigung fällig",
+      "causes": [],
+      "remedies": [
+        "Hinweis, dass die Hauptreinigung des Kessels in den nächsten 50 Betriebsstunden erfolgen muss (Reinigung siehe Bedienungsanleitung vom Kessel)",
+        "Nach erfolgter Hauptreinigung muss die Reinigung bestätigt werden"
+      ],
+      "page": "47"
+    },
+    {
+      "code": "Info 527",
+      "meaning": "Wartung innerhalb von 3 Monaten fällig",
+      "causes": [],
+      "remedies": [
+        "Das Wartungsintervall des Kessels ist von den Betriebsstunden und vom Brennstoffverbrauch abhängig",
+        "Hinweis, dass die Wartung durch den Windhager-Kundendienst oder Kundendienstpartner innerhalb der nächsten 3 Monate durchgeführt werden muss",
+        "Spätestens dann muss die Wartung lt. dem Datum auf der Wartungsplakette durchgeführt werden"
+      ],
+      "page": "47"
+    },
+    {
+      "code": "Info 564",
+      "meaning": "Laufzeit der Flammenstabilisierung überschritten",
+      "causes": [],
+      "remedies": [
+        "Brennstoff im Lagerraum kontrollieren, ggf. nachfüllen",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "47"
+    },
+    {
+      "code": "Info 581",
+      "meaning": "Vorratsbehälter fast leer, Brennstoff nachfüllen",
+      "behavior": "Kessel heizt solange weiter bis die restliche Brennstoffmenge verbraucht ist",
+      "causes": [],
+      "remedies": [
+        "Zuführung ist in der „Betriebsart Zuführung“ „ausgeschaltet“",
+        "Im Menüpunkt „Betriebsart Zuführung“ auf „mit Freigabezeit“, „mit Startzeit“ oder „ohne Zeitsteuerung“ stellen"
+      ],
+      "page": "48"
+    },
+    {
+      "code": "Info 582",
+      "meaning": "Vorratsbehälter leer, Brenner wird gesperrt",
+      "causes": [],
+      "remedies": [
+        "Zuführung ist in der „Betriebsart Zuführung“ „ausgeschaltet“",
+        "Im Menüpunkt „Betriebsart Zuführung“ auf „mit Freigabezeit“, „mit Startzeit“ oder „ohne Zeitsteuerung“ stellen"
+      ],
+      "page": "48"
+    },
+    {
+      "code": "Fehler 204",
+      "meaning": "Ventil der Abgas-Rezirkulation defekt",
+      "causes": [],
+      "remedies": [
+        "Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "48"
+    },
+    {
+      "code": "Fehler 208",
+      "meaning": "Heizflächenreinigung defekt",
+      "causes": [],
+      "remedies": [
+        "Heizflächen reinigen",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "48"
+    },
+    {
+      "code": "Fehler 209",
+      "meaning": "Ascheaustragung blockiert",
+      "behavior": "Ascheaustragung blockiert, Kessel läuft noch max. 20 Stunden",
+      "causes": [],
+      "remedies": [
+        "Bei Reinigungen, den Kessel immer vorher über „Betreiberebene“ → „Serviceausband“ → „OK“ ausschalten",
+        "Aschebox entleeren, wenn Aschebox voll ist, den Korrekturwert Reinigungsintervall Pkt. 19.3 anpassen. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Ascheaustragung steckt durch Fremdteil. WARNUNG: Hauptschalter ausschalten und mit einem Vorhängeschloss gegen Wiedereinschalten sichern. Ascheraumtür bzw. Deckel bei Ascheraum unter Nachheizflächen vorsichtig (es kann noch Glut vorhanden sein) öffnen und Fremdteil entfernen. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "48"
+    },
+    {
+      "code": "Fehler 214",
+      "meaning": "Ascheförderer defekt",
+      "causes": [],
+      "remedies": [
+        "Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "48"
+    },
+    {
+      "code": "Fehler 238",
+      "meaning": "Zuführung saugt keinen Brennstoff an",
+      "behavior": "Es kann kein Brennstoff zugeführt werden. Kessel geht nicht in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Es befindet sich kein Brennstoff im Lagerraum",
+        "Notbetrieb: Zuführung ausschalten",
+        "Vorratsbehälter von Hand aus mit Brennstoff befüllen",
+        "Kessel darf ohne Zuführung weiter betrieben werden"
+      ],
+      "page": "48"
+    },
+    {
+      "code": "Fehler 239",
+      "meaning": "Sondenumschaltung defekt",
+      "behavior": "Es können keine Pellets zugeführt werden. Kessel geht nicht in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen",
+        "Notbetrieb: Zuführung ausschalten",
+        "Vorratsbehälter von Hand aus mit Pellets befüllen, Kessel darf ohne Zuführung weiterbetrieben werden"
+      ],
+      "page": "48"
+    },
+    {
+      "code": "Fehler 241",
+      "meaning": "Deckel des Vorratsbehälters offen",
+      "causes": [],
+      "remedies": [
+        "Der Deckel Vorratsbehälter ist offen",
+        "Deckel schließen",
+        "Der Deckel Vorratsbehälter ist offen, Deckel schließen",
+        "Pellets liegen auf der Dichtfläche des Deckel, diese entfernen und Deckel ganz schließen",
+        "Endschalter Vorratsbehälter defekt, Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "48"
+    },
+    {
+      "code": "Fehler 242",
+      "meaning": "Relais der Saugturbine defekt",
+      "causes": [],
+      "remedies": [
+        "Die Saugturbine läuft dauernd oder die Überwachung der Saugturbine ist defekt",
+        "Hauptschalter in „0“-Stellung bringen und mit einem Vorhängeschloss gegen Wiedereinschalten sichern",
+        "Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "49"
+    },
+    {
+      "code": "Fehler 245",
+      "meaning": "Alle ausgewählten Sonden sind leer",
+      "behavior": "Es können keine Pellets zugeführt werden. Kessel geht nicht in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Keine Pellets bei Ansaugsonde – In der Betreiberebene bei „Sondenumschaltung“ eine andere Sonde einstellen oder alle „Sonden zurücksetzen“. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Zuführschlauch ist verlegt – freilegen. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Notbetrieb: Zuführung ausschalten. Vorratsbehälter von Hand aus mit Pellets befüllen, Kessel darf ohne Zuführung weiterbetrieben werden"
+      ],
+      "page": "49"
+    },
+    {
+      "code": "Fehler 250",
+      "meaning": "Ansteuerung der Stokerschnecke defekt",
+      "causes": [],
+      "remedies": [
+        "Hauptschalter min. 30 sec. ausschalten, dann erst wieder einschalten",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "49"
+    },
+    {
+      "code": "Fehler 251",
+      "meaning": "Ansteuerung der Raumaustragung defekt",
+      "causes": [],
+      "remedies": [
+        "Hauptschalter min. 30 sec. ausschalten, dann erst wieder einschalten",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "49"
+    },
+    {
+      "code": "Fehler 252",
+      "meaning": "Ansteuerung der Vorratsbehälterschnecke defekt",
+      "causes": [],
+      "remedies": [
+        "Hauptschalter min. 30 sec. ausschalten, dann erst wieder einschalten",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "49"
+    },
+    {
+      "code": "Fehler 253",
+      "meaning": "Ansteuerung der Raumaustragung defekt",
+      "causes": [],
+      "remedies": [
+        "Hauptschalter min. 30 sec. ausschalten, dann erst wieder einschalten",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "49"
+    },
+    {
+      "code": "Fehler 254",
+      "meaning": "Ansteuerung der Steig-/Zwischenschnecke defekt",
+      "causes": [],
+      "remedies": [
+        "Hauptschalter min. 30 sec. ausschalten, dann erst wieder einschalten",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "49"
+    },
+    {
+      "code": "Fehler 255",
+      "meaning": "Ansteuerung der Saugturbine defekt",
+      "causes": [],
+      "remedies": [
+        "Hauptschalter min. 30 sec. ausschalten, dann erst wieder einschalten",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "49"
+    },
+    {
+      "code": "Fehler 260",
+      "meaning": "Raumaustragung blockiert",
+      "causes": [],
+      "remedies": [
+        "WARNUNG: Hauptschalter ausschalten und mit einem Vorhängeschloss gegen Wiedereinschalten sichern",
+        "Wartungsdeckel beim Übergabeblock öffnen und reinigen",
+        "Bei Saugzuführung auch das unmittelbare Vorlaufrohr und das Filtersieb im Vorratsbehälter kontrollieren, ggf. reinigen",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "49"
+    },
+    {
+      "code": "Fehler 261",
+      "meaning": "Raumaustragung überfüllt",
+      "causes": [],
+      "remedies": [
+        "WARNUNG: Hauptschalter ausschalten und mit einem Vorhängeschloss gegen Wiedereinschalten sichern",
+        "Wartungsdeckel beim Übergabeblock öffnen und reinigen",
+        "Bei Saugzuführung auch das unmittelbare Vorlaufrohr und das Filtersieb im Vorratsbehälter kontrollieren, ggf. reinigen",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "50"
+    },
+    {
+      "code": "Fehler 281",
+      "meaning": "Abgastemperaturfühler defekt",
+      "behavior": "Keine Anzeige der Abgastemperatur möglich",
+      "causes": [],
+      "remedies": [
+        "Abgastemperaturfühler tauschen, Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "50"
+    },
+    {
+      "code": "Fehler 298",
+      "meaning": "Minimaltemperatur des Kessels wird nicht erreicht",
+      "causes": [],
+      "remedies": [
+        "Fehler erlischt wieder beim nächsten Ausbrand",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "50"
+    },
+    {
+      "code": "Fehler 325",
+      "meaning": "Notbetrieb: Aschebox entleeren",
+      "behavior": "Kessel geht in taktenden Betrieb, d.h. Kessel hat Stillstandszeiten",
+      "causes": [],
+      "remedies": [
+        "Die Entleerung der Aschebox des Kessels muss durchgeführt werden",
+        "Nach erfolgter Entleerung muss diese Reinigung bestätigt werden"
+      ],
+      "page": "50"
+    },
+    {
+      "code": "Fehler 326",
+      "meaning": "Notbetrieb: Hauptreinigung überfällig",
+      "behavior": "Kessel geht in taktenden Betrieb, d.h. Kessel hat Stillstandszeiten",
+      "causes": [],
+      "remedies": [
+        "Die Hauptreinigung des Kessels muss durchgeführt werden (Reinigung siehe Bedienungsanleitung vom Kessel)",
+        "Nach erfolgter Hauptreinigung muss die Reinigung bestätigt werden"
+      ],
+      "page": "50"
+    },
+    {
+      "code": "Fehler 327",
+      "meaning": "Wartung fällig",
+      "causes": [],
+      "remedies": [
+        "Das Wartungsintervall des Kessels ist von den Betriebsstunden und vom Brennstoffverbrauch abhängig",
+        "Hinweis, dass die Wartung durch den Windhager-Kundendienst oder Kundendienstpartner durchgeführt werden muss",
+        "Spätestens dann muss die Wartung lt. dem Datum auf der Wartungsplakette durchgeführt werden"
+      ],
+      "page": "50"
+    },
+    {
+      "code": "Fehler 346",
+      "meaning": "Verkleidungstür offen",
+      "behavior": "Kessel geht in den Ausbrand",
+      "causes": [],
+      "remedies": [
+        "Verkleidungstür schließen",
+        "Brennraum- oder Ascheraumtür darf nur bei ausgeschaltetem Brenner geöffnet werden",
+        "Bei Nichtbeachtung können durch Temperaturspitzen Bauteile im Brennraum beschädigt werden!"
+      ],
+      "page": "50"
+    },
+    {
+      "code": "Fehler 381",
+      "meaning": "Vorratsbehälter leer, Zeitprogramm sperrt die Zuführung",
+      "causes": [],
+      "remedies": [
+        "Freigabezeit für die Zuführung ist zu kurz eingestellt, d.h. der Brennstoff im Vorratsbehälter ist aufgebraucht, die Zuführung ist gesperrt",
+        "Freigabezeit für die Zuführung im Menüpunkt „Zeitprofil Zuführung“ verlängern oder im Menüpunkt „Betriebsart Zuführung“ den Betrieb auf „mit Startzeit“ bzw. „ohne Zeitsteuerung“ umstellen"
+      ],
+      "page": "50"
+    },
+    {
+      "code": "Fehler 383",
+      "meaning": "Füllstandsschalter nicht in Ordnung",
+      "behavior": "Kessel geht nicht in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Vorratsbehälter reinigen. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Füllstandsschalter (Näherungsschalter) im Vorratsbehälter defekt – Windhager-Kundendienst oder Heizungsfachmann verständigen",
+        "Notbetrieb: Zuführung ausschalten. Vorratsbehälter von Hand aus mit Brennstoff befüllen. Kessel darf ohne Zuführung weiter betrieben werden"
+      ],
+      "page": "50"
+    },
+    {
+      "code": "Alarm 001",
+      "meaning": "Primärluftklappe blockiert oder defekt",
+      "causes": [],
+      "remedies": [
+        "Die Primärluftklappe erreicht die Position nicht mehr",
+        "Primärluftklappenmotor oder Endschalter defekt",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "51"
+    },
+    {
+      "code": "Alarm 002",
+      "meaning": "Primärluftventil schließt nicht",
+      "causes": [],
+      "remedies": [
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "51"
+    },
+    {
+      "code": "Alarm 003",
+      "meaning": "Sekundärluftklappe blockiert oder defekt",
+      "causes": [],
+      "remedies": [
+        "Die Sekundärluftklappe erreicht die Position nicht mehr",
+        "Sekundärluftklappenmotor oder Endschalter defekt",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "51"
+    },
+    {
+      "code": "Alarm 009",
+      "meaning": "Ascheaustragung blockiert",
+      "behavior": "Ascheaustragung blockiert, Kessel geht nicht in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Aschebox entleeren, wenn Aschebox voll ist, den Korrekturwert Reinigungsintervall Pkt. 19.3 anpassen. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Ascheaustragung steckt durch Fremdteil. WARNUNG: Hauptschalter ausschalten und mit einem Vorhängeschloss gegen Wiedereinschalten sichern. Ascheraumtür bzw. Deckel bei Ascheraum unter Nachheizflächen vorsichtig (es kann noch Glut vorhanden sein) öffnen und Fremdteil entfernen. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "51"
+    },
+    {
+      "code": "Alarm 010",
+      "meaning": "Glutbettschieber blockiert",
+      "behavior": "Kessel geht nicht in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Glutbettschieber steckt durch Fremdteil",
+        "WARNUNG: Hauptschalter ausschalten und mit einem Vorhängeschloss gegen Wiedereinschalten sichern",
+        "Ascheraumtür vorsichtig (es kann noch Glut vorhanden sein) öffnen und Fremdteil entfernen",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Wenn geschmolzene Asche oder große Brocken in der Asche sind, sollte die Brennstoffauswahl auf „schlackend“ umgestellt werden",
+        "Tritt der Fehler nach der Umstellung wieder muss ein Brennstoff mit kleiner 1,5 % Aschegehalt verwendet werden",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "51"
+    },
+    {
+      "code": "Alarm 011",
+      "meaning": "Ascheschieber blockiert",
+      "behavior": "Kessel geht nicht in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Ascheschieber steckt durch Fremdteil",
+        "WARNUNG: Hauptschalter ausschalten und mit einem Vorhängeschloss gegen Wiedereinschalten sichern",
+        "Ascheraumtür vorsichtig (es kann noch Glut vorhanden sein) öffnen und Fremdteil entfernen",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Wenn geschmolzene Asche oder große Brocken in der Asche sind, sollte die Brennstoffauswahl auf „schlackend“ umgestellt werden",
+        "Tritt der Fehler nach der Umstellung wieder muss ein Brennstoff mit kleiner 1,5 % Aschegehalt verwendet werden",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "52"
+    },
+    {
+      "code": "Alarm 012",
+      "meaning": "Vorratsbehälterschnecke blockiert",
+      "causes": [],
+      "remedies": [
+        "WARNUNG: Hauptschalter ausschalten und mit einem Vorhängeschloss gegen Wiedereinschalten sichern",
+        "Vorratsbehälter entleeren, Fremdkörper entfernen",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "52"
+    },
+    {
+      "code": "Alarm 013",
+      "meaning": "Stokerschnecke blockiert",
+      "causes": [],
+      "remedies": [
+        "WARNUNG: Hauptschalter ausschalten und mit einem Vorhängeschloss gegen Wiedereinschalten sichern",
+        "Wartungsdeckel seitlich bei Stokerschnecke abschrauben, Fremdkörper aus der Schnecke entfernen",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "52"
+    },
+    {
+      "code": "Alarm 017",
+      "meaning": "Saugzuggebläse steckt",
+      "causes": [],
+      "remedies": [
+        "Das Gebläserad steckt bzw. bewegt sich nicht",
+        "Gebläserad ist verschmutzt, reinigen. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Gebläsestecker locker bzw. nicht eingerastet, Stecker fest zusammen stecken. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "52"
+    },
+    {
+      "code": "Alarm 018",
+      "meaning": "Saugzuggebläse läuft instabil",
+      "behavior": "Kessel geht in den Ausbrand",
+      "causes": [],
+      "remedies": [
+        "Die tatsächliche Drehzahl ist abweichend von der Soll-Drehzahl",
+        "Gebläserad ist verschmutzt, reinigen. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Gebläsestecker locker bzw. nicht eingerastet, Stecker fest zusammen stecken Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Motor-Saugzuggebläse tauschen, Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "53"
+    },
+    {
+      "code": "Alarm 020",
+      "meaning": "Saugturbine defekt",
+      "causes": [],
+      "remedies": [
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "53"
+    },
+    {
+      "code": "Alarm 029",
+      "meaning": "Sekundärzündung defekt",
+      "causes": [],
+      "remedies": [
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "53"
+    },
+    {
+      "code": "Alarm 035",
+      "meaning": "Netzrelais der Saugzuführung defekt",
+      "causes": [],
+      "remedies": [
+        "WARNUNG: Beide Hauptschalter ausschalten und mit einem Vorhängeschloss gegen Wiedereinschalten sichern, beim Kessel und bei Schaltfeld 3 – dieses befindet sich in der Nähe des Lagerraumes",
+        "Wartungsdeckel beim Übergabeblock öffnen und reinigen",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "53"
+    },
+    {
+      "code": "Alarm 038",
+      "meaning": "Zuführung saugt keinen Brennstoff an",
+      "behavior": "Es können keine Pellets zugeführt werden. Kessel geht nicht in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Keine Pellets bei Ansaugsonde – In der Betreiberebene bei „Sondenumschaltung“ eine andere Sonde einstellen oder alle „Sonden zurücksetzen“. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Zuführschlauch ist verlegt – freilegen. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Notbetrieb: Zuführung ausschalten. Vorratsbehälter von Hand aus mit Pellets befüllen, Kessel darf ohne Zuführung weiterbetrieben werden"
+      ],
+      "page": "53"
+    },
+    {
+      "code": "Alarm 043",
+      "meaning": "Raumaustragung blockiert",
+      "causes": [],
+      "remedies": [
+        "WARNUNG: Beide Hauptschalter ausschalten und mit einem Vorhängeschloss gegen Wiedereinschalten sichern, beim Kessel und bei Schaltfeld 3 – dieses befindet sich in der Nähe des Lagerraumes",
+        "Wartungsdeckel beim Übergabeblock öffnen und reinigen",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "53"
+    },
+    {
+      "code": "Alarm 045",
+      "meaning": "Alle ausgewählten Sonden sind leer",
+      "behavior": "Es können keine Pellets zugeführt werden und der Vorratsbehälter ist leer. Kessel geht nicht in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Keine Pellets bei Ansaugsonde – In der Betreiberebene bei „Sondenumschaltung“ eine andere Sonde einstellen oder alle „Sonden zurücksetzen“. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Zuführschlauch ist verlegt – freilegen. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Notbetrieb: Zuführung ausschalten. Vorratsbehälter von Hand aus mit Pellets befüllen, Kessel darf ohne Zuführung weiterbetrieben werden"
+      ],
+      "page": "53"
+    },
+    {
+      "code": "Alarm 044",
+      "meaning": "Raumaustragung überfüllt",
+      "causes": [],
+      "remedies": [
+        "WARNUNG: Beide Hauptschalter ausschalten und mit einem Vorhängeschloss gegen Wiedereinschalten sichern, beim Kessel und bei Schaltfeld 3 – dieses befindet sich in der Nähe des Lagerraumes",
+        "Wartungsdeckel beim Übergabeblock öffnen und reinigen",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "54"
+    },
+    {
+      "code": "Alarm 050",
+      "meaning": "Ansteuerung der Stokerschnecke defekt",
+      "causes": [],
+      "remedies": [
+        "Hauptschalter min. 30 sec. ausschalten, dann erst wieder einschalten",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "54"
+    },
+    {
+      "code": "Alarm 051",
+      "meaning": "Ansteuerung der Raumaustragung defekt",
+      "causes": [],
+      "remedies": [
+        "Hauptschalter min. 30 sec. ausschalten, dann erst wieder einschalten",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "54"
+    },
+    {
+      "code": "Alarm 052",
+      "meaning": "Ansteuerung der Vorratsbehälterschnecke defekt",
+      "causes": [],
+      "remedies": [
+        "Hauptschalter min. 30 sec. ausschalten, dann erst wieder einschalten",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "54"
+    },
+    {
+      "code": "Alarm 053",
+      "meaning": "Ansteuerung der Raumaustragung defekt",
+      "causes": [],
+      "remedies": [
+        "Hauptschalter min. 30 sec. ausschalten, dann erst wieder einschalten",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "54"
+    },
+    {
+      "code": "Alarm 054",
+      "meaning": "Ansteuerung der Steig-/Zwischenschnecke defekt",
+      "causes": [],
+      "remedies": [
+        "Hauptschalter min. 30 sec. ausschalten, dann erst wieder einschalten",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "54"
+    },
+    {
+      "code": "Alarm 055",
+      "meaning": "Ansteuerung der Saugturbine defekt",
+      "causes": [],
+      "remedies": [
+        "Hauptschalter min. 30 sec. ausschalten, dann erst wieder einschalten",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "54"
+    },
+    {
+      "code": "Alarm 063",
+      "meaning": "Steig-/Zwischenschnecke blockiert",
+      "causes": [],
+      "remedies": [
+        "WARNUNG: Hauptschalter ausschalten und mit einem Vorhängeschloss gegen Wiedereinschalten sichern",
+        "Wartungsdeckel beim Übergabeblock von Steig-/Zwischenschnecke öffnen und reinigen",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "54"
+    },
+    {
+      "code": "Alarm 064",
+      "meaning": "Steig-/Zwischenschnecke überfüllt",
+      "causes": [],
+      "remedies": [
+        "WARNUNG: Hauptschalter ausschalten und mit einem Vorhängeschloss gegen Wiedereinschalten sichern",
+        "Wartungsdeckel beim Übergabeblock von Steig-/Zwischenschnecke öffnen und reinigen",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "55"
+    },
+    {
+      "code": "Alarm 069",
+      "meaning": "Brennstoffzuführung in den Brenner funktioniert nicht",
+      "causes": [],
+      "remedies": [
+        "Brennstoff im Lagerraum kontrollieren, ggf. nachfüllen. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Näherungsschalter Levelcontrol verschmutzt. WARNUNG: Hauptschalter ausschalten und mit einem Vorhängeschloss gegen Wiedereinschalten sichern",
+        "Näherungsschalter Levelcontrol nach oben und unten bewegen. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "55"
+    },
+    {
+      "code": "Alarm 071",
+      "meaning": "Sicherheits- bzw. Notschalter offen",
+      "behavior": "Kessel geht in den Ausbrand, jedoch läuft das Gebläse nicht",
+      "causes": [],
+      "remedies": [
+        "Heizungsnot- bzw. Fluchtschalter einschalten",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen"
+      ],
+      "page": "55"
+    },
+    {
+      "code": "Alarm 072",
+      "meaning": "Sicherheitseinrichtungen der Raumaustragung haben angesprochen",
+      "causes": [],
+      "remedies": [
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "55"
+    },
+    {
+      "code": "Alarm 073",
+      "meaning": "Interne Spannungsversorgung defekt",
+      "causes": [],
+      "remedies": [
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "55"
+    },
+    {
+      "code": "Alarm 076",
+      "meaning": "Kesselfühler defekt",
+      "behavior": "Kessel geht in den Ausbrand",
+      "causes": [],
+      "remedies": [
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen",
+        "Kesselfühler tauschen, Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "56"
+    },
+    {
+      "code": "Alarm 078",
+      "meaning": "Thermocontrolfühler defekt",
+      "behavior": "Kessel geht in den Ausbrand",
+      "causes": [],
+      "remedies": [
+        "Thermocontrolfühler ist zu kalt < 0 °C. Fühler anwärmen. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen",
+        "Thermocontrolfühler tauschen, Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "56"
+    },
+    {
+      "code": "Alarm 088",
+      "meaning": "O2-Sonde defekt",
+      "causes": [],
+      "remedies": [
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen",
+        "O2-Sonde tauschen, Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "56"
+    },
+    {
+      "code": "Alarm 089",
+      "meaning": "Heizung der O2-Sonde defekt",
+      "causes": [],
+      "remedies": [
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen",
+        "O2-Sonde oder/und Trafo tauschen, Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "56"
+    },
+    {
+      "code": "Alarm 090",
+      "meaning": "O2-Messwert außerhalb der Grenzwerte",
+      "causes": [],
+      "remedies": [
+        "Aschebox und Deckel von Aschebox auf richtige Position und Dichtheit kontrollieren – Gefahr von Falschluft. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Reinigungsdeckel oben bei Nachheizflächen undicht, Kontrolle ob dieser fest verschlossen ist. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Deckel bei Ascheraum unter Nachheizflächen undicht, Kontrolle ob dieser fest verschlossen ist. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "56"
+    },
+    {
+      "code": "Alarm 119",
+      "meaning": "Aschebox nicht vorhanden",
+      "causes": [],
+      "remedies": [
+        "Aschebox und Deckel von Aschebox auf richtige Position und Dichtheit kontrollieren – Gefahr von Falschluft",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen"
+      ],
+      "page": "56"
+    },
+    {
+      "code": "Alarm 131",
+      "meaning": "Flamme reißt in der Flammenstabilisierung ab",
+      "causes": [],
+      "remedies": [
+        "Brennstoff im Lagerraum kontrollieren, ggf. nachfüllen",
+        "Der Brennstoff hat zu hohen Wassergehalt. Zulässigen Brennstoff verwenden. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "56"
+    },
+    {
+      "code": "Alarm 133",
+      "meaning": "Abschaltung wegen Sicherheitstemperatur",
+      "behavior": "Kesseltemperatur ist über 100 °C, Kessel geht in den Ausbrand, Saugzuggebläse wird sofort ausgeschaltet",
+      "causes": [],
+      "remedies": [
+        "Wasserstand bzw. Druck in der Heizungsanlage kontrollieren – nachfüllen, entlüften",
+        "Luft in der Heizungsanlage – entlüften",
+        "Heizungspumpe- oder Boilerladepumpe steckt bzw. ist defekt – Pumpe anwerfen oder reparieren",
+        "Nach Absinken der Kesselwassertemperatur unter 90 °C, Abdeckkappe entfernen, Entriegelungsknopf B7.1 des Sicherheitsthermostates fest drücken. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen. Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "57"
+    },
+    {
+      "code": "Alarm 134",
+      "meaning": "Übertemperatur an der Stokerschnecke",
+      "causes": [],
+      "remedies": [
+        "Kontrolle der Rückbrandsicherung an der Stokerschnecke, hat diese ausgelöst, Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "57"
+    },
+    {
+      "code": "Alarm 147",
+      "meaning": "Unterer Absperrschieber defekt",
+      "causes": [],
+      "remedies": [
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "57"
+    },
+    {
+      "code": "Alarm 148",
+      "meaning": "Oberer Absperrschieber defekt",
+      "causes": [],
+      "remedies": [
+        "WARNUNG: Hauptschalter ausschalten und mit einem Vorhängeschloss gegen Wiedereinschalten sichern",
+        "Vorlaufrohr bei Absperrschieber reinigen",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "57"
+    },
+    {
+      "code": "Alarm 149",
+      "meaning": "Sicherheitseinrichtung Lagerraum hat angesprochen",
+      "causes": [],
+      "remedies": [
+        "Lagerraumtür schließen",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "57"
+    },
+    {
+      "code": "Alarm 150",
+      "meaning": "Deckel am Vorratsbehälter der Saugzuführung offen",
+      "causes": [],
+      "remedies": [
+        "Deckel bei Vorratsbehälter montieren",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "57"
+    },
+    {
+      "code": "Alarm 157",
+      "meaning": "Primärluftmenge nicht korrekt",
+      "behavior": "Kessel geht in den Ausbrand",
+      "causes": [],
+      "remedies": [
+        "Die Hauptreinigung des Kessels muss durchgeführt werden",
+        "Reinigungsdeckel oben bei Nachheizflächen undicht, Kontrolle ob dieser fest verschlossen ist. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Brennraumtür ist undicht – Dichtung kontrollieren, ggf. Dichtung tauschen. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Abgasrohr bzw. Kamin ist verlegt, reinigen. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Aschebox und Deckel von Aschebox auf richtige Position und Dichtheit kontrollieren – Gefahr von Falschluft",
+        "Deckel bei Ascheraum unter Nachheizflächen undicht, Kontrolle ob dieser fest verschlossen ist. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "58"
+    },
+    {
+      "code": "Alarm 176",
+      "meaning": "Vorspülen nicht erfolgreich",
+      "causes": [],
+      "remedies": [
+        "Lambdasonde über der Reinigungsöffnung bei Ascheraum unter Nachheizflächen reinigen",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "58"
+    },
+    {
+      "code": "Alarm 179",
+      "meaning": "Primärzündung nicht erfolgreich",
+      "causes": [],
+      "remedies": [
+        "Brennstoff im Lagerraum kontrollieren, ggf. nachfüllen. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen. WARNUNG: Hauptschalter ausschalten und mit einem Vorhängeschloss gegen Wiedereinschalten sichern",
+        "Näherungsschalter Levelcontrol verschmutzt. Näherungsschalter Levelcontrol nach oben und unten bewegen. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Zündöffnung am Konus verlegt, reinigen. Meldung zurücksetzen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "58"
+    },
+    {
+      "code": "Alarm 180",
+      "meaning": "Sekundärzündung nicht erfolgreich",
+      "causes": [],
+      "remedies": [
+        "Brennstoff im Lagerraum kontrollieren, ggf. nachfüllen",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "58"
+    },
+    {
+      "code": "Alarm 187",
+      "meaning": "Keine Kommunikation mit dem Feuerungsautomaten",
+      "behavior": "Kessel geht in den Ausbrand",
+      "causes": [],
+      "remedies": [
+        "Verbindungskabel bzw. Steckverbindung InfoWIN Touch zu Feuerungsautomat überprüfen. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Hauptschalter min. 30 sec. ausschalten, dann erst wieder einschalten. Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "58"
+    },
+    {
+      "code": "Alarm 197",
+      "meaning": "Ansteuerung der Saugzuführung ausgefallen",
+      "causes": [],
+      "remedies": [
+        "Hauptschalter min. 30 sec. ausschalten, dann erst wieder einschalten",
+        "Meldung zurücksetzen und prüfen, ob weitere Meldungen anstehen",
+        "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
+      ],
+      "page": "58"
+    }
+  ]
+}

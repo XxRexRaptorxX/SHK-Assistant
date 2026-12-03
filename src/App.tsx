@@ -2,11 +2,14 @@ import { lazy, Suspense } from 'react'
 import { Route, Routes } from 'react-router'
 import { Layout } from './app/Layout'
 import { modules } from './app/modules'
+import { isInternalEdition } from './config/edition'
 import { FavoritesPage } from './favorites/FavoritesPage'
 import { CalculatorListPage } from './modules/calculator/CalculatorListPage'
 import { ChecklistListPage } from './modules/checklists/ChecklistListPage'
 import { ChecklistPage } from './modules/checklists/ChecklistPage'
 import { ConverterListPage } from './modules/converter/ConverterListPage'
+import { ErrorCodeListPage } from './modules/errorcodes/ErrorCodeListPage'
+import { ErrorCodePage } from './modules/errorcodes/ErrorCodePage'
 import { FormulaListPage } from './modules/formulas/FormulaListPage'
 import { LEGAL_PAGES } from './modules/legal/legal'
 import { LegalPage } from './modules/legal/LegalPage'
@@ -74,6 +77,12 @@ export function App() {
             </Suspense>
           }
         />
+        {isInternalEdition && (
+          <>
+            <Route path={modules.errorCodes.path} element={<ErrorCodeListPage />} />
+            <Route path={`${modules.errorCodes.path}/:slug`} element={<ErrorCodePage />} />
+          </>
+        )}
         <Route path={modules.checklists.path} element={<ChecklistListPage />} />
         <Route path={`${modules.checklists.path}/:slug`} element={<ChecklistPage />} />
         <Route path={modules.lexicon.path} element={<LexiconListPage />} />

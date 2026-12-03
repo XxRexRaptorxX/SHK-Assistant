@@ -997,6 +997,31 @@ Die `id` eines Punkts (z. B. `abgasweg-pruefen`) muss innerhalb der Checkliste e
 **stabil bleiben**: Der gespeicherte Fortschritt auf den Geräten hängt daran. Wird ein Punkt nur
 umformuliert, `id` beibehalten. Bei `verified` ist mindestens ein Abschnitt Pflicht.
 
+## Fehlercodes (`error-codes/`, Präfix `error-codes.`)
+
+Datenbasis für den Fehlerfinder (`src/modules/errorcodes/`, nur interne Edition). Eine Datei je **Codesatz**: alle Gerätereihen,
+deren Anleitungen dieselbe Fehlertabelle enthalten. Weicht eine Tabelle ab, bekommt sie eine eigene Datei.
+
+| Feld           | Inhalt                                                                        |
+|----------------|-------------------------------------------------------------------------------|
+| `manufacturer` | Hersteller                                                                    |
+| `deviceType`   | Geräteart, z. B. „Gas-Brennwertgerät“                                          |
+| `series`       | Gerätereihen bzw. Typen laut Anleitung                                        |
+| `controller`   | Regelung bzw. Anzeige, nur wenn die Anleitung sie nennt                       |
+| `validity`     | Gültigkeit, Einschränkungen und Herkunft der Datei                            |
+| `documents`    | Anleitungen mit `title`, `number`, `edition`, `url`, `pages`                  |
+| `codes`        | `code`, optional `subCode`, `meaning`, optional `behavior`, `causes`, `remedies`, `page` |
+
+- `meaning` ist immer eine eigene Kurzbeschreibung. `causes` (`text`, optional passende `remedy`) und
+  `remedies` sind gekürzte Stichworte aus der Anleitung; **vor einer Veröffentlichung** selbst formulieren
+  oder rechtlich klären. Bis dahin bleiben die Einträge `internal`.
+- `code` kann ein Bereich („242–263“) oder ein Doppelcode („2961/2962“) sein. Groß- und Kleinschreibung zählt
+  (Viessmann „b0“, „Cd“). Code und `subCode` zusammen kommen je Datei nur einmal vor.
+- Die Fehlercodes stecken nicht in `virtual:content`, sondern werden mit `loadErrorCodes()`
+  (`src/modules/errorcodes/load.ts`) nachgeladen. Weitere große Sammlungen: `lazyCollections` in
+  `src/content/collections.ts`.
+- Die Anleitungen selbst liegen nur lokal in `manuals/` (nicht im Repository).
+
 ## Fachmann-Codes (`expert-codes/`, Präfix `expert-code.`)
 
 | Feld   | Inhalt                                                                |

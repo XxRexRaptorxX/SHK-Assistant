@@ -30,6 +30,7 @@ function useTileChips(): Record<string, string> {
     [modules.lexicon.path]: `${content.lexicon.length} Begriffe`,
     [modules.calculator.path]: `${CALCULATORS.length} Rechner`,
     [modules.news.path]: 'Täglich neu',
+    [modules.errorCodes.path]: `${content.errorCodeSets.length} Gerätereihen`,
     [modules.expert.path]: `${content.expertCodes.length} Codes`,
     [modules.favorites.path]: `${favorites} gemerkt`,
   }

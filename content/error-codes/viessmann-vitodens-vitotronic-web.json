@@ -1,0 +1,763 @@
+{
+  "id": "error-codes.viessmann-vitodens-vitotronic-web",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Viessmann Webseite „Fehlercodes Vitodens 200-W und 300-W“, abgerufen 02.12.2026, S. Web",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Viessmann",
+  "deviceType": "Gas-Brennwert-Wandgerät bzw. -Kompaktgerät",
+  "series": [
+    "Vitodens 200-W",
+    "Vitodens 300-W",
+    "Vitodens 222-W",
+    "Vitodens 222-F",
+    "Vitodens 333-F"
+  ],
+  "controller": "Vitotronic-Regelung (2-stellige Störungscodes)",
+  "validity": "Laut Viessmann gilt die Liste für die Gas-Wandgeräte der Serien 200 und 300 mit Vitotronic-Regelung; neuere Modelle können abweichen, die Liste ist nicht vollständig. Gerätetypen und Baujahre nennt die Seite nicht. Abgerufen am 02.12.2026.",
+  "documents": [
+    {
+      "title": "Viessmann Webseite „Fehlercodes Vitodens 200-W und 300-W“",
+      "number": "",
+      "edition": "abgerufen 02.12.2026",
+      "url": "https://www.viessmann.de/de/wissen/wartung-und-reparatur/fehlercodes.html",
+      "pages": "Web"
+    }
+  ],
+  "codes": [
+    {
+      "code": "10",
+      "meaning": "Außenfühler: Kurzschluss",
+      "behavior": "Regelt nach 0 °C Außentemperatur",
+      "causes": [],
+      "remedies": [
+        "Außentemperatursensor prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "18",
+      "meaning": "Außenfühler: Unterbrechung",
+      "behavior": "Regelt nach 0 °C Außentemperatur",
+      "causes": [],
+      "remedies": [
+        "Außentemperatursensor prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "19",
+      "meaning": "Funk-Außenfühler: Kommunikation unterbrochen",
+      "behavior": "Regelt nach 0 °C Außentemperatur",
+      "causes": [],
+      "remedies": [
+        "Funkverbindung prüfen (Funk-Außenfühler und Funk-Repeater in die Nähe des Heizkessels legen)",
+        "KM-BUS zur Funk-Basis prüfen",
+        "Außenfühler und Funk-Repeater ab- und wieder anmelden",
+        "Funk-Außenfühler, Funk-Repeater bzw. Funk-Basis tauschen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "20",
+      "meaning": "Anlagen-Vorlauffühler (hydraulische Weiche): Kurzschluss",
+      "behavior": "Regelt ohne Vorlauftemperatursensor (hydraulische Weiche)",
+      "causes": [],
+      "remedies": [
+        "Sensor hydraulische Weiche prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "28",
+      "meaning": "Anlagen-Vorlauffühler (hydraulische Weiche): Unterbrechung",
+      "behavior": "Regelt ohne Vorlauftemperatursensor (hydraulische Weiche)",
+      "causes": [],
+      "remedies": [
+        "Sensor hydraulische Weiche prüfen",
+        "Falls kein Sensor hydraulische Weiche angeschlossen ist, Codierung 52:0 einstellen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "30",
+      "meaning": "Kesseltemperaturfühler: Kurzschluss",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Kesseltemperatursensoren prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "38",
+      "meaning": "Kesseltemperaturfühler: Unterbrechung",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Kesseltemperatursensoren prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "40",
+      "meaning": "Vorlauffühler Heizkreis 2 (mit Mischer): Kurzschluss",
+      "behavior": "Mischer wird zugefahren",
+      "causes": [],
+      "remedies": [
+        "Vorlauftemperatursensor prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "44",
+      "meaning": "Vorlauffühler Heizkreis 3 (mit Mischer): Kurzschluss",
+      "behavior": "Mischer wird zugefahren",
+      "causes": [],
+      "remedies": [
+        "Vorlauftemperatursensor prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "48",
+      "meaning": "Vorlauffühler Heizkreis 2 (mit Mischer): laut Webseite Kurzschluss wie Code 40; die Serviceanleitung B3HA nennt hier Unterbrechung",
+      "behavior": "Mischer wird zugefahren",
+      "causes": [],
+      "remedies": [
+        "Vorlauftemperatursensor prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "50",
+      "meaning": "Speicherfühler: Kurzschluss",
+      "behavior": "Keine Warmwasserbereitung durch den Heizkessel",
+      "causes": [],
+      "remedies": [
+        "Speichertemperatursensor prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "58",
+      "meaning": "Speicherfühler: keine Warmwasserbereitung durch den Heizkessel (Serviceanleitung B3HA: Unterbrechung Speicherfühler)",
+      "behavior": "Keine Warmwasserbereitung",
+      "causes": [],
+      "remedies": [
+        "Speichertemperatursensor prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "90",
+      "meaning": "Temperaturfühler am Solarregelungsmodul: Kurzschluss",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Sensor am Solarregelungsmodul prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "91",
+      "meaning": "Temperaturfühler am Solarregelungsmodul: Kurzschluss",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Sensor am Solarregelungsmodul prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "92",
+      "meaning": "Kollektorfühler: Kurzschluss",
+      "behavior": "Keine solare Warmwasserbereitung",
+      "causes": [],
+      "remedies": [
+        "Temperatursensor am Solarregelungsmodul oder Sensor an der Vitosolic prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "93",
+      "meaning": "Kollektor-Rücklauffühler (Anschluss S3 der Vitosolic): Kurzschluss",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Temperatursensor an Anschluss S3 an der Vitosolic prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "94",
+      "meaning": "Solar-Speicherfühler: Kurzschluss",
+      "behavior": "Keine solare Warmwasserbereitung",
+      "causes": [],
+      "remedies": [
+        "Temperaturfühler am Solarregelungsmodul prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "98",
+      "meaning": "Temperaturfühler am Solarregelungsmodul: Unterbrechung",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Sensor am Solarregelungsmodul prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "99",
+      "meaning": "Temperaturfühler am Solarregelungsmodul: Unterbrechung",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Sensor am Solarregelungsmodul prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "1A",
+      "meaning": "Volumenstromsensor 1 links (Stecker 163) defekt",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Sensor austauschen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "1b",
+      "meaning": "Volumenstromsensor 2 rechts (Stecker 163A) defekt",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Sensor austauschen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "1F",
+      "meaning": "Differenz der Volumenströme zu groß",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Wärmetauscher reinigen durch Spülen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "4C",
+      "meaning": "Vorlauffühler Heizkreis 3 (mit Mischer): Unterbrechung",
+      "behavior": "Mischer wird zugefahren",
+      "causes": [],
+      "remedies": [
+        "Vorlauftemperatursensor prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "9A",
+      "meaning": "Kollektorfühler: Unterbrechung",
+      "behavior": "Keine solare Warmwasserbereitung",
+      "causes": [],
+      "remedies": [
+        "Temperatursensor am Solarregelungsmodul oder Sensor an der Vitosolic prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "9b",
+      "meaning": "Kollektor-Rücklauffühler (Anschluss S3 der Vitosolic): Unterbrechung",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Temperatursensor an Anschluss S3 an der Vitosolic prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "9C",
+      "meaning": "Solar-Speicherfühler: Unterbrechung",
+      "behavior": "Keine solare Warmwasserbereitung",
+      "causes": [],
+      "remedies": [
+        "Temperatursensor am Solarregelungsmodul oder Sensor an der Vitosolic prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "9E",
+      "meaning": "Solarkreis: zu wenig oder kein Volumenstrom, oder Temperaturwächter hat ausgelöst",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Solarkreispumpe und Solarkreis prüfen",
+        "Fehlermeldung quittieren"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "9F",
+      "meaning": "Solarregelungsmodul bzw. Vitosolic fehlerhaft",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Solarregelungsmodul oder Vitosolic austauschen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "A3",
+      "meaning": "Abgastemperaturfühler nicht richtig positioniert",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Abgastemperatursensor richtig einbauen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "A4",
+      "meaning": "Maximaler Anlagendruck überschritten",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Anlagendruck prüfen (Anlagendruck max. 6 bar)",
+        "Funktion und Dimensionierung des Membran-Druckausdehnungsgefäßes prüfen",
+        "Heizungsanlage entlüften"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "A7",
+      "meaning": "Bedienteil defekt",
+      "behavior": "Regelbetrieb gemäß Auslieferungszustand",
+      "causes": [],
+      "remedies": [
+        "Bedienteil austauschen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "b0",
+      "meaning": "Abgastemperaturfühler: Kurzschluss",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Abgastemperatursensor prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "b1",
+      "meaning": "Kommunikationsfehler Bedieneinheit",
+      "behavior": "Regelbetrieb gemäß Auslieferungszustand",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse prüfen, ggf. Bedieneinheit austauschen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "b5",
+      "meaning": "Interner Fehler",
+      "behavior": "Regelbetrieb gemäß Auslieferungszustand",
+      "causes": [],
+      "remedies": [
+        "Regelung austauschen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "b7",
+      "meaning": "Kesselcodierstecker fehlerhaft",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Kessel-Codierstecker einstecken oder, falls defekt, austauschen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "b8",
+      "meaning": "Abgastemperaturfühler: Unterbrechung",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Abgastemperatursensor prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "bA",
+      "meaning": "Kommunikationsfehler Erweiterungssatz Heizkreis 2 (mit Mischer)",
+      "behavior": "Mischer regelt auf 20°C Vorlauftemperatur",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse und Codierung Erweiterungssatz prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "bb",
+      "meaning": "Kommunikationsfehler Erweiterungssatz Heizkreis 3 (mit Mischer)",
+      "behavior": "Mischer regelt auf 20°C Vorlauftemperatur",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse und Codierung Erweiterungssatz prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "bC",
+      "meaning": "Kommunikationsfehler Fernbedienung Vitotrol Heizkreis 1 (ohne Mischer)",
+      "behavior": "Regelbetrieb ohne Fernbedienung",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse, Leitung, Codieradresse „A0“ in Gruppe „Heizkreis“ und Codierschalter der Fernbedienung prüfen",
+        "Bei Funk-Fernbedienung: Funkstrecke prüfen, Fernbedienung und Funk-Repeater in die Nähe des Heizkessels bringen, KM-BUS-Verbindung zur Funk-Basis prüfen, ggf. Funkkomponenten tauschen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "bd",
+      "meaning": "Kommunikationsfehler Fernbedienung Vitotrol Heizkreis 2 (mit Mischer)",
+      "behavior": "Regelbetrieb ohne Fernbedienung",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse, Leitung, Codieradresse „A0“ in Gruppe „Heizkreis“ und Einstellung der Fernbedienung prüfen",
+        "Bei Funk-Fernbedienung: Funkstrecke prüfen, Fernbedienung und Funk-Repeater in die Nähe des Heizkessels bringen, KM-BUS-Verbindung zur Funk-Basis prüfen, ggf. Funkkomponenten tauschen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "bE",
+      "meaning": "Kommunikationsfehler Fernbedienung Vitotrol Heizkreis 3 (mit Mischer)",
+      "behavior": "Regelbetrieb ohne Fernbedienung",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse, Leitung, Codieradresse „A0“ in Gruppe „Heizkreis“ und Einstellung der Fernbedienung prüfen",
+        "Bei Funk-Fernbedienung: Funkstrecke prüfen, Fernbedienung und Funk-Repeater in die Nähe des Heizkessels bringen, KM-BUS-Verbindung zur Funk-Basis prüfen, ggf. Funkkomponenten tauschen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "bF",
+      "meaning": "Falsches LON-Kommunikationsmodul",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Kommunikationsmodul LON austauschen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "C1",
+      "meaning": "Kommunikationsfehler Erweiterung EA1",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "C2",
+      "meaning": "Kommunikationsfehler Solarregelungsmodul bzw. Vitosolic",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Solarregelungsmodul oder Vitosolic prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "C3",
+      "meaning": "Kommunikationsfehler Erweiterung AM1",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "C4",
+      "meaning": "Kommunikationsfehler Erweiterung OpenTherm",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Erweiterung Open Therm prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "C5",
+      "meaning": "Kommunikationsfehler drehzahlgeregelte Pumpe",
+      "behavior": "Regelbetrieb, max. Pumpendrehzahl",
+      "causes": [],
+      "remedies": [
+        "KM-BUS Pumpe prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "Cd",
+      "meaning": "Kommunikationsfehler Vitocom 100 (KM-BUS)",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse, Vitocom 100 und Codieradresse „95“ in Gruppe „Allgemein“/1 prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "CF",
+      "meaning": "Kommunikationsfehler LON-Kommunikationsmodul",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Kommunikationsmodul LON austauschen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "d6",
+      "meaning": "Eingang DE1 der Erweiterung EA1 meldet Störung",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Fehler am betroffenen Gerät beseitigen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "d7",
+      "meaning": "Eingang DE2 der Erweiterung EA1 meldet Störung",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Fehler am betroffenen Gerät beseitigen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "d8",
+      "meaning": "Eingang DE3 der Erweiterung EA1 meldet Störung",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Fehler am betroffenen Gerät beseitigen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "dA",
+      "meaning": "Raumtemperaturfühler Heizkreis 1 (ohne Mischer): Kurzschluss",
+      "behavior": "Regelbetrieb ohne Raumeinfluss",
+      "causes": [],
+      "remedies": [
+        "Raumtemperatursensor Heizkreis 1 prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "db",
+      "meaning": "Raumtemperaturfühler Heizkreis 2 (mit Mischer): Kurzschluss",
+      "behavior": "Regelbetrieb ohne Raumeinfluss",
+      "causes": [],
+      "remedies": [
+        "Raumtemperatursensor Heizkreis 2 prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "dC",
+      "meaning": "Raumtemperaturfühler Heizkreis 3 (mit Mischer): Kurzschluss",
+      "behavior": "Regelbetrieb ohne Raumeinfluss",
+      "causes": [],
+      "remedies": [
+        "Raumtemperatursensor Heizkreis 3 prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "dd",
+      "meaning": "Raumtemperaturfühler Heizkreis 1 (ohne Mischer): Unterbrechung",
+      "behavior": "Regelbetrieb ohne Raumeinfluss",
+      "causes": [],
+      "remedies": [
+        "Raumtemperatursensor Heizkreis 1 und Einstellung der Fernbedienung prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "dE",
+      "meaning": "Raumtemperaturfühler Heizkreis 2 (mit Mischer): Unterbrechung",
+      "behavior": "Regelbetrieb ohne Raumeinfluss",
+      "causes": [],
+      "remedies": [
+        "Raumtemperatursensor Heizkreis 2 und Einstellung der Fernbedienung prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "dF",
+      "meaning": "Raumtemperaturfühler Heizkreis 3 (mit Mischer): Unterbrechung",
+      "behavior": "Regelbetrieb ohne Raumeinfluss",
+      "causes": [],
+      "remedies": [
+        "Raumtemperatursensor Heizkreis 3 und Einstellung der Fernbedienung prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "E0",
+      "meaning": "Fehler eines externen LON-Teilnehmers",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse und LON-Teilnehmer prüfen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "E3",
+      "meaning": "Zu geringe Wärmeabnahme beim Kalibrieren, Temperaturwächter hat abgeschaltet",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Für ausreichende Wärmeabnahme sorgen",
+        "Entriegelungstaste R betätigen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "E4",
+      "meaning": "Fehler der 24-V-Versorgungsspannung",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Regelung austauschen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "E5",
+      "meaning": "Flammenverstärker fehlerhaft",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Regelung austauschen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "Eb",
+      "meaning": "Wiederholter Flammenverlust beim Kalibrieren",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Abstand der Ionisationselektrode zum Flammkörper prüfen",
+        "Zuordnung der Gasart prüfen",
+        "Abgassystem prüfen, ggf. Abgasrezirkulation beseitigen",
+        "Entriegelungstaste R betätigen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "EC",
+      "meaning": "Parameterfehler beim Kalibrieren",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Entriegelungstaste R betätigen oder Kessel-Codierstecker austauschen und dann Entriegelungstaste R betätigen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "Ed",
+      "meaning": "Interner Fehler",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Regelung austauschen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "F0",
+      "meaning": "Interner Fehler",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Regelung austauschen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "F1",
+      "meaning": "Abgastemperatur hat den Grenzwert überschritten",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Füllstand der Heizungsanlage prüfen",
+        "Anlage entlüften",
+        "Entriegelungstaste R nach Abkühlen der Abgasanlage betätigen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "F2",
+      "meaning": "Kesseltemperaturfühler hat ausgelöst",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Füllstand der Heizungsanlage prüfen",
+        "Umwälzpumpe prüfen",
+        "Anlage entlüften",
+        "Kesseltemperatursensor und Verbindungsleitungen prüfen",
+        "Entriegelungstaste R betätigen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "F6",
+      "meaning": "Messwerte der Kesseltemperaturfühler weichen zu stark voneinander ab",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Kesseltemperatursensoren austauschen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "F8",
+      "meaning": "Brennstoffventil schließt verspätet",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gaskombiregler prüfen",
+        "Beide Ansteuerwege prüfen",
+        "Entriegelungstaste R betätigen"
+      ],
+      "page": "Web"
+    },
+    {
+      "code": "FF",
+      "meaning": "Interner Fehler oder Entriegelungstaste R blockiert",
+      "behavior": "Brenner blockiert oder auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät neu einschalten",
+        "Falls Gerät nicht wieder in Betrieb geht, Regelung austauschen"
+      ],
+      "page": "Web"
+    }
+  ]
+}

@@ -1,0 +1,1529 @@
+{
+  "id": "error-codes.viessmann-vitodens-200-w-b2hf",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Montage- und Serviceanleitung Vitodens 200-W Typ B2HF, B2KF (5855199 DE), 5/2020, S. 85–101",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Viessmann",
+  "deviceType": "Gas-Brennwert-Wandgerät",
+  "series": [
+    "Vitodens 200-W Typ B2HF, B2KF, 2,5 bis 32 kW"
+  ],
+  "controller": "3,5-Zoll-Schwarz/Weiß-Display",
+  "validity": "Montage- und Serviceanleitung 5855199, Ausgabe 5/2020. Die Datei stammt von einem Händler-Server, nicht direkt von Viessmann.",
+  "documents": [
+    {
+      "title": "Montage- und Serviceanleitung Vitodens 200-W Typ B2HF, B2KF",
+      "number": "5855199 DE",
+      "edition": "5/2020",
+      "url": "https://www.heizman24.de/media/pdf/ea/da/dc/VI-Install-Vitodens-200-B2HF-1.pdf",
+      "pages": "85–101"
+    }
+  ],
+  "codes": [
+    {
+      "code": "F.5",
+      "meaning": "Volumenstromsensor: Unterbrechung oder Kurzschluss",
+      "behavior": "Volumenstrom wird nicht überwacht. Anlage läuft mit Ersatzwert im normalen Betrieb weiter",
+      "causes": [],
+      "remedies": [
+        "Stecker 33/X6 und Leitung zwischen Feuerungsautomat BCU und Volumenstromsensor prüfen:",
+        "Spannungspegel prüfen, ob 5 V an Stecker 33, Pin 1 und 2 anliegen",
+        "Netzschalter Gas-Brennwertheizgerät aus- und wieder einschalten"
+      ],
+      "page": "85"
+    },
+    {
+      "code": "F.7",
+      "meaning": "Speichertemperaturfühler: Unterbrechung",
+      "behavior": "Keine Trinkwassererwärmung",
+      "causes": [],
+      "remedies": [
+        "Einstellung Warmwasser im Inbetriebnahme-Assistenten prüfen ggf. korrigieren",
+        "Speichertemperatursensor prüfen (Stecker 5, Adern 3 und 4)",
+        "Spannung am Sensoreingang am Elektronikmodul messen",
+        "Sollwert: 3,3 V– bei abgeklemmtem Sensor",
+        "Ggf. defektes Bauteil ersetzen"
+      ],
+      "page": "85"
+    },
+    {
+      "code": "F.8",
+      "meaning": "Speichertemperaturfühler: Kurzschluss",
+      "behavior": "Keine Trinkwassererwärmung",
+      "causes": [],
+      "remedies": [
+        "Speichertemperatursensor prüfen (Stecker 5, Adern 3 und 4)",
+        "Ggf. defektes Bauteil ersetzen"
+      ],
+      "page": "85"
+    },
+    {
+      "code": "F.11",
+      "meaning": "Kollektortemperaturfühler: Unterbrechung",
+      "behavior": "Keine solare Trinkwassererwärmung oder Heizungsunterstützung",
+      "causes": [],
+      "remedies": [
+        "Kollektortemperatursensor prüfen",
+        "Spannung am Sensoreingang am Elektronikmodul messen",
+        "Sollwert: 3,3 V– bei abgeklemmtem Sensor"
+      ],
+      "page": "85"
+    },
+    {
+      "code": "F.12",
+      "meaning": "Kollektortemperaturfühler: Kurzschluss",
+      "behavior": "Keine solare Trinkwassererwärmung",
+      "causes": [],
+      "remedies": [
+        "Kollektortemperatursensor prüfen",
+        "Spannung am Sensoreingang am Elektronikmodul messen",
+        "Sollwert: 3,3 V– bei abgeklemmtem Sensor"
+      ],
+      "page": "85"
+    },
+    {
+      "code": "F.13",
+      "meaning": "Außentemperaturfühler: Unterbrechung",
+      "behavior": "Regelt nach 0 °C Außentemperatur",
+      "causes": [],
+      "remedies": [
+        "Einstellung Inbetriebnahme-Assistent Betriebsart prüfen ggf. beheben",
+        "Außentemperatursensor und Verbindung zum Sensor (außenliegender Stecker, Kontakte 1 und 2) prüfen",
+        "Spannung am Sensoreingang am Elektronikmodul messen",
+        "Sollwert: 3,3 V– bei abgeklemmtem Sensor",
+        "Ggf. defektes Bauteil ersetzen"
+      ],
+      "page": "85"
+    },
+    {
+      "code": "F.14",
+      "meaning": "Außentemperaturfühler: Kurzschluss",
+      "behavior": "Regelt nach 0 °C Außentemperatur",
+      "causes": [],
+      "remedies": [
+        "Außentemperatursensor und Verbindung zum Sensor (außenliegender Stecker und Kontakte 1 und 2) prüfen",
+        "Ggf. defekte Bauteile austauschen"
+      ],
+      "page": "86"
+    },
+    {
+      "code": "F.15",
+      "meaning": "Speichertemperaturfühler: Unterbrechung",
+      "behavior": "Keine solare Trinkwassererwärmung oder Heizungsunterstützung",
+      "causes": [],
+      "remedies": [
+        "Speichertemperatursensor prüfen",
+        "Spannung am Sensoreingang am Elektronikmodul messen",
+        "Sollwert: 3,3 V– bei abgeklemmtem Sensor"
+      ],
+      "page": "86"
+    },
+    {
+      "code": "F.16",
+      "meaning": "Speichertemperaturfühler: Kurzschluss",
+      "behavior": "Keine solare Trinkwassererwärmung oder Heizungsunterstützung",
+      "causes": [],
+      "remedies": [
+        "Speichertemperatursensor prüfen",
+        "Spannung am Sensoreingang am Elektronikmodul messen",
+        "Sollwert: 3,3 V– bei abgeklemmtem Sensor"
+      ],
+      "page": "86"
+    },
+    {
+      "code": "F.29",
+      "meaning": "Sensor hydraulische Weiche: Unterbrechung",
+      "behavior": "Regelt ohne Vorlauftemperatursensor hydraulische Weiche",
+      "causes": [],
+      "remedies": [
+        "Einstellung Inbetriebnahme-Assistent hydraulische Weiche prüfen",
+        "Vorlauftemperatursensor hydraulische Weiche prüfen",
+        "Spannung am Sensoreingang am Elektronikmodul messen",
+        "Sollwert: 3,3 V– bei abgeklemmtem Sensor"
+      ],
+      "page": "86"
+    },
+    {
+      "code": "F.30",
+      "meaning": "Sensor hydraulische Weiche: Kurzschluss",
+      "behavior": "Regelt ohne Vorlauftemperatursensor hydraulische Weiche",
+      "causes": [],
+      "remedies": [
+        "Vorlauftemperatursensor hydraulische Weiche prüfen",
+        "Spannung am Sensoreingang am Elektronikmodul messen",
+        "Sollwert: 3,3 V– bei abgeklemmtem Sensor"
+      ],
+      "page": "86"
+    },
+    {
+      "code": "F.49",
+      "meaning": "Abgastemperaturfühler: Unterbrechung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Abgastemperatursensor prüfen",
+        "Gerät entriegeln"
+      ],
+      "page": "86"
+    },
+    {
+      "code": "F.50",
+      "meaning": "Abgastemperaturfühler: Kurzschluss",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Abgastemperatursensor prüfen",
+        "Gerät entriegeln"
+      ],
+      "page": "86"
+    },
+    {
+      "code": "F.57",
+      "meaning": "Raumtemperaturfühler: Unterbrechung",
+      "behavior": "Regelbetrieb ohne Raumeinfluss",
+      "causes": [],
+      "remedies": [
+        "Inbetriebnahme Einstellung der Fernbedienung prüfen",
+        "Stecker und Leitung externen Raumtemperatursensor Heizkreis prüfen",
+        "Falls kein externer Raumtemperatursensor vorhanden, Bedienteil der Vitotrol ersetzen"
+      ],
+      "page": "86"
+    },
+    {
+      "code": "F.58",
+      "meaning": "Raumtemperaturfühler: Kurzschluss",
+      "behavior": "Regelbetrieb ohne Raumeinfluss",
+      "causes": [],
+      "remedies": [
+        "Stecker und Leitung externen Raumtemperatursensor Heizkreis prüfen",
+        "Falls kein externer Raumtemperatursensor vorhanden, Bedienteil der Vitotrol ersetzen"
+      ],
+      "page": "86"
+    },
+    {
+      "code": "F.59",
+      "meaning": "Unterspannung Stromversorgung",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Netzspannung prüfen",
+        "Falls Spannung in Ordnung und der Fehler wiederholt auftritt, Gebläseeinheit austauschen"
+      ],
+      "page": "86"
+    },
+    {
+      "code": "F.62",
+      "meaning": "Sicherheitstemperaturbegrenzer hat ausgelöst",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Füllstand der Heizungsanlage prüfen",
+        "Vordruck im MAG prüfen",
+        "An erforderlichen Anlagendruck anpassen",
+        "Prüfen, ob ausreichend Volumenstrom vorliegt (Volumenstromsensor und Umwälzpumpe)",
+        "Funktion 3-Wege-Umschaltventil im Aktorentest prüfen",
+        "Anlage entlüften",
+        "Gerät entriegeln"
+      ],
+      "page": "87"
+    },
+    {
+      "code": "F.63",
+      "meaning": "Abgastemperaturbegrenzer hat ausgelöst",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Füllstand der Heizungsanlage prüfen",
+        "Vordruck im MAG prüfen",
+        "An erforderlichen Anlagendruck anpassen",
+        "Prüfen, ob ausreichend Volumenstrom vorliegt (Volumenstromsensor und Umwälzpumpe)",
+        "Funktion 3-Wege-Umschaltventil im Aktorentest prüfen",
+        "Anlage entlüften",
+        "Nach Abkühlen der Abgasanlage Gerät entriegeln"
+      ],
+      "page": "87"
+    },
+    {
+      "code": "F.67",
+      "meaning": "Ionisationsstrom nicht im gültigen Bereich",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gasversorgung (Gasdruck und Gasströmungswächter) prüfen, Gaskombiregler und Eingangssieb prüfen",
+        "Ionisationselektrode prüfen:",
+        "Abstand zum Flammkörper",
+        "Elektrode/Flammkörper auf Verschmutzung prüfen",
+        "Falls genannte Maßnahmen nicht helfen, Gebläseeinheit austauschen",
+        "Gerät entriegeln"
+      ],
+      "page": "87"
+    },
+    {
+      "code": "F.68",
+      "meaning": "Flammensignal ist beim Brennerstart bereits vorhanden",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gasabsperrhahn schließen",
+        "Verbindungsleitung der Ionisationselektrode abziehen",
+        "Gerät entriegeln",
+        "Falls der Fehler weiterhin vorliegt, Feuerungsautomat BCU austauschen"
+      ],
+      "page": "87"
+    },
+    {
+      "code": "F.69",
+      "meaning": "Ionisationsstrom nicht im gültigen Bereich",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Ionisationselektrode prüfen:",
+        "Prüfen, ob Dämmblock an Elektrodenkeramik anliegt",
+        "Gaskombiregler prüfen: Ca. 4 min lang im Aktorentest „Minimale Heizleistung“ aktivieren",
+        "Falls Fehler dabei auftrifft, Feuerungsautomat BCU austauschen",
+        "Im Aktorentest von „Minimale Heizleistung“ in „Maximale Heizleistung“ wechseln",
+        "Falls bei der Modulation dieser Fehler auftritt, Eingangssieb auf Verschmutzung prüfen",
+        "Ggf",
+        "Gebläseeinheit austauschen"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "F.70",
+      "meaning": "Interner Fehler Feuerungsautomat",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Feuerungsautomat BCU austauschen"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "F.71",
+      "meaning": "Gebläsedrehzahl zu niedrig",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gebläse auf Blockade prüfen",
+        "Einstellung Gasart und Abgassystem prüfen",
+        "Gerät entriegeln"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "F.72",
+      "meaning": "Gebläsestillstand nicht erreicht",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Falls Fehler wiederholt auftritt, Gebläseeinheit austauschen"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "F.73",
+      "meaning": "Interner Kommunikationsfehler",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Falls Fehler wiederholt auftritt, Feuerungsautomat BCU austauschen"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "F.74",
+      "meaning": "Anlagendruck zu niedrig",
+      "behavior": "Brenner blockiert. Interne Umwälzpumpe aus. Keine Raumbeheizung und keine Trinkwassererwärmung",
+      "causes": [],
+      "remedies": [
+        "Wasser nachfüllen",
+        "Anlage entlüften",
+        "Bei wiederholtem Auftreten:",
+        "Anlagendrucksensor mit externem Manometer prüfen",
+        "MAG-Vordruck prüfen",
+        "Einstellung Anlagendruck Sollwert und Bereich prüfen"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "F.77",
+      "meaning": "Fehler im Datenspeicher: Feuerungsautomat",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Falls Fehler wiederholt auftritt, Feuerungsautomat BCU austauschen"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "F.89",
+      "meaning": "Interne Umwälzpumpe blockiert",
+      "behavior": "Keine Raumbeheizung und keine Trinkwassererwärmung",
+      "causes": [],
+      "remedies": [
+        "Umwälzpumpe prüfen",
+        "Ggf. austauschen"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "F.91",
+      "meaning": "Kommunikationsfehler Elektronikmodul DIO",
+      "behavior": "Funktion der betroffenen Erweiterung im Notbetrieb",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse an Elektronikmodul DIO und Verbindung zum Zentral- Elektronikmodul prüfen"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "F.92",
+      "meaning": "Kommunikationsfehler Elektronikmodul ADIO",
+      "behavior": "Funktion des betroffenen Elektronikmoduls im Notbetrieb",
+      "causes": [],
+      "remedies": [
+        "Einstellung im Inbetriebnahme- Assistenten prüfen ggf. korrigieren",
+        "Anschlüsse und Leitungen zum Elektronikmodul ADIO prüfen",
+        "PlusBus Spannungspegel (24 bis 28 V) prüfen",
+        "Teilnehmernummer am Drehschalter S1 prüfen ggf. korrigieren"
+      ],
+      "page": "89"
+    },
+    {
+      "code": "F.94",
+      "meaning": "Kommunikationsfehler Elektronikmodul SDIO",
+      "behavior": "Funktion des betroffenen Elektronikmoduls im Notbetrieb. Keine solare Heizungsunterstützung",
+      "causes": [],
+      "remedies": [
+        "Einstellung im Inbetriebnahme- Assistenten prüfen ggf. korrigieren",
+        "Anschlüsse und Leitungen zum Elektronikmodul SDIO prüfen",
+        "PlusBus Spannungspegel (24 bis 28 V) prüfen"
+      ],
+      "page": "89"
+    },
+    {
+      "code": "F.100",
+      "meaning": "Spannungsfehler PlusBus",
+      "behavior": "Funktion der am PlusBus angeschlossenen Elektronikmodule außer Funktion",
+      "causes": [],
+      "remedies": [
+        "Prüfen, ob die PlusBus-Spannungsversorgung am Zentral- Elektronikmodul HMU in Ordnung ist: Alle angeschlossenen PlusBus Komponenten abziehen und nacheinander wieder anschließen",
+        "Prüfen, ob nicht mehr als 2 Vitotrol 200-E am HMU angeschlossen sind",
+        "Prüfen, ob ein Kurzschluss an der PlusBus-Leitung vorliegt"
+      ],
+      "page": "89"
+    },
+    {
+      "code": "F.104",
+      "meaning": "Externer Störmeldeeingang aktiv",
+      "behavior": "Abhängig von Konfigurierung Erweiterung EM-EA1 (Elektronikmodul DIO)",
+      "causes": [],
+      "remedies": [
+        "Aufgeschaltetes externes Gerät prüfen"
+      ],
+      "page": "89"
+    },
+    {
+      "code": "F.142",
+      "meaning": "Kommunikationsfehler CAN-BUS",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gebläseeinheit auf Funktion prüfen, dazu Schrittmotor der Gebläseeinheit prüfen (Referenzfahrt bei Netz-Ein)",
+        "Falls Fehler trotzdem anliegt Steckverbindungen und Leitungen des CAN-BUS visuell prüfen",
+        "Weitere CAN-BUS Teilnehmer prüfen",
+        "Falls Fehler weiterhin anliegt, Gebläseeinheit ersetzen"
+      ],
+      "page": "89"
+    },
+    {
+      "code": "F.160",
+      "meaning": "Kommunikationsfehler CAN-BUS",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Falls „Verbindungsfehler“ angezeigt wird, interne CAN-BUS Teilnehmer Verbindungen prüfen",
+        "Falls nur F.160 angezeigt wird, Verbindungen der externen CAN- BUS Teilnehmer prüfen",
+        "Verbindungsleitungen auf festen Sitz oder Korrosion prüfen",
+        "Gerät entriegeln"
+      ],
+      "page": "89"
+    },
+    {
+      "code": "F.161",
+      "meaning": "Zugriffsfehler Datenspeicher BCU",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Falls Fehler wiederholt auftritt Feuerungsautomat BCU austauschen"
+      ],
+      "page": "89"
+    },
+    {
+      "code": "F.163",
+      "meaning": "Prüfsummenfehler Speicherzugriff BCU",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Falls Fehler wiederholt auftritt Feuerungsautomat BCU austauschen"
+      ],
+      "page": "90"
+    },
+    {
+      "code": "F.182",
+      "meaning": "Auslauftemperaturfühler (falls vorhanden): Kurzschluss",
+      "behavior": "Keine Trinkwassererwärmung",
+      "causes": [],
+      "remedies": [
+        "Auslauftemperatursensor (Stecker X1, Adern 13 und 14) prüfen",
+        "Sensoreingang am Elektronikmodul messen",
+        "Sollwert: 3,3 V– bei abgeklemmtem Sensor"
+      ],
+      "page": "90"
+    },
+    {
+      "code": "F.183",
+      "meaning": "Auslauftemperaturfühler (falls vorhanden): Unterbrechung",
+      "behavior": "Keine Trinkwassererwärmung",
+      "causes": [],
+      "remedies": [
+        "Auslauftemperatursensor (Stecker X1, Adern 13 und 14) prüfen"
+      ],
+      "page": "90"
+    },
+    {
+      "code": "F.184",
+      "meaning": "Vorlauftemperaturfühler/Sicherheitstemperaturbegrenzer: Kurzschluss",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Vorlauftemperatursensor/Sicherheitstemperaturbegrenzer prüfen",
+        "Leitung zum Sensor prüfen",
+        "Ggf. defektes Bauteil ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "90"
+    },
+    {
+      "code": "F.185",
+      "meaning": "Vorlauftemperaturfühler/Sicherheitstemperaturbegrenzer: Unterbrechung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Vorlauftemperatursensor/Sicherheitstemperaturbegrenzer prüfen",
+        "Ggf. defektes Bauteil ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "90"
+    },
+    {
+      "code": "F.299",
+      "meaning": "Einstellung der Echtzeituhr falsch",
+      "behavior": "Uhrzeit/Datum falsch",
+      "causes": [],
+      "remedies": [
+        "Uhrzeit und Datum einstellen"
+      ],
+      "page": "90"
+    },
+    {
+      "code": "F.342",
+      "meaning": "Kommunikationsfehler Feuerungsautomat BCU",
+      "behavior": "Keine Raumbeheizung, keine Warmwasserbereitung",
+      "causes": [],
+      "remedies": [
+        "Verbindungsleitung zum Feuerungsautomaten Stecker X4 auf BCU prüfen",
+        "Alle Steckverbindungen und Leitungen des internen CAN prüfen",
+        "Alle Stecker außer X4, X2, X16 und X18 von Feuerungsautomat BCU entfernen",
+        "Prüfen, ob Fehler weiterhin anliegt",
+        "Hinweis Mehrere andere Störungsmeldungen kommen aufgrund der entfernten Stecker hinzu, diese ignorieren",
+        "Falls Störungsmeldung F.342 nicht mehr angezeigt wird, die Stecker nacheinander aufstecken und fehlerhafte Komponente ermitteln",
+        "Gerät entriegeln"
+      ],
+      "page": "90"
+    },
+    {
+      "code": "F.345",
+      "meaning": "Temperaturwächter hat ausgelöst",
+      "behavior": "Brenner blockiert, automatische Freigabe nach Geräteabkühlung. Selbstständiger Wiederanlauf",
+      "causes": [],
+      "remedies": [
+        "Für ausreichende Wärmeabnahme sorgen",
+        "Füllstand der Heizungsanlage prüfen",
+        "Vordruck im MAG prüfen",
+        "An erforderlichen Anlagendruck anpassen",
+        "Prüfen, ob ausreichender Volumenstrom vorliegt (Volumenstromsensor und Pumpe)",
+        "Funktion 3-Wege-Umschaltventil im Aktorentest prüfen",
+        "Anlage entlüften",
+        "Falls der Fehler während der Trinkwassererwärmung auftritt: Speicher-Wassererwärmer oder Plattenwärmetauscher auf Verschmutzung und Verkalkung prüfen"
+      ],
+      "page": "91"
+    },
+    {
+      "code": "F.346",
+      "meaning": "Kalibrierungsfehler Ionisationsstrom",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gasanschlussdruck prüfen",
+        "Eingangsseitiges Sieb am Gaskombiregler auf Verschmutzung prüfen",
+        "Ionisationselektrode auf Verschmutzung prüfen",
+        "Abgassystem prüfen",
+        "Ggf",
+        "Abgasrezirkulation beseitigen",
+        "Verbindungsleitung zur Gebläseeinheit prüfen",
+        "Gebläserad auf Leichtgängigkeit prüfen",
+        "Gerät entriegeln"
+      ],
+      "page": "91"
+    },
+    {
+      "code": "F.348",
+      "meaning": "Fehler am Gasmodulationsventil",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Falls mehrere Wärmeerzeuger an einem gemeinsamen Abgassystem angeschlossen sind: Prüfen, ob im Inbetriebnahme-Assistenten „Mehrfachbelegung“ eingestellt ist",
+        "Abgassystem auf freien Durchgang prüfen",
+        "Falls Fehler weiterhin vorhanden, Gasgebläseeinheit ersetzen"
+      ],
+      "page": "91"
+    },
+    {
+      "code": "F.349",
+      "meaning": "Luftmassestrom in Gebläseeinheit wird nicht korrekt erkannt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Staubbelastung in der Zuluft prüfen",
+        "Flammkörper auf Verschmutzung prüfen",
+        "Gerät entriegeln",
+        "Bei wiederholtem Auftreten Gasgebläseeinheit ersetzen"
+      ],
+      "page": "91"
+    },
+    {
+      "code": "F.350",
+      "meaning": "Ionisationsstrom nicht im gültigen Bereich",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Feuerungsautomat BCU ersetzen"
+      ],
+      "page": "91"
+    },
+    {
+      "code": "F.351",
+      "meaning": "Ionisationsstrom nicht im gültigen Bereich",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Feuerungsautomat BCU ersetzen"
+      ],
+      "page": "91"
+    },
+    {
+      "code": "F.352",
+      "meaning": "Geräteinterner CO-Grenzwert überschritten",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gesamten Abgasweg prüfen auf:",
+        "Abgasrezirkulation",
+        "Undichtheit",
+        "Abgasstau hervorgerufen durch Wassersack (bei zu geringem Gefälle des Abgassystems)",
+        "Verengung",
+        "Verstopfung Falls erforderlich, Abgassystem instand setzen",
+        "Gerät entriegeln"
+      ],
+      "page": "92"
+    },
+    {
+      "code": "F.353",
+      "meaning": "Unzureichende Gasversorgung, Brennerleistung reduziert",
+      "behavior": "Brennerabschaltung mit Wiederanlauf bei bestehender Anforderung",
+      "causes": [],
+      "remedies": [
+        "Gasversorgung prüfen",
+        "Eingangsseitiges Sieb im Gaskombiregler optisch auf Verschmutzung prüfen",
+        "Gerät entriegeln"
+      ],
+      "page": "92"
+    },
+    {
+      "code": "F.354",
+      "meaning": "Gasmodulationsventil Toleranz nicht im gültigen Bereich",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gasgebläseeinheit ersetzen"
+      ],
+      "page": "92"
+    },
+    {
+      "code": "F.355",
+      "meaning": "Analogsignal Referenzprüfung: Flammensignal ist bei Brennerstart bereits vorhanden",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Feuerungsautomat BCU ersetzen"
+      ],
+      "page": "92"
+    },
+    {
+      "code": "F.357",
+      "meaning": "Unzureichende Gasversorgung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Prüfen, ob der Gasabsperrhahn offen ist",
+        "Eingangsseitiges Sieb im Gaskombiregler optisch auf Verschmutzung prüfen",
+        "Gasruhedruck und Gasfließdruck messen",
+        "Bauseitige Gasleitung und Gasströmungswächter auf korrekte Dimensionierung prüfen",
+        "Hinweis Falls der Hausdruckregler undicht ist, kann bei Brennerstillstand ein ansteigender Druck beobachtet werden",
+        "Bei erneutem Start der Anlage wird eventuell der Gasströmungswächter ausgelöst",
+        "Falls der Ruhedruck nicht abfällt, Leitung zur Gebläseeinheit prüfen",
+        "Prüfen, ob am Brennstoffventil der Spulenwiderstand ca. 4 kΩ beträgt (Stecker 35, Kontakt 2 und 4)",
+        "Zündelektrode auf Beschädigung der Isolierung prüfen",
+        "Gerät entriegeln"
+      ],
+      "page": "92"
+    },
+    {
+      "code": "F.359",
+      "meaning": "Kein Zündfunke vorhanden",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Prüfen, ob die Isolierung der Zündelektrode beschädigt ist",
+        "Prüfen, ob in der Zündphase am Zündbaustein 230 V∼ anliegt",
+        "Falls nicht Feuerungsautomat BCU austauschen",
+        "Falls 230V~ am Zündbausteineingang anliegen, aber trotzdem Fehler vorliegt, Zündbaustein ersetzen",
+        "Anschluss- und Verbindungsleitungen von Zündbaustein und Zündelektrode prüfen",
+        "Gerät entriegeln"
+      ],
+      "page": "93"
+    },
+    {
+      "code": "F.361",
+      "meaning": "Flammensignal ist bei Brennerstart nicht vorhanden oder zu gering",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Ionisationselektrode und Verbindungsleitung prüfen",
+        "Steckverbindungen auf Wackelkontakte prüfen",
+        "Hinweis Ablagerungen auf den Elektroden weisen auf Fremdstoffe aus der Verbrennungsluft hin",
+        "Aufstellraum und Abgassystem auf Ursachen der Ablagerungen prüfen",
+        "Z. B. Waschmittel, Reinigungsmittel, Körperpflegemittel, Ablagerungen im Zuluftweg (Schornstein)",
+        "Gerät entriegeln"
+      ],
+      "page": "93"
+    },
+    {
+      "code": "F.366",
+      "meaning": "Stromversorgung zum Gasventil schaltet nicht aus",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Feuerungsautomat BCU austauschen"
+      ],
+      "page": "93"
+    },
+    {
+      "code": "F.367",
+      "meaning": "Stromversorgung zum Gasventil schaltet nicht aus",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Feuerungsautomat BCU austauschen"
+      ],
+      "page": "93"
+    },
+    {
+      "code": "F.369",
+      "meaning": "Flammenverlust direkt nach Flammenbildung (während der Sicherheitszeit)",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gasversorgung (Gasdruck und Gasströmungswächter) prüfen",
+        "Abgas-/Zuluftanlage auf Abgasrezirkulation prüfen",
+        "Ionisationselektrode prüfen:",
+        "Abstand zum Flammkörper",
+        "Verschmutzung der Elektrode",
+        "Gerät entriegeln"
+      ],
+      "page": "93"
+    },
+    {
+      "code": "F.370",
+      "meaning": "Brennstoffventil oder Modulationsventil schließt nicht",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Falls Fehler wiederholt auftritt, Gebläseeinheit austauschen"
+      ],
+      "page": "93"
+    },
+    {
+      "code": "F.372",
+      "meaning": "Wiederholter Flammenverlust während der Kalibrierung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Ionisationselektrode und Verbindungsleitung prüfen",
+        "Steckverbindungen auf Wackelkontakte prüfen",
+        "Abgassystem prüfen",
+        "Ggf",
+        "Abgasrezirkulation beseitigen",
+        "Anlage auf Kondenswasserstau prüfen",
+        "Eingang Gaskombiregler und eingangsseitiges Sieb optisch auf Verschmutzung prüfen",
+        "Hinweis Um Wasserschäden zu vermeiden Gebläseeinheit vor Ausbau des Brenners abbauen",
+        "Ablagerungen auf den Elektroden weisen auf Fremdstoffe aus der Verbrennungsluft hin",
+        "Aufstellraum und Abgassystem auf Ursachen der Ablagerungen prüfen",
+        "Z. B. Waschmittel, Reinigungsmittel, Körperpflegemittel, Ablagerungen im Zuluftweg (Schornstein)",
+        "Falls Flammkörper und Ionisationselektrode ausgetauscht werden, zusätzlich Gebläseeinheit, Gas- Luft-Kanal und Venturiverlängerung reinigen",
+        "Gerät entriegeln"
+      ],
+      "page": "94"
+    },
+    {
+      "code": "F.373",
+      "meaning": "Zu geringe Wärmeabnahme während der Kalibrierung Temperaturwächter hat ausgeschaltet",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Für ausreichende Wärmeabnahme sorgen",
+        "Umwälzpumpe auf Defekt, Verkalkung oder Blockade prüfen",
+        "Funktion 3-Wege-Umschaltventil im Aktorentest prüfen",
+        "Anlage entlüften",
+        "Volumenstromsensor auf Funktion prüfen",
+        "Gerät entriegeln"
+      ],
+      "page": "94"
+    },
+    {
+      "code": "F.377",
+      "meaning": "Nachbereitung Ionisationsstrom Kalibrierung: Stabilisierungsbedingungen für Nachkalibrierung nicht erreicht",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gasarteinstellung prüfen",
+        "Bei wiederholtem Auftreten Feuerungsautomat BCU austauschen",
+        "Gerät entriegeln"
+      ],
+      "page": "94"
+    },
+    {
+      "code": "F.378",
+      "meaning": "Flammenverlust in der Stabilisierungs- oder Betriebsphase",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gasversorgung (Gasdruck und Gasströmungswächter) prüfen",
+        "Abgasrezirkulation prüfen",
+        "Verschmutzung von Ionisationselektrode und Flammkörper prüfen",
+        "Gerät entriegeln"
+      ],
+      "page": "94"
+    },
+    {
+      "code": "F.379",
+      "meaning": "Flammensignal nicht vorhanden oder zu gering",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Verbindungsleitung Ionisationselektrode auf Beschädigung und festen Sitz prüfen",
+        "Ionisationselektrode prüfen, ggf. ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "95"
+    },
+    {
+      "code": "F.380",
+      "meaning": "Flammenverlust direkt nach Flammenbildung (während der Sicherheitszeit)",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gasversorgung (Gasdruck und Gasströmungswächter) prüfen",
+        "Abgas-/Zuluftanlage auf Abgasrezirkulation prüfen",
+        "Ionisationselektrode, Flammkörper prüfen:",
+        "Abstand zum Flammkörper",
+        "Verschmutzung der Elektrode Gerät entriegeln"
+      ],
+      "page": "95"
+    },
+    {
+      "code": "F.381",
+      "meaning": "Flammenverlust in der Betriebsphase",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gasversorgung (Gasdruck und Gasströmungswächter) prüfen",
+        "Abgas-/Zuluftanlage auf Abgasrezirkulation prüfen",
+        "Ionisationselektrode, Flammkörper prüfen:",
+        "Abstand zum Flammkörper",
+        "Verschmutzung der Elektrode Gerät entriegeln"
+      ],
+      "page": "95"
+    },
+    {
+      "code": "F.382",
+      "meaning": "Fehlerzähler hat Grenzwert überschritten",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Fehleranalyse anhand Fehlerhistorie abarbeiten"
+      ],
+      "page": "95"
+    },
+    {
+      "code": "F.383",
+      "meaning": "Mögliche Verschmutzung der Gasleitung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gasleitung auf Verunreinigung prüfen",
+        "Gasanschlussdruck prüfen",
+        "Ggf",
+        "Gasgebläse ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "95"
+    },
+    {
+      "code": "F.384",
+      "meaning": "Mögliche Verschmutzung der Gasleitung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gasleitung auf Verunreinigung prüfen",
+        "Gasanschlussdruck prüfen",
+        "Ggf",
+        "Gasgebläse ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "95"
+    },
+    {
+      "code": "F.385",
+      "meaning": "Kurzschluss Signal 1 Ionisationsstrom. Feuerungsautomat BCU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Masseschluss IO-Elektrode prüfen",
+        "Falls Fehler weiterhin besteht, Feuerungsautomat BCU ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "95"
+    },
+    {
+      "code": "F.386",
+      "meaning": "Feuerungsautomat BCU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Feuerungsautomat BCU ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "95"
+    },
+    {
+      "code": "F.387",
+      "meaning": "Masseschluss Ionisationsstrom. Feuerungsautomat BCU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Ionisationselektrode und Verbindungsleitung prüfen",
+        "Falls Fehler weiterhin besteht, Feuerungsautomat BCU ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "95"
+    },
+    {
+      "code": "F.388",
+      "meaning": "Feuerungsautomat BCU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Feuerungsautomat BCU ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "96"
+    },
+    {
+      "code": "F.395",
+      "meaning": "Masseschluss Ionisationselektrode, Feuerungsautomat BCU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Masseschluss Zündelektrode prüfen",
+        "Falls Fehler weiterhin besteht, Feuerungsautomat BCU ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "96"
+    },
+    {
+      "code": "F.396",
+      "meaning": "Feuerungsautomat BCU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Feuerungsautomat BCU ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "96"
+    },
+    {
+      "code": "F.399",
+      "meaning": "Masseschluss Ionisationselektrode, Feuerungsautomat BCU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Masseschluss IO-Elektrode prüfen",
+        "Falls Fehler weiterhin besteht, Feuerungsautomat BCU ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "96"
+    },
+    {
+      "code": "F.400",
+      "meaning": "Feuerungsautomat BCU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Feuerungsautomat BCU ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "96"
+    },
+    {
+      "code": "F.401",
+      "meaning": "Masseschluss Ionisationselektrode, Feuerungsautomat BCU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Masseschluss IO-Elektrode prüfen",
+        "Falls Fehler weiterhin besteht, Feuerungsautomat BCU ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "96"
+    },
+    {
+      "code": "F.402",
+      "meaning": "Feuerungsautomat BCU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Feuerungsautomat BCU ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "96"
+    },
+    {
+      "code": "F.403",
+      "meaning": "Masseschluss Ionisationselektrode, Feuerungsautomat BCU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Masseschluss IO-Elektrode prüfen",
+        "Falls Fehler weiterhin besteht, Feuerungsautomat BCU ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "96"
+    },
+    {
+      "code": "F.404",
+      "meaning": "Feuerungsautomat BCU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Feuerungsautomat BCU ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "96"
+    },
+    {
+      "code": "F.405",
+      "meaning": "Masseschluss Ionisationselektrode, Feuerungsautomat BCU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Masseschluss IO-Elektrode prüfen",
+        "Falls Fehler weiterhin besteht, Feuerungsautomat BCU ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "96"
+    },
+    {
+      "code": "F.406",
+      "meaning": "Feuerungsautomat BCU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Feuerungsautomat BCU ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "96"
+    },
+    {
+      "code": "F.408",
+      "meaning": "Feuerungsautomat BCU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Feuerungsautomat BCU ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "96"
+    },
+    {
+      "code": "F.410",
+      "meaning": "Feuerungsautomat BCU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Feuerungsautomat BCU ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "96"
+    },
+    {
+      "code": "F.416",
+      "meaning": "Abgastemperatursensor nicht richtig positioniert",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Abgastemperatursensor richtig einbauen",
+        "Nach Fehlerbehebung Netzreset durchführen"
+      ],
+      "page": "96"
+    },
+    {
+      "code": "F.417",
+      "meaning": "Feuerungsautomat BCU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Feuerungsautomat BCU ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "96"
+    },
+    {
+      "code": "F.418",
+      "meaning": "Feuerungsautomat BCU defekt",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Feuerungsautomat BCU ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "96"
+    },
+    {
+      "code": "F.425",
+      "meaning": "Zeitsynchronisierung fehlgeschlagen",
+      "behavior": "Anlage im Regelbetrieb, Bilanzierung außer Betrieb",
+      "causes": [],
+      "remedies": [
+        "Uhrzeit einstellen",
+        "Falls externe Uhrzeit verwendet wird, Parameter 1504 und 508 prüfen"
+      ],
+      "page": "96"
+    },
+    {
+      "code": "F.430",
+      "meaning": "Kommunikationsfehler Gateway",
+      "behavior": "Regelbetrieb nach Sollwerten des Wärmeerzeugers",
+      "causes": [],
+      "remedies": [
+        "Verbindungsleitung und Spannungsversorgung Gateway-Modul prüfen"
+      ],
+      "page": "97"
+    },
+    {
+      "code": "F.446",
+      "meaning": "Abweichung Vorlauftemperatursensor/Sicherheitstemperaturbegrenzer Wärmeerzeuger",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Vorlauftemperatursensor/Sicherheitstemperaturbegrenzer prüfen",
+        "Steckverbindung und Leitung zum Sensor prüfen",
+        "Gerät entriegeln"
+      ],
+      "page": "97"
+    },
+    {
+      "code": "F.447",
+      "meaning": "Abweichung Signal Ionisationsspannung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Feuerungsautomat BCU ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "97"
+    },
+    {
+      "code": "F.448",
+      "meaning": "Abweichung Signal Ionisationsspannung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Feuerungsautomat BCU ersetzen",
+        "Gerät entriegeln"
+      ],
+      "page": "97"
+    },
+    {
+      "code": "F.449",
+      "meaning": "Fehler in zeitlicher Programmlaufüberwachung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Bei wiederholtem Auftreten Feuerungsautomat BCU ersetzen"
+      ],
+      "page": "97"
+    },
+    {
+      "code": "F.450",
+      "meaning": "Fehler in zeitlicher Programmlaufüberwachung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Bei wiederholtem Auftreten Feuerungsautomat BCU ersetzen"
+      ],
+      "page": "97"
+    },
+    {
+      "code": "F.451",
+      "meaning": "Fehler in zeitlicher Programmlaufüberwachung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Bei wiederholtem Auftreten Feuerungsautomat BCU ersetzen"
+      ],
+      "page": "97"
+    },
+    {
+      "code": "F.452",
+      "meaning": "Fehler in zeitlicher Programmlaufüberwachung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Bei wiederholtem Auftreten Feuerungsautomat BCU ersetzen"
+      ],
+      "page": "97"
+    },
+    {
+      "code": "F.453",
+      "meaning": "Synchronisationsfehler Ablauffolge",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Bei wiederholtem Auftreten Feuerungsautomat BCU ersetzen"
+      ],
+      "page": "97"
+    },
+    {
+      "code": "F.454",
+      "meaning": "Falsche Softwareversion",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Korrekte Softwareversion Feuerungsautomat BCU flashen"
+      ],
+      "page": "97"
+    },
+    {
+      "code": "F.455",
+      "meaning": "Fehler in Programmlaufüberwachung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Bei wiederholtem Auftreten Feuerungsautomat BCU ersetzen"
+      ],
+      "page": "97"
+    },
+    {
+      "code": "F.456",
+      "meaning": "Fehler in Programmlaufüberwachung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Bei wiederholtem Auftreten Feuerungsautomat BCU ersetzen"
+      ],
+      "page": "97"
+    },
+    {
+      "code": "F.457",
+      "meaning": "Gebläse schwergängig oder blockiert",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Gebläse auf Schwergängigkeit prüfen",
+        "Bei starker Verschmutzung oder Schleifgeräuschen Gebläseeinheit ersetzen"
+      ],
+      "page": "97"
+    },
+    {
+      "code": "F.463",
+      "meaning": "Unsaubere Verbrennungsluft, Abgasrezirkulation",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Montage- und Serviceanleitung Wärmeerzeuger Abgassystem auf Verschmutzung und Abgasrezirkulation prüfen",
+        "Ggf",
+        "Abgassystem reinigen",
+        "Brenner entriegeln",
+        "Hinweis Ablagerungen auf den Elektroden weisen auf Fremdstoffe aus der Verbrennungsluft hin",
+        "Aufstellraum und Abgassystem auf Ursachen der Ablagerungen prüfen",
+        "Z. B. Waschmittel, Reinigungsmittel, Körperpflegemittel, Ablagerungen im Zuluftweg (Schornstein)",
+        "Falls Flammkörper und Ionisationselektrode ausgetauscht werden, zusätzlich Gebläseeinheit, Gas- Luft-Kanal und Venturiverlängerung reinigen",
+        "Gerät entriegeln"
+      ],
+      "page": "97"
+    },
+    {
+      "code": "F.464",
+      "meaning": "Ionisationsstrom während der Kalibrierung zu niedrig. Differenz zum Vorgängerwert nicht plausibel",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Ionisationselektrode und Verbindungsleitung prüfen",
+        "Steckverbindungen auf Wackelkontakte prüfen",
+        "Prüfen, ob hohe Staubbelastung in der Zuluft vorhanden (z. B. durch Bauarbeiten)",
+        "Abgassystem prüfen",
+        "Ggf",
+        "Abgasrezirkulation beseitigen",
+        "Anlage auf Kondenswasserstau prüfen",
+        "Gerät entriegeln",
+        "Hinweis Um Wasserschäden zu vermeiden Gebläseeinheit vor Ausbau des Brenners abbauen",
+        "Falls Störung permanent vorhanden, Feuerungsautomat BCU austauschen",
+        "Hinweis Ablagerungen auf den Elektroden weisen auf Fremdstoffe aus der Verbrennungsluft hin",
+        "Aufstellraum und Abgassystem auf Ursachen der Ablagerungen prüfen",
+        "Z. B. Waschmittel, Reinigungsmittel, Körperpflegemittel, Ablagerungen im Zuluftweg (Schornstein)",
+        "Falls Flammkörper und Ionisationselektrode ausgetauscht werden, zusätzlich Gebläseeinheit, Gas- Luft-Kanal und Venturiverlängerung reinigen"
+      ],
+      "page": "98"
+    },
+    {
+      "code": "F.467",
+      "meaning": "Gasversorgung während der Kalibrierung unzureichend. Verschmutzte oder zu gering dimensionierte Gasleitung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gasruhedruck und Gasfließdruck prüfen",
+        "Bauseitige Gasleitung und Gasströmungswächter auf korrekte Dimensionierung prüfen",
+        "Eingang Gaskombiregler und eingangsseitiges Sieb optisch auf Verschmutzung prüfen",
+        "Gerät entriegeln",
+        "Hinweis Verunreinigungen z. B. durch eine hartgelötete Gasleitung können das eingangsseitige Sieb des Gaskombireglers zusetzen"
+      ],
+      "page": "98"
+    },
+    {
+      "code": "F.468",
+      "meaning": "Ionisationsstrom während der Kalibrierung zu hoch",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Abstand der Ionisationselektrode zum Flammkörper prüfen",
+        "Montage- und Serviceanleitung Wärmeerzeuger Prüfen, ob hohe Staubbelastung in der Zuluft vorhanden (z. B. durch Bauarbeiten)",
+        "Gerät entriegeln",
+        "Hinweis Ablagerungen auf den Elektroden weisen auf Fremdstoffe aus der Zuluft hin",
+        "Aufstellraum und Abgassystem auf Ursachen der Ablagerungen prüfen",
+        "Z. B. Waschmittel, Reinigungsmittel, Körperpflegemittel, Ablagerungen im Zuluftweg (Schornstein)",
+        "Falls Flammkörper und Ionisationselektrode ausgetauscht werden, zusätzlich Gebläseeinheit, Gas- Luft-Kanal und Venturiverlängerung reinigen"
+      ],
+      "page": "99"
+    },
+    {
+      "code": "F.471",
+      "meaning": "Anlagendrucksensor nicht verfügbar, unterbrochen oder Kurzschluss",
+      "behavior": "Keine Wärmeanforderung",
+      "causes": [],
+      "remedies": [
+        "Anlagendrucksensor (Stecker aND) prüfen",
+        "Leitung und Steckverbindung prüfen",
+        "Messen, ob Versorgungsspannung zum Sensor 5 V– beträgt"
+      ],
+      "page": "99"
+    },
+    {
+      "code": "F.473",
+      "meaning": "Kommunikationsfehler Zentral-Elektronikmodul HMU",
+      "behavior": "Keine Wärmeanforderung",
+      "causes": [],
+      "remedies": [
+        "Verbindungsleitung zwischen Feuerungsautomat und Zentral-Elektronikmodul HMU prüfen"
+      ],
+      "page": "99"
+    },
+    {
+      "code": "F.474",
+      "meaning": "Fehler in zeitlicher Programmlaufüberwachung",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gerät entriegeln",
+        "Falls Fehler wiederholt auftritt, Feuerungsautomat BCU ersetzen"
+      ],
+      "page": "99"
+    },
+    {
+      "code": "F.517",
+      "meaning": "Unterbrechung PlusBus-Leitung falsche Geräteadresse eingestellt Fernbedienung defekt",
+      "behavior": "Regelbetrieb, Fernbedienung ohne Funktion",
+      "causes": [],
+      "remedies": [
+        "Einstellung Inbetriebnahme Assistent prüfen",
+        "Leitung zur Fernbedienung prüfen",
+        "Teilnehmernummer der Fernbedienung prüfen",
+        "Ggf. defekte Fernbedienung ersetzen"
+      ],
+      "page": "99"
+    },
+    {
+      "code": "F.527",
+      "meaning": "Falscher Parametersatz Zentral-Elektronikmodul HMU",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Zentral-Elektronikmodul HMU mit dem korrekten Parametersatz überschreiben (flashen)"
+      ],
+      "page": "99"
+    },
+    {
+      "code": "F.528",
+      "meaning": "Falscher Parametersatz Feuerungsautomat BCU",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Feuerungsautomat BCU mit dem korrekten Parametersatz überschreiben (flashen)"
+      ],
+      "page": "99"
+    },
+    {
+      "code": "F.530",
+      "meaning": "Sensorwert nicht verfügbar bzw. Unterbrechung eines oder mehrerer Sensoren / fehlende(r) Sensor(en)",
+      "behavior": "Solarfunktion eingeschränkt",
+      "causes": [],
+      "remedies": [
+        "Sensor(en) prüfen, bzw. fehlende(n) Sensor(en) am Elektronikmodul SDIO anschließen"
+      ],
+      "page": "100"
+    },
+    {
+      "code": "F.540",
+      "meaning": "Kondenswasserstau in der Wärmezelle",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Anlage auf Kondenswasserstau prüfen",
+        "Kondenswasserablauf und Siphon prüfen",
+        "Ggf",
+        "Dämmblöcke, Elektroden und Flammkörper austauschen",
+        "Hinweis Um Wasserschäden zu vermeiden, Gebläseeinheit vor Ausbau des Brenners abbauen",
+        "Gerät entriegeln"
+      ],
+      "page": "100"
+    },
+    {
+      "code": "F.544",
+      "meaning": "Unterbrechung Vorlauftemperatursensor Heizkreis 2 mit Mischer Einstellung bei Inbetriebnahme falsch",
+      "behavior": "Mischer fährt zu. Heizkreispumpe ist in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Vorlauftemperatursensor Mischer 2 prüfen",
+        "Spannung am Sensoreingang am Elektronikmodul messen",
+        "Sollwert: 3,3 V– bei abgeklemmtem Sensor",
+        "Einstellung Inbetriebnahme-Assistent prüfen",
+        "Einstellung Drehschalter ADIO prüfen"
+      ],
+      "page": "100"
+    },
+    {
+      "code": "F.545",
+      "meaning": "Vorlauftemperaturfühler Heizkreis 2 mit Mischer: Kurzschluss",
+      "behavior": "Mischer fährt zu. Heizkreispumpe ist in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Vorlauftemperatursensor Mischer 2 prüfen",
+        "Spannung am Sensoreingang am Elektronikmodul messen",
+        "Sollwert: 3,3 V– bei abgeklemmtem Sensor"
+      ],
+      "page": "100"
+    },
+    {
+      "code": "F.546",
+      "meaning": "Vorlauftemperaturfühler Heizkreis 3 mit Mischer: Unterbrechung",
+      "behavior": "Mischer fährt zu. Heizkreispumpe ist in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Vorlauftemperatursensor Mischer 3 prüfen",
+        "Spannung am Sensoreingang am Elektronikmodul messen",
+        "Sollwert: 3,3 V– bei abgeklemmtem Sensor",
+        "Einstellung Inbetriebnahme-Assistent prüfen",
+        "Einstellung Drehschalter ADIO prüfen"
+      ],
+      "page": "100"
+    },
+    {
+      "code": "F.547",
+      "meaning": "Vorlauftemperaturfühler Heizkreis 3 mit Mischer: Kurzschluss",
+      "behavior": "Mischer fährt zu. Heizkreispumpe ist in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Vorlauftemperatursensor Mischer 3 prüfen",
+        "Spannung am Sensoreingang am Elektronikmodul messen",
+        "Sollwert: 3,3 V– bei abgeklemmtem Sensor"
+      ],
+      "page": "100"
+    },
+    {
+      "code": "F.548",
+      "meaning": "Vorlauftemperaturfühler Heizkreis 4 mit Mischer: Kurzschluss",
+      "behavior": "Mischer fährt zu. Heizkreispumpe ist in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Vorlauftemperatursensor Mischer 4 prüfen",
+        "Spannung am Sensoreingang am Elektronikmodul messen",
+        "Sollwert: 3,3 V– bei abgeklemmtem Sensor",
+        "Einstellung Inbetriebnahme-Assistent prüfen",
+        "Einstellung Drehschalter ADIO prüfen"
+      ],
+      "page": "101"
+    },
+    {
+      "code": "F.549",
+      "meaning": "Vorlauftemperaturfühler Heizkreis 4 mit Mischer: Kurzschluss",
+      "behavior": "Mischer fährt zu. Heizkreispumpe ist in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Vorlauftemperatursensor Mischer 4 prüfen",
+        "Spannung am Sensoreingang am Elektronikmodul messen",
+        "Sollwert: 3,3 V– bei abgeklemmtem Sensor Anlagendruck und Membran-Druckausdehnungsgefäß prüfen",
+        "Einstellung Anlagendruck Sollwert und Bereich im Inbetriebnahme-Assistent prüfen",
+        "Batterie (Typ CR2032) des Zentral-Elektronikmoduls HMU ersetzten"
+      ],
+      "page": "101"
+    }
+  ]
+}

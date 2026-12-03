@@ -5,7 +5,6 @@ import { categoryHeading, subcategoryHeading, pageTitle } from '../components/he
 import { downloadTextFile } from '../lib/download'
 import { usePageTitle } from '../lib/usePageTitle'
 import type { SearchDocument } from '../search/search'
-import { getContentIndex } from '../search/sources'
 import {
   backupFileName,
   BackupImportError,
@@ -17,11 +16,13 @@ import {
 } from '../storage/backup'
 import type { FavoriteRecord } from '../storage/db'
 import { FavoriteButton } from './FavoriteButton'
-import { importBackupIntoStore, removeFavoritesFromStore, useFavorites } from './favoritesStore'
+import { importBackupIntoStore, removeFavoritesFromStore, useFavoriteIds, useFavorites } from './favoritesStore'
+import { useFavoriteIndex } from './useFavoriteIndex'
 
 export function FavoritesPage() {
   usePageTitle('Favoriten')
   const state = useFavorites()
+  const { index, isPending } = useFavoriteIndex(useFavoriteIds())
 
   return (
     <>
@@ -35,7 +36,7 @@ export function FavoritesPage() {
       )}
       {state.status === 'ready' && (
         <>
-          <FavoritesList favorites={state.favorites} index={getContentIndex()} />
+          <FavoritesList favorites={state.favorites} index={index} isPending={isPending} />
           <BackupSection hasFavorites={state.favorites.length > 0} />
         </>
       )}
@@ -46,9 +47,11 @@ export function FavoritesPage() {
 interface FavoritesListProps {
   favorites: readonly FavoriteRecord[]
   index: ReadonlyMap<string, SearchDocument>
+  /** Inhalt wird noch nachgeladen: nicht als fehlend melden, sonst räumt „Aufräumen“ ihn weg */
+  isPending?: (id: string) => boolean
 }
 
-export function FavoritesList({ favorites, index }: FavoritesListProps) {
+export function FavoritesList({ favorites, index, isPending = () => false }: FavoritesListProps) {
   if (favorites.length === 0) {
     return (
       <p className="mt-2 text-muted">
@@ -64,7 +67,7 @@ export function FavoritesList({ favorites, index }: FavoritesListProps) {
     .filter((entry) => ids.has(entry.id))
     .map((entry) => (entry.subtitle === entry.group ? { ...entry, subtitle: undefined } : entry))
   // Inhalte, die gelöscht wurden oder in dieser Edition fehlen
-  const missingIds = favorites.filter((f) => !index.has(f.id)).map((f) => f.id)
+  const missingIds = favorites.filter((f) => !index.has(f.id) && !isPending(f.id)).map((f) => f.id)
   const star = (entry: SearchDocument) => <FavoriteButton id={entry.id} title={entry.title} />
 
   return (

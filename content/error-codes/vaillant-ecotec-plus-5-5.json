@@ -1,0 +1,913 @@
+{
+  "id": "error-codes.vaillant-ecotec-plus-5-5",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Installations- und Wartungsanleitung ecoTEC plus VC, VCW ..6/5-5 (0020245027_00), 30.11.2016, S. 43–45",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Vaillant",
+  "deviceType": "Gas-Brennwertgerät",
+  "series": [
+    "ecoTEC plus VC 146/5-5, VC 206/5-5, VC 266/5-5, VC 306/5-5",
+    "ecoTEC plus VCW 206/5-5, VCW 266/5-5"
+  ],
+  "controller": "Geräteelektronik mit 2-stelligen Codes (F.00 …), Speichermodul actoSTOR optional",
+  "validity": "Deutsche Ausgabe 0020245027_00 vom 30.11.2016 (Gasarten E, LL, P). Die Datei stammt von einem Händler-Server, nicht direkt von Vaillant.",
+  "documents": [
+    {
+      "title": "Installations- und Wartungsanleitung ecoTEC plus VC, VCW ..6/5-5",
+      "number": "0020245027_00",
+      "edition": "30.11.2016",
+      "url": "https://www.intec-heizung.de/media/pdf/e6/33/16/Vailland-ecoTEC-plus-VC-146-5-5-Installations-u-Wartungsanleitung.pdf",
+      "pages": "43–45"
+    }
+  ],
+  "codes": [
+    {
+      "code": "F.00",
+      "meaning": "Vorlauffühler: Unterbrechung",
+      "causes": [
+        {
+          "text": "NTC-Stecker nicht gesteckt oder lose"
+        },
+        {
+          "text": "Vielfachstecker auf der Leiterplatte nicht korrekt gesteckt"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum"
+        },
+        {
+          "text": "NTC defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "F.01",
+      "meaning": "Rücklauffühler: Unterbrechung",
+      "causes": [
+        {
+          "text": "NTC-Stecker nicht gesteckt oder lose"
+        },
+        {
+          "text": "Vielfachstecker auf der Leiterplatte nicht korrekt gesteckt"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum"
+        },
+        {
+          "text": "NTC defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "F.02",
+      "meaning": "Warmwasser-Auslauffühler: Unterbrechung (nur mit actoSTOR, zusammen mit F.91)",
+      "causes": [
+        {
+          "text": "NTC defekt"
+        },
+        {
+          "text": "NTC-Kabel defekt"
+        },
+        {
+          "text": "Steckverbindung am NTC defekt"
+        },
+        {
+          "text": "Steckverbindung an der actoSTOR-Elektronik defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "F.03",
+      "meaning": "Speicherfühler: Unterbrechung (nur mit actoSTOR, zusammen mit F.91)",
+      "causes": [
+        {
+          "text": "NTC defekt"
+        },
+        {
+          "text": "NTC-Kabel defekt"
+        },
+        {
+          "text": "Steckverbindung am NTC defekt"
+        },
+        {
+          "text": "Steckverbindung an der actoSTOR-Elektronik defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "F.10",
+      "meaning": "Vorlauffühler: Kurzschluss",
+      "causes": [
+        {
+          "text": "NTC defekt"
+        },
+        {
+          "text": "Kurzschluss im Kabelbaum"
+        },
+        {
+          "text": "Kurzschluss zwischen Kabel und Gehäuse"
+        }
+      ],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "F.11",
+      "meaning": "Rücklauffühler: Kurzschluss",
+      "causes": [
+        {
+          "text": "NTC defekt"
+        },
+        {
+          "text": "Kurzschluss im Kabelbaum"
+        },
+        {
+          "text": "Kurzschluss zwischen Kabel und Gehäuse"
+        }
+      ],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "F.12",
+      "meaning": "Warmwasser-Auslauffühler: Kurzschluss (nur zusammen mit F.91)",
+      "causes": [
+        {
+          "text": "NTC defekt"
+        },
+        {
+          "text": "Kurzschluss im Kabelbaum"
+        },
+        {
+          "text": "Kurzschluss zwischen Kabel und Gehäuse"
+        }
+      ],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "F.13",
+      "meaning": "Speicherfühler bzw. Warmstartfühler: Kurzschluss",
+      "causes": [
+        {
+          "text": "Gerät mit integrierter Warmwasserbereitung: Kurzschluss am Warmstart- bzw. Speicherfühler"
+        },
+        {
+          "text": "Gerät mit Schichtladespeicher: Kurzschluss am Speichersensor (nur zusammen mit F.91)"
+        },
+        {
+          "text": "NTC defekt"
+        },
+        {
+          "text": "Kurzschluss im Kabelbaum"
+        },
+        {
+          "text": "Kurzschluss zwischen Kabel und Gehäuse"
+        }
+      ],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "F.20",
+      "meaning": "Sicherheitsabschaltung durch den Temperaturbegrenzer",
+      "causes": [
+        {
+          "text": "Masseverbindung des Kabelbaums zum Gerät nicht korrekt"
+        },
+        {
+          "text": "Vor- oder Rücklauf-NTC defekt (Wackelkontakt)"
+        },
+        {
+          "text": "Schwarzentladung über Zündkabel, Zündstecker oder Zündelektrode"
+        }
+      ],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "F.22",
+      "meaning": "Sicherheitsabschaltung wegen Wassermangel",
+      "causes": [
+        {
+          "text": "Kein oder zu wenig Wasser im Produkt"
+        },
+        {
+          "text": "Wasserdrucksensor defekt"
+        },
+        {
+          "text": "Kabel zu Pumpe oder Wasserdrucksensor lose/nicht gesteckt/defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "F.23",
+      "meaning": "Sicherheitsabschaltung: Spreizung Vor-/Rücklauf zu groß",
+      "causes": [
+        {
+          "text": "Pumpe blockiert"
+        },
+        {
+          "text": "Minderleistung der Pumpe"
+        },
+        {
+          "text": "Luft im Produkt"
+        },
+        {
+          "text": "Vor- und Rücklauf-NTC verwechselt"
+        }
+      ],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "F.24",
+      "meaning": "Sicherheitsabschaltung: Temperatur steigt zu schnell",
+      "causes": [
+        {
+          "text": "Pumpe blockiert"
+        },
+        {
+          "text": "Minderleistung der Pumpe"
+        },
+        {
+          "text": "Luft im Produkt"
+        },
+        {
+          "text": "Anlagendruck zu gering"
+        },
+        {
+          "text": "Schwerkraftbremse blockiert/falsch eingebaut"
+        }
+      ],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "F.25",
+      "meaning": "Sicherheitsabschaltung: Abgastemperatur zu hoch",
+      "causes": [
+        {
+          "text": "Steckverbindung optionaler Abgas-Sicherheitstemperaturbegrenzer (STB) unterbrochen"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum"
+        }
+      ],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "F.26",
+      "meaning": "Gasarmatur (Brennstoffventil) ohne Funktion",
+      "causes": [
+        {
+          "text": "Gasarmatur-Schrittmotor nicht angeschlossen"
+        },
+        {
+          "text": "Vielfachstecker auf der Leiterplatte nicht korrekt gesteckt"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum"
+        },
+        {
+          "text": "Gasarmatur-Schrittmotor defekt"
+        },
+        {
+          "text": "Elektronik defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "F.27",
+      "meaning": "Sicherheitsabschaltung: Flammensignal ohne Flamme (Flammenvortäuschung)",
+      "causes": [
+        {
+          "text": "Feuchtigkeit auf der Elektronik"
+        },
+        {
+          "text": "Elektronik (Flammenwächter) defekt"
+        },
+        {
+          "text": "Gasmagnetventil undicht"
+        }
+      ],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "F.28",
+      "meaning": "Zündung beim Anlauf erfolglos",
+      "causes": [
+        {
+          "text": "Gaszähler defekt oder Gasdruckwächter hat ausgelöst"
+        },
+        {
+          "text": "Luft im Gas"
+        },
+        {
+          "text": "Gasfließdruck zu gering"
+        },
+        {
+          "text": "Thermische Absperreinrichtung (TAE) hat ausgelöst"
+        },
+        {
+          "text": "Kondensatweg verstopft"
+        },
+        {
+          "text": "Falsche Gasdüse"
+        },
+        {
+          "text": "Falsche ET-Gasarmatur"
+        },
+        {
+          "text": "Fehler an der Gasarmatur"
+        },
+        {
+          "text": "Vielfachstecker auf der Leiterplatte nicht korrekt gesteckt"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum"
+        },
+        {
+          "text": "Zündanlage (Zündtransformator, Zündkabel, Zündstecker, Zündelektrode) defekt"
+        },
+        {
+          "text": "Unterbrechung des Ionisationsstroms (Kabel, Elektrode)"
+        },
+        {
+          "text": "Fehlerhafte Erdung des Produkts"
+        },
+        {
+          "text": "Elektronik defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "F.29",
+      "meaning": "Wiederzündung im Betrieb erfolglos",
+      "causes": [
+        {
+          "text": "Gaszufuhr zeitweise unterbrochen"
+        },
+        {
+          "text": "Abgasrezirkulation"
+        },
+        {
+          "text": "Kondensatweg verstopft"
+        },
+        {
+          "text": "Fehlerhafte Erdung des Produkts"
+        },
+        {
+          "text": "Zündtransformator hat Zündaussetzer"
+        }
+      ],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "F.32",
+      "meaning": "Gebläsefehler",
+      "causes": [
+        {
+          "text": "Stecker am Gebläse nicht korrekt gesteckt"
+        },
+        {
+          "text": "Vielfachstecker auf der Leiterplatte nicht korrekt gesteckt"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum"
+        },
+        {
+          "text": "Gebläse blockiert"
+        },
+        {
+          "text": "Hallsensor defekt"
+        },
+        {
+          "text": "Elektronik defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "F.42",
+      "meaning": "Kodierwiderstand fehlerhaft",
+      "causes": [
+        {
+          "text": "Kurzschluss/Unterbrechung Leistungsgrößen-Kodierwiderstand (im Kabelbaum am Wärmetauscher) oder Gasgruppenwiderstand (auf der Leiterplatte)"
+        }
+      ],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "F.49",
+      "meaning": "eBUS-Fehler",
+      "causes": [
+        {
+          "text": "Kurzschluss am eBUS"
+        },
+        {
+          "text": "eBUS-Überlastung oder zwei Spannungsversorgungen mit verschiedenen Polaritäten am eBUS"
+        }
+      ],
+      "remedies": [],
+      "page": "43"
+    },
+    {
+      "code": "F.52",
+      "meaning": "Massenstromsensor nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Massenstromsensor/Venturi ist elektrisch nicht angebunden"
+        },
+        {
+          "text": "Stecker ist nicht korrekt gesteckt"
+        },
+        {
+          "text": "Stecker ist nicht gesteckt"
+        },
+        {
+          "text": "Stecker ist defekt"
+        },
+        {
+          "text": "Steckplatz ist defekt (Wackelkontakt)"
+        },
+        {
+          "text": "Massenstromsensor/Venturi defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F.53",
+      "meaning": "Massenstromsensor bzw. Verbrennungsregelung meldet Fehler",
+      "causes": [
+        {
+          "text": "Verbrennungsregelung hat einen Fehler erkannt"
+        },
+        {
+          "text": "Gasfließdruck zu gering"
+        },
+        {
+          "text": "Flüssiggas-Kodierwiderstand bei Erdgasbetrieb verwendet"
+        },
+        {
+          "text": "Bei Wiederholung nach dem Entstören: Gasarmatur defekt"
+        },
+        {
+          "text": "Bei Wiederholung nach dem Entstören: Massenstromsensor/Venturi defekt, nass oder verstopft"
+        }
+      ],
+      "remedies": [
+        "Sensor nicht benässen, keine Schmierstoffe am O-Ring des Venturi verwenden"
+      ],
+      "page": "44"
+    },
+    {
+      "code": "F.54",
+      "meaning": "Gerätestart: keine ausreichende Gasversorgung (zusammen mit F.28/F.29)",
+      "causes": [
+        {
+          "text": "Gasabsperrhahn bzw. -hähne geschlossen"
+        },
+        {
+          "text": "Gasfließdruck zu niedrig"
+        },
+        {
+          "text": "Gasarmatur defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F.56",
+      "meaning": "Sicherheitsabschaltung: CO-Grenzwert überschritten",
+      "causes": [
+        {
+          "text": "Bauteil der Verbrennungsregelung defekt"
+        },
+        {
+          "text": "Kontaktfehler an der Gasarmatur (Stecker nicht oder falsch gesteckt, Stecker defekt, Wackelkontakt am Steckplatz)"
+        },
+        {
+          "text": "Erdgas-Kodierwiderstand bei Flüssiggasbetrieb verwendet"
+        },
+        {
+          "text": "Bei Wiederholung nach dem Entstören: Gasarmatur defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F.57",
+      "meaning": "Messprogramm: Komfortsicherungsbetrieb hat einen Regelungsfehler erkannt",
+      "causes": [
+        {
+          "text": "Zündelektrode stark korrodiert"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F.61",
+      "meaning": "Gasarmatur lässt sich nicht ansteuern",
+      "causes": [
+        {
+          "text": "Zuleitung im Kabelbaum zur Gasarmatur defekt (Masse- oder Kurzschluss)"
+        },
+        {
+          "text": "Gasarmatur defekt"
+        },
+        {
+          "text": "Leiterplatte defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F.62",
+      "meaning": "Gasarmatur schaltet verzögert ab",
+      "causes": [
+        {
+          "text": "Fremdlicht: Flammensignal an der Zünd- und Überwachungselektrode erlischt verzögert"
+        },
+        {
+          "text": "Gasarmatur defekt"
+        },
+        {
+          "text": "Leiterplatte defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F.63",
+      "meaning": "EEPROM-Fehler",
+      "causes": [
+        {
+          "text": "Elektronik defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F.64",
+      "meaning": "Fehler Elektronik bzw. Fühler",
+      "causes": [
+        {
+          "text": "Kurzschluss Vorlauf- oder Rücklauf-NTC"
+        },
+        {
+          "text": "Elektronik defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F.65",
+      "meaning": "Elektronik zu heiß",
+      "causes": [
+        {
+          "text": "Elektronik durch äußere Einwirkung zu heiß"
+        },
+        {
+          "text": "Elektronik defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F.67",
+      "meaning": "Elektronik: Flammensignal unplausibel",
+      "causes": [
+        {
+          "text": "Unplausibles Flammensignal"
+        },
+        {
+          "text": "Elektronik defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F.68",
+      "meaning": "Flammensignal instabil",
+      "causes": [
+        {
+          "text": "Luft im Gas"
+        },
+        {
+          "text": "Gasfließdruck zu gering"
+        },
+        {
+          "text": "Falsche Luftzahl"
+        },
+        {
+          "text": "Kondensatweg verstopft"
+        },
+        {
+          "text": "Falsche Gasdüse"
+        },
+        {
+          "text": "Unterbrechung des Ionisationsstroms (Kabel, Elektrode)"
+        },
+        {
+          "text": "Abgasrezirkulation"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F.70",
+      "meaning": "Gerätekennung ungültig",
+      "causes": [
+        {
+          "text": "Display und Leiterplatte gleichzeitig getauscht, Gerätekennung nicht neu eingestellt"
+        },
+        {
+          "text": "Leistungsgrößen-Kodierwiderstand falsch oder fehlt"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F.71",
+      "meaning": "Vorlauffühler meldet konstanten Wert",
+      "causes": [
+        {
+          "text": "Vorlauffühler liegt nicht richtig am Vorlaufrohr an"
+        },
+        {
+          "text": "Vorlauffühler defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F.72",
+      "meaning": "Vor-/Rücklauffühler: Temperaturdifferenz zu groß",
+      "causes": [
+        {
+          "text": "Vorlauf- und/oder Rücklauffühler defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F.73",
+      "meaning": "Wasserdrucksensor: Unterbrechung oder Kurzschluss",
+      "causes": [
+        {
+          "text": "Unterbrechung oder Kurzschluss des Wasserdrucksensors"
+        },
+        {
+          "text": "Unterbrechung oder Kurzschluss nach GND in der Zuleitung zum Wasserdrucksensor"
+        },
+        {
+          "text": "Wasserdrucksensor defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F.74",
+      "meaning": "Wasserdrucksensor: Kurzschluss nach 5 V/24 V oder interner Sensorfehler",
+      "causes": [
+        {
+          "text": "Kurzschluss der Leitung zum Wasserdrucksensor nach 5 V/24 V"
+        },
+        {
+          "text": "Interner Fehler im Wasserdrucksensor"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F.75",
+      "meaning": "Pumpe bzw. Wassermangel: kein Drucksprung beim Pumpenstart",
+      "causes": [
+        {
+          "text": "Wasserdrucksensor und/oder Pumpe defekt"
+        },
+        {
+          "text": "Luft in der Heizungsanlage"
+        },
+        {
+          "text": "Zu wenig Wasser im Gerät"
+        }
+      ],
+      "remedies": [
+        "Einstellbaren Bypass prüfen",
+        "Externes Ausdehnungsgefäß am Rücklauf anschließen"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "F.77",
+      "meaning": "Abgasklappe bzw. Kondensatpumpe meldet Fehler",
+      "causes": [
+        {
+          "text": "Keine Rückmeldung der Abgasklappe"
+        },
+        {
+          "text": "Kondensatpumpe defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "45"
+    },
+    {
+      "code": "F.78",
+      "meaning": "Warmwasser-Auslauffühler am externen Regler unterbrochen",
+      "causes": [
+        {
+          "text": "UK-Link-Box angeschlossen, Warmwasser-NTC aber nicht gebrückt"
+        }
+      ],
+      "remedies": [],
+      "page": "45"
+    },
+    {
+      "code": "F.80",
+      "meaning": "Einlauffühler actoSTOR fehlerhaft (nur zusammen mit F.91)",
+      "causes": [
+        {
+          "text": "NTC defekt"
+        },
+        {
+          "text": "NTC-Kabel defekt"
+        },
+        {
+          "text": "Steckverbindung am NTC oder an der actoSTOR-Elektronik defekt"
+        },
+        {
+          "text": "Masseschluss des Fühlersteckers zum Gehäuse"
+        },
+        {
+          "text": "Kurzschluss im Kabelbaum"
+        }
+      ],
+      "remedies": [],
+      "page": "45"
+    },
+    {
+      "code": "F.81",
+      "meaning": "Speicherladepumpe: Speicher nach bestimmter Zeit nicht voll geladen (nur zusammen mit F.91)",
+      "causes": [
+        {
+          "text": "Luft in der actoSTOR-Pumpe"
+        },
+        {
+          "text": "Vorrangumschaltventil defekt"
+        },
+        {
+          "text": "Sekundär-Wärmetauscher verstopft"
+        },
+        {
+          "text": "Pumpe defekt"
+        }
+      ],
+      "remedies": [
+        "Speicherladesensor und Speichersensor prüfen",
+        "Kabelbaum zur Pumpe prüfen",
+        "Flügelradsensor und/oder Limiter im Gerät prüfen"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "F.83",
+      "meaning": "Beim Brennerstart keine oder zu geringe Temperaturänderung an Vor- oder Rücklauffühler",
+      "causes": [
+        {
+          "text": "Zu wenig Wasser im Gerät"
+        },
+        {
+          "text": "Vor- oder Rücklauffühler liegt nicht richtig am Rohr an"
+        }
+      ],
+      "remedies": [],
+      "page": "45"
+    },
+    {
+      "code": "F.84",
+      "meaning": "Temperaturdifferenz Vor-/Rücklauffühler unplausibel",
+      "causes": [
+        {
+          "text": "Vor- und Rücklauffühler vertauscht"
+        },
+        {
+          "text": "Vor- und Rücklauffühler nicht korrekt montiert"
+        }
+      ],
+      "remedies": [],
+      "page": "45"
+    },
+    {
+      "code": "F.85",
+      "meaning": "Vor-/Rücklauffühler falsch montiert",
+      "causes": [
+        {
+          "text": "Vor- und/oder Rücklauffühler auf demselben bzw. falschen Rohr montiert"
+        }
+      ],
+      "remedies": [],
+      "page": "45"
+    },
+    {
+      "code": "F.90",
+      "meaning": "Kommunikation zum actoSTOR-Modul gestört",
+      "causes": [],
+      "remedies": [
+        "Kabelbaum vom Gerät zum actoSTOR-Modul (PEBus) prüfen",
+        "Betrieb ohne actoSTOR-Modul: D.092 = 0 einstellen"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "F.91",
+      "meaning": "Fühlerfehler am actoSTOR-Modul",
+      "causes": [],
+      "remedies": [],
+      "page": "45"
+    },
+    {
+      "code": "F.92",
+      "meaning": "Falsche Gasart: Kodierwiderstand passt nicht zur eingestellten Gasgruppe",
+      "causes": [
+        {
+          "text": "Kodierwiderstand auf der Leiterplatte passt nicht zur eingegebenen Gasgruppe"
+        }
+      ],
+      "remedies": [
+        "Widerstand prüfen",
+        "Gasfamilien-Check erneut durchführen und korrekte Gasgruppe eingeben"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "F.93",
+      "meaning": "Schlechte Verbrennungsqualität erkannt (Gasweg prüfen)",
+      "causes": [
+        {
+          "text": "Gasdüse passt nicht zur vorhandenen Gasfamilie"
+        },
+        {
+          "text": "Rezirkulation"
+        },
+        {
+          "text": "Massenstromsensor/Venturi defekt (nass, verstopft)"
+        }
+      ],
+      "remedies": [
+        "Sensor nicht benässen, keine Schmierstoffe am O-Ring des Venturi verwenden"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "Kommunikationsfehler",
+      "meaning": "Keine Kommunikation mit der Leiterplatte (Klartext statt Code)",
+      "causes": [
+        {
+          "text": "Kommunikationsfehler zwischen Display und Leiterplatte in der Elektronikbox"
+        }
+      ],
+      "remedies": [],
+      "page": "45"
+    }
+  ]
+}

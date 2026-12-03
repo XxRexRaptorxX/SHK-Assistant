@@ -1,0 +1,345 @@
+{
+  "id": "error-codes.viessmann-vitocal-300-a-awo-302b-kaeltekreisregler-6",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Serviceanleitung Vitotronic 200, Typ WO1C (5841005 DE), 9/2020, S. 185–188",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Viessmann",
+  "deviceType": "Luft/Wasser-Wärmepumpe",
+  "series": [
+    "Vitocal 300-A Typ AWO 302.B (Außenaufstellung, Monoblock)"
+  ],
+  "controller": "Kältekreisregler [6] (Vitotronic 200, Typ WO1C)",
+  "validity": "Serviceanleitung 5841005 DE, Ausgabe 9/2020. Die Datei stammt aus der Viessmann-Community (Anhang eines Forenbeitrags). Codes aus der Meldungshistorie des Kältekreisreglers („Diagnose“ → „Kältekreis“ → „Meldungshistorie“), nicht die Meldungen der Wärmepumpenregelung. Meldungsart am Anfang des Verhaltens: „Störung“ (S) erscheint an der Wärmepumpenregelung als „05 Kältekreis“, „Hinweis“ (H) als „07 Kältekreis“; ohne Angabe = im Original „―“. „Experte“ in der Anleitung: von Viessmann zertifizierter Heizungsfachbetrieb für Wärmepumpen; einige Störungen darf nur er beheben. Bei Code 62 ist das Verhalten im Original leer. Code 16 und 1F haben im Original denselben Text.",
+  "documents": [
+    {
+      "title": "Serviceanleitung Vitotronic 200, Typ WO1C, Wärmepumpenregelung",
+      "number": "5841005 DE",
+      "edition": "9/2020",
+      "url": "https://community.viessmann.de/viessmann/attachments/viessmann/customers-heatpump-hybrid/33274/1/Vitotronic%20200%20WO1C_2020.PDF",
+      "pages": "185–188"
+    }
+  ],
+  "codes": [
+    {
+      "code": "00",
+      "meaning": "Keine Meldung",
+      "causes": [],
+      "remedies": [],
+      "page": "185"
+    },
+    {
+      "code": "04",
+      "meaning": "Heißgastemperaturfühler: Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Beide Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) am Sensoranschluss der EEV-Leiterplatte prüfen (Plan „Reglerleiterplatte und EEV-Leiterplatte [6]“)"
+      ],
+      "page": "185"
+    },
+    {
+      "code": "05",
+      "meaning": "Hochdrucksensor: Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Beide Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Spannung am Anschluss des Hochdrucksensors messen (Plan „Reglerleiterplatte und EEV-Leiterplatte [6]“): 0,5 V = 0 bar, 4,5 V = max. Druck laut Sensoraufdruck"
+      ],
+      "page": "185"
+    },
+    {
+      "code": "08",
+      "meaning": "Rücklauftemperaturfühler Sekundärkreis: Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Betrieb mit Vorlauftemperatur Sekundärkreis minus 5 K",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) am Sensoranschluss der Reglerleiterplatte prüfen (Plan „Reglerleiterplatte und EEV-Leiterplatte [6]“)"
+      ],
+      "page": "186"
+    },
+    {
+      "code": "0A",
+      "meaning": "Niederdrucksensor: Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Beide Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Spannung am Anschluss des Niederdrucksensors an der EEV-Leiterplatte messen (Plan „Reglerleiterplatte und EEV-Leiterplatte [6]“): 0,5 V = 0 bar, 4,5 V = max. Druck laut Sensoraufdruck"
+      ],
+      "page": "186"
+    },
+    {
+      "code": "0B",
+      "meaning": "Vorlauftemperaturfühler Sekundärkreis im Gerät: Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Beide Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) am Sensoranschluss der Reglerleiterplatte prüfen (Plan „Reglerleiterplatte und EEV-Leiterplatte [6]“)"
+      ],
+      "page": "186"
+    },
+    {
+      "code": "0E",
+      "meaning": "Sauggastemperaturfühler: Kurzschluss oder Unterbrechung",
+      "behavior": "Störung: Beide Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Widerstandswert (NTC 10 kΩ) am Sensoranschluss der EEV-Leiterplatte prüfen (Plan „Reglerleiterplatte und EEV-Leiterplatte [6]“)"
+      ],
+      "page": "186"
+    },
+    {
+      "code": "16",
+      "meaning": "Parameter „Leistung Verdichterstufe 5030“ nicht korrekt eingestellt",
+      "behavior": "Hinweis: Beide Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Parameter „Leistung Verdichterstufe 5030“ laut Typenschild einstellen",
+        "Danach Wärmepumpenregelung ausschalten, 1 min warten, wieder einschalten"
+      ],
+      "page": "186"
+    },
+    {
+      "code": "1E",
+      "meaning": "Reglerleiterplatte defekt",
+      "behavior": "Störung: Beide Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Reglerleiterplatte tauschen"
+      ],
+      "page": "186"
+    },
+    {
+      "code": "1F",
+      "meaning": "Parameter „Leistung Verdichterstufe 5030“ nicht korrekt eingestellt",
+      "behavior": "Beide Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Parameter „Leistung Verdichterstufe 5030“ laut Typenschild einstellen",
+        "Danach Wärmepumpenregelung ausschalten, 1 min warten, wieder einschalten"
+      ],
+      "page": "186"
+    },
+    {
+      "code": "20",
+      "meaning": "Verflüssigungsdruck zu hoch (Regelhochdruck)",
+      "behavior": "Hinweis: Beide Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Vorgehen wie bei Meldung „D4 Regelhochdruck“ der Wärmepumpenregelung"
+      ],
+      "page": "186"
+    },
+    {
+      "code": "21",
+      "meaning": "Verdampfungsdruck zu gering (Niederdruckstörung)",
+      "behavior": "Hinweis: Beide Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Vorgehen wie bei Meldung „D3 Niederdruck“ der Wärmepumpenregelung"
+      ],
+      "page": "186"
+    },
+    {
+      "code": "25",
+      "meaning": "Betriebspunkt außerhalb der Einsatzgrenzen",
+      "behavior": "Hinweis: Beide Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Lage des Betriebspunkts prüfen („Verdichterlauffeld“, „Verdichterlaufpfad“)"
+      ],
+      "page": "186"
+    },
+    {
+      "code": "28",
+      "meaning": "Max. Hochdruck (so im Original, ohne „überschritten“)",
+      "behavior": "Hinweis: Beide Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Parameter Verdichter („5xxx“) durch „Experten“ prüfen lassen",
+        "Bei Bedarf Speichertemperatur-Sollwert niedriger einstellen"
+      ],
+      "page": "186"
+    },
+    {
+      "code": "2F",
+      "meaning": "Min. erforderlicher Verdampfungsdruck unterschritten",
+      "behavior": "Hinweis: Beide Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Niederdrucksensor prüfen, siehe Meldungscode „0A“",
+        "Kältemittelmenge prüfen, bei Bedarf anpassen"
+      ],
+      "page": "186"
+    },
+    {
+      "code": "30",
+      "meaning": "Rücklauftemperatur Sekundärkreis vor dem Abtauen 4-mal hintereinander unter 18 °C",
+      "behavior": "Hinweis: Abtauvorgang wird nicht gestartet",
+      "causes": [],
+      "remedies": [
+        "Wärmeanforderung im Sekundärkreis verringern, z. B. Raumtemperatur-Sollwerte senken",
+        "Wärmeabnahme im Sekundärkreis verringern"
+      ],
+      "page": "186"
+    },
+    {
+      "code": "39",
+      "meaning": "Differenz zwischen Vorlauftemperatur im Gerät und Rücklauftemperatur vor dem Abtauen größer als 12 K",
+      "behavior": "Hinweis: Abtauvorgang wird nicht gestartet",
+      "causes": [],
+      "remedies": [
+        "Wärmeanforderung im Sekundärkreis verringern, z. B. Raumtemperatur-Sollwerte senken",
+        "Wärmeabnahme im Sekundärkreis verringern"
+      ],
+      "page": "187"
+    },
+    {
+      "code": "3A",
+      "meaning": "Sicherheitshochdruckschalter hat ausgelöst",
+      "behavior": "Störung: Beide Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Vorgehen wie bei Meldung „C9 Kältekreis (SHD)“ der Wärmepumpenregelung"
+      ],
+      "page": "187"
+    },
+    {
+      "code": "4A",
+      "meaning": "Verdampfungstemperatur zu niedrig",
+      "behavior": "Verdichter bleiben in Betrieb",
+      "causes": [],
+      "remedies": [
+        "Ventilator prüfen",
+        "Verdampfer auf Eisbildung prüfen",
+        "Verdampfertemperaturfühler prüfen, laut Anleitung siehe Meldungscode „09“ (fehlt in der Tabelle für [6], vermutlich Druckfehler)"
+      ],
+      "page": "187"
+    },
+    {
+      "code": "4B",
+      "meaning": "Anschlussleitung oder Schrittmotor des EEV defekt",
+      "behavior": "Störung: Beide Verdichter aus",
+      "causes": [
+        {
+          "text": "Anschlussleitung EEV defekt"
+        },
+        {
+          "text": "Schrittmotor des EEV defekt"
+        }
+      ],
+      "remedies": [
+        "Anschlussleitung EEV prüfen, bei Bedarf tauschen",
+        "EEV tauschen"
+      ],
+      "page": "187"
+    },
+    {
+      "code": "56",
+      "meaning": "Frostgefahr Verflüssiger",
+      "behavior": "Hinweis: Beide Verdichter aus, Kältekreisumkehr aus",
+      "causes": [],
+      "remedies": [
+        "Hydraulik im Sekundärkreis prüfen, z. B. ob alle Absperrhähne vollständig geöffnet sind",
+        "Volumenstrom im Sekundärkreis prüfen",
+        "Vorlauf- und Rücklauftemperatur im Sekundärkreis prüfen",
+        "Vorlauffühler Sekundärkreis im Gerät prüfen",
+        "Kältemittelmenge prüfen, bei Bedarf anpassen",
+        "Temperaturfühler im Kältekreis prüfen"
+      ],
+      "page": "187"
+    },
+    {
+      "code": "60",
+      "meaning": "Trinkwassererwärmung über den Zusatzwärmetauscher gestört",
+      "behavior": "Störung: Trinkwassererwärmung wird beendet",
+      "causes": [],
+      "remedies": [
+        "Volumenstrom des Zusatzwärmetauschers prüfen",
+        "Umwälzpumpe zur Speicherbeheizung prüfen",
+        "Speicherladepumpe prüfen"
+      ],
+      "page": "187"
+    },
+    {
+      "code": "61",
+      "meaning": "Ventilator gestört",
+      "behavior": "Störung: Verdichter läuft für max. 5 min weiter",
+      "causes": [],
+      "remedies": [
+        "Prüfen, ob der Ventilator blockiert ist",
+        "Ventilator mechanisch prüfen",
+        "Ansteuerung des Ventilators oder PWM-Signal an der Reglerleiterplatte prüfen (Plan „Reglerleiterplatte und EEV-Leiterplatte [6]“)"
+      ],
+      "page": "187"
+    },
+    {
+      "code": "62",
+      "meaning": "Strömungswächter erkennt keinen Volumenstrom",
+      "behavior": "Störung",
+      "causes": [],
+      "remedies": [
+        "Volumenstrom im Sekundärkreis prüfen",
+        "Sekundärpumpe prüfen",
+        "Spannung am Anschluss auf der Reglerleiterplatte messen (Plan „Reglerleiterplatte und EEV-Leiterplatte [6]“): 0 V = Strömungswächter hat ausgelöst, 230 V~ = nicht ausgelöst"
+      ],
+      "page": "187"
+    },
+    {
+      "code": "63",
+      "meaning": "Untere Außentemperaturgrenze unterschritten",
+      "behavior": "Hinweis: Beide Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Keine Maßnahme erforderlich"
+      ],
+      "page": "187"
+    },
+    {
+      "code": "66",
+      "meaning": "Motorschutz oder Sicherheitselement am Sanftanlasser hat ausgelöst",
+      "behavior": "Störung: Verdichter aus, der andere Verdichter darf in Betrieb bleiben",
+      "causes": [],
+      "remedies": [
+        "Sanftanlasser und Statuseingang an der Reglerleiterplatte prüfen (Plan „Reglerleiterplatte und EEV-Leiterplatte [6]“)",
+        "Motorströme/Motorschutz prüfen"
+      ],
+      "page": "188"
+    },
+    {
+      "code": "67",
+      "meaning": "Strömungswächter hat ausgelöst",
+      "behavior": "Störung: Beide Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Volumenstrom im Sekundärkreis prüfen",
+        "Sekundärpumpe prüfen",
+        "Spannung am Anschluss auf der Reglerleiterplatte messen (Plan „Reglerleiterplatte und EEV-Leiterplatte [6]“): 0 V = Strömungswächter hat ausgelöst, 230 V~ = nicht ausgelöst"
+      ],
+      "page": "188"
+    },
+    {
+      "code": "68",
+      "meaning": "Kommunikation zwischen Reglerleiterplatte und EEV-Leiterplatte gestört",
+      "behavior": "Störung: Beide Verdichter aus",
+      "causes": [],
+      "remedies": [
+        "Verbindungsleitung zwischen Reglerleiterplatte und EEV-Leiterplatte prüfen, bei Bedarf tauschen",
+        "EEV-Leiterplatte tauschen",
+        "Reglerleiterplatte tauschen"
+      ],
+      "page": "188"
+    },
+    {
+      "code": "86",
+      "meaning": "Motorschutz oder Sicherheitselement am Sanftanlasser hat ausgelöst",
+      "behavior": "Hinweis: Verdichter für 4 min gesperrt",
+      "causes": [],
+      "remedies": [
+        "Keine Maßnahme erforderlich"
+      ],
+      "page": "188"
+    }
+  ]
+}

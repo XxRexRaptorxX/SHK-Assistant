@@ -1,0 +1,1196 @@
+{
+  "id": "error-codes.buderus-logamax-plus-gb152",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Montage- und Wartungsanleitung Gas-Brennwertgerät Logamax plus GB152 (6 720 614 021), 11/2009, S. 63–80",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Buderus",
+  "deviceType": "Gas-Brennwertgerät (Wandgerät)",
+  "series": [
+    "Logamax plus GB152-16, GB152-24, GB152-24K"
+  ],
+  "controller": "Feuerungsautomat UBA 3 mit Basiscontroller Logamatic BC10; „code“ = Haupt-Displaycode, „subCode“ = Sub-Displaycode",
+  "validity": "Montage- und Wartungsanleitung 6 720 614 021 (11/2009), DE/AT/LU. Download vom Bosch-Dokumentenserver. Die Tabelle nennt keine Maßnahmen; Einzelheiten zur Fehlerbehebung stehen laut Anleitung in der Serviceanleitung. Sub-Displaycodes der Betriebsmeldungen sind nur am Service-Tool oder an bestimmten RC-Regelungen sichtbar. Verriegelnde Störungen blinken im Display.",
+  "documents": [
+    {
+      "title": "Montage- und Wartungsanleitung Gas-Brennwertgerät Logamax plus GB152-16/24/24K",
+      "number": "6 720 614 021",
+      "edition": "11/2009",
+      "url": "https://docs.bosch-homecomfort.com/download/pdf/file/6720614021",
+      "pages": "63–80"
+    }
+  ],
+  "codes": [
+    {
+      "code": "-",
+      "subCode": "blinkt beim Hochfahren",
+      "meaning": "Kommunikationstest zwischen UBA 3 und BC10: blinkt fünfmal innerhalb von 5 Sekunden, bei neuem UBA 3 oder neuem KIM max. 10 Sekunden lang",
+      "behavior": "Betriebsmeldung",
+      "causes": [],
+      "remedies": [],
+      "page": "63"
+    },
+    {
+      "code": "-",
+      "subCode": "blinkt dauernd",
+      "meaning": "Kommunikation zwischen UBA 3 und BC10 gestört",
+      "behavior": "Störung. Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [],
+      "page": "63"
+    },
+    {
+      "code": "-A",
+      "subCode": "208",
+      "meaning": "Abgastest oder Servicebetrieb (fixer Punkt rechts unten in der Anzeige)",
+      "behavior": "Betriebsmeldung",
+      "causes": [],
+      "remedies": [],
+      "page": "63"
+    },
+    {
+      "code": "-H",
+      "subCode": "200",
+      "meaning": "Heizbetrieb, Brenner an. Blinkt der Punkt rechts unten: manueller Betrieb",
+      "behavior": "Betriebsmeldung. Manueller Betrieb: Raumtemperatur zu hoch",
+      "causes": [],
+      "remedies": [],
+      "page": "63"
+    },
+    {
+      "code": "=H",
+      "subCode": "201",
+      "meaning": "Warmwasserbereitung oder Pumpennachlauf über den externen Warmwasserspeicher (130 Sekunden bei minimaler Drehzahl, LED „Brenner“ aus)",
+      "behavior": "Betriebsmeldung",
+      "causes": [],
+      "remedies": [],
+      "page": "63–64"
+    },
+    {
+      "code": "0A",
+      "subCode": "202",
+      "meaning": "Schaltoptimierung aktiv: mehr als 1 Wärmeanforderung der RC-Regelung in 10 Minuten, nächster Brennerstart frühestens nach 10 Minuten",
+      "behavior": "Betriebsmeldung. Möglicherweise wird die Soll-Raumtemperatur nicht erreicht",
+      "causes": [],
+      "remedies": [],
+      "page": "64"
+    },
+    {
+      "code": "0A",
+      "subCode": "305",
+      "meaning": "Heizgerät kann nach einem Warmwasserbedarf vorübergehend nicht starten",
+      "behavior": "Betriebsmeldung",
+      "causes": [],
+      "remedies": [],
+      "page": "64"
+    },
+    {
+      "code": "0C",
+      "subCode": "283",
+      "meaning": "Vorbereitungsphase: Gebläse und Pumpe starten, Glühzünder beginnt zu zünden",
+      "behavior": "Betriebsmeldung",
+      "causes": [],
+      "remedies": [],
+      "page": "64"
+    },
+    {
+      "code": "0E",
+      "subCode": "265",
+      "meaning": "Betriebsbereitschaft, zeitproportionales Programm: Leistungsbedarf kleiner als die Mindestleistung, Brenner taktet über 10 Minuten. Brenner an: Anzeige „-H“, Brenner aus: „0E“",
+      "behavior": "Betriebsmeldung",
+      "causes": [],
+      "remedies": [],
+      "page": "65"
+    },
+    {
+      "code": "0H",
+      "subCode": "203",
+      "meaning": "Betriebsbereitschaft, kein Wärmebedarf",
+      "behavior": "Betriebsmeldung",
+      "causes": [],
+      "remedies": [],
+      "page": "65"
+    },
+    {
+      "code": "0L",
+      "subCode": "284",
+      "meaning": "Zündphase: Gasarmatur wird angesteuert",
+      "behavior": "Betriebsmeldung",
+      "causes": [],
+      "remedies": [],
+      "page": "65"
+    },
+    {
+      "code": "0U",
+      "subCode": "270",
+      "meaning": "Hochfahrphase nach Netz ein oder Reset, Strömungskontrolle: Pumpe macht max. vier Versuche",
+      "behavior": "Betriebsmeldung",
+      "causes": [],
+      "remedies": [],
+      "page": "66"
+    },
+    {
+      "code": "0Y",
+      "subCode": "204",
+      "meaning": "Vorlauftemperatur höher als eingestellt oder berechnet (Heizkurve bzw. Warmwasserbereitung)",
+      "behavior": "Betriebsmeldung. Möglicherweise wird die Soll-Raumtemperatur nicht erreicht",
+      "causes": [],
+      "remedies": [],
+      "page": "66"
+    },
+    {
+      "code": "0Y",
+      "subCode": "276",
+      "meaning": "Vorlauftemperaturfühler misst mehr als 95 °C",
+      "behavior": "Blockierende Störung (kein Reset erforderlich, Code kann nach einiger Zeit von selbst erlöschen). Möglicherweise wird die Soll-Raumtemperatur nicht erreicht",
+      "causes": [],
+      "remedies": [],
+      "page": "66"
+    },
+    {
+      "code": "0Y",
+      "subCode": "277",
+      "meaning": "Sicherheitstemperaturfühler misst mehr als 95 °C",
+      "behavior": "Blockierende Störung (kein Reset erforderlich, Code kann nach einiger Zeit von selbst erlöschen). Möglicherweise wird die Soll-Raumtemperatur nicht erreicht",
+      "causes": [],
+      "remedies": [],
+      "page": "66"
+    },
+    {
+      "code": "0Y",
+      "subCode": "285",
+      "meaning": "Rücklauftemperaturfühler misst mehr als 95 °C",
+      "behavior": "Blockierende Störung (kein Reset erforderlich, Code kann nach einiger Zeit von selbst erlöschen). Möglicherweise wird die Soll-Raumtemperatur nicht erreicht",
+      "causes": [],
+      "remedies": [],
+      "page": "66"
+    },
+    {
+      "code": "1C",
+      "subCode": "210",
+      "meaning": "Abgastemperaturfühler oder Brennerthermostat hat wegen zu hoher Temperatur geöffnet oder Brücke fehlt",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [
+        {
+          "text": "Temperatur zu hoch, Abgastemperaturfühler bzw. Brennerthermostat geöffnet"
+        },
+        {
+          "text": "Brücke zwischen Kontakt 50 und 78 im UBA-Montagefuß fehlt (je nach Gerätetyp Fühler oder Brücke)"
+        }
+      ],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "67"
+    },
+    {
+      "code": "1L",
+      "subCode": "211",
+      "meaning": "Keine Verbindung zwischen Kontakt 78 und 50 im Montagefuß des UBA 3",
+      "behavior": "Blockierende Störung (kein Reset erforderlich). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [],
+      "page": "67"
+    },
+    {
+      "code": "2E",
+      "subCode": "207",
+      "meaning": "Betriebsdruck zu niedrig (unter 0,2 bar); Code erlischt, sobald wieder 1 bar oder mehr anliegt",
+      "behavior": "Blockierende Störung (kein Reset erforderlich). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [],
+      "page": "67"
+    },
+    {
+      "code": "2F",
+      "subCode": "260",
+      "meaning": "Kein Temperaturanstieg am Vorlauftemperaturfühler nach dem Brennerstart",
+      "behavior": "Blockierende Störung (kein Reset erforderlich)",
+      "causes": [],
+      "remedies": [],
+      "page": "67"
+    },
+    {
+      "code": "2F",
+      "subCode": "271",
+      "meaning": "Temperaturunterschied zwischen Vorlauf- und Sicherheitstemperaturfühler zu groß",
+      "behavior": "Blockierende Störung (kein Reset erforderlich)",
+      "causes": [],
+      "remedies": [],
+      "page": "67"
+    },
+    {
+      "code": "2L",
+      "subCode": "266",
+      "meaning": "Kein heizseitiger Druckanstieg am Druckfühler nach vier Versuchen",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "67"
+    },
+    {
+      "code": "2P",
+      "subCode": "212",
+      "meaning": "Zu schneller Temperaturanstieg am Sicherheitstemperaturfühler",
+      "behavior": "Blockierende Störung (kein Reset erforderlich)",
+      "causes": [],
+      "remedies": [],
+      "page": "67"
+    },
+    {
+      "code": "2U",
+      "subCode": "213",
+      "meaning": "Temperaturunterschied zwischen Sicherheits- und Rücklauftemperaturfühler zu groß",
+      "behavior": "Blockierende Störung (kein Reset erforderlich)",
+      "causes": [],
+      "remedies": [],
+      "page": "67"
+    },
+    {
+      "code": "3A",
+      "subCode": "264",
+      "meaning": "Tachosignal des Gebläses während der Betriebsphase ausgefallen",
+      "behavior": "Blockierende Störung (kein Reset erforderlich, Code kann nach einiger Zeit von selbst erlöschen)",
+      "causes": [],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "3C",
+      "subCode": "217",
+      "meaning": "Gebläse dreht beim Start unregelmäßig",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "68"
+    },
+    {
+      "code": "3F",
+      "subCode": "273",
+      "meaning": "Sicherheitskontrolle: Heizgerät nach 24 Stunden Dauerbetrieb für einige Sekunden ausgeschaltet",
+      "behavior": "Blockierende Störung (kein Reset erforderlich, Code kann nach einiger Zeit von selbst erlöschen)",
+      "causes": [],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "3L",
+      "subCode": "214",
+      "meaning": "Kein Tachosignal des Gebläses in der Vorbereitungs- oder Betriebsphase",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "68"
+    },
+    {
+      "code": "3P",
+      "subCode": "216",
+      "meaning": "Gebläse läuft zu langsam",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "68"
+    },
+    {
+      "code": "3Y",
+      "subCode": "215",
+      "meaning": "Gebläse läuft zu schnell",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "68"
+    },
+    {
+      "code": "4A",
+      "subCode": "218",
+      "meaning": "Vorlauftemperaturfühler misst mehr als 105 °C",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "68"
+    },
+    {
+      "code": "4C",
+      "subCode": "224",
+      "meaning": "Sicherheitstemperaturbegrenzer (STB) hat geöffnet oder Brücke fehlt",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [
+        {
+          "text": "Temperatur zu hoch, STB geöffnet"
+        },
+        {
+          "text": "Brücke zwischen Kontakt 22 und 24 im Montagefuß des UBA 3 fehlt (Geräte mit oder ohne STB)"
+        }
+      ],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "69"
+    },
+    {
+      "code": "4E",
+      "subCode": "278",
+      "meaning": "Fühlertest fehlgeschlagen",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "69"
+    },
+    {
+      "code": "4F",
+      "subCode": "219",
+      "meaning": "Sicherheitstemperaturfühler misst mehr als 105 °C",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "69"
+    },
+    {
+      "code": "4L",
+      "subCode": "220",
+      "meaning": "Sicherheitstemperaturfühler: Kurzschluss oder mehr als 130 °C",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "69"
+    },
+    {
+      "code": "4P",
+      "subCode": "221",
+      "meaning": "Sicherheitstemperaturfühler: Unterbrechung",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "69"
+    },
+    {
+      "code": "4U",
+      "subCode": "222",
+      "meaning": "Vorlauftemperaturfühler: Kurzschluss",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "70"
+    },
+    {
+      "code": "4Y",
+      "subCode": "223",
+      "meaning": "Vorlauftemperaturfühler: Unterbrechung",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "70"
+    },
+    {
+      "code": "5H",
+      "subCode": "268",
+      "meaning": "Komponententestphase",
+      "behavior": "Betriebsmeldung (kein Reset erforderlich)",
+      "causes": [],
+      "remedies": [],
+      "page": "70"
+    },
+    {
+      "code": "5H",
+      "meaning": "Keine Kommunikation zwischen RCC (Anschlusskasten für RC/ERC) und UBA 3 (nur bei bestimmten Bedieneinheiten)",
+      "behavior": "Blockierende Störung (kein Reset erforderlich). Kein Heizbetrieb",
+      "causes": [],
+      "remedies": [],
+      "page": "70"
+    },
+    {
+      "code": "5L",
+      "meaning": "Störung im Heizgerät aufgetreten (nur bei bestimmten Bedieneinheiten)",
+      "behavior": "Blockierende oder verriegelnde Störung (Reset je nach Störung erforderlich, LED am UBA 3 aus oder blinkt 1 Hz). Evtl. kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [],
+      "page": "70"
+    },
+    {
+      "code": "6A",
+      "subCode": "227",
+      "meaning": "Ionisationsstrom während der Zündphase zu gering",
+      "behavior": "Blockierende oder verriegelnde Störung (1. bis 3. Zündphase: blockierend, kein Reset erforderlich. 4. Zündphase: verriegelnd, Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Nach der 4. Zündphase: kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Verriegelt: Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "70"
+    },
+    {
+      "code": "6C",
+      "subCode": "228",
+      "meaning": "Ionisationsstrom schon nach der Wärmeanforderung vorhanden, bevor die Gasarmatur geöffnet ist",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "70"
+    },
+    {
+      "code": "6C",
+      "subCode": "306",
+      "meaning": "Ionisationsstrom nach dem Ausschalten des Brenners gemessen",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "6L",
+      "subCode": "229",
+      "meaning": "Ionisationsstrom während der Betriebsphase zu gering",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "6P",
+      "subCode": "269",
+      "meaning": "Glühzünder länger als 10 Minuten angesteuert",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "6Y",
+      "subCode": "203",
+      "meaning": "Ionisationsstrom zu hoch (Sub-Displaycode 203 so im Original, steht auch bei 0H)",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Reset durchführen"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "7C",
+      "subCode": "231",
+      "meaning": "Netzspannung war während einer verriegelnden Störung (4A, 4C, 4E, 4F, 4L, 4P, 4U, 4Y) unterbrochen",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "7H",
+      "subCode": "328",
+      "meaning": "Netzspannung kurzzeitig zu niedrig",
+      "behavior": "Blockierende Störung (kein Reset erforderlich)",
+      "causes": [],
+      "remedies": [],
+      "page": "71"
+    },
+    {
+      "code": "7L",
+      "subCode": "261",
+      "meaning": "UBA 3 defekt",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "7L",
+      "subCode": "280",
+      "meaning": "UBA 3 defekt",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz))",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "8Y",
+      "subCode": "232",
+      "meaning": "Externer Schaltkontakt geöffnet",
+      "behavior": "Betriebsmeldung. Kein Heizbetrieb",
+      "causes": [],
+      "remedies": [],
+      "page": "71"
+    },
+    {
+      "code": "888",
+      "meaning": "Hochfahrphase nach Netz ein oder Reset, erscheint max. 4 Minuten",
+      "behavior": "Betriebsmeldung",
+      "causes": [],
+      "remedies": [],
+      "page": "72"
+    },
+    {
+      "code": "9A",
+      "subCode": "235",
+      "meaning": "UBA 3 oder Kesselidentifikationsmodul (KIM) defekt",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Reset durchführen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "9H",
+      "subCode": "237",
+      "meaning": "UBA 3 oder Kesselidentifikationsmodul (KIM) defekt",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Reset durchführen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "9H",
+      "subCode": "267",
+      "meaning": "UBA 3 oder Kesselidentifikationsmodul (KIM) defekt",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Reset durchführen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "9H",
+      "subCode": "272",
+      "meaning": "UBA 3 oder Kesselidentifikationsmodul (KIM) defekt",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "9L",
+      "subCode": "234",
+      "meaning": "Kontakte der Gasarmatur unterbrochen",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "9L",
+      "subCode": "238",
+      "meaning": "UBA 3 oder Kesselidentifikationsmodul (KIM) defekt",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz))",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "9P",
+      "subCode": "239",
+      "meaning": "UBA 3 oder Kesselidentifikationsmodul (KIM) defekt",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "9U",
+      "subCode": "233",
+      "meaning": "UBA 3 oder Kesselidentifikationsmodul (KIM) defekt",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "A01",
+      "subCode": "800",
+      "meaning": "Außentemperaturfühler gestört",
+      "behavior": "Störung (kein Reset erforderlich). Minimale Außentemperatur wird angenommen",
+      "causes": [
+        {
+          "text": "Fühlerkontakte kurzgeschlossen oder unterbrochen"
+        },
+        {
+          "text": "Temperaturfühler falsch angeschlossen"
+        },
+        {
+          "text": "Temperaturfühler defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "73"
+    },
+    {
+      "code": "A01",
+      "subCode": "808",
+      "meaning": "Speichertemperaturfühler gestört",
+      "behavior": "Störung (kein Reset erforderlich). Keine Warmwasserbereitung",
+      "causes": [
+        {
+          "text": "Fühlerkontakte kurzgeschlossen oder unterbrochen"
+        },
+        {
+          "text": "Temperaturfühler falsch angeschlossen"
+        },
+        {
+          "text": "Temperaturfühler defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "73"
+    },
+    {
+      "code": "A01",
+      "subCode": "809",
+      "meaning": "Speichertemperaturfühler 2 gestört",
+      "behavior": "Störung (kein Reset erforderlich). Keine Warmwasserbereitung",
+      "causes": [
+        {
+          "text": "Fühlerkontakte kurzgeschlossen oder unterbrochen"
+        },
+        {
+          "text": "Temperaturfühler falsch angeschlossen"
+        },
+        {
+          "text": "Temperaturfühler defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "73"
+    },
+    {
+      "code": "A01",
+      "subCode": "810",
+      "meaning": "Warmwasser wird nicht warm (im Original „Heizwasser“)",
+      "behavior": "Störung (kein Reset erforderlich). Kein warmes Wasser, Heizbetrieb läuft. Warmwasservorrang wird nach der Meldung ausgeschaltet",
+      "causes": [
+        {
+          "text": "Fühlerleitung: Bruch oder Kurzschluss"
+        },
+        {
+          "text": "Temperaturfühler falsch angeschlossen oder defekt"
+        },
+        {
+          "text": "Speicherladepumpe falsch angeschlossen oder defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "73"
+    },
+    {
+      "code": "A01",
+      "subCode": "811",
+      "meaning": "Thermische Desinfektion fehlgeschlagen",
+      "behavior": "Störung (kein Reset erforderlich). Thermische Desinfektion abgebrochen",
+      "causes": [
+        {
+          "text": "Zapfmenge im Desinfektionszeitraum zu hoch"
+        },
+        {
+          "text": "Fühlerleitung: Bruch oder Kurzschluss"
+        },
+        {
+          "text": "Temperaturfühler falsch angeschlossen oder defekt"
+        },
+        {
+          "text": "Speicherladepumpe defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "73"
+    },
+    {
+      "code": "A01",
+      "subCode": "816",
+      "meaning": "Keine Verbindung mit EMS",
+      "behavior": "Störung (kein Reset erforderlich). Keine Wärmeanforderung an das Heizgerät, Heizungsanlage heizt nicht mehr",
+      "causes": [
+        {
+          "text": "EMS-Bussystem überlastet"
+        },
+        {
+          "text": "UBA 3/MC10 defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "74"
+    },
+    {
+      "code": "A01",
+      "subCode": "828",
+      "meaning": "Digitaler Wasserdruckfühler defekt",
+      "behavior": "Störung (kein Reset erforderlich). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [],
+      "page": "74"
+    },
+    {
+      "code": "A02",
+      "subCode": "816",
+      "meaning": "Keine Kommunikation mit BC10",
+      "behavior": "Störung (kein Reset erforderlich). BC10-Einstellungen werden von RC35-Geräten nicht mehr übernommen",
+      "causes": [
+        {
+          "text": "Kontaktproblem am BC10"
+        },
+        {
+          "text": "BC10 defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "74"
+    },
+    {
+      "code": "A11",
+      "subCode": "801",
+      "meaning": "Interner Laufzeitfehler im RC35",
+      "behavior": "Störung (kein Reset erforderlich). Heizungsanlage im Notbetrieb",
+      "causes": [],
+      "remedies": [],
+      "page": "74"
+    },
+    {
+      "code": "A11",
+      "subCode": "802",
+      "meaning": "Uhrzeit nicht eingestellt",
+      "behavior": "Störung (kein Reset erforderlich). Heizprogramme und Fehlerliste eingeschränkt",
+      "causes": [
+        {
+          "text": "Zeiteingabe fehlt, z. B. nach längerem Stromausfall"
+        }
+      ],
+      "remedies": [],
+      "page": "74"
+    },
+    {
+      "code": "A11",
+      "subCode": "803",
+      "meaning": "Datum nicht eingestellt",
+      "behavior": "Störung (kein Reset erforderlich). Heizprogramme, Urlaubs-/Feiertagsfunktion und Fehlerliste eingeschränkt",
+      "causes": [
+        {
+          "text": "Datumseingabe fehlt, z. B. nach längerem Stromausfall"
+        }
+      ],
+      "remedies": [],
+      "page": "74"
+    },
+    {
+      "code": "A11",
+      "subCode": "804",
+      "meaning": "Interner Laufzeitfehler im RC35",
+      "behavior": "Störung (kein Reset erforderlich). Heizungsanlage im Notbetrieb",
+      "causes": [],
+      "remedies": [],
+      "page": "74"
+    },
+    {
+      "code": "A11",
+      "subCode": "821",
+      "meaning": "RC35, Heizkreis 1: Raumtemperaturregelung eingestellt, aber keine Fernbedienung zugeordnet",
+      "behavior": "Störung (kein Reset erforderlich). Raum-Ist-Temperatur fehlt: Raumeinfluss und Schaltzeit-Optimierung ohne Funktion, EMS arbeitet mit den zuletzt an der Fernbedienung eingestellten Werten",
+      "causes": [],
+      "remedies": [],
+      "page": "75"
+    },
+    {
+      "code": "A11",
+      "subCode": "822",
+      "meaning": "RC35, Heizkreis 2: Raumtemperaturregelung eingestellt, aber keine Fernbedienung zugeordnet",
+      "behavior": "Störung (kein Reset erforderlich). Raum-Ist-Temperatur fehlt: Raumeinfluss und Schaltzeit-Optimierung ohne Funktion, EMS arbeitet mit den zuletzt an der Fernbedienung eingestellten Werten",
+      "causes": [],
+      "remedies": [],
+      "page": "75"
+    },
+    {
+      "code": "A11",
+      "subCode": "823",
+      "meaning": "RC35, Heizkreis 1: Frostschutzart „FROST“ eingestellt, aber keine Fernbedienung zugeordnet",
+      "behavior": "Störung (kein Reset erforderlich). Raum-Ist-Temperatur fehlt: Raumeinfluss und Schaltzeit-Optimierung ohne Funktion, EMS arbeitet mit den zuletzt an der Fernbedienung eingestellten Werten",
+      "causes": [],
+      "remedies": [],
+      "page": "75"
+    },
+    {
+      "code": "A11",
+      "subCode": "824",
+      "meaning": "RC35, Heizkreis 2: Frostschutzart „FROST“ eingestellt, aber keine Fernbedienung zugeordnet",
+      "behavior": "Störung (kein Reset erforderlich). Raum-Ist-Temperatur fehlt: Raumeinfluss und Schaltzeit-Optimierung ohne Funktion, EMS arbeitet mit den zuletzt an der Fernbedienung eingestellten Werten",
+      "causes": [],
+      "remedies": [],
+      "page": "75"
+    },
+    {
+      "code": "A11",
+      "subCode": "826",
+      "meaning": "RC35, Heizkreis 1: extern angeschlossener Temperaturfühler der Fernbedienung defekt",
+      "behavior": "Störung (kein Reset erforderlich). Raum-Ist-Temperatur fehlt: Raumeinfluss und Schaltzeit-Optimierung ohne Funktion, EMS arbeitet mit den zuletzt an der Fernbedienung eingestellten Werten",
+      "causes": [],
+      "remedies": [],
+      "page": "75"
+    },
+    {
+      "code": "A11",
+      "subCode": "827",
+      "meaning": "RC35, Heizkreis 2: extern angeschlossener Temperaturfühler der Fernbedienung defekt",
+      "behavior": "Störung (kein Reset erforderlich). Raum-Ist-Temperatur fehlt: Raumeinfluss und Schaltzeit-Optimierung ohne Funktion, EMS arbeitet mit den zuletzt an der Fernbedienung eingestellten Werten",
+      "causes": [],
+      "remedies": [],
+      "page": "75"
+    },
+    {
+      "code": "A12",
+      "subCode": "815",
+      "meaning": "Weichenfühler gestört",
+      "behavior": "Störung (kein Reset erforderlich). Nachfolgende Heizkreise werden evtl. unterversorgt",
+      "causes": [
+        {
+          "text": "Fühlerkontakte kurzgeschlossen oder unterbrochen"
+        },
+        {
+          "text": "Temperaturfühler falsch angeschlossen"
+        },
+        {
+          "text": "Temperaturfühler defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "75"
+    },
+    {
+      "code": "A12",
+      "subCode": "816",
+      "meaning": "WM10 nicht vorhanden oder keine Kommunikation",
+      "behavior": "Störung (kein Reset erforderlich). Heizungspumpe 1 läuft dauerhaft",
+      "causes": [
+        {
+          "text": "WM10 oder Busleitung falsch angeschlossen oder defekt"
+        },
+        {
+          "text": "WM10 wird vom RC35 nicht erkannt"
+        }
+      ],
+      "remedies": [],
+      "page": "76"
+    },
+    {
+      "code": "A18",
+      "subCode": "825",
+      "meaning": "Adressenkonflikt: RC20 und RC35 sind beide als Master angemeldet",
+      "behavior": "Störung (kein Reset erforderlich). RC35 und RC20 steuern beide Heizkreis 1 und Warmwasser an. Heizungsanlage arbeitet evtl. nicht mehr richtig, Warmwasserbereitung fehlerhaft",
+      "causes": [],
+      "remedies": [],
+      "page": "76"
+    },
+    {
+      "code": "A21",
+      "subCode": "806",
+      "meaning": "RC20, Heizkreis 1: eingebauter Temperaturfühler der Fernbedienung defekt",
+      "behavior": "Störung (kein Reset erforderlich). Raum-Ist-Temperatur fehlt: Raumeinfluss und Schaltzeit-Optimierung ohne Funktion, EMS arbeitet mit den zuletzt an der Fernbedienung eingestellten Werten",
+      "causes": [],
+      "remedies": [],
+      "page": "76"
+    },
+    {
+      "code": "A21",
+      "subCode": "816",
+      "meaning": "RC20, Heizkreis 1: keine Kommunikation",
+      "behavior": "Störung (kein Reset erforderlich). Raum-Ist-Temperatur fehlt: Raumeinfluss und Schaltzeit-Optimierung ohne Funktion",
+      "causes": [
+        {
+          "text": "RC20 falsch adressiert"
+        },
+        {
+          "text": "RC20 falsch verdrahtet"
+        },
+        {
+          "text": "RC20 defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "77"
+    },
+    {
+      "code": "A21",
+      "subCode": "829",
+      "meaning": "RC20, Heizkreis 1 gestört",
+      "behavior": "Störung (kein Reset erforderlich). Raum-Ist-Temperatur fehlt: Raumeinfluss und Schaltzeit-Optimierung ohne Funktion",
+      "causes": [
+        {
+          "text": "RC20 falsch adressiert"
+        },
+        {
+          "text": "RC20 falsch verdrahtet"
+        },
+        {
+          "text": "RC20 defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "77"
+    },
+    {
+      "code": "A22",
+      "subCode": "806",
+      "meaning": "RC20, Heizkreis 2: eingebauter Temperaturfühler der Fernbedienung defekt",
+      "behavior": "Störung (kein Reset erforderlich). Raum-Ist-Temperatur fehlt: Raumeinfluss und Schaltzeit-Optimierung ohne Funktion, EMS arbeitet mit den zuletzt an der Fernbedienung eingestellten Werten",
+      "causes": [],
+      "remedies": [],
+      "page": "77"
+    },
+    {
+      "code": "A22",
+      "subCode": "816",
+      "meaning": "RC20, Heizkreis 2: keine Kommunikation",
+      "behavior": "Störung (kein Reset erforderlich). Raum-Ist-Temperatur fehlt: Raumeinfluss und Schaltzeit-Optimierung ohne Funktion",
+      "causes": [
+        {
+          "text": "RC20 falsch adressiert"
+        },
+        {
+          "text": "RC20 falsch verdrahtet"
+        },
+        {
+          "text": "RC20 defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "77"
+    },
+    {
+      "code": "A22",
+      "subCode": "829",
+      "meaning": "RC20, Heizkreis 2 gestört",
+      "behavior": "Störung (kein Reset erforderlich). Raum-Ist-Temperatur fehlt: Raumeinfluss und Schaltzeit-Optimierung ohne Funktion",
+      "causes": [
+        {
+          "text": "RC20 falsch adressiert"
+        },
+        {
+          "text": "RC20 falsch verdrahtet"
+        },
+        {
+          "text": "RC20 defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "77"
+    },
+    {
+      "code": "A32",
+      "subCode": "807",
+      "meaning": "Vorlauftemperaturfühler Heizkreis 2 gestört",
+      "behavior": "Störung (kein Reset erforderlich). Heizungspumpe 2 läuft weiter nach Vorgabewert. Stellglied stromlos, bleibt in der letzten Stellung (von Hand verstellbar)",
+      "causes": [
+        {
+          "text": "Fühlerkontakte kurzgeschlossen oder unterbrochen"
+        },
+        {
+          "text": "Temperaturfühler falsch angeschlossen"
+        },
+        {
+          "text": "Temperaturfühler defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "77"
+    },
+    {
+      "code": "A32",
+      "subCode": "816",
+      "meaning": "MM10 nicht vorhanden oder keine Kommunikation",
+      "behavior": "Störung (kein Reset erforderlich). Heizkreis 2 nicht richtig betreibbar. MM10 und Mischer laufen eigenständig im Notbetrieb, Heizungspumpe 2 läuft dauerhaft, Monitordaten im RC35 ungültig",
+      "causes": [
+        {
+          "text": "Heizkreisadresse an MM10 und RC35 stimmt nicht überein"
+        },
+        {
+          "text": "MM10 oder Busleitung falsch angeschlossen oder defekt"
+        },
+        {
+          "text": "MM10 wird vom RC35 nicht erkannt"
+        }
+      ],
+      "remedies": [],
+      "page": "78"
+    },
+    {
+      "code": "A51",
+      "subCode": "812",
+      "meaning": "Einstellungen für das Solarmodul falsch",
+      "behavior": "Störung (kein Reset erforderlich)",
+      "causes": [],
+      "remedies": [],
+      "page": "78"
+    },
+    {
+      "code": "A51",
+      "subCode": "813",
+      "meaning": "Kollektorfühler defekt",
+      "behavior": "Störung (kein Reset erforderlich). Solaranlage geht nicht in Betrieb",
+      "causes": [],
+      "remedies": [],
+      "page": "78"
+    },
+    {
+      "code": "A51",
+      "subCode": "814",
+      "meaning": "Speichertemperaturfühler (Solar) defekt",
+      "behavior": "Störung (kein Reset erforderlich). Solaranlage geht nicht in Betrieb",
+      "causes": [],
+      "remedies": [],
+      "page": "78"
+    },
+    {
+      "code": "A51",
+      "subCode": "816",
+      "meaning": "Keine Verbindung mit dem Solarmodul SM10",
+      "behavior": "Störung (kein Reset erforderlich). Keine solare Absenkung bei der Warmwassernachladung. Ist das SM10 sonst in Ordnung, regelt es den Solarbetrieb selbstständig",
+      "causes": [],
+      "remedies": [],
+      "page": "78"
+    },
+    {
+      "code": "CA",
+      "subCode": "286",
+      "meaning": "Rücklauftemperaturfühler misst mehr als 105 °C",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "79"
+    },
+    {
+      "code": "C0",
+      "subCode": "288",
+      "meaning": "Druckfühler: Unterbrechung",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "79"
+    },
+    {
+      "code": "C0",
+      "subCode": "289",
+      "meaning": "Druckfühler: Kurzschluss",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "79"
+    },
+    {
+      "code": "CU",
+      "subCode": "240",
+      "meaning": "Rücklauftemperaturfühler: Kurzschluss",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "79"
+    },
+    {
+      "code": "CY",
+      "subCode": "241",
+      "meaning": "Rücklauftemperaturfühler: Unterbrechung",
+      "behavior": "Verriegelnde Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "79"
+    },
+    {
+      "code": "EL",
+      "subCode": "290",
+      "meaning": "UBA 3 oder Kesselidentifikationsmodul (KIM) defekt",
+      "behavior": "Blockierende Störung (kein Reset erforderlich, Code kann nach einiger Zeit von selbst erlöschen). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [],
+      "page": "79"
+    },
+    {
+      "code": "E + beliebiges Zeichen",
+      "subCode": "242–287",
+      "meaning": "UBA 3 oder Kesselidentifikationsmodul (KIM) defekt",
+      "behavior": "Störung (Reset erforderlich, LED am UBA 3 blinkt 1 Hz, Pumpe läuft dauernd (Frostschutz)). Kein Heizbetrieb und kein warmes Wasser",
+      "causes": [],
+      "remedies": [
+        "Ursache der Störung beheben, danach Reset durchführen"
+      ],
+      "page": "79"
+    },
+    {
+      "code": "H 7",
+      "meaning": "Betriebsdruck zu niedrig (unter 0,8 bar), Anzeige blinkend oder dauernd",
+      "behavior": "Betriebsmeldung (kein Reset erforderlich). Möglicherweise kein Heizbetrieb oder kein warmes Wasser",
+      "causes": [],
+      "remedies": [],
+      "page": "80"
+    },
+    {
+      "code": "P-.-",
+      "meaning": "Betriebsdruck zu hoch (über 4,0 bar)",
+      "behavior": "Betriebsmeldung (kein Reset erforderlich)",
+      "causes": [],
+      "remedies": [],
+      "page": "80"
+    },
+    {
+      "code": "rE",
+      "meaning": "Reset wird durchgeführt; erscheint nach Drücken der Taste „Reset“ 5 Sekunden lang",
+      "behavior": "Störung",
+      "causes": [],
+      "remedies": [],
+      "page": "80"
+    }
+  ]
+}

@@ -7,10 +7,17 @@ import { VitePWA } from 'vite-plugin-pwa'
 import { defineConfig } from 'vitest/config'
 import { parseEdition } from './src/config/editions.ts'
 import { parseSiteUrl, SEO_ROOT_FILES, SEO_SECTIONS } from './src/config/seo.ts'
-import { collections } from './src/content/collections.ts'
+import { collections, contentSummaries, lazyCollections } from './src/content/collections.ts'
 import { contentPlugin } from './tools/vite-plugin-content.ts'
 import { seoPlugin } from './tools/vite-plugin-seo.ts'
 import { addedTimesPlugin } from './tools/vite-plugin-added-times.ts'
+
+const HEAVY_TESTS = [
+  'tests/content-loader.test.ts',
+  'tests/public-bundle.test.ts',
+  'tests/pwa.test.ts',
+  'tests/seo.test.ts',
+]
 
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), 'VITE_')
@@ -30,7 +37,7 @@ export default defineConfig(({ mode }) => {
     plugins: [
       react(),
       tailwindcss(),
-      contentPlugin({ contentDir, edition, collections }),
+      contentPlugin({ contentDir, edition, collections, lazy: lazyCollections, summaries: contentSummaries }),
       addedTimesPlugin({ contentDir, dirs: ['tools', 'formulas'], edition }),
       seoPlugin({ contentDir, edition, collections, siteUrl: parseSiteUrl(env.VITE_SITE_URL) }),
       VitePWA({
@@ -76,7 +83,23 @@ export default defineConfig(({ mode }) => {
       }),
     ],
     test: {
-      include: ['src/**/*.test.{ts,tsx}', 'tests/**/*.test.ts'],
+      // Tests, die die ganze App bauen oder alle Inhalte prüfen, laufen nach den übrigen und
+      // nacheinander: parallel überlasten sie den Rechner und reißen ihre Zeitgrenzen.
+      projects: [
+        {
+          extends: true,
+          test: {
+            name: 'unit',
+            include: ['src/**/*.test.{ts,tsx}', 'tests/**/*.test.ts'],
+            exclude: ['**/node_modules/**', ...HEAVY_TESTS],
+            sequence: { groupOrder: 0 },
+          },
+        },
+        {
+          extends: true,
+          test: { name: 'build', include: HEAVY_TESTS, maxWorkers: 1, sequence: { groupOrder: 1 } },
+        },
+      ],
     },
   }
 })

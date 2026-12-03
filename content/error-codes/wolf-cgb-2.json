@@ -1,0 +1,955 @@
+{
+  "id": "error-codes.wolf-cgb-2",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Betriebsanleitung für die Fachkraft Gasbrennwerttherme CGB-2-14, CGB-2K-20/-24 (3063421_202405), 05/2024, S. 95–102",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Wolf",
+  "deviceType": "Gas-Brennwerttherme",
+  "series": [
+    "CGB-2-14 (Heiztherme)",
+    "CGB-2K-20, CGB-2K-24 (Kombitherme)"
+  ],
+  "controller": "Störungen · Regelungsplatine HCM-2, Platine GBC-e; Anzeige im Anzeigemodul AM oder Bedienmodul BM-2",
+  "validity": "Betriebsanleitung für die Fachkraft 3063421_202405 (05/2024). Meldungen mit Schlosssymbol im Display haben das Gerät verriegelnd abgeschaltet. Andere Wolf-Geräte sind nicht geprüft. Die Datei stammt von einem Händler-Server, nicht direkt von Wolf.",
+  "documents": [
+    {
+      "title": "Betriebsanleitung für die Fachkraft Gasbrennwerttherme CGB-2-14, CGB-2K-20/-24",
+      "number": "3063421_202405",
+      "edition": "05/2024",
+      "url": "https://www.immotecshop24.de/mediafiles/anleitung_prospekte/wolf/cgb-2-14-2k-20-24-be.pdf",
+      "pages": "95–102"
+    }
+  ],
+  "codes": [
+    {
+      "code": "01",
+      "meaning": "Sicherheitstemperaturbegrenzer (STB) hat ausgelöst",
+      "causes": [
+        {
+          "text": "Der Sicherheitstemperaturbegrenzer (Thermostat) hat ausgelöst"
+        },
+        {
+          "text": "Die Temperatur am Wärmetauscherdeckel hat 185°C überschritten"
+        },
+        {
+          "text": "Brennkammer verschmutzt"
+        }
+      ],
+      "remedies": [
+        "Sicherheitstemperaturbegrenzer: Kabel und Stecker prüfen; Falls elektrische Verbindung i.O. und keine Funktion; STB austauschen",
+        "Brennkammer: Falls Brennkammer verschmutzt, Reinigung durchführen oder Brennkammer tauschen",
+        "Heizkreispumpe prüfen",
+        "Anlage entlüften",
+        "Entstörtaste drücken"
+      ],
+      "page": "96"
+    },
+    {
+      "code": "02",
+      "meaning": "Temperaturbegrenzer: eSTB-Fühler an der Brennkammer über 108 °C",
+      "causes": [
+        {
+          "text": "Einer der Temperaturfühler eSTB1 oder eSTB2 an der Brennkammer hat die Grenze des Temperaturbegrenzers (108°C) überschritten"
+        },
+        {
+          "text": "Anlagendruck"
+        },
+        {
+          "text": "Luft im Heizkreis"
+        },
+        {
+          "text": "Pumpe"
+        }
+      ],
+      "remedies": [
+        "Anlagendruck prüfen",
+        "Heizkreis entlüften",
+        "Temperaturbegrenzer (eSTB): Kabel und Stecker prüfen; Falls i.O. und keine Funktion, eSTB austauschen",
+        "Pumpe: Prüfen ob Pumpe in Betrieb; Falls nicht, Kabel und Stecker prüfen; Falls elektrische Verbindung i.O. und keine Funktion; Pumpe austauschen",
+        "Entstörtaste drücken"
+      ],
+      "page": "96"
+    },
+    {
+      "code": "03",
+      "meaning": "Temperaturdifferenz zwischen den eSTB-Fühlern an der Brennkammer über 6 K",
+      "causes": [
+        {
+          "text": "Temperaturunterschied zwischen Temperaturfühler eSTB1 und eSTB2 > 6°C an der Brennkammer"
+        }
+      ],
+      "remedies": [
+        "eSTB: defekt, eSTB austauschen",
+        "Entstörtaste drücken"
+      ],
+      "page": "96"
+    },
+    {
+      "code": "04",
+      "meaning": "Beim Brennerstart keine Flammenbildung",
+      "causes": [
+        {
+          "text": "Bei Brennerstart keine Flammenbildung bis zum Ende der Sicherheitszeit"
+        },
+        {
+          "text": "Überwachungselektrode defekt"
+        },
+        {
+          "text": "Zündelektrode defekt, Zündtrafo defekt"
+        },
+        {
+          "text": "Gasversorgung"
+        },
+        {
+          "text": "HG44 Kennlinien Offset"
+        },
+        {
+          "text": "Gasarmatur"
+        },
+        {
+          "text": "Gasarmatur wurde getauscht"
+        },
+        {
+          "text": "Gasbrennwerttherme verschmutzt"
+        }
+      ],
+      "remedies": [
+        "Gasversorgung: Gasstrecke prüfen (Gashahn geöffnet?)",
+        "Ionisationselektrode: Lage und Zustand der Elektrode prüfen, ggf. einstellen oder austauschen",
+        "Zündelektrode: Lage der Zündelektrode prüfen und ggf. einstellen; Zündtrafo und Verkabelung prüfen",
+        "HG44 Kennlinien Offset: HG44 auf Standardwert einstellen",
+        "Gasarmatur: Prüfen ob sich das Gasventil öffnet, falls nicht Kabel und Stecker prüfen und Test wiederholen; Bei defekt, Gasarmatur austauschen; Entstörtaste drücken; Nach Gasarmaturentausch HG44 auf Standardwert einstellen; Erdung Brenner prüfen"
+      ],
+      "page": "96"
+    },
+    {
+      "code": "05",
+      "meaning": "Flammenausfall in der Stabilisierungszeit",
+      "causes": [
+        {
+          "text": "Flammenausfall während der Flammenstabilisierungszeit nach Flammenerkennung"
+        },
+        {
+          "text": "Überwachungselektrode defekt"
+        },
+        {
+          "text": "Abgasweg verstopft"
+        },
+        {
+          "text": "Kondensatablauf verstopft"
+        },
+        {
+          "text": "Einstellung der Gasart"
+        },
+        {
+          "text": "Gasdruck"
+        },
+        {
+          "text": "Abgasrezirkulation"
+        },
+        {
+          "text": "(Abgas in der Zuluft)"
+        },
+        {
+          "text": "Gasbrennwerttherme verschmutzt"
+        }
+      ],
+      "remedies": [
+        "Einstellung der Gasart: Gasarten Einstellung an der Gasarmatur und am AM/BM prüfen",
+        "Gasdruck: Gasanschlussdruck (Fließdruck) prüfen; Ionisationselektrode:; Zustand der Elektrode prüfen, ggf. reinigen oder austauschen; Abstand und Position einstellen oder ggf. austauschen",
+        "Abgasrezirkulation: Abgasweg im Gerät und außerhalb prüfen (undicht, blockiert, verstopft); Erdung Brenner prüfen",
+        "Entstörtaste drücken"
+      ],
+      "page": "97"
+    },
+    {
+      "code": "06",
+      "meaning": "Temperaturwächter: eSTB-Fühler über 102 °C",
+      "causes": [
+        {
+          "text": "Einer der Temperaturfühler eSTB1 oder eSTB2 hat die Grenze des Temperaturwächters (102°C) überschritten"
+        },
+        {
+          "text": "Anlagendruck"
+        },
+        {
+          "text": "Luft im Heizkreis"
+        },
+        {
+          "text": "Temperaturwächter im VL"
+        },
+        {
+          "text": "Pumpe"
+        }
+      ],
+      "remedies": [
+        "Anlagendruck prüfen",
+        "Heizkreis entlüften",
+        "Temperaturwächter im VL: Kabel und Steckverbindungen prüfen; Falls elektrische Verbindung i.O. und keine Funktion, Temperaturwächter austauschen",
+        "Pumpe: Prüfen ob Pumpe in Betrieb; Falls nicht, Kabel und Stecker prüfen; Falls elektrische Verbindung i.O. und keine Funktion; Pumpe austauschen"
+      ],
+      "page": "97"
+    },
+    {
+      "code": "07",
+      "meaning": "Abgastemperatur über der Abschaltgrenze von 110 °C",
+      "causes": [
+        {
+          "text": "Die Abgastemperatur hat die Grenze für die TBA-Abschalttemperatur 110°C überschritten"
+        },
+        {
+          "text": "Brennkammertopf"
+        },
+        {
+          "text": "Brennkammer"
+        },
+        {
+          "text": "Abgastemperaturwächter"
+        }
+      ],
+      "remedies": [
+        "Brennkammertopf: Einbaulage prüfen",
+        "Brennkammer: Falls Brennkammer stark verschmutzt, Wartung durchführen oder austauschen",
+        "Abgastemperaturwächter: Kabel und Steckverbindungen prüfen; Falls elektrische Verbindung i.O. und keine Funktion; TW austauschen",
+        "Entstörtaste drücken"
+      ],
+      "page": "97"
+    },
+    {
+      "code": "08",
+      "meaning": "Abgasklappe schaltet nicht",
+      "causes": [
+        {
+          "text": "Kontakt der Abgasklappe (E1) schließt bzw. öffnet bei Anforderung nicht"
+        },
+        {
+          "text": "Ausgang A1 steuert die Abgasklappe nicht an"
+        },
+        {
+          "text": "Abgasklappe blockiert"
+        }
+      ],
+      "remedies": [
+        "Abgasklappe: Kabel, Steckverbindungen und Spannungsversorgung prüfen",
+        "Funktion und Rückmeldung der Abgasklappe prüfen",
+        "Einstellung HG13 und HG14 prüfen",
+        "Entstörtaste drücken"
+      ],
+      "page": "97"
+    },
+    {
+      "code": "255",
+      "meaning": "Fehlercode in dieser Software unbekannt",
+      "causes": [
+        {
+          "text": "Dieser Fehler ist in dieser Software nicht bekannt"
+        }
+      ],
+      "remedies": [
+        "Software-Version der Platinen überprüfen",
+        "Fachhandwerker anfordern"
+      ],
+      "page": "97"
+    },
+    {
+      "code": "10",
+      "meaning": "eSTB-Fühler an der Brennkammer defekt",
+      "causes": [
+        {
+          "text": "Temperaturfühler eSTB1, eSTB2 an der Brennkammer oder Fühlerleitung hat Kurzschluss oder Unterbruch"
+        }
+      ],
+      "remedies": [
+        "eSTB an der Brennkammer: Kabel und Steckverbindungen prüfen; Falls elektrische Verbindung i.O. und keine Funktion. eSTB austauschen",
+        "Entstörtaste drücken"
+      ],
+      "page": "97"
+    },
+    {
+      "code": "11",
+      "meaning": "Flammensignal bei stehendem Brenner (Flammenvortäuschung)",
+      "causes": [
+        {
+          "text": "Flammensignal wird im Brennerstillstand erkannt"
+        }
+      ],
+      "remedies": [
+        "Überwachungselektrode prüfen",
+        "Entstörtaste drücken"
+      ],
+      "page": "97"
+    },
+    {
+      "code": "12",
+      "meaning": "Kesselfühler defekt bzw. Vorlauf über 100 °C",
+      "causes": [
+        {
+          "text": "Übertemperatur im Vorlauf: Kesselfühler über 100 °C"
+        },
+        {
+          "text": "Kesselfühler oder Fühlerleitung: Kurzschluss oder Unterbrechung"
+        },
+        {
+          "text": "Pumpe"
+        }
+      ],
+      "remedies": [
+        "Pumpe: prüfen, ob sie läuft; falls nicht, Kabel und Stecker prüfen; Verbindung i. O. und keine Funktion: Pumpe tauschen",
+        "Übertemperatur im Vorlauf: Minimaldrehzahl der Pumpe erhöhen",
+        "Kesselfühler: Kabel und Steckverbindungen prüfen; i. O. und keine Funktion: Kesselfühler tauschen"
+      ],
+      "page": "98"
+    },
+    {
+      "code": "13",
+      "meaning": "Abgasfühler defekt",
+      "causes": [
+        {
+          "text": "Abgasfühler oder Fühlerleitung hat Kurzschluss oder Unterbruch"
+        }
+      ],
+      "remedies": [
+        "Abgastemperaturfühler: Kabel und Steckverbindungen prüfen; Falls elektrische Verbindung i.O. und keine Funktion; Fühler austauschen",
+        "Entstörtaste drücken"
+      ],
+      "page": "98"
+    },
+    {
+      "code": "14",
+      "meaning": "Warmwasser- bzw. Speicherfühler defekt oder über 99 °C",
+      "causes": [
+        {
+          "text": "WW-Fühler (Speicherfühler) oder Fühlerleitung hat Kurzschluss oder Unterbruch"
+        },
+        {
+          "text": "WW-Fühler > 99°C"
+        }
+      ],
+      "remedies": [
+        "Warmwassertemperaturfühler: Kabel und Steckverbindungen prüfen; Falls i.O., Fühler austauschen"
+      ],
+      "page": "98"
+    },
+    {
+      "code": "15",
+      "meaning": "Außenfühler defekt",
+      "causes": [
+        {
+          "text": "Außenfühler oder Fühlerleitung hat Kurzschluss oder Unterbruch"
+        },
+        {
+          "text": "eBus - Aussenfühler"
+        },
+        {
+          "text": "Funk - Aussenfühler"
+        }
+      ],
+      "remedies": [
+        "eBus - Aussenfühler",
+        "Siehe Anleitung eBus-Aussenfühler",
+        "Funk- Aussenfühler",
+        "Siehe Anleitung Funk-Aussenfühler"
+      ],
+      "page": "98"
+    },
+    {
+      "code": "16",
+      "meaning": "Rücklauffühler defekt bzw. über 100 °C",
+      "causes": [
+        {
+          "text": "Rücklauffühler oder Fühlerleitung hat Kurzschluss oder Unterbruch"
+        },
+        {
+          "text": "Rücklauffühler > 100°C"
+        }
+      ],
+      "remedies": [
+        "Rücklauffühler: Kabel und Steckverbindungen prüfen. falls i.O. und keine Funktion, Rücklauffühler tauschen"
+      ],
+      "page": "98"
+    },
+    {
+      "code": "20",
+      "meaning": "Relaistest des Gaskombiventils fehlgeschlagen",
+      "causes": [
+        {
+          "text": "Ventiltest fehlgeschlagen"
+        },
+        {
+          "text": "Gasarmatur defekt"
+        },
+        {
+          "text": "Feuerungsautomat defekt"
+        },
+        {
+          "text": "Netz in kurzen Abständen ein- und ausgeschaltet"
+        }
+      ],
+      "remedies": [
+        "Entstörtaste drücken",
+        "Gasarmatur tauschen",
+        "Feuerungsautomat tauschen",
+        "Netz aus- und wieder einschalten"
+      ],
+      "page": "98"
+    },
+    {
+      "code": "24",
+      "meaning": "Gebläse erreicht die Solldrehzahl nicht",
+      "causes": [
+        {
+          "text": "Gebläsesolldrehzahl wird nicht erreicht"
+        },
+        {
+          "text": "Verrastung Regelungskästen"
+        },
+        {
+          "text": "Gebläse defekt"
+        },
+        {
+          "text": "Sicherung F2 auf HCM-2 defekt"
+        }
+      ],
+      "remedies": [
+        "Gebläse: Kabel, Steckverbindungen, Spannungsversorgung und Ansteuerung prüfen; Falls i.O. und keine Funktion; Gebläse austauschen",
+        "Verrastung Regelungskästen: Prüfen ob Regelungskasten Oberteil und Unterteil verrastet sind",
+        "Sicherung F2 auf der Regelungsplatine HCM-2 prüfen",
+        "Entstörtaste drücken"
+      ],
+      "page": "98"
+    },
+    {
+      "code": "26",
+      "meaning": "Gebläse kommt nicht zum Stillstand",
+      "causes": [
+        {
+          "text": "Das Gebläse erreicht keinen Stillstand"
+        }
+      ],
+      "remedies": [
+        "Gebläse: Kabel, Steckerverbindungen, Spannungsversorgung und Ansteuerung prüfen; Falls Fehler wiederholt auftritt Gebläse tauschen",
+        "Entstörtaste drücken"
+      ],
+      "page": "98"
+    },
+    {
+      "code": "27",
+      "meaning": "Warmwasserauslauf- bzw. Schichtfühler defekt",
+      "causes": [
+        {
+          "text": "Warmwasserauslauffühler / Schichtfühler oder Fühlerleitung hat Kurzschluss oder Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Warmwasserauslauffühler / Schichtfühler",
+        "Kabel und Steckverbindungen prüfen",
+        "Falls i.O. und keine Funktion, Fühler austauschen"
+      ],
+      "page": "98"
+    },
+    {
+      "code": "30",
+      "meaning": "EEPROM-Datensatz des Feuerungsautomaten ungültig (CRC)",
+      "causes": [
+        {
+          "text": "Der EEPROM-Datensatz ist ungültig"
+        }
+      ],
+      "remedies": [
+        "EEProm Datensatz ungültig: Netz aus-/einschalten; Falls kein Erfolg Fachhandwerker anfordern"
+      ],
+      "page": "99"
+    },
+    {
+      "code": "32",
+      "meaning": "23-V-AC-Versorgung außerhalb des zulässigen Bereichs",
+      "causes": [
+        {
+          "text": "23 VAC-Versorgung außerhalb zulässigem Bereich (z. B. Kurzschluss)"
+        }
+      ],
+      "remedies": [
+        "Netzteil: Netz aus-/einschalten; Spannung prüfen; Bauseitige Verdrahtug prüfen",
+        "Wenn kein Erfolg: Regelungsplatine wechseln",
+        "Entstörtaste drücken",
+        "Falls der Fehler nicht quittiert werden kann, Fachhandwerker anfordern"
+      ],
+      "page": "99"
+    },
+    {
+      "code": "35",
+      "meaning": "Parameterstecker (BCC) fehlt",
+      "causes": [
+        {
+          "text": "Parameterstecker wurde entfernt oder nicht korrekt aufgesteckt"
+        },
+        {
+          "text": "Feuerungsautomat getauscht und kein Parameterstecker aufgesteckt"
+        }
+      ],
+      "remedies": [
+        "Parameterstecker wurde entfernt oder nicht korrekt aufgesteckt",
+        "Netz aus- / einschalten",
+        "Parameterstecker aktivieren",
+        "Entstörtaste drücken",
+        "Parameterstecker gemäß Gerätetyp aufstecken"
+      ],
+      "page": "99"
+    },
+    {
+      "code": "36",
+      "meaning": "Parameterstecker (BCC) defekt",
+      "causes": [
+        {
+          "text": "CRC Fehler BCC"
+        },
+        {
+          "text": "Fehler des Parametersteckers"
+        }
+      ],
+      "remedies": [
+        "CRC Fehler BCC: - Parameterstecker wechseln",
+        "Betriebsschalter AUS / EIN schalten",
+        "Korrekten Parameterstecker aufstecken",
+        "Entstörtaste drücken",
+        "Fachmanncode „1111“ eingeben",
+        "BCC-Kennung (Typenschild) korrekt eingeben"
+      ],
+      "page": "99"
+    },
+    {
+      "code": "37",
+      "meaning": "Falscher Parameterstecker (BCC)",
+      "causes": [
+        {
+          "text": "Der Parameterstecker ist nicht mit der GBC-e-Platine kompatibel"
+        },
+        {
+          "text": "BCC-Kennung falsch eingegeben"
+        }
+      ],
+      "remedies": [
+        "Betriebsschalter AUS / EIN schalten",
+        "Parameterstecker nicht kompatibel",
+        "BCC-Code von Typenschild korrekt eingeben",
+        "Korrekten Parameterstecker aufstecken",
+        "Entstörtaste drücken und Fachmanncode 1111 eingeben"
+      ],
+      "page": "99"
+    },
+    {
+      "code": "38",
+      "meaning": "Parameterstecker (BCC) muss erneuert werden",
+      "causes": [
+        {
+          "text": "Fehler des Parametersteckers, Platine fordert einen neuen Parameterstecker (im Ersatzteilfall)"
+        }
+      ],
+      "remedies": [
+        "Parameterstecker neu aufstecken",
+        "Parameterstecker wechseln",
+        "Betriebsschalter AUS / EIN schalten",
+        "BCC-Kennung (Typenschild) korrekt eingeben"
+      ],
+      "page": "99"
+    },
+    {
+      "code": "39",
+      "meaning": "Systemfehler Parameterstecker (BCC)",
+      "causes": [
+        {
+          "text": "Fehler des Parametersteckers"
+        },
+        {
+          "text": "BCC-Kopiervorgang nicht gestartet"
+        }
+      ],
+      "remedies": [
+        "Betriebsschalter aus- und wieder einschalten",
+        "Parameterstecker wechseln",
+        "BCC-Kennung vom Typenschild korrekt eingeben",
+        "Entstörtaste drücken und Fachmanncode 1111 eingeben"
+      ],
+      "page": "99"
+    },
+    {
+      "code": "41",
+      "meaning": "Strömungsüberwachung: Rücklauf mehr als 12 K wärmer als eSTB- bzw. Kesselfühler",
+      "causes": [
+        {
+          "text": "Rücklauftemperatur > eSTBTemperatur + 12K, Rücklauftemperatur > Kesselfühler + 12K"
+        },
+        {
+          "text": "Anlagendruck zu gering"
+        },
+        {
+          "text": "Luft im Heizkreis"
+        },
+        {
+          "text": "Pumpe defekt / geringe Leistung"
+        }
+      ],
+      "remedies": [
+        "Anlagendruck prüfen",
+        "Anlage entlüften",
+        "Strömungsüberwachung: Minimale Pumpendrehzahl anheben",
+        "Pumpe: Prüfen ob Pumpe in Betrieb; Falls nicht, Kabel und Stecker prüfen; Falls elektrische Verbindung i.O. und keine Funktion; Pumpe austauschen"
+      ],
+      "page": "100"
+    },
+    {
+      "code": "52",
+      "meaning": "Maximale Speicherladezeit überschritten",
+      "causes": [
+        {
+          "text": "Die Speicherladung dauert länger als zulässig"
+        }
+      ],
+      "remedies": [
+        "WW-Fühler (Speicherfühler) und Fühlerleitung prüfen,",
+        "Parameter Speicherüberhöhung HG25 prüfen",
+        "Ladepumpe überprüfen"
+      ],
+      "page": "100"
+    },
+    {
+      "code": "53",
+      "meaning": "Regelabweichung der Ionisationsregelung",
+      "causes": [
+        {
+          "text": "Gasarmatur defekt"
+        },
+        {
+          "text": "Gasanschlussdruck außerhalb Sollbereichs"
+        },
+        {
+          "text": "Ionisationselektrode korrodiert/verbogen"
+        },
+        {
+          "text": "Stromregler auf GBC-e defekt"
+        },
+        {
+          "text": "Spannungsversorgung Gasarmatur defekt"
+        },
+        {
+          "text": "Erdung des Brenners defekt"
+        }
+      ],
+      "remedies": [
+        "Gasarmatur: Kabel, Stecker, Spannungsversorgung und Ansteuerung prüfen",
+        "Gasdruck: Gasanschlussdruck prüfen (Fließdruck), falls i.O",
+        "Ionisationselektrode: Zustand der Elektrode prüfen, ggf. reinigen oder austauschen; Abstand und Position einstellen oder ggf. austauschen",
+        "Entstörtaste drücken",
+        "HG43 IO Basiswert und HG44 KL Offset durch Fachmann auf Werkseinstellung setzen"
+      ],
+      "page": "100"
+    },
+    {
+      "code": "54",
+      "meaning": "Fehler der Aktoren im Gas-Luft-Verbund",
+      "causes": [
+        {
+          "text": "Abgasrezirkulation"
+        },
+        {
+          "text": "Falsche Einstellung Gasart"
+        },
+        {
+          "text": "Falsche Gasdrosselblende"
+        },
+        {
+          "text": "Gasarmatur defekt"
+        },
+        {
+          "text": "Gebläse defekt"
+        }
+      ],
+      "remedies": [
+        "Abgasrezirkulation: Abgasweg im Gerät und außerhalb prüfen (undicht, blockiert, verstopft); Windeinfluss prüfen",
+        "Einstellung Gasart",
+        "Gasarten Einstellung an der Gasarmatur und am AM/BM-2 prüfen",
+        "Gasdrosselblende: Gasventilhalter demontieren; Prüfen ob die richtige Gasdrosselblende montiert ist; CGB-2-20/24: blau CGB-2-14: schwarz",
+        "Entstörtaste drücken",
+        "Gasarmatur: Kabel, Stecker, Spannungsversorgung und Ansteuerung prüfen, bei Armaturen defekt ggf. tauschen",
+        "Gebläse: auf Lagerschaden prüfen; Kabel, Steckerverbindungen, Spannungsversorgung und Ansteuerung prüfen; Falls Gebläse defekt, austauschen"
+      ],
+      "page": "100"
+    },
+    {
+      "code": "55",
+      "meaning": "Systemfehler Gas-Luft-Verbund (interne Plausibilitätsprüfung)",
+      "causes": [
+        {
+          "text": "Interne Plausibilitätsprüfung der GBC-e fehlgeschlagen"
+        }
+      ],
+      "remedies": [
+        "Systemfehler: Prüfen ob starkes elektromagnetisches Störfeld in der Umgebung; Netz Ein/Aus und ggf. entstören",
+        "Entstörtaste drücken"
+      ],
+      "page": "100"
+    },
+    {
+      "code": "56",
+      "meaning": "Kalibrierung: unterer Werksgrenzwert unterschritten",
+      "causes": [
+        {
+          "text": "Kalibrations-Werksgrenze (Minimum) unterschritten"
+        },
+        {
+          "text": "Abgasrezirkulation"
+        },
+        {
+          "text": "Ionisationselektrode korrodiert/verbogen"
+        },
+        {
+          "text": "Verdrahtungsfehler auf HCM-2 (Kleinspannungsseite)"
+        }
+      ],
+      "remedies": [
+        "Abgasrezirkulation: Abgasweg im Gerät und außerhalb prüfen (undicht, blockiert, verstopft)",
+        "IO Basiswert durch (Service) auf Werkseinstellung setzen",
+        "Ionisationselektrode: elektrische Verbindung und Anschlüsse; Zustand der Elektrode prüfen, ggf. reinigen oder austauschen; Abstand und Position einstellen oder ggf. austauschen",
+        "Erdung Brenner prüfen",
+        "Entstörtaste drücken",
+        "Elektr. Anschluss der HCM-2 Kleinspannungsseite überprüfen"
+      ],
+      "page": "101"
+    },
+    {
+      "code": "57",
+      "meaning": "Kalibrierung: Abweichung zu groß",
+      "causes": [
+        {
+          "text": "Ionisationselektrode korrodiert/verbogen"
+        },
+        {
+          "text": "Ruß- oder Schmutzpartikel in der Ansaugluft"
+        },
+        {
+          "text": "Abgasrezirkulation"
+        },
+        {
+          "text": "Verdrahtungsfehler auf HCM-2 (Kleinspannungsseite)"
+        }
+      ],
+      "remedies": [
+        "Ansaugluft: Ruß- oder Schmutzpartikel in der Ansaugluft führen zu einer Kalibrationsabweichung (Bei raumluftunabhängigen Betrieb beachten)",
+        "Ionisationselektrode: elektrische Verbindung und Anschlüsse prüfen; Zustand der Elektrode prüfen, ggf. reinigen oder austauschen; Abstand und Position einstellen oder ggf. austauschen. 100% Kalibration durchführen",
+        "Entstörtaste drücken",
+        "Parameterstecker austauschen",
+        "Elektr. Anschluss der HCM-2 Kleinspannungsseite überprüfen"
+      ],
+      "page": "101"
+    },
+    {
+      "code": "58",
+      "meaning": "Kalibrierung nicht möglich (Zeitüberschreitung)",
+      "causes": [
+        {
+          "text": "Das Heizgerät kann die Kalibration nicht durchführen"
+        },
+        {
+          "text": "Abgasrezirkulation"
+        },
+        {
+          "text": "Gebläse defekt"
+        },
+        {
+          "text": "Wärmeabnahme zu gering"
+        },
+        {
+          "text": "Verdrahtungsfehler auf HCM-2 (Kleinspannungsseite)"
+        }
+      ],
+      "remedies": [
+        "Abgasrezirkulation: Abgasweg im Gerät und außerhalb prüfen (undicht, blockiert, verstopft)",
+        "Gebläse: Prüfen ob Gebläse und dessen elektrische Verbindungen intakt sind",
+        "Wärmeabnahme zu gering: - Für ausreichend Wärmeabnahme sorgen, Heizkreise öffnen",
+        "Kontrolle IO-Elektrode",
+        "Entstörtaste drücken",
+        "Elektr. Anschluss der HCM-2 Kleinspannungsseite überprüfen"
+      ],
+      "page": "101"
+    },
+    {
+      "code": "59",
+      "meaning": "Kalibrierung: oberer Werksgrenzwert überschritten",
+      "causes": [
+        {
+          "text": "Kalibrations-Werksgrenze (Maximum) überschritten"
+        },
+        {
+          "text": "Ruß- oder Schmutzpartikel in der Ansaugluft"
+        },
+        {
+          "text": "Abgasrezirkulation"
+        },
+        {
+          "text": "Verdrahtungsfehler auf HCM-2 (Kleinspannungsseite)"
+        }
+      ],
+      "remedies": [
+        "Ansaugluft: Russpartikel oder andere Schmutzpartikel in der Ansaugluft (Bei raumluftunabhängigen Betrieb beachten)",
+        "Dichtheitsprüfung",
+        "Entstörtaste drücken",
+        "IO-Basiswert durch Kundendienst auf Werkseinstellung setzen",
+        "Elektr. Anschluss der HCM-2 Kleinspannungsseite überprüfen"
+      ],
+      "page": "101"
+    },
+    {
+      "code": "78",
+      "meaning": "Sammlerfühler defekt",
+      "causes": [
+        {
+          "text": "Sammlerfühler oder Fühlerleitung hat Kurzschluss oder Unterbruch"
+        }
+      ],
+      "remedies": [
+        "Sammlerfühler: Kabel und Steckverbindungen prüfen; Falls i.O. und keine Funktion, Fühler austauschen"
+      ],
+      "page": "101"
+    },
+    {
+      "code": "90",
+      "meaning": "Kommunikation zwischen Regelungsplatine und Feuerungsautomat gestört",
+      "causes": [
+        {
+          "text": "Kommunikation zwischen Regelungsplatine und Feuerungsautomat gestört"
+        }
+      ],
+      "remedies": [
+        "Verbindung zwischen GBC-e und HCM‑2: Verrastung der beiden Platinengehäuse prüfen; Falls i.O. und Fehler weiter vorhanden",
+        "Platinenstecker auf HCM-2 prüfen",
+        "Falls Fehler weiterhin vorhanden Fachhandwerker anfordern"
+      ],
+      "page": "102"
+    },
+    {
+      "code": "96",
+      "meaning": "Entstörtaste zu oft gedrückt",
+      "causes": [
+        {
+          "text": "Entstörtaste zu oft gedrückt"
+        }
+      ],
+      "remedies": [
+        "Netz aus/einschalten und Fehlermeldung sofort quittieren",
+        "Wenn kein Erfolg Fachhandwerker anfordern"
+      ],
+      "page": "102"
+    },
+    {
+      "code": "98",
+      "meaning": "Fehler im Flammenverstärker bzw. in der Flammenerkennung",
+      "causes": [
+        {
+          "text": "Fehler in der Flammenerkennung"
+        },
+        {
+          "text": "Kurzschluss Überwachungselektrode oder Verschmutzung"
+        },
+        {
+          "text": "Verdrahtungsfehler auf HCM-2 (Kleinspannungsseite)"
+        }
+      ],
+      "remedies": [
+        "Entstörtaste drücken",
+        "Ionisationselektrode: elektrische Verbindung und Anschlüsse prüfen; Zustand der Elektrode prüfen, ggf. reinigen oder austauschen; Abstand und Position einstellen oder ggf. austauschen",
+        "Elektr. Anschluss der HCM-2 Kleinspannungsseite überprüfen"
+      ],
+      "page": "102"
+    },
+    {
+      "code": "99",
+      "meaning": "Systemfehler Feuerungsautomat",
+      "causes": [
+        {
+          "text": "Wackelkontakt PWM-Stecker oder Netzstecker Gebläse"
+        },
+        {
+          "text": "Interner Feuerungsautomatenfehler"
+        },
+        {
+          "text": "Elektronik GBC-e defekt"
+        },
+        {
+          "text": "Unbekannte GBC-e - Leiterplatte"
+        }
+      ],
+      "remedies": [
+        "Stecker / Leitung für PWM-Signal Ventilator auf Wackelkontakt prüfen",
+        "Interner Feuerungsautomatenfehler: Entstören erst nach Netz Aus/Ein möglich",
+        "Elektronik GBC-e",
+        "Steckverbindung bzw. Spannungsversorgung der GBC prüfen",
+        "Falls i.O., Service anfordern",
+        "Entstörtaste drücken"
+      ],
+      "page": "102"
+    },
+    {
+      "code": "107",
+      "meaning": "Druck im Heizkreis zu niedrig bzw. Drucksensor defekt",
+      "causes": [
+        {
+          "text": "Anlagendruck zu gering"
+        },
+        {
+          "text": "Zuleitung Drucksensor defekt"
+        },
+        {
+          "text": "Drucksensor defekt"
+        }
+      ],
+      "remedies": [
+        "Anlagendruck prüfen",
+        "Prüfen ob Zuleitung defekt",
+        "Drucksensor: Kabel und Steckverbindungen prüfen; Falls i.O. und keine Funktion Drucksensor tauschen"
+      ],
+      "page": "102"
+    },
+    {
+      "code": "116",
+      "meaning": "Externe Störung am parametrierten Eingang E1",
+      "causes": [
+        {
+          "text": "Meldung einer externen Störung an parametriertem Eingang E1 (Störmeldekontakt auf E1 hat geöffnet)"
+        }
+      ],
+      "remedies": [
+        "Externe Störung beheben, Leitung prüfen",
+        "Fehlermeldung quittieren"
+      ],
+      "page": "102"
+    },
+    {
+      "code": "40",
+      "meaning": "Strömungsüberwachung: Druckerhöhungsprüfung fehlgeschlagen",
+      "causes": [
+        {
+          "text": "Druckerhöhung in der Anlage unter 150 mbar"
+        },
+        {
+          "text": "Luft im Heizkreis"
+        },
+        {
+          "text": "Drucksensor defekt"
+        },
+        {
+          "text": "Pumpe defekt"
+        }
+      ],
+      "remedies": [
+        "Anlagendruck prüfen",
+        "Heizkreis entlüften",
+        "Drucksensor: Kabel und Steckverbindungen prüfen; falls i. O., Drucksensor tauschen",
+        "Pumpe: prüfen, ob sie läuft; falls nicht, Kabel und Stecker prüfen; Verbindung i. O. und keine Funktion: Pumpe tauschen",
+        "Entstörtaste drücken"
+      ],
+      "page": "99"
+    }
+  ]
+}

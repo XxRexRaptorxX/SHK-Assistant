@@ -1,0 +1,1628 @@
+{
+  "id": "error-codes.buderus-logatherm-wpl-ar-ems-2017",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Servicehandbuch Logamatic EMS und Logamatic EMS plus (8737803973), 2017/08, S. 115–290",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Buderus",
+  "deviceType": "Luft/Wasser-Wärmepumpe",
+  "series": [
+    "Logatherm WPL AR"
+  ],
+  "controller": "Logamatic EMS plus (HMC300)",
+  "validity": "Servicehandbuch 8737803973, Stand 2017/08, Download von buderus.lu. „code“ = Störungscode, „subCode“ = Zusatzcode. Nur Code, Störungsklasse und kurze Bedeutung erfasst; Prüfvorgänge und Maßnahmen fehlen hier bewusst und stehen im Handbuch. Enthält nur die Codes, die das Handbuch mit der Störungsklasse „WPL AR“ kennzeichnet. Allgemeine EMS-Codes: eigener Codesatz. Z1/Z2 = Wärmepumpe 1/2.",
+  "documents": [
+    {
+      "title": "Servicehandbuch Logamatic EMS und Logamatic EMS plus",
+      "number": "8737803973",
+      "edition": "2017/08",
+      "url": "https://www.buderus.lu/resource/blob/78806/673856dd4782ba0c1c7e2a5ea452b329/servicehandbuch-ems-plus-data.pdf",
+      "pages": "115–290"
+    }
+  ],
+  "codes": [
+    {
+      "code": "A01",
+      "subCode": "5203",
+      "meaning": "Außentemperaturfühler T1 defekt",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "115"
+    },
+    {
+      "code": "A01",
+      "subCode": "5204",
+      "meaning": "Vorlauffühler T0: Unterbrechung",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "115"
+    },
+    {
+      "code": "A01",
+      "subCode": "5205",
+      "meaning": "Vorlauffühler T0: Kurzschluss",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "116"
+    },
+    {
+      "code": "A01",
+      "subCode": "5210",
+      "meaning": "Wärmeträger in Fühler TC1: Unterbrechung (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "116"
+    },
+    {
+      "code": "A01",
+      "subCode": "5211",
+      "meaning": "Wärmeträger in Fühler TC1: Kurzschluss (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "117"
+    },
+    {
+      "code": "A01",
+      "subCode": "5213",
+      "meaning": "Wärmeträger in Fühler TC0: Unterbrechung (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "117"
+    },
+    {
+      "code": "A01",
+      "subCode": "5214",
+      "meaning": "Wärmeträger in Fühler TC0: Kurzschluss (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "117"
+    },
+    {
+      "code": "A01",
+      "subCode": "5216",
+      "meaning": "Wärmeträger aus Fühler TC0: Unterbrechung (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "118"
+    },
+    {
+      "code": "A01",
+      "subCode": "5217",
+      "meaning": "Wärmeträger aus Fühler TC0: Kurzschluss (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "118"
+    },
+    {
+      "code": "A01",
+      "subCode": "5234",
+      "meaning": "Schwimmbadtemperaturfühler TP1: Unterbrechung",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "118"
+    },
+    {
+      "code": "A01",
+      "subCode": "5235",
+      "meaning": "Schwimmbadtemperaturfühler TP1: Kurzschluss",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "119"
+    },
+    {
+      "code": "A01",
+      "subCode": "5246",
+      "meaning": "Elektro-Heizkassette E2 ausgelöst Überhitzungsschutz/Druckwächter (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "120"
+    },
+    {
+      "code": "A01",
+      "subCode": "5247",
+      "meaning": "Elektro-Heizkassette E2 ausgelöst Überhitzungsschutz/Druckwächter (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "120"
+    },
+    {
+      "code": "A01",
+      "subCode": "5265",
+      "meaning": "Heizpumpenkarte Z1 getrennt",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "121"
+    },
+    {
+      "code": "A01",
+      "subCode": "5267",
+      "meaning": "Heizpumpenkarte Z2 getrennt",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "121"
+    },
+    {
+      "code": "A01",
+      "subCode": "5269",
+      "meaning": "Elektro-Heizkassette EE zu hohe Temperatur (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "121"
+    },
+    {
+      "code": "A01",
+      "subCode": "5270",
+      "meaning": "Elektro-Heizkassette EE zu hohe Temperatur (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "121"
+    },
+    {
+      "code": "A01",
+      "subCode": "5271",
+      "meaning": "Heizsystem 1 hohe Vorlauftemperatur",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "122"
+    },
+    {
+      "code": "A01",
+      "subCode": "5272",
+      "meaning": "Externe Zuheizung EM funktioniert nicht",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "122"
+    },
+    {
+      "code": "A01",
+      "subCode": "5273",
+      "meaning": "Phasenwächter (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "122"
+    },
+    {
+      "code": "A01",
+      "subCode": "5274",
+      "meaning": "Phasenwächter (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "122"
+    },
+    {
+      "code": "A01",
+      "subCode": "5298",
+      "meaning": "Zu hoher Druck an JR1 (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "122"
+    },
+    {
+      "code": "A01",
+      "subCode": "5300",
+      "meaning": "Ausgelöster Hochdruckpressostat (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "123"
+    },
+    {
+      "code": "A01",
+      "subCode": "5302",
+      "meaning": "Hohe Temperatur am Kompressortreiber (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "123"
+    },
+    {
+      "code": "A01",
+      "subCode": "5304",
+      "meaning": "Hohe Temperatur am Kompressortreiber (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "123"
+    },
+    {
+      "code": "A01",
+      "subCode": "5310",
+      "meaning": "Heißgastemperatur zu hoch (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "124"
+    },
+    {
+      "code": "A01",
+      "subCode": "5312",
+      "meaning": "Heißgastemperatur zu hoch (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "124"
+    },
+    {
+      "code": "A01",
+      "subCode": "5314",
+      "meaning": "Heizgasfühler TR6: Unterbrechung (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "124"
+    },
+    {
+      "code": "A01",
+      "subCode": "5315",
+      "meaning": "Heizgasfühler TR6: Kurzschluss (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "124"
+    },
+    {
+      "code": "A01",
+      "subCode": "5317",
+      "meaning": "Heizgasfühler TR6: Unterbrechung (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "124"
+    },
+    {
+      "code": "A01",
+      "subCode": "5318",
+      "meaning": "Heizgasfühler TR6: Kurzschluss (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "125"
+    },
+    {
+      "code": "A01",
+      "subCode": "5323",
+      "meaning": "Kondensatorfühler TC3: Unterbrechung (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "125"
+    },
+    {
+      "code": "A01",
+      "subCode": "5324",
+      "meaning": "Kondensatorfühler TC3: Kurzschluss (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "126"
+    },
+    {
+      "code": "A01",
+      "subCode": "5330",
+      "meaning": "Kommunikationsfehler zum Kompressortreiber (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "126"
+    },
+    {
+      "code": "A01",
+      "subCode": "5332",
+      "meaning": "Kommunikationsfehler zum Kompressortreiber (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "126"
+    },
+    {
+      "code": "A01",
+      "subCode": "5350",
+      "meaning": "Asynchroner Betrieb am Kompressor (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "127"
+    },
+    {
+      "code": "A01",
+      "subCode": "5351",
+      "meaning": "Asynchroner Betrieb am Kompressor (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "127"
+    },
+    {
+      "code": "A01",
+      "subCode": "5353",
+      "meaning": "Asynchroner Betrieb am Kompressor (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "127"
+    },
+    {
+      "code": "A01",
+      "subCode": "5354",
+      "meaning": "Überstrom Kompressor (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "127"
+    },
+    {
+      "code": "A01",
+      "subCode": "5356",
+      "meaning": "Überstrom Kompressor (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "127"
+    },
+    {
+      "code": "A01",
+      "subCode": "5360",
+      "meaning": "PFC Überstrom des Kompressortreibers (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "128"
+    },
+    {
+      "code": "A01",
+      "subCode": "5362",
+      "meaning": "Überspannung (Wärmepumpe Z1)",
+      "behavior": "Info. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "128"
+    },
+    {
+      "code": "A01",
+      "subCode": "5366",
+      "meaning": "Niedrige Überhitzung (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "128"
+    },
+    {
+      "code": "A01",
+      "subCode": "5368",
+      "meaning": "Niedrige Überhitzung (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "128"
+    },
+    {
+      "code": "A01",
+      "subCode": "5374",
+      "meaning": "Frostschutz des Kondensators (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "128"
+    },
+    {
+      "code": "A01",
+      "subCode": "5376",
+      "meaning": "Frostschutz des Kondensators (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "129"
+    },
+    {
+      "code": "A01",
+      "subCode": "5378",
+      "meaning": "Fehlgeschlagene Abtauung (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "130"
+    },
+    {
+      "code": "A01",
+      "subCode": "5380",
+      "meaning": "Fehlgeschlagene Abtauung (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "130"
+    },
+    {
+      "code": "A01",
+      "subCode": "5394",
+      "meaning": "Interner Kompressortreiberfehler 1 (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "130"
+    },
+    {
+      "code": "A01",
+      "subCode": "5396",
+      "meaning": "Interner Kompressortreiberfehler 1 (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "130"
+    },
+    {
+      "code": "A01",
+      "subCode": "5408",
+      "meaning": "Lufteintrittstemperaturfühler TL2: Unterbrechung (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "131"
+    },
+    {
+      "code": "A01",
+      "subCode": "5409",
+      "meaning": "Lufteintrittstemperaturfühler TL2: Kurzschluss (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "131"
+    },
+    {
+      "code": "A01",
+      "subCode": "5411",
+      "meaning": "Lufteintrittstemperaturfühler TL2: Unterbrechung (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "131"
+    },
+    {
+      "code": "A01",
+      "subCode": "5412",
+      "meaning": "Lufteintrittstemperaturfühler TL2: Kurzschluss (Wärmepumpe Z1 so im Original, vermutlich Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "132"
+    },
+    {
+      "code": "A01",
+      "subCode": "5414",
+      "meaning": "Flüssigkeitsleitung in Heizbetrieb Fühler TR3: Unterbrechung (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "132"
+    },
+    {
+      "code": "A01",
+      "subCode": "5415",
+      "meaning": "Flüssigkeitsleitung in Heizbetrieb Fühler TR3: Kurzschluss (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "132"
+    },
+    {
+      "code": "A01",
+      "subCode": "5417",
+      "meaning": "Flüssigkeitsleitung in Heizbetrieb Fühler TR3: Unterbrechung (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "133"
+    },
+    {
+      "code": "A01",
+      "subCode": "5418",
+      "meaning": "Flüssigkeitsleitung in Heizbetrieb Fühler TR3: Kurzschluss (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "133"
+    },
+    {
+      "code": "A01",
+      "subCode": "5420",
+      "meaning": "Flüssigkeitsleitung im Kühlbetrieb Fühler TR4: Unterbrechung (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "133"
+    },
+    {
+      "code": "A01",
+      "subCode": "5421",
+      "meaning": "Flüssigkeitsleitung im Kühlbetrieb Fühler TR4: Kurzschluss (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "134"
+    },
+    {
+      "code": "A01",
+      "subCode": "5423",
+      "meaning": "Flüssigkeitsleitung im Kühlbetrieb Fühler TR4: Unterbrechung (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "134"
+    },
+    {
+      "code": "A01",
+      "subCode": "5424",
+      "meaning": "Flüssigkeitsleitung im Kühlbetrieb Fühler TR4: Kurzschluss (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "134"
+    },
+    {
+      "code": "A01",
+      "subCode": "5426",
+      "meaning": "Heizgasfühler TR5: Unterbrechung (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "135"
+    },
+    {
+      "code": "A01",
+      "subCode": "5427",
+      "meaning": "Sauggasfühler TR5: Kurzschluss (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "135"
+    },
+    {
+      "code": "A01",
+      "subCode": "5429",
+      "meaning": "Heizgasfühler TR5: Unterbrechung (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "135"
+    },
+    {
+      "code": "A01",
+      "subCode": "5430",
+      "meaning": "Sauggasfühler TR5: Kurzschluss (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "135"
+    },
+    {
+      "code": "A01",
+      "subCode": "5432",
+      "meaning": "Druckgeber niedriger Druck JR0: Unterbrechung (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "136"
+    },
+    {
+      "code": "A01",
+      "subCode": "5435",
+      "meaning": "Druckgeber niedriger Druck JR0: Unterbrechung (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "136"
+    },
+    {
+      "code": "A01",
+      "subCode": "5438",
+      "meaning": "Druckgeber hoher Druck JR1: Unterbrechung (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "136"
+    },
+    {
+      "code": "A01",
+      "subCode": "5441",
+      "meaning": "Druckgeber hoher Druck JR1: Unterbrechung (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "137"
+    },
+    {
+      "code": "A01",
+      "subCode": "5445",
+      "meaning": "Sammelalarm Gebläse (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "137"
+    },
+    {
+      "code": "A01",
+      "subCode": "5450",
+      "meaning": "Kondenswasserablauf in Wärmepumpe Z1 blockiert",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "138"
+    },
+    {
+      "code": "A01",
+      "subCode": "5452",
+      "meaning": "Interner Fehler am Inverter zum Kompressor",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "138"
+    },
+    {
+      "code": "A01",
+      "subCode": "5454",
+      "meaning": "Kondenswasserablauf in Wärmepumpe Z2 blockiert",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "138"
+    },
+    {
+      "code": "A01",
+      "subCode": "5456",
+      "meaning": "Interner Fehler am Inverter zum Kompressor in Wärmepumpe Z2",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "138"
+    },
+    {
+      "code": "A01",
+      "subCode": "5458",
+      "meaning": "Warmwasserfühler TW1: Unterbrechung (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "138"
+    },
+    {
+      "code": "A01",
+      "subCode": "5459",
+      "meaning": "Warmwasserfühler TW1: Kurzschluss (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "139"
+    },
+    {
+      "code": "A01",
+      "subCode": "5465",
+      "meaning": "Keine Spannung an Wärmepumpe Z2",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "139"
+    },
+    {
+      "code": "A01",
+      "subCode": "5500",
+      "meaning": "Fußbodenheizungsthermostat am externen Eingang ausgelöst",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "139"
+    },
+    {
+      "code": "A01",
+      "subCode": "5503",
+      "meaning": "Problem mit Anschluss zur Belastungswächter",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "139"
+    },
+    {
+      "code": "A01",
+      "subCode": "5504",
+      "meaning": "Unterbrechung Anschluss zum Belastungswächter",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "139"
+    },
+    {
+      "code": "A01",
+      "subCode": "5506",
+      "meaning": "Kompressor startet nicht",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "140"
+    },
+    {
+      "code": "A01",
+      "subCode": "5507",
+      "meaning": "MR1 hoher Druck Alarm B in Wärmepumpe Z1",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "140"
+    },
+    {
+      "code": "A01",
+      "subCode": "5509",
+      "meaning": "MR1 hoher Druck Alarm B in Wärmepumpe Z2",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "140"
+    },
+    {
+      "code": "A01",
+      "subCode": "5512",
+      "meaning": "Kondensationstemperatur außerhalb der Grenze in Wärmepumpe Z1",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "140"
+    },
+    {
+      "code": "A01",
+      "subCode": "5514",
+      "meaning": "Niedriger Druck JR0 in Wärmepumpe Z1",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "140"
+    },
+    {
+      "code": "A01",
+      "subCode": "5517",
+      "meaning": "Falscher Kompressortreiber in Wärmepumpe Z2 installiert",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "141"
+    },
+    {
+      "code": "A01",
+      "subCode": "5519",
+      "meaning": "Zu hohe Kondensation in Wärmepumpe Z2",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "141"
+    },
+    {
+      "code": "A01",
+      "subCode": "5521",
+      "meaning": "Geringe Verdampfung JR0 in Wärmepumpe Z2",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "141"
+    },
+    {
+      "code": "A01",
+      "subCode": "5522",
+      "meaning": "Falsche Kombination aus Wärmepumpe und Innenteil",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "141"
+    },
+    {
+      "code": "A01",
+      "subCode": "5524",
+      "meaning": "PFC Überstrom des Kompressortreibers (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "141"
+    },
+    {
+      "code": "A01",
+      "subCode": "5526",
+      "meaning": "Defr Außenteil der Wärmepumpe reinigen (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "141"
+    },
+    {
+      "code": "A01",
+      "subCode": "5528",
+      "meaning": "Kompressorfühler TR1: Unterbrechung (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "142"
+    },
+    {
+      "code": "A01",
+      "subCode": "5530",
+      "meaning": "Kompressorfühler TR1 defekt (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "142"
+    },
+    {
+      "code": "A01",
+      "subCode": "5531",
+      "meaning": "Kompressorfühler TR1: Unterbrechung (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "142"
+    },
+    {
+      "code": "A01",
+      "subCode": "5532",
+      "meaning": "Kompressorfühler TR1: Kurzschluss (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "142"
+    },
+    {
+      "code": "A01",
+      "subCode": "5534",
+      "meaning": "Temperaturfühler TA4: Unterbrechung (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "143"
+    },
+    {
+      "code": "A01",
+      "subCode": "5535",
+      "meaning": "Temperaturfühler TA4: Kurzschluss (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "143"
+    },
+    {
+      "code": "A01",
+      "subCode": "5538",
+      "meaning": "Temperaturfühler TA4: Unterbrechung (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "143"
+    },
+    {
+      "code": "A01",
+      "subCode": "5539",
+      "meaning": "Temperaturfühler TA4: Kurzschluss (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "143"
+    },
+    {
+      "code": "H01",
+      "subCode": "5206",
+      "meaning": "Vorlauffühler T0 defekt",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "276"
+    },
+    {
+      "code": "H01",
+      "subCode": "5212",
+      "meaning": "Wärmeträger in Fühler TC1 defekt (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "276"
+    },
+    {
+      "code": "H01",
+      "subCode": "5215",
+      "meaning": "Wärmeträger in Fühler TC0 defekt (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "277"
+    },
+    {
+      "code": "H01",
+      "subCode": "5218",
+      "meaning": "Wärmeträger in Fühler TC0 defekt (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "277"
+    },
+    {
+      "code": "H01",
+      "subCode": "5236",
+      "meaning": "Schwimmbadtemperaturfühler TP1 defekt",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "277"
+    },
+    {
+      "code": "H01",
+      "subCode": "5249",
+      "meaning": "Wärmepumpe gestoppt wegen mehrfach zu hoher Vorlauftemperatur (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "277"
+    },
+    {
+      "code": "H01",
+      "subCode": "5251",
+      "meaning": "Wärmepumpe gestoppt wegen mehrfach zu hoher Vorlauftemperatur (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "277"
+    },
+    {
+      "code": "H01",
+      "subCode": "5252",
+      "meaning": "Volumenstrom zwischen Außen- und Inneneinheit eingeschränkt (Filter prüfen) (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "277"
+    },
+    {
+      "code": "H01",
+      "subCode": "5266",
+      "meaning": "Heizpumpenkarte Z1 getrennt",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "277"
+    },
+    {
+      "code": "H01",
+      "subCode": "5268",
+      "meaning": "Heizpumpenkarte Z2 getrennt",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "277"
+    },
+    {
+      "code": "H01",
+      "subCode": "5275",
+      "meaning": "Fremdstromanonde funktioniert nicht",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "278"
+    },
+    {
+      "code": "H01",
+      "subCode": "5283",
+      "meaning": "JR1 Alarm Wärmepumpe Z2 reinigen",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "278"
+    },
+    {
+      "code": "H01",
+      "subCode": "5285",
+      "meaning": "Frostschutz ist aktiv",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "279"
+    },
+    {
+      "code": "H01",
+      "subCode": "5293",
+      "meaning": "JR0 Alarm Wärmepumpe Z1 reinigen",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "279"
+    },
+    {
+      "code": "H01",
+      "subCode": "5294",
+      "meaning": "Kondensationswächter wurde ausgelöst",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "280"
+    },
+    {
+      "code": "H01",
+      "subCode": "5295",
+      "meaning": "Kondensationswächter wurde ausgelöst",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "280"
+    },
+    {
+      "code": "H01",
+      "subCode": "5296",
+      "meaning": "Kühlbetrieb Alarm Wärmepumpe Z1 Fehler an 4-Wege-Ventil kann nicht zu Kühlung wechseln",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "280"
+    },
+    {
+      "code": "H01",
+      "subCode": "5297",
+      "meaning": "Fehler an 4-Wege-Ventil, kann nicht zu Heizen wechseln (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "280"
+    },
+    {
+      "code": "H01",
+      "subCode": "5299",
+      "meaning": "Zu hoher Druck an JR1 (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "280"
+    },
+    {
+      "code": "H01",
+      "subCode": "5301",
+      "meaning": "Ausgelöster Hochdruckpressostat (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "281"
+    },
+    {
+      "code": "H01",
+      "subCode": "5303",
+      "meaning": "Hohe Temperatur am Kompressortreiber (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "281"
+    },
+    {
+      "code": "H01",
+      "subCode": "5305",
+      "meaning": "Hohe Temperatur am Kompressortreiber Wärmepumpe 2 (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "281"
+    },
+    {
+      "code": "H01",
+      "subCode": "5311",
+      "meaning": "Heißgastemperatur zu hoch (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "281"
+    },
+    {
+      "code": "H01",
+      "subCode": "5313",
+      "meaning": "Heißgastemperatur zu hoch (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "281"
+    },
+    {
+      "code": "H01",
+      "subCode": "5316",
+      "meaning": "Heizgasfühler TR6 defekt (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "281"
+    },
+    {
+      "code": "H01",
+      "subCode": "5319",
+      "meaning": "Heizgasfühler TR6 Wärmepumpe 2 defekt (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "281"
+    },
+    {
+      "code": "H01",
+      "subCode": "5325",
+      "meaning": "Kondensatorfühler TC3 defekt (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "281"
+    },
+    {
+      "code": "H01",
+      "subCode": "5331",
+      "meaning": "Kommunikationsfehler zum Kompressortreiber (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "281"
+    },
+    {
+      "code": "H01",
+      "subCode": "5333",
+      "meaning": "Kommunikationsfehler zum Kompressortreiber (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "282"
+    },
+    {
+      "code": "H01",
+      "subCode": "5347",
+      "meaning": "Eingangsspannung zu niedrig (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "282"
+    },
+    {
+      "code": "H01",
+      "subCode": "5352",
+      "meaning": "Asynchroner Betrieb am Kompressor Wärmepumpe 2 (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "283"
+    },
+    {
+      "code": "H01",
+      "subCode": "5355",
+      "meaning": "Überstrom Kompressor (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "283"
+    },
+    {
+      "code": "H01",
+      "subCode": "5357",
+      "meaning": "Überstrom am Kompressor (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "283"
+    },
+    {
+      "code": "H01",
+      "subCode": "5361",
+      "meaning": "PFC Überstrom des Kompressortreibers (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "283"
+    },
+    {
+      "code": "H01",
+      "subCode": "5367",
+      "meaning": "Niedrige Überhitzung (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "283"
+    },
+    {
+      "code": "H01",
+      "subCode": "5369",
+      "meaning": "Niedrige Überhitzung (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "283"
+    },
+    {
+      "code": "H01",
+      "subCode": "5375",
+      "meaning": "Frostschutz des Kondensators (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "283"
+    },
+    {
+      "code": "H01",
+      "subCode": "5377",
+      "meaning": "Frostschutz des Kondensators (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "283"
+    },
+    {
+      "code": "H01",
+      "subCode": "5387",
+      "meaning": "Des Kompressortreibers ist zu warm (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "283"
+    },
+    {
+      "code": "H01",
+      "subCode": "5389",
+      "meaning": "Des Kompressortreibers ist zu warm (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "284"
+    },
+    {
+      "code": "H01",
+      "subCode": "5395",
+      "meaning": "Interner Kompressortreiberfehler 1 (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "284"
+    },
+    {
+      "code": "H01",
+      "subCode": "5397",
+      "meaning": "Interner Kompressortreiberfehler 1 (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "284"
+    },
+    {
+      "code": "H01",
+      "subCode": "5410",
+      "meaning": "Lufteintrittstemperaturfühler TL2 defekt (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "284"
+    },
+    {
+      "code": "H01",
+      "subCode": "5413",
+      "meaning": "Lufteintrittstemperaturfühler TL2 defekt (Wärmepumpe Z1 so im Original, vermutlich Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "284"
+    },
+    {
+      "code": "H01",
+      "subCode": "5416",
+      "meaning": "Flüssigkeitsleitung in Heizbetrieb Fühler TR3 defekt (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "284"
+    },
+    {
+      "code": "H01",
+      "subCode": "5419",
+      "meaning": "Flüssigkeitsleitung in Heizbetrieb Fühler TR3 defekt (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "284"
+    },
+    {
+      "code": "H01",
+      "subCode": "5422",
+      "meaning": "Flüssigkeitsleitung im Kühlbetrieb Fühler TR4 defekt (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "284"
+    },
+    {
+      "code": "H01",
+      "subCode": "5425",
+      "meaning": "Flüssigkeitsleitung im Kühlbetrieb Fühler TR4 defekt (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "284"
+    },
+    {
+      "code": "H01",
+      "subCode": "5428",
+      "meaning": "Sauggasfühler TR5 defekt (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "284"
+    },
+    {
+      "code": "H01",
+      "subCode": "5431",
+      "meaning": "Sauggasfühler TR5 defekt (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "284"
+    },
+    {
+      "code": "H01",
+      "subCode": "5434",
+      "meaning": "Druckgeber niedriger Druck JR0 defekt (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "285"
+    },
+    {
+      "code": "H01",
+      "subCode": "5437",
+      "meaning": "Druckgeber niedriger Druck JR0 defekt (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "285"
+    },
+    {
+      "code": "H01",
+      "subCode": "5440",
+      "meaning": "Druckgeber hoher Druck JR1 defekt (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "285"
+    },
+    {
+      "code": "H01",
+      "subCode": "5443",
+      "meaning": "Druckgeber hoher Druck JR1 defekt (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "285"
+    },
+    {
+      "code": "H01",
+      "subCode": "5446",
+      "meaning": "Schläuche zwischen Innenteil und Wärmepumpe Z1 wurden gewechselt",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "285"
+    },
+    {
+      "code": "H01",
+      "subCode": "5448",
+      "meaning": "Zu wenig Kühlmittel Wärmepumpe Z1",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "285"
+    },
+    {
+      "code": "H01",
+      "subCode": "5451",
+      "meaning": "Zu niedrige Stromrate durch Wärmepumpe Z1 bei Abtauung",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "286"
+    },
+    {
+      "code": "H01",
+      "subCode": "5460",
+      "meaning": "Warmwasserfühler TW1 defekt (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "286"
+    },
+    {
+      "code": "H01",
+      "subCode": "5461",
+      "meaning": "Fehler an 4-Wege-Ventil, kann nicht zu Kühlung wechseln (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "286"
+    },
+    {
+      "code": "H01",
+      "subCode": "5462",
+      "meaning": "Fehler an 4-Wege-Ventil, kann nicht zu Heizen wechseln (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "287"
+    },
+    {
+      "code": "H01",
+      "subCode": "5463",
+      "meaning": "Defr Außenteil der Wärmepumpe reinigen (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "287"
+    },
+    {
+      "code": "H01",
+      "subCode": "5501",
+      "meaning": "JR0 Alarm Wärmepumpe Z2 reinigen",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "287"
+    },
+    {
+      "code": "H01",
+      "subCode": "5502",
+      "meaning": "Elektroheizer in Tropfschale in Wärmepumpe Z2 außer Funktion",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "288"
+    },
+    {
+      "code": "H01",
+      "subCode": "5505",
+      "meaning": "Elektroheizer in Tropfschale in Wärmepumpe Z1 außer Funktion",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "288"
+    },
+    {
+      "code": "H01",
+      "subCode": "5508",
+      "meaning": "MR1 hoher Druck Alarm A in Wärmepumpe Z1",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "288"
+    },
+    {
+      "code": "H01",
+      "subCode": "5510",
+      "meaning": "MR1: Hochdruckalarm A in Wärmepumpe Z1 (Z1 so im Original, vermutlich Z2)",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "288"
+    },
+    {
+      "code": "H01",
+      "subCode": "5513",
+      "meaning": "Zu hohe Kondensation in Wärmepumpe Z1",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "288"
+    },
+    {
+      "code": "H01",
+      "subCode": "5515",
+      "meaning": "Geringe Verdampfung JR0 in Wärmepumpe Z1",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "H01",
+      "subCode": "5518",
+      "meaning": "Kondensationstemperatur außerhalb der Grenze in Wärmepumpe Z2",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "H01",
+      "subCode": "5520",
+      "meaning": "Niedriger Druck JR0 in Wärmepumpe Z2",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "H01",
+      "subCode": "5523",
+      "meaning": "PFC Überstrom des Kompressortreibers (Wärmepumpe Z1)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "H01",
+      "subCode": "5527",
+      "meaning": "Zu viel Kühlmittel in Wärmepumpe (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "H01",
+      "subCode": "5529",
+      "meaning": "Kompressorfühler TR1: Kurzschluss (Wärmepumpe Z2)",
+      "behavior": "Warnung. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "H01",
+      "subCode": "5533",
+      "meaning": "Kompressorfühler TR1 defekt (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "H01",
+      "subCode": "5536",
+      "meaning": "Temperaturfühler TA4 defekt (Wärmepumpe Z2)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "H01",
+      "subCode": "5537",
+      "meaning": "Schläuche zwischen Innenteil und Wärmepumpe Z2 wurden gewechselt",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "H01",
+      "subCode": "5540",
+      "meaning": "Temperaturfühler TA4 defekt (Wärmepumpe Z1)",
+      "behavior": "Alarm. Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "H01",
+      "subCode": "5541",
+      "meaning": "Kommunikation mit Schwimmbadkarte fehlgeschlagen",
+      "behavior": "Störung Logatherm WPL AR",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    }
+  ]
+}

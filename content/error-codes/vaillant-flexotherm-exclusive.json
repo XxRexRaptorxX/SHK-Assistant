@@ -1,0 +1,979 @@
+{
+  "id": "error-codes.vaillant-flexotherm-exclusive",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Installations- und Wartungsanleitung flexoTHERM exclusive (0020196687_03), Ausgabe 03, S. 48–53",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Vaillant",
+  "deviceType": "Wärmepumpe (Sole, Wasser oder Luft über Lüftereinheit)",
+  "series": [
+    "flexoTHERM exclusive VWF 57/4, 87/4, 117/4, 157/4, 197/4"
+  ],
+  "controller": "",
+  "validity": "Ausgabe für AT, CH (de), DE. Die Ausgabe 0020213391 für CH (it)/IT weicht bei M.33, F.532, F.583, F.710 und F.715 ab.",
+  "documents": [
+    {
+      "title": "Installations- und Wartungsanleitung flexoTHERM exclusive",
+      "number": "0020196687_03",
+      "edition": "Ausgabe 03",
+      "url": "https://kontakt.vaillant.de/downloads-1/anleitungen-1/flexotherm-compact/0020196687-03-1443087.pdf",
+      "pages": "48–53"
+    }
+  ],
+  "codes": [
+    {
+      "code": "M.32",
+      "meaning": "Gebäudekreis: Wasserdruck niedrig",
+      "behavior": "Wartungsmeldung",
+      "causes": [
+        {
+          "text": "Druckverlust im Gebäudekreis durch Leckage oder Luftpolster"
+        },
+        {
+          "text": "Drucksensor Gebäudekreis defekt"
+        }
+      ],
+      "remedies": [
+        "Gebäudekreis auf Undichtigkeiten prüfen, Heizwasser nachfüllen und entlüften",
+        "Steckkontakt auf der Leiterplatte und am Kabelbaum prüfen, Drucksensor auf korrekte Funktion prüfen, Drucksensor ggf. austauschen"
+      ],
+      "page": "48"
+    },
+    {
+      "code": "M.33",
+      "meaning": "Lüftereinheit: Reinigung erforderlich",
+      "behavior": "Wartungsmeldung",
+      "causes": [
+        {
+          "text": "Lufteintritt oder Luftaustritt des Luft- Sole-Wärmetauschers verschmutzt"
+        }
+      ],
+      "remedies": [
+        "Die Lüftereinheit wird häufiger entreift als notwendig. Die Effizienz der Wärmepumpe sinkt. Lüftereinheit (Luft-Sole-Wärmetauscher) vom Schmutz befreien und reinigen"
+      ],
+      "page": "48"
+    },
+    {
+      "code": "M.34",
+      "meaning": "Umweltkreis: Druck niedrig",
+      "behavior": "Wartungsmeldung",
+      "causes": [
+        {
+          "text": "Druckverlust im Umweltkreis durch Leckage oder Luftpolster"
+        },
+        {
+          "text": "Drucksensor Umweltkreis defekt"
+        }
+      ],
+      "remedies": [
+        "Umweltkreis auf Undichtigkeiten prüfen, Medium (Sole/Wasser) nachfüllen und entlüften",
+        "Steckkontakt auf der Leiterplatte und am Kabelbaum prüfen, Drucksensor auf korrekte Funktion prüfen, Drucksensor ggf. austauschen"
+      ],
+      "page": "48"
+    },
+    {
+      "code": "M.49",
+      "meaning": "Umweltkreis: Soleleitungen vertauscht",
+      "behavior": "Wartungsmeldung",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse auf korrekte Zuordnung der Soleleitungen prüfen"
+      ],
+      "page": "48"
+    },
+    {
+      "code": "F.070",
+      "meaning": "Gerätekennung ungültig",
+      "causes": [
+        {
+          "text": "Tausch der Regelungsplatine und Displayplatine"
+        }
+      ],
+      "remedies": [
+        "Korrekte Gerätekennung einstellen"
+      ],
+      "page": "48"
+    },
+    {
+      "code": "F.514",
+      "meaning": "Fühler Kompressoreinlass: Sensorfehler",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühlereingang kurzgeschlossen"
+        }
+      ],
+      "remedies": [
+        "Fühler prüfen und ggf. austauschen",
+        "Kabelbaum austauschen"
+      ],
+      "page": "48"
+    },
+    {
+      "code": "F.517",
+      "meaning": "Fühler Kompressorauslass: Sensorfehler",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühlereingang kurzgeschlossen"
+        }
+      ],
+      "remedies": [
+        "Fühler prüfen und ggf. austauschen",
+        "Kabelbaum austauschen"
+      ],
+      "page": "48"
+    },
+    {
+      "code": "F.519",
+      "meaning": "Fühler Rücklauf Gebäudekreis: Sensorfehler",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühlereingang kurzgeschlossen"
+        }
+      ],
+      "remedies": [
+        "Fühler prüfen und ggf. austauschen",
+        "Kabelbaum austauschen"
+      ],
+      "page": "48"
+    },
+    {
+      "code": "F.520",
+      "meaning": "Fühler Vorlauf Gebäudekreis: Sensorfehler",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühlereingang kurzgeschlossen"
+        }
+      ],
+      "remedies": [
+        "Fühler prüfen und ggf. austauschen",
+        "Kabelbaum austauschen"
+      ],
+      "page": "48"
+    },
+    {
+      "code": "F.532",
+      "meaning": "Gebäudekreis: Durchfluss zu niedrig",
+      "causes": [
+        {
+          "text": "Absperrhahn wurde nicht geöffnet"
+        },
+        {
+          "text": "Gebäudekreispumpe defekt"
+        },
+        {
+          "text": "Alle Abnehmer im Heizungssystem sind geschlossen"
+        }
+      ],
+      "remedies": [
+        "Absperrhähne und Thermostatventile prüfen",
+        "Mindestdurchfluss von 35 % des Nominalvolumenstromes sicherstellen",
+        "Gebäudekreispumpe auf Funktion prüfen"
+      ],
+      "page": "49"
+    },
+    {
+      "code": "F.546",
+      "meaning": "Hochdrucksensor: Sensorfehler",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühlereingang kurzgeschlossen"
+        }
+      ],
+      "remedies": [
+        "Fühler prüfen (z. B. mit Monteurhilfe) und ggf. austauschen",
+        "Kabelbaum austauschen"
+      ],
+      "page": "49"
+    },
+    {
+      "code": "F.583",
+      "meaning": "Gebäudekreis: Vorlauftemperatur zu niedrig",
+      "causes": [
+        {
+          "text": "Vier-Wege-Ventil ist mechanisch blockiert"
+        },
+        {
+          "text": "Temperaturfühler im Vorlauf ist defekt"
+        },
+        {
+          "text": "Luft im Gebäudekreis"
+        }
+      ],
+      "remedies": [
+        "Durchfluss Gebäudekreis prüfen",
+        "Steckkontakt auf der Leiterplatte und am Kabelbaum prüfen",
+        "Fühler auf korrekte Funktion prüfen (Widerstandsmessung anhand Fühlerkennwerte)",
+        "Fühler austauschen",
+        "Gebäudekreis entlüften"
+      ],
+      "page": "49"
+    },
+    {
+      "code": "F.685",
+      "meaning": "Regler wird nicht erkannt",
+      "causes": [
+        {
+          "text": "Systemregler wurde bereits erkannt, aber die Verbindung ist abgebrochen"
+        }
+      ],
+      "remedies": [
+        "eBUS-Verbindung zum Systemregler prüfen"
+      ],
+      "page": "49"
+    },
+    {
+      "code": "F.701",
+      "meaning": "Fühler Umweltkreis-Einlass: Fühlerfehler",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühlereingang kurzgeschlossen"
+        }
+      ],
+      "remedies": [
+        "Fühler prüfen und ggf. austauschen",
+        "Kabelbaum austauschen"
+      ],
+      "page": "49"
+    },
+    {
+      "code": "F.702",
+      "meaning": "Fühler Umweltkreis-Auslass: Fühlerfehler",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühlereingang kurzgeschlossen"
+        }
+      ],
+      "remedies": [
+        "Fühler prüfen und ggf. austauschen",
+        "Kabelbaum austauschen"
+      ],
+      "page": "49"
+    },
+    {
+      "code": "F.703",
+      "meaning": "Niederdrucksensor: Sensorfehler",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühlereingang kurzgeschlossen"
+        }
+      ],
+      "remedies": [
+        "Fühler prüfen und ggf. austauschen",
+        "Kabelbaum austauschen"
+      ],
+      "page": "49"
+    },
+    {
+      "code": "F.704",
+      "meaning": "Drucksensor Gebäudekreis: Fühlerfehler",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühlereingang kurzgeschlossen"
+        }
+      ],
+      "remedies": [
+        "Fühler prüfen und ggf. austauschen",
+        "Kabelbaum austauschen"
+      ],
+      "page": "49"
+    },
+    {
+      "code": "F.705",
+      "meaning": "Drucksensor Umweltkreis: Fühlerfehler",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühlereingang kurzgeschlossen"
+        }
+      ],
+      "remedies": [
+        "Fühler prüfen und ggf. austauschen",
+        "Kabelbaum austauschen"
+      ],
+      "page": "49"
+    },
+    {
+      "code": "F.708",
+      "meaning": "Keine Verbindung zur Lüftereinheit 1",
+      "causes": [
+        {
+          "text": "Keine elektrische Verbindung Keine eBUS-Verbindung"
+        }
+      ],
+      "remedies": [
+        "Elektrische Verbindung der Lüftereinheit 1 prüfen (Leitungsanschluss prüfen, Kontaktfehler?, hat der Leitungsschutzschalter im Anschlusskasten ausgelöst?)",
+        "eBUS-Verbindung zur Lüftereinheit 1 prüfen",
+        "Adressschalterposition auf der Leiterplatte der Lüftereinheit 1 prüfen. Erforderliche Schalterposition: 1"
+      ],
+      "page": "49"
+    },
+    {
+      "code": "F.710",
+      "meaning": "Umweltkreis: Auslasstemperatur zu niedrig",
+      "causes": [
+        {
+          "text": "Umweltkreispumpe defekt"
+        },
+        {
+          "text": "Temperaturfühler Umweltkreisauslass defekt"
+        },
+        {
+          "text": "Zu geringer Volumenstrom im Umweltkreis"
+        },
+        {
+          "text": "Luft im Umweltkreis"
+        }
+      ],
+      "remedies": [
+        "Durchfluss Umweltkreis prüfen",
+        "Steckkontakt auf der Leiterplatte und am Kabelbaum prüfen",
+        "Fühler auf korrekte Funktion prüfen (Widerstandsmessung anhand Fühlerkennwerte)",
+        "Fühler austauschen",
+        "Volumenstrom der Umweltkreispumpe prüfen (optimale Spreizung 3 K)",
+        "Umweltkreis entlüften"
+      ],
+      "page": "49"
+    },
+    {
+      "code": "F.714",
+      "meaning": "Umweltkreis: Druck zu niedrig",
+      "causes": [
+        {
+          "text": "Druckverlust im Umweltkreis durch Leckage oder Luftpolster"
+        },
+        {
+          "text": "Umweltkreis-Drucksensor defekt"
+        }
+      ],
+      "remedies": [
+        "Umweltkreis auf Undichtigkeiten prüfen",
+        "Medium (Sole/Wasser) nachfüllen, entlüften",
+        "Steckkontakt auf der Leiterplatte und am Kabelbaum prüfen",
+        "Drucksensor auf korrekte Funktion prüfen",
+        "Drucksensor austauschen"
+      ],
+      "page": "49"
+    },
+    {
+      "code": "F.715",
+      "meaning": "Umweltkreis: Fehlerkontakt der Pumpe offen",
+      "causes": [
+        {
+          "text": "Die Elektronik der Hocheffizienzpumpe hat einen Fehler (z. B. Trockenlauf, Blockade, Überspannung, Unterspannung) festgestellt und hat verriegelnd abgeschaltet"
+        }
+      ],
+      "remedies": [
+        "Wärmepumpe für mindestens 30 Sek. stromlos schalten",
+        "Steckkontakt auf der Leiterplatte prüfen",
+        "Pumpenfunktion prüfen",
+        "Umweltkreis entlüften"
+      ],
+      "page": "50"
+    },
+    {
+      "code": "F.718",
+      "meaning": "Lüftereinheit 1: Lüfter blockiert",
+      "causes": [
+        {
+          "text": "Bestätigungssignal fehlt, dass der Lüfter rotiert"
+        }
+      ],
+      "remedies": [
+        "Luftweg prüfen, ggf. Blockade entfernen",
+        "Sicherung F1 der Leiterplatte in der Lüftereinheit (OMU) prüfen und ggf. ersetzen"
+      ],
+      "page": "50"
+    },
+    {
+      "code": "F.719",
+      "meaning": "Lüftereinheit 1: STB offen",
+      "causes": [
+        {
+          "text": "Der Sicherheitstemperaturbegrenzer des Enteisers ist geöffnet aufgrund von zu geringem Volumenstrom bzw. Soletemperaturen über 65 °C"
+        },
+        {
+          "text": "Betrieb des Enteisers außerhalb des zulässigen Einsatzbereichs"
+        },
+        {
+          "text": "Enteiserbetrieb bei nicht befülltem Solekreis"
+        },
+        {
+          "text": "Bei Enteiserbetrieb mit Soletemperaturen über 115 °C löst die Schmelzsicherung des Sicherheitstemperaturbegrenzers aus und erfordert einen Austausch"
+        }
+      ],
+      "remedies": [
+        "Umweltkeispumpe auf Umlauf prüfen",
+        "Ggf. Absperrhähne öffnen. Rücksetzung des Sicherheitstemperaturbegrenzers erfolgt automatisch, sobald die Temperatur an der Sicherung 30 °C wieder unterschreitet. Ist der Sicherheitstemperaturbegrenzer bei einer Temperatur im Enteiser unter 65 °C (bzw. 30°C) noch offen, wurden Temperaturen über 115 °C erreicht und die Schmelzsicherung hat ausgelöst",
+        "Sicherung F1 des Luft-Sole-Kollektors prüfen und ggf. ersetzen",
+        "Sicherheitstemperaturbegrenzer austauschen"
+      ],
+      "page": "50"
+    },
+    {
+      "code": "F.723",
+      "meaning": "Gebäudekreis: Druck zu niedrig",
+      "causes": [
+        {
+          "text": "Druckverlust im Gebäudekreis durch Leckage oder Luftpolster"
+        },
+        {
+          "text": "Gebäudekreis-Drucksensor defekt"
+        }
+      ],
+      "remedies": [
+        "Gebäudekreis auf Undichtigkeiten prüfen",
+        "Wasser nachfüllen, entlüften",
+        "Steckkontakt auf der Leiterplatte und am Kabelbaum prüfen",
+        "Drucksensor auf korrekte Funktion prüfen",
+        "Drucksensor austauschen"
+      ],
+      "page": "50"
+    },
+    {
+      "code": "F.724",
+      "meaning": "Lüftereinheit 1, Fühler Lufteinlass: Fühlerfehler",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühlereingang kurzgeschlossen"
+        }
+      ],
+      "remedies": [
+        "Fühler in der Lüftereinheit prüfen und ggf. austauschen",
+        "Kabelbaum in der Lüftereinheit austauschen"
+      ],
+      "page": "50"
+    },
+    {
+      "code": "F.725",
+      "meaning": "Lüftereinheit 1, Fühler Solevorlauf: Fühlerfehler",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühlereingang kurzgeschlossen"
+        }
+      ],
+      "remedies": [
+        "Fühler in der Lüftereinheit prüfen und ggf. austauschen",
+        "Kabelbaum in der Lüftereinheit austauschen"
+      ],
+      "page": "50"
+    },
+    {
+      "code": "F.731",
+      "meaning": "Hochdruckschalter hat geöffnet",
+      "causes": [
+        {
+          "text": "Kältemitteldruck zu hoch. Der integrierte Hochdruckschalter hat bei 46 bar (g) bzw. 47 bar (abs) ausgelöst"
+        },
+        {
+          "text": "Nicht ausreichende Energieabgabe über den jeweiligen Kondensator"
+        }
+      ],
+      "remedies": [
+        "Gebäudekreis entlüften",
+        "Zu geringer Volumenstrom durch Schließen von Einzelraumreglern bei einer Fußbodenheizung",
+        "Vorhandene Schmutzsiebe auf Durchlässigkeit prüfen",
+        "Kältemitteldurchsatz zu gering (z. B. elektronisches Expansionsventil defekt, Vier-Wege-Ventil ist mechanisch blockiert, Filter verstopft). Kundendienst benachrichtigen",
+        "VWL SA (Kühlbetrieb): Lüftereinheit auf Verschmutzung prüfen"
+      ],
+      "page": "50"
+    },
+    {
+      "code": "F.732",
+      "meaning": "Kompressor-Auslasstemperatur zu hoch (über 130 °C)",
+      "causes": [
+        {
+          "text": "Die Kompressor-Auslasstemperatur liegt über 130 °C:"
+        },
+        {
+          "text": "Einsatzgrenzen überschritten"
+        },
+        {
+          "text": "EEV funktioniert nicht oder öffnet nicht korrekt"
+        },
+        {
+          "text": "Kältemittelmenge zu gering"
+        }
+      ],
+      "remedies": [
+        "Niederdrucksensor, Kompressoreinlassfühler und -auslassfühler prüfen",
+        "EEV prüfen (fährt das EEV in den Endanschlag? Sensor-/Aktortest nutzen)",
+        "Kältemittelmenge prüfen (siehe Technische Daten)",
+        "Dichtheitsprüfung durchführen"
+      ],
+      "page": "50"
+    },
+    {
+      "code": "F.733",
+      "meaning": "Verdampfungstemperatur zu niedrig",
+      "causes": [
+        {
+          "text": "Kein Durchfluss im Umweltkreis (Heizbetrieb)"
+        },
+        {
+          "text": "Zu geringer Energieeintrag im Umweltkreis (Heizbetrieb) oder Gebäudekreis (Kühlbetrieb)"
+        }
+      ],
+      "remedies": [
+        "Durchfluss im Umweltkreis prüfen",
+        "Dimensionierung des Umweltkreises prüfen (Heizbetrieb) für Erdreich/Sole und Grundwasser/Sole",
+        "Sofern Thermostatventile im Gebäudekreis vorhanden sind auf Eignung für Kühlbetrieb prüfen (Kühlbetrieb)",
+        "VWL SA (Heizbetrieb)",
+        "Lüftereinheit auf Verschmutzung prüfen",
+        "EEV prüfen (fährt das EEV in den Endanschlag? Sensor- /Aktortest nutzen)",
+        "Niederdrucksensor und Kompressoreinlassfühler prüfen"
+      ],
+      "page": "51"
+    },
+    {
+      "code": "F.735",
+      "meaning": "Verdampfungstemperatur zu hoch",
+      "causes": [
+        {
+          "text": "Temperatur im Umweltkreis (Heizbetrieb) bzw. Gebäudekreis (Kühlbetrieb) zu hoch für Kompressorbetrieb"
+        },
+        {
+          "text": "Einspeisung von Fremdwärme in den Umweltkreis"
+        }
+      ],
+      "remedies": [
+        "Fremdwärmeeintrag verringern oder unterbinden",
+        "Enteiser prüfen (heizt obwohl Aus im Sensor-/Aktortest?)",
+        "EEV prüfen (fährt das EEV in den Endanschlag? Sensor-/Aktortest nutzen)",
+        "Kompressoreinlassfühler und Niederdrucksensor prüfen"
+      ],
+      "page": "51"
+    },
+    {
+      "code": "F.740",
+      "meaning": "Umweltkreis: Einlasstemperatur zu niedrig",
+      "causes": [
+        {
+          "text": "Einlasstemperatur im Umweltkreis zu niedrig für Kompressorstart Heizen:"
+        },
+        {
+          "text": "Luft/Sole: Umweltkreiseinlasstemperatur < -28 °C"
+        },
+        {
+          "text": "Erdreich/Sole: Umweltkreiseinlasstemperatur < -7 °C"
+        },
+        {
+          "text": "Grundwasser/Sole: Grundwasser- Einlasstemperatur < 2 °C"
+        }
+      ],
+      "remedies": [
+        "Dimensionierung des Umweltkreises prüfen",
+        "Sensoren prüfen"
+      ],
+      "page": "51"
+    },
+    {
+      "code": "F.741",
+      "meaning": "Gebäudekreis: Rücklauftemperatur zu niedrig",
+      "causes": [
+        {
+          "text": "Rücklauftemperatur im Gebäudekreis zu niedrig für Kompressorstart Heizen:"
+        },
+        {
+          "text": "Rücklauftemperatur < 5 °C Kühlen:"
+        },
+        {
+          "text": "Rücklauftemperatur < 10 °C"
+        }
+      ],
+      "remedies": [
+        "Heizen: Vier-Wege-Ventil auf Funktion prüfen"
+      ],
+      "page": "51"
+    },
+    {
+      "code": "F.742",
+      "meaning": "Umweltkreis: Einlasstemperatur zu hoch",
+      "causes": [
+        {
+          "text": "Einlasstemperatur im Umweltkreis zu hoch für Kompressorstart"
+        },
+        {
+          "text": "Soleeinlasstemperatur > 50 °C"
+        },
+        {
+          "text": "Einspeisung von Fremdwärme in den Umweltkreis"
+        }
+      ],
+      "remedies": [
+        "Heizen: Vier-Wege-Ventil auf Funktion prüfen",
+        "Umweltkreis prüfen",
+        "Sensoren prüfen",
+        "Fremdwärmeeintrag verringern oder unterbinden"
+      ],
+      "page": "51"
+    },
+    {
+      "code": "F.743",
+      "meaning": "Gebäudekreis: Rücklauftemperatur zu hoch",
+      "causes": [
+        {
+          "text": "Rücklauftemperatur im Gebäudekreis zu hoch für Kompressorstart Heizen:"
+        },
+        {
+          "text": "Rücklauftemperatur > 55 °C bis 60 °C (abhängig von der Soleeinlasstemperatur) Kühlen:"
+        },
+        {
+          "text": "Rücklauftemperatur > 35 °C"
+        }
+      ],
+      "remedies": [
+        "Kühlen: Vier-Wege-Ventil auf Funktion prüfen",
+        "Sensoren prüfen"
+      ],
+      "page": "51"
+    },
+    {
+      "code": "F.782",
+      "meaning": "Keine Verbindung zur Lüftereinheit 2",
+      "causes": [
+        {
+          "text": "Keine elektrische Verbindung Keine eBUS-Verbindung"
+        }
+      ],
+      "remedies": [
+        "Elektrische Verbindung der Lüftereinheit 2 prüfen (Leitungsanschluss prüfen, Kontaktfehler?, hat der Leitungsschutzschalter im Anschlusskasten ausgelöst?)",
+        "eBUS-Verbindung zur Lüftereinheit 2 prüfen",
+        "Adressschalterposition auf der Leiterplatte der Lüftereinheit 2 prüfen. Erforderliche Schalterposition: 2"
+      ],
+      "page": "52"
+    },
+    {
+      "code": "F.783",
+      "meaning": "Keine Verbindung zum Terminal Board (TMB)",
+      "causes": [
+        {
+          "text": "Kabel nicht oder falsch angeschlossen"
+        }
+      ],
+      "remedies": [
+        "Verbindungsleitung zwischen Netzanschlussleiterplatte und Reglerleiterplatte prüfen"
+      ],
+      "page": "52"
+    },
+    {
+      "code": "F.784",
+      "meaning": "Keine Verbindung zum Anlaufstrombegrenzer",
+      "causes": [
+        {
+          "text": "Kabel nicht oder falsch angeschlossen"
+        }
+      ],
+      "remedies": [
+        "Verbindungsleitung zwischen Netzanschlussleiterplatte und Anlaufstrombegrenzer prüfen"
+      ],
+      "page": "52"
+    },
+    {
+      "code": "F.785",
+      "meaning": "Lüftereinheit 2: Lüfter blockiert",
+      "causes": [
+        {
+          "text": "Bestätigungssignal fehlt, dass der Lüfter rotiert"
+        }
+      ],
+      "remedies": [
+        "Luftweg prüfen, ggf. Blockade entfernen",
+        "Sicherung F1 der Leiterplatte in der Lüftereinheit (OMU) prüfen und ggf. ersetzen"
+      ],
+      "page": "52"
+    },
+    {
+      "code": "F.786",
+      "meaning": "Lüftereinheit 2: STB offen",
+      "causes": [
+        {
+          "text": "Der Sicherheitstemperaturbegrenzer des Enteisers ist geöffnet aufgrund von zu geringem Volumenstrom bzw. Soletemperaturen über 65 °C"
+        },
+        {
+          "text": "Betrieb des Enteisers außerhalb des zulässigen Einsatzbereichs"
+        },
+        {
+          "text": "Enteiserbetrieb bei nicht befülltem Solekreis"
+        },
+        {
+          "text": "Bei Enteiserbetrieb mit Soletemperaturen über 115 °C löst die Schmelzsicherung des Sicherheitstemperaturbegrenzers aus und erfordert einen Austausch"
+        }
+      ],
+      "remedies": [
+        "Umweltkeispumpe auf Umlauf prüfen",
+        "Ggf. Absperrhähne öffnen. Rücksetzung des Sicherheitstemperaturbegrenzers erfolgt automatisch, sobald die Temperatur an der Sicherung 30 °C wieder unterschreitet. Ist der Sicherheitstemperaturbegrenzer bei einer Temperatur im Enteiser unter 65 °C (bzw. 30°C) noch offen, wurden Temperaturen über 115 °C erreicht und die Schmelzsicherung hat ausgelöst",
+        "Sicherung F1 des Luft-Sole-Kollektors prüfen und ggf. ersetzen",
+        "Sicherheitstemperaturbegrenzer austauschen"
+      ],
+      "page": "52"
+    },
+    {
+      "code": "F.787",
+      "meaning": "Umweltkreis: Druckwächter offen",
+      "causes": [
+        {
+          "text": "Druckverlust im Umweltkreis durch Leckage oder Luftpolster"
+        },
+        {
+          "text": "Umweltkreis-Druckwächter defekt"
+        },
+        {
+          "text": "Leitung entweder zwischen X110B und X110 oder X110 und X110A der Netzanschlussleiterplatte nicht angeschlossen. An X131 liegen keine 230 V an. Wird als Öffnen des Eingangskontakts interpretiert"
+        },
+        {
+          "text": "Brücke an X131 (Auslieferungszustand). Größere Spannungsschwankungen in der Stromversorgung können zur Fehlermeldung führen"
+        },
+        {
+          "text": "Sicherung T4 defekt"
+        }
+      ],
+      "remedies": [
+        "Umweltkreis auf Undichtigkeiten prüfen",
+        "Medium (Sole/Wasser) nachfüllen, entlüften",
+        "Schraubkontakt auf der Leiterplatte prüfen",
+        "Druckwächter auf korrekte Funktion prüfen",
+        "Druckwächter austauschen",
+        "Korrekte Verdrahtung von X110B mit X110 oder X110A mit X110 prüfen",
+        "Spannungsschwankungen im Netz beseitigen, bspw. über Baustrom",
+        "Sicherung T4 prüfen und ggf. austauschen"
+      ],
+      "page": "52"
+    },
+    {
+      "code": "F.788",
+      "meaning": "Gebäudekreis: Pumpenfehler",
+      "causes": [
+        {
+          "text": "Die Elektronik der Hocheffizienzpumpe hat einen Fehler (z. B. Trockenlauf, Blockade, Überspannung, Unterspannung) festgestellt und hat verriegelnd abgeschaltet"
+        }
+      ],
+      "remedies": [
+        "Wärmepumpe für mindestens 30 Sek. stromlos schalten",
+        "Steckkontakt auf der Leiterplatte prüfen",
+        "Pumpenfunktion prüfen",
+        "Gebäudekreis entlüften"
+      ],
+      "page": "52"
+    },
+    {
+      "code": "F.789",
+      "meaning": "Lüftereinheit 2, Fühler Lufteinlass: Fühlerfehler",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühlereingang kurzgeschlossen"
+        }
+      ],
+      "remedies": [
+        "Fühler in der Lüftereinheit prüfen und ggf. austauschen",
+        "Kabelbaum in der Lüftereinheit austauschen"
+      ],
+      "page": "52"
+    },
+    {
+      "code": "F.790",
+      "meaning": "Lüftereinheit 2, Fühler Solevorlauf: Fühlerfehler",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühlereingang kurzgeschlossen"
+        }
+      ],
+      "remedies": [
+        "Fühler in der Lüftereinheit prüfen und ggf. austauschen",
+        "Kabelbaum in der Lüftereinheit austauschen"
+      ],
+      "page": "52"
+    },
+    {
+      "code": "F.792",
+      "meaning": "Fühler VI-Einlass: Fühlerfehler",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühlereingang kurzgeschlossen"
+        }
+      ],
+      "remedies": [
+        "Fühler prüfen und ggf. austauschen",
+        "Kabelbaum austauschen"
+      ],
+      "page": "53"
+    },
+    {
+      "code": "F.793",
+      "meaning": "Fühler EEV-VI-Auslass: Fühlerfehler",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühlereingang kurzgeschlossen"
+        }
+      ],
+      "remedies": [
+        "Fühler prüfen und ggf. austauschen",
+        "Kabelbaum austauschen"
+      ],
+      "page": "53"
+    },
+    {
+      "code": "F.797",
+      "meaning": "Fühler Kühlungsvorlauf: Fühlerfehler",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühlereingang kurzgeschlossen"
+        }
+      ],
+      "remedies": [
+        "Fühler prüfen und ggf. austauschen",
+        "Kabelbaum austauschen"
+      ],
+      "page": "53"
+    },
+    {
+      "code": "F.798",
+      "meaning": "Fühler Brunneneinlass: Fühlerfehler",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühlereingang kurzgeschlossen"
+        }
+      ],
+      "remedies": [
+        "Fühler prüfen und ggf. austauschen",
+        "Kabelbaum austauschen"
+      ],
+      "page": "53"
+    },
+    {
+      "code": "F.799",
+      "meaning": "Fühler Brunnenauslass: Fühlerfehler",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühlereingang kurzgeschlossen"
+        }
+      ],
+      "remedies": [
+        "Fühler prüfen und ggf. austauschen",
+        "Kabelbaum austauschen"
+      ],
+      "page": "53"
+    },
+    {
+      "code": "F.1100",
+      "meaning": "Elektro-Zusatzheizung: Sicherheitstemperaturbegrenzer offen",
+      "causes": [
+        {
+          "text": "Der Sicherheitstemperaturbegrenzer der Elektro-Zusatzheizung ist geöffnet aufgrund von:"
+        },
+        {
+          "text": "Zu geringem Volumenstrom oder Luft im Gebäudekreis"
+        },
+        {
+          "text": "Heizstabbetrieb bei nicht befülltem Gebäudekreis"
+        },
+        {
+          "text": "Heizstabbetrieb bei Vorlauftemperaturen über 110 °C löst die Schmelzsicherung des Sicherheitstemperaturbegrenzers aus und erfordert einen Austausch"
+        },
+        {
+          "text": "Einspeisung von Fremdwärme in den Gebäudekreis"
+        }
+      ],
+      "remedies": [
+        "Gebäudekreispumpe auf Umlauf prüfen",
+        "Ggf. Absperrhähne öffnen. Rücksetzung des Sicherheitstemperaturbegrenzers erfolgt automatisch, sobald die Temperatur an der Sicherung 55 °C wieder unterschreitet. Betätigen Sie zusätzlich reset . Ist der Sicherheitstemperaturbegrenzer bei einer Temperatur in der Elektro-Zusatzheizung unter 55 °C noch offen, wurden Temperaturen über 110 °C erreicht und die Schmelzsicherung hat ausgelöst",
+        "Sicherheitstemperaturbegrenzer austauschen",
+        "Fremdwärmeeintrag verringern oder unterbinden"
+      ],
+      "page": "53"
+    },
+    {
+      "code": "F.1117",
+      "meaning": "Kompressor: Phasenausfall",
+      "causes": [
+        {
+          "text": "Anlaufstrombegrenzer defekt oder falsch angeschlossen"
+        },
+        {
+          "text": "Sicherung defekt"
+        },
+        {
+          "text": "Schlecht angezogene Elektro-Anschlüsse"
+        },
+        {
+          "text": "Zu niedrige Netzspannung"
+        },
+        {
+          "text": "Spannungsversorgung Kompressor/Niedertarif nicht angeschlossen"
+        },
+        {
+          "text": "EVU Sperre über mehr als drei Stunden"
+        }
+      ],
+      "remedies": [
+        "Sicherung prüfen",
+        "Elektro-Anschlüsse prüfen",
+        "Spannung am Elektro-Anschluss der Wärmepumpe messen",
+        "EVU Sperrzeit auf unter drei Stunden verkürzen"
+      ],
+      "page": "53"
+    },
+    {
+      "code": "F.1118",
+      "meaning": "Kompressor: falsche Phasenreihenfolge",
+      "causes": [
+        {
+          "text": "Falsche Reihenfolge des Phasenanschlusses an der Netzeinspeisung"
+        },
+        {
+          "text": "Anlaufstrombegrenzer defekt oder falsch angeschlossen"
+        }
+      ],
+      "remedies": [
+        "Phasenreihenfolge durch Vertauschen von jeweils 2 Phasen an der Netzeinspeisung ändern",
+        "Anlaufstrombegrenzer überprüfen"
+      ],
+      "page": "53"
+    },
+    {
+      "code": "F.1119",
+      "meaning": "Kompressor: Fehler des Anlaufstrombegrenzers",
+      "causes": [
+        {
+          "text": "Anlaufstrombegrenzer defekt oder falsch angeschlossen"
+        },
+        {
+          "text": "Zu niedrige Netzspannung"
+        }
+      ],
+      "remedies": [
+        "Sämtliche Steckkontakte prüfen",
+        "Verbidnung ASB-Kompressor prüfen",
+        "Verbindung ASB-Reglerplatine prüfen",
+        "Austausch ASB"
+      ],
+      "page": "53"
+    },
+    {
+      "code": "F.1120",
+      "meaning": "Elektro-Zusatzheizung: Phasenausfall",
+      "causes": [
+        {
+          "text": "Leitungsschutzschalter im Schaltkasten hat ausgelöst"
+        },
+        {
+          "text": "Defekt der Elektro-Zusatzheizung"
+        },
+        {
+          "text": "Schlecht angezogene Elektro-Anschlüsse"
+        },
+        {
+          "text": "Zu niedrige Netzspannung"
+        },
+        {
+          "text": "EVU Sperre über mehr als drei Stunden"
+        }
+      ],
+      "remedies": [
+        "Elektro-Zusatzheizung und deren Stromversorgung prüfen und Leitungsschutzschalter zurücksetzen",
+        "Elektro-Anschlüsse prüfen",
+        "Spannung am Elektro-Anschluss der Elektro-Zusatzheizung messen"
+      ],
+      "page": "53"
+    }
+  ]
+}

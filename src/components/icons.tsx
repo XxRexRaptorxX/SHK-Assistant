@@ -319,6 +319,16 @@ export function GearIcon(props: IconProps) {
   )
 }
 
+/** Lupe mit Ausrufezeichen: Störung suchen */
+export function FaultSearchIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <circle cx="10.5" cy="10.5" r="7.5" />
+      <path d="m21 21-5.2-5.2M10.5 6.8v4.4M10.5 14.2h.01" />
+    </Icon>
+  )
+}
+
 export function WarningIcon(props: IconProps) {
   return (
     <Icon {...props}>
