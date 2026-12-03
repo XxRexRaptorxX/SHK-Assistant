@@ -9,6 +9,8 @@ import {
   insertionDepth,
   isThread,
   pipeCutLength,
+  secondSizes,
+  socketDepths,
   systemSizes,
   teeLegOptions,
   teePicks,
@@ -110,18 +112,21 @@ describe('Rohrzuschnitt mit Z-Maßen', () => {
   const lookup = (props: Partial<Parameters<typeof PipeCut>[0]> = {}) =>
     renderToStaticMarkup(<PipeCut tool={tool} initialMode="lookup" initialSystem="viegaProfipress" initialSize="22" {...props} />)
 
-  it('zeigt je nach Wahl Z-Maß oder Einschubtiefe in den Kacheln, unten alle Maße des Fittings', () => {
+  it('zeigt Z-Maß und Einschubtiefe in jeder Kachel, unten alle Maße des Fittings', () => {
     const z = lookup()
-    expect(z).toContain('aria-label="Welches Maß?"')
+    expect(z).not.toContain('Welches Maß?')
     for (const value of ['Z = 26 mm', 'Z = 11 mm']) expect(z).toContain(value)
-    expect(z).not.toContain('e = 23 mm')
+    // Einschubtiefe zusätzlich in jeder Kachel, Anschlüsse einzeln benannt statt „29 / 16“
+    for (const value of ['e = 23 mm', '>Z1 = 29<', '>Z2 = 16<', '>e1 = 23<']) expect(z).toContain(value)
+    expect(z).not.toMatch(/\d+ \/ \d+/)
+    // Erst alle Einstellungen, dann nur noch Kacheln
+    expect(z.indexOf('>Größe 3<')).toBeLessThan(z.indexOf('aria-label="Bögen und T-Stücke"'))
     // Feld „Alle Maße“ mit dem ersten Fitting (Bogen 90°): Z 26, L 49, e 23, Vorgängerversion Z* 19
     expect(z).toContain('Alle Maße: Bogen 90°')
-    for (const value of ['Z = 26', 'e = 23', 'L = 49', 'Vorgängerversion: Z = 19', 'Art.-Nr. 291 518']) expect(z).toContain(value)
-    // Einschubtiefe: Bogen 90° L 49 − Z 26, Bogen 45° L 34 − Z 11
-    const e = lookup({ initialMeasure: 'e' })
-    expect(e.match(/e = 23 mm/g)?.length).toBe(2)
-    expect(e).toContain('L − Z')
+    for (const value of ['Z = 26', 'e = 23', 'L = 49', 'Vorgängerversion: Z* = 19', 'Art.-Nr. 291 518']) expect(z).toContain(value)
+    // Länge, Schlüsselweite und Höhen klein dazu, soweit angegeben; Legende erklärt die Buchstaben
+    for (const text of ['>L = 49 mm<', '>L1 = 42<', 'SW1 = ', 'H1 = ']) expect(z).toContain(text)
+    for (const text of ['Z-Maß', 'Einschubtiefe', 'Baulänge', 'Schlüsselweite', 'Höhe']) expect(z).toContain(`${text}</dd>`)
     expect(z).not.toContain('<table')
     expect(z).not.toContain('Rohr ablängen auf')
   })
@@ -136,7 +141,7 @@ describe('Rohrzuschnitt mit Z-Maßen', () => {
     // Vorauswahl: gleiches T-Stück 22 × 22 × 22 (Z 19 / 15 / 19, L 42 / 38 / 42)
     const equal = lookup({ initialFitting: 'tee' })
     expect(equal).toContain('Alle Maße: T-Stück 22 × 22 × 22')
-    expect(equal).toContain('19 / 15 / 19')
+    for (const value of ['>Z1 = 19<', '>Z2 = 15<', '>Z3 = 19<']) expect(equal).toContain(value)
     for (const value of ['Z = 19', 'Z = 15', 'e = 23', 'L = 42', 'L = 38']) expect(equal).toContain(value)
     // Profipress-T-Stück 2418, 22 × 15 × 18: Z 17 / 15 / 22, L 41 / 37 / 44
     const reduced = lookup({ initialFitting: 'tee', initialTee: ['15', '18'] })
@@ -155,7 +160,45 @@ describe('Rohrzuschnitt mit Z-Maßen', () => {
     }
     expect(html).toContain('Alle Maße: Übergangsstück mit Außengewinde')
     expect(html).toContain('Rohranschlag bis Ende des Außengewindes')
-    expect(lookup({ initialMeasure: 'e' })).not.toContain('aria-label="Verschraubungen"')
+  })
+
+  it('filtert mit Größe 2 alle Fittings: Reduzierung, Gewinde und Mitte des T-Stücks', () => {
+    const { pipes, inner, outer } = secondSizes(profipress, '22')
+    expect(pipes).toEqual(['12', '14', '15', '16', '18', '22', '28', '35', '42', '54'].filter((d) => pipes.includes(d)))
+    expect(pipes).toEqual(expect.arrayContaining(['15', '22', '28']))
+    expect(inner).toContain('Rp ½')
+    expect(outer).toContain('R ¾')
+    // 22 → 15: Reduzierungen und T-Stück, keine Gewindeteile, Bögen bleiben
+    const reduced = lookup({ initialTee: ['15', '22'] })
+    for (const text of ['>Bogen 90°', 'T-Stück 22 × 15 × 22', 'Reduziermuffe', 'Reduzierstück']) expect(reduced).toContain(text)
+    for (const group of ['Übergänge auf Gewinde', 'Wandscheiben und Winkel']) expect(reduced).not.toContain(`aria-label="${group}"`)
+    // Innengewinde ½
+    const thread = lookup({ initialTee: ['Rp ½', '22'] })
+    expect(thread).toContain('Wandscheibe')
+    expect(thread).not.toContain('Übergangsstück mit Außengewinde')
+    expect(thread).not.toContain('aria-label="Muffen und Reduzierungen"')
+  })
+
+  it('bestimmt die Einschubtiefe weiterer Fittings aus L − Z, sonst gekennzeichnet vom Bogen', () => {
+    const depths = (label: string, size: string, name: string) => {
+      const pick = extraFittings(profipress, size)
+        .find((extra) => extra.label === label)!
+        .picks.find(({ row }) => row.d.join(' × ') === name)!
+      return socketDepths(profipress, pick.fitting, pick.row)
+    }
+    // Außengewinde: L − Z ist genau die Einschubtiefe
+    expect(depths('Übergangsstück mit Außengewinde', '12', '12 × R ⅜')).toEqual([{ d: '12', depth: 17, approximate: false }])
+    // Wandscheibe: L1 50 − Z1 27
+    expect(depths('Wandscheibe', '22', '22 × Rp ½')).toEqual([{ d: '22', depth: 23, approximate: false }])
+    // Innengewinde: L − Z enthält die Gewindelänge, daher vom Bogen
+    expect(depths('Übergangsstück mit Innengewinde', '22', '22 × Rp ½')).toEqual([{ d: '22', depth: 23, approximate: true }])
+    // Verschraubung: L − Z = 47 mm ist gerundet, 23,5 mm je Seite wäre falsch genau
+    expect(depths('Verschraubung', '22', '22 × 22')).toEqual([{ d: '22', depth: 23, approximate: true }])
+    // Reduziermuffe mit zwei Größen
+    expect(depths('Reduziermuffe', '22', '22 × 15').map(({ d, approximate }) => [d, approximate])).toEqual([
+      ['22', true],
+      ['15', true],
+    ])
   })
 
   it('deutet Z der geraden Fittings richtig: L − Z ist die Summe der Einschubtiefen', () => {

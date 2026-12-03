@@ -15,7 +15,9 @@ import {
   TileGrid,
   type SketchElement,
   type SketchLeg,
+  type SketchMeasure,
   type SketchTile,
+  type TileValue,
 } from './PipeCutSketch'
 import {
   elbowAngles,
@@ -29,9 +31,12 @@ import {
   isFrontElement,
   isTeeElement,
   isThread,
+  otherSize,
   pipeCutLength,
   pipeCutRefText,
+  secondSizes,
   sizeText,
+  socketDepths,
   systemSizes,
   teeLegOptions,
   teesFrom,
@@ -138,15 +143,8 @@ const numberText = (value: number) => {
   return formatNumber(rounded, Number.isInteger(rounded) ? 0 : 1)
 }
 
-const TEE_LEG_NAMES = ['Durchgang d1', 'Abzweig d2', 'Durchgang d3'] as const
+const TEE_LEG_NAMES = ['Durchgang d1', 'Mitte d2', 'Durchgang d3'] as const
 const TEE_KEY = 'tee'
-
-/** Was in den Kacheln von „Maße nachschlagen“ steht */
-export type LookupMeasure = 'z' | 'e'
-
-/** Z-Maß oder Einschubtiefe (L − Z) eines Anschlusses; undefined, wenn die Quelle kein L nennt */
-const legValue = (row: PipeCutRow, leg: number, measure: LookupMeasure): number | undefined =>
-  measure === 'z' ? row.z[leg] : row.l ? row.l[leg]! - row.z[leg]! : undefined
 
 /** Großes Feld mit Skizze und allen Maßen eines Anschlusses */
 function LegValues({
@@ -181,7 +179,7 @@ function LegValues({
       )}
       {previous !== undefined && previous !== z && (
         <span className="block text-sm">
-          {system.previousLabel}: Z = {numberText(previous)}
+          {system.previousLabel}: Z* = {numberText(previous)}
         </span>
       )}
     </li>
@@ -205,7 +203,7 @@ function extraMeaning(fitting: PipeCutFitting): string {
   return `Z = ${z}, L = Gesamtlänge`
 }
 
-function ExtraSketch({ fitting, measure = 'z', className }: { fitting: PipeCutFitting; measure?: 'z' | 'all'; className: string }) {
+function ExtraSketch({ fitting, measure, className }: { fitting: PipeCutFitting; measure: SketchMeasure; className: string }) {
   return fitting.type === 'angle' ? (
     <AngleSketch flange={fitting.label === 'Wandscheibe'} measure={measure} className={className} />
   ) : (
@@ -221,49 +219,62 @@ const EXTRA_LABELS = {
   H2: 'Höhe H2',
 } as const
 
+/** Buchstaben in den Kacheln */
+const LOOKUP_LEGEND = [
+  { letter: 'Z', text: 'Z-Maß', color: 'text-accent' },
+  { letter: 'e', text: 'Einschubtiefe', color: 'text-ink' },
+  { letter: 'L', text: 'Baulänge', color: 'text-muted' },
+  { letter: 'SW', text: 'Schlüsselweite', color: 'text-muted' },
+  { letter: 'H', text: 'Höhe', color: 'text-muted' },
+]
+
 function ZLookup({
   tool,
   system,
   size,
   initialTee,
-  initialMeasure = 'z',
   initialFitting,
+  children,
 }: {
   tool: PipeCutTool
   system: PipeCutSystem
   size: string
+  /** Größenauswahl, steht als erste der Einstellungen */
+  children: ReactNode
   /** Vorauswahl Abzweig d2 und Durchgang d3 */
   initialTee?: [string, string]
-  initialMeasure?: LookupMeasure
   /** Vorauswahl für das Feld „Alle Maße“, z. B. „elbow:90“ oder „tee“ */
   initialFitting?: string
 }) {
   const id = useId()
-  const [measure, setMeasure] = useState<LookupMeasure>(initialMeasure)
   const elbows = endChoices(system, size).flatMap((choice) => {
     if (choice.kind !== 'elbow') return []
     const pick = elbowPick(system, size, choice.angle!)
     return pick ? [{ key: choice.key, label: choice.label, angle: choice.angle!, pick }] : []
   })
 
-  // T-Stück: d1 = gewählte Abmessung, d2 und d3 frei wählbar unter den vorhandenen Kombinationen
-  const [chosenBranch, setBranch] = useState(initialTee?.[0])
-  const [chosenOutlet, setOutlet] = useState(initialTee?.[1])
+  // Größe 2: zweiter Anschluss (Mitte des T-Stücks, anderes Ende von Reduzierung, Übergang …); undefined = beliebig.
+  // Größe 3: zweiter Durchgang des T-Stücks
+  const [chosenSecond, setSecond] = useState(initialTee?.[0])
+  const [chosenThird, setThird] = useState(initialTee?.[1])
+  const seconds = secondSizes(system, size)
+  const second = [...seconds.pipes, ...seconds.inner, ...seconds.outer].find((d) => d === chosenSecond)
   const tees = teesFrom(system, size)
   const branches = [...new Set(tees.map((tee) => tee.row.d[TEE_BRANCH]!))]
-  const branch = branches.find((d) => d === chosenBranch) ?? branches.find((d) => d === size) ?? branches[0]
-  const outlets = [...new Set(tees.filter((tee) => tee.row.d[TEE_BRANCH] === branch).map((tee) => tee.row.d[TEE_RUN_B]!))]
-  const outlet = outlets.find((d) => d === chosenOutlet) ?? outlets.find((d) => d === size) ?? outlets[0]
-  const tee = tees.find((candidate) => candidate.row.d[TEE_BRANCH] === branch && candidate.row.d[TEE_RUN_B] === outlet)
+  const branch = second ?? branches.find((d) => d === size) ?? branches[0]
+  const thirds = [...new Set(tees.filter((tee) => tee.row.d[TEE_BRANCH] === branch).map((tee) => tee.row.d[TEE_RUN_B]!))]
+  const third = thirds.find((d) => d === chosenThird) ?? thirds.find((d) => d === size) ?? thirds[0]
+  const tee = tees.find((candidate) => candidate.row.d[TEE_BRANCH] === branch && candidate.row.d[TEE_RUN_B] === third)
   const teeName = tee ? `T-Stück ${tee.row.d.join(' × ')}${system.sizeUnit === 'inch' ? '″' : ''}` : ''
 
   // Muffen, Übergänge, Verschraubungen …: je Bezeichnung eine Kachel, die Ausführung wählt man im Feld „Alle Maße“
   const [chosenExtra, setExtra] = useState<string>()
-  const extras = (measure === 'z' ? extraFittings(system, size) : []).map((extra) => ({
-    ...extra,
-    key: `extra:${extra.label}`,
-    pick: extra.picks.find((pick) => pick.key === chosenExtra) ?? extra.picks[0]!,
-  }))
+  const extras = extraFittings(system, size).flatMap((extra) => {
+    // Mit gewählter Größe 2 nur Fittings, die es so gibt
+    const picks = extra.picks.filter(({ row }) => second === undefined || otherSize(row, size) === second)
+    const pick = picks.find((candidate) => candidate.key === chosenExtra) ?? picks[0]
+    return pick ? [{ ...extra, picks, key: `extra:${extra.label}`, pick }] : []
+  })
   const extraGroups = [...new Set(extras.map((extra) => extra.group))]
   const inch = system.sizeUnit === 'inch' ? '″' : ''
   const extraName = (row: PipeCutRow) => row.d.map((d) => (isThread(d) ? d : `${d}${inch}`)).join(' × ')
@@ -274,23 +285,55 @@ function ZLookup({
   const detailElbow = elbows.find((elbow) => elbow.key === fitting)
   const detailExtra = extras.find((extra) => extra.key === fitting)
 
-  const symbol = measure === 'z' ? 'Z' : 'e'
-  const valueText = (value: number | undefined) => (value === undefined ? 'keine Angabe' : mmText(value))
+  /** Eine Zeile je Anschluss: Z-Maß und Einschubtiefe */
+  const legValues = (row: PipeCutRow): TileValue[] =>
+    row.z.map((z, leg) => {
+      const suffix = row.z.length > 1 ? String(leg + 1) : ''
+      const text = row.z.length > 1 ? numberText : mmText
+      return {
+        size: row.z.length > 1 ? sizeText(system, row.d[leg]!) : undefined,
+        z: `Z${suffix} = ${text(z)}`,
+        // Auf der Gewindeseite gibt es keine Einschubtiefe
+        e: row.l && !isThread(row.d[leg]!) ? `e${suffix} = ${text(row.l[leg]! - z)}` : undefined,
+        more: row.l ? `L${suffix} = ${text(row.l[leg]!)}` : undefined,
+      }
+    })
+  const depthTexts = (fitting: PipeCutFitting, row: PipeCutRow) =>
+    socketDepths(system, fitting, row).map(({ d, depth, approximate }) => {
+      const name = row.d.every((other) => other === d || isThread(other)) ? 'e' : `e (${sizeText(system, d)})`
+      return `${name} ${approximate ? '≈' : '='} ${mmText(depth)}`
+    })
+  /** Schlüsselweiten und Höhen, soweit der Hersteller sie angibt, z. B. „SW1 = 24 · SW2 = 30“ */
+  const extraText = (row: PipeCutRow) =>
+    Object.entries(row.extra ?? {})
+      .map(([name, value]) => `${name} = ${numberText(value)}`)
+      .join(' · ')
+  const extraValues = (fitting: PipeCutFitting, row: PipeCutRow): TileValue[] => {
+    if (fitting.type === 'angle') return legValues(row)
+    const z = `Z = ${mmText(row.z[0]!)}`
+    const more = row.l ? `L = ${mmText(row.l[0]!)}` : undefined
+    const depths = socketDepths(system, fitting, row).map(({ d, depth, approximate }) => ({
+      size: row.d.every((other) => other === d || isThread(other)) ? undefined : sizeText(system, d),
+      e: `e ${approximate ? '≈' : '='} ${mmText(depth)}`,
+    }))
+    // Eine Tiefe ohne Größenangabe steht direkt beim Z-Maß
+    return depths.length === 1 && !depths[0]!.size ? [{ z, e: depths[0]!.e, more }] : [{ z, more }, ...depths]
+  }
   const tiles: SketchTile[] = [
     ...elbows.map((elbow) => ({
       key: elbow.key,
       label: elbow.label,
-      value: `${symbol} = ${valueText(legValue(elbow.pick.row, 0, measure))}`,
-      sketch: <FittingSketch angle={elbow.angle} measure={measure} className="h-24 w-full max-w-44" />,
+      values: legValues(elbow.pick.row),
+      sketch: <FittingSketch angle={elbow.angle} measure="ze" className="h-24 w-full max-w-44" />,
     })),
     ...(tee
       ? [
           {
             key: TEE_KEY,
             label: teeName,
-            value: tee.row.d.map((_, leg) => numberText(legValue(tee.row, leg, measure) ?? Number.NaN)).join(' / '),
-            note: `${symbol}1 / ${symbol}2 / ${symbol}3 in mm`,
-            sketch: <TeeSketch measure={measure} className="h-24 w-full max-w-44" />,
+            values: legValues(tee.row),
+            note: extraText(tee.row),
+            sketch: <TeeSketch measure="ze" className="h-24 w-full max-w-44" />,
           },
         ]
       : []),
@@ -302,65 +345,60 @@ function ZLookup({
   ]
   const refs = [...new Set(usedRefs.map((ref) => pipeCutRefText(tool, ref)))]
   const hasPrevious = elbows.some((elbow) => elbow.pick.row.zPrevious) || Boolean(tee?.row.zPrevious)
-  const selectField = (key: string, label: string, value: string | undefined, options: string[], onChange: (value: string) => void) => (
-    <div>
-      <label htmlFor={`${id}-${key}`} className="block font-semibold">
-        {label}
-      </label>
-      <select
-        id={`${id}-${key}`}
-        value={value}
-        onChange={(event) => onChange(event.target.value)}
-        className={`${fieldBase} mt-1 w-full`}
-      >
-        {options.map((option) => (
-          <option key={option} value={option}>
-            {sizeText(system, option)}
-          </option>
-        ))}
-      </select>
-    </div>
-  )
+  const sizeOptions = (options: string[]) =>
+    options.map((option) => (
+      <option key={option} value={option}>
+        {sizeText(system, option)}
+      </option>
+    ))
   const meta = (row: PipeCutRow, model?: string) =>
     [model, row.article && `Art.-Nr. ${row.article}`].filter(Boolean).join(', ')
 
   return (
     <section aria-label="Maße" className="mt-6">
-      <SelectionBar
-        bar={{
-          key: 'measure',
-          name: 'Welches Maß?',
-          options: [
-            { key: 'z', label: 'Z-Maß', note: 'Mitte bis Rohranschlag' },
-            { key: 'e', label: 'Einschubtiefe', note: 'Vorderkante bis Rohranschlag' },
-          ],
-        }}
-        selected={measure}
-        onSelect={(key) => setMeasure(key as LookupMeasure)}
-      />
+      {/* Alle Einstellungen oben, danach nur noch Kacheln */}
+      <div className="grid gap-3 rounded-2xl border-2 border-line bg-surface p-3 sm:grid-cols-3">
+        {children}
+        <SelectField
+          id={`${id}-second`}
+          label="Größe 2"
+          hint="Abgang, Reduzierung, Gewinde"
+          value={second ?? ''}
+          onChange={(value) => {
+            setSecond(value || undefined)
+            setThird(undefined)
+          }}
+        >
+          <option value="">beliebig</option>
+          {(
+            [
+              ['Rohr', seconds.pipes],
+              ['Innengewinde', seconds.inner],
+              ['Außengewinde', seconds.outer],
+            ] as const
+          ).map(([group, options]) => options.length > 0 && <optgroup key={group} label={group}>{sizeOptions(options)}</optgroup>)}
+        </SelectField>
+        <SelectField id={`${id}-third`} label="Größe 3" hint="T-Stück, 2. Durchgang" value={third ?? ''} onChange={setThird}>
+          {thirds.length > 0 ? sizeOptions(thirds) : <option value="">–</option>}
+        </SelectField>
+      </div>
 
       <h3 className="mt-6 text-xl font-bold">
-        {measure === 'z' ? 'Z-Maße' : 'Einschubtiefen'} {system.manufacturer} {system.label}, {sizeText(system, size)}
+        {system.manufacturer} {system.label}, {sizeText(system, size)}
       </h3>
-      <TileGrid name="Fittings" tiles={tiles} selected={fitting ?? ''} onSelect={setFitting} />
-
-      {tees.length > 0 && (
-        <div className="mt-4">
-          <p className="font-semibold">T-Stück</p>
-          <p className="text-sm text-muted">Durchgang d1 = {sizeText(system, size)}; Abzweig und zweiten Durchgang wählen</p>
-          <div className="mt-1 grid grid-cols-2 gap-2">
-            {selectField('branch', 'Abzweig d2', branch, branches, (value) => {
-              setBranch(value)
-              setOutlet(undefined)
-              setFitting(TEE_KEY)
-            })}
-            {selectField('outlet', 'Durchgang d3', outlet, outlets, (value) => {
-              setOutlet(value)
-              setFitting(TEE_KEY)
-            })}
-          </div>
-        </div>
-      )}
+      <div className="mt-2 rounded-2xl border-2 border-line bg-surface p-3">
+        <dl aria-label="Legende" className="grid grid-cols-2 gap-x-4 gap-y-2 sm:grid-cols-3">
+          {LOOKUP_LEGEND.map(({ letter, text, color }) => (
+            <div key={letter} className="flex min-w-0 items-center gap-2">
+              <dt className={`flex h-8 w-9 shrink-0 items-center justify-center rounded-lg bg-raised text-sm font-bold ${color}`}>{letter}</dt>
+              <dd className="min-w-0 text-sm leading-tight">{text}</dd>
+            </div>
+          ))}
+        </dl>
+        <p className="mt-2 border-t border-line pt-2 text-sm text-muted">Werte in mm. Antippen: alle Maße unten.</p>
+      </div>
+      <h4 className="mt-3 font-semibold text-muted">Bögen und T-Stücke</h4>
+      <TileGrid name="Bögen und T-Stücke" tiles={tiles} selected={fitting ?? ''} onSelect={setFitting} />
 
       {extraGroups.map((group) => (
         <div key={group} className="mt-6">
@@ -371,12 +409,11 @@ function ZLookup({
               .filter((extra) => extra.group === group)
               .map(({ key, label, picks, pick }) => ({
                 key,
-                label,
-                value: pick.row.z.length === 1 ? `Z = ${mmText(pick.row.z[0]!)}` : pick.row.z.map(numberText).join(' / '),
-                note: [extraName(pick.row), pick.row.z.length > 1 && 'Z1 / Z2 in mm', picks.length > 1 && `${picks.length} Ausführungen`]
-                  .filter(Boolean)
-                  .join(', '),
-                sketch: <ExtraSketch fitting={pick.fitting} className="h-24 w-full max-w-44" />,
+                // Weiches Trennzeichen: Browser trennen das lange Wort sonst an falscher Stelle
+                label: label.replace('Übergangsverschraubung', 'Übergangs­verschraubung'),
+                values: extraValues(pick.fitting, pick.row),
+                note: [extraText(pick.row), extraName(pick.row), picks.length > 1 && `${picks.length} Ausführungen`].filter(Boolean).join('\n'),
+                sketch: <ExtraSketch fitting={pick.fitting} measure="ze" className="h-24 w-full max-w-44" />,
               }))}
             selected={fitting ?? ''}
             onSelect={setFitting}
@@ -384,13 +421,10 @@ function ZLookup({
         </div>
       ))}
 
-      {measure === 'e' && (
-        <p className={info}>
-          Hier stehen Bögen und T-Stücke; Muffen, Übergänge, Verschraubungen usw. stehen unter „Z-Maß“.{' '}
-          Die Herstellertabellen nennen je Anschluss das Z-Maß (Fittingmitte bis Rohranschlag) und die Baulänge L (Fittingmitte
-          bis Vorderkante). Eine eigene Spalte für die Einschubtiefe gibt es dort nicht; sie ergibt sich als L − Z.
-        </p>
-      )}
+      <p className={info}>
+        Die Einschubtiefe hat in den Herstellertabellen keine eigene Spalte, sie ergibt sich aus Baulänge L − Z-Maß. Bei „≈“ geht
+        das nicht (Innengewinde, zwei Größen in einem Fitting oder gerundete Angaben), dort steht der Wert vom Bogen 90° gleicher Größe.
+      </p>
 
       {detailExtra && (
         <section aria-label="Alle Maße" className={resultCard}>
@@ -398,21 +432,13 @@ function ZLookup({
             {system.manufacturer} {system.label}, {sizeText(system, size)}
           </p>
           <h3 className="text-xl font-bold">Alle Maße: {detailExtra.label}</h3>
-          <label htmlFor={`${id}-extra`} className="mt-2 block font-semibold">
-            Ausführung
-          </label>
-          <select
-            id={`${id}-extra`}
-            value={detailExtra.pick.key}
-            onChange={(event) => setExtra(event.target.value)}
-            className={`${fieldBase} mt-1 w-full max-w-xs`}
-          >
+          {detailExtra.picks.length > 1 && <SelectField id={`${id}-extra`} label="Ausführung" value={detailExtra.pick.key} onChange={setExtra}>
             {detailExtra.picks.map((pick) => (
               <option key={pick.key} value={pick.key}>
                 {extraName(pick.row)}
               </option>
             ))}
-          </select>
+          </SelectField>}
           <ExtraSketch fitting={detailExtra.pick.fitting} measure="all" className="mx-auto mt-3 h-48 w-full max-w-96" />
           <ul className="mt-2 grid grid-cols-2 gap-2 text-center">
             {detailExtra.pick.row.z.map((z, index, all) => {
@@ -431,12 +457,17 @@ function ZLookup({
                   )}
                   {zPrevious && zPrevious[index] !== z && (
                     <span className="block text-sm">
-                      {system.previousLabel}: Z{suffix} = {numberText(zPrevious[index]!)}
+                      {system.previousLabel}: Z{suffix}* = {numberText(zPrevious[index]!)}
                     </span>
                   )}
                 </li>
               )
             })}
+            {depthTexts(detailExtra.pick.fitting, detailExtra.pick.row).map((text) => (
+              <li key={text} className="rounded-lg bg-raised p-2 text-lg font-bold">
+                {text}
+              </li>
+            ))}
             {Object.entries(detailExtra.pick.row.extra ?? {}).map(([name, value]) => (
               <li key={name} className="rounded-lg bg-raised p-2">
                 {EXTRA_LABELS[name as keyof typeof EXTRA_LABELS]} = {numberText(value)}
@@ -585,12 +616,16 @@ function elementText(element: ResolvedElement): string {
 function SelectField({
   id,
   label,
+  hint,
   value,
   onChange,
   children,
 }: {
   id: string
+  /** Kurz halten, damit sie einzeilig bleibt; Beispiele gehören in hint */
   label: string
+  /** Kleine Zeile unter der Auswahl */
+  hint?: string
   value: string | number | undefined
   onChange: (value: string) => void
   children: ReactNode
@@ -600,9 +635,20 @@ function SelectField({
       <label htmlFor={id} className="block text-sm font-semibold text-muted">
         {label}
       </label>
-      <select id={id} value={value} onChange={(event) => onChange(event.target.value)} className={`${fieldBase} mt-1 w-full`}>
+      <select
+        id={id}
+        value={value}
+        aria-describedby={hint ? `${id}-hint` : undefined}
+        onChange={(event) => onChange(event.target.value)}
+        className={`${fieldBase} mt-1 w-full`}
+      >
         {children}
       </select>
+      {hint && (
+        <p id={`${id}-hint`} className="mt-1 text-sm leading-tight text-muted">
+          {hint}
+        </p>
+      )}
     </div>
   )
 }
@@ -789,7 +835,7 @@ function ElementInputs({
         )}
         {currentTee && (
           <>
-            <SelectField id={`${id}-tee`} label="Größe (Durchgang × Mitte × Durchgang)" value={currentTee.key} onChange={selectTee}>
+            <SelectField id={`${id}-tee`} label="T-Stück-Größe" hint="Durchgang × Mitte × Durchgang" value={currentTee.key} onChange={selectTee}>
               {groups.map((group) => (
                 <optgroup key={group} label={group}>
                   {tees
@@ -1033,7 +1079,6 @@ export function PipeCut({
   initialSize,
   initialCalc,
   initialTee,
-  initialMeasure,
   initialFitting,
 }: {
   tool: PipeCutTool
@@ -1043,8 +1088,6 @@ export function PipeCut({
   initialCalc?: Partial<CalcState>
   /** Maße nachschlagen: Vorauswahl Abzweig d2 und Durchgang d3 des T-Stücks */
   initialTee?: [string, string]
-  /** Maße nachschlagen: Z-Maß oder Einschubtiefe in den Kacheln */
-  initialMeasure?: LookupMeasure
   /** Maße nachschlagen: Fitting im Feld „Alle Maße“, z. B. „elbow:90“ oder „tee“ */
   initialFitting?: string
 }) {
@@ -1106,33 +1149,22 @@ export function PipeCut({
         )}
       </div>
 
-      {mode === 'lookup' && <div className="mt-3">
-        <label htmlFor={`${id}-size`} className="block font-semibold">
-          {system.sizeUnit === 'inch' ? 'Abmessung (Zoll)' : 'Abmessung (Außendurchmesser)'}
-        </label>
-        <select
-          id={`${id}-size`}
-          value={size}
-          onChange={(event) => setSize(event.target.value)}
-          className={`${fieldBase} mt-1 w-full max-w-xs`}
-        >
-          {sizes.map((candidate) => (
-            <option key={candidate} value={candidate}>
-              {sizeText(system, candidate)}
-            </option>
-          ))}
-        </select>
-      </div>}
-
       {mode === 'lookup' ? (
         <ZLookup
           tool={tool}
           system={system}
           size={size}
           initialTee={initialTee}
-          initialMeasure={initialMeasure}
           initialFitting={initialFitting}
-        />
+        >
+          <SelectField id={`${id}-size`} label="Größe 1" hint="Rohr" value={size} onChange={setSize}>
+            {sizes.map((candidate) => (
+              <option key={candidate} value={candidate}>
+                {sizeText(system, candidate)}
+              </option>
+            ))}
+          </SelectField>
+        </ZLookup>
       ) : (
         <Calculator tool={tool} system={system} size={size} sizes={sizes} onSize={setSize} state={calc} onChange={setCalc} />
       )}

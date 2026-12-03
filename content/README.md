@@ -694,8 +694,10 @@ nicht wählbar ist, und Bauteile ohne Angaben (je Regelwerk) und ohne TODO.
 **Zuschnitt-Tools** (`"kind": "pipeCut"`): Oben die Wahl „Maße nachschlagen“ oder „Rohrlänge berechnen“. Beispiel:
 Rohrzuschnitt mit Z-Maßen.
 
-- **Maße nachschlagen:** Z-Maß oder Einschubtiefe (L − Z) wählen, darunter je Fitting eine Kachel mit Skizze; beim
-  T-Stück sind Abzweig d2 und zweiter Durchgang d3 wählbar (auch Gewinde). Ganz unten das Feld „Alle Maße“.
+- **Maße nachschlagen:** Oben alle Einstellungen: Größe 1 (Rohr), Größe 2 (Mitte des T-Stücks, Reduzierung oder Gewinde;
+  „beliebig“ zeigt alle Fittings, sonst nur passende) und Größe 3 (zweiter Durchgang des T-Stücks), darunter
+  je Fitting eine Kachel mit Skizze, Z-Maß, Baulänge, Schlüsselweite und Einschubtiefe (L − Z; „≈“ = vom Bogen 90° gleicher Größe, siehe
+  `socketDepths`). Ganz unten das Feld „Alle Maße“.
 - **Rohrlänge berechnen:** Anfangselement (Mitte Bogen, Mitte T-Stück, Anschlag, Vorderkante Bogen, Vorderkante T-Stück)
   mit Größe, Gradzahl, T-Stück und Abgang, Zwischenelement (gemessene Länge, vorbelegt cm, und ob bis zur Wand gemessen
   wurde), Endelement. Darunter die Skizze (nur Buchstaben) mit Legende und das Ergebnis (L Länge, x Rohr, a Wandabstand,

@@ -158,6 +158,30 @@ export function extraFittings(system: PipeCutSystem, size: string): ExtraFitting
   }))
 }
 
+const FRACTIONS: Record<string, number> = { '⅛': 0.125, '¼': 0.25, '⅜': 0.375, '½': 0.5, '⅝': 0.625, '¾': 0.75 }
+
+/** Zahlenwert zum Sortieren, z. B. „76,1“, „1 ¼“ oder „Rp ½“ */
+const sizeValue = (size: string) =>
+  Number(size.replace(',', '.').match(/\d+(\.\d+)?/)?.[0] ?? 0) + [...size].reduce((sum, char) => sum + (FRACTIONS[char] ?? 0), 0)
+
+/** Abmessung am anderen Ende eines Fittings mit zwei Anschlüssen */
+export const otherSize = (row: PipeCutRow, size: string): string => (row.d[0] === size ? row.d[1]! : row.d[0]!)
+
+/** Mögliche zweite Größen zu dieser Größe: Mitte der T-Stücke und anderes Ende der weiteren Fittings, aufsteigend */
+export function secondSizes(system: PipeCutSystem, size: string): { pipes: string[]; inner: string[]; outer: string[] } {
+  const all = [
+    ...new Set([
+      ...teesFrom(system, size).map(({ row }) => row.d[TEE_BRANCH]!),
+      ...extraFittings(system, size).flatMap(({ picks }) => picks.map(({ row }) => otherSize(row, size))),
+    ]),
+  ].sort((a, b) => sizeValue(a) - sizeValue(b))
+  return {
+    pipes: all.filter((d) => !isThread(d)),
+    inner: all.filter((d) => d.startsWith('Rp ')),
+    outer: all.filter((d) => d.startsWith('R ')),
+  }
+}
+
 /** Was an einem Ende sitzt */
 export type EndKind = 'none' | 'elbow' | 'teeRun' | 'teeBranch'
 
@@ -315,6 +339,38 @@ export interface CutEnd {
 /** Einstecktiefe L − Z des Anschlusses, wenn die Quelle L nennt */
 export const insertionDepth = (pick: FittingPick): number | undefined =>
   pick.row.l ? Math.round((pick.row.l[pick.leg]! - pick.row.z[pick.leg]!) * 10) / 10 : undefined
+
+/** Einschubtiefe an einem Pressanschluss eines geraden Fittings oder Winkels */
+export interface SocketDepth {
+  /** Abmessung des Anschlusses */
+  d: string
+  depth: number
+  /** true: nicht aus L − Z dieser Zeile bestimmbar, sondern vom Bogen 90° gleicher Größe übernommen */
+  approximate: boolean
+}
+
+/** Einschubtiefen der Pressanschlüsse; Gewinde und Einsteckenden haben keine */
+export function socketDepths(system: PipeCutSystem, fitting: PipeCutFitting, row: PipeCutRow): SocketDepth[] {
+  if (!row.l || !fitting.ends) return []
+  const total = Math.round((row.l[0]! - row.z[0]!) * 10) / 10
+  const sockets = row.d.filter((_, index) => fitting.ends![index] === 'press')
+  const exact = (d: string, depth: number): SocketDepth => ({ d, depth, approximate: false })
+  const threadInside = fitting.type === 'inline' && fitting.ends.includes('female')
+  if (!threadInside) {
+    if (sockets.length === 1) return [exact(sockets[0]!, total)]
+    // Halbe Millimeter entstehen nur, weil der Hersteller L und Z einzeln rundet
+    if (sockets.length === 2 && sockets[0] === sockets[1] && Number.isInteger(total / 2)) return [exact(sockets[0]!, total / 2)]
+  }
+  // L − Z enthält hier zwei verschiedene Tiefen bzw. die Gewindelänge: vom Bogen übernehmen, wenn es zur Summe passt
+  const depths = sockets.map((d) => {
+    const elbow = elbowPick(system, d, 90)
+    return elbow ? insertionDepth(elbow) : undefined
+  })
+  if (depths.some((depth) => depth === undefined)) return []
+  const rest = total - depths.reduce<number>((sum, depth) => sum + depth!, 0)
+  if (threadInside ? rest <= 0 : Math.abs(rest) > 2) return []
+  return [...new Set(sockets)].map((d) => ({ d, depth: depths[sockets.indexOf(d)]!, approximate: true }))
+}
 
 export const endZ = (end: CutEnd): number => (end.pick && !end.front ? end.pick.row.z[end.pick.leg]! : 0)
 export const endZPrevious = (end: CutEnd): number | undefined =>

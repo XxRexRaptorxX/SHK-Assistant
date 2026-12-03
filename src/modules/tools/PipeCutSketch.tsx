@@ -22,8 +22,8 @@ function Dimension({ x1, x2, y, label, labelY }: { x1: number; x2: number; y: nu
 
 // ---------- Einzelnes Fitting (Maße nachschlagen) ----------
 
-/** Welche Maße eine Fittingskizze bemaßt: Z-Maß, Einschubtiefe e oder alles (Z, e und L) */
-export type SketchMeasure = 'z' | 'e' | 'all'
+/** Welche Maße eine Fittingskizze bemaßt: Z-Maß, Einschubtiefe e, beide oder alles (Z, e und L) */
+export type SketchMeasure = 'z' | 'e' | 'ze' | 'all'
 
 const W = 120
 const CX = 42
@@ -173,7 +173,9 @@ export function InlineSketch({
   const y = 32
   const all = measure === 'all'
   const left = ends[0] === 'spigot' ? 28 : 38
-  const right = ends[1] === 'male' ? 132 : 122
+  const showZ = measure !== 'e'
+  const showE = measure !== 'z'
+  const right = 122
   const bodyRight = ends[1] === 'male' ? 104 : right
   const z1 = ends[0] === 'spigot' ? left : 58
   const z2 = ends[1] === 'male' ? right : 102
@@ -187,14 +189,16 @@ export function InlineSketch({
       {ends[0] === 'press' && <line x1={4} y1={y} x2={z1} y2={y} stroke={ACCENT} strokeWidth={7} />}
       {ends[1] === 'press' && <line x1={z2} y1={y} x2={156} y2={y} stroke={ACCENT} strokeWidth={7} />}
       {ends[1] === 'male' && <ThreadBar x1={bodyRight} x2={right} y={y} />}
-      {ends[1] === 'female' && <ThreadBar x1={z2} x2={156} y={y} />}
+      {ends[1] === 'female' && <ThreadBar x1={z2} x2={right + 8} y={y} />}
       <g stroke="currentColor" strokeWidth={1}>
         <line x1={z1} y1={y + 8} x2={z1} y2={62} />
         <line x1={z2} y1={y + 8} x2={z2} y2={62} />
-        {all && <line x1={left} y1={y + 8} x2={left} y2={84} />}
-        {all && <line x1={right} y1={y + 8} x2={right} y2={84} />}
+        {(all || (showE && ends[0] === 'press')) && <line x1={left} y1={y + 8} x2={left} y2={all ? 84 : 62} />}
+        {(all || (showE && ends[1] === 'press')) && <line x1={right} y1={y + 8} x2={right} y2={all ? 84 : 62} />}
       </g>
-      <Dimension x1={z1} x2={z2} y={58} label="Z" labelY={54} />
+      {showZ && <Dimension x1={z1} x2={z2} y={58} label="Z" labelY={54} />}
+      {showE && ends[0] === 'press' && <Dimension x1={left} x2={z1} y={58} label="e" labelY={54} />}
+      {showE && ends[1] === 'press' && <Dimension x1={z2} x2={right} y={58} label="e" labelY={54} />}
       {all && <Dimension x1={left} x2={right} y={80} label="L" labelY={76} />}
     </svg>
   )
@@ -211,24 +215,27 @@ export function AngleSketch({
   className?: string
 }) {
   const all = measure === 'all'
+  const showZ = measure !== 'e'
+  const showE = measure !== 'z'
   return (
-    <svg viewBox={all ? '0 -16 160 116' : '20 0 130 100'} className={className} aria-hidden="true" focusable="false">
+    <svg viewBox={all ? '0 -16 140 116' : '20 0 110 100'} className={className} aria-hidden="true" focusable="false">
       <path d="M 110 34 L 74 34 L 74 74" {...BODY} />
-      <path d="M 66 34 L 146 34 M 74 26 L 74 98" {...CENTER} />
+      <path d="M 66 34 L 124 34 M 74 26 L 74 98" {...CENTER} />
       {flange && <line x1={64} y1={16} x2={64} y2={52} stroke="currentColor" strokeWidth={4} strokeOpacity={0.7} />}
       <line x1={74} y1={56} x2={74} y2={98} stroke={ACCENT} strokeWidth={7} />
-      <ThreadBar x1={94} x2={142} y={34} />
+      <ThreadBar x1={94} x2={118} y={34} />
       <g stroke="currentColor" strokeWidth={1}>
         <line x1={36} y1={34} x2={60} y2={34} />
         <line x1={36} y1={56} x2={66} y2={56} />
         <line x1={74} y1={all ? -4 : 12} x2={74} y2={24} />
         <line x1={94} y1={12} x2={94} y2={26} />
         {all && <line x1={10} y1={34} x2={36} y2={34} />}
-        {all && <line x1={10} y1={74} x2={66} y2={74} />}
+        {(all || showE) && <line x1={all ? 10 : 36} y1={74} x2={66} y2={74} />}
         {all && <line x1={110} y1={-4} x2={110} y2={26} />}
       </g>
-      <VerticalDimension x={40} y1={34} y2={56} label="Z1" />
-      <Dimension x1={74} x2={94} y={16} label="Z2" labelY={12} />
+      {showZ && <VerticalDimension x={40} y1={34} y2={56} label="Z1" />}
+      {showE && <VerticalDimension x={40} y1={56} y2={74} label="e1" />}
+      {showZ && <Dimension x1={74} x2={94} y={16} label="Z2" labelY={12} />}
       {all && <VerticalDimension x={14} y1={34} y2={74} label="L1" />}
       {all && <Dimension x1={74} x2={110} y={0} label="L2" labelY={-4} />}
     </svg>
@@ -497,11 +504,21 @@ export function CutSketch({
 
 // ---------- Kacheln ----------
 
+export interface TileValue {
+  size?: string
+  /** z. B. „Z1 = 29 mm“ (Akzentfarbe) */
+  z?: string
+  /** z. B. „e1 = 23 mm“ (Textfarbe) */
+  e?: string
+  /** Weitere Maße, kleiner, z. B. „L1 = 42“ */
+  more?: string
+}
+
 export interface SketchTile {
   key: string
   label: string
-  /** Großer Wert unter der Beschriftung, z. B. „Z = 26 mm“ */
-  value?: string
+  /** Maße unter der Beschriftung, eine Zeile je Anschluss; size nur, wenn es mehrere Anschlüsse gibt */
+  values?: TileValue[]
   /** Kleine Zeile darunter, z. B. „Mitte bis Mitte“ */
   note?: string
   sketch: ReactNode
@@ -530,14 +547,30 @@ export function TileGrid({
               type="button"
               aria-pressed={active}
               onClick={() => onSelect(tile.key)}
-              className={`flex flex-col items-center rounded-xl border-2 p-2 text-center leading-tight ${
+              className={`flex min-w-0 flex-col items-center rounded-xl border-2 p-2 text-center leading-tight ${
                 active ? 'border-accent bg-raised ring-2 ring-accent' : 'border-line bg-surface'
               }`}
             >
               {tile.sketch}
-              <span className="mt-1 block text-base font-bold">{tile.label}</span>
-              {tile.value && <span className="block text-2xl font-bold text-accent">{tile.value}</span>}
-              {tile.note && <span className="block text-sm text-muted">{tile.note}</span>}
+              <span lang="de" className="mt-1 block w-full text-base font-bold hyphens-auto [overflow-wrap:anywhere]">
+                {tile.label}
+              </span>
+              {tile.values && (
+                <span className="mt-1 block w-full divide-y divide-line">
+                  {tile.values.map((value, index) => (
+                    <span key={index} className="block py-1">
+                      {value.size && <span className="block text-sm text-muted">{value.size}</span>}
+                      {/* Mehrere Anschlüsse: Z und e nebeneinander, sonst untereinander */}
+                      <span className={`flex flex-wrap justify-center gap-x-3 font-bold ${value.size ? 'text-base' : 'flex-col text-lg'}`}>
+                        {value.z && <span className="text-accent">{value.z}</span>}
+                        {value.e && <span className="text-ink">{value.e}</span>}
+                      </span>
+                      {value.more && <span className="block text-sm text-muted">{value.more}</span>}
+                    </span>
+                  ))}
+                </span>
+              )}
+              {tile.note && <span className="block text-sm whitespace-pre-line text-muted">{tile.note}</span>}
             </button>
           )
         })}
