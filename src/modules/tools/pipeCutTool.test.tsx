@@ -72,6 +72,11 @@ describe('Rohrzuschnitt mit Z-Maßen', () => {
     expect(teePicks(profipress, '22', 'teeRun')[0]!.row.z).toEqual([19, 15, 19])
     // Geberit Mapress Edelstahl Bogen 90° d22 (30104): Z 2,6 cm
     expect(elbowPick(system('geberitMapressEdelstahl'), '22', 90)!.row).toMatchObject({ z: [26], article: '30104' })
+    // Uponor S-Press PLUS Winkel 90° 20-20 (1070524): z1 16 mm, l1 37,3 mm
+    expect(elbowPick(system('uponorSPressPlus'), '20', 90)!.row).toMatchObject({ z: [16], l: [37.3], article: '1070524' })
+    // VSH XPress Edelstahl Bogen 90° R2708, d 22 (6190228): z 30 mm, l 51 mm; Kupfer 7002A, d 22: z 26 mm, l 47 mm
+    expect(elbowPick(system('vshEdelstahl'), '22', 90)!.row).toMatchObject({ z: [30], l: [51], article: '6190228' })
+    expect(elbowPick(system('vshKupfer'), '22', 90)!.row).toMatchObject({ z: [26], l: [47] })
   })
 
   it('rechnet Mittenmaß minus Z-Maße und Wandabstände', () => {
