@@ -10,6 +10,7 @@ import {
   insertionDepth,
   isThread,
   pipeCutLength,
+  offsetCutLength,
   resolvePipeCutTool,
   secondSizes,
   socketDepths,
@@ -213,6 +214,31 @@ describe('Rohrzuschnitt mit Z-Maßen', () => {
     }
     expect(html).toContain('Alle Maße: Übergangsstück mit Außengewinde')
     expect(html).toContain('Rohranschlag bis Ende des Außengewindes')
+  })
+
+  it('rechnet den Versprung mit zwei Bögen (45° oder 90°), wahlweise ab Wand gemessen', () => {
+    const pick = elbowPick(profipress, '22', 45)!
+    // Profipress-Bogen 45° d22: Z = 11; Versatz 200 → Schräge 200 × √2 = 282,84, Rohr 282,84 − 2 × 11
+    const plain = offsetCutLength(200, 0, 45, [pick, pick])
+    expect(plain.diagonal).toBeCloseTo(282.84, 2)
+    expect(plain.length).toBeCloseTo(260.84, 2)
+    // Ab Wand: 500 bis zur vorhandenen Leitung, neue Leitung 300 von der Wand → gleicher Versatz
+    expect(offsetCutLength(500, 300, 45, [pick, pick]).length).toBeCloseTo(plain.length, 6)
+    const html = calculate({ layout: 'offset', measure: '500', atWall: true, wall: '300' })
+    expect(html).toContain('>Versprung<')
+    expect(html).toContain('V × 1,414')
+    // Skizze mit Wand: L (Wand bis vorhandene Leitung), a und V
+    for (const letter of ['L', 'a', 'V']) expect(html).toContain('>' + letter + '</text>')
+    expect(calculate({ layout: 'offset', measure: '200' })).not.toContain('>L</text>')
+    expect(html).toContain('Wandabstand (a)')
+    expect(html).toContain('260,8 mm')
+    expect(calculate({ layout: 'offset', measure: '10' })).toContain('Der Versatz ist zu klein')
+    // 90°: Mittenmaß = Versatz; Profipress-Bogen 90° d22: Z = 26 → 200 − 2 × 26 = 148
+    const elbow90 = elbowPick(profipress, '22', 90)!
+    expect(offsetCutLength(200, 0, 90, [elbow90, elbow90]).length).toBeCloseTo(148, 6)
+    const html90 = calculate({ layout: 'offset', offsetAngle: 90, measure: '200' })
+    expect(html90).toContain('Mitte bis Mitte (= V)')
+    expect(html90).toContain('148 mm')
   })
 
   it('nennt in der Systemauswahl den Hersteller nur beim gewählten Eintrag', () => {

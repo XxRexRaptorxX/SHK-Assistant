@@ -426,6 +426,29 @@ export interface CutResult {
 }
 
 /** Rohrlänge = gemessenes Maß + Einstecktiefen (Vorderkante) − Wandabstände − Z-Maße (alles in mm) */
+/** Versprung mit zwei Bögen: Versatz der parallelen Leitungsachsen in mm, Ablenkwinkel der Bögen */
+export interface OffsetResult extends CutResult {
+  /** Mittenmaß auf der Schräge (Bogenmitte bis Bogenmitte) */
+  diagonal: number
+  /** Versatz der Achsen, ggf. nach Abzug des Wandabstands */
+  offset: number
+}
+
+/**
+ * Rohrlänge im Versprung zwischen zwei Bögen gleichen Winkels: Die Schräge zwischen den Bogenmitten ist
+ * Versatz / sin(Winkel), bei 45° also Versatz × √2; davon gehen die Z-Maße beider Bögen ab.
+ * wall: Wandabstand der neuen Leitung, wenn der Versatz als Wand bis Achse der anderen Leitung gemessen ist.
+ */
+export function offsetCutLength(measure: number, wall: number, angle: number, ends: readonly [FittingPick, FittingPick]): OffsetResult {
+  const offset = measure - wall
+  const diagonal = offset / Math.sin((angle * Math.PI) / 180)
+  const z = (pick: FittingPick) => pick.row.z[pick.leg]!
+  const zPrevious = (pick: FittingPick) => pick.row.zPrevious?.[pick.leg] ?? z(pick)
+  const length = diagonal - z(ends[0]) - z(ends[1])
+  const previousLength = diagonal - zPrevious(ends[0]) - zPrevious(ends[1])
+  return { offset, diagonal, length, ...(previousLength !== length && { previousLength }) }
+}
+
 export function pipeCutLength(measure: number, ends: readonly CutEnd[]): CutResult {
   const walls = ends.reduce((sum, end) => sum + end.wall - endAllowance(end), 0)
   const length = measure - walls - ends.reduce((sum, end) => sum + endZ(end), 0)
