@@ -215,6 +215,32 @@ describe('Rohrzuschnitt mit Z-Maßen', () => {
     expect(html).toContain('Rohranschlag bis Ende des Außengewindes')
   })
 
+  it('nennt in der Systemauswahl den Hersteller nur beim gewählten Eintrag', () => {
+    const html = lookup({ initialSystem: 'viegaSanpress' })
+    expect(html).toContain('<optgroup label="Viega">')
+    expect(html).toMatch(/<option value="viegaSanpress" selected="">Viega Sanpress<\/option>/)
+    expect(html).toContain('<option value="viegaProfipress">Profipress</option>')
+  })
+
+  it('nennt nachgetragene Presskonturen nur mit Quelle', () => {
+    // REMS-Übersicht S. 39: Temponox V 15–54, VFz ab 76,1; Sanfix Fosta VP
+    expect(contourFor(system('viegaTemponox'), '22')).toBe('V')
+    expect(contourFor(system('viegaTemponox'), '76,1')).toBe('VF')
+    expect(system('viegaSanfixFosta').contour).toBe('VP')
+    expect(system('geberitMapressTherm').contourRef?.source).toBe('geberitThermFlyer')
+    expect(system('viegaGeopress').contour).toBeUndefined()
+    // Festlegung des Inhabers: alle Sanpress- bzw. Megapress-Varianten mit derselben Kontur
+    for (const [variant, base] of [
+      ['viegaSanpressLF', 'viegaSanpress'],
+      ['viegaSanpressInoxLF', 'viegaSanpressInox'],
+      ['viegaSanpressInoxG', 'viegaSanpressInox'],
+      ['viegaMegapressG', 'viegaMegapress'],
+      ['viegaMegapressS', 'viegaMegapress'],
+    ] as const) {
+      for (const size of ['22', '76,1', '½']) expect(contourFor(system(variant), size)).toBe(contourFor(system(base), size))
+    }
+  })
+
   it('zeigt die Werkstoffe einheitlich unter dem Systemnamen, mit Quelle', () => {
     // Viega Temponox: Verbinder Edelstahl 1.4301, Rohre Edelstahl 1.4520 (Systemseite, „Werkstoffe“)
     expect(system('viegaTemponox').material).toEqual({ fitting: ['X5CrNi18-10 (1.4301)'], pipe: ['X2CrTi17 (1.4520)'] })

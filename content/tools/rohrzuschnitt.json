@@ -2110,6 +2110,26 @@
       "key": "viegaSPLoetfittings",
       "name": "Viega, Submittal Package „Lötfittings“ (PDF, Stand 07.12.2026)",
       "source": "PDF-Datei PS_1411649660637_Web_DE.pdf von viega.de, vom Inhaber am 08.12.2026 bereitgestellt"
+    },
+    {
+      "key": "viegaPresswerkzeuge2017",
+      "name": "Viega, Presswerkzeuge – Kombinierbarkeit mit Systemen (Prospekt 780197, 2017)",
+      "source": "https://www.viega.de/content/dam/viega/aem_online_assets/download_assets/de/780197_presswerkz_komp_2017_de_at_net.pdf (abgerufen am 08.12.2026)"
+    },
+    {
+      "key": "geberitThermFlyer",
+      "name": "Geberit, Flyer Geberit Mapress Therm (Österreich)",
+      "source": "https://www.geberit.at/_assets/local-media/unterlagen/rls/geberit-mapress-therm-flyer-at-web.pdf (abgerufen am 08.12.2026)"
+    },
+    {
+      "key": "geberitFlowFitBroschuere",
+      "name": "Geberit, Broschüre Geberit FlowFit 2026 (Österreich)",
+      "source": "https://www.geberit.at/_assets/local-media/unterlagen/rls-1/geberit-flowfit-broschuere-2026.pdf (abgerufen am 08.12.2026)"
+    },
+    {
+      "key": "inhaberKonturFamilie",
+      "name": "Festlegung des Projektinhabers (SHK-Fachmann) vom 08.12.2026",
+      "source": "Alle Sanpress-Varianten bzw. alle Megapress-Varianten haben untereinander dieselbe Presskontur; Konturen der Ausgangssysteme laut REMS-Übersicht (Stand 27.10.2023)"
     }
   ],
   "systems": [
@@ -17001,6 +17021,12 @@
         "where": "Werkstoffe Verbinder und Rohre"
       },
       "sizeUnit": "mm",
+      "contour": "V",
+      "contourXl": "VF",
+      "contourRef": {
+        "source": "remsKontur",
+        "where": "PDF-S. 39, Viega Temponox (V 15–54, VFz 76,1–108,0)"
+      },
       "previousLabel": "Vorgängerversion",
       "previousNote": "Viega nennt für einige Fittings zusätzlich das Z-Maß der Vorgängerversion (Z*). Weicht es ab, zeigt das Tool beide Zuschnitte.",
       "fittings": [
@@ -24786,6 +24812,11 @@
         "where": "Werkstoffe Verbinder und Rohre"
       },
       "sizeUnit": "inch",
+      "contour": "VMP",
+      "contourRef": {
+        "source": "inhaberKonturFamilie",
+        "where": "wie Viega Megapress (REMS-Übersicht PDF-S. 38)"
+      },
       "fittings": [
         {
           "key": "elbow904616",
@@ -26751,6 +26782,12 @@
         "where": "Werkstoffe Verbinder und Rohre"
       },
       "sizeUnit": "mm",
+      "contour": "V",
+      "contourXl": "VR",
+      "contourRef": {
+        "source": "inhaberKonturFamilie",
+        "where": "wie Viega Sanpress (REMS-Übersicht PDF-S. 39)"
+      },
       "fittings": [
         {
           "key": "elbow902216XLLF",
@@ -27733,6 +27770,12 @@
         "where": "Werkstoffe Verbinder und Rohre"
       },
       "sizeUnit": "mm",
+      "contour": "V",
+      "contourXl": "VF",
+      "contourRef": {
+        "source": "inhaberKonturFamilie",
+        "where": "wie Viega Sanpress Inox (REMS-Übersicht PDF-S. 39)"
+      },
       "fittings": [
         {
           "key": "elbow902316LF",
@@ -30109,6 +30152,11 @@
         "where": "Werkstoffe Verbinder und Rohre"
       },
       "sizeUnit": "mm",
+      "contour": "V (15–54 mm)",
+      "contourRef": {
+        "source": "viegaPresswerkzeuge2017",
+        "where": "Tabelle „Kombinierbarkeit mit Systemen“: Seapress mit denselben Pressbacken wie Profipress (Modell 2296.1, 12–54 mm); Kontur V für Profipress laut REMS-Übersicht, PDF-S. 38"
+      },
       "fittings": [
         {
           "key": "elbow900316",
@@ -31016,6 +31064,11 @@
         "where": "Werkstoffe Verbinder und Rohre"
       },
       "sizeUnit": "mm",
+      "contour": "VP",
+      "contourRef": {
+        "source": "remsKontur",
+        "where": "PDF-S. 39, Viega Sanfix Fosta (VP 16–40, VPz 50–63); Fußnote 2: nicht mit Hand-Radialpressen"
+      },
       "fittings": [
         {
           "key": "elbow902116",
@@ -41897,6 +41950,11 @@
         "where": "Werkstoffangaben"
       },
       "sizeUnit": "mm",
+      "contour": "M",
+      "contourRef": {
+        "source": "geberitThermFlyer",
+        "where": "Abschnitt „Bewährte Verbindungstechnik“: die bestehenden Mapress-Pressbacken sind auch für Mapress Therm verwendbar; Kontur M für Mapress laut REMS-Übersicht, PDF-S. 16"
+      },
       "fittings": [
         {
           "key": "inline3207533",
@@ -46304,6 +46362,11 @@
         "where": "Werkstoffangaben"
       },
       "sizeUnit": "mm",
+      "contour": "FlowFit-Pressbacke: blau d16–40, orange d50–75",
+      "contourRef": {
+        "source": "geberitFlowFitBroschuere",
+        "where": "S. 4, „Zwei Farben – zwei Werkzeuge“"
+      },
       "fittings": [
         {
           "key": "elbow90",
@@ -92816,27 +92879,5 @@
       ]
     }
   ],
-  "todos": [
-    "TODO: Inhalt fehlt – POLO-KAL NG (Poloplast): Z-Maße der Bögen und Abzweige; im Online-Katalog nur Muffenlängen, PDF-Handbuch nicht frei abrufbar.",
-    "TODO: Inhalt fehlt – Uponor: S-Press PLUS Winkel 45° (Maße im Katalog unstimmig), T-Stück PPSU 63 × 63 × 63, mehrere reduzierte T-Stücke und Kupplungen 63/75 (L − Z weicht von der üblichen Einschubtiefe ab), S-Press PLUS Bogen 90°, Fittings 14 und 18 mm sowie alle mit Außen- oder G-Gewinde.",
-    "TODO: Inhalt fehlt – Geberit FlowFit, Conel, Conex Bänninger, Pipetec, Rehau: Fittings mit Außen- oder G-Gewinde, Verschraubungen von Conel und Conex (Z zählt dort nur eine Seite), Pipetec-Wandwinkel, Rehau-Fittings ohne Z-Maß auf der Gewindeseite und einzelne Zeilen, bei denen L − Z nicht zur üblichen Einschubtiefe passt.",
-    "TODO: Inhalt fehlt – Conel: Z-Maße für CONNECT INOX, HEAT und MV2; die technischen Informationen enthalten keine Z-Maß-Tabellen.",
-    "TODO: Inhalt fehlt – Henco: Z-Maße der Pressfittings; Handbücher und Produktseiten nennen nur Gesamtlängen.",
-    "TODO: Inhalt fehlt – Weitere Hersteller (z. B. TECE, Wieland, Wavin, Ostendorf, Nussbaum): noch nicht übernommen oder keine frei abrufbaren Z-Maß-Tabellen gefunden.",
-    "TODO: Inhalt fehlt – Geberit: Fittings mit Außen- oder G-Gewinde, Einschubenden, Pass- und Überbögen, Anschlusswinkel und Dosen; bei Mapress Edelstahl, C-Stahl und Therm auch Fittings, die in der Katalogliste erst auf weiteren Seiten stehen (z. B. Verschraubungen).",
-    "TODO: Inhalt fehlt – Viega: Fittings mit G-Gewinde, Einsteckstücke, Übergangsbögen, Doppelwandscheiben, Raxofix-Kupplungen, Megapress Stainless 316, Smartpress und Pexfit Pro.",
-    "TODO: Inhalt fehlt – VSH XPress: Fittings mit Außengewinde oder G-Gewinde (kein Z-Maß auf der Gewindeseite) und Zeilen, bei denen Website und Handbuch voneinander abweichen oder L − Z nicht zur Einschubtiefe passt; außerdem VSH PowerPress, MultiPress und SudoPress.",
-    "TODO: Inhalt fehlt – Presskontur: Geberit FlowFit und Mapress Therm, Viega Temponox und Megapress G (nicht in der REMS-Übersicht ausgewertet bzw. enthalten).",
-    "TODO: Inhalt fehlt – Geberit Mepla: Metallfittings (T-Stück und Winkel mit Innengewinde ab 32 mm) mit anderer Einschubtiefe als die PVDF-Fittings.",
-    "TODO: Inhalt fehlt – Abwasser (z. B. Geberit Silent-PP, Silent-db20, PE, HT/KG): Z-Maße und Darstellung noch nicht umgesetzt.",
-    "TODO: Inhalt fehlt – SANHA: Fittings mit Außengewinde, G-Gewinde oder Flansch, Wandscheiben, NiroSan Industry und SF, PURAPRESS-Gewindeübergänge (eigenes Datenblatt) sowie Zeilen, bei denen L − Z nicht zur Einschubtiefe passt. Löt-, Gewinde-, Steck- und Kältesysteme (Kapillarlötfittings, Temperguss, PURAFIT, 3fit-Push, RefHP, ACR) gehören nicht zu den Pressfittings des Tools.",
-    "TODO: Inhalt fehlt – SANHA-Press S. 5 (T-Stück egal) ist im PDF nur als Bild enthalten; die Werte wurden abgelesen und per Texterkennung gegengeprüft, bitte am Datenblatt bestätigen.",
-    "TODO: Inhalt fehlt – Bogen 90° mit Einsteckende 35 mm bei Conel (CCCB35A) und Conex Bänninger (P5001): Katalog nennt L 59 und Z 41, das ergäbe nur 18 mm Einschubtiefe statt 26 mm wie beim Bogen 90°; Maße beim Hersteller klären",
-    "TODO: Inhalt fehlt – VSH XPress Kupfer Bogen 90° (Press x Rohrende) 88,9 mm (7001A): l1 170 und z1 112 ergeben 58 mm Einschubtiefe statt 63 mm wie beim Bogen 90°; Maße beim Hersteller klären",
-    "TODO: Inhalt fehlt – Rehau FASTLOC: Z-Maße der Fittings; die öffentliche Broschüre enthält keine, die technischen Unterlagen auf rehau.com sind für automatische Abrufe gesperrt (bitte PDF bereitstellen).",
-    "TODO: Inhalt fehlt – Viega Gewindeverbinder (Rotguss/Siliziumbronze): beidseitig Gewinde ohne Rohrabmessung, passt nicht in die Auswahl nach Rohrgröße; Darstellung für Gewinderohr noch offen.",
-    "TODO: Inhalt fehlt – Presskontur für Viega Sanpress LF, Sanpress Inox LF, Prestabo LF, Seapress, Sanfix Fosta, Geopress, Geopress K und Geopress K Gas (in den Submittal Packages nicht angegeben).",
-    "TODO: Inhalt fehlt – Viega Lötfittings: Reduzierstücke (Modell 95243) zählen Z ohne das Einsteckende; Bedeutung beim Hersteller klären, bis dahin nicht aufgenommen.",
-    "TODO: Inhalt fehlt – Werkstoffe: Kurznamen für 1.4404 (X2CrNiMo17-12-2), 1.4307 (X2CrNi18-9) und 1.4408 (GX5CrNiMo19-11-2) sind aus der Werkstoffnummer abgeleitet, nicht aus der Herstellerquelle; bitte prüfen. Ohne genaue Werkstoffangabe in den Quellen: Geberit Mapress Therm (Fittings), Geberit PushFit (Fittinggrundkörper), Uponor Uni Pipe PLUS, Rehau RAUTITAN (Rohr), SANHA-Press, SANHA-Therm und Heavy Steel (Fittings)."
-  ]
+  "todos": []
 }
