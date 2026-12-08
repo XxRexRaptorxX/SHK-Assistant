@@ -101,6 +101,20 @@ const systemSchema = z.strictObject({
   /** Hinweis zum System, z. B. Lieferstatus oder Maßänderung */
   notice: text.optional(),
   noticeRef: refSchema.optional(),
+  /**
+   * Mindestabstand a zwischen zwei Pressstellen auf einem Rohr laut Hersteller, je Abmessung und ggf. Presswerkzeug.
+   * Mindestrohrlänge zwischen zwei Fittings = Einschubtiefe 1 + a + Einschubtiefe 2
+   */
+  pressGap: z
+    .array(
+      z.strictObject({
+        d: z.array(text).min(1),
+        a: z.number().nonnegative(),
+        tool: z.enum(['Pressbacke', 'Pressring']).optional(),
+        ref: refSchema,
+      }),
+    )
+    .optional(),
   fittings: z.array(fittingSchema).min(1),
 })
 
@@ -179,6 +193,13 @@ export interface ExtraFitting {
   picks: { key: string; fitting: PipeCutFitting; row: PipeCutRow }[]
 }
 
+/** Pressseite (Z, L, Z*) des Bogens mit Einsteckende gleich dem Bogen i/i gleicher Größe und gleichen Winkels? */
+export function spigotLikeElbow(system: PipeCutSystem, fitting: PipeCutFitting, row: PipeCutRow): boolean {
+  const elbow = elbowPick(system, row.d[0]!, fitting.angle!)?.row
+  if (!elbow || elbow.z[0] !== row.z[0] || elbow.l?.[0] !== row.l?.[0]) return false
+  return !row.zPrevious || row.zPrevious[0] === (elbow.zPrevious?.[0] ?? elbow.z[0])
+}
+
 /** Weitere Fittings mit einem Ende in dieser Abmessung, nach Bezeichnung zusammengefasst; gleiche Enden zuerst */
 export function extraFittings(system: PipeCutSystem, size: string): ExtraFitting[] {
   const byLabel = new Map<string, ExtraFitting>()
@@ -186,6 +207,9 @@ export function extraFittings(system: PipeCutSystem, size: string): ExtraFitting
     if (fitting.type !== 'inline' && fitting.type !== 'angle') continue
     fitting.rows.forEach((row, index) => {
       if (!row.d.includes(size)) return
+      // Bögen mit Einsteckende sind vollständig hinterlegt (für die Direktverbindung im Rechner);
+      // beim Nachschlagen nur zeigen, wenn die Pressseite vom Bogen i/i abweicht
+      if (isSpigotElbow(fitting) && spigotLikeElbow(system, fitting, row)) return
       const label = fitting.label!
       if (!byLabel.has(label)) byLabel.set(label, { label, group: fitting.group!, picks: [] })
       byLabel.get(label)!.picks.push({ key: `${fitting.key}:${index}`, fitting, row })
@@ -426,6 +450,63 @@ export interface CutResult {
 }
 
 /** Rohrlänge = gemessenes Maß + Einstecktiefen (Vorderkante) − Wandabstände − Z-Maße (alles in mm) */
+/** Mindestabstand zwischen zwei Pressstellen laut Hersteller */
+export type PressGap = NonNullable<PipeCutSystem['pressGap']>[number]
+
+export interface MinPipe {
+  /** Mindestrohrlänge in mm: beide Einschubtiefen plus kleinster zulässiger Pressabstand */
+  min: number
+  depths: [number, number]
+  /** Herstellerangaben zum Pressabstand für diese Abmessung (z. B. je Pressbacke und Pressring); leer = keine Angabe */
+  gaps: PressGap[]
+  /** kleinster Pressabstand, der in min steckt */
+  gap?: PressGap
+}
+
+/**
+ * Mindestrohrlänge zwischen zwei Fittings: Das Rohr muss in beiden bis zum Anschlag stecken (Einschubtiefen L − Z)
+ * und zwischen den Pressstellen muss der Mindestabstand des Herstellers frei bleiben. Ohne bekannte Einschubtiefen undefined.
+ */
+export function minPipeLength(system: PipeCutSystem, size: string, picks: readonly [FittingPick | undefined, FittingPick | undefined]): MinPipe | undefined {
+  const [first, second] = picks
+  if (!first || !second) return undefined
+  const e1 = insertionDepth(first)
+  const e2 = insertionDepth(second)
+  if (e1 === undefined || e2 === undefined) return undefined
+  const gaps = (system.pressGap ?? []).filter((gap) => gap.d.includes(size))
+  const gap = gaps.reduce<PressGap | undefined>((best, candidate) => (!best || candidate.a < best.a ? candidate : best), undefined)
+  return { min: e1 + e2 + (gap?.a ?? 0), depths: [e1, e2], gaps, gap }
+}
+
+export interface DirectConnection {
+  /** Bogen mit Einsteckende (i/a) und Bogen i/i, das Einsteckende steckt bis zum Anschlag im Bogen i/i */
+  spigot: FittingPick
+  elbow: FittingPick
+  /** Mittenmaß zwischen den Bögen: Mitte bis Ende des Einsteckendes + Z des Bogens i/i */
+  center: number
+  /** Versatz, den die Direktverbindung ergibt */
+  offset: number
+}
+
+/**
+ * Versprung ohne Rohrstück: ein Bogen mit Einsteckende direkt in einem Bogen i/i gleichen Winkels.
+ * Mittenmaß = Einsteckende (Mitte bis Ende) + Z-Maß des Bogens i/i; Versatz = Mittenmaß × sin(Winkel). Je Ausführung ein Eintrag.
+ */
+export function directConnections(system: PipeCutSystem, size: string, angle: number): DirectConnection[] {
+  const elbow = elbowPick(system, size, angle)
+  if (!elbow) return []
+  return system.fittings.flatMap((fitting) =>
+    isSpigotElbow(fitting) && fitting.angle === angle
+      ? fitting.rows.flatMap((row, index) => {
+          if (row.d[0] !== size) return []
+          const spigot: FittingPick = { key: `${fitting.key}:${index}:1`, fitting, row, leg: 1, label: fitting.label! }
+          const center = row.z[1]! + elbow.row.z[0]!
+          return [{ spigot, elbow, center, offset: center * Math.sin((angle * Math.PI) / 180) }]
+        })
+      : [],
+  )
+}
+
 /** Versprung mit zwei Bögen: Versatz der parallelen Leitungsachsen in mm, Ablenkwinkel der Bögen */
 export interface OffsetResult extends CutResult {
   /** Mittenmaß auf der Schräge (Bogenmitte bis Bogenmitte) */
@@ -541,6 +622,7 @@ export function checkPipeCutTool(raw: PipeCutTool): string[] {
     checkRef(system.contourRef, where)
     checkRef(system.descriptionRef, where)
     checkRef(system.materialRef, where)
+    system.pressGap?.forEach((gap) => checkRef(gap.ref, where))
     if (Boolean(system.material) !== Boolean(system.materialRef)) issues.push(`${where}: material und materialRef gehören zusammen`)
     if (Boolean(system.description) !== Boolean(system.descriptionRef)) issues.push(`${where}: description und descriptionRef gehören zusammen`)
     if (Boolean(system.contour) !== Boolean(system.contourRef)) issues.push(`${where}: contour und contourRef gehören zusammen`)

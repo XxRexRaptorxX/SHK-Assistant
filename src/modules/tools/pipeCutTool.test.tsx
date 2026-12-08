@@ -11,6 +11,8 @@ import {
   isThread,
   pipeCutLength,
   offsetCutLength,
+  minPipeLength,
+  directConnections,
   resolvePipeCutTool,
   secondSizes,
   socketDepths,
@@ -214,6 +216,45 @@ describe('Rohrzuschnitt mit Z-Maßen', () => {
     }
     expect(html).toContain('Alle Maße: Übergangsstück mit Außengewinde')
     expect(html).toContain('Rohranschlag bis Ende des Außengewindes')
+  })
+
+  it('nennt die Mindestrohrlänge aus Einschubtiefen und Pressabstand und warnt, wenn das Rohr zu kurz ist', () => {
+    const elbow90 = (key: string) => elbowPick(system(key), '22', 90)
+    // VSH Handbuch S. 28: 22 mm Kupfer es 21, dmin 10 → Mindestrohrlänge 52 (Herstellertabelle)
+    expect(minPipeLength(system('vshKupfer'), '22', [elbow90('vshKupfer'), elbow90('vshKupfer')])?.min).toBe(52)
+    // Conel Tabelle 8: 22 mm E 23, A 20 → Mindestrohrlänge 66 (Herstellertabelle)
+    expect(minPipeLength(system('conelCopper'), '22', [elbow90('conelCopper'), elbow90('conelCopper')])?.min).toBe(66)
+    // Viega Profipress 22: e 23, amin 0 (Pressbacke) → 46; 64 mm Pressring: amin 15
+    const profi = minPipeLength(profipress, '22', [elbow90('viegaProfipress'), elbow90('viegaProfipress')])!
+    expect(profi.min).toBe(46)
+    expect(profi.gap?.tool).toBe('Pressbacke')
+    // Ohne Herstellerangabe zum Pressabstand: nur beide Einschubtiefen
+    expect(minPipeLength(system('geberitMapressEdelstahl'), '22', [elbowPick(system('geberitMapressEdelstahl'), '22', 90), elbowPick(system('geberitMapressEdelstahl'), '22', 90)])?.gap).toBeUndefined()
+    // Mitte Bogen bis Mitte Bogen 70 mm: 70 − 2 × 26 = 18 mm < 46 mm
+    const html = calculate({ measure: '70' })
+    expect(html).toContain('Rohr zu kurz: Mindestrohrlänge <strong>46 mm</strong>')
+    expect(calculate({ measure: '200' })).toContain('Mindestrohrlänge <strong>46 mm</strong>')
+    expect(calculate({ measure: '200' })).not.toContain('Rohr zu kurz')
+  })
+
+  it('schlägt im Versprung einen Bogen mit Einsteckende direkt im Bogen i/i vor, wenn der Versatz passt', () => {
+    // Conel 45° 22: Einsteckende CCCB2245A 36 + Z Bogen i/i CCCB2245 11 = 47 Mittenmaß → Versatz 47 × sin 45° = 33,2
+    const [direct] = directConnections(system('conelCopper'), '22', 45)
+    expect(direct?.center).toBe(47)
+    expect(direct?.offset).toBeCloseTo(33.23, 2)
+    const html = renderToStaticMarkup(
+      <PipeCut tool={tool} initialMode="calculate" initialSystem="conelCopper" initialSize="22" initialCalc={{ unit: 'mm', layout: 'offset', offsetAngle: 45, measure: '33' }} />,
+    )
+    expect(html).toContain('Passt ohne Rohrstück:')
+    expect(html).toContain('CCCB2245A')
+    // Großer Versatz: kein Vorschlag
+    expect(
+      renderToStaticMarkup(
+        <PipeCut tool={tool} initialMode="calculate" initialSystem="conelCopper" initialSize="22" initialCalc={{ unit: 'mm', layout: 'offset', offsetAngle: 45, measure: '300' }} />,
+      ),
+    ).not.toContain('ohne Rohrstück')
+    // Nachschlagen zeigt Bögen mit Einsteckende weiterhin nur, wenn die Pressseite abweicht
+    expect(extraFittings(system('conelCopper'), '22').some((extra) => extra.label.startsWith('Bogen 45° mit Einsteckende'))).toBe(false)
   })
 
   it('rechnet den Versprung mit zwei Bögen (45° oder 90°), wahlweise ab Wand gemessen', () => {
