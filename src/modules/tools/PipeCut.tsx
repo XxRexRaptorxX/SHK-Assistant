@@ -37,6 +37,10 @@ import {
   otherSize,
   pipeCutLength,
   offsetCutLength,
+  minPipeLength,
+  directConnections,
+  type MinPipe,
+  type PressGap,
   pipeCutRefText,
   resolvePipeCutTool,
   secondSizes,
@@ -222,6 +226,35 @@ function SystemMaterial({ system, className = '' }: { system: PipeCutSystem; cla
         ) : null,
       )}
     </dl>
+  )
+}
+
+/**
+ * Mindestrohrlänge zwischen zwei Fittings: immer als kleine Zeile, als Warnung, wenn das Rohr kürzer ist.
+ * Mindestrohrlänge = Einschubtiefe 1 + Mindestabstand der Pressstellen (Hersteller) + Einschubtiefe 2
+ */
+function MinPipeNote({ tool, minPipe, length }: { tool: PipeCutTool; minPipe: MinPipe; length: number }) {
+  const [e1, e2] = minPipe.depths
+  const { gap, gaps } = minPipe
+  const short = length < minPipe.min - 0.05
+  const toolText = (g: PressGap) => (g.tool ? ` mit ${g.tool}` : '')
+  const others = gaps.filter((g) => g !== gap && g.a !== gap?.a)
+  const formula = `${mmText(e1)} + ${gap ? `${mmText(gap.a)} + ` : ''}${mmText(e2)}`
+  return (
+    <div className={short ? warning : 'mt-3 text-sm text-muted'} role={short ? 'alert' : undefined}>
+      <p>
+        {short ? 'Rohr zu kurz: ' : ''}Mindestrohrlänge <strong>{mmText(minPipe.min)}</strong> ({formula})
+      </p>
+      <p className={short ? 'mt-1 text-sm font-normal' : ''}>
+        Das Rohr muss in beiden Fittings bis zum Anschlag stecken (Einschubtiefen {mmText(e1)} und {mmText(e2)})
+        {gap
+          ? `, dazwischen ${mmText(gap.a)} Abstand der Pressstellen${toolText(gap)} laut Hersteller`
+          : '; einen Mindestabstand der Pressstellen nennt die Quelle für dieses System nicht, im Zweifel beim Hersteller nachsehen'}
+        .{others.map((g) => ` Mit ${g.tool ?? 'anderem Werkzeug'}: ${mmText(g.a)} Abstand.`).join('')}
+      </p>
+      {/* In der Warnung in Textfarbe der Warnung, sonst grau (Grau auf Orange wäre nicht lesbar) */}
+      {gap && <p className={`mt-1 text-sm font-normal ${short ? '' : 'text-muted'}`}>Quelle Pressabstand: {pipeCutRefText(tool, gap.ref)}</p>}
+    </div>
   )
 }
 
@@ -1036,6 +1069,14 @@ function OffsetCalculator({
   const tooShort = result !== undefined && !noOffset && result.length <= 0
   const pipeText = result && !noOffset && !tooShort ? lengthText(result.length, state.unit) : undefined
   const z = pick ? pick.row.z[0]! : undefined
+  const minPipe = minPipeLength(system, size, [pick, pick])
+  // Vorschlag ohne Rohrstück: Bogen mit Einsteckende direkt im Bogen i/i, wenn der Versatz dazu passt (± 3 mm)
+  // oder das Rohrstück zu kurz wäre
+  const directs = directConnections(system, size, ANGLE)
+  const DIRECT_TOLERANCE = 3
+  const fitting = result && !noOffset ? directs.filter((direct) => Math.abs(direct.offset - result.offset) <= DIRECT_TOLERANCE) : []
+  const pipeTooShort = result !== undefined && !noOffset && (tooShort || (minPipe !== undefined && result.length < minPipe.min - 0.05))
+  const showDirect = fitting.length > 0 || (pipeTooShort && directs.length > 0)
   const legend: { letter: string; text: string; value: string }[] = [
     ...(state.atWall
       ? [
@@ -1151,6 +1192,33 @@ function OffsetCalculator({
             Der Versatz ist zu klein: Die beiden Bögen stoßen ohne Rohr zusammen oder überdecken sich.
           </p>
         )}
+        {minPipe && result && !noOffset && !tooShort && <MinPipeNote tool={tool} minPipe={minPipe} length={result.length} />}
+        {showDirect && result && (
+          <section aria-label="Vorschlag ohne Rohrstück" className={`${info} mt-3`}>
+            <p className="font-bold">
+              {fitting.length > 0 ? 'Passt ohne Rohrstück:' : 'Ohne Rohrstück möglich bei anderem Versatz:'} Bogen {ANGLE}° mit Einsteckende direkt
+              in einen Bogen {ANGLE}° stecken
+            </p>
+            <ul className="mt-1 space-y-1">
+              {(fitting.length > 0 ? fitting : directs).map((direct) => {
+                const diff = direct.offset - result.offset
+                return (
+                  <li key={direct.spigot.key}>
+                    Versatz <strong>{lengthText(direct.offset, state.unit)}</strong>
+                    {Math.abs(diff) >= 0.05 && ` (${diff > 0 ? '+' : '−'}${mmText(Math.abs(diff))} gegenüber dem Maß)`}: Mittenmaß{' '}
+                    {mmText(direct.center)} = Einsteckende {mmText(direct.spigot.row.z[1]!)} + Z {mmText(direct.elbow.row.z[0]!)}
+                    <span className="block text-sm text-muted">
+                      {[direct.spigot.fitting.model, direct.spigot.row.article && `Art.-Nr. ${direct.spigot.row.article}`].filter(Boolean).join(', ')}
+                      {' + Bogen i/i'}
+                      {direct.elbow.row.article ? ` Art.-Nr. ${direct.elbow.row.article}` : ''}
+                      {` · Quelle: ${pipeCutRefText(tool, direct.spigot.fitting.ref)}`}
+                    </span>
+                  </li>
+                )
+              })}
+            </ul>
+          </section>
+        )}
         {result?.previousLength !== undefined && pipeText && (
           <p role="note" className={info}>
             Mit Fittings der {system.previousLabel ?? 'älteren Ausführung'}: <strong>{mmText(result.previousLength)}</strong>
@@ -1211,6 +1279,8 @@ function StraightCalculator({
   const result = ready ? pipeCutLength(measured.mm!, cutEnds) : undefined
   const tooShort = result !== undefined && result.length <= 0
   const pipeText = result && !tooShort ? lengthText(result.length, state.unit) : undefined
+  // Mindestrohrlänge nur, wenn das Rohr an beiden Enden in einem Fitting steckt
+  const minPipe = minPipeLength(system, size, [start.pick, end.pick])
   const measureText = measured.mm === undefined ? undefined : lengthText(measured.mm, state.unit)
   const wallText = state.atWall && wall.mm !== undefined ? lengthText(wall.mm, state.wallUnit) : undefined
   const refs = [
@@ -1347,6 +1417,7 @@ function StraightCalculator({
             Das Maß ist zu klein: Nach den Abzügen bleibt keine Rohrlänge übrig.
           </p>
         )}
+        {minPipe && result && <MinPipeNote tool={tool} minPipe={minPipe} length={result.length} />}
         {missingDepth && (
           <p role="alert" className={warning}>
             Für dieses Fitting nennt die Quelle keine Baulänge L, daher ist die Einschubtiefe nicht bekannt.
