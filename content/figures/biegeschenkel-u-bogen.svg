@@ -3,23 +3,28 @@
     <marker id="biegeschenkel-u-bogen-dim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path class="dim-head" d="M0 0L10 5L0 10z"/>
     </marker>
+    <marker id="biegeschenkel-u-bogen-move" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path class="hot" d="M0 0L10 5L0 10z"/>
+    </marker>
   </defs>
   <!-- Bewegungsbereich der beiden Schenkel: oben federn sie je um ΔL/2 aus -->
-  <path class="area" d="M130 190L114 60H146z"/>
-  <path class="area" d="M210 190L194 60H226z"/>
+  <path class="hot-soft" d="M130 190L114 60H146z"/>
+  <path class="hot-soft" d="M210 190L194 60H226z"/>
   <path class="dim dash" d="M130 190L114 60M130 190L146 60M210 190L194 60M210 190L226 60"/>
   <!-- Rohrleitung mit U-Bogen -->
-  <path class="pipe" d="M20 60H130V190H210V60H320"/>
+  <path class="pipe" d="M10 60H130V190H210V60H330" style="stroke-linecap:butt"/>
+  <path class="line" d="M10 53C16 57 4 63 10 67"/>
+  <path class="line" d="M330 53C336 57 324 63 330 67"/>
+  <!-- Richtung der Dehnung: beide Leitungen schieben zum Bogen hin -->
+  <line class="hot-line" x1="80" y1="48" x2="108" y2="48" marker-end="url(#biegeschenkel-u-bogen-move)"/>
+  <line class="hot-line" x1="282" y1="48" x2="254" y2="48" marker-end="url(#biegeschenkel-u-bogen-move)"/>
   <!-- Festpunkte an den Enden (FP) -->
   <line class="line" x1="20" y1="48" x2="20" y2="72" style="stroke-width:4"/>
-  <path class="thin" d="M20 50L12 43M20 59L12 52M20 68L12 61"/>
   <text class="note" x="8" y="92">FP</text>
   <line class="line" x1="320" y1="48" x2="320" y2="72" style="stroke-width:4"/>
-  <path class="thin" d="M320 50L328 43M320 59L328 52M320 68L328 61"/>
   <text class="note" x="310" y="92">FP</text>
   <!-- Festpunkt mittig im Bogen (FP) -->
   <line class="line" x1="170" y1="178" x2="170" y2="202" style="stroke-width:4"/>
-  <path class="thin" d="M163 202L157 210M170 202L164 210M177 202L171 210"/>
   <text class="note" x="180" y="214">FP</text>
   <!-- Gleitschellen (GS) -->
   <path class="thin" d="M64 77H76L70 65z"/>

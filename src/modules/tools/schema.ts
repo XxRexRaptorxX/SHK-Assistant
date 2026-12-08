@@ -17,6 +17,7 @@ import { checkFactorTool, factorToolSchema, relatedToolsSchema, type FactorTool 
 import { checkHazmatPointsTool, hazmatPointsToolSchema, type HazmatPointsTool } from './hazmatPointsTool.ts'
 import { materialListToolSchema, type MaterialListTool } from './materialListTool.ts'
 import { checkPipeMaterialTool, pipeMaterialToolSchema, type PipeMaterialTool } from './pipeMaterialTool.ts'
+import { checkExpansionTool, expansionReferences, expansionToolSchema, type ExpansionTool } from './expansionTool.ts'
 import { checkPipeHeatLossTool, pipeHeatLossFormulaIds, pipeHeatLossToolSchema, type PipeHeatLossTool } from './pipeHeatLossTool.ts'
 import { checkMetalTool, metalToolSchema, type MetalTool } from './metalTool.ts'
 import { checkGasSizingTool, gasSizingToolSchema, type GasSizingTool } from './gasSizingTool.ts'
@@ -273,6 +274,7 @@ export const toolEntrySchema = z.discriminatedUnion('kind', [
   workSafetyToolSchema,
   chimneySweepToolSchema,
   pipeHeatLossToolSchema,
+  expansionToolSchema,
   flueClearanceToolSchema,
   lpgInspectionToolSchema,
   pipeCutToolSchema,
@@ -319,10 +321,11 @@ export type ToolEntry =
   | WorkSafetyTool
   | ChimneySweepTool
   | PipeHeatLossTool
+  | ExpansionTool
   | FlueClearanceTool
   | LpgInspectionTool
   | PipeCutTool
-export type { FlueClearanceTool, LpgInspectionTool, PipeCutTool, PipeHeatLossTool }
+export type { ExpansionTool, FlueClearanceTool, LpgInspectionTool, PipeCutTool, PipeHeatLossTool }
 export type { ChimneySweepTool, CombustionAirTool, FlueTypeTool, GasSizingTool, HeatingCurveTool, HeatPumpTool, MetalTool, PressureSwitchTool, WorkSafetyTool }
 export type { CableTool, DrainageSizingTool, ClassificationTool, FallProtectionTool, FactorTool, LoadSecuringTool, HazmatPointsTool, HeatingCostToolEntry, MaterialListTool, NormFinderTool, PipeMaterialTool, PlacementTool, RadiatorSurveyTool, RefrigerantTool, SensorTool, SequenceTool, SymbolTool, ValveSurveyTool, VariantTool, VentilationRiserTool, WireColorTool, WorkHoursTool }
 
@@ -345,6 +348,7 @@ export const relatedTools = (entry: ToolEntry): string[] =>
   entry.kind === 'workSafety' ||
   entry.kind === 'heatingCurve' ||
   entry.kind === 'pipeHeatLoss' ||
+  entry.kind === 'expansion' ||
   entry.kind === 'flueClearances' ||
   entry.kind === 'lpgInspection' ||
   entry.kind === 'pipeCut'
@@ -380,6 +384,7 @@ export const isPressureSwitchTool = (entry: ToolEntry): entry is PressureSwitchT
 export const isCombustionAirTool = (entry: ToolEntry): entry is CombustionAirTool => entry.kind === 'combustionAir'
 export const isWorkSafetyTool = (entry: ToolEntry): entry is WorkSafetyTool => entry.kind === 'workSafety'
 export const isChimneySweepTool = (entry: ToolEntry): entry is ChimneySweepTool => entry.kind === 'chimneySweepFinder'
+export const isExpansionTool = (entry: ToolEntry): entry is ExpansionTool => entry.kind === 'expansion'
 export const isPipeHeatLossTool = (entry: ToolEntry): entry is PipeHeatLossTool => entry.kind === 'pipeHeatLoss'
 export const isFlueClearanceTool = (entry: ToolEntry): entry is FlueClearanceTool => entry.kind === 'flueClearances'
 export const isLpgInspectionTool = (entry: ToolEntry): entry is LpgInspectionTool => entry.kind === 'lpgInspection'
@@ -577,6 +582,8 @@ export const toolCollection = defineCollection({
                                                   ? checkChimneySweepTool(entry)
                                                 : isPipeHeatLossTool(entry)
                                                   ? checkPipeHeatLossTool(entry)
+                                                : isExpansionTool(entry)
+                                                  ? checkExpansionTool(entry)
                                                 : isFlueClearanceTool(entry)
                                                   ? checkFlueClearanceTool(entry)
                                                 : isLpgInspectionTool(entry)
@@ -592,6 +599,7 @@ export const toolCollection = defineCollection({
     ...(isWorkSafetyTool(entry) ? workSafetyReferences(entry) : []),
     ...(isLpgInspectionTool(entry) ? lpgInspectionReferences(entry) : []),
     ...(isPipeHeatLossTool(entry) ? pipeHeatLossFormulaIds(entry) : []),
+    ...(isExpansionTool(entry) ? expansionReferences(entry) : []),
     ...(isFormulaTool(entry)
       ? formulaCollection.references!(entry as FormulaEntry)
       : isVariantTool(entry)

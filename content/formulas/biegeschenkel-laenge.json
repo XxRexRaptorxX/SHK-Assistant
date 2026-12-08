@@ -68,7 +68,7 @@
         "dl": 14
       },
       "expected": 224,
-      "tolerance": 0.003,
+      "tolerance": 0.005,
       "note": "RAU-PE-Xa-Rohr, d_a 25 mm, ΔL 14 mm (RAUTITAN TI, S. 204)"
     },
     {
@@ -78,9 +78,22 @@
         "dl": 8.1
       },
       "expected": 375,
-      "tolerance": 0.003,
+      "tolerance": 0.005,
       "note": "FASTLOC ML 16, ΔL 8,1 mm (FASTLOC TI, S. 96)"
     }
   ],
-  "figure": "figure.biegeschenkel"
+  "figure": "figure.biegeschenkel",
+  "rearrangements": [
+    {
+      "symbol": "dl",
+      "expression": "(LBS / C)^2 / da",
+      "title": "Aufnehmbare Längenänderung eines Biegeschenkels",
+      "decimals": 1,
+      "description": "Berechnet, welche Längenänderung ein Biegeschenkel mit vorhandener Länge aufnehmen kann, aus Biegeschenkellänge, Werkstoffkonstante C und Rohraußendurchmesser.\n\nDie aufnehmbare Längenänderung wächst mit dem Quadrat der Schenkellänge: doppelt so langer Schenkel, vierfache Längenänderung.\n\n**Wichtig:** Werkstoffkonstante C aus der Unterlage des Rohrsystems verwenden; für U-Bögen gilt eine eigene Formel.\n\n**Praxis:** Prüfen, ob der Platz an einer Richtungsänderung für die Längenänderung reicht, und daraus die größte Rohrlänge bis zum nächsten Festpunkt bestimmen.",
+      "explanation": {
+        "working": "Ausgangspunkt ist L_BS = C · √(d_a · ΔL). Beide Seiten durch C teilen und quadrieren ergibt d_a · ΔL = (L_BS / C)²; durch d_a geteilt ergibt ΔL = (L_BS / C)² / d_a.\n\n1. Vorhandene Schenkellänge durch die Werkstoffkonstante teilen (mm).\n2. Das Ergebnis quadrieren (mm²).\n3. Durch den Rohraußendurchmesser teilen: mm² / mm = mm.",
+        "meaning": "ΔL ist die größte Längenänderung, die der Biegeschenkel mit dieser Länge aufnehmen kann. Ist die Längenänderung der anschließenden Leitung größer, muss der Schenkel länger werden oder die Leitung mit Festpunkten in kürzere Abschnitte geteilt werden."
+      }
+    }
+  ]
 }

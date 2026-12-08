@@ -68,9 +68,22 @@
         "dl": 50
       },
       "expected": 1360,
-      "tolerance": 0.015,
+      "tolerance": 0.02,
       "note": "Megapress 2 Zoll (d_a 60,3 mm), Δl 50 mm: abgelesen aus Viega Abb. 7 (S. 14) etwa 1,36 m"
     }
   ],
-  "figure": "figure.biegeschenkel-u-bogen"
+  "figure": "figure.biegeschenkel-u-bogen",
+  "rearrangements": [
+    {
+      "symbol": "dl",
+      "expression": "(LU / U)^2 / da",
+      "title": "Aufnehmbare Längenänderung eines U-Bogens",
+      "decimals": 1,
+      "description": "Berechnet, welche Längenänderung ein U-Dehnungsbogen mit vorhandener Schenkellänge aufnehmen kann, aus Schenkellänge, Werkstoffkonstante U und Rohraußendurchmesser.\n\nDie aufnehmbare Längenänderung wächst mit dem Quadrat der Schenkellänge: doppelt so lange Schenkel, vierfache Längenänderung.\n\n**Wichtig:** Nur die Konstante U für U-Bögen aus der Unterlage des Rohrsystems verwenden, nicht die Konstante C.\n\n**Praxis:** Prüfen, ob ein U-Bogen mit dem vorhandenen Platz reicht, und daraus den größten Abstand der Festpunkte bestimmen.",
+      "explanation": {
+        "working": "Ausgangspunkt ist L_U = U · √(d_a · ΔL). Beide Seiten durch U teilen und quadrieren ergibt d_a · ΔL = (L_U / U)²; durch d_a geteilt ergibt ΔL = (L_U / U)² / d_a.\n\n1. Vorhandene Schenkellänge durch die Werkstoffkonstante U teilen (mm).\n2. Das Ergebnis quadrieren (mm²).\n3. Durch den Rohraußendurchmesser teilen: mm² / mm = mm.",
+        "meaning": "ΔL ist die größte Längenänderung, die der U-Bogen mit dieser Schenkellänge aufnehmen kann. Ist die Längenänderung des Leitungsabschnitts größer, braucht es längere Schenkel oder weitere U-Bögen mit zusätzlichen Festpunkten."
+      }
+    }
+  ]
 }

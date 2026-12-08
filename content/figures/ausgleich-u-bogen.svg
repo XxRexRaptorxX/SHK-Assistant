@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 70">
+  <defs>
+    <marker id="ausgleich-u-bogen-move" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path class="hot" d="M0 0L10 5L0 10z"/>
+    </marker>
+  </defs>
+  <!-- Bewegungsbereich der beiden Schenkel und Richtung der Dehnung -->
+  <path class="hot-soft" d="M44 62L32 18H56z"/>
+  <path class="hot-soft" d="M76 62L64 18H88z"/>
+  <path class="dim dash" d="M44 62L32 18M44 62L56 18M76 62L64 18M76 62L88 18"/>
+  <line class="hot-line" x1="14" y1="7" x2="32" y2="7" marker-end="url(#ausgleich-u-bogen-move)"/>
+  <line class="hot-line" x1="106" y1="7" x2="88" y2="7" marker-end="url(#ausgleich-u-bogen-move)"/>
+  <!-- Leitung mit U-Bogen, läuft an beiden Enden weiter (Bruchlinie) -->
+  <path class="pipe" d="M4 18H44V62H76V18H116" style="stroke-linecap:butt"/>
+  <path class="line" d="M4 11C10 15 -2 21 4 25"/>
+  <path class="line" d="M116 11C122 15 110 21 116 25"/>
+  <!-- Festpunkte: außen und mittig im Bogen -->
+  <line class="line" x1="14" y1="9" x2="14" y2="27" style="stroke-width:4"/>
+  <line class="line" x1="106" y1="9" x2="106" y2="27" style="stroke-width:4"/>
+  <line class="line" x1="60" y1="53" x2="60" y2="70" style="stroke-width:4"/>
+</svg>

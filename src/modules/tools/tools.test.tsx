@@ -67,6 +67,7 @@ describe('Tools', () => {
       'Badplanung: Montagehöhen, Abstände und Schutzbereiche',
       'Brennstofflagerung',
       'Dampfdrucktabelle Kältemittel',
+      'Dehnungsausgleich auslegen',
       'Edle und unedle Metalle',
       'Flüssiggasprüfung an Fahrzeugen (G 607 / DGUV)',
       'Gasleitung und Gasströmungswächter bemessen',

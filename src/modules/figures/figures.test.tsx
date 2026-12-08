@@ -1,7 +1,7 @@
 import { renderToStaticMarkup } from 'react-dom/server'
 import { describe, expect, it } from 'vitest'
 import { content } from '../../content'
-import { choiceFigures, isChoiceTool, isFactorTool } from '../tools/schema'
+import { choiceFigures, isChoiceTool, isExpansionTool, isFactorTool } from '../tools/schema'
 import { formulaToolEntries, toolEntries } from '../tools/tools'
 import { FigureView } from './FigureView'
 import { checkSvg, type FigureEntry } from './schema'
@@ -61,8 +61,9 @@ describe('Skizze auf der Formelseite', () => {
       ...[...content.formulas, ...formulaToolEntries].map((formula) => formula.figure).filter(Boolean),
       ...toolEntries.filter(isChoiceTool).flatMap(choiceFigures),
       ...toolEntries.filter(isFactorTool).flatMap((tool) => [tool.figure, tool.guideFigure].filter((id) => id !== undefined)),
+      ...toolEntries.filter(isExpansionTool).flatMap((tool) => Object.values(tool.figures)),
     ])
     for (const entry of content.figures) expect(used).toContain(entry.id)
-    expect(content.figures).toHaveLength(60)
+    expect(content.figures).toHaveLength(64)
   })
 })

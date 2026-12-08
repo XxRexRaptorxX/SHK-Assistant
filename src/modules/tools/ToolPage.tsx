@@ -46,6 +46,7 @@ import {
   isWorkSafetyTool,
   isChimneySweepTool,
   isPipeHeatLossTool,
+  isExpansionTool,
   isFlueClearanceTool,
   isLpgInspectionTool,
   isPipeCutTool,
@@ -54,6 +55,7 @@ import {
 import { LpgInspection } from './LpgInspection'
 import { PipeCut } from './PipeCut'
 import { PipeHeatLossComparison } from './PipeHeatLoss'
+import { ExpansionCompensation } from './ExpansionCompensation'
 import { CableLookup } from './CableLookup'
 import { DrainageSizing } from './DrainageSizing'
 import { FactorCalculator } from './FactorCalculator'
@@ -105,9 +107,13 @@ export default function ToolPage({ entries = toolEntries }: { entries?: ToolEntr
       entry={tool}
       title={tool.title}
       back={BACK}
-      sourceGroups={valueSourceGroups(
-        isFormulaTool(tool) ? tool.variables : isVariantTool(tool) ? tool.variants.flatMap((variant) => variant.variables) : [],
-      )}
+      sourceGroups={
+        isExpansionTool(tool)
+          ? [{ title: 'Quellen der Werte', sources: tool.sources.map((source) => source.source) }]
+          : valueSourceGroups(
+              isFormulaTool(tool) ? tool.variables : isVariantTool(tool) ? tool.variants.flatMap((variant) => variant.variables) : [],
+            )
+      }
       actions={
         <>
           <HideButton id={tool.id} title={tool.title} tags={tool.tags} />
@@ -153,6 +159,8 @@ export default function ToolPage({ entries = toolEntries }: { entries?: ToolEntr
         <ChimneySweepFinder tool={tool} />
       ) : isPipeHeatLossTool(tool) ? (
         <PipeHeatLossComparison tool={tool} />
+      ) : isExpansionTool(tool) ? (
+        <ExpansionCompensation tool={tool} />
       ) : isFlueClearanceTool(tool) ? (
         <FlueClearanceLookup tool={tool} />
       ) :isHeatingCurveTool(tool) ? (

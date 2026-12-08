@@ -3,19 +3,24 @@
     <marker id="biegeschenkel-dim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path class="dim-head" d="M0 0L10 5L0 10z"/>
     </marker>
+    <marker id="biegeschenkel-move" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path class="hot" d="M0 0L10 5L0 10z"/>
+    </marker>
   </defs>
   <!-- Bewegungsbereich des Biegeschenkels: Der Bogen wandert um ±ΔL -->
-  <path class="area" d="M60 30L40 150H80z"/>
+  <path class="hot-soft" d="M60 30L40 150H80z"/>
   <path class="dim dash" d="M60 30L40 150M60 30L80 150"/>
   <!-- Rohrleitung: Biegeschenkel senkrecht, Rohrlänge L waagerecht -->
-  <path class="pipe" d="M60 30V150H300"/>
+  <path class="pipe" d="M60 8V150H322" style="stroke-linecap:butt"/>
+  <path class="line" d="M53 8C57 14 63 2 67 8"/>
+  <path class="line" d="M322 143C328 147 316 153 322 157"/>
+  <!-- Richtung der Dehnung: die Leitung schiebt den Bogen zur Seite -->
+  <line class="hot-line" x1="250" y1="136" x2="200" y2="136" marker-end="url(#biegeschenkel-move)"/>
   <!-- Festpunkt oben (FP) -->
   <line class="line" x1="46" y1="30" x2="74" y2="30" style="stroke-width:4"/>
-  <path class="thin" d="M48 30L55 21M57 30L64 21M66 30L73 21"/>
   <text class="note" x="20" y="35">FP</text>
   <!-- Festpunkt rechts (FP) -->
   <line class="line" x1="300" y1="136" x2="300" y2="164" style="stroke-width:4"/>
-  <path class="thin" d="M300 138L309 131M300 147L309 140M300 156L309 149M300 165L309 158"/>
   <text class="note" x="292" y="182">FP</text>
   <!-- Gleitschellen (GS) -->
   <path class="thin" d="M144 167H156L150 155z"/>
