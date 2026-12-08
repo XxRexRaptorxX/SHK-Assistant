@@ -711,7 +711,9 @@ Elemente (`SHAPES` in `PipeCut.tsx`) und Skizzen (`PipeCutSketch.tsx`) stehen im
 - `sources`: je Katalogseite `key`, `name`, `source` (Link mit Abrufdatum); Fundstellen `ref` mit `source` und `where`.
 - `systems`: je `key`, `manufacturer`, `label`, `note` (Rohr und Werkstoff), `sizeUnit` (`mm` oder `inch`), optional
   `description` mit `descriptionRef` (zwei, drei eigene Sätze zum System nach Herstellerangaben, kein kopierter Text; steht beim
-  Nachschlagen unter dem Systemnamen), `notice` mit `noticeRef` (z. B. Lieferstatus, Maßänderung), `contour` mit `contourRef` (Presskontur
+  Nachschlagen unter dem Systemnamen), `material` mit `materialRef` (`fitting` und optional `pipe` als Listen; Metalle
+  einheitlich als Kurzname mit Werkstoffnummer, z. B. „X5CrNiMo17-12-2 (1.4401)“, „Cu-DHP (CW024A)“, Kunststoffe
+  ausgeschrieben mit Kürzel, z. B. „Polyphenylsulfon (PPSU)“; nur Angaben aus der Quelle), `notice` mit `noticeRef` (z. B. Lieferstatus, Maßänderung), `contour` mit `contourRef` (Presskontur
   der Pressbacken, z. B. „V“; bei Schiebehülsen weglassen; `contourXl`, wenn ab 64 mm eine andere gilt) und `previousLabel`/`previousNote`, wenn Zeilen Z-Maße einer
   älteren Ausführung haben (Viega: Spalte Z*, „Vorgängerversion“).
 - `fittings` je System: `key`, `type`, optional `model`, `ref` und `rows`. `type` ist `elbow` (mit `angle`), `tee`,

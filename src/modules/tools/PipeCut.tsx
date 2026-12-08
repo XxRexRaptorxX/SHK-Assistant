@@ -190,6 +190,39 @@ function LegValues({
   )
 }
 
+/**
+ * Werkstoffe des Systems in Grau unter dem Namen, immer gleich aufgebaut: „Fitting“ und „Rohr“ als Beschriftung,
+ * daneben die Werkstoffe (Metalle mit Kurzname und Werkstoffnummer, Kunststoffe ausgeschrieben). Ohne Angabe: kurze Notiz.
+ */
+function SystemMaterial({ system, className = '' }: { system: PipeCutSystem; className?: string }) {
+  const { material } = system
+  if (!material) return <p className={`text-sm text-muted ${className}`}>{system.note}</p>
+  const rows: [string, string[] | undefined][] = [
+    ['Fitting', material.fitting],
+    ['Rohr', material.pipe],
+  ]
+  return (
+    <dl aria-label="Werkstoffe" className={`grid grid-cols-[auto_1fr] gap-x-3 gap-y-0.5 text-sm leading-snug text-muted ${className}`}>
+      {rows.map(([label, items]) =>
+        items ? (
+          <div key={label} className="contents">
+            <dt className="font-semibold">{label}</dt>
+            {/* Jeder Werkstoff bleibt zusammen, umbrochen wird nur zwischen den Einträgen */}
+            <dd>
+              {items.map((item, index) => (
+                <span key={item}>
+                  {index > 0 && ' · '}
+                  <span className={item.length <= 30 ? 'whitespace-nowrap' : undefined}>{item}</span>
+                </span>
+              ))}
+            </dd>
+          </div>
+        ) : null,
+      )}
+    </dl>
+  )
+}
+
 /** Was Z (bzw. Z1/Z2) bei geraden Fittings und Winkeln bemaßt */
 function extraMeaning(fitting: PipeCutFitting): string {
   if (isSpigotElbow(fitting)) {
@@ -408,7 +441,8 @@ function ZLookup({
       <h3 className="mt-6 text-xl leading-tight font-bold">
         {system.manufacturer} {system.label}
       </h3>
-      {system.description && <p className="mt-1 text-base leading-snug text-muted">{system.description}</p>}
+      <SystemMaterial system={system} className="mt-1" />
+      {system.description && <p className="mt-2 text-base leading-snug text-muted">{system.description}</p>}
       <ul aria-label="Auswahl" className="mt-2 flex flex-wrap gap-2">
         <li className="rounded-lg bg-accent px-3 py-1 font-bold text-accent-ink">{sizeText(system, size)}</li>
         {contour && (
@@ -568,6 +602,7 @@ function ZLookup({
         ))}
         {system.contourRef && <li>Quelle Presskontur: {pipeCutRefText(tool, system.contourRef)}</li>}
         {system.descriptionRef && <li>Quelle Systembeschreibung: {pipeCutRefText(tool, system.descriptionRef)}</li>}
+        {system.materialRef && <li>Quelle Werkstoffe: {pipeCutRefText(tool, system.materialRef)}</li>}
       </ul>
     </section>
   )
@@ -1191,7 +1226,7 @@ export function PipeCut({
             </optgroup>
           ))}
         </select>
-        <p className="mt-1 text-sm text-muted">{system.note}</p>
+        <SystemMaterial system={system} className="mt-1" />
         {system.notice && (
           <p role="note" className={info}>
             {system.notice}

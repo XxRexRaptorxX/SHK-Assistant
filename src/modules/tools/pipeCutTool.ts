@@ -77,6 +77,17 @@ const systemSchema = z.strictObject({
   descriptionRef: refSchema.optional(),
   /** Rohr und Werkstoff, z. B. „Kupferrohr, Pressverbinder aus Kupfer“ */
   note: text,
+  /**
+   * Genaue Werkstoffe laut Hersteller. Metalle als Kurzname mit Werkstoffnummer, z. B. „X5CrNiMo17-12-2 (1.4401)“,
+   * Kunststoffe ausgeschrieben mit Kürzel, z. B. „Polyphenylsulfon (PPSU)“
+   */
+  material: z
+    .strictObject({
+      fitting: z.array(text).min(1),
+      pipe: z.array(text).min(1).optional(),
+    })
+    .optional(),
+  materialRef: refSchema.optional(),
   /** Anzeige der Abmessung: mm (Außendurchmesser) oder Zoll */
   sizeUnit: z.enum(['mm', 'inch']),
   /** Presskontur der Pressbacken, z. B. „V“ oder „TH oder U“; fehlt bei Schiebehülsen und ohne Quelle */
@@ -506,6 +517,8 @@ export function checkPipeCutTool(raw: PipeCutTool): string[] {
     checkRef(system.noticeRef, where)
     checkRef(system.contourRef, where)
     checkRef(system.descriptionRef, where)
+    checkRef(system.materialRef, where)
+    if (Boolean(system.material) !== Boolean(system.materialRef)) issues.push(`${where}: material und materialRef gehören zusammen`)
     if (Boolean(system.description) !== Boolean(system.descriptionRef)) issues.push(`${where}: description und descriptionRef gehören zusammen`)
     if (Boolean(system.contour) !== Boolean(system.contourRef)) issues.push(`${where}: contour und contourRef gehören zusammen`)
     if (system.contourXl && (!system.contour || system.sizeUnit !== 'mm')) issues.push(`${where}: contourXl nur mit contour und Größen in mm`)

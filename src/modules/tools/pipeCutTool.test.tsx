@@ -215,6 +215,26 @@ describe('Rohrzuschnitt mit Z-Maßen', () => {
     expect(html).toContain('Rohranschlag bis Ende des Außengewindes')
   })
 
+  it('zeigt die Werkstoffe einheitlich unter dem Systemnamen, mit Quelle', () => {
+    // Viega Temponox: Verbinder Edelstahl 1.4301, Rohre Edelstahl 1.4520 (Systemseite, „Werkstoffe“)
+    expect(system('viegaTemponox').material).toEqual({ fitting: ['X5CrNi18-10 (1.4301)'], pipe: ['X2CrTi17 (1.4520)'] })
+    for (const s of tool.systems) expect(Boolean(s.material) === Boolean(s.materialRef)).toBe(true)
+    const html = lookup({ initialSystem: 'viegaTemponox', initialSize: '22' })
+    expect(html).toContain('aria-label="Werkstoffe"')
+    expect(html).toContain('<dt class="font-semibold">Rohr</dt><dd><span><span class="whitespace-nowrap">X2CrTi17 (1.4520)</span></span></dd>')
+    expect(html).toContain('Quelle Werkstoffe:')
+  })
+
+  it('übernimmt die Viega-Systeme aus den Submittal Packages', () => {
+    // Viega Lötfittings Bogen 90° Modell 95002A, d15: Z 18, L 29 (Art. 100 018)
+    expect(elbowPick(system('viegaLoetfittings'), '15', 90)?.row).toMatchObject({ z: [18], l: [29], article: '100 018' })
+    // Viega Seapress-Bogen 90° Modell 0316, d22: Z 26, L 49 (Art. 453 176)
+    expect(elbowPick(system('viegaSeapress'), '22', 90)?.row).toMatchObject({ z: [26], l: [49], article: '453 176' })
+    for (const key of ['viegaSanpressLF', 'viegaSanpressInoxLF', 'viegaPrestaboLF', 'viegaSanfixFosta', 'viegaMaxiplex', 'viegaGeopress', 'viegaGeopressK', 'viegaGeopressKGas']) {
+      expect(system(key).description).toBeTruthy()
+    }
+  })
+
   it('zeigt Bögen mit Einsteckende nur, wo die Pressseite vom Bogen abweicht', () => {
     // Geberit Mapress C-Stahl Bogen 90° mit Einschubende d15 (20302): Z 18, L 38, H 48; Bogen 90° d15: Z 29, L 49
     const cStahl = system('geberitMapressCStahl')
