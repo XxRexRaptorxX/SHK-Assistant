@@ -1,11 +1,95 @@
-import type { ReactNode } from 'react'
+import { useId, type ReactNode } from 'react'
 
 // Eigene, schematische Skizzen für den Rohrzuschnitt. Das Rohr ist in der Akzentfarbe gezeichnet und steckt bis zum
 // Anschlag im Fitting; Fittings sind grau, Mittellinien gestrichelt.
 
 const ACCENT = 'var(--color-accent)'
-const BODY = { fill: 'none', stroke: 'currentColor', strokeOpacity: 0.45, strokeWidth: 13, strokeLinejoin: 'round' } as const
 const CENTER = { fill: 'none', stroke: 'currentColor', strokeWidth: 0.8, strokeDasharray: '5 2 1 2' } as const
+/** Wandstärke der Fittingkörper in der Skizze */
+const BODY_WIDTH_SMALL = 13
+/** Umrisslinie der Fittingkörper, wie bei Muffen und Übergängen (PART) */
+const OUTLINE = 1.2
+
+type Point = readonly [number, number]
+
+/** Ein Schenkel des Fittingkörpers als Linienzug mit Breite; open: Enden, die frei liegen und eine Stirnkante bekommen */
+interface BodySegment {
+  points: readonly Point[]
+  width: number
+  open?: readonly [boolean, boolean]
+  /** Pressende mit Sicke (Verbreiterung am Ende), wie bei den Muffen */
+  beads?: readonly [boolean, boolean]
+}
+
+/** Sicke am Ende eines Schenkels: kurzes, breiteres Stück (Länge und Überstand wachsen mit der Breite) */
+function beadSegment(end: Point, next: Point, width: number): BodySegment {
+  const size = width * 0.3
+  const dx = next[0] - end[0]
+  const dy = next[1] - end[1]
+  const length = Math.hypot(dx, dy) || 1
+  return { points: [end, [end[0] + (dx / length) * size, end[1] + (dy / length) * size]], width: width + size }
+}
+
+/** Fügt für jedes Pressende die Sicke als eigenes Stück hinzu, damit der Umriss außen um sie herumläuft */
+const withBeads = (segments: readonly BodySegment[]): BodySegment[] =>
+  segments.flatMap((segment) => {
+    const { points, width, beads = [false, false] } = segment
+    const last = points.length - 1
+    return [
+      segment,
+      ...(beads[0] && last > 0 ? [beadSegment(points[0]!, points[1]!, width)] : []),
+      ...(beads[1] && last > 0 ? [beadSegment(points[last]!, points[last - 1]!, width)] : []),
+    ]
+  })
+
+/** Endpunkt um die Umrissbreite verlängern, damit auch die Stirnkante eine Umrisslinie hat */
+function extendEnd(end: Point, next: Point, by: number): Point {
+  const dx = end[0] - next[0]
+  const dy = end[1] - next[1]
+  const length = Math.hypot(dx, dy) || 1
+  return [end[0] + (dx / length) * by, end[1] + (dy / length) * by]
+}
+
+const pathOf = (points: readonly Point[]) => `M ${points.map(([x, y]) => `${x} ${y}`).join(' L ')}`
+
+/**
+ * Fittingkörper aus einem oder mehreren Schenkeln (Bogen, T-Stück, Winkel): halbdurchsichtig gefüllt mit Umrisslinie
+ * außen herum. Die Umrisslinie ist ein breiterer Strich, aus dem eine Maske das Innere ausschneidet; so entstehen an
+ * Knick und Abzweig keine Linien im Inneren.
+ */
+function FittingBody({ segments: given, join = 'round' }: { segments: readonly BodySegment[]; join?: 'round' | 'miter' }) {
+  const id = `body${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`
+  const segments = withBeads(given)
+  const outer = segments.map(({ points, width, open = [true, true] }) => {
+    const all = [...points]
+    if (open[0] && all.length > 1) all[0] = extendEnd(all[0]!, all[1]!, OUTLINE)
+    if (open[1] && all.length > 1) all[all.length - 1] = extendEnd(all[all.length - 1]!, all[all.length - 2]!, OUTLINE)
+    return { d: pathOf(all), width: width + 2 * OUTLINE }
+  })
+  const inner = segments.map(({ points, width }) => ({ d: pathOf(points), width }))
+  return (
+    <g fill="none" strokeLinejoin={join}>
+      <mask id={id} maskUnits="userSpaceOnUse" x={-1000} y={-1000} width={3000} height={3000}>
+        {outer.map(({ d, width }, index) => (
+          <path key={`o${index}`} d={d} stroke="white" strokeWidth={width} strokeLinejoin={join} />
+        ))}
+        {inner.map(({ d, width }, index) => (
+          <path key={`i${index}`} d={d} stroke="black" strokeWidth={width} strokeLinejoin={join} />
+        ))}
+      </mask>
+      <g stroke="currentColor" opacity={0.32}>
+        {inner.map(({ d, width }, index) => (
+          <path key={index} d={d} strokeWidth={width} />
+        ))}
+      </g>
+      <g stroke="currentColor" opacity={0.85} mask={`url(#${id})`}>
+        {outer.map(({ d, width }, index) => (
+          <path key={index} d={d} strokeWidth={width} />
+        ))}
+      </g>
+    </g>
+  )
+}
 
 /** Maßlinie mit Pfeilen und Beschriftung (waagrecht) */
 function Dimension({ x1, x2, y, label, labelY }: { x1: number; x2: number; y: number; label: string; labelY: number }) {
@@ -34,33 +118,51 @@ const LEG = 28
 const DIM_Y = 66
 const L_Y = 86
 
-function leg(angle: number): [number, number] {
+/** Einsteckende: so lang wie der Schenkel plus Überstand, dünner als die Pressmuffe (Rohraußendurchmesser) */
+const SPIGOT_LEG = LEG + 12
+
+function leg(angle: number, length = LEG): [number, number] {
   // Bogen mit Ablenkung angle: Das Rohr kommt von rechts, der andere Schenkel zeigt um angle gedreht nach links oben
   const rad = (angle * Math.PI) / 180
-  return [CX - Math.cos(rad) * LEG, CY - Math.sin(rad) * LEG]
+  return [CX - Math.cos(rad) * length, CY - Math.sin(rad) * length]
 }
 
 /**
  * Skizze eines Bogens (mit Winkel): Fittingmitte bis Rohranschlag = Z, Rohranschlag bis Vorderkante = Einschubtiefe e,
- * Fittingmitte bis Vorderkante = L
+ * Fittingmitte bis Vorderkante = L. Mit spigot ist der andere Schenkel ein glattes Einsteckende (Bogen i/a).
  */
 export function FittingSketch({
   angle = 90,
+  spigot = false,
   measure = 'z',
   className = '',
 }: {
   angle?: number
+  spigot?: boolean
   measure?: SketchMeasure
   className?: string
 }) {
-  const [x, y] = leg(angle)
-  const height = measure === 'all' ? 104 : 86
+  const [x, y] = leg(angle, spigot ? SPIGOT_LEG : LEG)
+  const [bendX, bendY] = leg(angle, 8)
+  // Platz nach oben für das längere Einsteckende
+  const top = spigot ? Math.min(4, Math.floor(y) - 4) : 4
+  const height = (measure === 'all' ? 104 : 86) + (4 - top)
   const showZ = measure !== 'e'
   const showE = measure !== 'z'
   const bottom = measure === 'all' ? L_Y + 4 : DIM_Y + 4
   return (
-    <svg viewBox={`8 4 ${W - 10} ${height - 4}`} className={className} aria-hidden="true" focusable="false">
-      <path d={`M ${x} ${y} L ${CX} ${CY} L ${BODY_END} ${CY}`} {...BODY} />
+    <svg viewBox={`8 ${top} ${W - 10} ${height - 4}`} className={className} aria-hidden="true" focusable="false">
+      <FittingBody
+        segments={
+          spigot
+            ? [
+                // Stirnkante am Übergang Muffe → dünneres Einsteckende
+                { points: [[bendX, bendY], [CX, CY], [BODY_END, CY]], width: BODY_WIDTH_SMALL, beads: [false, true] },
+                { points: [[CX, CY], [x, y]], width: 9 },
+              ]
+            : [{ points: [[x, y], [CX, CY], [BODY_END, CY]], width: BODY_WIDTH_SMALL, beads: [true, true] }]
+        }
+      />
       <path d={`M ${x} ${y} L ${CX} ${CY} L ${W} ${CY}`} {...CENTER} />
       <line x1={STOP} y1={CY} x2={W - 2} y2={CY} stroke={ACCENT} strokeWidth={7} />
       <g stroke="currentColor" strokeWidth={1}>
@@ -102,7 +204,12 @@ export function TeeSketch({ measure = 'z', className = '' }: { measure?: SketchM
   const dimY = cy + 24
   return (
     <svg viewBox="0 0 160 104" className={className} aria-hidden="true" focusable="false">
-      <path d={`M ${cx - reach} ${cy} L ${cx + reach} ${cy} M ${cx} ${cy} L ${cx} ${cy - reach}`} {...BODY} />
+      <FittingBody
+        segments={[
+          { points: [[cx - reach, cy], [cx + reach, cy]], width: BODY_WIDTH_SMALL, beads: [true, true] },
+          { points: [[cx, cy], [cx, cy - reach]], width: BODY_WIDTH_SMALL, open: [false, true], beads: [false, true] },
+        ]}
+      />
       <path d={`M ${cx - reach - 8} ${cy} L ${cx + reach + 8} ${cy} M ${cx} ${cy + 8} L ${cx} ${cy - reach - 8}`} {...CENTER} />
       {/* Rohre in allen drei Anschlüssen */}
       <g stroke={ACCENT} strokeWidth={7}>
@@ -158,48 +265,141 @@ function ThreadBar({ x1, x2, y }: { x1: number; x2: number; y: number }) {
   )
 }
 
-/** Gerades Fitting: Z zwischen den Enden der eingesteckten bzw. eingeschraubten Teile, L = Gesamtlänge (nur bei „all“) */
+/** Bauform eines geraden Fittings für die Skizze */
+export type InlineKind = 'coupling' | 'reducer' | 'union' | 'crossover'
+
+const PART = { fill: 'currentColor', fillOpacity: 0.32, stroke: 'currentColor', strokeOpacity: 0.85, strokeWidth: 1.2 } as const
+
+/** Pressmuffe: Hülse mit Sicke am offenen Ende (side = Seite der Öffnung) */
+function PressSocket({ x1, x2, y, r, open }: { x1: number; x2: number; y: number; r: number; open: 'left' | 'right' }) {
+  const bead = open === 'left' ? x1 : x2 - 4
+  return (
+    <g {...PART}>
+      <rect x={x1} y={y - r} width={x2 - x1} height={2 * r} />
+      <rect x={bead} y={y - r - 2} width={4} height={2 * r + 4} rx={1.5} />
+    </g>
+  )
+}
+
+/** Eingestecktes Rohr bis zum Anschlag */
+function Pipe({ x1, x2, y, r }: { x1: number; x2: number; y: number; r: number }) {
+  return <rect x={Math.min(x1, x2)} y={y - r} width={Math.abs(x2 - x1)} height={2 * r} fill={ACCENT} />
+}
+
+/** Sechskant (Schlüsselfläche bzw. Überwurfmutter), von der Seite gesehen */
+function Hex({ x1, x2, y, r }: { x1: number; x2: number; y: number; r: number }) {
+  const w = x2 - x1
+  return (
+    <g {...PART} fillOpacity={0.32}>
+      <rect x={x1} y={y - r} width={w} height={2 * r} rx={1} />
+      <line x1={x1} y1={y - r / 2} x2={x2} y2={y - r / 2} />
+      <line x1={x1} y1={y + r / 2} x2={x2} y2={y + r / 2} />
+    </g>
+  )
+}
+
+/** Gewinde von der Seite: schraffierter Zapfen (eingeschraubtes Gegenstück oder eigenes Außengewinde) */
+function ThreadPart({ x1, x2, y, r }: { x1: number; x2: number; y: number; r: number }) {
+  const lines = []
+  for (let x = x1 + 2; x < x2 - 1; x += 3) lines.push(<line key={x} x1={x} y1={y - r} x2={x + 2} y2={y + r} />)
+  return (
+    <g stroke="currentColor">
+      <rect x={x1} y={y - r} width={x2 - x1} height={2 * r} fill="currentColor" fillOpacity={0.12} strokeWidth={0.8} />
+      <g strokeWidth={0.7} strokeOpacity={0.7}>
+        {lines}
+      </g>
+    </g>
+  )
+}
+
+/**
+ * Gerades Fitting, schematisch: Muffe (zwei gleiche Pressenden), Reduzierung (zwei Größen, bei Einsteckende links ein glattes
+ * Rohrende), Verschraubung (zwei Teile mit Überwurfmutter), Übergänge mit Sechskant und Gewinde, Überbogen.
+ * Z zwischen den Enden der eingesteckten bzw. eingeschraubten Teile, L = Gesamtlänge (nur bei „all“).
+ */
 export function InlineSketch({
   ends,
-  crossover = false,
+  kind = 'coupling',
   measure = 'z',
   className = '',
 }: {
   ends: [FittingEnd, FittingEnd]
-  crossover?: boolean
+  kind?: InlineKind
   measure?: SketchMeasure
   className?: string
 }) {
   const y = 32
   const all = measure === 'all'
-  const left = ends[0] === 'spigot' ? 28 : 38
   const showZ = measure !== 'e'
   const showE = measure !== 'z'
-  const right = 122
-  const bodyRight = ends[1] === 'male' ? 104 : right
-  const z1 = ends[0] === 'spigot' ? left : 58
-  const z2 = ends[1] === 'male' ? right : 102
-  const body = crossover
-    ? `M ${left} ${y} L 58 ${y} L 70 ${y - 14} L 90 ${y - 14} L 102 ${y} L ${bodyRight} ${y}`
-    : `M ${left} ${y} L ${bodyRight} ${y}`
+  const reduced = kind === 'reducer'
+  // Größen: links bei Reduzierungen die größere Seite
+  const rL = reduced ? 13 : 11
+  const pL = reduced ? 9 : 7
+  const rR = reduced ? 8.5 : 11
+  const pR = reduced ? 5 : 7
+  const spigot = ends[0] === 'spigot'
+  const left = spigot ? 14 : 30
+  const right = 130
+  // Rohranschläge bzw. Ende des Gewindes
+  const z1 = spigot ? left : 52
+  const z2 = ends[1] === 'male' ? right : ends[1] === 'female' ? 106 : 108
+  const parts: ReactNode[] = []
+  const male = ends[1] === 'male'
+  const female = ends[1] === 'female'
+  // Wo das rechte Teil beginnt (Pressmuffe, Sechskant bzw. Überwurfmutter)
+  const joint = kind === 'crossover' ? 100 : kind === 'union' ? 70 : spigot ? 66 : reduced ? 76 : male || female ? 84 : 80
+  // linke Seite: Einsteckende (glatt, Außendurchmesser der größeren Seite) oder Pressmuffe
+  const leftEnd = kind === 'crossover' ? 60 : spigot ? 56 : reduced ? 66 : joint
+  if (spigot) {
+    const rs = kind === 'crossover' ? pL : rL - 1.5
+    parts.push(<rect key="spigot" x={left} y={y - rs} width={leftEnd - left} height={2 * rs} {...PART} />)
+    if (kind !== 'crossover') parts.push(<path key="cone" d={`M ${leftEnd} ${y - rs} L ${joint} ${y - rR} L ${joint} ${y + rR} L ${leftEnd} ${y + rs} Z`} {...PART} />)
+  } else {
+    parts.push(<PressSocket key="l" x1={left} x2={leftEnd} y={y} r={rL} open="left" />)
+    if (reduced) parts.push(<path key="cone" d={`M ${leftEnd} ${y - rL} L ${joint} ${y - rR} L ${joint} ${y + rR} L ${leftEnd} ${y + rL} Z`} {...PART} />)
+  }
+  if (kind === 'crossover') {
+    parts.push(
+      // Mittelstück: kurze gerade Stücke an beiden Enden, damit es senkrecht an Einsteckende bzw. Muffe anschließt
+      <FittingBody
+        key="arc"
+        segments={[
+          {
+            points: [[60, y], [63, y], [71, y - 16], [89, y - 16], [97, y], [100, y]],
+            width: 2 * pL + 2,
+            open: [false, false],
+          },
+        ]}
+      />,
+      <circle key="pipe" cx={80} cy={y + 4} r={6} fill="none" stroke="currentColor" strokeWidth={1} strokeDasharray="2 2" />,
+    )
+  }
+  // rechte Seite
+  if (ends[1] === 'press') parts.push(<PressSocket key="r" x1={kind === 'union' ? 90 : joint} x2={right} y={y} r={rR} open="right" />)
+  else if (female) parts.push(<Hex key="hex" x1={joint} x2={right} y={y} r={13} />)
+  else parts.push(<Hex key="hex" x1={joint} x2={kind === 'union' ? 94 : 102} y={y} r={kind === 'union' ? 15 : 13} />)
+  if (kind === 'union' && ends[1] === 'press') parts.push(<Hex key="nut" x1={68} x2={92} y={y} r={15} />)
+  if (kind === 'union' && female) parts.push(<line key="joint" x1={92} y1={y - 13} x2={92} y2={y + 13} stroke="currentColor" strokeWidth={1.2} />)
+  const threadStart = kind === 'union' ? 94 : 102
   return (
-    <svg viewBox={`0 4 160 ${all ? 88 : 64}`} className={className} aria-hidden="true" focusable="false">
-      <path d={body} {...BODY} />
-      {crossover && <circle cx={80} cy={y + 2} r={6} fill="none" stroke="currentColor" strokeWidth={1} strokeDasharray="2 2" />}
-      {ends[0] === 'press' && <line x1={4} y1={y} x2={z1} y2={y} stroke={ACCENT} strokeWidth={7} />}
-      {ends[1] === 'press' && <line x1={z2} y1={y} x2={156} y2={y} stroke={ACCENT} strokeWidth={7} />}
-      {ends[1] === 'male' && <ThreadBar x1={bodyRight} x2={right} y={y} />}
-      {ends[1] === 'female' && <ThreadBar x1={z2} x2={right + 8} y={y} />}
+    <svg viewBox={`0 8 160 ${all ? 94 : 70}`} className={className} aria-hidden="true" focusable="false">
+      {parts}
+      <line x1={2} y1={y} x2={158} y2={y} {...CENTER} />
+      {ends[0] === 'press' && <Pipe x1={2} x2={z1} y={y} r={pL} />}
+      {ends[1] === 'press' && <Pipe x1={z2} x2={158} y={y} r={pR} />}
+      {male && <ThreadPart x1={threadStart} x2={right} y={y} r={8} />}
+      {female && <ThreadPart x1={z2} x2={right + 16} y={y} r={8} />}
       <g stroke="currentColor" strokeWidth={1}>
-        <line x1={z1} y1={y + 8} x2={z1} y2={62} />
-        <line x1={z2} y1={y + 8} x2={z2} y2={62} />
-        {(all || (showE && ends[0] === 'press')) && <line x1={left} y1={y + 8} x2={left} y2={all ? 84 : 62} />}
-        {(all || (showE && ends[1] === 'press')) && <line x1={right} y1={y + 8} x2={right} y2={all ? 84 : 62} />}
+        <line x1={z1} y1={y + 16} x2={z1} y2={64} />
+        <line x1={z2} y1={y + 16} x2={z2} y2={64} />
+        {(all || (showE && ends[0] === 'press')) && <line x1={left} y1={y + 16} x2={left} y2={all ? 86 : 64} />}
+        {(all || (showE && ends[1] === 'press')) && <line x1={right} y1={y + 16} x2={right} y2={all ? 86 : 64} />}
       </g>
-      {showZ && <Dimension x1={z1} x2={z2} y={58} label="Z" labelY={54} />}
-      {showE && ends[0] === 'press' && <Dimension x1={left} x2={z1} y={58} label="e" labelY={54} />}
-      {showE && ends[1] === 'press' && <Dimension x1={z2} x2={right} y={58} label="e" labelY={54} />}
-      {all && <Dimension x1={left} x2={right} y={80} label="L" labelY={76} />}
+      {showZ && <Dimension x1={z1} x2={z2} y={60} label="Z" labelY={74} />}
+      {showE && ends[0] === 'press' && <Dimension x1={left} x2={z1} y={60} label="e" labelY={74} />}
+      {showE && ends[1] === 'press' && <Dimension x1={z2} x2={right} y={60} label="e" labelY={74} />}
+      {all && <Dimension x1={left} x2={right} y={84} label="L" labelY={98} />}
     </svg>
   )
 }
@@ -219,7 +419,8 @@ export function AngleSketch({
   const showE = measure !== 'z'
   return (
     <svg viewBox={all ? '0 -16 140 116' : '20 0 110 100'} className={className} aria-hidden="true" focusable="false">
-      <path d="M 110 34 L 74 34 L 74 74" {...BODY} />
+      {/* Rechts Innengewinde (ohne Sicke), unten Pressende */}
+      <FittingBody segments={[{ points: [[110, 34], [74, 34], [74, 74]], width: BODY_WIDTH_SMALL, beads: [false, true] }]} />
       <path d="M 66 34 L 124 34 M 74 26 L 74 98" {...CENTER} />
       {flange && <line x1={64} y1={16} x2={64} y2={52} stroke="currentColor" strokeWidth={4} strokeOpacity={0.7} />}
       <line x1={74} y1={56} x2={74} y2={98} stroke={ACCENT} strokeWidth={7} />
@@ -364,7 +565,7 @@ function ElementShape({ cx, dir, element }: { cx: number; dir: 1 | -1; element: 
     const y = PY - Math.sin(rad) * ARM
     return (
       <>
-        <path d={`M ${x} ${y} L ${cx} ${PY} L ${cx + dir * FRONT_DX} ${PY}`} {...BODY} strokeWidth={BODY_WIDTH} />
+        <FittingBody segments={[{ points: [[x, y], [cx, PY], [cx + dir * FRONT_DX, PY]], width: BODY_WIDTH, beads: [true, true] }]} />
         <path d={`M ${x} ${y} L ${cx} ${PY} L ${cx} ${PY + 18}`} {...CENTER} />
         {/* Rechts nicht in die Wand schreiben */}
         {/* Reihenfolge überall: erst die Größe, darunter weitere Angaben wie der Winkel */}
@@ -390,12 +591,18 @@ function ElementShape({ cx, dir, element }: { cx: number; dir: 1 | -1; element: 
         ]
   return (
     <>
-      <g stroke="currentColor" opacity={0.45}>
-        <line x1={cx} y1={PY} x2={cx + dir * FRONT_DX} y2={PY} strokeWidth={BODY_WIDTH} />
-        {arms.map(({ dx, dy, leg }, index) => (
-          <line key={index} x1={cx} y1={PY} x2={cx + dx} y2={PY + dy} strokeWidth={leg.width} />
-        ))}
-      </g>
+      <FittingBody
+        join="miter"
+        segments={[
+          { points: [[cx, PY], [cx + dir * FRONT_DX, PY]], width: BODY_WIDTH, beads: [false, true] },
+          // Gewindeschenkel ohne Sicke
+          ...arms.map(({ dx, dy, leg }) => ({
+            points: [[cx, PY], [cx + dx, PY + dy]] as const,
+            width: leg.width,
+            beads: [false, !leg.thread] as const,
+          })),
+        ]}
+      />
       {arms.map((arm, index) => (
         <Arm key={index} cx={cx} dir={dir} {...arm} />
       ))}
@@ -506,9 +713,9 @@ export function CutSketch({
 
 export interface TileValue {
   size?: string
-  /** z. B. „Z1 = 29 mm“ (Akzentfarbe) */
+  /** z. B. „Z1 = 29“ (Akzentfarbe) */
   z?: string
-  /** z. B. „e1 = 23 mm“ (Textfarbe) */
+  /** z. B. „e1 = 23“ (Textfarbe) */
   e?: string
   /** Weitere Maße, kleiner, z. B. „L1 = 42“ */
   more?: string
@@ -560,8 +767,12 @@ export function TileGrid({
                   {tile.values.map((value, index) => (
                     <span key={index} className="block py-1">
                       {value.size && <span className="block text-sm text-muted">{value.size}</span>}
-                      {/* Mehrere Anschlüsse: Z und e nebeneinander, sonst untereinander */}
-                      <span className={`flex flex-wrap justify-center gap-x-3 font-bold ${value.size ? 'text-base' : 'flex-col text-lg'}`}>
+                      <span
+                        className={`flex flex-wrap justify-center font-bold whitespace-nowrap ${
+                          // Lange Werte etwas kleiner, damit Z und e auf dem Handy nebeneinander passen
+                          `${value.z ?? ''}${value.e ?? ''}`.length > 14 ? 'gap-x-2 text-sm tracking-tight' : 'gap-x-3 text-base'
+                        }`}
+                      >
                         {value.z && <span className="text-accent">{value.z}</span>}
                         {value.e && <span className="text-ink">{value.e}</span>}
                       </span>

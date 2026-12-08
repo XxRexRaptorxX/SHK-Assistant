@@ -3,12 +3,14 @@ import { describe, expect, it } from 'vitest'
 import { lengthText, mmText, PipeCut, readLength } from './PipeCut'
 import {
   checkPipeCutTool,
+  contourFor,
   elbowPick,
   endChoices,
   extraFittings,
   insertionDepth,
   isThread,
   pipeCutLength,
+  resolvePipeCutTool,
   secondSizes,
   socketDepths,
   systemSizes,
@@ -25,7 +27,7 @@ import { filterTools, toolEntries } from './tools'
 
 const entry = toolEntries.find((candidate) => candidate.id === 'tool.rohrzuschnitt')
 if (!entry || !isPipeCutTool(entry)) throw new Error('Zuschnitt-Tool erwartet')
-const tool: PipeCutTool = entry
+const tool: PipeCutTool = resolvePipeCutTool(entry)
 const system = (key: string): PipeCutSystem => {
   const found = tool.systems.find((candidate) => candidate.key === key)
   if (!found) throw new Error(`System ${key} fehlt`)
@@ -35,7 +37,7 @@ const profipress = system('viegaProfipress')
 
 describe('Rohrzuschnitt mit Z-Maßen', () => {
   it('ist fehlerfrei, öffentlich und noch ungeprüft', () => {
-    expect(checkPipeCutTool(tool)).toEqual([])
+    expect(checkPipeCutTool(entry)).toEqual([])
     expect(tool.status).toBe('draft')
     expect(tool.visibility).toBe('public')
   })
@@ -77,6 +79,52 @@ describe('Rohrzuschnitt mit Z-Maßen', () => {
     // VSH XPress Edelstahl Bogen 90° R2708, d 22 (6190228): z 30 mm, l 51 mm; Kupfer 7002A, d 22: z 26 mm, l 47 mm
     expect(elbowPick(system('vshEdelstahl'), '22', 90)!.row).toMatchObject({ z: [30], l: [51], article: '6190228' })
     expect(elbowPick(system('vshKupfer'), '22', 90)!.row).toMatchObject({ z: [26], l: [47] })
+    // Pipetec PFW2020: Z 18, L 41; Rehau PX 90° 20: z 26, a 43; Conel CCCB22: Z 27, L 50
+    expect(elbowPick(system('pipetec'), '20', 90)!.row).toMatchObject({ z: [18], l: [41] })
+    expect(elbowPick(system('rehauRautitan'), '20', 90)!.row).toMatchObject({ z: [26], l: [43] })
+    expect(elbowPick(system('conelCopper'), '22', 90)!.row).toMatchObject({ z: [27], l: [50] })
+    expect(elbowPick(system('conexBPress'), '22', 90)!.row).toMatchObject({ z: [19], l: [42] })
+    // Geberit Mepla Winkel 90° d20: Z 2,2 cm, L 5,1 cm; Conex >B< Press XL P5002, 108: L 205,5, Z 145; Gas mit eigener Artikelnummer
+    expect(elbowPick(system('geberitMepla'), '20', 90)!.row).toMatchObject({ z: [22], l: [51] })
+    expect(elbowPick(system('conexBPress'), '108', 90)!.row).toMatchObject({ z: [145], l: [205.5] })
+    // SANHA-Press Bogen 90° 16002A22: H 50, z 27; Gas mit eigener Nummer 110002A22; NiroTherm 22: neu z 26 (H 49), alt z 28
+    expect(elbowPick(system('sanhaPress'), '22', 90)!.row).toMatchObject({ z: [27], l: [50], article: '16002A22' })
+    expect(elbowPick(system('sanhaPressGas'), '22', 90)!.row).toMatchObject({ z: [27], l: [50], article: '110002A22' })
+    expect(elbowPick(system('sanhaNiroTherm'), '22', 90)!.row).toMatchObject({ z: [26], l: [49], zPrevious: [28] })
+    // SANHA-Press T-Stück egal 22 (S. 5, nur als Bild im PDF): Durchgang L 39 / z 15, Abzweig H 37 / z 13
+    expect(teePicks(system('sanhaPress'), '22', 'teeRun')[0]!.row).toMatchObject({ z: [15, 13, 15], l: [39, 37, 39] })
+    const gas = elbowPick(system('geberitMapressEdelstahlGas'), '28', 90)!.row
+    expect(gas.article).toBeTruthy()
+    expect(gas.article).not.toBe(elbowPick(system('geberitMapressEdelstahl'), '28', 90)!.row.article)
+  })
+
+  it('setzt mitgenutzte Zeilen mit eigener Artikelnummer ein und meldet falsche Verweise', () => {
+    const own = profipress.fittings[0]!
+    const copy = (over: object): PipeCutTool => ({
+      ...tool,
+      systems: [
+        profipress,
+        { ...profipress, key: 'kopie', fittings: [{ ...own, rows: [], sameAs: { system: 'viegaProfipress', fitting: own.key, articles: { '22': 'X 1' }, ...over } }] },
+      ],
+    })
+    expect(resolvePipeCutTool(copy({})).systems[1]!.fittings[0]!.rows).toEqual([{ ...own.rows.find((row) => row.d[0] === '22')!, article: 'X 1' }])
+    expect(checkPipeCutTool(copy({ articles: { '23': '' } }))).toContain(`systems (kopie), ${own.key}: sameAs: Abmessung 23 fehlt beim Ziel`)
+    expect(checkPipeCutTool(copy({ fitting: 'fehlt' }))).toContain(`systems (kopie), ${own.key}: sameAs: "viegaProfipress/fehlt" gibt es nicht`)
+  })
+
+  it('nennt die Presskontur mit Quelle, bei Schiebehülsen keine', () => {
+    expect(system('geberitMapressEdelstahl').contour).toBe('M')
+    expect(system('conelCopper').contour).toBe('V')
+    expect(system('rehauRautitan').contour).toBeUndefined()
+    // Nur beim Nachschlagen, in der Überschrift über der Legende
+    const html = (mode: 'lookup' | 'calculate') =>
+      renderToStaticMarkup(<PipeCut tool={tool} initialMode={mode} initialSystem="conelCopper" initialSize="22" />)
+    expect(html('lookup')).toContain('Presskontur <strong class="text-accent">V</strong>')
+    expect(html('lookup')).toContain('Quelle Presskontur: Conel')
+    expect(html('calculate')).not.toContain('Presskontur <strong')
+    // XL-Größen können eine andere Kontur haben
+    expect(contourFor(profipress, '54')).toBe('V')
+    expect(contourFor(profipress, '76,1')).toBe('VF')
   })
 
   it('rechnet Mittenmaß minus Z-Maße und Wandabstände', () => {
@@ -120,9 +168,9 @@ describe('Rohrzuschnitt mit Z-Maßen', () => {
   it('zeigt Z-Maß und Einschubtiefe in jeder Kachel, unten alle Maße des Fittings', () => {
     const z = lookup()
     expect(z).not.toContain('Welches Maß?')
-    for (const value of ['Z = 26 mm', 'Z = 11 mm']) expect(z).toContain(value)
+    for (const value of ['Z = 26', 'Z = 11']) expect(z).toContain(value)
     // Einschubtiefe zusätzlich in jeder Kachel, Anschlüsse einzeln benannt statt „29 / 16“
-    for (const value of ['e = 23 mm', '>Z1 = 29<', '>Z2 = 16<', '>e1 = 23<']) expect(z).toContain(value)
+    for (const value of ['e = 23', '>Z1 = 29<', '>Z2 = 16<', '>e1 = 23<']) expect(z).toContain(value)
     expect(z).not.toMatch(/\d+ \/ \d+/)
     // Erst alle Einstellungen, dann nur noch Kacheln
     expect(z.indexOf('>Größe 3<')).toBeLessThan(z.indexOf('aria-label="Bögen und T-Stücke"'))
@@ -130,7 +178,7 @@ describe('Rohrzuschnitt mit Z-Maßen', () => {
     expect(z).toContain('Alle Maße: Bogen 90°')
     for (const value of ['Z = 26', 'e = 23', 'L = 49', 'Vorgängerversion: Z* = 19', 'Art.-Nr. 291 518']) expect(z).toContain(value)
     // Länge, Schlüsselweite und Höhen klein dazu, soweit angegeben; Legende erklärt die Buchstaben
-    for (const text of ['>L = 49 mm<', '>L1 = 42<', 'SW1 = ', 'H1 = ']) expect(z).toContain(text)
+    for (const text of ['>L = 49<', '>L1 = 42<', 'SW1 = ', 'H1 = ']) expect(z).toContain(text)
     for (const text of ['Z-Maß', 'Einschubtiefe', 'Baulänge', 'Schlüsselweite', 'Höhe']) expect(z).toContain(`${text}</dd>`)
     expect(z).not.toContain('<table')
     expect(z).not.toContain('Rohr ablängen auf')
@@ -165,6 +213,27 @@ describe('Rohrzuschnitt mit Z-Maßen', () => {
     }
     expect(html).toContain('Alle Maße: Übergangsstück mit Außengewinde')
     expect(html).toContain('Rohranschlag bis Ende des Außengewindes')
+  })
+
+  it('zeigt Bögen mit Einsteckende nur, wo die Pressseite vom Bogen abweicht', () => {
+    // Geberit Mapress C-Stahl Bogen 90° mit Einschubende d15 (20302): Z 18, L 38, H 48; Bogen 90° d15: Z 29, L 49
+    const cStahl = system('geberitMapressCStahl')
+    const pick = extraFittings(cStahl, '15').find((extra) => extra.label === 'Bogen 90° mit Einsteckende')?.picks[0]
+    expect(pick?.row).toMatchObject({ z: [18, 48], l: [38, 48], article: '20302' })
+    expect(elbowPick(cStahl, '15', 90)?.row).toMatchObject({ z: [29], l: [49] })
+    // Viega Sanpress 2216.1 d15: gleiche Pressseite wie 2216, darum keine Kachel
+    expect(extraFittings(system('viegaSanpress'), '15').some((extra) => extra.label.startsWith('Bogen'))).toBe(false)
+    expect(extraFittings(system('viegaSanpress'), '22').find((extra) => extra.label === 'Bogen 90° mit Einsteckende')?.picks[0]?.row).toMatchObject({
+      z: [24, 47],
+      l: [48, 47],
+    })
+    const html = lookup({ initialSystem: 'geberitMapressCStahl', initialSize: '15', initialFitting: 'extra:Bogen 90° mit Einsteckende' })
+    expect(html).toContain('aria-label="Bögen mit Einsteckende (i/a)"')
+    expect(html).toContain('Alle Maße: Bogen 90° mit Einsteckende')
+    expect(html).toContain('Mitte bis Ende des Einsteckendes')
+    const broken = structuredClone(entry)
+    broken.systems.find((candidate) => candidate.key === 'geberitMapressCStahl')!.fittings.find((f) => f.key.startsWith('spigotElbow'))!.rows[0]!.l = [38, 50]
+    expect(checkPipeCutTool(broken).some((issue) => issue.endsWith('am Einsteckende muss Z = L sein'))).toBe(true)
   })
 
   it('filtert mit Größe 2 alle Fittings: Reduzierung, Gewinde und Mitte des T-Stücks', () => {

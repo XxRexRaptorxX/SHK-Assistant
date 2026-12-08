@@ -13,6 +13,7 @@ import {
   InlineSketch,
   TeeSketch,
   TileGrid,
+  type InlineKind,
   type SketchElement,
   type SketchLeg,
   type SketchMeasure,
@@ -21,6 +22,7 @@ import {
 } from './PipeCutSketch'
 import {
   elbowAngles,
+  contourFor,
   elbowPick,
   endChoices,
   endZ,
@@ -34,9 +36,11 @@ import {
   otherSize,
   pipeCutLength,
   pipeCutRefText,
+  resolvePipeCutTool,
   secondSizes,
   sizeText,
   socketDepths,
+  isSpigotElbow,
   systemSizes,
   teeLegOptions,
   teesFrom,
@@ -188,6 +192,9 @@ function LegValues({
 
 /** Was Z (bzw. Z1/Z2) bei geraden Fittings und Winkeln bemaßt */
 function extraMeaning(fitting: PipeCutFitting): string {
+  if (isSpigotElbow(fitting)) {
+    return 'Pressseite: Z = Mitte bis Rohranschlag, L = Mitte bis Vorderkante; Einsteckende: L = Mitte bis Ende des Einsteckendes (steckt im nächsten Pressfitting)'
+  }
   if (fitting.type === 'angle') {
     return 'Z1 = Mitte bis Rohranschlag, Z2 = Mitte bis Ende des eingeschraubten Gewindes, L1/L2 = Mitte bis Vorderkante'
   }
@@ -204,11 +211,20 @@ function extraMeaning(fitting: PipeCutFitting): string {
 }
 
 function ExtraSketch({ fitting, measure, className }: { fitting: PipeCutFitting; measure: SketchMeasure; className: string }) {
+  if (isSpigotElbow(fitting)) return <FittingSketch angle={fitting.angle} spigot measure={measure} className={className} />
   return fitting.type === 'angle' ? (
     <AngleSketch flange={fitting.label === 'Wandscheibe'} measure={measure} className={className} />
   ) : (
-    <InlineSketch ends={fitting.ends!} crossover={fitting.crossover} measure={measure} className={className} />
+    <InlineSketch ends={fitting.ends!} kind={inlineKind(fitting)} measure={measure} className={className} />
   )
+}
+
+/** Bauform für die Skizze: Überbogen, Verschraubung, Reduzierung (zwei Rohrgrößen) oder Muffe/Übergang */
+function inlineKind(fitting: PipeCutFitting): InlineKind {
+  if (fitting.crossover) return 'crossover'
+  if (fitting.group === 'Verschraubungen') return 'union'
+  const sizes = fitting.rows[0]?.d ?? []
+  return fitting.ends!.every((end) => end === 'press' || end === 'spigot') && sizes[0] !== sizes[1] ? 'reducer' : 'coupling'
 }
 
 const EXTRA_LABELS = {
@@ -277,6 +293,7 @@ function ZLookup({
   })
   const extraGroups = [...new Set(extras.map((extra) => extra.group))]
   const inch = system.sizeUnit === 'inch' ? '″' : ''
+  const contour = contourFor(system, size)
   const extraName = (row: PipeCutRow) => row.d.map((d) => (isThread(d) ? d : `${d}${inch}`)).join(' × ')
 
   const keys = [...elbows.map((elbow) => elbow.key), ...(tee ? [TEE_KEY] : []), ...extras.map((extra) => extra.key)]
@@ -289,13 +306,12 @@ function ZLookup({
   const legValues = (row: PipeCutRow): TileValue[] =>
     row.z.map((z, leg) => {
       const suffix = row.z.length > 1 ? String(leg + 1) : ''
-      const text = row.z.length > 1 ? numberText : mmText
       return {
         size: row.z.length > 1 ? sizeText(system, row.d[leg]!) : undefined,
-        z: `Z${suffix} = ${text(z)}`,
+        z: `Z${suffix} = ${numberText(z)}`,
         // Auf der Gewindeseite gibt es keine Einschubtiefe
-        e: row.l && !isThread(row.d[leg]!) ? `e${suffix} = ${text(row.l[leg]! - z)}` : undefined,
-        more: row.l ? `L${suffix} = ${text(row.l[leg]!)}` : undefined,
+        e: row.l && !isThread(row.d[leg]!) ? `e${suffix} = ${numberText(row.l[leg]! - z)}` : undefined,
+        more: row.l ? `L${suffix} = ${numberText(row.l[leg]!)}` : undefined,
       }
     })
   const depthTexts = (fitting: PipeCutFitting, row: PipeCutRow) =>
@@ -309,12 +325,18 @@ function ZLookup({
       .map(([name, value]) => `${name} = ${numberText(value)}`)
       .join(' · ')
   const extraValues = (fitting: PipeCutFitting, row: PipeCutRow): TileValue[] => {
+    if (isSpigotElbow(fitting)) {
+      return [
+        { size: 'Pressseite', z: `Z = ${numberText(row.z[0]!)}`, e: row.l ? `e = ${numberText(row.l[0]! - row.z[0]!)}` : undefined },
+        { size: 'Einsteckende', more: `L = ${numberText(row.z[1]!)}` },
+      ]
+    }
     if (fitting.type === 'angle') return legValues(row)
-    const z = `Z = ${mmText(row.z[0]!)}`
-    const more = row.l ? `L = ${mmText(row.l[0]!)}` : undefined
+    const z = `Z = ${numberText(row.z[0]!)}`
+    const more = row.l ? `L = ${numberText(row.l[0]!)}` : undefined
     const depths = socketDepths(system, fitting, row).map(({ d, depth, approximate }) => ({
       size: row.d.every((other) => other === d || isThread(other)) ? undefined : sizeText(system, d),
-      e: `e ${approximate ? '≈' : '='} ${mmText(depth)}`,
+      e: `e ${approximate ? '≈' : '='} ${numberText(depth)}`,
     }))
     // Eine Tiefe ohne Größenangabe steht direkt beim Z-Maß
     return depths.length === 1 && !depths[0]!.size ? [{ z, e: depths[0]!.e, more }] : [{ z, more }, ...depths]
@@ -383,9 +405,18 @@ function ZLookup({
         </SelectField>
       </div>
 
-      <h3 className="mt-6 text-xl font-bold">
-        {system.manufacturer} {system.label}, {sizeText(system, size)}
+      <h3 className="mt-6 text-xl leading-tight font-bold">
+        {system.manufacturer} {system.label}
       </h3>
+      {system.description && <p className="mt-1 text-base leading-snug text-muted">{system.description}</p>}
+      <ul aria-label="Auswahl" className="mt-2 flex flex-wrap gap-2">
+        <li className="rounded-lg bg-accent px-3 py-1 font-bold text-accent-ink">{sizeText(system, size)}</li>
+        {contour && (
+          <li className="rounded-lg border-2 border-line bg-surface px-3 py-0.5">
+            Presskontur <strong className="text-accent">{contour}</strong>
+          </li>
+        )}
+      </ul>
       <div className="mt-2 rounded-2xl border-2 border-line bg-surface p-3">
         <dl aria-label="Legende" className="grid grid-cols-2 gap-x-4 gap-y-2 sm:grid-cols-3">
           {LOOKUP_LEGEND.map(({ letter, text, color }) => (
@@ -412,7 +443,9 @@ function ZLookup({
                 // Weiches Trennzeichen: Browser trennen das lange Wort sonst an falscher Stelle
                 label: label.replace('Übergangsverschraubung', 'Übergangs­verschraubung'),
                 values: extraValues(pick.fitting, pick.row),
-                note: [extraText(pick.row), extraName(pick.row), picks.length > 1 && `${picks.length} Ausführungen`].filter(Boolean).join('\n'),
+                note: [extraText(pick.row), !isSpigotElbow(pick.fitting) && extraName(pick.row), picks.length > 1 && `${picks.length} Ausführungen`]
+                  .filter(Boolean)
+                  .join('\n'),
                 sketch: <ExtraSketch fitting={pick.fitting} measure="ze" className="h-24 w-full max-w-44" />,
               }))}
             selected={fitting ?? ''}
@@ -443,10 +476,25 @@ function ZLookup({
           <ul className="mt-2 grid grid-cols-2 gap-2 text-center">
             {detailExtra.pick.row.z.map((z, index, all) => {
               const { d, l, zPrevious } = detailExtra.pick.row
-              const suffix = all.length > 1 ? String(index + 1) : ''
+              const spigot = isSpigotElbow(detailExtra.pick.fitting)
+              const suffix = all.length > 1 && !spigot ? String(index + 1) : ''
+              // Einsteckende: kein Rohranschlag, nur Mitte bis Ende des Einsteckendes
+              if (spigot && index === 1) {
+                return (
+                  <li key={index} className="rounded-lg bg-raised p-2">
+                    <span className="block text-sm text-muted">Einsteckende</span>
+                    <span className="block text-lg font-bold">L = {numberText(z)}</span>
+                    {zPrevious && zPrevious[index] !== z && (
+                      <span className="block text-sm">
+                        {system.previousLabel}: L* = {numberText(zPrevious[index]!)}
+                      </span>
+                    )}
+                  </li>
+                )
+              }
               return (
                 <li key={index} className={`rounded-lg bg-raised p-2 ${all.length === 1 ? 'col-span-2' : ''}`}>
-                  {all.length > 1 && <span className="block text-sm text-muted">{sizeText(system, d[index]!)}</span>}
+                  {all.length > 1 && <span className="block text-sm text-muted">{spigot ? 'Pressseite' : sizeText(system, d[index]!)}</span>}
                   <span className="block text-lg font-bold text-accent">
                     Z{suffix} = {numberText(z)}
                   </span>
@@ -518,6 +566,8 @@ function ZLookup({
         {refs.map((ref) => (
           <li key={ref}>Quelle: {ref}</li>
         ))}
+        {system.contourRef && <li>Quelle Presskontur: {pipeCutRefText(tool, system.contourRef)}</li>}
+        {system.descriptionRef && <li>Quelle Systembeschreibung: {pipeCutRefText(tool, system.descriptionRef)}</li>}
       </ul>
     </section>
   )
@@ -1073,7 +1123,7 @@ const DEFAULT_SIZE = '22'
 
 /** Z-Maße der Fittings nachschlagen oder die Rohrlänge zwischen zwei Fittings berechnen */
 export function PipeCut({
-  tool,
+  tool: entry,
   initialMode = 'calculate',
   initialSystem,
   initialSize,
@@ -1092,6 +1142,7 @@ export function PipeCut({
   initialFitting?: string
 }) {
   const id = useId()
+  const tool = resolvePipeCutTool(entry)
   const [mode, setMode] = useState<PipeCutMode>(initialMode)
   const [systemKey, setSystemKey] = useState(initialSystem ?? tool.systems[0]!.key)
   const system = tool.systems.find((candidate) => candidate.key === systemKey) ?? tool.systems[0]!

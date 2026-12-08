@@ -44,7 +44,7 @@ const fittingSchema = z.strictObject({
    * angle = Winkel bzw. Wandscheibe (Z1 Pressseite, Z2 Gewindeseite)
    */
   type: z.enum(['elbow', 'tee', 'inline', 'angle']),
-  /** Winkel in Grad, nur bei Bögen */
+  /** Winkel in Grad, nur bei Bögen (auch Bögen mit Einsteckende) */
   angle: z.number().positive().max(90).optional(),
   /** Anzeigename, z. B. „Muffe“ oder „T-Stück mit Innengewinde“; Pflicht bei inline und angle */
   label: text.optional(),
@@ -57,7 +57,14 @@ const fittingSchema = z.strictObject({
   /** Modell bzw. Baureihe, z. B. „Modell 2416“ */
   model: text.optional(),
   ref: refSchema,
-  rows: z.array(rowSchema).min(1),
+  /** Eigene Zeilen; leer, wenn alle Zeilen über sameAs kommen */
+  rows: z.array(rowSchema).default([]),
+  /**
+   * Zeilen eines Fittings desselben Herstellers mitnutzen, wenn der Katalog für beide dieselben Maße nennt.
+   * articles: Abmessung („22“, „22×15×22“) → eigene Artikelnummer (leer, wenn der Hersteller keine nennt);
+   * nur die genannten Abmessungen werden übernommen
+   */
+  sameAs: z.strictObject({ system: key, fitting: key, articles: z.record(text, z.string()) }).optional(),
 })
 
 const systemSchema = z.strictObject({
@@ -65,10 +72,18 @@ const systemSchema = z.strictObject({
   manufacturer: text,
   /** Name des Systems, z. B. „Profipress“ */
   label: text,
+  /** Kurze eigene Beschreibung des Systems (sinngemäß nach Herstellerangaben, nicht kopiert) mit Fundstelle */
+  description: text.optional(),
+  descriptionRef: refSchema.optional(),
   /** Rohr und Werkstoff, z. B. „Kupferrohr, Pressverbinder aus Kupfer“ */
   note: text,
   /** Anzeige der Abmessung: mm (Außendurchmesser) oder Zoll */
   sizeUnit: z.enum(['mm', 'inch']),
+  /** Presskontur der Pressbacken, z. B. „V“ oder „TH oder U“; fehlt bei Schiebehülsen und ohne Quelle */
+  contour: text.optional(),
+  /** Abweichende Kontur der XL-Größen (ab 64 mm), z. B. „VF“ */
+  contourXl: text.optional(),
+  contourRef: refSchema.optional(),
   /** Name der älteren Ausführung, wenn Zeilen zPrevious haben, z. B. „Vorgängerversion“ */
   previousLabel: text.optional(),
   previousNote: text.optional(),
@@ -111,6 +126,13 @@ export const TEE_RUN_B = 2
 /** Gewindeangabe wie „R ½“ oder „Rp ¾“ statt einer Rohrabmessung */
 export const isThread = (size: string) => /^(R|Rp|G) /.test(size)
 
+/**
+ * Bogen mit Pressende und Einsteckende (i/a): type angle mit ends [press, spigot] und Winkel.
+ * Anschluss 1 = Pressseite (Z, L), Anschluss 2 = Einsteckende (Z = L = Mitte bis Ende des Einsteckendes)
+ */
+export const isSpigotElbow = (fitting: Pick<PipeCutFitting, 'type' | 'ends'>): boolean =>
+  fitting.type === 'angle' && fitting.ends?.[0] === 'press' && fitting.ends[1] === 'spigot'
+
 /** Abmessung als Text, z. B. „22 mm“, „¾″“ oder „Rp ½“ */
 export function sizeText(system: PipeCutSystem, size: string): string {
   if (isThread(size)) return size
@@ -118,6 +140,13 @@ export function sizeText(system: PipeCutSystem, size: string): string {
 }
 
 const sizeNumber = (size: string) => Number(size.replace(',', '.'))
+
+/** Ab dieser Abmessung (mm) gilt contourXl */
+const XL_FROM = 64
+
+/** Presskontur für diese Abmessung */
+export const contourFor = (system: PipeCutSystem, size: string): string | undefined =>
+  system.contourXl && sizeNumber(size) >= XL_FROM ? system.contourXl : system.contour
 
 /** Abmessungen der Bögen und T-Stücke des Systems (ohne Gewinde); mm aufsteigend, Zoll in der Reihenfolge des Inhalts */
 export function systemSizes(system: PipeCutSystem): string[] {
@@ -405,8 +434,63 @@ function duplicates(values: readonly string[]): string[] {
   return [...new Set(values.filter((value, index) => values.indexOf(value) !== index))]
 }
 
-export function checkPipeCutTool(tool: PipeCutTool): string[] {
+const resolved = new WeakMap<PipeCutTool, PipeCutTool>()
+
+/** Setzt die über sameAs mitgenutzten Zeilen ein; Ergebnis je Tool gemerkt */
+export function resolvePipeCutTool(tool: PipeCutTool): PipeCutTool {
+  const known = resolved.get(tool)
+  if (known) return known
+  const rowsOf = (fitting: PipeCutFitting): PipeCutRow[] => {
+    const { sameAs } = fitting
+    if (!sameAs) return fitting.rows
+    const origin = tool.systems.find((system) => system.key === sameAs.system)?.fittings.find((other) => other.key === sameAs.fitting)
+    const shared = (origin?.rows ?? []).flatMap((row) => {
+      const article = sameAs.articles[row.d.join('×')]
+      if (article === undefined) return []
+      const { article: _own, ...values } = row
+      return [article ? { ...values, article } : values]
+    })
+    return [...shared, ...fitting.rows]
+  }
+  const result: PipeCutTool = {
+    ...tool,
+    systems: tool.systems.map((system) => ({
+      ...system,
+      fittings: system.fittings.map(({ sameAs, ...fitting }) => ({ ...fitting, rows: rowsOf({ ...fitting, sameAs }) })),
+    })),
+  }
+  resolved.set(tool, result)
+  resolved.set(result, result)
+  return result
+}
+
+/** Prüft die Verweise selbst: Ziel vorhanden, gleicher Hersteller, gleiche Art, keine Kette, jede Abmessung vorhanden */
+function checkSameAs(tool: PipeCutTool): string[] {
   const issues: string[] = []
+  for (const system of tool.systems) {
+    for (const fitting of system.fittings) {
+      const { sameAs } = fitting
+      if (!sameAs) continue
+      const at = `systems (${system.key}), ${fitting.key}: sameAs`
+      const target = tool.systems.find((candidate) => candidate.key === sameAs.system)
+      const origin = target?.fittings.find((candidate) => candidate.key === sameAs.fitting)
+      if (!target || !origin) issues.push(`${at}: "${sameAs.system}/${sameAs.fitting}" gibt es nicht`)
+      else {
+        if (target.manufacturer !== system.manufacturer) issues.push(`${at}: nur innerhalb eines Herstellers`)
+        if (origin.type !== fitting.type || origin.angle !== fitting.angle) issues.push(`${at}: andere Fittingart`)
+        if (origin.sameAs) issues.push(`${at}: Ziel verweist selbst weiter`)
+        for (const size of Object.keys(sameAs.articles)) {
+          if (!origin.rows.some((row) => row.d.join('×') === size)) issues.push(`${at}: Abmessung ${size} fehlt beim Ziel`)
+        }
+      }
+    }
+  }
+  return issues
+}
+
+export function checkPipeCutTool(raw: PipeCutTool): string[] {
+  const issues: string[] = checkSameAs(raw)
+  const tool = resolvePipeCutTool(raw)
   const sourceKeys = tool.sources.map((source) => source.key)
   const used = new Set<string>()
   const checkRef = (ref: PipeCutRef | undefined, where: string) => {
@@ -420,6 +504,11 @@ export function checkPipeCutTool(tool: PipeCutTool): string[] {
   for (const system of tool.systems) {
     const where = `systems (${system.key})`
     checkRef(system.noticeRef, where)
+    checkRef(system.contourRef, where)
+    checkRef(system.descriptionRef, where)
+    if (Boolean(system.description) !== Boolean(system.descriptionRef)) issues.push(`${where}: description und descriptionRef gehören zusammen`)
+    if (Boolean(system.contour) !== Boolean(system.contourRef)) issues.push(`${where}: contour und contourRef gehören zusammen`)
+    if (system.contourXl && (!system.contour || system.sizeUnit !== 'mm')) issues.push(`${where}: contourXl nur mit contour und Größen in mm`)
     if (system.noticeRef && !system.notice) issues.push(`${where}: noticeRef ohne notice`)
     for (const value of duplicates(system.fittings.map((fitting) => fitting.key))) issues.push(`${where}: Fitting "${value}" doppelt`)
     const hasPrevious = system.fittings.some((fitting) => fitting.rows.some((row) => row.zPrevious))
@@ -433,16 +522,22 @@ export function checkPipeCutTool(tool: PipeCutTool): string[] {
       const shape = { elbow: [1, 1], tee: [3, 3], inline: [2, 1], angle: [2, 2] }[fitting.type]
       const [dCount, zCount] = shape
       if (fitting.type === 'elbow' && fitting.angle === undefined) issues.push(`${at}: Bogen ohne angle`)
-      if (fitting.type !== 'elbow' && fitting.angle !== undefined) issues.push(`${at}: angle nur bei Bögen`)
+      const spigotElbow = isSpigotElbow(fitting)
+      if (fitting.type !== 'elbow' && fitting.angle !== undefined && !spigotElbow) issues.push(`${at}: angle nur bei Bögen`)
+      if (spigotElbow && fitting.angle === undefined) issues.push(`${at}: Bogen mit Einsteckende ohne angle`)
       const extra = fitting.type === 'inline' || fitting.type === 'angle'
       if (extra && (!fitting.label || !fitting.group || !fitting.ends)) issues.push(`${at}: label, group und ends Pflicht`)
       if (!extra && (fitting.group || fitting.ends || fitting.crossover)) issues.push(`${at}: group, ends und crossover nur bei inline und angle`)
+      if (fitting.rows.length === 0) issues.push(`${at}: keine Zeilen`)
       fitting.rows.forEach((row, index) => {
         const rowAt = `${at}, rows[${index}] (${row.d.join('×')})`
         if (row.d.length !== dCount || row.z.length !== zCount) issues.push(`${rowAt}: ${dCount} Werte für d und ${zCount} für z erwartet`)
         if (row.zPrevious && row.zPrevious.length !== zCount) issues.push(`${rowAt}: ${zCount} Werte für zPrevious erwartet`)
         if (row.l && row.l.length !== zCount) issues.push(`${rowAt}: ${zCount} Werte für l erwartet`)
-        if (row.l?.some((l, leg) => l <= row.z[leg]!)) issues.push(`${rowAt}: L muss größer als Z sein`)
+        // Am Einsteckende eines Bogens gibt es keinen Rohranschlag: dort ist Z = L (Mitte bis Ende des Einsteckendes)
+        const spigotLeg = (leg: number) => spigotElbow && fitting.ends![leg] === 'spigot'
+        if (row.l?.some((l, leg) => !spigotLeg(leg) && l <= row.z[leg]!)) issues.push(`${rowAt}: L muss größer als Z sein`)
+        if (row.l?.some((l, leg) => spigotLeg(leg) && l !== row.z[leg])) issues.push(`${rowAt}: am Einsteckende muss Z = L sein`)
         if (fitting.type === 'elbow') elbowKeys.push(`${fitting.angle}° d${row.d[0]}`)
       })
       for (const value of duplicates(fitting.rows.map((row) => row.d.join('×')))) issues.push(`${at}: Abmessung ${value} doppelt`)

@@ -710,15 +710,23 @@ Elemente (`SHAPES` in `PipeCut.tsx`) und Skizzen (`PipeCutSketch.tsx`) stehen im
 
 - `sources`: je Katalogseite `key`, `name`, `source` (Link mit Abrufdatum); Fundstellen `ref` mit `source` und `where`.
 - `systems`: je `key`, `manufacturer`, `label`, `note` (Rohr und Werkstoff), `sizeUnit` (`mm` oder `inch`), optional
-  `notice` mit `noticeRef` (z. B. Lieferstatus, Maßänderung) und `previousLabel`/`previousNote`, wenn Zeilen Z-Maße einer
+  `description` mit `descriptionRef` (zwei, drei eigene Sätze zum System nach Herstellerangaben, kein kopierter Text; steht beim
+  Nachschlagen unter dem Systemnamen), `notice` mit `noticeRef` (z. B. Lieferstatus, Maßänderung), `contour` mit `contourRef` (Presskontur
+  der Pressbacken, z. B. „V“; bei Schiebehülsen weglassen; `contourXl`, wenn ab 64 mm eine andere gilt) und `previousLabel`/`previousNote`, wenn Zeilen Z-Maße einer
   älteren Ausführung haben (Viega: Spalte Z*, „Vorgängerversion“).
 - `fittings` je System: `key`, `type`, optional `model`, `ref` und `rows`. `type` ist `elbow` (mit `angle`), `tee`,
   `inline` (gerades Fitting, ein Z) oder `angle` (Winkel, Wandscheibe: Z1 Pressseite, Z2 Gewindeseite). `inline` und
   `angle` brauchen `label`, `group` (Überschrift) und `ends` (je Seite `press`, `male`, `female` oder `spigot`
-  = Einsteckende), Überbögen zusätzlich `crossover`.
+  = Einsteckende), Überbögen zusätzlich `crossover`. Bögen mit Einsteckende (i/a) sind `angle` mit `ends`
+  `["press", "spigot"]` und `angle` (Winkel): Anschluss 1 = Pressseite (Z, L), Anschluss 2 = Einsteckende mit Z = L
+  (Mitte bis Ende des Einsteckendes). Sie werden nur für Abmessungen eingetragen, deren Pressseite (Z, L, Z*) vom Bogen
+  mit zwei Pressenden abweicht oder für die es keinen solchen Bogen gibt.
 - `rows`: `d` (Abmessungen wie in der Quelle, Gewinde als „R ½“ oder „Rp ½“; T-Stück: Durchgang, Abzweig, Durchgang),
   `z` und optional `l` in mm in gleicher Reihenfolge (`inline`: ein Wert, `l` = Gesamtlänge), `zPrevious`,
   `extra` (`SW`, `SW1`, `SW2`, `H1`, `H2`) und `article`.
+- `sameAs` statt doppelter Zeilen, wenn der Katalog für zwei Systeme desselben Herstellers gleiche Maße nennt: `system`,
+  `fitting` (Schlüssel des Ziels) und `articles` (Abmessung wie „22×15×22“ → eigene Artikelnummer, sonst leer). Nur die
+  genannten Abmessungen gelten; `ref`, `model` und abweichende Zeilen (`rows`) bleiben beim eigenen Fitting.
 
 Das Z-Maß endet dort, wo das eingesteckte Rohr bzw. das eingeschraubte Gewinde endet. Bei neuen `inline`-Fittings muss
 L − Z der Summe der Einschubtiefen der Pressseiten entsprechen (Test), sonst sind `ends` falsch. Der Build prüft unbekannte
