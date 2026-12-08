@@ -159,12 +159,12 @@ describe('Rohrwerkstoffe', () => {
   })
 
   it('meldet, wenn für eine Verlegeart kein Werkstoff genannt ist', () => {
-    const oil = system('oel')
+    const air = system('druckluft')
     const onlyOnTop: PipeMaterialTool = {
       ...tool,
-      systems: [{ ...oil, recommendations: oil.recommendations.map((item) => ({ ...item, installations: ['aufputz'] })) }],
+      systems: [{ ...air, recommendations: air.recommendations.map((item) => ({ ...item, installations: ['aufputz'] })) }],
     }
-    expect(render('oel', 'unterputz', undefined, onlyOnTop)).toContain('Für Unterputz nennen die Quellen hier keinen Werkstoff.')
+    expect(render('druckluft', 'unterputz', undefined, onlyOnTop)).toContain('Für Unterputz nennen die Quellen hier keinen Werkstoff.')
   })
 
   it('markiert Systeme ohne Beleg deutlich als Platzhalter', () => {
@@ -292,6 +292,40 @@ describe('Rohrwerkstoffe', () => {
   it('führt Edelstahl bei Gas nur als 1.4401', () => {
     expect(levelsOf('gas', 'aufputz')).toEqual(expect.arrayContaining(['edelstahl4401:recommended', 'kupfer:recommended', 'edelstahl4521:avoid']))
     expect(levelsOf('gas', 'unterputz')).toEqual(expect.arrayContaining(['mehrschichtverbund:recommended', 'edelstahl4401:suitable']))
+  })
+
+  it('übernimmt die Viega-Medienliste ohne gelockerte Herstellerverbote', () => {
+    // Öl nur mit HNBR-Systemen, Biodiesel nur mit FKM
+    expect(levelsOf('oel', 'aufputz', 'heizoel')).toEqual(expect.arrayContaining(['kupfer:recommended', 'stahlDickwandig:suitable']))
+    expect(levelsOf('oel', 'aufputz', 'biodiesel')).toEqual(expect.arrayContaining(['stahlDickwandig:recommended', 'edelstahl4521:limited']))
+    // Sauerstoff: Edelstahl nur mit TÜV-Gutachten in begrenzten Dimensionen
+    expect(levelsOf('technischeGase', 'aufputz', 'sauerstoff')).toEqual(
+      expect.arrayContaining(['kupfer:recommended', 'edelstahl4401:limited']),
+    )
+    // Widerspruch Medienliste/Gebrauchsanleitung: bleibt nicht geeignet, Widerspruch steht in der Begründung
+    const sendzimir = subsystem('kaelte', 'kuehlwasser')!.recommendations.find((item) => item.material === 'cStahlInnenAussenVerzinkt')!
+    expect(sendzimir.level).toBe('avoid')
+    expect(sendzimir.note).toContain('Widerspruch')
+    expect(levelsOf('druckluft', 'aufputz')).toContain('cStahlInnenAussenVerzinkt:limited')
+    // Kohlenmonoxid: Edelstahl laut Medienliste nicht zulässig
+    expect(levelsOf('technischeGase', 'aufputz', 'kohlenmonoxid')).toEqual([
+      'kupfer:recommended',
+      'rotguss:suitable',
+      'siliziumbronze:suitable',
+      'edelstahl4521:avoid',
+      'edelstahl4401:avoid',
+      'edelstahl4520:avoid',
+    ])
+    // Vorgabe des Inhabers: kein Kupfer bei Ammoniak
+    expect(levelsOf('chemikalien', 'aufputz', 'ammoniak')).toContain('kupfer:avoid')
+    // Fittings beim Dampf nur mit Bedingung
+    expect(levelsOf('dampf', 'aufputz', 'niederdruckdampf')).toEqual(expect.arrayContaining(['rotguss:limited', 'siliziumbronze:limited']))
+  })
+
+  it('empfiehlt für Brennwert-Kondensat Kunststoff und schließt Kupfer aus', () => {
+    const levels = levelsOf('abwasser', 'aufputz', 'kondensat')
+    expect(levels).toEqual(expect.arrayContaining(['htRohr:recommended', 'peHd:recommended', 'edelstahl4521:suitable', 'kupfer:avoid', 'messing:avoid']))
+    expect(levels.filter((item) => item.startsWith('edelstahl')).every((item) => !item.endsWith(':recommended'))).toBe(true)
   })
 
   it('zeigt Fittingwerkstoffe in einer eigenen Liste', () => {
