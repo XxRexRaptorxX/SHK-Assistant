@@ -1,0 +1,19 @@
+{
+  "id": "material.werkstoffkonstante-u-bogen-sudopress",
+  "visibility": "public",
+  "status": "draft",
+  "source": "SudoPress Technisches Handbuch (Meier Tobler), S. 43–44, Grafik 1 und 2 (Nomogramme für SudoPress Edelstahl), https://eshop.meiertobler.ch/docs/pim_mam_neu/9xxxx.xxx_td_de_SudoPress_Techn-Handbuch.pdf. Das Handbuch nennt nur k = 45 für den einfachen Biegeschenkel; U aus dem Beispiel in Grafik 2 zurückgerechnet (d 22 mm, Δl ≈ 16 mm → L_B ≈ 460 mm, entspricht U ≈ 24,6; Verhältnis zu Grafik 1 bei gleichem Beispiel 460/830, mit k = 45 also U ≈ 25).",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "quantities": [
+    "Werkstoffkonstante U-Bogen"
+  ],
+  "unit": "",
+  "values": [
+    {
+      "name": "VSH SudoPress",
+      "note": "Edelstahl, Ω-/U-Bogen, aus Nomogramm abgeleitet",
+      "value": 25
+    }
+  ]
+}

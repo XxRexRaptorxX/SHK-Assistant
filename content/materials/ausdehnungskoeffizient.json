@@ -51,6 +51,200 @@
       "value": 0.00017,
       "source": "Wikipedia „Polyethylen“, https://de.wikipedia.org/wiki/Polyethylen",
       "note": "laut Quelle längs gemessen auch 0,0002"
+    },
+    {
+      "name": "Edelstahl 1.4401",
+      "note": "Viega, Richtwert",
+      "value": 0.0165,
+      "unit": "mm/(m*K)",
+      "source": "Viega Planungswissen Industrietechnik (814717), S. 11, Tab. 5, https://www.viega.de/content/dam/viega-assets/viega-worldwide-assets/products/piping-technology/cross-products-piping-technology/technical-documents/engineering-guide/814717-Planungswissen-Industrietechnik.pdf"
+    },
+    {
+      "name": "Edelstahl 1.4521",
+      "note": "Viega, Richtwert",
+      "value": 0.0108,
+      "unit": "mm/(m*K)",
+      "source": "Viega Planungswissen Industrietechnik (814717), S. 11, Tab. 5 und S. 57, Tab. 14"
+    },
+    {
+      "name": "Edelstahl 1.4520",
+      "note": "Viega Tab. 5: 0,0108; Viega Tab. 14 und Geberit: 0,0104",
+      "value": 0.0108,
+      "unit": "mm/(m*K)",
+      "source": "Viega Planungswissen Industrietechnik (814717), S. 11, Tab. 5"
+    },
+    {
+      "name": "Stahl, unlegiert/verzinkt",
+      "note": "Viega, Richtwert",
+      "value": 0.012,
+      "unit": "mm/(m*K)",
+      "source": "Viega Planungswissen Industrietechnik (814717), S. 11, Tab. 5; Sikla Technik-Handbuch, Kap. 18.5 (ferritischer Stahl 0,012)"
+    },
+    {
+      "name": "Kupfer",
+      "note": "Viega, Richtwert",
+      "value": 0.0166,
+      "unit": "mm/(m*K)",
+      "source": "Viega Planungswissen Industrietechnik (814717), S. 11, Tab. 5"
+    },
+    {
+      "name": "Messing",
+      "note": "Viega, Richtwert",
+      "value": 0.02,
+      "unit": "mm/(m*K)",
+      "source": "Viega Planungswissen Industrietechnik (814717), S. 11, Tab. 5"
+    },
+    {
+      "name": "Rotguss",
+      "note": "Viega, Richtwert",
+      "value": 0.018,
+      "unit": "mm/(m*K)",
+      "source": "Viega Planungswissen Industrietechnik (814717), S. 11, Tab. 5"
+    },
+    {
+      "name": "Austenitischer Stahl (VA), Kupfer",
+      "note": "Sikla, Richtwert",
+      "value": 0.017,
+      "unit": "mm/(m*K)",
+      "source": "Sikla Technik-Handbuch, Kap. 18.5 Rohrleitungstechnik (2014-04), https://www.sikla.de/fast/600/18%20Rohrleitungstechnik.pdf"
+    },
+    {
+      "name": "PP, PB",
+      "note": "Sikla, Richtwert",
+      "value": 0.15,
+      "unit": "mm/(m*K)",
+      "source": "Sikla Technik-Handbuch, Kap. 18.5 Rohrleitungstechnik (2014-04), https://www.sikla.de/fast/600/18%20Rohrleitungstechnik.pdf"
+    },
+    {
+      "name": "PVC",
+      "note": "Sikla, Richtwert",
+      "value": 0.08,
+      "unit": "mm/(m*K)",
+      "source": "Sikla Technik-Handbuch, Kap. 18.5 Rohrleitungstechnik (2014-04), https://www.sikla.de/fast/600/18%20Rohrleitungstechnik.pdf"
+    },
+    {
+      "name": "PVDF",
+      "note": "Mittelwert aus Bereich 0,12–0,18 (Sikla)",
+      "value": 0.15,
+      "unit": "mm/(m*K)",
+      "source": "Sikla Technik-Handbuch, Kap. 18.5 Rohrleitungstechnik (2014-04), https://www.sikla.de/fast/600/18%20Rohrleitungstechnik.pdf"
+    },
+    {
+      "name": "Kunststoff",
+      "note": "Mittelwert aus Bereich 0,08–0,20 (Viega)",
+      "value": 0.14,
+      "unit": "mm/(m*K)",
+      "source": "Viega Planungswissen Industrietechnik (814717), S. 11, Tab. 5, https://www.viega.de/content/dam/viega-assets/viega-worldwide-assets/products/piping-technology/cross-products-piping-technology/technical-documents/engineering-guide/814717-Planungswissen-Industrietechnik.pdf"
+    },
+    {
+      "name": "Kunststoffrohre",
+      "note": "Mittelwert aus Bereich 0,08–0,18 (Geberit, Viega Tab. 14)",
+      "value": 0.13,
+      "unit": "mm/(m*K)",
+      "source": "Geberit Rohrleitungssysteme, Katalog Technikteil 2026/2027 (AT), S. 700, Tabelle 11; Viega Planungswissen Industrietechnik (814717), S. 57, Tab. 14"
+    },
+    {
+      "name": "Verbundmaterial",
+      "note": "Mittelwert aus Bereich 0,025–0,030 (Viega)",
+      "value": 0.028,
+      "unit": "mm/(m*K)",
+      "source": "Viega Planungswissen Industrietechnik (814717), S. 11, Tab. 5"
+    },
+    {
+      "name": "Geberit Mapress Edelstahl",
+      "note": "1.4401",
+      "value": 0.0165,
+      "unit": "mm/(m*K)",
+      "source": "Geberit Rohrleitungssysteme, Katalog Technikteil 2026/2027 (AT), S. 700, Tabelle 11, https://www.geberit.at/_assets/local-media/unterlagen/kataloge/rls-katalog-technikteil-2026-2027.pdf"
+    },
+    {
+      "name": "Geberit Mapress Edelstahl",
+      "note": "1.4521",
+      "value": 0.0104,
+      "unit": "mm/(m*K)",
+      "source": "Geberit Rohrleitungssysteme, Katalog Technikteil 2026/2027 (AT), S. 700, Tabelle 11"
+    },
+    {
+      "name": "Geberit Mapress Therm",
+      "note": "1.4520",
+      "value": 0.0104,
+      "unit": "mm/(m*K)",
+      "source": "Geberit Rohrleitungssysteme, Katalog Technikteil 2026/2027 (AT), S. 700, Tabelle 11"
+    },
+    {
+      "name": "Geberit Mapress C-Stahl",
+      "note": "1.0034",
+      "value": 0.012,
+      "unit": "mm/(m*K)",
+      "source": "Geberit Rohrleitungssysteme, Katalog Technikteil 2026/2027 (AT), S. 700, Tabelle 11"
+    },
+    {
+      "name": "Geberit Mapress Kupfer",
+      "value": 0.0166,
+      "unit": "mm/(m*K)",
+      "source": "Geberit Rohrleitungssysteme, Katalog Technikteil 2026/2027 (AT), S. 700, Tabelle 11"
+    },
+    {
+      "name": "Geberit FlowFit",
+      "note": "Mehrschichtverbundrohr",
+      "value": 0.026,
+      "unit": "mm/(m*K)",
+      "source": "Geberit Rohrleitungssysteme, Katalog Technikteil 2026/2027 (AT), S. 700, Tabelle 11"
+    },
+    {
+      "name": "Geberit Mepla",
+      "note": "Mehrschichtverbundrohr",
+      "value": 0.026,
+      "unit": "mm/(m*K)",
+      "source": "Geberit Rohrleitungssysteme, Katalog Technikteil 2026/2027 (AT), S. 700, Tabelle 11"
+    },
+    {
+      "name": "Viega Megapress",
+      "note": "Stahlrohr",
+      "value": 0.012,
+      "unit": "mm/(m*K)",
+      "source": "Viega Gebrauchsanleitung Megapress (Stand 2024-08), S. 12, https://assets.heizung-billiger.de/documents/09d308c3adbde2e5ac1140943b109d97_de_de.pdf"
+    },
+    {
+      "name": "VSH SudoPress Edelstahl",
+      "note": "1.4401",
+      "value": 0.016,
+      "unit": "mm/(m*K)",
+      "source": "SudoPress Technisches Handbuch (Meier Tobler), S. 41, https://eshop.meiertobler.ch/docs/pim_mam_neu/9xxxx.xxx_td_de_SudoPress_Techn-Handbuch.pdf"
+    },
+    {
+      "name": "VSH SudoPress C-Stahl",
+      "value": 0.0108,
+      "unit": "mm/(m*K)",
+      "source": "SudoPress Technisches Handbuch (Meier Tobler), S. 41"
+    },
+    {
+      "name": "REHAU RAUTITAN stabil",
+      "note": "Universalrohr, 16–63, Richtwert",
+      "value": 0.026,
+      "unit": "mm/(m*K)",
+      "source": "REHAU Technische Information RAUTITAN, Tab. 33-1, S. 202"
+    },
+    {
+      "name": "REHAU RAUTITAN flex ohne Cliphalbschale",
+      "note": "16–40, Richtwert",
+      "value": 0.15,
+      "unit": "mm/(m*K)",
+      "source": "REHAU Technische Information RAUTITAN, Tab. 33-1, S. 202"
+    },
+    {
+      "name": "REHAU RAUTITAN flex mit Cliphalbschale",
+      "note": "16–40, Richtwert",
+      "value": 0.04,
+      "unit": "mm/(m*K)",
+      "source": "REHAU Technische Information RAUTITAN, Tab. 33-1, S. 202"
+    },
+    {
+      "name": "REHAU FASTLOC ML",
+      "note": "Universalrohr, Richtwert",
+      "value": 0.023,
+      "unit": "mm/(m*K)",
+      "source": "REHAU Technische Information FASTLOC, Tab. 28-1, S. 94"
     }
   ]
 }

@@ -1,0 +1,145 @@
+{
+  "id": "material.werkstoffkonstante-biegeschenkel",
+  "visibility": "public",
+  "status": "verified",
+  "source": "REHAU Technische Information RAUTITAN, Tab. 33-1, S. 202; REHAU Technische Information FASTLOC, Tab. 28-1, S. 94; weitere Quellen je Wert",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-08",
+  "quantities": [
+    "Werkstoffkonstante"
+  ],
+  "unit": "",
+  "values": [
+    {
+      "name": "Stahl",
+      "note": "Richtwert",
+      "value": 90,
+      "source": "sbz-monteur 11/1998, „Einmal fest – einmal gleitend“ Teil 1, S. 6, https://www.sbz-monteur.de/sites/default/files/sbzm_pdf/file_159802.pdf; Walraven Whitepaper „Befestigung bei thermisch bedingter Rohrlängenänderung“, S. 5–6 (Beispiel Siederohr, K = 90), https://library.walraven.com/repository/rnd/documents/Whitepaper-Befestigung-bei-thermisch-bedingter-Rohrlaengenaenderung.pdf"
+    },
+    {
+      "name": "Edelstahl",
+      "note": "Richtwert",
+      "value": 61,
+      "source": "sbz-monteur 11/1998, „Einmal fest – einmal gleitend“ Teil 1, S. 6 (Kupfer, Edelstahl: 61), https://www.sbz-monteur.de/sites/default/files/sbzm_pdf/file_159802.pdf"
+    },
+    {
+      "name": "Kupfer",
+      "note": "Tabellenbuch",
+      "value": 61,
+      "source": "IKZ-Praxis 5/2021, „Biegeschenkelberechnung“, S. 15, https://www.ikz.de/fileadmin/Kundenbereich/Medien/IKZ-PRAXIS/PRAXIS_21_05/15_Ausbildung.pdf; sbz-monteur 11/1998, S. 6"
+    },
+    {
+      "name": "PE-HD (HDPE)",
+      "note": "Richtwert",
+      "value": 26,
+      "source": "Sikla Technik-Handbuch, Kap. 18.5 Rohrleitungstechnik (2014-04), https://www.sikla.de/fast/600/18%20Rohrleitungstechnik.pdf"
+    },
+    {
+      "name": "PE-X",
+      "note": "Richtwert",
+      "value": 28,
+      "source": "sbz-monteur 11/1998, „Einmal fest – einmal gleitend“ Teil 1, S. 6 (PE-HD, PE-X: 28), https://www.sbz-monteur.de/sites/default/files/sbzm_pdf/file_159802.pdf"
+    },
+    {
+      "name": "PB",
+      "note": "Polybuten, Richtwert",
+      "value": 10,
+      "source": "sbz-monteur 11/1998, „Einmal fest – einmal gleitend“ Teil 1, S. 6, https://www.sbz-monteur.de/sites/default/files/sbzm_pdf/file_159802.pdf"
+    },
+    {
+      "name": "PP",
+      "note": "Richtwert",
+      "value": 30,
+      "source": "Sikla Technik-Handbuch, Kap. 18.5 Rohrleitungstechnik (2014-04), https://www.sikla.de/fast/600/18%20Rohrleitungstechnik.pdf; sbz-monteur 11/1998, S. 6"
+    },
+    {
+      "name": "PVC",
+      "note": "Richtwert",
+      "value": 33.5,
+      "source": "Sikla Technik-Handbuch, Kap. 18.5 Rohrleitungstechnik (2014-04), https://www.sikla.de/fast/600/18%20Rohrleitungstechnik.pdf"
+    },
+    {
+      "name": "PVDF",
+      "note": "Richtwert",
+      "value": 21.6,
+      "source": "Sikla Technik-Handbuch, Kap. 18.5 Rohrleitungstechnik (2014-04), https://www.sikla.de/fast/600/18%20Rohrleitungstechnik.pdf"
+    },
+    {
+      "name": "Kunststoffrohre",
+      "note": "Mittelwert aus Bereich 26–35 (Geberit)",
+      "value": 30.5,
+      "source": "Geberit Rohrleitungssysteme, Katalog Technikteil 2026/2027 (AT), S. 700, Tabelle 11, https://www.geberit.at/_assets/local-media/unterlagen/kataloge/rls-katalog-technikteil-2026-2027.pdf"
+    },
+    {
+      "name": "Geberit Mapress Edelstahl",
+      "note": "1.4401",
+      "value": 60,
+      "source": "Geberit Rohrleitungssysteme, Katalog Technikteil 2026/2027 (AT), S. 700, Tabelle 11, https://www.geberit.at/_assets/local-media/unterlagen/kataloge/rls-katalog-technikteil-2026-2027.pdf"
+    },
+    {
+      "name": "Geberit Mapress Edelstahl",
+      "note": "1.4521",
+      "value": 42,
+      "source": "Geberit Rohrleitungssysteme, Katalog Technikteil 2026/2027 (AT), S. 700, Tabelle 11, https://www.geberit.at/_assets/local-media/unterlagen/kataloge/rls-katalog-technikteil-2026-2027.pdf"
+    },
+    {
+      "name": "Geberit Mapress Therm",
+      "note": "1.4520",
+      "value": 42,
+      "source": "Geberit Rohrleitungssysteme, Katalog Technikteil 2026/2027 (AT), S. 700, Tabelle 11, https://www.geberit.at/_assets/local-media/unterlagen/kataloge/rls-katalog-technikteil-2026-2027.pdf"
+    },
+    {
+      "name": "Geberit Mapress C-Stahl",
+      "note": "1.0034",
+      "value": 55,
+      "source": "Geberit Rohrleitungssysteme, Katalog Technikteil 2026/2027 (AT), S. 700, Tabelle 11, https://www.geberit.at/_assets/local-media/unterlagen/kataloge/rls-katalog-technikteil-2026-2027.pdf"
+    },
+    {
+      "name": "Geberit Mapress Kupfer",
+      "value": 52,
+      "source": "Geberit Rohrleitungssysteme, Katalog Technikteil 2026/2027 (AT), S. 700, Tabelle 11, https://www.geberit.at/_assets/local-media/unterlagen/kataloge/rls-katalog-technikteil-2026-2027.pdf"
+    },
+    {
+      "name": "Geberit FlowFit",
+      "note": "Mehrschichtverbundrohr",
+      "value": 33,
+      "source": "Geberit Rohrleitungssysteme, Katalog Technikteil 2026/2027 (AT), S. 700, Tabelle 11, https://www.geberit.at/_assets/local-media/unterlagen/kataloge/rls-katalog-technikteil-2026-2027.pdf"
+    },
+    {
+      "name": "Geberit Mepla",
+      "note": "Mehrschichtverbundrohr",
+      "value": 33,
+      "source": "Geberit Rohrleitungssysteme, Katalog Technikteil 2026/2027 (AT), S. 700, Tabelle 11, https://www.geberit.at/_assets/local-media/unterlagen/kataloge/rls-katalog-technikteil-2026-2027.pdf; Sikla Technik-Handbuch, Kap. 18.5"
+    },
+    {
+      "name": "VSH SudoPress",
+      "note": "Edelstahl und C-Stahl",
+      "value": 45,
+      "source": "SudoPress Technisches Handbuch (Meier Tobler), Kap. 2.6, S. 43, https://eshop.meiertobler.ch/docs/pim_mam_neu/9xxxx.xxx_td_de_SudoPress_Techn-Handbuch.pdf"
+    },
+    {
+      "name": "REHAU RAUTITAN stabil",
+      "note": "Universalrohr, 16–63",
+      "value": 33,
+      "source": "REHAU Technische Information RAUTITAN, Tab. 33-1, S. 202"
+    },
+    {
+      "name": "REHAU RAUTITAN flex ohne Cliphalbschale",
+      "note": "16–40",
+      "value": 12,
+      "source": "REHAU Technische Information RAUTITAN, Tab. 33-1, S. 202"
+    },
+    {
+      "name": "REHAU RAUTITAN flex mit Cliphalbschale",
+      "note": "16–40; im Biegeschenkel keine Cliphalbschale",
+      "value": 12,
+      "source": "REHAU Technische Information RAUTITAN, Kap. 34.02 Berechnungsbeispiel „RAU-PE-Xa-Rohr mit Cliphalbschale montiert“, S. 204 (Tab. 33-1, S. 202 nennt hier keinen eigenen Wert, weil die Cliphalbschale im Biegeschenkelbereich nicht eingesetzt werden darf)"
+    },
+    {
+      "name": "REHAU FASTLOC ML",
+      "note": "Universalrohr",
+      "value": 33,
+      "source": "REHAU Technische Information FASTLOC, Tab. 28-1, S. 94"
+    }
+  ]
+}

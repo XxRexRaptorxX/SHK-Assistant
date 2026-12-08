@@ -5,6 +5,14 @@ import { splitSources } from '../lib/sources'
 
 type SourceMeta = Pick<BaseEntry, 'status' | 'source' | 'verifiedBy' | 'verifiedAt'>
 
+/** Weitere Quellen unter denen des Eintrags, z. B. die der Wertelisten im Rechner */
+export interface SourceGroup {
+  /** Überschrift, z. B. „Werte für ‚Werkstoffkonstante‘“ */
+  title: string
+  /** Einzelne Quellenangaben */
+  sources: string[]
+}
+
 /** Text einer Quelle; enthaltene Webadressen sind klickbar und öffnen sich in einem neuen Tab */
 function SourceText({ text }: { text: string }) {
   return splitLinks(text).map((part, index) =>
@@ -22,8 +30,7 @@ function SourceText({ text }: { text: string }) {
  * Quellenangabe: eine Quelle als Text, mehrere als Aufzählung. Lange Angaben scrollen in einem
  * begrenzten Bereich, damit die Seite nicht unnötig lang wird; die Optik bleibt zurückhaltend.
  */
-function Source({ source }: { source: string }) {
-  const items = splitSources(source)
+function Source({ items }: { items: readonly string[] }) {
   if (items.length === 0) return <>nicht angegeben</>
   if (items.length === 1) return <SourceText text={items[0]!} />
   return (
@@ -45,7 +52,7 @@ function Source({ source }: { source: string }) {
 }
 
 /** Quelle und Prüfstatus – Pflicht am Ende jeder Inhaltsseite */
-export function SourceInfo({ entry }: { entry: SourceMeta }) {
+export function SourceInfo({ entry, groups = [] }: { entry: SourceMeta; groups?: readonly SourceGroup[] }) {
   const verified = entry.status === 'verified'
   return (
     <footer className="mt-12 border-t-2 border-line pt-4 text-base text-muted">
@@ -53,7 +60,13 @@ export function SourceInfo({ entry }: { entry: SourceMeta }) {
         <dt className="font-semibold">Quelle</dt>
         {/* lange URLs in Quellenangaben dürfen überall umbrechen */}
         <dd className="min-w-0 [overflow-wrap:anywhere]">
-          <Source source={entry.source} />
+          <Source items={splitSources(entry.source)} />
+          {groups.map((group) => (
+            <section key={group.title} className="mt-3">
+              <h2 className="font-semibold">{group.title}</h2>
+              <Source items={group.sources} />
+            </section>
+          ))}
         </dd>
         <dt className="font-semibold">Geprüft</dt>
         <dd>

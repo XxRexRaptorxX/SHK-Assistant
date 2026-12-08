@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 200">
+  <defs>
+    <marker id="biegeschenkel-dim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path class="dim-head" d="M0 0L10 5L0 10z"/>
+    </marker>
+  </defs>
+  <!-- Bewegungsbereich des Biegeschenkels: Der Bogen wandert um ±ΔL -->
+  <path class="area" d="M60 30L40 150H80z"/>
+  <path class="dim dash" d="M60 30L40 150M60 30L80 150"/>
+  <!-- Rohrleitung: Biegeschenkel senkrecht, Rohrlänge L waagerecht -->
+  <path class="pipe" d="M60 30V150H300"/>
+  <!-- Festpunkt oben (FP) -->
+  <line class="line" x1="46" y1="30" x2="74" y2="30" style="stroke-width:4"/>
+  <path class="thin" d="M48 30L55 21M57 30L64 21M66 30L73 21"/>
+  <text class="note" x="20" y="35">FP</text>
+  <!-- Festpunkt rechts (FP) -->
+  <line class="line" x1="300" y1="136" x2="300" y2="164" style="stroke-width:4"/>
+  <path class="thin" d="M300 138L309 131M300 147L309 140M300 156L309 149M300 165L309 158"/>
+  <text class="note" x="292" y="182">FP</text>
+  <!-- Gleitschellen (GS) -->
+  <path class="thin" d="M144 167H156L150 155z"/>
+  <text class="note" x="142" y="182">GS</text>
+  <path class="thin" d="M214 167H226L220 155z"/>
+  <text class="note" x="212" y="182">GS</text>
+  <!-- Rohraußendurchmesser d_a -->
+  <line class="dim" x1="262" y1="155" x2="270" y2="166"/>
+  <text x="266" y="180"><tspan class="sym">d</tspan><tspan class="sub" dy="4">a</tspan></text>
+  <!-- Biegeschenkellänge L_BS -->
+  <line class="dim" x1="76" y1="30" x2="106" y2="30"/>
+  <line class="dim" x1="100" y1="31" x2="100" y2="146" marker-start="url(#biegeschenkel-dim)" marker-end="url(#biegeschenkel-dim)"/>
+  <text x="106" y="94"><tspan class="sym">L</tspan><tspan class="sub" dy="4">BS</tspan></text>
+  <!-- Rohrlänge L -->
+  <line class="dim" x1="300" y1="112" x2="300" y2="132"/>
+  <line class="dim" x1="66" y1="118" x2="299" y2="118" marker-start="url(#biegeschenkel-dim)" marker-end="url(#biegeschenkel-dim)"/>
+  <text class="sym" x="180" y="112">L</text>
+  <!-- Längenänderung ±ΔL am Bogen -->
+  <line class="dim" x1="40" y1="156" x2="40" y2="194"/>
+  <line class="dim" x1="60" y1="156" x2="60" y2="194"/>
+  <line class="dim" x1="80" y1="156" x2="80" y2="194"/>
+  <line class="dim" x1="41" y1="188" x2="59" y2="188" marker-start="url(#biegeschenkel-dim)" marker-end="url(#biegeschenkel-dim)"/>
+  <line class="dim" x1="61" y1="188" x2="79" y2="188" marker-start="url(#biegeschenkel-dim)" marker-end="url(#biegeschenkel-dim)"/>
+  <text class="sym" x="4" y="193">+ΔL</text>
+  <text class="sym" x="84" y="193">−ΔL</text>
+</svg>

@@ -391,4 +391,54 @@ describe('Feste Anzeige-Einheiten und Auswahlwerte', () => {
       )
     }
   })
+
+  it('bietet bei der Biegeschenkellänge Werkstoffkonstanten gängiger Werkstoffe und Rohrsysteme zur Auswahl an', () => {
+    const formula = formulaEntries.find((f) => f.id === 'formula.thermodynamik.biegeschenkel-laenge')!
+    const presets = presetsFor(formula.variables.find((v) => v.symbol === 'C')!)
+    expect(presets.map((p) => [p.name, p.value])).toEqual(
+      expect.arrayContaining([
+        ['Kupfer', 61],
+        ['Stahl', 90],
+        ['Edelstahl', 61],
+        ['Geberit Mapress C-Stahl', 55],
+        ['Geberit Mapress Kupfer', 52],
+        ['VSH SudoPress', 45],
+        ['REHAU RAUTITAN stabil', 33],
+        ['REHAU RAUTITAN flex ohne Cliphalbschale', 12],
+        ['REHAU RAUTITAN flex mit Cliphalbschale', 12],
+        ['Viega Megapress', 45],
+        ['REHAU FASTLOC ML', 33],
+      ]),
+    )
+    expect(presets.every((p) => p.unit === '' && p.source !== '')).toBe(true)
+  })
+
+  it('bietet beim U-Bogen eigene Konstanten an, nicht die C-Werte für L-, Z- und T-Form', () => {
+    const formula = formulaEntries.find((f) => f.id === 'formula.thermodynamik.biegeschenkel-laenge-u-bogen')!
+    const presets = presetsFor(formula.variables.find((v) => v.symbol === 'U')!)
+    expect(presets.map((p) => [p.name, p.note, p.value, p.draft])).toEqual(
+      expect.arrayContaining([
+        ['Geberit Mapress Edelstahl', '1.4401', 34, false],
+        ['Geberit Mapress C-Stahl', '1.0034', 31, false],
+        ['Viega Megapress', expect.any(String), 25, true],
+        ['Viega Edelstahl- und Kupferrohre', expect.any(String), 32, true],
+        ['VSH SudoPress', expect.any(String), 25, true],
+      ]),
+    )
+    expect(presets.some((p) => p.name.startsWith('REHAU'))).toBe(false)
+  })
+
+  it('bietet bei der Längenausdehnung die Rehau-Koeffizienten mit und ohne Cliphalbschale an', () => {
+    const formula = formulaEntries.find((f) => f.id === 'formula.thermodynamik.laengenausdehnung')!
+    const presets = presetsFor(formula.variables.find((v) => v.symbol === 'alpha')!)
+    expect(presets.map((p) => [p.name, p.value, p.unit])).toEqual(
+      expect.arrayContaining([
+        ['REHAU RAUTITAN flex ohne Cliphalbschale', 0.15, 'mm/(m*K)'],
+        ['REHAU RAUTITAN flex mit Cliphalbschale', 0.04, 'mm/(m*K)'],
+        ['Edelstahl 1.4401', 0.0165, 'mm/(m*K)'],
+        ['Rotguss', 0.018, 'mm/(m*K)'],
+        ['Geberit Mapress C-Stahl', 0.012, 'mm/(m*K)'],
+      ]),
+    )
+  })
 })

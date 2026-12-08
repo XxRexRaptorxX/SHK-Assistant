@@ -15,6 +15,7 @@ import { updateSettings, useSettings } from '../../settings/settings'
 import { FormulaMath, hasFractionLayout, plainSymbol } from './FormulaMath'
 import { usePageTitle } from '../../lib/usePageTitle'
 import { ensureCustomUnits } from '../units/customUnits'
+import { valueSourceGroups } from '../materials/materials'
 import { Calculator } from './Calculator'
 import { FormulaExplanation } from './FormulaExplanation'
 import { BUILTIN_CONSTANTS, builtinConstantsUsed, formatExpression } from './engine'
@@ -39,6 +40,7 @@ export default function FormulaDetailPage({ entries = formulaEntries }: { entrie
       entry={formula}
       title={formula.title}
       back={BACK}
+      sourceGroups={valueSourceGroups(formula.variables)}
       actions={
         <>
           <HideButton id={formula.id} title={formula.title} />

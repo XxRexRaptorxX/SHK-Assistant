@@ -7,7 +7,9 @@ import { Calculator } from '../formulas/Calculator'
 import { formulaEntries } from '../formulas/formulas'
 import { formulaToolEntries } from '../tools/tools'
 import { MaterialPicker } from './MaterialPicker'
-import { presetInput, presetsFor } from './materials'
+import { presetInput, presetsFor, valueSourceGroups } from './materials'
+import { MemoryRouter } from 'react-router'
+import { ContentPage } from '../../components/ContentPage'
 
 ensureCustomUnits()
 
@@ -75,5 +77,31 @@ describe('Auswahlfeld', () => {
     )
     expect(html).toContain('<input aria-label="Dichte"/>')
     expect(html).not.toContain('role="listbox"')
+  })
+})
+
+describe('Quellen der Wertelisten', () => {
+  it('stehen unten bei den Quellen der Formel, je Eingabe eine Gruppe ohne Doppelte', () => {
+    const entry = formula('formula.thermodynamik.biegeschenkel-laenge')
+    const groups = valueSourceGroups(entry.variables)
+    expect(groups.map((group) => group.title)).toEqual(['Werte für „Werkstoffkonstante“'])
+    const sources = groups[0]!.sources
+    expect(sources).toContain('REHAU Technische Information RAUTITAN, Tab. 33-1, S. 202')
+    expect(new Set(sources).size).toBe(sources.length)
+
+    const html = renderToStaticMarkup(
+      <MemoryRouter>
+        <ContentPage entry={entry} title={entry.title} sourceGroups={groups}>
+          <p>Inhalt</p>
+        </ContentPage>
+      </MemoryRouter>,
+    )
+    const footer = html.slice(html.indexOf('<footer'))
+    expect(footer).toContain('Werte für „Werkstoffkonstante“')
+    expect(footer).toContain('Tab. 33-1, S. 202')
+  })
+
+  it('fehlen bei Formeln ohne Werteliste', () => {
+    expect(valueSourceGroups(formula('formula.thermodynamik.waermemenge').variables.filter((v) => v.symbol === 'm'))).toEqual([])
   })
 })

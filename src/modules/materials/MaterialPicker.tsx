@@ -46,8 +46,6 @@ export function MaterialPicker({ label, presets, onPick, children }: {
     }
   }, [open])
 
-  const sources = [...new Set(presets.map((preset) => preset.source))]
-
   return (
     <div ref={container} className="relative min-w-0 flex-1">
       {children}
@@ -95,7 +93,8 @@ export function MaterialPicker({ label, presets, onPick, children }: {
                 <DraftBadge variant="inline" />
               </span>
             )}
-            Richtwerte · Quelle: {sources.join('; ')}
+            {/* Die Quellen stehen unten auf der Seite (valueSourceGroups), damit die Liste kurz bleibt */}
+            Richtwerte · Quellen unten auf der Seite
           </div>
         </div>
       )}

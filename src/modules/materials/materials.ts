@@ -1,6 +1,8 @@
 import { content } from '../../content'
 import { asTargetUnit, math } from '../../lib/math'
+import { splitSources } from '../../lib/sources'
 import { normalizeForSearch } from '../../lib/text'
+import type { SourceGroup } from '../../components/SourceInfo'
 import type { MaterialSet } from './schema'
 
 /** Ein auswählbarer Stoffwert für ein Eingabefeld */
@@ -31,7 +33,24 @@ export function presetsFor(item: { name: string; term?: string }, sets: readonly
     )
 }
 
-const inputFormat = new Intl.NumberFormat('de-DE', { useGrouping: false, maximumSignificantDigits: 10 })
+/**
+ * Quellen der Wertelisten zu den Eingaben einer Formel, je Eingabe eine Gruppe. Sie stehen unten auf der
+ * Seite bei den Quellen der Formel, nicht in der Auswahlliste. Gleiche Angaben erscheinen nur einmal.
+ */
+export function valueSourceGroups(
+  variables: readonly { name: string; term?: string }[],
+  sets: readonly MaterialSet[] = content.materials,
+): SourceGroup[] {
+  const groups = new Map<string, string[]>()
+  for (const variable of variables) {
+    if (groups.has(variable.name)) continue
+    const sources = [...new Set(presetsFor(variable, sets).flatMap((preset) => splitSources(preset.source)))]
+    if (sources.length > 0) groups.set(variable.name, sources)
+  }
+  return [...groups].map(([name, sources]) => ({ title: `Werte für „${name}“`, sources }))
+}
+
+const inputFormat =new Intl.NumberFormat('de-DE', { useGrouping: false, maximumSignificantDigits: 10 })
 
 /**
  * Text und Einheit für das Eingabefeld nach Auswahl eines Stoffwerts: die Einheit des Werts,

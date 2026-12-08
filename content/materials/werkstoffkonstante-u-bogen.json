@@ -1,0 +1,53 @@
+{
+  "id": "material.werkstoffkonstante-u-bogen",
+  "visibility": "public",
+  "status": "verified",
+  "source": "Geberit Rohrleitungssysteme, Katalog Technikteil 2026/2027 (AT), S. 700, Tabelle 11 (Spalte „Biegeschenkel Konstante U“), https://www.geberit.at/_assets/local-media/unterlagen/kataloge/rls-katalog-technikteil-2026-2027.pdf",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-08",
+  "quantities": [
+    "Werkstoffkonstante U-Bogen"
+  ],
+  "unit": "",
+  "values": [
+    {
+      "name": "Geberit Mapress Edelstahl",
+      "note": "1.4401",
+      "value": 34
+    },
+    {
+      "name": "Geberit Mapress Edelstahl",
+      "note": "1.4521",
+      "value": 24
+    },
+    {
+      "name": "Geberit Mapress Therm",
+      "note": "1.4520",
+      "value": 24
+    },
+    {
+      "name": "Geberit Mapress C-Stahl",
+      "note": "1.0034",
+      "value": 31
+    },
+    {
+      "name": "Geberit Mapress Kupfer",
+      "value": 29
+    },
+    {
+      "name": "Geberit FlowFit",
+      "note": "Mehrschichtverbundrohr",
+      "value": 19
+    },
+    {
+      "name": "Geberit Mepla",
+      "note": "Mehrschichtverbundrohr",
+      "value": 17
+    },
+    {
+      "name": "Kunststoffrohre",
+      "note": "Mittelwert aus Bereich 14–18 (Geberit)",
+      "value": 16
+    }
+  ]
+}

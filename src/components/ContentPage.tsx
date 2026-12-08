@@ -5,7 +5,7 @@ import type { BaseEntry } from '../content/schema/base'
 import { ContentReportButton } from '../feedback/ContentReport'
 import { usePageTitle } from '../lib/usePageTitle'
 import { DraftBadge } from './DraftBadge'
-import { SourceInfo } from './SourceInfo'
+import { SourceInfo, type SourceGroup } from './SourceInfo'
 
 interface ContentPageProps {
   entry: BaseEntry
@@ -20,6 +20,8 @@ interface ContentPageProps {
   meta?: ReactNode
   /** Quelle + Prüfdatum und „Fehler im Inhalt melden“ unten; nur bei Seiten ohne Fachinhalt (Impressum, Datenschutz) aus */
   showSource?: boolean
+  /** Weitere Quellen unter denen des Eintrags, z. B. der Wertelisten im Rechner */
+  sourceGroups?: readonly SourceGroup[]
   children: ReactNode
 }
 
@@ -27,7 +29,7 @@ interface ContentPageProps {
  * Rahmen für jede Detailseite eines Inhaltseintrags.
  * Stellt sicher, dass Entwürfe markiert sind und Quelle + Prüfdatum erscheinen.
  */
-export function ContentPage({ entry, title, heading, back, actions, meta, showSource = true, children }: ContentPageProps) {
+export function ContentPage({ entry, title, heading, back, actions, meta, showSource = true, sourceGroups, children }: ContentPageProps) {
   usePageTitle(title)
   return (
     <article>
@@ -41,7 +43,7 @@ export function ContentPage({ entry, title, heading, back, actions, meta, showSo
       <div className="mt-4">{children}</div>
       {showSource && (
         <>
-          <SourceInfo entry={entry} />
+          <SourceInfo entry={entry} groups={sourceGroups} />
           <ContentReportButton entry={entry} title={title} />
         </>
       )}

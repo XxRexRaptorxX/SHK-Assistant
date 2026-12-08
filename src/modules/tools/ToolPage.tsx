@@ -6,6 +6,7 @@ import { FavoriteButton } from '../../favorites/FavoriteButton'
 import { usePageTitle } from '../../lib/usePageTitle'
 import { FormulaBody } from '../formulas/FormulaDetailPage'
 import { ensureCustomUnits } from '../units/customUnits'
+import { valueSourceGroups } from '../materials/materials'
 import { ToolLinks } from './ToolLinks'
 import { findTool, toolEntries } from './tools'
 import {
@@ -37,6 +38,7 @@ import {
   isSymbolTool,
   isTableTool,
   isValveSurveyTool,
+  isFormulaTool,
   isVariantTool,
   isVentilationRiserTool,
   isWireColorTool,
@@ -103,6 +105,9 @@ export default function ToolPage({ entries = toolEntries }: { entries?: ToolEntr
       entry={tool}
       title={tool.title}
       back={BACK}
+      sourceGroups={valueSourceGroups(
+        isFormulaTool(tool) ? tool.variables : isVariantTool(tool) ? tool.variants.flatMap((variant) => variant.variables) : [],
+      )}
       actions={
         <>
           <HideButton id={tool.id} title={tool.title} tags={tool.tags} />

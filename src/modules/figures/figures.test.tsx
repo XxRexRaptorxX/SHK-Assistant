@@ -63,6 +63,6 @@ describe('Skizze auf der Formelseite', () => {
       ...toolEntries.filter(isFactorTool).flatMap((tool) => [tool.figure, tool.guideFigure].filter((id) => id !== undefined)),
     ])
     for (const entry of content.figures) expect(used).toContain(entry.id)
-    expect(content.figures).toHaveLength(58)
+    expect(content.figures).toHaveLength(60)
   })
 })

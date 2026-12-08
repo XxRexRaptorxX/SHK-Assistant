@@ -1,0 +1,26 @@
+{
+  "id": "material.werkstoffkonstante-u-bogen-viega",
+  "visibility": "public",
+  "status": "draft",
+  "source": "Viega nennt keine Zahlenwerte für U; Werte aus den Diagrammen für Biegeschenkel in U-Form zurückgerechnet. Viega Gebrauchsanleitung Megapress (Stand 2024-08), S. 14, Abb. 7, https://assets.heizung-billiger.de/documents/09d308c3adbde2e5ac1140943b109d97_de_de.pdf; Viega Planungswissen Industrietechnik (814717), S. 59 (Abb. 33) und S. 62 (Abb. 45–46), https://www.viega.de/content/dam/viega-assets/viega-worldwide-assets/products/piping-technology/cross-products-piping-technology/technical-documents/engineering-guide/814717-Planungswissen-Industrietechnik.pdf",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "quantities": [
+    "Werkstoffkonstante U-Bogen"
+  ],
+  "unit": "",
+  "values": [
+    {
+      "name": "Viega Megapress",
+      "note": "Stahlrohr ⅜–4 Zoll, aus Diagramm abgeleitet",
+      "value": 25,
+      "source": "Megapress Abb. 7 (⅜–2 Zoll, je Kurve U = 24,8 bis 25,3) und Planungswissen Abb. 46 (Megapress S XL 2½–4 Zoll, U = 24,3 bis 25,2)"
+    },
+    {
+      "name": "Viega Edelstahl- und Kupferrohre",
+      "note": "z. B. Sanpress, Sanpress Inox, Profipress; d ≤ 54 mm, aus Diagramm abgeleitet",
+      "value": 32,
+      "source": "Planungswissen Industrietechnik, S. 59, Abb. 33 (Kurven d 12 bis 54, U = 32,1 bis 32,5)"
+    }
+  ]
+}
