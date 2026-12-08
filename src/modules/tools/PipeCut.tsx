@@ -9,6 +9,7 @@ import { SelectionBar } from './ChoiceLookup'
 import {
   AngleSketch,
   CutSketch,
+  OffsetSketch,
   FittingSketch,
   InlineSketch,
   TeeSketch,
@@ -35,6 +36,7 @@ import {
   isThread,
   otherSize,
   pipeCutLength,
+  offsetCutLength,
   pipeCutRefText,
   resolvePipeCutTool,
   secondSizes,
@@ -620,7 +622,13 @@ export interface ElementState {
   leg?: number
 }
 
+/** Einbausituation: gerade Strecke zwischen zwei Elementen oder Versprung mit zwei Bögen gleichen Winkels */
+export type CalcLayout = 'straight' | 'offset'
+
 export interface CalcState {
+  layout: CalcLayout
+  /** Winkel der beiden Bögen im Versprung */
+  offsetAngle: number
   start: ElementState
   end: ElementState
   measure: string
@@ -632,6 +640,8 @@ export interface CalcState {
 }
 
 const defaultCalc: CalcState = {
+  layout: 'straight',
+  offsetAngle: 45,
   start: { kind: 'elbowCenter', angle: 90 },
   end: { kind: 'elbowCenter', angle: 90 },
   measure: '',
@@ -948,6 +958,225 @@ function ElementInputs({
 }
 
 function Calculator({
+  tool,
+  system,
+  size,
+  sizes,
+  onSize,
+  state,
+  onChange,
+}: {
+  tool: PipeCutTool
+  system: PipeCutSystem
+  size: string
+  sizes: string[]
+  onSize: (size: string) => void
+  state: CalcState
+  onChange: (state: CalcState) => void
+}) {
+  const layoutBar = (
+    <Segments
+      label="Einbausituation"
+      options={[
+        { key: 'straight', label: 'Gerade Strecke' },
+        { key: 'offset', label: 'Versprung' },
+      ]}
+      selected={state.layout}
+      onSelect={(layout) => onChange({ ...state, layout })}
+      className="mt-6"
+    />
+  )
+  if (state.layout === 'offset') {
+    return (
+      <>
+        {layoutBar}
+        <OffsetCalculator tool={tool} system={system} size={size} sizes={sizes} onSize={onSize} state={state} onChange={onChange} />
+      </>
+    )
+  }
+  return (
+    <>
+      {layoutBar}
+      <StraightCalculator tool={tool} system={system} size={size} sizes={sizes} onSize={onSize} state={state} onChange={onChange} />
+    </>
+  )
+}
+
+/** Versprung zwischen zwei parallelen Leitungen mit zwei Bögen gleichen Winkels, Versatz optional ab Wand gemessen */
+function OffsetCalculator({
+  tool,
+  system,
+  size,
+  sizes,
+  onSize,
+  state,
+  onChange,
+}: {
+  tool: PipeCutTool
+  system: PipeCutSystem
+  size: string
+  sizes: string[]
+  onSize: (size: string) => void
+  state: CalcState
+  onChange: (state: CalcState) => void
+}) {
+  const id = useId()
+  const angles = elbowAngles(system, size)
+  const ANGLE = angles.includes(state.offsetAngle) ? state.offsetAngle : (angles[0] ?? state.offsetAngle)
+  /** Faktor Versatz → Schräge (1 / sin α), z. B. 1,414 bei 45° */
+  const factor = 1 / Math.sin((ANGLE * Math.PI) / 180)
+  const factorText = formatNumber(factor, 3)
+  const set = <K extends keyof CalcState>(key: K, value: CalcState[K]) => onChange({ ...state, [key]: value })
+  const pick = elbowPick(system, size, ANGLE)
+  const measured = readLength(state.measure, state.unit)
+  const wall = state.atWall ? readLength(state.wall, state.wallUnit) : { mm: 0, error: false }
+  const ready = pick !== undefined && measured.mm !== undefined && wall.mm !== undefined
+  const result = ready ? offsetCutLength(measured.mm!, wall.mm!, ANGLE, [pick!, pick!]) : undefined
+  const noOffset = result !== undefined && result.offset <= 0
+  const tooShort = result !== undefined && !noOffset && result.length <= 0
+  const pipeText = result && !noOffset && !tooShort ? lengthText(result.length, state.unit) : undefined
+  const z = pick ? pick.row.z[0]! : undefined
+  const legend: { letter: string; text: string; value: string }[] = [
+    ...(state.atWall
+      ? [
+          { letter: 'L', text: 'Gemessen: Wand bis Mitte vorhandene Leitung', value: measured.mm === undefined ? '–' : lengthText(measured.mm, state.unit) },
+          { letter: 'a', text: 'Wandabstand neue Leitung (Wand bis Mitte)', value: wall.mm === undefined ? '–' : lengthText(wall.mm, state.wallUnit) },
+        ]
+      : []),
+    {
+      letter: 'V',
+      text: state.atWall ? 'Versatz der Achsen (L − a)' : 'Versatz der Achsen',
+      value: result ? lengthText(result.offset, state.unit) : measured.mm !== undefined && !state.atWall ? lengthText(measured.mm, state.unit) : '–',
+    },
+    { letter: 'S', text: ANGLE === 90 ? 'Mitte bis Mitte (= V)' : `Schräge Mitte bis Mitte (V × ${factorText})`, value: result && !noOffset ? lengthText(result.diagonal, state.unit) : '–' },
+    { letter: 'Z1', text: `Z-Maß Bogen ${ANGLE}°`, value: z === undefined ? '–' : mmText(z) },
+    { letter: 'Z2', text: `Z-Maß Bogen ${ANGLE}°`, value: z === undefined ? '–' : mmText(z) },
+    { letter: 'x', text: 'Rohrlänge (S − Z1 − Z2)', value: pipeText ?? '–' },
+  ]
+  return (
+    <>
+      <div className="mt-6 rounded-2xl border-2 border-line bg-surface p-3">
+        <Step number={1} name="Bögen" note={`2 × Bogen ${ANGLE}°`}>
+          <div className="grid grid-cols-2 gap-3">
+            <SelectField id={`${id}-size`} label="Größe" value={size} onChange={onSize}>
+              {sizes.map((candidate) => (
+                <option key={candidate} value={candidate}>
+                  {sizeText(system, candidate)}
+                </option>
+              ))}
+            </SelectField>
+            {angles.length > 0 && (
+              <Segments
+                label="Gradzahl"
+                options={angles.map((angle) => ({ key: angle, label: `${angle}°` }))}
+                selected={ANGLE}
+                onSelect={(offsetAngle) => set('offsetAngle', offsetAngle)}
+                className={angles.length > 2 ? 'col-span-2' : ''}
+              />
+            )}
+          </div>
+          {!pick && (
+            <p role="alert" className={warning}>
+              Ein Bogen {ANGLE}° ist in {sizeText(system, size)} nicht hinterlegt. Bitte eine andere Größe oder Gradzahl wählen.
+            </p>
+          )}
+        </Step>
+        <Step number={2} name="Versatz" note="Leitungen parallel zur Wand" last>
+          <Segments
+            label="Ab Wand gemessen?"
+            options={[
+              { key: 'no', label: 'Nein' },
+              { key: 'yes', label: 'Ja' },
+            ]}
+            selected={state.atWall ? 'yes' : 'no'}
+            onSelect={(key) => set('atWall', key === 'yes')}
+          />
+          <LengthField
+            id={`${id}-measure`}
+            label={state.atWall ? 'Gemessene Länge (L)' : 'Versatz (V)'}
+            hint={state.atWall ? 'Wand bis Mitte der vorhandenen Leitung' : 'Mitte Leitung bis Mitte Leitung, rechtwinklig gemessen'}
+            value={state.measure}
+            unit={state.unit}
+            onChange={(measure) => set('measure', measure)}
+            onUnitChange={(unit) => set('unit', unit)}
+          />
+          {state.atWall && (
+            <LengthField
+              id={`${id}-wall`}
+              label="Wandabstand (a)"
+              hint="Wand bis Mitte der neuen Leitung"
+              value={state.wall}
+              unit={state.wallUnit}
+              onChange={(value) => set('wall', value)}
+              onUnitChange={(unit) => set('wallUnit', unit)}
+            />
+          )}
+        </Step>
+      </div>
+
+      <div className="mt-6 rounded-2xl border-2 border-line bg-surface p-2">
+        <OffsetSketch
+          wall={state.atWall}
+          angle={ANGLE}
+          label={`Skizze: Versprung mit zwei Bögen ${ANGLE}°, Rohr ${sizeText(system, size)}${state.atWall ? ', rechts die Wand' : ''}`}
+          className="mx-auto w-full max-w-2xl"
+        />
+        <dl aria-label="Legende" className="mt-2 grid gap-x-6 gap-y-1 border-t-2 border-line p-2 text-base sm:grid-cols-2">
+          {legend.map((item) => (
+            <div key={item.letter} className={`flex items-baseline gap-2 ${item.letter === 'x' ? 'text-accent' : ''}`}>
+              <dt className="w-7 shrink-0 font-bold">{item.letter}</dt>
+              <dd className="min-w-0 flex-1">{item.text}</dd>
+              <dd className="shrink-0 font-bold">{item.value}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+
+      <article className={resultCard} aria-label="Ergebnis">
+        <p className="text-sm font-semibold text-muted">
+          {system.manufacturer} {system.label}, {sizeText(system, size)}
+        </p>
+        <h3 className="text-xl font-bold">Rohr ablängen auf</h3>
+        <p className="text-4xl font-bold text-accent">{pipeText ?? '–'}</p>
+        {pipeText && state.unit !== MM && <p className="text-base">= {mmText(result!.length)}</p>}
+        {measured.mm === undefined && <p className="mt-1">Bitte {state.atWall ? 'die gemessene Länge' : 'den Versatz'} eintragen.</p>}
+        {wall.mm === undefined && <p className="mt-1">Bitte den Wandabstand eintragen.</p>}
+        {noOffset && (
+          <p role="alert" className={warning}>
+            Der Wandabstand ist größer als das gemessene Maß: Es bleibt kein Versatz übrig.
+          </p>
+        )}
+        {tooShort && (
+          <p role="alert" className={warning}>
+            Der Versatz ist zu klein: Die beiden Bögen stoßen ohne Rohr zusammen oder überdecken sich.
+          </p>
+        )}
+        {result?.previousLength !== undefined && pipeText && (
+          <p role="note" className={info}>
+            Mit Fittings der {system.previousLabel ?? 'älteren Ausführung'}: <strong>{mmText(result.previousLength)}</strong>
+            {system.previousNote && <span className="block text-sm text-muted">{system.previousNote}</span>}
+          </p>
+        )}
+        <p className="mt-3 text-sm text-muted">
+          {ANGLE === 90
+            ? 'Bei 90°-Bögen ist das Mittenmaß zwischen den Bögen gleich dem Versatz; davon gehen die Z-Maße beider Bögen ab.'
+            : `Die Schräge zwischen den Bogenmitten ist Versatz ÷ sin ${ANGLE}° = Versatz × ${factorText}; davon gehen die Z-Maße beider Bögen ab.`}
+        </p>
+        {pick && (
+          <ul className="mt-2 space-y-1 text-sm text-muted">
+            <li>
+              Quelle: {pipeCutRefText(tool, pick.fitting.ref)}
+              {pick.row.article ? `, Art.-Nr. ${pick.row.article}` : ''}
+            </li>
+          </ul>
+        )}
+      </article>
+    </>
+  )
+}
+
+/** Gerade Strecke zwischen Anfangs- und Endelement */
+function StraightCalculator({
   tool,
   system,
   size,

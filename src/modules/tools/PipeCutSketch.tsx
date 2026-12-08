@@ -709,6 +709,107 @@ export function CutSketch({
   )
 }
 
+/** Maßlinie in beliebiger Richtung; Text mittig daneben (auf der linken Seite der Laufrichtung) */
+function SlantDimension({ from, to, offset, text, color = 'currentColor' }: { from: Point; to: Point; offset: number; text: string; color?: string }) {
+  const dx = to[0] - from[0]
+  const dy = to[1] - from[1]
+  const length = Math.hypot(dx, dy)
+  const [ux, uy] = [dx / length, dy / length]
+  // Normale zur Linie, Maßlinie um offset versetzt
+  const [nx, ny] = [uy, -ux]
+  const a: Point = [from[0] + nx * offset, from[1] + ny * offset]
+  const b: Point = [to[0] + nx * offset, to[1] + ny * offset]
+  const head = (p: Point, s: number) =>
+    `M ${p[0]} ${p[1]} L ${p[0] + s * (ux * 6 + nx * 3)} ${p[1] + s * (uy * 6 + ny * 3)} L ${p[0] + s * (ux * 6 - nx * 3)} ${p[1] + s * (uy * 6 - ny * 3)} Z`
+  return (
+    <g stroke={color} strokeWidth={1.2}>
+      <line x1={from[0]} y1={from[1]} x2={a[0] + nx * 4} y2={a[1] + ny * 4} strokeWidth={0.8} strokeDasharray="3 3" />
+      <line x1={to[0]} y1={to[1]} x2={b[0] + nx * 4} y2={b[1] + ny * 4} strokeWidth={0.8} strokeDasharray="3 3" />
+      <line x1={a[0]} y1={a[1]} x2={b[0]} y2={b[1]} />
+      <path d={`${head(a, 1)} ${head(b, -1)}`} fill={color} />
+      {/* Text immer auf der Außenseite der Maßlinie (vom Bauteil weg) */}
+      <text
+        x={(a[0] + b[0]) / 2 + nx * 16 * Math.sign(offset || 1)}
+        y={(a[1] + b[1]) / 2 + ny * 16 * Math.sign(offset || 1) + 5}
+        textAnchor="middle"
+        fontSize={13}
+        fontWeight={700}
+        stroke="none"
+        fill={color}
+      >
+        {text}
+      </text>
+    </g>
+  )
+}
+
+/**
+ * Versprung zwischen zwei parallelen Leitungen mit zwei Bögen gleichen Winkels (z. B. 90° oder 45°): rechts optional die Wand
+ * mit Wandabstand a, unten die neue Leitung an der Wand, oben links die vorhandene. V = Versatz der Achsen,
+ * x = Rohr zwischen den Bögen, Z1/Z2 = Z-Maße.
+ */
+export function OffsetSketch({ wall, angle = 45, label, className = '' }: { wall: boolean; angle?: number; label: string; className?: string }) {
+  const rad = (angle * Math.PI) / 180
+  const lowX = 230
+  const low: Point = [lowX, 172]
+  // Waagrechter Versatz in der Skizze; bei kleinen Winkeln schmaler, damit die Schräge im Bild bleibt (höchstens 140 hoch)
+  const run = Math.min(96, 140 * Math.tan(rad))
+  const high: Point = [lowX - run, low[1] - run / Math.tan(rad)]
+  // Laufrichtung von der neuen Leitung (unten, an der Wand) nach links oben zur vorhandenen
+  const [ux, uy] = [-Math.sin(rad), -Math.cos(rad)]
+  const along = (p: Point, s: number): Point => [p[0] + ux * s, p[1] + uy * s]
+  const ARM_D = 26
+  const STOP_D = 15
+  const wallX = 320
+  // Mit Wand: oben L (Wand bis vorhandene Leitung), darunter a und V
+  const lY = 20
+  const dimY = wall ? 44 : 22
+  return (
+    <svg viewBox="0 0 360 236" className={className} role="img" aria-label={label}>
+      {wall && (
+        <g stroke="currentColor">
+          <g strokeWidth={1}>
+            {Array.from({ length: 12 }, (_, i) => 12 + i * 19).map((y) => (
+              <line key={y} x1={wallX + 18} y1={y + 18} x2={wallX} y2={y} />
+            ))}
+          </g>
+          <line x1={wallX} y1={8} x2={wallX} y2={232} strokeWidth={2.5} />
+          <line x1={wallX + 18} y1={8} x2={wallX + 18} y2={232} strokeWidth={2.5} />
+        </g>
+      )}
+      {/* Achsen */}
+      <path d={`M ${low[0]} 234 L ${low[0]} ${low[1]} L ${high[0]} ${high[1]} L ${high[0]} 2`} {...CENTER} />
+      <line x1={low[0]} y1={dimY - 6} x2={low[0]} y2={low[1] - 30} stroke="currentColor" strokeWidth={0.8} strokeDasharray="3 3" />
+      <line x1={high[0]} y1={(wall ? lY : dimY) - 6} x2={high[0]} y2={high[1] - 30} stroke="currentColor" strokeWidth={0.8} strokeDasharray="3 3" />
+      {/* Bögen */}
+      <FittingBody segments={[{ points: [[low[0], low[1] + ARM_D], low, along(low, ARM_D)], width: 18, beads: [true, true] }]} />
+      <FittingBody segments={[{ points: [along(high, -ARM_D), high, [high[0], high[1] - ARM_D]], width: 18, beads: [true, true] }]} />
+      {/* Rohre: neue Leitung unten, Schräge (gesucht), vorhandene Leitung oben */}
+      <line x1={low[0]} y1={234} x2={low[0]} y2={low[1] + STOP_D} stroke="currentColor" strokeOpacity={0.55} strokeWidth={10} />
+      <line x1={high[0]} y1={high[1] - STOP_D} x2={high[0]} y2={2} stroke="currentColor" strokeOpacity={0.55} strokeWidth={10} />
+      <line x1={along(low, STOP_D)[0]} y1={along(low, STOP_D)[1]} x2={along(high, -STOP_D)[0]} y2={along(high, -STOP_D)[1]} stroke={ACCENT} strokeWidth={10} />
+      {/* Maße */}
+      {wall && <SketchDimension x1={high[0]} x2={wallX} y={lY} text="L" />}
+      {wall && <SketchDimension x1={low[0]} x2={wallX} y={dimY} text="a" />}
+      <SketchDimension x1={high[0]} x2={low[0]} y={dimY} text="V" />
+      {/*
+        Jedes Z-Maß liegt auf der Seite seines Bogens, an der kein Rohr weiterläuft: Z2 (oben) mit x in einer Kette
+        unterhalb der Schräge, Z1 (unten) auf der anderen Seite. So überdecken sich Pfeile, Texte und Rohre nicht.
+      */}
+      <SlantDimension from={along(low, STOP_D)} to={along(high, -STOP_D)} offset={34} text="x" color={ACCENT} />
+      <SlantDimension from={along(high, -STOP_D)} to={high} offset={34} text="Z2" />
+      <SlantDimension from={low} to={along(low, STOP_D)} offset={-30} text="Z1" />
+      {/* Gradzahlen dort, wo kein Schenkel und keine Maßlinie ist: oben links neben dem Bogen, unten rechts neben dem Rohr */}
+      <text x={high[0] - 16} y={high[1] - 4} textAnchor="end" fontSize={13} fontWeight={700} fill="currentColor">
+        {angle}°
+      </text>
+      <text x={low[0] + 14} y={low[1] + 46} fontSize={13} fontWeight={700} fill="currentColor">
+        {angle}°
+      </text>
+    </svg>
+  )
+}
+
 // ---------- Kacheln ----------
 
 export interface TileValue {
