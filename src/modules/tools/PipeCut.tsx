@@ -1219,8 +1219,9 @@ export function PipeCut({
               {tool.systems
                 .filter((candidate) => candidate.manufacturer === manufacturer)
                 .map((candidate) => (
+                  // In der Liste steht der Hersteller als Gruppenüberschrift; im geschlossenen Feld (gewählter Eintrag) mit Hersteller
                   <option key={candidate.key} value={candidate.key}>
-                    {candidate.manufacturer} {candidate.label}
+                    {candidate.key === system.key ? `${candidate.manufacturer} ${candidate.label}` : candidate.label}
                   </option>
                 ))}
             </optgroup>
