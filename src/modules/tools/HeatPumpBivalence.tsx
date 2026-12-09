@@ -289,6 +289,7 @@ export function HeatPumpBivalence({
           max={input.max}
           step={input.step}
           onChange={(next) => setInputs({ ...inputs, [name]: next })}
+          default={input.default}
         />
         <Help text={input.text}>
           <Source tool={tool} refValue={input.ref} />

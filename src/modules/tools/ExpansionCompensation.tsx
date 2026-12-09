@@ -1,7 +1,8 @@
-import { useId, useMemo, useState, type ReactNode } from 'react'
+import { useId, useMemo, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { DraftBadge } from '../../components/DraftBadge'
-import { fieldBase } from '../../components/surfaces'
+import { fieldBase, prefillText } from '../../components/surfaces'
+import { useScopedState } from '../../lib/sessionState'
 import { content } from '../../content'
 import { math } from '../../lib/math'
 import { formatNumber, parseDecimal } from '../../lib/number'
@@ -117,7 +118,7 @@ function NumberField({
       value={value}
       aria-invalid={error}
       onChange={(event) => onChange(event.target.value)}
-      className={`${fieldBase} w-full min-w-0 ${withPresets ? 'pr-12' : ''} ${prefilled ? 'text-prefill' : ''} ${
+      className={`${fieldBase} w-full min-w-0 ${withPresets ? 'pr-12' : ''} ${prefillText(prefilled)} ${
         error ? 'border-warn-ink outline-2 outline-warn' : ''
       }`}
     />
@@ -155,9 +156,9 @@ function NumberField({
 }
 
 /** Feld mit eigener Einheiten-Wahl; mainUnit ist die Rechen-Einheit */
-function useUnitField(mainUnit: string, initial = '') {
-  const [text, setText] = useState(initial)
-  const [unit, setUnit] = useState(mainUnit)
+function useUnitField(name: string, mainUnit: string, initial = '') {
+  const [text, setText] = useScopedState(`${name}.text`, initial)
+  const [unit, setUnit] = useScopedState(`${name}.unit`, mainUnit)
   return {
     text,
     setText,
@@ -403,23 +404,23 @@ export function ExpansionCompensation({
   const idPrefix = useId()
   const resolved = useMemo(() => resolveExpansionFormulas(tool, formulas), [tool, formulas])
   const startSystem = tool.systems.find((system) => system.key === (initialSystem ?? tool.defaultSystem)) ?? tool.systems[0]!
-  const [systemKey, setSystemKey] = useState(startSystem.key)
+  const [systemKey, setSystemKey] = useScopedState('system', startSystem.key)
   const system = tool.systems.find((candidate) => candidate.key === systemKey) ?? startSystem
-  const [task, setTask] = useState<ExpansionTask>(initialTask)
-  const [method, setMethod] = useState<SplitMethod>(initialMethod)
-  const [fields, setFields] = useState<Fields>(() => fieldsFor(startSystem))
-  const [alphaUnit, setAlphaUnit] = useState(ALPHA_UNIT)
-  const length = useUnitField(LENGTH_UNIT, initial.length)
-  const diameter = useUnitField(DIAMETER_UNIT, initial.outerDiameter)
-  const space = useUnitField('mm', initial.space)
+  const [task, setTask] = useScopedState<ExpansionTask>('task', initialTask)
+  const [method, setMethod] = useScopedState<SplitMethod>('method', initialMethod)
+  const [fields, setFields] = useScopedState<Fields>('fields', () => fieldsFor(startSystem))
+  const [alphaUnit, setAlphaUnit] = useScopedState('alphaUnit', ALPHA_UNIT)
+  const length = useUnitField('length', LENGTH_UNIT, initial.length)
+  const diameter = useUnitField('diameter', DIAMETER_UNIT, initial.outerDiameter)
+  const space = useUnitField('space', 'mm', initial.space)
   // undefined: Feld folgt dem Tabellenwert des Kompensators; sonst der eingetippte Text
-  const [absorptionText, setAbsorptionText] = useState<string | undefined>(initial.absorption)
-  const [minTemperature, setMinTemperature] = useState(initial.minTemperature ?? '')
-  const [maxTemperature, setMaxTemperature] = useState(initial.maxTemperature ?? '')
-  const [temperatureUnit, setTemperatureUnit] = useState(TEMPERATURE_UNIT)
+  const [absorptionText, setAbsorptionText] = useScopedState<string | undefined>('absorption', initial.absorption)
+  const [minTemperature, setMinTemperature] = useScopedState('minTemperature', initial.minTemperature ?? '')
+  const [maxTemperature, setMaxTemperature] = useScopedState('maxTemperature', initial.maxTemperature ?? '')
+  const [temperatureUnit, setTemperatureUnit] = useScopedState('temperatureUnit', TEMPERATURE_UNIT)
 
   // Aus der Werteliste gewählt: Eintrag mit dem eingetragenen Text und der Einheit, solange unverändert
-  const [picked, setPicked] = useState<Partial<Record<keyof Fields, { preset: MaterialPreset; text: string; unit: string }>>>({})
+  const [picked, setPicked] = useScopedState<Partial<Record<keyof Fields, { preset: MaterialPreset; text: string; unit: string }>>>('picked', {})
 
   const chooseSystem = (key: string) => {
     const next = tool.systems.find((candidate) => candidate.key === key)

@@ -4,7 +4,7 @@ import { ClearInputsButton, HeadingWithClear } from '../../components/ClearInput
 import { InfoIcon } from '../../components/icons'
 import { renderSymbol } from '../formulas/SymbolText'
 import { RichText } from '../../components/RichText'
-import { fieldBase } from '../../components/surfaces'
+import { fieldBase, prefillText } from '../../components/surfaces'
 import { formatResult, parseDecimal } from '../../lib/number'
 import {
   availableOptions,
@@ -144,7 +144,9 @@ export function FactorCalculator({
                   placeholder={input.optional || input.whenEmpty !== undefined ? 'optional' : undefined}
                   aria-invalid={error !== undefined}
                   onChange={(event) => setRaw({ ...raw, [input.symbol]: event.target.value })}
-                  className={`${fieldBase} w-full max-w-40 ${error ? 'border-warn-ink outline-2 outline-warn' : ''}`}
+                  className={`${fieldBase} w-full max-w-40 ${prefillText(
+                    (raw[input.symbol] ?? '') !== '' && raw[input.symbol] === defaults()[input.symbol],
+                  )} ${error ? 'border-warn-ink outline-2 outline-warn' : ''}`}
                 />
                 {input.unit && <span className="text-lg">{input.unit}</span>}
               </div>

@@ -5,7 +5,7 @@ import { secondaryButton } from '../../components/buttons'
 import { content } from '../../content'
 import { formulaPath } from '../formulas/formulas'
 import { RichText } from '../../components/RichText'
-import { fieldBase } from '../../components/surfaces'
+import { fieldBase, prefillText } from '../../components/surfaces'
 import { math } from '../../lib/math'
 import { formatNumber, parseDecimal } from '../../lib/number'
 import { UnitSelect } from '../formulas/Calculator'
@@ -79,6 +79,7 @@ function NumberField({
   value,
   onChange,
   placeholder,
+  prefilled = false,
 }: {
   id: string
   label: string
@@ -90,6 +91,8 @@ function NumberField({
   value: string
   onChange: (value: string) => void
   placeholder?: string
+  /** Vorgabewert aus dem Inhalt steht noch unverändert im Feld: gelb */
+  prefilled?: boolean
 }) {
   const { error } = readPositive(value)
   return (
@@ -108,7 +111,7 @@ function NumberField({
           value={value}
           aria-invalid={error}
           onChange={(event) => onChange(event.target.value)}
-          className={`${fieldBase} w-28 ${error ? 'border-warn-ink outline-2 outline-warn' : ''}`}
+          className={`${fieldBase} w-28 ${prefillText(prefilled)} ${error ? 'border-warn-ink outline-2 outline-warn' : ''}`}
         />
         <UnitSelect
           id={`${id}-unit`}
@@ -188,6 +191,11 @@ export function PipeHeatLossComparison({ tool }: { tool: PipeHeatLossTool }) {
       ? readIn(customDiameter, diameterUnit, DIAMETER)
       : series.sizes.find((candidate) => candidate.label === size)?.outerDiameter
   const lambda = readIn(lambdaText, lambdaUnit, LAMBDA)
+  /** Vorbelegte Dämmstärke aus dem Inhalt, noch unverändert */
+  const isDefaultThickness = (row: ThicknessRow) => {
+    const index = tool.defaultThicknesses.findIndex((_, position) => `t${position}` === row.key)
+    return index >= 0 && row.unit === THICKNESS && row.value === fieldText(tool.defaultThicknesses[index]!)
+  }
   const lengthM = readIn(length, lengthUnit, LENGTH)
   const hoursPerYear = readIn(hours, hoursUnit, HOURS)
   const pricePerKwh = readPrice(price, priceUnit)
@@ -335,6 +343,7 @@ export function PipeHeatLossComparison({ tool }: { tool: PipeHeatLossTool }) {
             onUnitChange={setLambdaUnit}
             value={lambdaText}
             onChange={setLambdaText}
+            prefilled={lambdaText === fieldText(material.lambda) && lambdaUnit === LAMBDA}
           />
         </div>
         <SelectionBar
@@ -362,6 +371,7 @@ export function PipeHeatLossComparison({ tool }: { tool: PipeHeatLossTool }) {
                 onUnitChange={(unit) => updateThickness(row.key, { unit })}
                 value={row.value}
                 onChange={(value) => updateThickness(row.key, { value })}
+                prefilled={isDefaultThickness(row)}
               />
               <button
                 type="button"

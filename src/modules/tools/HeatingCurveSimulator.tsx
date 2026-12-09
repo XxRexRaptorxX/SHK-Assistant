@@ -2,7 +2,7 @@ import { useId, useState } from 'react'
 import { useScopedState } from '../../lib/sessionState'
 import { primaryButton, secondaryButton } from '../../components/buttons'
 import { RichText } from '../../components/RichText'
-import { fieldBase } from '../../components/surfaces'
+import { fieldBase, prefillText } from '../../components/surfaces'
 import { math } from '../../lib/math'
 import { parseDecimal } from '../../lib/number'
 import { renderNode } from '../formulas/FormulaMath'
@@ -162,6 +162,7 @@ export function Stepper({
   max,
   step,
   onChange,
+  default: defaultValue,
 }: {
   label: string
   unit: string
@@ -170,6 +171,8 @@ export function Stepper({
   max: number
   step: number
   onChange: (value: number) => void
+  /** Vorgabewert; solange er im Feld steht, wird er gelb dargestellt */
+  default?: number | null
 }) {
   const id = useId()
   const [draft, setDraft] = useState<string | null>(null)
@@ -211,7 +214,9 @@ export function Stepper({
               if (next !== undefined && next >= min && next <= max) onChange(next)
             }}
             onBlur={() => setDraft(null)}
-            className={`${fieldBase} w-full ${unit ? 'pr-8 pl-1 text-right' : 'px-1 text-center'} ${invalid ? 'border-warn-ink outline-2 outline-warn' : ''}`}
+            className={`${fieldBase} w-full ${unit ? 'pr-8 pl-1 text-right' : 'px-1 text-center'} ${prefillText(
+              draft === null && defaultValue !== undefined && defaultValue !== null && value === defaultValue,
+            )} ${invalid ? 'border-warn-ink outline-2 outline-warn' : ''}`}
           />
           {unit && (
             <span aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-2 flex items-center text-sm text-muted">
@@ -283,6 +288,7 @@ function ParameterControl({
           max={parameter.max}
           step={parameter.step}
           onChange={(next) => onChange({ ...settings, [name]: next })}
+          default={parameter.default ?? parameter.start}
         />
       )}
       <Help text={parameter.text}>
@@ -958,6 +964,7 @@ function FinderSection({
                     max={5}
                     step={0.5}
                     onChange={setDeviation}
+                    default={initialDeviation}
                   />
                 </div>
                 <RecommendationCard
@@ -1221,6 +1228,7 @@ export function HeatingCurveSimulator({
                   max={twoPoint.endOutdoor.max}
                   step={twoPoint.endOutdoor.step}
                   onChange={setEndOutdoor}
+                  default={twoPoint.endOutdoor.default}
                 />
                 <Help text={twoPoint.endOutdoor.text} />
               </div>
