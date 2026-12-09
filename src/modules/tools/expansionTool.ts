@@ -127,7 +127,10 @@ export const expansionToolSchema = defineEntrySchema({
   figures: z.strictObject({
     bendingLeg: figureId,
     uBend: figureId,
+    /** Ergebnis „Leitung aufteilen“ je Ausführung: Kompensatoren, U-Bögen, Biegeschenkel (Z-Versprünge) */
     sections: figureId,
+    sectionsUBend: figureId,
+    sectionsBendingLeg: figureId,
     /** Kleine Sinnbilder auf den Kacheln „Ausgleich je Abschnitt“ */
     methodCompensator: figureId,
     methodUBend: figureId,

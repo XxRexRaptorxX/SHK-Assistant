@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200">
+  <defs>
+    <marker id="dehnungsausgleich-abschnitte-u-bogen-dim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path class="dim-head" d="M0 0L10 5L0 10z"/>
+    </marker>
+    <marker id="dehnungsausgleich-abschnitte-u-bogen-move" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path class="hot" d="M0 0L10 5L0 10z"/>
+    </marker>
+  </defs>
+  <!-- Bewegungsbereich der U-Bogen-Schenkel und Richtung der Dehnung -->
+  <path class="hot-soft" d="M80 130L68 70H92z"/>
+  <path class="hot-soft" d="M110 130L98 70H122z"/>
+  <path class="hot-soft" d="M230 130L218 70H242z"/>
+  <path class="hot-soft" d="M260 130L248 70H272z"/>
+  <line class="hot-line" x1="30" y1="56" x2="66" y2="56" marker-end="url(#dehnungsausgleich-abschnitte-u-bogen-move)"/>
+  <line class="hot-line" x1="160" y1="56" x2="124" y2="56" marker-end="url(#dehnungsausgleich-abschnitte-u-bogen-move)"/>
+  <line class="hot-line" x1="180" y1="56" x2="216" y2="56" marker-end="url(#dehnungsausgleich-abschnitte-u-bogen-move)"/>
+  <line class="hot-line" x1="310" y1="56" x2="274" y2="56" marker-end="url(#dehnungsausgleich-abschnitte-u-bogen-move)"/>
+  <!-- Leitung mit zwei U-Bögen, läuft an beiden Enden weiter (Bruchlinie) -->
+  <path class="pipe" d="M8 70H80V130H110V70H230V130H260V70H332" style="stroke-linecap:butt"/>
+  <path class="line" d="M8 63C14 67 2 73 8 77"/>
+  <path class="line" d="M332 63C338 67 326 73 332 77"/>
+  <!-- Festpunkte (FP): Abschnittsgrenzen und mittig im Bogen -->
+  <line class="line" x1="20" y1="58" x2="20" y2="82" style="stroke-width:4"/>
+  <line class="line" x1="170" y1="58" x2="170" y2="82" style="stroke-width:4"/>
+  <line class="line" x1="320" y1="58" x2="320" y2="82" style="stroke-width:4"/>
+  <line class="line" x1="95" y1="118" x2="95" y2="142" style="stroke-width:4"/>
+  <line class="line" x1="245" y1="118" x2="245" y2="142" style="stroke-width:4"/>
+  <text class="note" x="160" y="48">FP</text>
+  <!-- Gleitschellen (GS) -->
+  <path class="thin" d="M39 87H51L45 75z"/>
+  <path class="thin" d="M134 87H146L140 75z"/>
+  <path class="thin" d="M189 87H201L195 75z"/>
+  <path class="thin" d="M284 87H296L290 75z"/>
+  <text class="note" x="37" y="102">GS</text>
+  <text class="note" x="132" y="102">GS</text>
+  <!-- Abschnittslänge l_A -->
+  <line class="dim" x1="20" y1="20" x2="20" y2="56"/>
+  <line class="dim" x1="170" y1="20" x2="170" y2="44"/>
+  <line class="dim" x1="320" y1="20" x2="320" y2="56"/>
+  <line class="dim" x1="21" y1="26" x2="169" y2="26" marker-start="url(#dehnungsausgleich-abschnitte-u-bogen-dim)" marker-end="url(#dehnungsausgleich-abschnitte-u-bogen-dim)"/>
+  <line class="dim" x1="171" y1="26" x2="319" y2="26" marker-start="url(#dehnungsausgleich-abschnitte-u-bogen-dim)" marker-end="url(#dehnungsausgleich-abschnitte-u-bogen-dim)"/>
+  <text x="88" y="20"><tspan class="sym">l</tspan><tspan class="sub" dy="4">A</tspan></text>
+  <text x="238" y="20"><tspan class="sym">l</tspan><tspan class="sub" dy="4">A</tspan></text>
+  <!-- Gesamtlänge L -->
+  <line class="dim" x1="20" y1="84" x2="20" y2="190"/>
+  <line class="dim" x1="320" y1="84" x2="320" y2="190"/>
+  <line class="dim" x1="21" y1="184" x2="319" y2="184" marker-start="url(#dehnungsausgleich-abschnitte-u-bogen-dim)" marker-end="url(#dehnungsausgleich-abschnitte-u-bogen-dim)"/>
+  <text class="sym" x="166" y="178">L</text>
+</svg>

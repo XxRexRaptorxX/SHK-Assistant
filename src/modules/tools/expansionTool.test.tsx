@@ -153,6 +153,21 @@ describe('Dehnungsausgleich: Anzeige', () => {
     expect(html).toContain('keinen Kompensator')
   })
 
+  it('zeigt vorbelegte Werte aus der Quelle in anderer Farbe, eigene Eingaben nicht', () => {
+    const html = render({ initial: { length: '20' } })
+    const inputClass = (suffix: string) => html.match(new RegExp(`<input id="[^"]*-${suffix}"[^>]*class="([^"]*)"`))![1]!
+    for (const field of ['alpha', 'c', 'u']) expect(inputClass(field), field).toContain('text-prefill')
+    expect(inputClass('length')).not.toContain('text-prefill')
+  })
+
+  it('bietet an α, C und U die Wertelisten der Formeln an', () => {
+    const html = render()
+    for (const label of ['Längenausdehnungskoeffizient α', 'Werkstoffkonstante C', 'Werkstoffkonstante U']) {
+      expect(html, label).toContain(`aria-label="Bekannte Werte für ${label}"`)
+    }
+    expect(formulas.lengthChange.variables.find((variable) => variable.symbol === 'alpha')!.name).toBe('Längenausdehnungskoeffizient')
+  })
+
   it('bietet zu jedem Zahlenfeld mit Einheit eine Einheiten-Auswahl', () => {
     const html = render()
     for (const label of ['Längenausdehnungskoeffizient α', 'Rohrlänge bis zum Ausgleich', 'Tiefste Temperatur', 'Höchste Temperatur', 'Rohraußendurchmesser']) {
@@ -203,6 +218,20 @@ describe('Dehnungsausgleich: Leitung aufteilen', () => {
     expect(html).toMatch(stat('Gleitschellen zwischen den Festpunkten', '5'))
     expect(html).toMatch(stat('Gleitschellen insgesamt', '15'))
     expect(html).toContain('auf 3 Abschnitten')
+  })
+
+  it('zeigt im Ergebnis die Skizze der gewählten Ausführung', () => {
+    const titleOf = (id: string) => content.figures.find((figure) => figure.id === id)!.title
+    const cases = [
+      ['compensator', tool.figures.sections],
+      ['uBend', tool.figures.sectionsUBend],
+      ['bendingLeg', tool.figures.sectionsBendingLeg],
+    ] as const
+    for (const [method, figure] of cases) {
+      const html = render({ initialTask: 'split', initialMethod: method })
+      expect(html, method).toContain(`aria-label="${titleOf(figure)}"`)
+      for (const [, other] of cases.filter(([key]) => key !== method)) expect(html, method).not.toContain(`aria-label="${titleOf(other)}"`)
+    }
   })
 
   it('bietet die Ausgleichsart als Kacheln mit Sinnbild an', () => {

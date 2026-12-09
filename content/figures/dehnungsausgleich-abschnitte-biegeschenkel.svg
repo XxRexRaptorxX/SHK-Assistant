@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200">
+  <defs>
+    <marker id="dehnungsausgleich-abschnitte-biegeschenkel-dim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path class="dim-head" d="M0 0L10 5L0 10z"/>
+    </marker>
+    <marker id="dehnungsausgleich-abschnitte-biegeschenkel-move" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path class="hot" d="M0 0L10 5L0 10z"/>
+    </marker>
+  </defs>
+  <!-- Bewegungsbereich der Biegeschenkel und Richtung der Dehnung -->
+  <path class="hot-soft" d="M95 70L83 130H107z"/>
+  <path class="hot-soft" d="M245 70L233 130H257z"/>
+  <line class="hot-line" x1="30" y1="116" x2="78" y2="116" marker-end="url(#dehnungsausgleich-abschnitte-biegeschenkel-move)"/>
+  <line class="hot-line" x1="160" y1="56" x2="112" y2="56" marker-end="url(#dehnungsausgleich-abschnitte-biegeschenkel-move)"/>
+  <line class="hot-line" x1="180" y1="56" x2="228" y2="56" marker-end="url(#dehnungsausgleich-abschnitte-biegeschenkel-move)"/>
+  <line class="hot-line" x1="310" y1="116" x2="262" y2="116" marker-end="url(#dehnungsausgleich-abschnitte-biegeschenkel-move)"/>
+  <!-- Leitung mit zwei Z-Versprüngen, läuft an beiden Enden weiter (Bruchlinie) -->
+  <path class="pipe" d="M8 130H95V70H245V130H332" style="stroke-linecap:butt"/>
+  <path class="line" d="M8 123C14 127 2 133 8 137"/>
+  <path class="line" d="M332 123C338 127 326 133 332 137"/>
+  <!-- Festpunkte (FP) an den Abschnittsgrenzen -->
+  <line class="line" x1="20" y1="118" x2="20" y2="142" style="stroke-width:4"/>
+  <line class="line" x1="170" y1="58" x2="170" y2="82" style="stroke-width:4"/>
+  <line class="line" x1="320" y1="118" x2="320" y2="142" style="stroke-width:4"/>
+  <text class="note" x="160" y="48">FP</text>
+  <!-- Gleitschellen (GS) -->
+  <path class="thin" d="M44 147H56L50 135z"/>
+  <path class="thin" d="M129 87H141L135 75z"/>
+  <path class="thin" d="M199 87H211L205 75z"/>
+  <path class="thin" d="M284 147H296L290 135z"/>
+  <text class="note" x="42" y="162">GS</text>
+  <text class="note" x="127" y="102">GS</text>
+  <!-- Abschnittslänge l_A -->
+  <line class="dim" x1="20" y1="20" x2="20" y2="116"/>
+  <line class="dim" x1="170" y1="20" x2="170" y2="56"/>
+  <line class="dim" x1="320" y1="20" x2="320" y2="116"/>
+  <line class="dim" x1="21" y1="26" x2="169" y2="26" marker-start="url(#dehnungsausgleich-abschnitte-biegeschenkel-dim)" marker-end="url(#dehnungsausgleich-abschnitte-biegeschenkel-dim)"/>
+  <line class="dim" x1="171" y1="26" x2="319" y2="26" marker-start="url(#dehnungsausgleich-abschnitte-biegeschenkel-dim)" marker-end="url(#dehnungsausgleich-abschnitte-biegeschenkel-dim)"/>
+  <text x="88" y="20"><tspan class="sym">l</tspan><tspan class="sub" dy="4">A</tspan></text>
+  <text x="238" y="20"><tspan class="sym">l</tspan><tspan class="sub" dy="4">A</tspan></text>
+  <!-- Gesamtlänge L -->
+  <line class="dim" x1="20" y1="144" x2="20" y2="192"/>
+  <line class="dim" x1="320" y1="144" x2="320" y2="192"/>
+  <line class="dim" x1="21" y1="186" x2="319" y2="186" marker-start="url(#dehnungsausgleich-abschnitte-biegeschenkel-dim)" marker-end="url(#dehnungsausgleich-abschnitte-biegeschenkel-dim)"/>
+  <text class="sym" x="166" y="180">L</text>
+</svg>

@@ -11,6 +11,8 @@ import { formulaPath } from '../formulas/formulas'
 import { renderSymbol } from '../formulas/SymbolText'
 import { alternativeUnits } from '../units/alternatives'
 import { formatAnyUnit } from '../units/labels'
+import { MaterialPicker } from '../materials/MaterialPicker'
+import { presetInput, presetsFor, type MaterialPreset } from '../materials/materials'
 import { SelectionBar } from './ChoiceLookup'
 import {
   ALPHA_UNIT,
@@ -84,6 +86,9 @@ function NumberField({
   value,
   onChange,
   error,
+  prefilled = false,
+  presets,
+  onPick,
   children,
 }: {
   id: string
@@ -95,8 +100,28 @@ function NumberField({
   value: string
   onChange: (value: string) => void
   error: boolean
+  /** Wert aus der Quelle vorbelegt und unverändert: in anderer Farbe, damit eigene Eingaben auffallen */
+  prefilled?: boolean
+  /** Bekannte Werte wie im Formelrechner (Pfeil rechts im Feld) */
+  presets?: readonly MaterialPreset[]
+  onPick?: (preset: MaterialPreset) => void
   children?: ReactNode
 }) {
+  const withPresets = presets !== undefined && presets.length > 0 && onPick !== undefined
+  const input = (
+    <input
+      id={id}
+      type="text"
+      inputMode="decimal"
+      autoComplete="off"
+      value={value}
+      aria-invalid={error}
+      onChange={(event) => onChange(event.target.value)}
+      className={`${fieldBase} w-full min-w-0 ${withPresets ? 'pr-12' : ''} ${prefilled ? 'text-prefill' : ''} ${
+        error ? 'border-warn-ink outline-2 outline-warn' : ''
+      }`}
+    />
+  )
   return (
     <div>
       <label htmlFor={id} className="block font-semibold">
@@ -105,16 +130,13 @@ function NumberField({
       </label>
       {hint && <p className="text-base text-muted">{hint}</p>}
       <div className="mt-1 flex items-center gap-2">
-        <input
-          id={id}
-          type="text"
-          inputMode="decimal"
-          autoComplete="off"
-          value={value}
-          aria-invalid={error}
-          onChange={(event) => onChange(event.target.value)}
-          className={`${fieldBase} w-full min-w-0 ${error ? 'border-warn-ink outline-2 outline-warn' : ''}`}
-        />
+        {withPresets ? (
+          <MaterialPicker label={label} presets={presets} onPick={onPick}>
+            {input}
+          </MaterialPicker>
+        ) : (
+          input
+        )}
         {/* Ohne Einheit kein leerer Platzhalter, damit zwei Felder nebeneinander Platz haben */}
         {!(units.length === 1 && units[0] === '') && (
           <UnitSelect
@@ -150,11 +172,25 @@ function ConstantSource({
   tool,
   constant,
   edited,
+  picked,
 }: {
   tool: ExpansionTool
   constant: ExpansionConstant | undefined
   edited: boolean
+  /** Aus der Werteliste gewählt und unverändert */
+  picked?: MaterialPreset
 }) {
+  if (picked) {
+    return (
+      <div className="mt-1 text-sm text-muted">
+        <p className="flex flex-wrap items-center gap-2">
+          {picked.draft && <DraftBadge variant="inline" />}
+          Aus der Werteliste: {picked.note ? `${picked.name} (${picked.note})` : picked.name}
+        </p>
+        <p>Quelle: {picked.source}</p>
+      </div>
+    )
+  }
   if (edited) return <p className="mt-1 text-sm text-muted">Eigener Wert</p>
   if (!constant)
     return <p className="mt-1 text-sm text-muted">Für dieses System nennt die Quelle keinen Wert. Eigenen Wert eintragen.</p>
@@ -382,6 +418,9 @@ export function ExpansionCompensation({
   const [maxTemperature, setMaxTemperature] = useState(initial.maxTemperature ?? '')
   const [temperatureUnit, setTemperatureUnit] = useState(TEMPERATURE_UNIT)
 
+  // Aus der Werteliste gewählt: Eintrag mit dem eingetragenen Text und der Einheit, solange unverändert
+  const [picked, setPicked] = useState<Partial<Record<keyof Fields, { preset: MaterialPreset; text: string; unit: string }>>>({})
+
   const chooseSystem = (key: string) => {
     const next = tool.systems.find((candidate) => candidate.key === key)
     if (!next) return
@@ -389,6 +428,33 @@ export function ExpansionCompensation({
     setFields(fieldsFor(next))
     setAlphaUnit(ALPHA_UNIT)
     setAbsorptionText(undefined)
+    setPicked({})
+  }
+
+  // Wertelisten wie in den Formeln: über Name bzw. Lexikon-Begriff der Formel-Variablen
+  const variableOf = (formula: ExpansionFormulas[keyof ExpansionFormulas], symbol: string) =>
+    formula.variables.find((variable) => variable.symbol === symbol)
+  const presets = useMemo(
+    () => ({
+      alpha: presetsFor(variableOf(resolved.lengthChange, 'alpha') ?? { name: '' }),
+      c: presetsFor(variableOf(resolved.bendingLeg, 'C') ?? { name: '' }),
+      u: presetsFor(variableOf(resolved.uBend, 'U') ?? { name: '' }),
+    }),
+    [resolved],
+  )
+  const pick = (field: keyof Fields, preset: MaterialPreset) => {
+    const currentUnit = field === 'alpha' ? alphaUnit : ''
+    const units = field === 'alpha' ? alternativeUnits(ALPHA_UNIT, ['1/K']) : ['']
+    const input = presetInput(preset, currentUnit, units)
+    setFields((current) => ({ ...current, [field]: input.text }))
+    if (field === 'alpha') setAlphaUnit(input.unit)
+    setPicked((current) => ({ ...current, [field]: { preset, text: input.text, unit: input.unit } }))
+  }
+  const pickedFor = (field: keyof Fields) => {
+    const entry = picked[field]
+    if (!entry || entry.text !== fields[field]) return undefined
+    if (field === 'alpha' && entry.unit !== alphaUnit) return undefined
+    return entry.preset
   }
 
   const alpha = readField(fields.alpha, alphaUnit, ALPHA_UNIT)
@@ -494,8 +560,16 @@ export function ExpansionCompensation({
                 value={fields.alpha}
                 onChange={(value) => setFields({ ...fields, alpha: value })}
                 error={alpha.error}
+                prefilled={(!edited('alpha') && alphaUnit === ALPHA_UNIT && fields.alpha !== '') || pickedFor('alpha') !== undefined}
+                presets={presets.alpha}
+                onPick={(preset) => pick('alpha', preset)}
               >
-                <ConstantSource tool={tool} constant={system.alpha} edited={edited('alpha') && alphaUnit === ALPHA_UNIT} />
+                <ConstantSource
+                  tool={tool}
+                  constant={system.alpha}
+                  edited={edited('alpha') && alphaUnit === ALPHA_UNIT}
+                  picked={pickedFor('alpha')}
+                />
               </NumberField>
               {/* C und U auf einer Höhe nebeneinander; ist nur eine gefragt, nimmt sie die ganze Breite */}
               <div className="grid grid-cols-2 gap-3">
@@ -510,8 +584,16 @@ export function ExpansionCompensation({
                       value={fields.c}
                       onChange={(value) => setFields({ ...fields, c: value })}
                       error={c.error}
+                      prefilled={(!edited('c') && fields.c !== '') || pickedFor('c') !== undefined}
+                      presets={presets.c}
+                      onPick={(preset) => pick('c', preset)}
                     >
-                      <ConstantSource tool={tool} constant={system.c} edited={edited('c') && fields.c !== ''} />
+                      <ConstantSource
+                        tool={tool}
+                        constant={system.c}
+                        edited={edited('c') && fields.c !== ''}
+                        picked={pickedFor('c')}
+                      />
                     </NumberField>
                   </div>
                 )}
@@ -526,8 +608,16 @@ export function ExpansionCompensation({
                       value={fields.u}
                       onChange={(value) => setFields({ ...fields, u: value })}
                       error={u.error}
+                      prefilled={(!edited('u') && fields.u !== '') || pickedFor('u') !== undefined}
+                      presets={presets.u}
+                      onPick={(preset) => pick('u', preset)}
                     >
-                      <ConstantSource tool={tool} constant={system.u} edited={edited('u') && fields.u !== ''} />
+                      <ConstantSource
+                        tool={tool}
+                        constant={system.u}
+                        edited={edited('u') && fields.u !== ''}
+                        picked={pickedFor('u')}
+                      />
                     </NumberField>
                   </div>
                 )}
@@ -857,6 +947,7 @@ function CompensatorAbsorption({
       value={value}
       onChange={onChange}
       error={read.error}
+      prefilled={fromTable}
     >
       {fromTable && <SourceLine tool={tool} refValue={compensatorSet!.ref} />}
     </NumberField>
@@ -930,7 +1021,12 @@ function SplitResult({
       <h2 id={`${idPrefix}-split`} className="text-xl font-bold">
         Ergebnis
       </h2>
-      <FigureView id={tool.figures.sections} />
+      {/* Skizze passend zur gewählten Ausführung */}
+      <FigureView
+        id={
+          method === 'uBend' ? tool.figures.sectionsUBend : method === 'bendingLeg' ? tool.figures.sectionsBendingLeg : tool.figures.sections
+        }
+      />
       <div className={resultCard}>
         <CardTitle>Aufteilung der Leitung</CardTitle>
         {missing || !plan ? (
