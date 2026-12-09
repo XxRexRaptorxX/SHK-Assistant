@@ -325,3 +325,28 @@ describe('Dehnungsausgleich: Gleitschellen', () => {
     }
   })
 })
+
+describe('Dehnungsausgleich: Festpunkte', () => {
+  it('rechnet die Druckkraft aus Betriebsdruck und Balgquerschnitt (Viega 28/25)', () => {
+    const html = render({ initialTask: 'fixpoints', initial: { pressure: '10', outerDiameter: '28' } })
+    expect(html).toMatch(/id="[^"]*-area"[^>]*value="9,02"/)
+    expect(html).toMatch(stat('Druckkraft', '902 N'))
+    expect(html).toMatch(stat('Festpunktkraft', '902 N'))
+    expect(html).toContain('ohne fehlende Feder- bzw. Reibungskraft')
+    expect(html).toMatch(stat('Maximale Festpunktbelastung laut Hersteller', String.raw`1\.814 N \(1,81 kN\)`))
+    expect(html).toContain('bezogen auf 10 bar')
+  })
+
+  it('addiert Feder- und Reibungskraft (Sikla 18.7)', () => {
+    const html = render({ initialTask: 'fixpoints', initial: { pressure: '10', outerDiameter: '28', spring: '100', friction: '50' } })
+    expect(html).toMatch(stat('Festpunktkraft', String.raw`1\.052 N \(1,05 kN\)`))
+    expect(html).toContain('Druck-, Feder- und Reibungskraft')
+  })
+
+  it('verlangt ohne Tabellenwert einen eigenen Balgquerschnitt', () => {
+    const html = render({ initialSystem: 'rautitanStabil', initialTask: 'fixpoints', initial: { pressure: '6', outerDiameter: '25' } })
+    expect(html).toContain('Betriebsdruck und Balgquerschnitt eingeben.')
+    const own = render({ initialSystem: 'rautitanStabil', initialTask: 'fixpoints', initial: { pressure: '6', outerDiameter: '25', area: '5' } })
+    expect(own).toMatch(stat('Druckkraft', '300 N'))
+  })
+})

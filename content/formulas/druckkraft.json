@@ -1,0 +1,53 @@
+{
+  "id": "formula.hydraulik.druckkraft",
+  "visibility": "public",
+  "status": "verified",
+  "source": "Wikipedia „Druck (Physik)“, https://de.wikipedia.org/wiki/Druck_(Physik); Sikla Technik-Handbuch, Kap. 18.7 „Festpunktkraft für Rohrleitungen aus Stahl“ (2014-04), https://www.sikla.de/fast/600/18%20Rohrleitungstechnik.pdf; Testbeispiel mit Druck und Balgquerschnitt aus Viega Planungswissen Industrietechnik (814717), S. 64, Tab. 15, https://www.viega.de/content/dam/viega-assets/viega-worldwide-assets/products/piping-technology/cross-products-piping-technology/technical-documents/engineering-guide/814717-Planungswissen-Industrietechnik.pdf",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-09",
+  "title": "Druckkraft",
+  "description": "Berechnet die Kraft, die ein Überdruck auf eine Fläche ausübt, aus Druck und wirksamer Fläche.\n\nDie Kraft wächst im gleichen Verhältnis wie Druck und Fläche: doppelter Druck, doppelte Kraft.\n\n**Wichtig:** Bei Axialkompensatoren ist die wirksame Fläche der Balgquerschnitt nach Herstellerangabe, nicht der Rohrquerschnitt. Gerechnet wird mit dem Überdruck (Betriebs- oder Prüfdruck).\n\n**Praxis:** Druckkraft auf Festpunkte an Axialkompensatoren, Kräfte auf Deckel, Blindflansche und Absperrklappen, Schließkraft von Ventilen.",
+  "explanation": {
+    "working": "Druck ist Kraft je Fläche: p = F / A. Umgestellt ergibt sich die Kraft F = p · A.\n\n1. Druck in Pascal umrechnen: 1 bar = 100 000 Pa = 100 000 N/m² (macht die App).\n2. Fläche in m² umrechnen: 1 cm² = 0,0001 m² (macht die App).\n3. Druck mal Fläche: N/m² · m² = N.",
+    "meaning": "F ist die Kraft, mit der der Druck auf die Fläche drückt. Bei einem Axialkompensator nimmt der Balg diese Kraft nicht auf. Sie wirkt auf die Festpunkte der Leitung und ist dort meist der größte Anteil der Festpunktkraft."
+  },
+  "category": "Hydraulik",
+  "subcategory": "Druck",
+  "tags": [
+    "heizung",
+    "trinkwasser"
+  ],
+  "variables": [
+    {
+      "symbol": "p",
+      "name": "Überdruck",
+      "term": "Überdruck",
+      "unit": "bar"
+    },
+    {
+      "symbol": "A",
+      "name": "Wirksame Fläche",
+      "term": "Fläche",
+      "unit": "cm^2"
+    }
+  ],
+  "constants": [],
+  "result": {
+    "symbol": "F",
+    "name": "Druckkraft",
+    "term": "Newton",
+    "unit": "N",
+    "decimals": 0
+  },
+  "expression": "p * A",
+  "examples": [
+    {
+      "inputs": {
+        "p": 10,
+        "A": 3.1
+      },
+      "expected": 310,
+      "note": "Viega Axial-Kompensator 15/12: Balgquerschnitt 3,10 cm² bei 1,0 MPa (10 bar), eigene Rechnung"
+    }
+  ]
+}

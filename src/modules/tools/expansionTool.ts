@@ -73,6 +73,8 @@ const compensatorSetSchema = z.strictObject({
   label: text,
   /** Einsatzbedingungen laut Quelle, z. B. Auslegung der Dehnungsaufnahme */
   note: text,
+  /** Druck in MPa, auf den sich maxFixpointLoad bezieht */
+  pressure: z.number().positive().optional(),
   ref: refSchema,
   sizes: z
     .array(
@@ -83,6 +85,10 @@ const compensatorSetSchema = z.strictObject({
         outerDiameter: z.number().positive(),
         /** Größte Dehnungsaufnahme in mm */
         absorption: z.number().positive(),
+        /** Wirksamer Balgquerschnitt in cm² (für die Druckkraft auf den Festpunkt) */
+        area: z.number().positive().optional(),
+        /** Maximale Festpunktbelastung in N laut Hersteller, bezogen auf pressure */
+        maxFixpointLoad: z.number().positive().optional(),
       }),
     )
     .min(1),
@@ -123,7 +129,15 @@ export const expansionToolSchema = defineEntrySchema({
   related: relatedToolsSchema,
   sources: z.array(sourceSchema).min(1),
   /** Formeln der Formelsammlung, mit denen das Tool rechnet (Symbole siehe EXPANSION_FORMULA_SYMBOLS) */
-  formulas: z.strictObject({ lengthChange: formulaId, bendingLeg: formulaId, uBend: formulaId }),
+  formulas: z.strictObject({
+    lengthChange: formulaId,
+    bendingLeg: formulaId,
+    uBend: formulaId,
+    /** Druckkraft F = p · A (Symbole p, A) */
+    pressureForce: formulaId,
+    /** Festpunktkraft F_P = F_H + F_F + F_R (Symbole FH, FF, FR) */
+    fixpointForce: formulaId,
+  }),
   figures: z.strictObject({
     bendingLeg: figureId,
     uBend: figureId,
@@ -157,6 +171,8 @@ export const EXPANSION_FORMULA_SYMBOLS = {
   lengthChange: ['alpha', 'l0', 'dT'],
   bendingLeg: ['C', 'da', 'dl'],
   uBend: ['U', 'da', 'dl'],
+  pressureForce: ['p', 'A'],
+  fixpointForce: ['FH', 'FF', 'FR'],
 } as const
 
 export function expansionRefText(tool: ExpansionTool, ref: ExpansionRef): string {
@@ -209,6 +225,9 @@ export function checkExpansionTool(tool: ExpansionTool): string[] {
       issues.push(`compensators (${set.key}): Größen aufsteigend sortieren`)
     }
     if (!tool.systems.some((system) => system.compensators === set.key)) issues.push(`compensators (${set.key}): von keinem System genutzt`)
+    if (set.sizes.some((size) => size.maxFixpointLoad !== undefined) && set.pressure === undefined) {
+      issues.push(`compensators (${set.key}): pressure fehlt (Bezug der Festpunktbelastung)`)
+    }
   }
   for (const table of tool.clampTables) {
     checkRef(table.ref, `clampTables (${table.key})`)

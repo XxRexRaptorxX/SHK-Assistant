@@ -36,7 +36,10 @@
     "Befestigungsabstand",
     "Stützweite",
     "Festpunktabstand",
-    "Abschnitt"
+    "Abschnitt",
+    "Festpunktkraft",
+    "Druckkraft",
+    "Balgquerschnitt"
   ],
   "related": [],
   "sources": [
@@ -104,12 +107,19 @@
       "key": "muepro",
       "name": "MÜPRO",
       "source": "MÜPRO, „Abstände von Befestigungspunkten“, Tabelle „Maximal empfohlene Rohrschellenabstände für Verbund- und Kunststoffrohre“, https://www.muepro.de/Abstaende-von-Befestigungspunkten/ (abgerufen am 26.10.2026, wie Tool „Rohrschellenabstand“)"
+    },
+    {
+      "key": "sikla",
+      "name": "Sikla Technik-Handbuch, Rohrleitungstechnik",
+      "source": "Sikla Technik-Handbuch, Kap. 18 Rohrleitungstechnik (2014-04), https://www.sikla.de/fast/600/18%20Rohrleitungstechnik.pdf (abgerufen am 09.12.2026)"
     }
   ],
   "formulas": {
     "lengthChange": "formula.thermodynamik.laengenausdehnung",
     "bendingLeg": "formula.thermodynamik.biegeschenkel-laenge",
-    "uBend": "formula.thermodynamik.biegeschenkel-laenge-u-bogen"
+    "uBend": "formula.thermodynamik.biegeschenkel-laenge-u-bogen",
+    "pressureForce": "formula.hydraulik.druckkraft",
+    "fixpointForce": "formula.thermodynamik.festpunktkraft-axialkompensator"
   },
   "figures": {
     "bendingLeg": "figure.biegeschenkel",
@@ -141,7 +151,7 @@
           "source": "viegaPw",
           "where": "S. 58–59, Abb. 32 und Beispiel"
         },
-        "derived": "aus dem Diagramm für Z- und T-Form zurückgerechnet (Kurven d 12 bis 54: C = 61,3 bis 61,9; Beispiel d 28, Δl 16,5 mm → 1,3 m)"
+        "derived": "aus dem Diagramm für Z- und T-Form zurückgerechnet (Kurven d 12 bis 54: C = 61,3 bis 61,9, Beispiel d 28, Δl 16,5 mm → 1,3 m)"
       },
       "u": {
         "value": 32,
@@ -486,7 +496,7 @@
       "key": "rautitanFlexClip",
       "label": "REHAU RAUTITAN flex mit Cliphalbschale",
       "group": "REHAU",
-      "note": "16–40; im Biegeschenkel keine Cliphalbschale",
+      "note": "16–40, im Biegeschenkel keine Cliphalbschale",
       "alpha": {
         "value": 0.04,
         "ref": {
@@ -664,7 +674,7 @@
     {
       "key": "viegaAxial",
       "label": "Viega Axial-Kompensator",
-      "note": "Dehnungsaufnahme ausgelegt für 10 000 volle Bewegungszyklen unter Nenndruck bei 85 °C Vorlauftemperatur; geeignet für Betriebstemperaturen von 20 bis 110 °C.",
+      "note": "Dehnungsaufnahme ausgelegt für 10 000 volle Bewegungszyklen unter Nenndruck bei 85 °C Vorlauftemperatur. Geeignet für Betriebstemperaturen von 20 bis 110 °C.",
       "ref": {
         "source": "viegaPw",
         "where": "S. 63–64, Tab. 15"
@@ -673,44 +683,59 @@
         {
           "label": "15/12",
           "outerDiameter": 15,
-          "absorption": 7
+          "absorption": 7,
+          "area": 3.1,
+          "maxFixpointLoad": 620
         },
         {
           "label": "18/15",
           "outerDiameter": 18,
-          "absorption": 9
+          "absorption": 9,
+          "area": 3.97,
+          "maxFixpointLoad": 794
         },
         {
           "label": "22/20",
           "outerDiameter": 22,
-          "absorption": 11.5
+          "absorption": 11.5,
+          "area": 6.15,
+          "maxFixpointLoad": 1230
         },
         {
           "label": "28/25",
           "outerDiameter": 28,
-          "absorption": 14
+          "absorption": 14,
+          "area": 9.02,
+          "maxFixpointLoad": 1814
         },
         {
           "label": "35/32",
           "outerDiameter": 35,
-          "absorption": 13
+          "absorption": 13,
+          "area": 13.85,
+          "maxFixpointLoad": 2770
         },
         {
           "label": "42/40",
           "outerDiameter": 42,
-          "absorption": 15.5
+          "absorption": 15.5,
+          "area": 20.42,
+          "maxFixpointLoad": 4048
         },
         {
           "label": "54/50",
           "outerDiameter": 54,
-          "absorption": 16
+          "absorption": 16,
+          "area": 30.9,
+          "maxFixpointLoad": 6180
         }
-      ]
+      ],
+      "pressure": 1.0
     },
     {
       "key": "geberitEdelstahl",
       "label": "Geberit Mapress Edelstahl Axialkompensator",
-      "note": "Dehnungsaufnahme laut Datenblatt ± je Größe; das Tool rechnet mit dem Wert in eine Richtung (Einbau ohne Vorspannung). Betriebstemperatur −30 bis +120 °C, Betriebsdruck bis 1600 kPa.",
+      "note": "Dehnungsaufnahme laut Datenblatt ± je Größe. Das Tool rechnet mit dem Wert in eine Richtung (Einbau ohne Vorspannung). Betriebstemperatur −30 bis +120 °C, Betriebsdruck bis 1600 kPa.",
       "ref": {
         "source": "geberitKompEdelstahl",
         "where": "Tabelle Art.-Nr., Spalte La"
@@ -771,7 +796,7 @@
     {
       "key": "geberitCStahl",
       "label": "Geberit Mapress C-Stahl Axialkompensator",
-      "note": "Nur für Heizungs- und Kühlwasser, nicht für Trinkwasser. Dehnungsaufnahme laut Datenblatt ± je Größe; das Tool rechnet mit dem Wert in eine Richtung (Einbau ohne Vorspannung). Betriebstemperatur −30 bis +120 °C, Betriebsdruck bis 1600 kPa.",
+      "note": "Nur für Heizungs- und Kühlwasser, nicht für Trinkwasser. Dehnungsaufnahme laut Datenblatt ± je Größe. Das Tool rechnet mit dem Wert in eine Richtung (Einbau ohne Vorspannung). Betriebstemperatur −30 bis +120 °C, Betriebsdruck bis 1600 kPa.",
       "ref": {
         "source": "geberitKompCStahl",
         "where": "Tabelle Art.-Nr., Spalte La"
@@ -874,17 +899,24 @@
       }
     },
     {
-      "text": "Fest- und Gleitpunkte nicht auf Pressverbindern oder Formstücken setzen; Gleitpunkte so setzen, dass sie im Betrieb nicht zu Festpunkten werden.",
+      "text": "Fest- und Gleitpunkte nicht auf Pressverbindern oder Formstücken setzen. Gleitpunkte so setzen, dass sie im Betrieb nicht zu Festpunkten werden.",
       "ref": {
         "source": "geberit",
         "where": "S. 697; ebenso SudoPress S. 59"
       }
     },
     {
-      "text": "Die Schellenabstände gelten für waagerechte Leitungen; Gewicht von Dämmung und Medium und die Angaben des Befestigungsherstellers zusätzlich beachten.",
+      "text": "Die Schellenabstände gelten für waagerechte Leitungen. Gewicht von Dämmung und Medium und die Angaben des Befestigungsherstellers zusätzlich beachten.",
       "ref": {
         "source": "geberit",
         "where": "S. 698, Tabelle 9"
+      }
+    },
+    {
+      "text": "Festpunktkraft bei Axialkompensatoren: Druckkraft (Innendruck mal Balgquerschnitt nach Herstellerangabe) plus Federkraft des Kompensators plus Reibung der Gleitschellen. Die Druckkraft ist meist der größte Anteil.",
+      "ref": {
+        "source": "sikla",
+        "where": "Kap. 18.7"
       }
     }
   ],
@@ -1247,7 +1279,7 @@
     {
       "key": "mueproVerbund",
       "label": "Mehrschichtverbundrohr (MÜPRO)",
-      "note": "Anhaltswert für Verbundrohre; verbindlich ist die Angabe des Rohrherstellers",
+      "note": "Anhaltswert für Verbundrohre, verbindlich ist die Angabe des Rohrherstellers",
       "ref": {
         "source": "muepro",
         "where": "Tabelle Verbund- und Kunststoffrohre"

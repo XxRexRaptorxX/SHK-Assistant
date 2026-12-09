@@ -12,6 +12,8 @@ export interface ExpansionFormulas {
   lengthChange: FormulaEntry
   bendingLeg: FormulaEntry
   uBend: FormulaEntry
+  pressureForce: FormulaEntry
+  fixpointForce: FormulaEntry
   /** Umstellung der Längenausdehnung nach l0: Rohrlänge für eine zulässige Längenänderung */
   sectionLength: FormulaEntry
   /** Umstellung der Biegeschenkel-Formel nach dl: aufnehmbare Längenänderung */
@@ -39,6 +41,8 @@ export function resolveExpansionFormulas(tool: ExpansionTool, formulas: readonly
     lengthChange,
     bendingLeg,
     uBend,
+    pressureForce: find(tool.formulas.pressureForce),
+    fixpointForce: find(tool.formulas.fixpointForce),
     sectionLength: find(rearrangedId(lengthChange, REARRANGED_SYMBOLS.sectionLength)),
     bendingLegCapacity: find(rearrangedId(bendingLeg, REARRANGED_SYMBOLS.bendingLegCapacity)),
     uBendCapacity: find(rearrangedId(uBend, REARRANGED_SYMBOLS.uBendCapacity)),
@@ -166,3 +170,20 @@ export function clampSpacingFor(table: ExpansionClampTable, outerDiameter: numbe
  */
 export const slidingClampCount = (length: number, spacing: number): number =>
   Math.max(0, Math.ceil(length / spacing - 1e-9) - 1)
+
+/** Druckkraft in N aus Überdruck (bar) und wirksamer Fläche (cm²) */
+export function pressureForce(formulas: ExpansionFormulas, { pressure, area }: { pressure: number; area: number }): number {
+  return evaluateFormula(formulas.pressureForce, { p: { value: pressure, unit: 'bar' }, A: { value: area, unit: 'cm^2' } }, 'N')
+}
+
+/** Festpunktkraft in N aus Druck-, Feder- und Reibungskraft (je in N) */
+export function fixpointForce(
+  formulas: ExpansionFormulas,
+  { pressure, spring, friction }: { pressure: number; spring: number; friction: number },
+): number {
+  return evaluateFormula(
+    formulas.fixpointForce,
+    { FH: { value: pressure, unit: 'N' }, FF: { value: spring, unit: 'N' }, FR: { value: friction, unit: 'N' } },
+    'N',
+  )
+}
