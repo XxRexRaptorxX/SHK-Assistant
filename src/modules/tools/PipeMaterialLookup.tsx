@@ -1,4 +1,5 @@
-import { useId, useState } from 'react'
+import { useId } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { fieldBase } from '../../components/surfaces'
 import { SelectionBar } from './ChoiceLookup'
 import {
@@ -133,10 +134,10 @@ export function PipeMaterialLookup({
   initialInstallation?: string
 }) {
   const idPrefix = useId()
-  const [installation, setInstallation] = useState(initialInstallation ?? tool.installations[0]!.key)
-  const [systemKey, setSystemKey] = useState(initialSystem)
+  const [installation, setInstallation] = useScopedState('installation', initialInstallation ?? tool.installations[0]!.key)
+  const [systemKey, setSystemKey] = useScopedState('system', initialSystem)
   // Untersystem je System, damit die Wahl beim Wechseln stehen bleibt
-  const [subsystems, setSubsystems] = useState<Record<string, string>>(
+  const [subsystems, setSubsystems] = useScopedState<Record<string, string>>('subsystems', 
     initialSubsystem ? { [initialSystem]: initialSubsystem } : {},
   )
   const system = tool.systems.find((candidate) => candidate.key === systemKey)

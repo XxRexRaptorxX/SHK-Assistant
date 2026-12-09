@@ -1,4 +1,5 @@
-import { useId, useState } from 'react'
+import { useId } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { RichText } from '../../components/RichText'
 import { fieldBase } from '../../components/surfaces'
 import { parseDecimal } from '../../lib/number'
@@ -111,8 +112,8 @@ export function FallProtectionLookup({
   initialHeight?: string
 }) {
   const idPrefix = useId()
-  const [situationKey, setSituationKey] = useState(initialSituation)
-  const [height, setHeight] = useState(initialHeight)
+  const [situationKey, setSituationKey] = useScopedState('situation', initialSituation)
+  const [height, setHeight] = useScopedState('height', initialHeight)
   const situation = tool.situations.find((candidate) => candidate.key === situationKey)
 
   const parsed = height.trim() === '' ? undefined : parseDecimal(height)

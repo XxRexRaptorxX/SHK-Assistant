@@ -1,4 +1,5 @@
 import { useId, useState } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import {
   metalsByGroup,
   selectedPairs,
@@ -225,7 +226,7 @@ function MetalCard({ metal, selected, onToggle }: { metal: Metal; selected: bool
 
 /** Metalle auswählen, Reaktionen je Paar sehen; darunter alle Metalle nach edel und unedel */
 export function MetalLookup({ tool, initialSelected = [] }: { tool: MetalTool; initialSelected?: string[] }) {
-  const [selected, setSelected] = useState<string[]>(initialSelected)
+  const [selected, setSelected] = useScopedState<string[]>('selected', initialSelected)
   const toggle = (key: string) =>
     setSelected((current) => (current.includes(key) ? current.filter((k) => k !== key) : [...current, key]))
   const pairs = selectedPairs(tool, selected)

@@ -1,4 +1,5 @@
-import { useId, useMemo, useState } from 'react'
+import { useId, useMemo } from 'react'
+import { useSessionState } from '../../lib/sessionState'
 import { asTargetUnit, math } from '../../lib/math'
 import { formatSignificant, parseDecimal } from '../../lib/number'
 import { unverifiedUnitSymbols } from '../units/customUnits'
@@ -46,9 +47,9 @@ export function UnitConverter({
     ? entry.to
     : (available.find((unit) => unit !== fallbackFrom) ?? '')
 
-  const [raw, setRaw] = useState(initialValue)
-  const [chosenFrom, setFrom] = useState(fallbackFrom)
-  const [chosenTo, setTo] = useState(fallbackTo)
+  const [raw, setRaw] = useSessionState(`converter:${entry.id}:value`, initialValue)
+  const [chosenFrom, setFrom] = useSessionState(`converter:${entry.id}:from`, fallbackFrom)
+  const [chosenTo, setTo] = useSessionState(`converter:${entry.id}:to`, fallbackTo)
   // Wird eine gewählte Einheit ausgeblendet (Einstellung), auf die Voreinstellung zurückfallen
   const from = available.includes(chosenFrom) ? chosenFrom : fallbackFrom
   const to = available.includes(chosenTo) ? chosenTo : fallbackTo

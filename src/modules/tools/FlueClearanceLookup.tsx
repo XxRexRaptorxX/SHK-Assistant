@@ -1,4 +1,5 @@
-import { useId, useState } from 'react'
+import { useId } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { fieldBase } from '../../components/surfaces'
 import { math } from '../../lib/math'
 import { formatNumber, parseDecimal } from '../../lib/number'
@@ -65,11 +66,11 @@ export function FlueClearanceLookup({
   initialUnit?: string
 }) {
   const id = useId()
-  const [regulation, setRegulation] = useState(initialRegulation ?? tool.sources[0]!.key)
-  const [object, setObject] = useState(initialObject ?? tool.objects[0]!.key)
-  const [chosenComponent, setComponent] = useState(initialComponent)
-  const [temperature, setTemperature] = useState(initialTemperature)
-  const [unit, setUnit] = useState(initialUnit)
+  const [regulation, setRegulation] = useScopedState('regulation', initialRegulation ?? tool.sources[0]!.key)
+  const [object, setObject] = useScopedState('object', initialObject ?? tool.objects[0]!.key)
+  const [chosenComponent, setComponent] = useScopedState('component', initialComponent)
+  const [temperature, setTemperature] = useScopedState('temperature', initialTemperature)
+  const [unit, setUnit] = useScopedState('unit', initialUnit)
 
   const components = componentsFor(tool, regulation, object)
   // Passt das gewählte Bauteil nicht zum Einbau, gilt das erste passende

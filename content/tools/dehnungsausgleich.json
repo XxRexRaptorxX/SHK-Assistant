@@ -1,0 +1,1485 @@
+{
+  "id": "tool.dehnungsausgleich",
+  "visibility": "public",
+  "status": "draft",
+  "source": "Werte je Rohrsystem aus Herstellerunterlagen und Fachliteratur; alle Quellen einzeln unter „Quellen der Werte“. Rechenweg nach den Formeln „Längenausdehnung“, „Biegeschenkellänge L-, Z- und T-Form“ und „Biegeschenkellänge U-Bogen“; Ablauf nach Viega Planungswissen Industrietechnik, S. 99–100.",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "kind": "expansion",
+  "title": "Dehnungsausgleich auslegen",
+  "summary": "Berechnet Längenänderung, Biegeschenkel, U-Bögen und Kompensatoren, teilt lange Leitungen in Abschnitte und legt die Gleitschellen aus.",
+  "description": "Legt den Ausgleich der temperaturbedingten Längenänderung einer Rohrleitung aus. Nach Wahl des Rohrsystems gibt es drei Aufgaben: **Ausgleich bemessen** rechnet aus der Rohrlänge zwischen den Festpunkten und dem Temperaturunterschied die Längenänderung und daraus die Mindestlänge eines Biegeschenkels (L-, Z- oder T-Form), die Schenkellänge eines U-Bogens und die nötigen Axial-Kompensatoren. **Leitung aufteilen** zeigt für eine lange gerade Strecke, wie viele Ausgleichsstellen nötig sind und nach wie vielen Metern jeweils, je nach Kompensator, vorhandenem Platz für U-Bogen oder Biegeschenkel. **Gleitschellen** nennt den größten Schellenabstand und die Zahl der Gleitschellen je Abschnitt.\n\n**Wichtig:** Die Werkstoffwerte und Schellenabstände sind Richtwerte der Hersteller bzw. aus der Fachliteratur. Werte, die der Hersteller nur als Diagramm angibt, sind daraus zurückgerechnet und als ungeprüft markiert. Für die Ausführung gilt die Technische Information des verwendeten Rohrsystems.\n\n**Praxis:** Planung von Festpunkten, Gleitschellen und Dehnungsausgleich in Heizungs-, Trinkwarmwasser- und Zirkulationsleitungen, z. B. in Kellerverteilungen und Steigschächten.",
+  "category": "Auslegung",
+  "subcategory": "Rohrleitungen und Fußbodenheizung",
+  "tags": [
+    "heizung",
+    "trinkwasser"
+  ],
+  "keywords": [
+    "Längenausdehnung",
+    "Längenänderung",
+    "Dehnung",
+    "Biegeschenkel",
+    "Dehnungsbogen",
+    "U-Bogen",
+    "Z-Bogen",
+    "Lyra",
+    "Kompensator",
+    "Axialkompensator",
+    "Festpunkt",
+    "Fixpunkt",
+    "Gleitschelle",
+    "Werkstoffkonstante",
+    "Ausdehnungskoeffizient",
+    "Rohrschelle",
+    "Schellenabstand",
+    "Befestigungsabstand",
+    "Stützweite",
+    "Festpunktabstand",
+    "Abschnitt"
+  ],
+  "related": [],
+  "sources": [
+    {
+      "key": "viegaPw",
+      "name": "Viega Planungswissen Industrietechnik",
+      "source": "Viega, Planungswissen Industrietechnik (814717), https://www.viega.de/content/dam/viega-assets/viega-worldwide-assets/products/piping-technology/cross-products-piping-technology/technical-documents/engineering-guide/814717-Planungswissen-Industrietechnik.pdf (abgerufen am 08.12.2026)"
+    },
+    {
+      "key": "viegaMegapress",
+      "name": "Viega Gebrauchsanleitung Megapress",
+      "source": "Viega, Gebrauchsanleitung Megapress, Stand 2024-08, https://assets.heizung-billiger.de/documents/09d308c3adbde2e5ac1140943b109d97_de_de.pdf (abgerufen am 08.12.2026)"
+    },
+    {
+      "key": "geberit",
+      "name": "Geberit Katalog Technikteil 2026/2027",
+      "source": "Geberit Rohrleitungssysteme, Katalog Technikteil 2026/2027 (AT), https://www.geberit.at/_assets/local-media/unterlagen/kataloge/rls-katalog-technikteil-2026-2027.pdf (abgerufen am 08.12.2026)"
+    },
+    {
+      "key": "rehauRautitan",
+      "name": "REHAU Technische Information RAUTITAN",
+      "source": "REHAU, Technische Information RAUTITAN (vom Inhaber bereitgestellt, 08.12.2026)"
+    },
+    {
+      "key": "rehauFastloc",
+      "name": "REHAU Technische Information FASTLOC",
+      "source": "REHAU, Technische Information FASTLOC (vom Inhaber bereitgestellt, 08.12.2026)"
+    },
+    {
+      "key": "sudopress",
+      "name": "SudoPress Technisches Handbuch",
+      "source": "SudoPress Technisches Handbuch (Meier Tobler), https://eshop.meiertobler.ch/docs/pim_mam_neu/9xxxx.xxx_td_de_SudoPress_Techn-Handbuch.pdf (abgerufen am 08.12.2026)"
+    },
+    {
+      "key": "sbz",
+      "name": "sbz-monteur 11/1998",
+      "source": "G. Lorbeer, J. Scheele: „Einmal fest – einmal gleitend“ Teil 1, sbz-monteur 11/1998, https://www.sbz-monteur.de/sites/default/files/sbzm_pdf/file_159802.pdf (abgerufen am 08.12.2026)"
+    },
+    {
+      "key": "ikz",
+      "name": "IKZ-Praxis 5/2021",
+      "source": "IKZ-Praxis 5/2021, „Biegeschenkelberechnung“, S. 15, https://www.ikz.de/fileadmin/Kundenbereich/Medien/IKZ-PRAXIS/PRAXIS_21_05/15_Ausbildung.pdf (abgerufen am 08.12.2026)"
+    },
+    {
+      "key": "geberitKompEdelstahl",
+      "name": "Geberit Produktdaten Mapress Edelstahl Axialkompensator",
+      "source": "Geberit Produktdaten „Mapress Edelstahl Axialkompensator mit Pressmuffen“, Art.-Nr. 33932–33941, Stand 16.03.2022, https://heinze.de/m2/52/62052/etc/97/44896397.pdf (abgerufen am 08.12.2026)"
+    },
+    {
+      "key": "geberitKompCStahl",
+      "name": "Geberit Produktdaten Mapress C-Stahl Axialkompensator",
+      "source": "Geberit Produktdaten „Mapress C-Stahl Axialkompensator mit Pressmuffen“, Art.-Nr. 23932–23941, Stand 16.03.2022, https://heinze.de/m2/52/62052/etc/27/44895427.pdf (abgerufen am 08.12.2026)"
+    },
+    {
+      "key": "dki",
+      "name": "Deutsches Kupferinstitut",
+      "source": "Deutsches Kupferinstitut, „Die fachgerechte Kupferrohr-Installation“ (Empfehlung nach DIN 1988 Teil 2), https://kupfer.de/wp-content/uploads/2019/09/DKI_Broschuere_i158_2019_ES.pdf (abgerufen am 26.10.2026, wie Tool „Rohrschellenabstand“)"
+    },
+    {
+      "key": "esc",
+      "name": "Edelstahl-Service-Center",
+      "source": "Edelstahl-Service-Center, Technische Information Pressfittings (Empfehlung nach DIN 1988 Teil 2), https://www.edelstahl.de/fileadmin/user_upload/anleitung_pressfittings.pdf (abgerufen am 26.10.2026, wie Tool „Rohrschellenabstand“)"
+    },
+    {
+      "key": "muepro",
+      "name": "MÜPRO",
+      "source": "MÜPRO, „Abstände von Befestigungspunkten“, Tabelle „Maximal empfohlene Rohrschellenabstände für Verbund- und Kunststoffrohre“, https://www.muepro.de/Abstaende-von-Befestigungspunkten/ (abgerufen am 26.10.2026, wie Tool „Rohrschellenabstand“)"
+    }
+  ],
+  "formulas": {
+    "lengthChange": "formula.thermodynamik.laengenausdehnung",
+    "bendingLeg": "formula.thermodynamik.biegeschenkel-laenge",
+    "uBend": "formula.thermodynamik.biegeschenkel-laenge-u-bogen"
+  },
+  "figures": {
+    "bendingLeg": "figure.biegeschenkel",
+    "uBend": "figure.biegeschenkel-u-bogen",
+    "sections": "figure.dehnungsausgleich-abschnitte",
+    "sectionsUBend": "figure.dehnungsausgleich-abschnitte-u-bogen",
+    "sectionsBendingLeg": "figure.dehnungsausgleich-abschnitte-biegeschenkel",
+    "methodCompensator": "figure.ausgleich-kompensator",
+    "methodUBend": "figure.ausgleich-u-bogen",
+    "methodBendingLeg": "figure.ausgleich-biegeschenkel"
+  },
+  "defaultSystem": "viegaEdelstahl",
+  "systems": [
+    {
+      "key": "viegaEdelstahl",
+      "label": "Viega Edelstahlrohr 1.4401",
+      "group": "Viega",
+      "note": "z. B. Sanpress Inox",
+      "alpha": {
+        "value": 0.0165,
+        "ref": {
+          "source": "viegaPw",
+          "where": "S. 11, Tab. 5"
+        }
+      },
+      "c": {
+        "value": 61,
+        "ref": {
+          "source": "viegaPw",
+          "where": "S. 58–59, Abb. 32 und Beispiel"
+        },
+        "derived": "aus dem Diagramm für Z- und T-Form zurückgerechnet (Kurven d 12 bis 54: C = 61,3 bis 61,9; Beispiel d 28, Δl 16,5 mm → 1,3 m)"
+      },
+      "u": {
+        "value": 32,
+        "ref": {
+          "source": "viegaPw",
+          "where": "S. 59, Abb. 33"
+        },
+        "derived": "aus dem Diagramm für U-Form zurückgerechnet (Kurven d 12 bis 54: U = 32,1 bis 32,5)"
+      },
+      "maxDiameter": 54,
+      "compensators": "viegaAxial",
+      "clamps": "din1988Edelstahl"
+    },
+    {
+      "key": "viegaKupfer",
+      "label": "Viega Kupferrohr",
+      "group": "Viega",
+      "note": "z. B. Profipress",
+      "alpha": {
+        "value": 0.0166,
+        "ref": {
+          "source": "viegaPw",
+          "where": "S. 11, Tab. 5"
+        }
+      },
+      "c": {
+        "value": 61,
+        "ref": {
+          "source": "viegaPw",
+          "where": "S. 58–59, Abb. 32 und Beispiel"
+        },
+        "derived": "aus dem Diagramm für Z- und T-Form zurückgerechnet (Kurven d 12 bis 54: C = 61,3 bis 61,9)"
+      },
+      "u": {
+        "value": 32,
+        "ref": {
+          "source": "viegaPw",
+          "where": "S. 59, Abb. 33"
+        },
+        "derived": "aus dem Diagramm für U-Form zurückgerechnet (Kurven d 12 bis 54: U = 32,1 bis 32,5)"
+      },
+      "maxDiameter": 54,
+      "compensators": "viegaAxial",
+      "clamps": "din1988Kupfer"
+    },
+    {
+      "key": "viegaMegapress",
+      "label": "Viega Megapress",
+      "group": "Viega",
+      "note": "Stahlrohr ⅜ bis 4 Zoll",
+      "alpha": {
+        "value": 0.012,
+        "ref": {
+          "source": "viegaMegapress",
+          "where": "S. 12"
+        }
+      },
+      "c": {
+        "value": 45,
+        "ref": {
+          "source": "viegaMegapress",
+          "where": "S. 13, Abb. 5; Planungswissen S. 62, Abb. 44"
+        },
+        "derived": "aus den Diagrammen für Z- und T-Form zurückgerechnet (⅜ bis 4 Zoll: C = 44,7 bis 45,3)"
+      },
+      "u": {
+        "value": 25,
+        "ref": {
+          "source": "viegaMegapress",
+          "where": "S. 14, Abb. 7; Planungswissen S. 62, Abb. 46"
+        },
+        "derived": "aus den Diagrammen für U-Form zurückgerechnet (⅜ bis 4 Zoll: U = 24,3 bis 25,3)"
+      },
+      "maxDiameter": 114.3
+    },
+    {
+      "key": "mapressEdelstahl4401",
+      "label": "Geberit Mapress Edelstahl",
+      "group": "Geberit",
+      "note": "1.4401",
+      "alpha": {
+        "value": 0.0165,
+        "ref": {
+          "source": "geberit",
+          "where": "S. 700, Tabelle 11"
+        }
+      },
+      "c": {
+        "value": 60,
+        "ref": {
+          "source": "geberit",
+          "where": "S. 700, Tabelle 11"
+        }
+      },
+      "u": {
+        "value": 34,
+        "ref": {
+          "source": "geberit",
+          "where": "S. 700, Tabelle 11"
+        }
+      },
+      "compensators": "geberitEdelstahl",
+      "clamps": "geberitEdelstahl"
+    },
+    {
+      "key": "mapressEdelstahl4521",
+      "label": "Geberit Mapress Edelstahl",
+      "group": "Geberit",
+      "note": "1.4521",
+      "alpha": {
+        "value": 0.0104,
+        "ref": {
+          "source": "geberit",
+          "where": "S. 700, Tabelle 11"
+        }
+      },
+      "c": {
+        "value": 42,
+        "ref": {
+          "source": "geberit",
+          "where": "S. 700, Tabelle 11"
+        }
+      },
+      "u": {
+        "value": 24,
+        "ref": {
+          "source": "geberit",
+          "where": "S. 700, Tabelle 11"
+        }
+      },
+      "compensators": "geberitEdelstahl",
+      "clamps": "geberitEdelstahl"
+    },
+    {
+      "key": "mapressTherm",
+      "label": "Geberit Mapress Therm",
+      "group": "Geberit",
+      "note": "1.4520",
+      "alpha": {
+        "value": 0.0104,
+        "ref": {
+          "source": "geberit",
+          "where": "S. 700, Tabelle 11"
+        }
+      },
+      "c": {
+        "value": 42,
+        "ref": {
+          "source": "geberit",
+          "where": "S. 700, Tabelle 11"
+        }
+      },
+      "u": {
+        "value": 24,
+        "ref": {
+          "source": "geberit",
+          "where": "S. 700, Tabelle 11"
+        }
+      },
+      "clamps": "geberitEdelstahl"
+    },
+    {
+      "key": "mapressCStahl",
+      "label": "Geberit Mapress C-Stahl",
+      "group": "Geberit",
+      "note": "1.0034",
+      "alpha": {
+        "value": 0.012,
+        "ref": {
+          "source": "geberit",
+          "where": "S. 700, Tabelle 11"
+        }
+      },
+      "c": {
+        "value": 55,
+        "ref": {
+          "source": "geberit",
+          "where": "S. 700, Tabelle 11"
+        }
+      },
+      "u": {
+        "value": 31,
+        "ref": {
+          "source": "geberit",
+          "where": "S. 700, Tabelle 11"
+        }
+      },
+      "compensators": "geberitCStahl",
+      "clamps": "geberitCStahl"
+    },
+    {
+      "key": "mapressKupfer",
+      "label": "Geberit Mapress Kupfer",
+      "group": "Geberit",
+      "alpha": {
+        "value": 0.0166,
+        "ref": {
+          "source": "geberit",
+          "where": "S. 700, Tabelle 11"
+        }
+      },
+      "c": {
+        "value": 52,
+        "ref": {
+          "source": "geberit",
+          "where": "S. 700, Tabelle 11"
+        }
+      },
+      "u": {
+        "value": 29,
+        "ref": {
+          "source": "geberit",
+          "where": "S. 700, Tabelle 11"
+        }
+      },
+      "clamps": "geberitKupfer"
+    },
+    {
+      "key": "flowfit",
+      "label": "Geberit FlowFit",
+      "group": "Geberit",
+      "note": "Mehrschichtverbundrohr",
+      "alpha": {
+        "value": 0.026,
+        "ref": {
+          "source": "geberit",
+          "where": "S. 700, Tabelle 11"
+        }
+      },
+      "c": {
+        "value": 33,
+        "ref": {
+          "source": "geberit",
+          "where": "S. 700, Tabelle 11"
+        }
+      },
+      "u": {
+        "value": 19,
+        "ref": {
+          "source": "geberit",
+          "where": "S. 700, Tabelle 11"
+        }
+      },
+      "clamps": "mueproVerbund"
+    },
+    {
+      "key": "mepla",
+      "label": "Geberit Mepla",
+      "group": "Geberit",
+      "note": "Mehrschichtverbundrohr",
+      "alpha": {
+        "value": 0.026,
+        "ref": {
+          "source": "geberit",
+          "where": "S. 700, Tabelle 11"
+        }
+      },
+      "c": {
+        "value": 33,
+        "ref": {
+          "source": "geberit",
+          "where": "S. 700, Tabelle 11"
+        }
+      },
+      "u": {
+        "value": 17,
+        "ref": {
+          "source": "geberit",
+          "where": "S. 700, Tabelle 11"
+        }
+      },
+      "clamps": "mueproVerbund"
+    },
+    {
+      "key": "rautitanStabil",
+      "label": "REHAU RAUTITAN stabil",
+      "group": "REHAU",
+      "note": "Universalrohr 16–63",
+      "alpha": {
+        "value": 0.026,
+        "ref": {
+          "source": "rehauRautitan",
+          "where": "S. 202, Tab. 33-1"
+        }
+      },
+      "c": {
+        "value": 33,
+        "ref": {
+          "source": "rehauRautitan",
+          "where": "S. 202, Tab. 33-1"
+        }
+      },
+      "clamps": "rehauStabil",
+      "notes": [
+        {
+          "text": "Senkrechte Leitungen: größere Schellenabstände möglich, aber mindestens zwei Rohrschellen je Stockwerk.",
+          "ref": {
+            "source": "rehauRautitan",
+            "where": "S. 200, Kap. 32.03"
+          }
+        }
+      ]
+    },
+    {
+      "key": "rautitanFlex",
+      "label": "REHAU RAUTITAN flex ohne Cliphalbschale",
+      "group": "REHAU",
+      "note": "16–40",
+      "alpha": {
+        "value": 0.15,
+        "ref": {
+          "source": "rehauRautitan",
+          "where": "S. 202, Tab. 33-1"
+        }
+      },
+      "c": {
+        "value": 12,
+        "ref": {
+          "source": "rehauRautitan",
+          "where": "S. 202, Tab. 33-1"
+        }
+      },
+      "clamps": "rehauFlex",
+      "notes": [
+        {
+          "text": "Bei Montage ohne Cliphalbschale im Sichtbereich und bei längeren Leitungen ohne Richtungsänderung im Abstand von 6 m Festpunkte setzen.",
+          "ref": {
+            "source": "rehauRautitan",
+            "where": "S. 200, Kap. 32.04"
+          }
+        },
+        {
+          "text": "Senkrechte Leitungen: größere Schellenabstände möglich, aber mindestens zwei Rohrschellen je Stockwerk.",
+          "ref": {
+            "source": "rehauRautitan",
+            "where": "S. 200, Kap. 32.03"
+          }
+        }
+      ]
+    },
+    {
+      "key": "rautitanFlexClip",
+      "label": "REHAU RAUTITAN flex mit Cliphalbschale",
+      "group": "REHAU",
+      "note": "16–40; im Biegeschenkel keine Cliphalbschale",
+      "alpha": {
+        "value": 0.04,
+        "ref": {
+          "source": "rehauRautitan",
+          "where": "S. 202, Tab. 33-1"
+        }
+      },
+      "c": {
+        "value": 12,
+        "ref": {
+          "source": "rehauRautitan",
+          "where": "S. 204, Berechnungsbeispiel"
+        }
+      },
+      "clamps": "rehauFlexClip",
+      "notes": [
+        {
+          "text": "Im Bereich des Biegeschenkels keine Cliphalbschale einsetzen.",
+          "ref": {
+            "source": "rehauRautitan",
+            "where": "S. 202"
+          }
+        },
+        {
+          "text": "Senkrechte Leitungen: größere Schellenabstände möglich, aber mindestens zwei Rohrschellen je Stockwerk.",
+          "ref": {
+            "source": "rehauRautitan",
+            "where": "S. 200, Kap. 32.03"
+          }
+        }
+      ]
+    },
+    {
+      "key": "fastloc",
+      "label": "REHAU FASTLOC ML",
+      "group": "REHAU",
+      "note": "Universalrohr",
+      "alpha": {
+        "value": 0.023,
+        "ref": {
+          "source": "rehauFastloc",
+          "where": "S. 94, Tab. 28-1"
+        }
+      },
+      "c": {
+        "value": 33,
+        "ref": {
+          "source": "rehauFastloc",
+          "where": "S. 94, Tab. 28-1"
+        }
+      },
+      "clamps": "rehauFastloc",
+      "notes": [
+        {
+          "text": "Senkrechte Leitungen: größere Schellenabstände möglich, aber mindestens zwei Rohrschellen je Stockwerk.",
+          "ref": {
+            "source": "rehauFastloc",
+            "where": "S. 92, Kap. 27.03"
+          }
+        }
+      ]
+    },
+    {
+      "key": "sudopressEdelstahl",
+      "label": "VSH SudoPress Edelstahl",
+      "group": "VSH",
+      "note": "1.4401",
+      "alpha": {
+        "value": 0.016,
+        "ref": {
+          "source": "sudopress",
+          "where": "S. 41"
+        }
+      },
+      "c": {
+        "value": 45,
+        "ref": {
+          "source": "sudopress",
+          "where": "S. 42"
+        }
+      },
+      "u": {
+        "value": 25,
+        "ref": {
+          "source": "sudopress",
+          "where": "S. 43–44, Grafik 1 und 2"
+        },
+        "derived": "aus dem Beispiel der Nomogramme zurückgerechnet (d 22 mm, Δl ≈ 16 mm: 460 mm statt 830 mm, U ≈ 25)"
+      },
+      "clamps": "sudopress"
+    },
+    {
+      "key": "sudopressCStahl",
+      "label": "VSH SudoPress C-Stahl",
+      "group": "VSH",
+      "alpha": {
+        "value": 0.0108,
+        "ref": {
+          "source": "sudopress",
+          "where": "S. 41"
+        }
+      },
+      "c": {
+        "value": 45,
+        "ref": {
+          "source": "sudopress",
+          "where": "S. 42"
+        }
+      },
+      "clamps": "sudopress"
+    },
+    {
+      "key": "stahl",
+      "label": "Stahl",
+      "group": "Allgemeine Werkstoffe",
+      "note": "unlegiert/verzinkt",
+      "alpha": {
+        "value": 0.012,
+        "ref": {
+          "source": "viegaPw",
+          "where": "S. 11, Tab. 5"
+        }
+      },
+      "c": {
+        "value": 90,
+        "ref": {
+          "source": "sbz",
+          "where": "S. 6"
+        }
+      }
+    },
+    {
+      "key": "kupfer",
+      "label": "Kupfer",
+      "group": "Allgemeine Werkstoffe",
+      "alpha": {
+        "value": 0.0166,
+        "ref": {
+          "source": "viegaPw",
+          "where": "S. 11, Tab. 5"
+        }
+      },
+      "c": {
+        "value": 61,
+        "ref": {
+          "source": "ikz",
+          "where": "S. 15 (Tabellenbuch)"
+        }
+      },
+      "clamps": "din1988Kupfer"
+    },
+    {
+      "key": "edelstahl",
+      "label": "Edelstahl",
+      "group": "Allgemeine Werkstoffe",
+      "note": "1.4401",
+      "alpha": {
+        "value": 0.0165,
+        "ref": {
+          "source": "viegaPw",
+          "where": "S. 11, Tab. 5"
+        }
+      },
+      "c": {
+        "value": 61,
+        "ref": {
+          "source": "sbz",
+          "where": "S. 6 (Kupfer, Edelstahl)"
+        }
+      },
+      "clamps": "din1988Edelstahl"
+    }
+  ],
+  "compensators": [
+    {
+      "key": "viegaAxial",
+      "label": "Viega Axial-Kompensator",
+      "note": "Dehnungsaufnahme ausgelegt für 10 000 volle Bewegungszyklen unter Nenndruck bei 85 °C Vorlauftemperatur; geeignet für Betriebstemperaturen von 20 bis 110 °C.",
+      "ref": {
+        "source": "viegaPw",
+        "where": "S. 63–64, Tab. 15"
+      },
+      "sizes": [
+        {
+          "label": "15/12",
+          "outerDiameter": 15,
+          "absorption": 7
+        },
+        {
+          "label": "18/15",
+          "outerDiameter": 18,
+          "absorption": 9
+        },
+        {
+          "label": "22/20",
+          "outerDiameter": 22,
+          "absorption": 11.5
+        },
+        {
+          "label": "28/25",
+          "outerDiameter": 28,
+          "absorption": 14
+        },
+        {
+          "label": "35/32",
+          "outerDiameter": 35,
+          "absorption": 13
+        },
+        {
+          "label": "42/40",
+          "outerDiameter": 42,
+          "absorption": 15.5
+        },
+        {
+          "label": "54/50",
+          "outerDiameter": 54,
+          "absorption": 16
+        }
+      ]
+    },
+    {
+      "key": "geberitEdelstahl",
+      "label": "Geberit Mapress Edelstahl Axialkompensator",
+      "note": "Dehnungsaufnahme laut Datenblatt ± je Größe; das Tool rechnet mit dem Wert in eine Richtung (Einbau ohne Vorspannung). Betriebstemperatur −30 bis +120 °C, Betriebsdruck bis 1600 kPa.",
+      "ref": {
+        "source": "geberitKompEdelstahl",
+        "where": "Tabelle Art.-Nr., Spalte La"
+      },
+      "sizes": [
+        {
+          "label": "d 15 (DN 12)",
+          "outerDiameter": 15,
+          "absorption": 7
+        },
+        {
+          "label": "d 18 (DN 15)",
+          "outerDiameter": 18,
+          "absorption": 7
+        },
+        {
+          "label": "d 22 (DN 20)",
+          "outerDiameter": 22,
+          "absorption": 11
+        },
+        {
+          "label": "d 28 (DN 25)",
+          "outerDiameter": 28,
+          "absorption": 13
+        },
+        {
+          "label": "d 35 (DN 32)",
+          "outerDiameter": 35,
+          "absorption": 13
+        },
+        {
+          "label": "d 42 (DN 40)",
+          "outerDiameter": 42,
+          "absorption": 13
+        },
+        {
+          "label": "d 54 (DN 50)",
+          "outerDiameter": 54,
+          "absorption": 18
+        },
+        {
+          "label": "d 76,1 (DN 65)",
+          "outerDiameter": 76.1,
+          "absorption": 22
+        },
+        {
+          "label": "d 88,9 (DN 80)",
+          "outerDiameter": 88.9,
+          "absorption": 23
+        },
+        {
+          "label": "d 108 (DN 100)",
+          "outerDiameter": 108,
+          "absorption": 23
+        }
+      ]
+    },
+    {
+      "key": "geberitCStahl",
+      "label": "Geberit Mapress C-Stahl Axialkompensator",
+      "note": "Nur für Heizungs- und Kühlwasser, nicht für Trinkwasser. Dehnungsaufnahme laut Datenblatt ± je Größe; das Tool rechnet mit dem Wert in eine Richtung (Einbau ohne Vorspannung). Betriebstemperatur −30 bis +120 °C, Betriebsdruck bis 1600 kPa.",
+      "ref": {
+        "source": "geberitKompCStahl",
+        "where": "Tabelle Art.-Nr., Spalte La"
+      },
+      "sizes": [
+        {
+          "label": "d 15 (DN 12)",
+          "outerDiameter": 15,
+          "absorption": 7
+        },
+        {
+          "label": "d 18 (DN 15)",
+          "outerDiameter": 18,
+          "absorption": 7
+        },
+        {
+          "label": "d 22 (DN 20)",
+          "outerDiameter": 22,
+          "absorption": 11
+        },
+        {
+          "label": "d 28 (DN 25)",
+          "outerDiameter": 28,
+          "absorption": 13
+        },
+        {
+          "label": "d 35 (DN 32)",
+          "outerDiameter": 35,
+          "absorption": 13
+        },
+        {
+          "label": "d 42 (DN 40)",
+          "outerDiameter": 42,
+          "absorption": 13
+        },
+        {
+          "label": "d 54 (DN 50)",
+          "outerDiameter": 54,
+          "absorption": 18
+        },
+        {
+          "label": "d 76,1 (DN 65)",
+          "outerDiameter": 76.1,
+          "absorption": 22
+        },
+        {
+          "label": "d 88,9 (DN 80)",
+          "outerDiameter": 88.9,
+          "absorption": 23
+        },
+        {
+          "label": "d 108 (DN 100)",
+          "outerDiameter": 108,
+          "absorption": 23
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "text": "Für den Temperaturunterschied die Verlegetemperatur und die tiefste und höchste Rohrwandtemperatur im Betrieb (z. B. thermische Desinfektion) und bei Stillstand berücksichtigen.",
+      "ref": {
+        "source": "rehauRautitan",
+        "where": "S. 202, Kap. 33.02"
+      }
+    },
+    {
+      "text": "Im Bereich eines Biegeschenkels keine Rohrbefestigungen setzen, die das Ausbiegen behindern.",
+      "ref": {
+        "source": "rehauRautitan",
+        "where": "S. 203, Kap. 34"
+      }
+    },
+    {
+      "text": "Eine Rohrleitung ohne Richtungsänderung oder Dehnungsausgleicher darf nur einen Fixpunkt haben.",
+      "ref": {
+        "source": "viegaPw",
+        "where": "S. 64"
+      }
+    },
+    {
+      "text": "Kompensatoren: Leitung geradlinig verlegen, zwischen zwei Fixpunkten nur einen Kompensator setzen, nicht für Richtungsänderungen nutzen. Ist die Längenänderung größer als die Dehnungsaufnahme, die Leitung mit weiteren Fixpunkten in Abschnitte mit je einem Kompensator teilen.",
+      "ref": {
+        "source": "viegaPw",
+        "where": "S. 63 und S. 100"
+      }
+    },
+    {
+      "text": "Den ersten Gleitpunkt nach einer Richtungsänderung oder an einer Abzweigleitung frühestens im Abstand der Biegeschenkellänge vom Bogen setzen.",
+      "ref": {
+        "source": "geberit",
+        "where": "S. 697"
+      }
+    },
+    {
+      "text": "Lange gerade Strecke ohne Ausgleich: nur einen Festpunkt setzen, möglichst in der Mitte. Dann dehnt sich die Leitung in beide Richtungen aus und jedes Ende muss nur die halbe Längenänderung aufnehmen.",
+      "ref": {
+        "source": "viegaPw",
+        "where": "S. 64; ebenso Geberit S. 698 und SudoPress S. 45"
+      }
+    },
+    {
+      "text": "Fest- und Gleitpunkte nicht auf Pressverbindern oder Formstücken setzen; Gleitpunkte so setzen, dass sie im Betrieb nicht zu Festpunkten werden.",
+      "ref": {
+        "source": "geberit",
+        "where": "S. 697; ebenso SudoPress S. 59"
+      }
+    },
+    {
+      "text": "Die Schellenabstände gelten für waagerechte Leitungen; Gewicht von Dämmung und Medium und die Angaben des Befestigungsherstellers zusätzlich beachten.",
+      "ref": {
+        "source": "geberit",
+        "where": "S. 698, Tabelle 9"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "note": "Viega Beispiel: Edelstahl/Kupfer, l 20 m, Δϑ 50 K, d 28 mm → Δl 16,5 mm, L_BZ 1,3 m",
+      "ref": {
+        "source": "viegaPw",
+        "where": "S. 58 und S. 100"
+      },
+      "system": "viegaEdelstahl",
+      "length": 20,
+      "temperatureDifference": 50,
+      "outerDiameter": 28,
+      "expected": {
+        "lengthChange": 16.5,
+        "bendingLeg": 1300
+      },
+      "tolerance": 0.01
+    },
+    {
+      "note": "REHAU Beispiel RAUTITAN stabil, l 7 m, ΔT 50 K, d 25 mm → ΔL 9,1 mm, L_BS 498 mm",
+      "ref": {
+        "source": "rehauRautitan",
+        "where": "S. 204, Kap. 34.02"
+      },
+      "system": "rautitanStabil",
+      "length": 7,
+      "temperatureDifference": 50,
+      "outerDiameter": 25,
+      "expected": {
+        "lengthChange": 9.1,
+        "bendingLeg": 498
+      },
+      "tolerance": 0.001
+    },
+    {
+      "note": "REHAU Beispiel FASTLOC ML 16, l 7 m, ΔT 50 K → ΔL 8,1 mm, L_BS 375 mm (Quelle rundet ΔL vor der Weiterrechnung)",
+      "ref": {
+        "source": "rehauFastloc",
+        "where": "S. 96, Kap. 29.02"
+      },
+      "system": "fastloc",
+      "length": 7,
+      "temperatureDifference": 50,
+      "outerDiameter": 16,
+      "expected": {
+        "lengthChange": 8.1,
+        "bendingLeg": 375
+      },
+      "tolerance": 0.01
+    }
+  ],
+  "clampTables": [
+    {
+      "key": "din1988Kupfer",
+      "label": "Kupferrohr nach DIN 1988 Teil 2",
+      "note": "Empfehlung für den Werkstoff, nicht speziell für das Rohrsystem",
+      "ref": {
+        "source": "dki",
+        "where": "Empfehlung nach DIN 1988 Teil 2"
+      },
+      "sizes": [
+        {
+          "outerDiameter": 12,
+          "spacing": 1.25
+        },
+        {
+          "outerDiameter": 15,
+          "spacing": 1.25
+        },
+        {
+          "outerDiameter": 18,
+          "spacing": 1.5
+        },
+        {
+          "outerDiameter": 22,
+          "spacing": 2.0
+        },
+        {
+          "outerDiameter": 28,
+          "spacing": 2.25
+        },
+        {
+          "outerDiameter": 35,
+          "spacing": 2.75,
+          "ref": {
+            "source": "esc",
+            "where": "Empfehlung nach DIN 1988 Teil 2"
+          }
+        },
+        {
+          "outerDiameter": 42,
+          "spacing": 3.0,
+          "ref": {
+            "source": "esc",
+            "where": "Empfehlung nach DIN 1988 Teil 2"
+          }
+        },
+        {
+          "outerDiameter": 54,
+          "spacing": 3.5,
+          "ref": {
+            "source": "esc",
+            "where": "Empfehlung nach DIN 1988 Teil 2"
+          }
+        },
+        {
+          "outerDiameter": 76.1,
+          "spacing": 4.25,
+          "ref": {
+            "source": "esc",
+            "where": "Empfehlung nach DIN 1988 Teil 2"
+          }
+        },
+        {
+          "outerDiameter": 88.9,
+          "spacing": 4.75,
+          "ref": {
+            "source": "esc",
+            "where": "Empfehlung nach DIN 1988 Teil 2"
+          }
+        },
+        {
+          "outerDiameter": 108,
+          "spacing": 5.0,
+          "ref": {
+            "source": "esc",
+            "where": "Empfehlung nach DIN 1988 Teil 2"
+          }
+        }
+      ]
+    },
+    {
+      "key": "din1988Edelstahl",
+      "label": "Edelstahlrohr nach DIN 1988 Teil 2",
+      "note": "Empfehlung für den Werkstoff, nicht speziell für das Rohrsystem",
+      "ref": {
+        "source": "esc",
+        "where": "Empfehlung nach DIN 1988 Teil 2"
+      },
+      "sizes": [
+        {
+          "outerDiameter": 15,
+          "spacing": 1.25
+        },
+        {
+          "outerDiameter": 18,
+          "spacing": 1.5
+        },
+        {
+          "outerDiameter": 22,
+          "spacing": 2.0
+        },
+        {
+          "outerDiameter": 28,
+          "spacing": 2.25
+        },
+        {
+          "outerDiameter": 35,
+          "spacing": 2.75
+        },
+        {
+          "outerDiameter": 42,
+          "spacing": 3.0
+        },
+        {
+          "outerDiameter": 54,
+          "spacing": 3.5
+        },
+        {
+          "outerDiameter": 76.1,
+          "spacing": 4.25
+        },
+        {
+          "outerDiameter": 88.9,
+          "spacing": 4.75
+        },
+        {
+          "outerDiameter": 108,
+          "spacing": 5.0
+        }
+      ]
+    },
+    {
+      "key": "geberitEdelstahl",
+      "label": "Geberit Mapress Edelstahl und Therm",
+      "ref": {
+        "source": "geberit",
+        "where": "S. 698, Tabelle 9 (Empfehlung Geberit)"
+      },
+      "sizes": [
+        {
+          "outerDiameter": 15,
+          "spacing": 1.5,
+          "note": "Nach ÖNORM EN 806-4: 1,2 m"
+        },
+        {
+          "outerDiameter": 18,
+          "spacing": 1.5,
+          "note": "Nach ÖNORM EN 806-4: 1,2 m"
+        },
+        {
+          "outerDiameter": 22,
+          "spacing": 2.5,
+          "note": "Nach ÖNORM EN 806-4: 1,8 m"
+        },
+        {
+          "outerDiameter": 28,
+          "spacing": 2.5,
+          "note": "Nach ÖNORM EN 806-4: 1,8 m"
+        },
+        {
+          "outerDiameter": 35,
+          "spacing": 3.5,
+          "note": "Nach ÖNORM EN 806-4: 2,4 m"
+        },
+        {
+          "outerDiameter": 42,
+          "spacing": 3.5,
+          "note": "Nach ÖNORM EN 806-4: 2,4 m"
+        },
+        {
+          "outerDiameter": 54,
+          "spacing": 3.5,
+          "note": "Nach ÖNORM EN 806-4: 2,7 m"
+        },
+        {
+          "outerDiameter": 76.1,
+          "spacing": 5.0,
+          "note": "Nach ÖNORM EN 806-4: 3,0 m"
+        },
+        {
+          "outerDiameter": 88.9,
+          "spacing": 5.0,
+          "note": "Nach ÖNORM EN 806-4: 3,0 m"
+        },
+        {
+          "outerDiameter": 108,
+          "spacing": 5.0,
+          "note": "Nach ÖNORM EN 806-4: 3,0 m"
+        }
+      ]
+    },
+    {
+      "key": "geberitCStahl",
+      "label": "Geberit Mapress C-Stahl",
+      "ref": {
+        "source": "geberit",
+        "where": "S. 698, Tabelle 9 (Empfehlung Geberit)"
+      },
+      "sizes": [
+        {
+          "outerDiameter": 12,
+          "spacing": 1.5,
+          "note": "Nach ÖNORM EN 806-4: 1,0 m"
+        },
+        {
+          "outerDiameter": 15,
+          "spacing": 1.5,
+          "note": "Nach ÖNORM EN 806-4: 1,2 m"
+        },
+        {
+          "outerDiameter": 18,
+          "spacing": 1.5,
+          "note": "Nach ÖNORM EN 806-4: 1,2 m"
+        },
+        {
+          "outerDiameter": 22,
+          "spacing": 2.5,
+          "note": "Nach ÖNORM EN 806-4: 1,8 m"
+        },
+        {
+          "outerDiameter": 28,
+          "spacing": 2.5,
+          "note": "Nach ÖNORM EN 806-4: 1,8 m"
+        },
+        {
+          "outerDiameter": 35,
+          "spacing": 3.5,
+          "note": "Nach ÖNORM EN 806-4: 2,4 m"
+        },
+        {
+          "outerDiameter": 42,
+          "spacing": 3.5,
+          "note": "Nach ÖNORM EN 806-4: 2,4 m"
+        },
+        {
+          "outerDiameter": 54,
+          "spacing": 3.5,
+          "note": "Nach ÖNORM EN 806-4: 2,7 m"
+        },
+        {
+          "outerDiameter": 76.1,
+          "spacing": 5.0,
+          "note": "Nach ÖNORM EN 806-4: 3,0 m"
+        },
+        {
+          "outerDiameter": 88.9,
+          "spacing": 5.0,
+          "note": "Nach ÖNORM EN 806-4: 3,0 m"
+        },
+        {
+          "outerDiameter": 108,
+          "spacing": 5.0,
+          "note": "Nach ÖNORM EN 806-4: 3,0 m"
+        }
+      ]
+    },
+    {
+      "key": "geberitKupfer",
+      "label": "Geberit Mapress Kupfer",
+      "ref": {
+        "source": "geberit",
+        "where": "S. 698, Tabelle 9 (Empfehlung Geberit)"
+      },
+      "sizes": [
+        {
+          "outerDiameter": 12,
+          "spacing": 1.5,
+          "note": "Nach ÖNORM EN 806-4: 1,0 m"
+        },
+        {
+          "outerDiameter": 15,
+          "spacing": 1.5,
+          "note": "Nach ÖNORM EN 806-4: 1,2 m"
+        },
+        {
+          "outerDiameter": 18,
+          "spacing": 1.5,
+          "note": "Nach ÖNORM EN 806-4: 1,2 m"
+        },
+        {
+          "outerDiameter": 22,
+          "spacing": 2.5,
+          "note": "Nach ÖNORM EN 806-4: 1,8 m"
+        },
+        {
+          "outerDiameter": 28,
+          "spacing": 2.5,
+          "note": "Nach ÖNORM EN 806-4: 1,8 m"
+        },
+        {
+          "outerDiameter": 35,
+          "spacing": 3.5,
+          "note": "Nach ÖNORM EN 806-4: 2,4 m"
+        },
+        {
+          "outerDiameter": 42,
+          "spacing": 3.5,
+          "note": "Nach ÖNORM EN 806-4: 2,4 m"
+        },
+        {
+          "outerDiameter": 54,
+          "spacing": 3.5,
+          "note": "Nach ÖNORM EN 806-4: 2,7 m"
+        }
+      ]
+    },
+    {
+      "key": "mueproVerbund",
+      "label": "Mehrschichtverbundrohr (MÜPRO)",
+      "note": "Anhaltswert für Verbundrohre; verbindlich ist die Angabe des Rohrherstellers",
+      "ref": {
+        "source": "muepro",
+        "where": "Tabelle Verbund- und Kunststoffrohre"
+      },
+      "sizes": [
+        {
+          "outerDiameter": 14,
+          "spacing": 1.2
+        },
+        {
+          "outerDiameter": 16,
+          "spacing": 1.2
+        },
+        {
+          "outerDiameter": 18,
+          "spacing": 1.5
+        },
+        {
+          "outerDiameter": 20,
+          "spacing": 1.5
+        },
+        {
+          "outerDiameter": 25,
+          "spacing": 1.5
+        },
+        {
+          "outerDiameter": 26,
+          "spacing": 1.5
+        },
+        {
+          "outerDiameter": 32,
+          "spacing": 1.5
+        },
+        {
+          "outerDiameter": 40,
+          "spacing": 1.5
+        },
+        {
+          "outerDiameter": 50,
+          "spacing": 1.5
+        },
+        {
+          "outerDiameter": 63,
+          "spacing": 1.5
+        }
+      ]
+    },
+    {
+      "key": "rehauStabil",
+      "label": "REHAU RAUTITAN stabil",
+      "ref": {
+        "source": "rehauRautitan",
+        "where": "S. 201, Tab. 32-1"
+      },
+      "sizes": [
+        {
+          "outerDiameter": 16,
+          "spacing": 1
+        },
+        {
+          "outerDiameter": 20,
+          "spacing": 1.25
+        },
+        {
+          "outerDiameter": 25,
+          "spacing": 1.5
+        },
+        {
+          "outerDiameter": 32,
+          "spacing": 1.75
+        },
+        {
+          "outerDiameter": 40,
+          "spacing": 2
+        },
+        {
+          "outerDiameter": 50,
+          "spacing": 1.8
+        },
+        {
+          "outerDiameter": 63,
+          "spacing": 2
+        }
+      ]
+    },
+    {
+      "key": "rehauFlex",
+      "label": "REHAU RAUTITAN flex ohne Cliphalbschale",
+      "ref": {
+        "source": "rehauRautitan",
+        "where": "S. 201, Tab. 32-1"
+      },
+      "sizes": [
+        {
+          "outerDiameter": 16,
+          "spacing": 1
+        },
+        {
+          "outerDiameter": 20,
+          "spacing": 1
+        },
+        {
+          "outerDiameter": 25,
+          "spacing": 1.2
+        },
+        {
+          "outerDiameter": 32,
+          "spacing": 1.4
+        },
+        {
+          "outerDiameter": 40,
+          "spacing": 1.5
+        }
+      ]
+    },
+    {
+      "key": "rehauFlexClip",
+      "label": "REHAU RAUTITAN flex mit Cliphalbschale",
+      "ref": {
+        "source": "rehauRautitan",
+        "where": "S. 201, Tab. 32-1"
+      },
+      "sizes": [
+        {
+          "outerDiameter": 16,
+          "spacing": 2
+        },
+        {
+          "outerDiameter": 20,
+          "spacing": 2
+        },
+        {
+          "outerDiameter": 25,
+          "spacing": 2
+        },
+        {
+          "outerDiameter": 32,
+          "spacing": 2
+        },
+        {
+          "outerDiameter": 40,
+          "spacing": 2
+        }
+      ]
+    },
+    {
+      "key": "rehauFastloc",
+      "label": "REHAU FASTLOC ML",
+      "ref": {
+        "source": "rehauFastloc",
+        "where": "S. 93, Tab. 27-1"
+      },
+      "sizes": [
+        {
+          "outerDiameter": 16,
+          "spacing": 1.2
+        },
+        {
+          "outerDiameter": 20,
+          "spacing": 1.2
+        },
+        {
+          "outerDiameter": 25,
+          "spacing": 1.5
+        },
+        {
+          "outerDiameter": 32,
+          "spacing": 1.8
+        },
+        {
+          "outerDiameter": 40,
+          "spacing": 1.8
+        }
+      ]
+    },
+    {
+      "key": "sudopress",
+      "label": "VSH SudoPress",
+      "ref": {
+        "source": "sudopress",
+        "where": "S. 59, Tabelle 20 (nach DIN 1988 Teil 200)"
+      },
+      "sizes": [
+        {
+          "outerDiameter": 12,
+          "spacing": 1.0
+        },
+        {
+          "outerDiameter": 15,
+          "spacing": 1.25
+        },
+        {
+          "outerDiameter": 18,
+          "spacing": 1.5
+        },
+        {
+          "outerDiameter": 22,
+          "spacing": 2.0
+        },
+        {
+          "outerDiameter": 28,
+          "spacing": 2.25
+        },
+        {
+          "outerDiameter": 35,
+          "spacing": 2.75
+        },
+        {
+          "outerDiameter": 42,
+          "spacing": 3.0
+        },
+        {
+          "outerDiameter": 54,
+          "spacing": 3.5
+        },
+        {
+          "outerDiameter": 66.7,
+          "spacing": 4.25
+        },
+        {
+          "outerDiameter": 76.1,
+          "spacing": 4.25
+        },
+        {
+          "outerDiameter": 88.9,
+          "spacing": 4.75
+        },
+        {
+          "outerDiameter": 108,
+          "spacing": 5.0
+        }
+      ]
+    }
+  ]
+}

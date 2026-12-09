@@ -1,4 +1,5 @@
-import { useId, useRef, useState } from 'react'
+import { useId, useRef } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { secondaryButton } from '../../components/buttons'
 import { HeadingWithClear } from '../../components/ClearInputsButton'
 import { RichText } from '../../components/RichText'
@@ -208,7 +209,7 @@ function roomVolume(row: RoomRow): number | undefined {
 /** Verbrennungsluft-Tool: Nennleistung eingeben, Anforderungen sehen, Öffnungen oder Verbund prüfen */
 export function CombustionAirSizing({ tool, initial }: { tool: CombustionAirTool; initial?: Partial<State> }) {
   const idPrefix = useId()
-  const [state, setState] = useState<State>(() => ({ ...initialCombustionAirState(tool), ...initial }))
+  const [state, setState] = useScopedState<State>('state', () => ({ ...initialCombustionAirState(tool), ...initial }))
   const nextKey = useRef(1)
   const update = (patch: Partial<State>) => setState((current) => ({ ...current, ...patch }))
 

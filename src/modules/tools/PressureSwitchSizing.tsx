@@ -1,4 +1,5 @@
-import { useId, useState } from 'react'
+import { useId } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { RichText } from '../../components/RichText'
 import { SelectionBar } from './ChoiceLookup'
 import { Help, Stepper } from './HeatingCurveSimulator'
@@ -54,11 +55,11 @@ export function PressureSwitchSizing({
   initialRefrigerant?: string
 }) {
   const idPrefix = useId()
-  const [ps, setPs] = useState(tool.inputs.ps.default)
-  const [setupKey, setSetupKey] = useState(tool.defaultSetup)
-  const [condensing, setCondensing] = useState(tool.inputs.condensing.default)
+  const [ps, setPs] = useScopedState('ps', tool.inputs.ps.default)
+  const [setupKey, setSetupKey] = useScopedState('setup', tool.defaultSetup)
+  const [condensing, setCondensing] = useScopedState('condensing', tool.inputs.condensing.default)
   const stored = lastRefrigerant.useValue()
-  const [chosen, setChosen] = useState(initialRefrigerant)
+  const [chosen, setChosen] = useScopedState('refrigerant', initialRefrigerant)
 
   const setup = tool.setups.find((candidate) => candidate.key === setupKey) ?? tool.setups[0]!
   const result = evaluatePressureSwitch(tool, setup, ps)

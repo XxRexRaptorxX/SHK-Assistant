@@ -1,4 +1,5 @@
-import { useId, useState } from 'react'
+import { useId } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { fieldBase } from '../../components/surfaces'
 import { SelectionBar } from './ChoiceLookup'
 import {
@@ -137,9 +138,9 @@ export function CableLookup({
   initialSelection?: string
 }) {
   const idPrefix = useId()
-  const [mode, setMode] = useState(initialMode)
+  const [mode, setMode] = useScopedState('mode', initialMode)
   // Auswahl je Liste, damit sie beim Hin- und Herschalten stehen bleibt
-  const [selection, setSelection] = useState<Record<CableMode, string>>({
+  const [selection, setSelection] = useScopedState<Record<CableMode, string>>('selection', {
     component: '',
     situation: '',
     [initialMode]: initialSelection,

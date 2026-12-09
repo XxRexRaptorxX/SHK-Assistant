@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react'
+import { useSessionState } from '../../lib/sessionState'
 import { secondaryButton } from '../../components/buttons'
 import { chip, fieldBase } from '../../components/surfaces'
 import {
@@ -29,8 +30,9 @@ const labelFormat = new Intl.NumberFormat('de-DE', { maximumSignificantDigits: 6
 const valueFormat = new Intl.NumberFormat('de-DE', { maximumSignificantDigits: 8 })
 
 export function GraphCalculator({ initialInputs = ['x^2', '', ''] }: { initialInputs?: string[] }) {
-  const [inputs, setInputs] = useState(initialInputs)
-  const [view, setView] = useState<View>(DEFAULT_VIEW)
+  // Funktionen und Ausschnitt bleiben bis zum Neustart der App bzw. bis zum nächsten Tag erhalten
+  const [inputs, setInputs] = useSessionState('calculator:graph:inputs', initialInputs)
+  const [view, setView] = useSessionState<View>('calculator:graph:view', DEFAULT_VIEW)
   const [traceX, setTraceX] = useState<number | undefined>(undefined)
   const focused = useRef<{ index: number; element: HTMLInputElement | null }>({ index: 0, element: null })
 

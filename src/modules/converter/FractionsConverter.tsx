@@ -1,4 +1,5 @@
-import { useId, useState } from 'react'
+import { useId } from 'react'
+import { useSessionState } from '../../lib/sessionState'
 import { formatSignificant } from '../../lib/number'
 import { useSettings } from '../../settings/settings'
 import { ResultsTable, ValueInput } from './converterUi'
@@ -19,7 +20,7 @@ export function FractionsConverter({ initialValue = '3/4', rare = [], hideRareUn
   const settings = useSettings()
   const hideRare = hideRareUnits ?? settings.hideRareUnits
   const denominators = FRACTION_DENOMINATORS.filter((d) => !(hideRare && rare.includes(d)))
-  const [raw, setRaw] = useState(initialValue)
+  const [raw, setRaw] = useSessionState('converter:fractions:value', initialValue)
   const value = parseFraction(raw)
   const invalid = raw.trim() !== '' && value === undefined
 

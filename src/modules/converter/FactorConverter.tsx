@@ -1,4 +1,5 @@
 import { useId, useState } from 'react'
+import { useSessionState } from '../../lib/sessionState'
 import { InfoIcon } from '../../components/icons'
 import { formatSignificant, parseDecimal } from '../../lib/number'
 import { useSettings } from '../../settings/settings'
@@ -39,9 +40,9 @@ export function FactorConverter({
   const showNames = showUnitNames ?? settings.showUnitNames
   const factors = entry.factors.filter((factor) => !(hideRare && entry.rare.includes(factor.key)))
   const byKey = new Map(factors.map((factor) => [factor.key, factor]))
-  const [raw, setRaw] = useState(initialValue)
-  const [chosenFrom, setFromKey] = useState(entry.from)
-  const [chosenTo, setToKey] = useState(entry.to)
+  const [raw, setRaw] = useSessionState(`converter:${entry.id}:value`, initialValue)
+  const [chosenFrom, setFromKey] = useSessionState(`converter:${entry.id}:from`, entry.from)
+  const [chosenTo, setToKey] = useSessionState(`converter:${entry.id}:to`, entry.to)
   // Ausgeblendete Auswahl auf die erste bzw. zweite verbleibende Größe zurücksetzen
   const fromKey = byKey.has(chosenFrom) ? chosenFrom : (factors[0]?.key ?? '')
   const toKey = byKey.has(chosenTo) ? chosenTo : (factors.find((f) => f.key !== fromKey)?.key ?? '')

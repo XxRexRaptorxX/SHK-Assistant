@@ -1,4 +1,5 @@
-import { useId, useState } from 'react'
+import { useId } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { fieldBase } from '../../components/surfaces'
 import { SelectionBar } from './ChoiceLookup'
 import {
@@ -55,9 +56,9 @@ export function WireColorLookup({
   initialCores?: string
 }) {
   const idPrefix = useId()
-  const [system, setSystem] = useState(initialSystem ?? tool.systems[0]!.key)
-  const [cable, setCable] = useState(initialCable)
-  const [cores, setCores] = useState(initialCores)
+  const [system, setSystem] = useScopedState('system', initialSystem ?? tool.systems[0]!.key)
+  const [cable, setCable] = useScopedState('cable', initialCable)
+  const [cores, setCores] = useScopedState('cores', initialCores)
 
   const currentSystem = tool.systems.find((candidate) => candidate.key === system)!
   // Passt die Auswahl nicht mehr zum System, gilt sie als leer

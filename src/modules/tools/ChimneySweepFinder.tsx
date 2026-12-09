@@ -1,4 +1,5 @@
 import { useId, useState, type FormEvent } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { primaryButton, secondaryButton } from '../../components/buttons'
 import { InfoIcon, LocationIcon, SearchIcon, WarningIcon } from '../../components/icons'
 import { RichText } from '../../components/RichText'
@@ -163,10 +164,10 @@ export function ChimneySweepFinder({
   initialShown?: boolean
 }) {
   const id = useId()
-  const [address, setAddress] = useState<Address>(initialAddress)
-  const [stateCode, setStateCode] = useState(initialState)
-  const [district, setDistrict] = useState('')
-  const [shown, setShown] = useState(initialShown)
+  const [address, setAddress] = useScopedState<Address>('address', initialAddress)
+  const [stateCode, setStateCode] = useScopedState('state', initialState)
+  const [district, setDistrict] = useScopedState('district', '')
+  const [shown, setShown] = useScopedState('shown', initialShown)
   const [busy, setBusy] = useState<Busy>()
   const [message, setMessage] = useState('')
 

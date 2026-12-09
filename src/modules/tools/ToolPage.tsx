@@ -5,7 +5,9 @@ import { RichText } from '../../components/RichText'
 import { FavoriteButton } from '../../favorites/FavoriteButton'
 import { usePageTitle } from '../../lib/usePageTitle'
 import { FormulaBody } from '../formulas/FormulaDetailPage'
+import { SessionScope } from '../../lib/sessionState'
 import { ensureCustomUnits } from '../units/customUnits'
+import { valueSourceGroups } from '../materials/materials'
 import { ToolLinks } from './ToolLinks'
 import { findTool, toolEntries } from './tools'
 import {
@@ -37,6 +39,7 @@ import {
   isSymbolTool,
   isTableTool,
   isValveSurveyTool,
+  isFormulaTool,
   isVariantTool,
   isVentilationRiserTool,
   isWireColorTool,
@@ -44,6 +47,7 @@ import {
   isWorkSafetyTool,
   isChimneySweepTool,
   isPipeHeatLossTool,
+  isExpansionTool,
   isFlueClearanceTool,
   isLpgInspectionTool,
   isPipeCutTool,
@@ -52,6 +56,7 @@ import {
 import { LpgInspection } from './LpgInspection'
 import { PipeCut } from './PipeCut'
 import { PipeHeatLossComparison } from './PipeHeatLoss'
+import { ExpansionCompensation } from './ExpansionCompensation'
 import { CableLookup } from './CableLookup'
 import { DrainageSizing } from './DrainageSizing'
 import { FactorCalculator } from './FactorCalculator'
@@ -103,6 +108,13 @@ export default function ToolPage({ entries = toolEntries }: { entries?: ToolEntr
       entry={tool}
       title={tool.title}
       back={BACK}
+      sourceGroups={
+        isExpansionTool(tool)
+          ? [{ title: 'Quellen der Werte', sources: tool.sources.map((source) => source.source) }]
+          : valueSourceGroups(
+              isFormulaTool(tool) ? tool.variables : isVariantTool(tool) ? tool.variants.flatMap((variant) => variant.variables) : [],
+            )
+      }
       actions={
         <>
           <HideButton id={tool.id} title={tool.title} tags={tool.tags} />
@@ -112,6 +124,8 @@ export default function ToolPage({ entries = toolEntries }: { entries?: ToolEntr
       meta={<TopicTags tags={tool.tags} linked />}
     >
       <RichText text={tool.description} />
+      {/* Eingaben je Tool bis zum Neustart der App bzw. bis zum nächsten Tag merken; key: bei Toolwechsel neu lesen */}
+      <SessionScope key={tool.id} name={`tool:${tool.id}`}>
       {isTableTool(tool) ? (
         <TableLookup tool={tool} />
       ) : isChoiceTool(tool) ? (
@@ -148,6 +162,8 @@ export default function ToolPage({ entries = toolEntries }: { entries?: ToolEntr
         <ChimneySweepFinder tool={tool} />
       ) : isPipeHeatLossTool(tool) ? (
         <PipeHeatLossComparison tool={tool} />
+      ) : isExpansionTool(tool) ? (
+        <ExpansionCompensation tool={tool} />
       ) : isFlueClearanceTool(tool) ? (
         <FlueClearanceLookup tool={tool} />
       ) :isHeatingCurveTool(tool) ? (
@@ -189,6 +205,7 @@ export default function ToolPage({ entries = toolEntries }: { entries?: ToolEntr
       ) : (
         <FormulaBody formula={tool} />
       )}
+      </SessionScope>
       <RelatedTools tool={tool} entries={entries} />
     </ContentPage>
   )

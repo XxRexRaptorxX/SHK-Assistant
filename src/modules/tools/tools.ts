@@ -60,6 +60,7 @@ import {
   isWorkSafetyTool,
   isChimneySweepTool,
   isPipeHeatLossTool,
+  isExpansionTool,
   isFlueClearanceTool,
   isLpgInspectionTool,
   isPipeCutTool,
@@ -76,6 +77,7 @@ import { flueTypeKeywords } from './flueTypeTool'
 import { workSafetyKeywords } from './workSafetyTool'
 import { chimneySweepKeywords } from './chimneySweepTool'
 import { pipeHeatLossKeywords } from './pipeHeatLossTool'
+import { expansionKeywords } from './expansionTool'
 import { flueClearanceKeywords } from './flueClearanceTool'
 import { lpgInspectionKeywords } from './lpgInspectionTool'
 import { pipeCutKeywords } from './pipeCutTool'
@@ -145,6 +147,7 @@ function toolKeywords(entry: ToolEntry): string[] {
   if (isWorkSafetyTool(entry)) return workSafetyKeywords(entry)
   if (isChimneySweepTool(entry)) return chimneySweepKeywords(entry)
   if (isPipeHeatLossTool(entry)) return pipeHeatLossKeywords(entry)
+  if (isExpansionTool(entry)) return expansionKeywords(entry)
   if (isFlueClearanceTool(entry)) return flueClearanceKeywords(entry)
   if (isLpgInspectionTool(entry)) return lpgInspectionKeywords(entry)
   if (isPipeCutTool(entry)) return pipeCutKeywords(entry)

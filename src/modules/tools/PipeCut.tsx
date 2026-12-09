@@ -1,4 +1,5 @@
-import { useId, useState, type ReactNode } from 'react'
+import { useId, type ReactNode } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { fieldBase } from '../../components/surfaces'
 import { math } from '../../lib/math'
 import { formatNumber, parseDecimal } from '../../lib/number'
@@ -339,8 +340,8 @@ function ZLookup({
 
   // Größe 2: zweiter Anschluss (Mitte des T-Stücks, anderes Ende von Reduzierung, Übergang …); undefined = beliebig.
   // Größe 3: zweiter Durchgang des T-Stücks
-  const [chosenSecond, setSecond] = useState(initialTee?.[0])
-  const [chosenThird, setThird] = useState(initialTee?.[1])
+  const [chosenSecond, setSecond] = useScopedState('lookup.second', initialTee?.[0])
+  const [chosenThird, setThird] = useScopedState('lookup.third', initialTee?.[1])
   const seconds = secondSizes(system, size)
   const second = [...seconds.pipes, ...seconds.inner, ...seconds.outer].find((d) => d === chosenSecond)
   const tees = teesFrom(system, size)
@@ -352,7 +353,7 @@ function ZLookup({
   const teeName = tee ? `T-Stück ${tee.row.d.join(' × ')}${system.sizeUnit === 'inch' ? '″' : ''}` : ''
 
   // Muffen, Übergänge, Verschraubungen …: je Bezeichnung eine Kachel, die Ausführung wählt man im Feld „Alle Maße“
-  const [chosenExtra, setExtra] = useState<string>()
+  const [chosenExtra, setExtra] = useScopedState<string | undefined>('lookup.extra', undefined)
   const extras = extraFittings(system, size).flatMap((extra) => {
     // Mit gewählter Größe 2 nur Fittings, die es so gibt
     const picks = extra.picks.filter(({ row }) => second === undefined || otherSize(row, size) === second)
@@ -365,7 +366,7 @@ function ZLookup({
   const extraName = (row: PipeCutRow) => row.d.map((d) => (isThread(d) ? d : `${d}${inch}`)).join(' × ')
 
   const keys = [...elbows.map((elbow) => elbow.key), ...(tee ? [TEE_KEY] : []), ...extras.map((extra) => extra.key)]
-  const [chosenFitting, setFitting] = useState(initialFitting)
+  const [chosenFitting, setFitting] = useScopedState('lookup.fitting', initialFitting)
   const fitting = keys.find((key) => key === chosenFitting) ?? keys[0]
   const detailElbow = elbows.find((elbow) => elbow.key === fitting)
   const detailExtra = extras.find((extra) => extra.key === fitting)
@@ -1478,14 +1479,14 @@ export function PipeCut({
 }) {
   const id = useId()
   const tool = resolvePipeCutTool(entry)
-  const [mode, setMode] = useState<PipeCutMode>(initialMode)
-  const [systemKey, setSystemKey] = useState(initialSystem ?? tool.systems[0]!.key)
+  const [mode, setMode] = useScopedState<PipeCutMode>('mode', initialMode)
+  const [systemKey, setSystemKey] = useScopedState('system', initialSystem ?? tool.systems[0]!.key)
   const system = tool.systems.find((candidate) => candidate.key === systemKey) ?? tool.systems[0]!
   const sizes = systemSizes(system)
-  const [chosenSize, setSize] = useState(initialSize)
+  const [chosenSize, setSize] = useScopedState('size', initialSize)
   const size =
     sizes.find((candidate) => candidate === chosenSize) ?? sizes.find((candidate) => candidate === DEFAULT_SIZE) ?? sizes[0]!
-  const [calc, setCalc] = useState<CalcState>({ ...defaultCalc, ...initialCalc })
+  const [calc, setCalc] = useScopedState<CalcState>('calc', { ...defaultCalc, ...initialCalc })
   const manufacturers = [...new Set(tool.systems.map((candidate) => candidate.manufacturer))]
 
   return (

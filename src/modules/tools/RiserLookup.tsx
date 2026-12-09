@@ -1,4 +1,5 @@
-import { useId, useState } from 'react'
+import { useId } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { HeadingWithClear } from '../../components/ClearInputsButton'
 import { content } from '../../content'
 import { formatNumber } from '../../lib/number'
@@ -56,10 +57,10 @@ export function RiserLookup({
 }) {
   const idPrefix = useId()
   const counts = deviceCounts(tool)
-  const [range, setRange] = useState(initialRange ?? tool.ranges[0]!.key)
-  const [devices, setDevices] = useState(initialDevices ?? counts[0]!)
-  const [chosenAirflow, setChosenAirflow] = useState(initialAirflow)
-  const [floors, setFloors] = useState(initialFloors)
+  const [range, setRange] = useScopedState('range', initialRange ?? tool.ranges[0]!.key)
+  const [devices, setDevices] = useScopedState('devices', initialDevices ?? counts[0]!)
+  const [chosenAirflow, setChosenAirflow] = useScopedState('airflow', initialAirflow)
+  const [floors, setFloors] = useScopedState('floors', initialFloors)
 
   // Gibt es den gewählten Volumenstrom bei dieser Gerätezahl nicht, gilt der erste vorhandene
   const airflows = airflowsFor(tool, devices)

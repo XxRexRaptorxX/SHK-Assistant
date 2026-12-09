@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 190">
+  <defs>
+    <marker id="dehnungsausgleich-abschnitte-dim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path class="dim-head" d="M0 0L10 5L0 10z"/>
+    </marker>
+    <marker id="dehnungsausgleich-abschnitte-move" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path class="hot" d="M0 0L10 5L0 10z"/>
+    </marker>
+  </defs>
+  <!-- Bewegung: jeder Abschnitt dehnt sich von seinen Festpunkten zum Kompensator hin -->
+  <line class="hot-line" x1="28" y1="72" x2="76" y2="72" marker-end="url(#dehnungsausgleich-abschnitte-move)"/>
+  <line class="hot-line" x1="162" y1="72" x2="114" y2="72" marker-end="url(#dehnungsausgleich-abschnitte-move)"/>
+  <line class="hot-line" x1="178" y1="72" x2="226" y2="72" marker-end="url(#dehnungsausgleich-abschnitte-move)"/>
+  <line class="hot-line" x1="312" y1="72" x2="264" y2="72" marker-end="url(#dehnungsausgleich-abschnitte-move)"/>
+  <rect class="hot-soft" x="78" y="62" width="34" height="36" rx="4"/>
+  <rect class="hot-soft" x="228" y="62" width="34" height="36" rx="4"/>
+  <!-- Gerade Leitung, Gesamtlänge L; läuft an beiden Enden weiter (Bruchlinie) -->
+  <path class="pipe" d="M8 80H332" style="stroke-linecap:butt"/>
+  <path class="line" d="M8 73C14 77 2 83 8 87"/>
+  <path class="line" d="M332 73C338 77 326 83 332 87"/>
+  <!-- Festpunkte (FP) an den Enden und zwischen den Abschnitten -->
+  <line class="line" x1="20" y1="66" x2="20" y2="94" style="stroke-width:4"/>
+  <line class="line" x1="170" y1="66" x2="170" y2="94" style="stroke-width:4"/>
+  <line class="line" x1="320" y1="66" x2="320" y2="94" style="stroke-width:4"/>
+  <text class="note" x="160" y="52">FP</text>
+  <!-- Axial-Kompensatoren (K), je einer zwischen zwei Festpunkten -->
+  <rect class="metal" x="83" y="70" width="24" height="20" rx="3"/>
+  <path class="thin" d="M89 70V90M95 70V90M101 70V90"/>
+  <text class="note" x="90" y="58">K</text>
+  <rect class="metal" x="233" y="70" width="24" height="20" rx="3"/>
+  <path class="thin" d="M239 70V90M245 70V90M251 70V90"/>
+  <text class="note" x="240" y="58">K</text>
+  <!-- Gleitschellen (GS) -->
+  <path class="thin" d="M44 97H56L50 85z"/>
+  <path class="thin" d="M129 97H141L135 85z"/>
+  <path class="thin" d="M194 97H206L200 85z"/>
+  <path class="thin" d="M279 97H291L285 85z"/>
+  <text class="note" x="42" y="112">GS</text>
+  <text class="note" x="127" y="112">GS</text>
+  <!-- Abschnittslänge l_A zwischen zwei Festpunkten -->
+  <line class="dim" x1="20" y1="24" x2="20" y2="54"/>
+  <line class="dim" x1="170" y1="24" x2="170" y2="46"/>
+  <line class="dim" x1="320" y1="24" x2="320" y2="54"/>
+  <line class="dim" x1="21" y1="30" x2="169" y2="30" marker-start="url(#dehnungsausgleich-abschnitte-dim)" marker-end="url(#dehnungsausgleich-abschnitte-dim)"/>
+  <line class="dim" x1="171" y1="30" x2="319" y2="30" marker-start="url(#dehnungsausgleich-abschnitte-dim)" marker-end="url(#dehnungsausgleich-abschnitte-dim)"/>
+  <text x="88" y="24"><tspan class="sym">l</tspan><tspan class="sub" dy="4">A</tspan></text>
+  <text x="238" y="24"><tspan class="sym">l</tspan><tspan class="sub" dy="4">A</tspan></text>
+  <!-- Schellenabstand l_S -->
+  <line class="dim" x1="200" y1="100" x2="200" y2="136"/>
+  <line class="dim" x1="285" y1="100" x2="285" y2="136"/>
+  <line class="dim" x1="201" y1="130" x2="284" y2="130" marker-start="url(#dehnungsausgleich-abschnitte-dim)" marker-end="url(#dehnungsausgleich-abschnitte-dim)"/>
+  <text x="236" y="148"><tspan class="sym">l</tspan><tspan class="sub" dy="4">S</tspan></text>
+  <!-- Gesamtlänge L -->
+  <line class="dim" x1="20" y1="100" x2="20" y2="180"/>
+  <line class="dim" x1="320" y1="100" x2="320" y2="180"/>
+  <line class="dim" x1="21" y1="174" x2="319" y2="174" marker-start="url(#dehnungsausgleich-abschnitte-dim)" marker-end="url(#dehnungsausgleich-abschnitte-dim)"/>
+  <text class="sym" x="166" y="168">L</text>
+</svg>

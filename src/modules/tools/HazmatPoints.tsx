@@ -1,4 +1,5 @@
-import { useId, useRef, useState } from 'react'
+import { useId, useRef } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { secondaryButton } from '../../components/buttons'
 import { HeadingWithClear } from '../../components/ClearInputsButton'
 import { RichText } from '../../components/RichText'
@@ -286,7 +287,7 @@ function ResultCard({ tool, items, incomplete }: { tool: HazmatPointsTool; items
 export function HazmatPoints({ tool, initialLines = [] }: { tool: HazmatPointsTool; initialLines?: LoadLine[] }) {
   const headingId = useId()
   const nextId = useRef(initialLines.length)
-  const [lines, setLines] = useState<KeyedLine[]>(() => initialLines.map((line, index) => ({ ...line, id: index })))
+  const [lines, setLines] = useScopedState<KeyedLine[]>('lines', () => initialLines.map((line, index) => ({ ...line, id: index })))
   const newLine = (substance: HazmatSubstance): KeyedLine => ({
     id: nextId.current++,
     substance: substance.key,

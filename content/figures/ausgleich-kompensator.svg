@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 70">
+  <defs>
+    <marker id="ausgleich-kompensator-move" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path class="hot" d="M0 0L10 5L0 10z"/>
+    </marker>
+  </defs>
+  <!-- Bewegung: beide Leitungsabschnitte dehnen sich zum Kompensator hin -->
+  <rect class="hot-soft" x="40" y="22" width="40" height="32" rx="4"/>
+  <line class="hot-line" x1="20" y1="20" x2="40" y2="20" marker-end="url(#ausgleich-kompensator-move)"/>
+  <line class="hot-line" x1="100" y1="20" x2="80" y2="20" marker-end="url(#ausgleich-kompensator-move)"/>
+  <!-- Leitung läuft an beiden Enden weiter (Bruchlinie) -->
+  <path class="pipe" d="M4 38H116" style="stroke-linecap:butt"/>
+  <path class="line" d="M4 31C10 35 -2 41 4 45"/>
+  <path class="line" d="M116 31C122 35 110 41 116 45"/>
+  <!-- Festpunkte -->
+  <line class="line" x1="14" y1="28" x2="14" y2="48" style="stroke-width:4"/>
+  <line class="line" x1="106" y1="28" x2="106" y2="48" style="stroke-width:4"/>
+  <!-- Axial-Kompensator -->
+  <rect class="metal" x="47" y="28" width="26" height="20" rx="3"/>
+  <path class="thin" d="M53 28V48M60 28V48M67 28V48"/>
+</svg>

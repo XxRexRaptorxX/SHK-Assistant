@@ -1,4 +1,5 @@
-import { useId, useRef, useState, type ReactNode } from 'react'
+import { useId, useRef, type ReactNode } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { secondaryButton } from '../../components/buttons'
 import { HeadingWithClear } from '../../components/ClearInputsButton'
 import { fieldBase } from '../../components/surfaces'
@@ -134,7 +135,7 @@ function toSection(row: SectionRow, appliances: readonly GasAppliance[]): Sectio
 
 export function GasSizing({ tool, initial }: { tool: GasSizingTool; initial?: Partial<GasSizingState> }) {
   const headingId = useId()
-  const [state, setState] = useState<GasSizingState>(() => ({ ...initialGasSizingState(tool), ...initial }))
+  const [state, setState] = useScopedState<GasSizingState>('state', () => ({ ...initialGasSizingState(tool), ...initial }))
   const nextKey = useRef(100)
   const makeKey = (prefix: string) => `${prefix}${nextKey.current++}`
 

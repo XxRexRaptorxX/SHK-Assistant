@@ -3,12 +3,13 @@ import { ClearInputsButton, HeadingWithClear } from '../../components/ClearInput
 import { EqualsIcon, WorkingIcon } from '../../components/icons'
 import { updateSettings, useSettings } from '../../settings/settings'
 import { formatResult, formatSignificant, parseDecimal } from '../../lib/number'
+import { useSessionState } from '../../lib/sessionState'
 import { alternativeUnits } from '../units/alternatives'
 import { formatAnyUnit } from '../units/labels'
 import { evaluateFormula, FormulaError, NOT_COMPUTABLE, rangeError, toMainUnit, type Quantity } from './engine'
 import { constantSubstitution, FormulaMath, plainSymbol, quantitySubstitution, type Substitution } from './FormulaMath'
 import type { FormulaEntry, FormulaVariable } from './schema'
-import { fieldBase } from '../../components/surfaces'
+import { fieldBase, prefillText } from '../../components/surfaces'
 import { MaterialPicker } from '../materials/MaterialPicker'
 import { presetInput, presetsFor } from '../materials/materials'
 import { AltitudeButton, type AltitudeMessage } from './AltitudeButton'
@@ -117,9 +118,12 @@ export function Calculator({
       formula.variables.flatMap((v) => (v.default === undefined ? [] : [[v.symbol, defaultFormat.format(v.default)]])),
     )
   const initialUnits = (): Record<string, string> => Object.fromEntries(formula.variables.map((v) => [v.symbol, v.unit]))
-  const [values, setValues] = useState<Record<string, string>>(initialValues)
-  const [units, setUnits] = useState<Record<string, string>>(initialUnits)
-  const [resultUnit, setResultUnit] = useState(result?.unit ?? '')
+  // Eingaben bleiben bis zum Neustart der App bzw. bis zum nächsten Tag erhalten
+  const [values, setValues] = useSessionState<Record<string, string>>(`formula:${formula.id}:values`, initialValues)
+  const [units, setUnits] = useSessionState<Record<string, string>>(`formula:${formula.id}:units`, initialUnits)
+  const [resultUnit, setResultUnit] = useSessionState(`formula:${formula.id}:resultUnit`, result?.unit ?? '')
+  /** Aus der Werteliste eingetragen: Text und Einheit je Symbol, solange unverändert gilt der Wert als vorbelegt */
+  const [picked, setPicked] = useSessionState<Record<string, { text: string; unit: string }>>(`formula:${formula.id}:picked`, {})
   /** Hinweis nach dem Knopf „GPS“ je Symbol */
   const [locateMessages, setLocateMessages] = useState<Record<string, AltitudeMessage | undefined>>({})
   const changed =
@@ -130,6 +134,14 @@ export function Calculator({
     setUnits(initialUnits())
     setResultUnit(result?.unit ?? '')
     setLocateMessages({})
+    setPicked({})
+  }
+  /** Feld zeigt noch den Faustwert (default) oder den aus der Werteliste gewählten Wert */
+  const isPrefilled = (variable: FormulaVariable, raw: string, unit: string) => {
+    if (raw === '') return false
+    const fromList = picked[variable.symbol]
+    if (fromList && fromList.text === raw && fromList.unit === unit) return true
+    return raw === (initialValues()[variable.symbol] ?? '') && unit === variable.unit
   }
 
   const calculation = useMemo((): CalculationState => {
@@ -216,7 +228,9 @@ export function Calculator({
                 [variable.description && `${inputId}-hint`, invalid && `${inputId}-error`].filter(Boolean).join(' ') || undefined
               }
               onChange={(event) => setValues({ ...values, [variable.symbol]: event.target.value })}
-              className={`${fieldClass} w-full min-w-0 ${presets.length > 0 ? 'pr-12' : ''} ${invalid ? 'border-warn-ink outline-2 outline-warn' : ''}`}
+              className={`${fieldClass} w-full min-w-0 ${presets.length > 0 ? 'pr-12' : ''} ${prefillText(
+                isPrefilled(variable, raw, currentUnit),
+              )} ${invalid ? 'border-warn-ink outline-2 outline-warn' : ''}`}
             />
           )
           return (
@@ -235,9 +249,10 @@ export function Calculator({
                     label={variable.name}
                     presets={presets}
                     onPick={(preset) => {
-                      const picked = presetInput(preset, currentUnit, availableUnits)
-                      setValues({ ...values, [variable.symbol]: picked.text })
-                      setUnits({ ...units, [variable.symbol]: picked.unit })
+                      const entry = presetInput(preset, currentUnit, availableUnits)
+                      setValues({ ...values, [variable.symbol]: entry.text })
+                      setUnits({ ...units, [variable.symbol]: entry.unit })
+                      setPicked((current) => ({ ...current, [variable.symbol]: entry }))
                     }}
                   >
                     {input}

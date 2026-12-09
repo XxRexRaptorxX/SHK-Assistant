@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { RichText } from '../../components/RichText'
 import { FormulaBody } from '../formulas/FormulaDetailPage'
 import { SelectionBar } from './ChoiceLookup'
@@ -9,7 +9,7 @@ import { variantAfterModeChange, variantFormula, variantsInMode, type VariantToo
  * Varianten des Modus, dann Beschreibung, Skizze, Formel und Rechner der gewählten Variante
  */
 export function VariantCalculator({ tool, initialVariant }: { tool: VariantTool; initialVariant?: string }) {
-  const [selected, setSelected] = useState(initialVariant ?? tool.variants[0]!.key)
+  const [selected, setSelected] = useScopedState('variant', initialVariant ?? tool.variants[0]!.key)
   const variant = tool.variants.find((candidate) => candidate.key === selected) ?? tool.variants[0]!
   const mode = variant.mode
   const bar = {

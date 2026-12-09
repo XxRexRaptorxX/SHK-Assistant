@@ -16,3 +16,9 @@ export const chip = 'inline-flex items-center gap-1.5 rounded-full bg-raised px-
 
 /** Eingabefeld: kräftiger Rand, damit es auch bei Sonnenlicht erkennbar bleibt */
 export const fieldBase = 'min-h-12 rounded-xl border-2 border-line bg-surface px-3 text-lg'
+
+/**
+ * Textfarbe für vorbelegte Werte: Steht im Feld noch der Vorgabewert (z. B. Faustwert, Herstellerwert,
+ * Wahl aus einer Werteliste), ist er gelb, damit eigene Eingaben davon zu unterscheiden sind.
+ */
+export const prefillText = (prefilled: boolean) => (prefilled ? 'text-prefill' : '')

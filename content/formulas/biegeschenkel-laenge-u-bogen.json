@@ -1,0 +1,89 @@
+{
+  "id": "formula.thermodynamik.biegeschenkel-laenge-u-bogen",
+  "visibility": "public",
+  "status": "verified",
+  "source": "Geberit Rohrleitungssysteme, Katalog Technikteil 2026/2027 (AT), S. 700 (Tabelle 11) und S. 702 (Berechnung der Biegeschenkellänge L_U, Abb. 15–17), https://www.geberit.at/_assets/local-media/unterlagen/kataloge/rls-katalog-technikteil-2026-2027.pdf; Viega Gebrauchsanleitung Megapress (Stand 2024-08), S. 14, Abb. 6–7",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-08",
+  "title": "Biegeschenkellänge U-Bogen",
+  "description": "Berechnet die Schenkellänge eines U-Dehnungsbogens aus der Werkstoffkonstante für U-Bögen, dem Rohraußendurchmesser und der Längenänderung, die der Bogen aufnehmen soll.\n\nIm U-Bogen teilen sich zwei Schenkel die Längenänderung, jeder Schenkel federt nur um die halbe Längenänderung aus. Deshalb ist die Konstante für U-Bögen kleiner als die für einen einzelnen Biegeschenkel.\n\n**Wichtig:** Nur die Konstante für U-Bögen aus der Unterlage des jeweiligen Rohrsystems verwenden, nicht die Konstante C für L-, Z- und T-Form. Die Breite des Bogens beträgt laut Hersteller etwa die halbe Schenkellänge; der Festpunkt sitzt mittig im Bogen.\n\n**Praxis:** Dehnungsausgleich in langen geraden Heizungs- und Trinkwasserleitungen, z. B. in Kellerverteilungen, Tiefgaragen und Steigschächten, wenn sich die Längenänderung nicht über Richtungsänderungen aufnehmen lässt.",
+  "explanation": {
+    "working": "Der U-Bogen liegt zwischen zwei Leitungsabschnitten, die sich beide auf ihn zu ausdehnen. Jeder der beiden Schenkel biegt dabei um die halbe Längenänderung ΔL/2 aus. Der Hersteller fasst das in der Konstante U zusammen; die Formel ist sonst dieselbe wie beim einfachen Biegeschenkel.\n\n1. Längenänderung ΔL bestimmen, die der Bogen insgesamt aufnehmen soll (z. B. mit der Formel Längenausdehnung).\n2. Rohraußendurchmesser d_a mal Längenänderung ΔL rechnen, beides in mm.\n3. Die Wurzel daraus ziehen: √(mm · mm) = mm.\n4. Mit der Werkstoffkonstante U multiplizieren (ohne Einheit): Ergebnis ist die Schenkellänge L_U in mm.",
+    "meaning": "L_U ist die Mindestlänge jedes der beiden Schenkel des U-Bogens, gemessen vom Bogenrücken bis zur Mittellinie der anschließenden Leitung. Die Breite des Bogens liegt etwa bei L_U/2. Im Bereich der Schenkel keine festen Rohrbefestigungen setzen, damit sie frei ausfedern können."
+  },
+  "category": "Thermodynamik",
+  "subcategory": "Ausdehnung und Volumen",
+  "tags": [
+    "heizung",
+    "trinkwasser"
+  ],
+  "variables": [
+    {
+      "symbol": "U",
+      "name": "Werkstoffkonstante U-Bogen",
+      "unit": "",
+      "description": "Richtwert des Rohrsystems für U-Bögen, über die Liste im Feld wählbar.",
+      "min": 0
+    },
+    {
+      "symbol": "da",
+      "label": "d_a",
+      "name": "Rohraußendurchmesser",
+      "unit": "mm",
+      "min": 0
+    },
+    {
+      "symbol": "dl",
+      "label": "ΔL",
+      "name": "Längenänderung",
+      "term": "Wärmeausdehnung",
+      "unit": "mm",
+      "min": 0
+    }
+  ],
+  "constants": [],
+  "result": {
+    "symbol": "LU",
+    "label": "L_U",
+    "name": "Schenkellänge U-Bogen",
+    "unit": "mm",
+    "decimals": 0
+  },
+  "expression": "U * sqrt(da * dl)",
+  "examples": [
+    {
+      "inputs": {
+        "U": 34,
+        "da": 54,
+        "dl": 100
+      },
+      "expected": 2500,
+      "tolerance": 0.01,
+      "note": "Mapress Edelstahl 1.4401, d 54 mm, Δl 100 mm: abgelesen aus Geberit Abb. 17 (S. 702) etwa 2,5 m"
+    },
+    {
+      "inputs": {
+        "U": 25,
+        "da": 60.3,
+        "dl": 50
+      },
+      "expected": 1360,
+      "tolerance": 0.02,
+      "note": "Megapress 2 Zoll (d_a 60,3 mm), Δl 50 mm: abgelesen aus Viega Abb. 7 (S. 14) etwa 1,36 m"
+    }
+  ],
+  "figure": "figure.biegeschenkel-u-bogen",
+  "rearrangements": [
+    {
+      "symbol": "dl",
+      "expression": "(LU / U)^2 / da",
+      "title": "Aufnehmbare Längenänderung eines U-Bogens",
+      "decimals": 1,
+      "description": "Berechnet, welche Längenänderung ein U-Dehnungsbogen mit vorhandener Schenkellänge aufnehmen kann, aus Schenkellänge, Werkstoffkonstante U und Rohraußendurchmesser.\n\nDie aufnehmbare Längenänderung wächst mit dem Quadrat der Schenkellänge: doppelt so lange Schenkel, vierfache Längenänderung.\n\n**Wichtig:** Nur die Konstante U für U-Bögen aus der Unterlage des Rohrsystems verwenden, nicht die Konstante C.\n\n**Praxis:** Prüfen, ob ein U-Bogen mit dem vorhandenen Platz reicht, und daraus den größten Abstand der Festpunkte bestimmen.",
+      "explanation": {
+        "working": "Ausgangspunkt ist L_U = U · √(d_a · ΔL). Beide Seiten durch U teilen und quadrieren ergibt d_a · ΔL = (L_U / U)²; durch d_a geteilt ergibt ΔL = (L_U / U)² / d_a.\n\n1. Vorhandene Schenkellänge durch die Werkstoffkonstante U teilen (mm).\n2. Das Ergebnis quadrieren (mm²).\n3. Durch den Rohraußendurchmesser teilen: mm² / mm = mm.",
+        "meaning": "ΔL ist die größte Längenänderung, die der U-Bogen mit dieser Schenkellänge aufnehmen kann. Ist die Längenänderung des Leitungsabschnitts größer, braucht es längere Schenkel oder weitere U-Bögen mit zusätzlichen Festpunkten."
+      }
+    }
+  ]
+}

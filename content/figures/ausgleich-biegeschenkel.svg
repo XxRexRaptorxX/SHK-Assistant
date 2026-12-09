@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 70">
+  <defs>
+    <marker id="ausgleich-biegeschenkel-move" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path class="hot" d="M0 0L10 5L0 10z"/>
+    </marker>
+  </defs>
+  <!-- Bewegungsbereich des Biegeschenkels und Richtung der Dehnung -->
+  <path class="hot-soft" d="M24 14L10 56H38z"/>
+  <path class="dim dash" d="M24 14L10 56M24 14L38 56"/>
+  <line class="hot-line" x1="96" y1="44" x2="52" y2="44" marker-end="url(#ausgleich-biegeschenkel-move)"/>
+  <!-- Leitung mit Richtungsänderung, läuft an beiden Enden weiter (Bruchlinie) -->
+  <path class="pipe" d="M24 3V56H116" style="stroke-linecap:butt"/>
+  <path class="line" d="M17 3C21 9 27 -3 31 3"/>
+  <path class="line" d="M116 49C122 53 110 59 116 63"/>
+  <!-- Festpunkte -->
+  <line class="line" x1="14" y1="14" x2="34" y2="14" style="stroke-width:4"/>
+  <line class="line" x1="106" y1="46" x2="106" y2="66" style="stroke-width:4"/>
+</svg>

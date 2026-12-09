@@ -765,6 +765,44 @@ ungedämmt / gedämmt. Felder: `title`, `summary`, `description`, `category`, `k
 Der Build prüft doppelte Schlüssel, unbekannte und ungenutzte Quellen, Vorauswahlen, ob alle Ausdrücke mit ihren Symbolen
 rechenbar sind, und die Beispiele.
 
+**Dehnungsausgleich-Tools** (`"kind": "expansion"`): Rohrsystem wählen (füllt α, C und U vor, alle drei änderbar), dann eine
+von drei Aufgaben. **Ausgleich bemessen:** Rohrlänge, tiefste und höchste Temperatur und Außendurchmesser eingeben; das Tool
+zeigt die Längenänderung, die Biegeschenkellänge für L-, Z- und T-Form und die Schenkellänge eines U-Bogens (mit Bogenbreite
+≈ L_U/2), jeweils mit Skizze, bei Systemen mit Kompensator-Tabelle die nötige Zahl Axial-Kompensatoren und die Gleitschellen
+auf dieser Länge (erste Gleitschelle frühestens im Abstand L_BS vom Bogen). **Leitung aufteilen:** Gesamtlänge einer geraden
+Strecke und Ausgleichsart (Kompensator mit Dehnungsaufnahme aus der Tabelle oder frei eingegeben, U-Bogen oder Biegeschenkel
+mit dem vorhandenen Platz) eingeben; das Tool rechnet die aufnehmbare Längenänderung, die größte Abschnittslänge, die Zahl der
+Ausgleichsstellen, den Abstand bei gleichmäßiger Teilung, die Festpunkte und die Gleitschellen je Abschnitt.
+**Gleitschellen:** größter Schellenabstand und Zahl der Gleitschellen zwischen zwei Festpunkten. Beispiel: Dehnungsausgleich auslegen. Felder: `title`,
+`summary`, `description`, `category`, `keywords`, `related`, `sources` (je `key`, `name`, `source`; zitiert über `ref` mit
+`source` und `where`; auf der Seite unten unter „Quellen der Werte“) und:
+
+- `formulas`: Kennungen der Formeln, mit denen gerechnet wird; keine eigene Fachlogik. `lengthChange` (Symbole alpha, l0,
+  dT), `bendingLeg` (C, da, dl), `uBend` (U, da, dl). Zum Aufteilen nutzt das Tool deren Umstellungen nach `l0` bzw. `dl`
+  (`rearrangements` der Formeln); sie müssen dort vorhanden sein. Ein Test prüft die Symbole.
+- `figures`: `bendingLeg`, `uBend` und `sections` (gerade Strecke mit Festpunkten, Kompensatoren und Gleitschellen), Skizzen aus `figures/`.
+- `systems` (je `key`, `label`, `group` für die Gruppen im Auswahlfeld, optional `note`): `alpha` in mm/(m·K), optional `c`
+  und `u` (fehlt = Quelle nennt keinen Wert; das Feld bleibt leer mit Hinweis), je mit `value`, `ref` und optional
+  `derived` (wie der Wert hergeleitet wurde, wenn die Quelle ihn nur als Diagramm zeigt; erscheint als „Ungeprüft“),
+  optional `maxDiameter` (Gültigkeit der Konstanten in mm, darüber ein Warnhinweis), `compensators` (key einer Tabelle),
+  `clamps` (key einer Schellenabstands-Tabelle) und `notes` (Hinweise nur für dieses System, je `text` und `ref`).
+  `defaultSystem` ist vorausgewählt.
+- `compensators` (je `key`, `label`, `note` mit den Einsatzbedingungen, `ref`, `sizes` aufsteigend mit `label`,
+  `outerDiameter` und `absorption` (größte Dehnungsaufnahme) in mm). Passt kein Durchmesser genau, nennt das Tool die
+  vorhandenen Größen. Zahl der Kompensatoren = Längenänderung / Dehnungsaufnahme, aufgerundet (je einer zwischen zwei Fixpunkten).
+- `clampTables` (je `key`, `label`, optional `note` (z. B. „Empfehlung für den Werkstoff, nicht speziell für das
+  Rohrsystem“), `ref`, `sizes` aufsteigend mit `outerDiameter` in mm, `spacing` (größter Schellenabstand waagerecht) in m,
+  optional `note` (z. B. abweichender Wert eines anderen Regelwerks) und `ref` (falls die Zeile aus einer anderen Quelle
+  stammt)). Gleitschellen zwischen zwei Festpunkten = Länge / Schellenabstand aufgerundet − 1. Gibt es für ein System keine
+  Tabelle, sagt das Tool das. Ein Test prüft, dass die Werte für Kupfer, Edelstahl und Verbundrohr mit dem Tool
+  „Rohrschellenabstand“ übereinstimmen.
+- `rules`: Montagehinweise als eigene Kurzfassung mit `text` und `ref`.
+- `examples`: Rechenbeispiele der Quellen (`system`, `length` in m, `temperatureDifference` in K, `outerDiameter` in mm,
+  `expected` mit `lengthChange`, optional `bendingLeg` und `uBend` in mm, `tolerance` relativ); der Test rechnet sie nach.
+
+Der Build prüft doppelte Schlüssel, unbekannte und ungenutzte Quellen, Vorauswahl, Verweise und Reihenfolge der Kompensator-
+und Schellenabstands-Tabellen und Beispiele, deren System keine passende Konstante hat.
+
 **Bezirksschornsteinfeger-Tools** (`"kind": "chimneySweepFinder"`): Adresse eintippen oder per GPS ermitteln, das
 Bundesland wird gewählt oder über OpenStreetMap (Nominatim) erkannt. Das Tool zeigt keine Schornsteinfeger an, sondern
 verlinkt die Suchportale des Bundeslands und übergibt die Adresse, wo das Portal es zulässt. Beispiel: Zuständigen

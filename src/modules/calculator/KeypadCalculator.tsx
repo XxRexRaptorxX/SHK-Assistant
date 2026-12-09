@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef } from 'react'
+import { useSessionState } from '../../lib/sessionState'
 import {
   INITIAL_STATE,
   keyForKeyboard,
@@ -25,7 +26,8 @@ export function KeypadCalculator({ mode, initialState = INITIAL_STATE }: {
   /** Für Tests */
   initialState?: CalculatorState
 }) {
-  const [state, setState] = useState(initialState)
+  // Eingabe und Speicher bleiben bis zum Neustart der App bzw. bis zum nächsten Tag erhalten
+  const [state, setState] = useSessionState(`calculator:${mode}`, initialState)
   const scientific = mode === 'scientific'
   const keys = scientific ? scientificKeys(state.second, state.angle) : STANDARD_KEYS
   const { input, preview } = screen(state)

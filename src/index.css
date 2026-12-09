@@ -29,6 +29,8 @@
   --accent-ink: #ffffff;
   --brand: #1f5fe0;
   --highlight: #ffd400;
+  /* Aus einer Quelle vorbelegte, unveränderte Werte in Eingabefeldern: Gelb, im hellen Design dunkler (lesbar auf Weiß) */
+  --prefill: #8a6400;
   --warn: #ff9f0a;
   --warn-ink: #000000;
   /* Kopfleiste: in beiden Designs hell, damit das Firmenlogo gut sichtbar ist */
@@ -62,6 +64,7 @@
   --accent-ink: #0b0f17;
   --brand: #3b7bff;
   --highlight: #3b7bff;
+  --prefill: #ffd400;
   --warn: #ff9f0a;
   --warn-ink: #000000;
   --bar: #e9edf3;
@@ -88,6 +91,7 @@
   --color-accent-ink: var(--accent-ink);
   --color-brand: var(--brand);
   --color-highlight: var(--highlight);
+  --color-prefill: var(--prefill);
   --color-warn: var(--warn);
   --color-warn-ink: var(--warn-ink);
   --color-bar: var(--bar);
@@ -319,6 +323,7 @@
     --accent: #000000;
     --accent-ink: #ffffff;
     --highlight: #000000;
+    --prefill: #000000;
   }
   @page {
     margin: 15mm;

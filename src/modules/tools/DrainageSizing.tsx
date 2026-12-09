@@ -1,4 +1,5 @@
 import { useId, useRef, useState } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { secondaryButton } from '../../components/buttons'
 import { HeadingWithClear } from '../../components/ClearInputsButton'
 import { RichText } from '../../components/RichText'
@@ -551,7 +552,7 @@ function MaxDuNote({ flow }: { flow: DesignFlow }) {
 export function DrainageSizing({ tool, initial }: { tool: DrainageSizingTool; initial?: Partial<DrainageState> }) {
   const headingId = useId()
   const fieldId = useId()
-  const [state, setState] = useState<DrainageState>(() => ({ ...initialDrainageState(tool), ...initial }))
+  const [state, setState] = useScopedState<DrainageState>('state', () => ({ ...initialDrainageState(tool), ...initial }))
   const nextCustom = useRef(state.custom.length)
   // Eigene Gegenstände zugeklappt, damit die Seite kürzer bleibt; offen, wenn schon welche da sind
   const [customOpen, setCustomOpen] = useState(state.custom.length > 0)

@@ -1,4 +1,5 @@
-import { Fragment, useId, useState } from 'react'
+import { Fragment, useId } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { secondaryButton } from '../../components/buttons'
 import { ClearInputsButton } from '../../components/ClearInputsButton'
 import { InfoIcon, ToolsIcon } from '../../components/icons'
@@ -192,9 +193,9 @@ export function NormFinder({
   initialHideLow?: boolean
 }) {
   const selectId = useId()
-  const [selected, setSelected] = useState<string[]>(initialTopics)
-  const [hiddenTypes, setHiddenTypes] = useState<NormType[]>(initialHiddenTypes)
-  const [hideLow, setHideLow] = useState(initialHideLow)
+  const [selected, setSelected] = useScopedState<string[]>('topics', initialTopics)
+  const [hiddenTypes, setHiddenTypes] = useScopedState<NormType[]>('hiddenTypes', initialHiddenTypes)
+  const [hideLow, setHideLow] = useScopedState('hideLow', initialHideLow)
   const removeTopic = (key: string) => setSelected((current) => current.filter((value) => value !== key))
   const toggleType = (type: NormType) =>
     setHiddenTypes((current) => (current.includes(type) ? current.filter((value) => value !== type) : [...current, type]))

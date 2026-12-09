@@ -1,10 +1,11 @@
-import { useId, useMemo, useState } from 'react'
+import { useId, useMemo } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { Link } from 'react-router'
 import { secondaryButton } from '../../components/buttons'
 import { content } from '../../content'
 import { formulaPath } from '../formulas/formulas'
 import { RichText } from '../../components/RichText'
-import { fieldBase } from '../../components/surfaces'
+import { fieldBase, prefillText } from '../../components/surfaces'
 import { math } from '../../lib/math'
 import { formatNumber, parseDecimal } from '../../lib/number'
 import { UnitSelect } from '../formulas/Calculator'
@@ -78,6 +79,7 @@ function NumberField({
   value,
   onChange,
   placeholder,
+  prefilled = false,
 }: {
   id: string
   label: string
@@ -89,6 +91,8 @@ function NumberField({
   value: string
   onChange: (value: string) => void
   placeholder?: string
+  /** Vorgabewert aus dem Inhalt steht noch unverändert im Feld: gelb */
+  prefilled?: boolean
 }) {
   const { error } = readPositive(value)
   return (
@@ -107,7 +111,7 @@ function NumberField({
           value={value}
           aria-invalid={error}
           onChange={(event) => onChange(event.target.value)}
-          className={`${fieldBase} w-28 ${error ? 'border-warn-ink outline-2 outline-warn' : ''}`}
+          className={`${fieldBase} w-28 ${prefillText(prefilled)} ${error ? 'border-warn-ink outline-2 outline-warn' : ''}`}
         />
         <UnitSelect
           id={`${id}-unit`}
@@ -153,28 +157,28 @@ export function PipeHeatLossComparison({ tool }: { tool: PipeHeatLossTool }) {
   const firstSeries = tool.pipeSeries.find((series) => series.key === tool.defaultSeries) ?? tool.pipeSeries[0]!
   const firstMaterial = tool.insulationMaterials.find((material) => material.key === tool.defaultInsulation) ?? tool.insulationMaterials[0]!
 
-  const [seriesKey, setSeriesKey] = useState(firstSeries.key)
-  const [size, setSize] = useState(firstSeries.defaultSize)
-  const [customDiameter, setCustomDiameter] = useState('')
-  const [diameterUnit, setDiameterUnit] = useState(DIAMETER)
-  const [orientation, setOrientation] = useState<PipeOrientation>('horizontal')
-  const [medium, setMedium] = useState(tool.inputs.medium.default)
-  const [ambient, setAmbient] = useState(tool.inputs.ambient.default)
-  const [bareKey, setBareKey] = useState(tool.bareSurfaces[0]!.key)
-  const [materialKey, setMaterialKey] = useState(firstMaterial.key)
-  const [lambdaText, setLambdaText] = useState(fieldText(firstMaterial.lambda))
-  const [lambdaUnit, setLambdaUnit] = useState(LAMBDA)
-  const [insulationSurfaceKey, setInsulationSurfaceKey] = useState(tool.defaultInsulationSurface)
-  const [thicknesses, setThicknesses] = useState<ThicknessRow[]>(() =>
+  const [seriesKey, setSeriesKey] = useScopedState('seriesKey', firstSeries.key)
+  const [size, setSize] = useScopedState('size', firstSeries.defaultSize)
+  const [customDiameter, setCustomDiameter] = useScopedState('customDiameter', '')
+  const [diameterUnit, setDiameterUnit] = useScopedState('diameterUnit', DIAMETER)
+  const [orientation, setOrientation] = useScopedState<PipeOrientation>('orientation', 'horizontal')
+  const [medium, setMedium] = useScopedState('medium', tool.inputs.medium.default)
+  const [ambient, setAmbient] = useScopedState('ambient', tool.inputs.ambient.default)
+  const [bareKey, setBareKey] = useScopedState('bareKey', tool.bareSurfaces[0]!.key)
+  const [materialKey, setMaterialKey] = useScopedState('materialKey', firstMaterial.key)
+  const [lambdaText, setLambdaText] = useScopedState('lambdaText', fieldText(firstMaterial.lambda))
+  const [lambdaUnit, setLambdaUnit] = useScopedState('lambdaUnit', LAMBDA)
+  const [insulationSurfaceKey, setInsulationSurfaceKey] = useScopedState('insulationSurfaceKey', tool.defaultInsulationSurface)
+  const [thicknesses, setThicknesses] = useScopedState<ThicknessRow[]>('thicknesses', () =>
     tool.defaultThicknesses.map((value, index) => ({ key: `t${index}`, value: fieldText(value), unit: THICKNESS })),
   )
-  const [nextKey, setNextKey] = useState(tool.defaultThicknesses.length)
-  const [length, setLength] = useState('')
-  const [lengthUnit, setLengthUnit] = useState(LENGTH)
-  const [hours, setHours] = useState('')
-  const [hoursUnit, setHoursUnit] = useState(HOURS)
-  const [price, setPrice] = useState('')
-  const [priceUnit, setPriceUnit] = useState(PRICE)
+  const [nextKey, setNextKey] = useScopedState('nextKey', tool.defaultThicknesses.length)
+  const [length, setLength] = useScopedState('length', '')
+  const [lengthUnit, setLengthUnit] = useScopedState('lengthUnit', LENGTH)
+  const [hours, setHours] = useScopedState('hours', '')
+  const [hoursUnit, setHoursUnit] = useScopedState('hoursUnit', HOURS)
+  const [price, setPrice] = useScopedState('price', '')
+  const [priceUnit, setPriceUnit] = useScopedState('priceUnit', PRICE)
 
   const series = tool.pipeSeries.find((candidate) => candidate.key === seriesKey) ?? firstSeries
   const bareSurface = tool.bareSurfaces.find((surface) => surface.key === bareKey) ?? tool.bareSurfaces[0]!
@@ -187,6 +191,11 @@ export function PipeHeatLossComparison({ tool }: { tool: PipeHeatLossTool }) {
       ? readIn(customDiameter, diameterUnit, DIAMETER)
       : series.sizes.find((candidate) => candidate.label === size)?.outerDiameter
   const lambda = readIn(lambdaText, lambdaUnit, LAMBDA)
+  /** Vorbelegte Dämmstärke aus dem Inhalt, noch unverändert */
+  const isDefaultThickness = (row: ThicknessRow) => {
+    const index = tool.defaultThicknesses.findIndex((_, position) => `t${position}` === row.key)
+    return index >= 0 && row.unit === THICKNESS && row.value === fieldText(tool.defaultThicknesses[index]!)
+  }
   const lengthM = readIn(length, lengthUnit, LENGTH)
   const hoursPerYear = readIn(hours, hoursUnit, HOURS)
   const pricePerKwh = readPrice(price, priceUnit)
@@ -334,6 +343,7 @@ export function PipeHeatLossComparison({ tool }: { tool: PipeHeatLossTool }) {
             onUnitChange={setLambdaUnit}
             value={lambdaText}
             onChange={setLambdaText}
+            prefilled={lambdaText === fieldText(material.lambda) && lambdaUnit === LAMBDA}
           />
         </div>
         <SelectionBar
@@ -361,6 +371,7 @@ export function PipeHeatLossComparison({ tool }: { tool: PipeHeatLossTool }) {
                 onUnitChange={(unit) => updateThickness(row.key, { unit })}
                 value={row.value}
                 onChange={(value) => updateThickness(row.key, { value })}
+                prefilled={isDefaultThickness(row)}
               />
               <button
                 type="button"

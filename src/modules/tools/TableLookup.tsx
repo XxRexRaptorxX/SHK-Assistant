@@ -1,4 +1,5 @@
-import { useId, useState } from 'react'
+import { useId } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { HeadingWithClear } from '../../components/ClearInputsButton'
 import { fieldBase } from '../../components/surfaces'
 import { parseDecimal } from '../../lib/number'
@@ -33,7 +34,7 @@ const withLabel = (name: string, label: string | undefined) => (label ? `${name}
 export function TableLookup({ tool, initialValue = '' }: { tool: TableTool; initialValue?: string }) {
   const idPrefix = useId()
   const inputId = `${idPrefix}-input`
-  const [raw, setRaw] = useState(initialValue)
+  const [raw, setRaw] = useScopedState('raw', initialValue)
   const state = lookup(tool, raw)
   const matched = state.kind === 'rows' ? state.rows : []
 

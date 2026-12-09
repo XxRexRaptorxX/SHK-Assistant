@@ -1,4 +1,5 @@
 import { useId, useState } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { HeadingWithClear } from '../../components/ClearInputsButton'
 import { fieldBase } from '../../components/surfaces'
 import { createStoredState } from '../../lib/storedState'
@@ -168,10 +169,10 @@ export function RefrigerantLookup({
 }) {
   const idPrefix = useId()
   const stored = lastRefrigerant.useValue()
-  const [chosen, setChosen] = useState(initialRefrigerant)
-  const [mode, setMode] = useState<Quantity>(initialMode)
+  const [chosen, setChosen] = useScopedState('refrigerant', initialRefrigerant)
+  const [mode, setMode] = useScopedState<Quantity>('mode', initialMode)
   // Je Richtung eigene Eingabe, damit beim Umschalten kein Druck als Temperatur gelesen wird
-  const [raw, setRaw] = useState<Record<Quantity, string>>({
+  const [raw, setRaw] = useScopedState<Record<Quantity, string>>('raw', {
     pressure: initialMode === 'pressure' ? initialValue : '',
     temperature: initialMode === 'temperature' ? initialValue : '',
   })

@@ -1,7 +1,8 @@
 import { useId, useState } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { primaryButton, secondaryButton } from '../../components/buttons'
 import { RichText } from '../../components/RichText'
-import { fieldBase } from '../../components/surfaces'
+import { fieldBase, prefillText } from '../../components/surfaces'
 import { math } from '../../lib/math'
 import { parseDecimal } from '../../lib/number'
 import { renderNode } from '../formulas/FormulaMath'
@@ -161,6 +162,7 @@ export function Stepper({
   max,
   step,
   onChange,
+  default: defaultValue,
 }: {
   label: string
   unit: string
@@ -169,6 +171,8 @@ export function Stepper({
   max: number
   step: number
   onChange: (value: number) => void
+  /** Vorgabewert; solange er im Feld steht, wird er gelb dargestellt */
+  default?: number | null
 }) {
   const id = useId()
   const [draft, setDraft] = useState<string | null>(null)
@@ -210,7 +214,9 @@ export function Stepper({
               if (next !== undefined && next >= min && next <= max) onChange(next)
             }}
             onBlur={() => setDraft(null)}
-            className={`${fieldBase} w-full ${unit ? 'pr-8 pl-1 text-right' : 'px-1 text-center'} ${invalid ? 'border-warn-ink outline-2 outline-warn' : ''}`}
+            className={`${fieldBase} w-full ${unit ? 'pr-8 pl-1 text-right' : 'px-1 text-center'} ${prefillText(
+              draft === null && defaultValue !== undefined && defaultValue !== null && value === defaultValue,
+            )} ${invalid ? 'border-warn-ink outline-2 outline-warn' : ''}`}
           />
           {unit && (
             <span aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-2 flex items-center text-sm text-muted">
@@ -282,6 +288,7 @@ function ParameterControl({
           max={parameter.max}
           step={parameter.step}
           onChange={(next) => onChange({ ...settings, [name]: next })}
+          default={parameter.default ?? parameter.start}
         />
       )}
       <Help text={parameter.text}>
@@ -828,13 +835,13 @@ function FinderSection({
   /** Gesetzt: Einstellart Fußpunkt/Endpunkt; „Wunsch-Vorlauf“ entfällt, weil man die Punkte oben direkt einstellt */
   endOutdoor?: number
 }) {
-  const [chosenMode, setMode] = useState<FinderMode>(initialMode)
+  const [chosenMode, setMode] = useScopedState<FinderMode>('finder.mode', initialMode)
   const modes = endOutdoor === undefined ? FINDER_MODES : FINDER_MODES.filter((candidate) => candidate.key !== 'target')
   const mode = modes.some((candidate) => candidate.key === chosenMode) ? chosenMode : modes[0]!.key
-  const [symptomKey, setSymptomKey] = useState(initialSymptom)
-  const [deviation, setDeviation] = useState(initialDeviation)
-  const [measurementRows, setMeasurementRows] = useState<PointRows>(initialMode === 'measurement' ? initialRows : EMPTY_ROWS)
-  const [targetRows, setTargetRows] = useState<PointRows>(initialMode === 'target' ? initialRows : EMPTY_ROWS)
+  const [symptomKey, setSymptomKey] = useScopedState('finder.symptom', initialSymptom)
+  const [deviation, setDeviation] = useScopedState('finder.deviation', initialDeviation)
+  const [measurementRows, setMeasurementRows] = useScopedState<PointRows>('finder.measurementRows', initialMode === 'measurement' ? initialRows : EMPTY_ROWS)
+  const [targetRows, setTargetRows] = useScopedState<PointRows>('finder.targetRows', initialMode === 'target' ? initialRows : EMPTY_ROWS)
   const symptom = tool.symptoms.find((candidate) => candidate.key === symptomKey)
   const neigungLabel = (direction: 'up' | 'down' | 'keep') => (direction === 'up' ? 'erhöhen' : direction === 'down' ? 'senken' : '')
 
@@ -957,6 +964,7 @@ function FinderSection({
                     max={5}
                     step={0.5}
                     onChange={setDeviation}
+                    default={initialDeviation}
                   />
                 </div>
                 <RecommendationCard
@@ -1051,10 +1059,10 @@ export function HeatingCurveSimulator({
   initialDeviation?: number
   initialRows?: PointRows
 }) {
-  const [base, setBase] = useState<CurveSettings>(() => ({ ...defaultSettings(tool), ...initialBase }))
-  const [settings, setSettings] = useState<CurveSettings>(() => ({ ...defaultSettings(tool), ...initialBase, ...initialSettings }))
+  const [base, setBase] = useScopedState<CurveSettings>('base', () => ({ ...defaultSettings(tool), ...initialBase }))
+  const [settings, setSettings] = useScopedState<CurveSettings>('settings', () => ({ ...defaultSettings(tool), ...initialBase, ...initialSettings }))
   const comparePoint = tool.comparePoints[Math.floor(tool.comparePoints.length / 2)]!
-  const [readout, setReadout] = useState(comparePoint.outdoor)
+  const [readout, setReadout] = useScopedState('readout', comparePoint.outdoor)
   const readoutId = useId()
   const changed = changedParameters(base, settings).length > 0
   const controlMode = controlModeOf(tool, settings)
@@ -1064,8 +1072,8 @@ export function HeatingCurveSimulator({
   const { outdoorFrom, outdoorTo } = tool.chart
   const mainParameters: CurveParameterKey[] = ['neigung', 'niveau', 'roomSetpoint']
   const extraParameters: CurveParameterKey[] = ['reducedSetpoint', 'maxFlow', 'minFlow', 'heatingLimit']
-  const [settingMode, setSettingMode] = useState<SettingMode>(initialSettingMode)
-  const [endOutdoor, setEndOutdoor] = useState(tool.twoPoint.endOutdoor.default)
+  const [settingMode, setSettingMode] = useScopedState<SettingMode>('settingMode', initialSettingMode)
+  const [endOutdoor, setEndOutdoor] = useScopedState('endOutdoor', tool.twoPoint.endOutdoor.default)
   const [pointWarning, setPointWarning] = useState('')
   const usePoints = settingMode === 'points'
   const points = pointsFromSettings(tool, settings, endOutdoor)
@@ -1220,6 +1228,7 @@ export function HeatingCurveSimulator({
                   max={twoPoint.endOutdoor.max}
                   step={twoPoint.endOutdoor.step}
                   onChange={setEndOutdoor}
+                  default={twoPoint.endOutdoor.default}
                 />
                 <Help text={twoPoint.endOutdoor.text} />
               </div>
