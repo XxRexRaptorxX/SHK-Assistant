@@ -8,7 +8,7 @@
   "kind": "flueTypes",
   "title": "Abgasanlagen Arten",
   "summary": "Zeigt zur Einbausituation die Gasgeräte-Art (z. B. C33x) und zur Art die Einbaukriterien.",
-  "description": "Zwei Wege: **Einbausituation → Art** fragt Verbrennungsluft, Abgasführung, Gebläse und Zusätze ab und zeigt die Art nach DIN EN 1749. **Art → Einbaukriterien** liest eine Art wie C33x, C(10)3 oder B11BS und zeigt, was sie bedeutet. Welche Arten ein Gerät erlaubt, steht auf dem Typenschild und in der Anleitung des Herstellers; die Art ersetzt nicht die Prüfung nach TRGI, Landes-FeuVO und Herstellerangaben.",
+  "description": "Zwei Wege: **Einbausituation → Art** fragt Verbrennungsluft, Abgasführung, Gebläse und Zusätze ab und zeigt die Art nach DIN EN 1749. **Art → Einbaukriterien** liest eine Art wie C33x, C(10)3 oder B11BS und zeigt, was sie bedeutet. Welche Arten ein Gerät erlaubt, steht auf dem Typenschild und in der Anleitung des Herstellers. Die Art ersetzt nicht die Prüfung nach TRGI, Landes-FeuVO und Herstellerangaben.",
   "category": "Planung",
   "tags": ["heizung", "planung"],
   "questions": [
@@ -22,15 +22,15 @@
           "note": "Luft aus dem Raum, Abgas bleibt im Raum",
           "vent": {
             "label": "Lüftung",
-            "caption": "Raum ausreichend lüften – Fenster, Abzugshaube oder mechanisch (siehe Einbaukriterien)"
+            "caption": "Raum ausreichend lüften: Fenster, Abzugshaube oder mechanisch (siehe Einbaukriterien)"
           },
           "notes": [
             {
-              "text": "Haushalts-Gasherd bis 11 kW: Raum mit mehr als 15 m³ und einem Fenster, das sich öffnen lässt, oder einer Tür ins Freie; sonst Abluft-Abzugshaube.",
+              "text": "Haushalts-Gasherd bis 11 kW: Raum mit mehr als 15 m³ und einem Fenster, das sich öffnen lässt, oder einer Tür ins Freie. Sonst Abluft-Abzugshaube.",
               "source": "SBZ 15/2008 zur TRGI 2008"
             },
             {
-              "text": "Herd mit nicht zündgesicherten Kochstellen: Abzugshaube mit mindestens 100 m³/h Außenluftvolumenstrom; der Herd darf nur betrieben werden, wenn diese läuft.",
+              "text": "Herd mit nicht zündgesicherten Kochstellen: Abzugshaube mit mindestens 100 m³/h Außenluftvolumenstrom. Der Herd darf nur betrieben werden, wenn diese läuft.",
               "source": "SBZ 15/2008 zur TRGI 2008"
             },
             {
@@ -38,7 +38,7 @@
               "source": "SBZ 15/2008 zur TRGI 2008"
             },
             {
-              "text": "Andere Geräte der Art A ohne Zündsicherung: mechanische Lüftung mit mindestens fünffachem Luftwechsel je Stunde; Betrieb nur, wenn sie tatsächlich fördert.",
+              "text": "Andere Geräte der Art A ohne Zündsicherung: mechanische Lüftung mit mindestens fünffachem Luftwechsel je Stunde. Betrieb nur, wenn sie tatsächlich fördert.",
               "source": "SBZ 15/2008 zur TRGI 2008"
             },
             {
@@ -57,7 +57,7 @@
           },
           "notes": [
             {
-              "text": "Die Verbrennungsluftversorgung des Aufstellraums ist nachzuweisen (TRGI). Nach TRGI 2008: Dauerbetrieb 4 m³ Raum je kW Nennleistung im Verbrennungsluftverbund oder Öffnung ins Freie mit 150 cm² bis 50 kW Gesamtnennleistung; aus Wohnräumen nur bis 35 kW. Werte mit der gültigen TRGI abgleichen.",
+              "text": "Die Verbrennungsluftversorgung des Aufstellraums ist nachzuweisen (TRGI). Nach TRGI 2008: Dauerbetrieb 4 m³ Raum je kW Nennleistung im Verbrennungsluftverbund oder Öffnung ins Freie mit 150 cm² bis 50 kW Gesamtnennleistung. Aus Wohnräumen nur bis 35 kW. Werte mit der gültigen TRGI abgleichen.",
               "source": "SBZ 15/2008 zur TRGI 2008"
             },
             {
@@ -80,7 +80,7 @@
         {
           "key": "separate",
           "label": "An Abgasanlage des Gebäudes",
-          "note": "Gerät ohne eigene Abgasleitung; Schornstein oder Abgasleitung separat zugelassen"
+          "note": "Gerät ohne eigene Abgasleitung. Schornstein oder Abgasleitung separat zugelassen"
         },
         {
           "key": "own",
@@ -219,7 +219,7 @@
       "criteria": { "basis": "b", "bConnection": "separate", "diverter": "yes" },
       "fans": [
         { "digit": "1" },
-        { "digit": "2", "note": "Gebläse vor der Strömungssicherung; für eine Naturzug-Abgasanlage ausgelegt." },
+        { "digit": "2", "note": "Gebläse vor der Strömungssicherung. Für eine Naturzug-Abgasanlage ausgelegt." },
         { "digit": "3", "note": "Für eine Naturzug-Abgasanlage ausgelegt." },
         { "digit": "4" }
       ],
@@ -229,7 +229,7 @@
           "source": "SBZ 15/2008 zur TRGI 2008"
         },
         {
-          "text": "Mit Strömungssicherung zusätzlich Schutzziel 1 (Anfahren): mindestens 1 m³ Rauminhalt je kW Nennleistung, erweiterbar über einen Ergänzungsraum mit zwei Öffnungen je 150 cm²; sonst zwei ständig offene Öffnungen ins Freie mit je mindestens 75 cm².",
+          "text": "Mit Strömungssicherung zusätzlich Schutzziel 1 (Anfahren): mindestens 1 m³ Rauminhalt je kW Nennleistung, erweiterbar über einen Ergänzungsraum mit zwei Öffnungen je 150 cm². Sonst zwei ständig offene Öffnungen ins Freie mit je mindestens 75 cm².",
           "source": "SBZ 15/2008 zur TRGI 2008; Wikipedia „Gasgerät“"
         }
       ],
@@ -260,7 +260,7 @@
     {
       "code": "B3",
       "name": "Konzentrisch an gemeinsame Abgasanlage",
-      "description": "Raumluftabhängiges Gerät ohne Strömungssicherung, über ein konzentrisches Rohr an eine gemeinsame Naturzug-Abgasanlage angeschlossen. Alle Teile mit Abgas unter Überdruck sind von Verbrennungsluft umspült; die Luft strömt aus dem Raum durch Öffnungen im Rohr.",
+      "description": "Raumluftabhängiges Gerät ohne Strömungssicherung, über ein konzentrisches Rohr an eine gemeinsame Naturzug-Abgasanlage angeschlossen. Alle Teile mit Abgas unter Überdruck sind von Verbrennungsluft umspült. Die Luft strömt aus dem Raum durch Öffnungen im Rohr.",
       "criteria": { "basis": "b", "bConnection": "concentric", "diverter": "no" },
       "fans": [{ "digit": "2" }, { "digit": "3" }],
       "notes": [
@@ -282,7 +282,7 @@
       "criteria": { "basis": "b", "bConnection": "own", "diverter": "yes" },
       "fans": [
         { "digit": "1", "note": "In Mobilheimen (EN 1949) „closed flue“ genannt." },
-        { "digit": "2", "note": "Gebläse vor der Strömungssicherung; für eine Naturzug-Abgasleitung ausgelegt." },
+        { "digit": "2", "note": "Gebläse vor der Strömungssicherung. Für eine Naturzug-Abgasleitung ausgelegt." },
         { "digit": "3", "note": "Für eine Naturzug-Abgasleitung ausgelegt." },
         { "digit": "4" }
       ],
@@ -292,7 +292,7 @@
           "source": "SBZ 15/2008 zur TRGI 2008"
         },
         {
-          "text": "Mit Strömungssicherung zusätzlich Schutzziel 1 (Anfahren): mindestens 1 m³ Rauminhalt je kW Nennleistung, erweiterbar über einen Ergänzungsraum mit zwei Öffnungen je 150 cm²; sonst zwei ständig offene Öffnungen ins Freie mit je mindestens 75 cm².",
+          "text": "Mit Strömungssicherung zusätzlich Schutzziel 1 (Anfahren): mindestens 1 m³ Rauminhalt je kW Nennleistung, erweiterbar über einen Ergänzungsraum mit zwei Öffnungen je 150 cm². Sonst zwei ständig offene Öffnungen ins Freie mit je mindestens 75 cm².",
           "source": "SBZ 15/2008 zur TRGI 2008; Wikipedia „Gasgerät“"
         }
       ],
@@ -324,7 +324,7 @@
       "fans": [{ "digit": "1" }, { "digit": "2" }, { "digit": "3" }],
       "notes": [
         {
-          "text": "Beispiel WOLF: C13x = waagerechte Dachdurchführung durch Schrägdach (Dachgaube bauseits); nicht zulässig für Öl-Geräte.",
+          "text": "Beispiel WOLF: C13x = waagerechte Dachdurchführung durch Schrägdach (Dachgaube bauseits). Nicht zulässig für Öl-Geräte.",
           "source": "WOLF Planungsunterlage Abgassysteme 02/2023, 1.5.7"
         }
       ],
@@ -361,7 +361,7 @@
           "source": "WOLF Planungsunterlage Abgassysteme 02/2023, 1.5.1"
         },
         {
-          "text": "WOLF: Liegt über der Decke nur die Dachkonstruktion und ist eine Feuerwiderstandsdauer vorgeschrieben, die Leitungen bis zur Dachhaut nichtbrennbar mit derselben Feuerwiderstandsdauer verkleiden; sonst in einem Schacht aus nichtbrennbarem, formbeständigem Baustoff oder metallenem Schutzrohr führen.",
+          "text": "WOLF: Liegt über der Decke nur die Dachkonstruktion und ist eine Feuerwiderstandsdauer vorgeschrieben, die Leitungen bis zur Dachhaut nichtbrennbar mit derselben Feuerwiderstandsdauer verkleiden. Sonst in einem Schacht aus nichtbrennbarem, formbeständigem Baustoff oder metallenem Schutzrohr führen.",
           "source": "WOLF Planungsunterlage Abgassysteme 02/2023, 1.5.1"
         },
         {
@@ -379,7 +379,7 @@
       "fans": [{ "digit": "1" }, { "digit": "2" }, { "digit": "3" }],
       "notes": [
         {
-          "text": "Beispiel WOLF: C43x = Anschluss an einen feuchteunempfindlichen Luft-Abgas-Schornstein (LAS), höchstens 3 m Rohrlänge von Mitte Gerätebogen bis Anschluss; Berechnung nach EN 13384 durch den LAS-Hersteller. Im WOLF-Abgasschema als konzentrischer Schacht: Abgas innen, Luft im Ringspalt, Anschluss konzentrisch oben am Gerät.",
+          "text": "Beispiel WOLF: C43x = Anschluss an einen feuchteunempfindlichen Luft-Abgas-Schornstein (LAS), höchstens 3 m Rohrlänge von Mitte Gerätebogen bis Anschluss. Berechnung nach EN 13384 durch den LAS-Hersteller. Im WOLF-Abgasschema als konzentrischer Schacht: Abgas innen, Luft im Ringspalt, Anschluss konzentrisch oben am Gerät.",
           "source": "WOLF Planungsunterlage Abgassysteme 02/2023, 1.5.7; WOLF-Abgasschema (heima24)"
         }
       ],
@@ -393,7 +393,7 @@
       "fans": [{ "digit": "1" }, { "digit": "2" }, { "digit": "3" }],
       "notes": [
         {
-          "text": "Beispiele WOLF: C53 = Abgasleitung im Schacht und Zuluftleitung durch die Außenwand; C53x auch als Abgasleitung an der Fassade mit Luftansaugung über eine Außenwandkonsole.",
+          "text": "Beispiele WOLF: C53 = Abgasleitung im Schacht und Zuluftleitung durch die Außenwand. C53x auch als Abgasleitung an der Fassade mit Luftansaugung über eine Außenwandkonsole.",
           "source": "WOLF Planungsunterlage Abgassysteme 02/2023, 1.5.7"
         }
       ],
@@ -421,7 +421,7 @@
       ],
       "germany": {
         "status": "exceptionOnly",
-        "text": "In Deutschland nicht gebräuchlich, keine Aufstellregeln; entspricht nicht der Musterfeuerungsverordnung. Höchstens als baurechtliche Ausnahme mit zusätzlichen Auflagen.",
+        "text": "In Deutschland nicht gebräuchlich, keine Aufstellregeln. Entspricht nicht der Musterfeuerungsverordnung. Höchstens als baurechtliche Ausnahme mit zusätzlichen Auflagen.",
         "source": "SBZ-Monteur „Erklär mal: Gasgerätearten“ (16.09.2010) zur TRGI 2008; Wikipedia „Gasgerät“"
       },
       "source": "DIN EN 1749:2020, 4.4"
@@ -438,7 +438,7 @@
       ],
       "notes": [
         {
-          "text": "Beispiel WOLF: C83x = konzentrischer Anschluss an feuchteunempfindlichen Abgasschornstein, Verbrennungsluft durch die Außenwand; Berechnung nach EN 13384 durch den LAS-Hersteller.",
+          "text": "Beispiel WOLF: C83x = konzentrischer Anschluss an feuchteunempfindlichen Abgasschornstein, Verbrennungsluft durch die Außenwand. Berechnung nach EN 13384 durch den LAS-Hersteller.",
           "source": "WOLF Planungsunterlage Abgassysteme 02/2023, 1.5.7"
         }
       ],
@@ -447,7 +447,7 @@
     {
       "code": "C9",
       "name": "Abgasleitung im vorhandenen Schacht",
-      "description": "Raumluftunabhängiges Gerät mit Abgasleitung zu einer senkrechten Mündung; die Luft kommt ganz oder teilweise durch einen vorhandenen senkrechten Schacht im Gebäude, z. B. einen ehemaligen Schornstein.",
+      "description": "Raumluftunabhängiges Gerät mit Abgasleitung zu einer senkrechten Mündung. Die Luft kommt ganz oder teilweise durch einen vorhandenen senkrechten Schacht im Gebäude, z. B. einen ehemaligen Schornstein.",
       "criteria": { "basis": "c", "cFlue": "vertical", "cAir": "existingShaft" },
       "fans": [{ "digit": "1" }, { "digit": "2" }, { "digit": "3" }],
       "notes": [
@@ -456,7 +456,7 @@
           "source": "DIN EN 1749:2020, 4.4, Fußnote 11"
         },
         {
-          "text": "WOLF: Schacht, an dem vorher Öl- oder Festbrennstoffkessel hingen, vom Schornsteinfeger staubfrei reinigen lassen (sonst Geruch im Aufstellraum); geht das nicht, getrennte Zuluft einsetzen.",
+          "text": "WOLF: Schacht, an dem vorher Öl- oder Festbrennstoffkessel hingen, vom Schornsteinfeger staubfrei reinigen lassen (sonst Geruch im Aufstellraum). Geht das nicht, getrennte Zuluft einsetzen.",
           "source": "WOLF Planungsunterlage Abgassysteme 02/2023, 1.5.1"
         }
       ],
@@ -473,12 +473,12 @@
     {
       "code": "C(11)",
       "name": "Modulgerät mit gemeinsamem Luft-Abgas-System",
-      "description": "Gerät aus zwei oder mehr gleichen Modulen mit gemeinsamer Abgasleitung und gemeinsamer Luftleitung zu einer Mündung (konzentrisch oder nah beieinander); ein Lufteinlass, ein Abgasauslass. In der Abgasleitung kann der Druck höher sein als in der Luftleitung.",
+      "description": "Gerät aus zwei oder mehr gleichen Modulen mit gemeinsamer Abgasleitung und gemeinsamer Luftleitung zu einer Mündung (konzentrisch oder nah beieinander). Ein Lufteinlass, ein Abgasauslass. In der Abgasleitung kann der Druck höher sein als in der Luftleitung.",
       "criteria": { "basis": "c", "cFlue": "modules", "cAir": "sameTerminal" },
       "fans": [{ "digit": "2" }, { "digit": "3" }],
       "notes": [
         {
-          "text": "Gilt als ein Gerät; jedes Modul arbeitet eigenständig mit Wärmetauscher, Brenner, Regel- und Sicherheitseinrichtungen. Geprüft und zertifiziert wie C1, C3 und C5.",
+          "text": "Gilt als ein Gerät. Jedes Modul arbeitet eigenständig mit Wärmetauscher, Brenner, Regel- und Sicherheitseinrichtungen. Geprüft und zertifiziert wie C1, C3 und C5.",
           "source": "DIN EN 1749:2020, 4.4"
         }
       ],
@@ -495,12 +495,12 @@
     {
       "code": "C(13)",
       "name": "Modulgerät, Luft je Modul von außen",
-      "description": "Gerät aus zwei oder mehr gleichen Modulen mit gemeinsamer Abgasleitung; jedes Modul hat eine eigene Luftleitung zu seiner Mündung. In der Abgasleitung kann der Druck höher sein als in den Luftleitungen.",
+      "description": "Gerät aus zwei oder mehr gleichen Modulen mit gemeinsamer Abgasleitung. Jedes Modul hat eine eigene Luftleitung zu seiner Mündung. In der Abgasleitung kann der Druck höher sein als in den Luftleitungen.",
       "criteria": { "basis": "c", "cFlue": "modules", "cAir": "ownDuct" },
       "fans": [{ "digit": "2" }, { "digit": "3" }],
       "notes": [
         {
-          "text": "Gilt als ein Gerät; jedes Modul arbeitet eigenständig mit Wärmetauscher, Brenner, Regel- und Sicherheitseinrichtungen. Geprüft und zertifiziert wie C1, C3 und C5.",
+          "text": "Gilt als ein Gerät. Jedes Modul arbeitet eigenständig mit Wärmetauscher, Brenner, Regel- und Sicherheitseinrichtungen. Geprüft und zertifiziert wie C1, C3 und C5.",
           "source": "DIN EN 1749:2020, 4.4"
         }
       ],
@@ -509,12 +509,12 @@
     {
       "code": "C(14)",
       "name": "Modulgerät, Luft aus vorhandenem Schacht",
-      "description": "Gerät aus zwei oder mehr gleichen Modulen mit gemeinsamer Abgasleitung; die Luft kommt über die Luftleitungen der Module aus einem gemeinsamen senkrechten Luftschacht, der ganz oder teilweise ein vorhandener Schacht ist (z. B. ehemaliger Schornstein). Ein Lufteinlass, ein Abgasauslass.",
+      "description": "Gerät aus zwei oder mehr gleichen Modulen mit gemeinsamer Abgasleitung. Die Luft kommt über die Luftleitungen der Module aus einem gemeinsamen senkrechten Luftschacht, der ganz oder teilweise ein vorhandener Schacht ist (z. B. ehemaliger Schornstein). Ein Lufteinlass, ein Abgasauslass.",
       "criteria": { "basis": "c", "cFlue": "modules", "cAir": "existingCommonShaft" },
       "fans": [{ "digit": "2" }, { "digit": "3" }],
       "notes": [
         {
-          "text": "Gilt als ein Gerät; jedes Modul arbeitet eigenständig. Geprüft und zertifiziert wie C1, C3 und C5. Der Luftschacht gehört zum Gebäude.",
+          "text": "Gilt als ein Gerät. Jedes Modul arbeitet eigenständig. Geprüft und zertifiziert wie C1, C3 und C5. Der Luftschacht gehört zum Gebäude.",
           "source": "DIN EN 1749:2020, 4.4"
         }
       ],
@@ -523,7 +523,7 @@
     {
       "code": "C(15)",
       "name": "Abgasleitung über Dach, Luft aus gemeinsamem Schacht",
-      "description": "Raumluftunabhängiges Gerät mit Abgasleitung zu einer senkrechten Mündung; die Luft kommt aus einem vorhandenen gemeinsamen senkrechten Luftschacht im Gebäude, z. B. einem ehemaligen Schornstein.",
+      "description": "Raumluftunabhängiges Gerät mit Abgasleitung zu einer senkrechten Mündung. Die Luft kommt aus einem vorhandenen gemeinsamen senkrechten Luftschacht im Gebäude, z. B. einem ehemaligen Schornstein.",
       "criteria": { "basis": "c", "cFlue": "vertical", "cAir": "existingCommonShaft" },
       "fans": [{ "digit": "1" }, { "digit": "2" }, { "digit": "3" }],
       "notes": [
@@ -585,7 +585,7 @@
   ],
   "regulations": {
     "title": "Allgemeine Abgasvorschriften",
-    "intro": "Nach der Feuerungsverordnung des Landes (hier Bayern, FeuV vom 11.11.2007, gültig bis 31.12.2028; die Länder-FeuVO folgen der Muster-Feuerungsverordnung, Abweichungen möglich). Gilt zusätzlich zu TRGI und Herstellerangaben.",
+    "intro": "Nach der Feuerungsverordnung des Landes (hier Bayern, FeuV vom 11.11.2007, gültig bis 31.12.2028, die Länder-FeuVO folgen der Muster-Feuerungsverordnung, Abweichungen möglich). Gilt zusätzlich zu TRGI und Herstellerangaben.",
     "items": [
       {
         "heading": "Mündung über Dach",
@@ -614,7 +614,7 @@
       },
       {
         "heading": "Abgas durch die Außenwand",
-        "text": "Nur bei raumluftunabhängigen Gasfeuerstätten und nur wenn alle drei Bedingungen erfüllt sind: Ableitung über Dach nicht oder nur mit unverhältnismäßig hohem Aufwand möglich; Nennleistung höchstens 11 kW zur Raumheizung bzw. 28 kW zur Warmwasserbereitung; keine Gefahren oder unzumutbaren Belästigungen.",
+        "text": "Nur bei raumluftunabhängigen Gasfeuerstätten und nur wenn alle drei Bedingungen erfüllt sind: Ableitung über Dach nicht oder nur mit unverhältnismäßig hohem Aufwand möglich. Nennleistung höchstens 11 kW zur Raumheizung bzw. 28 kW zur Warmwasserbereitung. Keine Gefahren oder unzumutbaren Belästigungen.",
         "source": "BayFeuV § 9 Abs. 2"
       }
     ]

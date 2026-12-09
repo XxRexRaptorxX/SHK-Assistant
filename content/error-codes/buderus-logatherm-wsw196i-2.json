@@ -12,7 +12,7 @@
     "Bosch CS 7800i LW / LW M 6, 8, 12, 16 (im selben Handbuch)"
   ],
   "controller": "",
-  "validity": "Servicehandbuch (Übersetzung der englischen Fassung vom 15.02.2023), offizieller Download von buderus.de. „code“ ist der Display-Code, „subCode“ der Fehlercode; „--“: in der Tabelle ist kein Display-Code angegeben.",
+  "validity": "Servicehandbuch (Übersetzung der englischen Fassung vom 15.02.2023), offizieller Download von buderus.de. „code“ ist der Display-Code, „subCode“ der Fehlercode. „--“: in der Tabelle ist kein Display-Code angegeben.",
   "documents": [
     {
       "title": "Servicehandbuch CS 7800i LW / LW M, WSW196i.2/186",
@@ -43,7 +43,7 @@
       "causes": [
         {
           "text": "Unterbrechung der EMS-Verbindung",
-          "remedy": "Prüfen, ob das Zubehör für den EMS- Bus (Raumsteuerung, Mischermodul usw.) richtig angeschlossen ist; Auch die Verbindung zwischen dem Display und der Installationsleiterplatte prüfen"
+          "remedy": "Prüfen, ob das Zubehör für den EMS- Bus (Raumsteuerung, Mischermodul usw.) richtig angeschlossen ist. Auch die Verbindung zwischen dem Display und der Installationsleiterplatte prüfen"
         }
       ],
       "remedies": [],
@@ -103,7 +103,7 @@
       "causes": [
         {
           "text": "Falsche Einstellung in der Software. Servicemenü >> Heizen/Kühlen einstellen >> Heizkreis. 1 >> Externer Raumtemperaturfühler, muss immer auf “Nein” eingestellt sein",
-          "remedy": "Unter Servicemenü >> Heizung/Kühlung einstellen >> Heizkreislauf. 1, stellen Sie sicher, dass Ext; Raumtemp; Fühler = Nein, und dass Programmierung = RC100/CR10.. ist; Weitere Informationen finden Sie im Installationshandbuch der Raumfühler"
+          "remedy": "Unter Servicemenü >> Heizung/Kühlung einstellen >> Heizkreislauf. 1, stellen Sie sicher, dass Ext. Raumtemp. Fühler = Nein, und dass Programmierung = RC100/CR10.. ist. Weitere Informationen finden Sie im Installationshandbuch der Raumfühler"
         }
       ],
       "remedies": [],
@@ -116,7 +116,7 @@
       "causes": [
         {
           "text": "Falsche Einstellung in der Bedieneinheit. Servicemenü >> Heizen/Kühlen einstellen >> Heizkreis 2 >> Externer Raumtemperaturfühler, muss immer auf Nein eingestellt sein",
-          "remedy": "Unter Servicemenü >> Heizen/Kühlen einstellen >> Heizkreis 2, stellen Sie sicher, dass Externer Raumtemp; Fühler = Nein, und die Programmierung = RC100/CR10; Weitere Informationen finden Sie im Installationshandbuch der Raumfühler"
+          "remedy": "Unter Servicemenü >> Heizen/Kühlen einstellen >> Heizkreis 2, stellen Sie sicher, dass Externer Raumtemp. Fühler = Nein, und die Programmierung = RC100/CR10. Weitere Informationen finden Sie im Installationshandbuch der Raumfühler"
         }
       ],
       "remedies": [],
@@ -129,7 +129,7 @@
       "causes": [
         {
           "text": "Falsche Einstellung in der Bedieneinheit. Servicemenü >> Heizen/Kühlen einstellen >> Heizkreis 3 >> Externer Raumtemperaturfühler, muss immer auf Nein eingestellt sein",
-          "remedy": "Unter Servicemenü >> Heizen/Kühlen einstellen >> Heizkreis 3, stellen Sie sicher, dass Externer Raumtemp; Fühler = Nein, und die Programmierung = RC100/CR10; Weitere Informationen finden Sie im Installationshandbuch der Raumfühler"
+          "remedy": "Unter Servicemenü >> Heizen/Kühlen einstellen >> Heizkreis 3, stellen Sie sicher, dass Externer Raumtemp. Fühler = Nein, und die Programmierung = RC100/CR10. Weitere Informationen finden Sie im Installationshandbuch der Raumfühler"
         }
       ],
       "remedies": [],
@@ -142,7 +142,7 @@
       "causes": [
         {
           "text": "Falsche Einstellung in der Bedieneinheit. Servicemenü >> Heizen/Kühlen einstellen >> Heizkreis 4 >> Externer Raumtemperaturfühler, muss immer auf Nein eingestellt sein",
-          "remedy": "Unter Servicemenü >> Heizen/Kühlen einstellen >> Heizkreis 3, stellen Sie sicher, dass Externer Raumtemp; Fühler = Nein, und die Programmierung = RC100/CR10; Weitere Informationen finden Sie im Installationshandbuch der Raumfühler"
+          "remedy": "Unter Servicemenü >> Heizen/Kühlen einstellen >> Heizkreis 3, stellen Sie sicher, dass Externer Raumtemp. Fühler = Nein, und die Programmierung = RC100/CR10. Weitere Informationen finden Sie im Installationshandbuch der Raumfühler"
         }
       ],
       "remedies": [],
@@ -211,7 +211,7 @@
         },
         {
           "text": "Kurzschluss im Kabel / defekter Fühler",
-          "remedy": "Anschlusskabel vom Mischermodul abtrennen und den Fühler mit einem Multimeter prüfen; Wenn kurzgeschlossen (0 Ohm) oder Unterbrechung (unendlicher Widerstand), Fühler ersetzen"
+          "remedy": "Anschlusskabel vom Mischermodul abtrennen und den Fühler mit einem Multimeter prüfen. Wenn kurzgeschlossen (0 Ohm) oder Unterbrechung (unendlicher Widerstand), Fühler ersetzen"
         }
       ],
       "remedies": [],
@@ -228,7 +228,7 @@
         },
         {
           "text": "Kurzschluss im Kabel / defekter Fühler",
-          "remedy": "Kabel vom Mischermodul abklemmen und den Fühler mit einem Multimeter prüfen; Wenn kurzgeschlossen (0 Ohm) oder Unterbrechung unendlicher Widerstand), Fühler ersetzen"
+          "remedy": "Kabel vom Mischermodul abklemmen und den Fühler mit einem Multimeter prüfen. Wenn kurzgeschlossen (0 Ohm) oder Unterbrechung unendlicher Widerstand), Fühler ersetzen"
         }
       ],
       "remedies": [],
@@ -245,7 +245,7 @@
         },
         {
           "text": "Kurzschluss im Kabel / defekter Fühler",
-          "remedy": "Kabel vom Mischermodul abklemmen und den Fühler mit einem Multimeter prüfen; Wenn kurzgeschlossen (0 Ohm) oder Unterbrechung (unendlicher Widerstand), Fühler ersetzen"
+          "remedy": "Kabel vom Mischermodul abklemmen und den Fühler mit einem Multimeter prüfen. Wenn kurzgeschlossen (0 Ohm) oder Unterbrechung (unendlicher Widerstand), Fühler ersetzen"
         }
       ],
       "remedies": [],
@@ -262,7 +262,7 @@
         },
         {
           "text": "Kurzschluss im Kabel / defekter Fühler",
-          "remedy": "Kabel vom Mischermodul abklemmen und den Fühler mit einem Multimeter prüfen; Wenn kurzgeschlossen (0 Ohm) oder Unterbrechung (unendlicher Widerstand), Fühler ersetzen"
+          "remedy": "Kabel vom Mischermodul abklemmen und den Fühler mit einem Multimeter prüfen. Wenn kurzgeschlossen (0 Ohm) oder Unterbrechung (unendlicher Widerstand), Fühler ersetzen"
         }
       ],
       "remedies": [],
@@ -379,7 +379,7 @@
       "causes": [
         {
           "text": "Der Raumfühler wurde so konfiguriert, dass er den Heizkreis 1 steuert, der nicht definiert ist",
-          "remedy": "Sicherstellen, dass der Raumfühler auf den richtigen Heizkreis verweist; Alternativ prüfen Sie die Konfiguration für Heizkreis 1"
+          "remedy": "Sicherstellen, dass der Raumfühler auf den richtigen Heizkreis verweist. Alternativ prüfen Sie die Konfiguration für Heizkreis 1"
         }
       ],
       "remedies": [],
@@ -392,7 +392,7 @@
       "causes": [
         {
           "text": "Der Raumfühler wurde so konfiguriert, dass er den Heizkreis 2 steuert, der nicht definiert ist",
-          "remedy": "Sicherstellen, dass der Raumfühler auf den richtigen Heizkreis verweist; Alternativ prüfen Sie die Konfiguration für Heizkreis 2"
+          "remedy": "Sicherstellen, dass der Raumfühler auf den richtigen Heizkreis verweist. Alternativ prüfen Sie die Konfiguration für Heizkreis 2"
         }
       ],
       "remedies": [],
@@ -405,7 +405,7 @@
       "causes": [
         {
           "text": "Der Raumfühler wurde so konfiguriert, dass er den Heizkreis 3 steuert, der nicht definiert ist",
-          "remedy": "Sicherstellen, dass der Raumfühler auf den richtigen Heizkreis verweist; Alternativ prüfen Sie die Konfiguration für Heizkreis 3"
+          "remedy": "Sicherstellen, dass der Raumfühler auf den richtigen Heizkreis verweist. Alternativ prüfen Sie die Konfiguration für Heizkreis 3"
         }
       ],
       "remedies": [],
@@ -418,7 +418,7 @@
       "causes": [
         {
           "text": "Der Raumfühler wurde so konfiguriert, dass er den Heizkreis 4 steuert, der nicht definiert ist",
-          "remedy": "Sicherstellen, dass der Raumfühler auf den richtigen Heizkreis verweist; Alternativ prüfen Sie die Konfiguration für Heizkreis 4"
+          "remedy": "Sicherstellen, dass der Raumfühler auf den richtigen Heizkreis verweist. Alternativ prüfen Sie die Konfiguration für Heizkreis 4"
         }
       ],
       "remedies": [],
@@ -431,7 +431,7 @@
       "causes": [
         {
           "text": "Falsche Konfiguration des externen Raumfühlers. (Dies führt auch zu Alarm 1051.)",
-          "remedy": "Sich, dass die Einstellung Servicemenü >> Heizung/Kühlung einstellen >> Heizkreis 1 >> Ext vergewissern; Raumtemp; Fühler = Nr"
+          "remedy": "Sich, dass die Einstellung Servicemenü >> Heizung/Kühlung einstellen >> Heizkreis 1 >> Ext vergewissern. Raumtemp. Fühler = Nr"
         },
         {
           "text": "Raumfühler defekt",
@@ -448,7 +448,7 @@
       "causes": [
         {
           "text": "Falsche Konfiguration des externen Raumfühlers. (Dies führt auch zu Alarm 1052.)",
-          "remedy": "Sich, dass die Einstellung Servicemenü >> Heizung/Kühlung einstellen >> Heizkreis 2 >> Ext vergewissern; Raumtemp; Fühler = Nr"
+          "remedy": "Sich, dass die Einstellung Servicemenü >> Heizung/Kühlung einstellen >> Heizkreis 2 >> Ext vergewissern. Raumtemp. Fühler = Nr"
         },
         {
           "text": "Raumfühler defekt",
@@ -465,7 +465,7 @@
       "causes": [
         {
           "text": "Falsche Konfiguration des externen Raumfühlers. (Dies führt auch zu Alarm 1053.)",
-          "remedy": "Sich, dass die Einstellung Servicemenü >> Heizung/Kühlung einstellen >> Heizkreis 3 >> Ext vergewissern; Raumtemp; Fühler = Nr"
+          "remedy": "Sich, dass die Einstellung Servicemenü >> Heizung/Kühlung einstellen >> Heizkreis 3 >> Ext vergewissern. Raumtemp. Fühler = Nr"
         },
         {
           "text": "Raumfühler defekt",
@@ -482,7 +482,7 @@
       "causes": [
         {
           "text": "Falsche Konfiguration des externen Raumfühlers. (Dies führt auch zu Alarm 1051.)",
-          "remedy": "Sich, dass die Einstellung Servicemenü >> Heizung/Kühlung einstellen >> Heizkreis 4 >> Ext vergewissern; Raumtemp; Fühler = Nr"
+          "remedy": "Sich, dass die Einstellung Servicemenü >> Heizung/Kühlung einstellen >> Heizkreis 4 >> Ext vergewissern. Raumtemp. Fühler = Nr"
         },
         {
           "text": "Raumfühler defekt",
@@ -649,7 +649,7 @@
         },
         {
           "text": "Der Abstand zum Raumfühler ist zu groß",
-          "remedy": "Platzierung des Funk- Raumfühlers zu optimieren versuchen; Zunächst in der Nähe des Reglers, um die Funktion zu überprüfen platzieren; Wenn in dieser Situation keine Verbindung hergestellt werden kann, ist der Raumfühler eventuell defekt und muss ersetzt werden"
+          "remedy": "Platzierung des Funk- Raumfühlers zu optimieren versuchen. Zunächst in der Nähe des Reglers, um die Funktion zu überprüfen platzieren. Wenn in dieser Situation keine Verbindung hergestellt werden kann, ist der Raumfühler eventuell defekt und muss ersetzt werden"
         }
       ],
       "remedies": [],
@@ -699,7 +699,7 @@
         },
         {
           "text": "Der Wert des Außenfühlers T1 liegt außerhalb des Bereichs (> 179 kOhm oder < 824 Ohm)",
-          "remedy": "Widerstand des Temperaturfühlerss messen; Wenn der Wert außerhalb des Bereichs liegt, kann das Signalkabel einen Bruch oder Kurzschluss aufweisen; Signalkabel oder den Fühler T1 ggf. ersetzen"
+          "remedy": "Widerstand des Temperaturfühlerss messen. Wenn der Wert außerhalb des Bereichs liegt, kann das Signalkabel einen Bruch oder Kurzschluss aufweisen. Signalkabel oder den Fühler T1 ggf. ersetzen"
         },
         {
           "text": "Installationsleiterplatte defekt",
@@ -749,7 +749,7 @@
         },
         {
           "text": "Der Wert des T0-Vorlauffühlers liegt außerhalb des Bereichs (> 15 kOhm oder < 300 Ohm)",
-          "remedy": "Widerstand des Temperaturfühlers messen; Wenn der Wert außerhalb des Bereichs liegt, kann das Signalkabel einen Bruch oder Kurzschluss haben; Signalkabel oder den Fühler T0, falls erforderlich ersetzen"
+          "remedy": "Widerstand des Temperaturfühlers messen. Wenn der Wert außerhalb des Bereichs liegt, kann das Signalkabel einen Bruch oder Kurzschluss haben. Signalkabel oder den Fühler T0, falls erforderlich ersetzen"
         },
         {
           "text": "Defekte Installationsleiterplatte",
@@ -771,7 +771,7 @@
         },
         {
           "text": "Wärmeträgerausgangsfühler TC1/Signalkabel offener Stromkreis",
-          "remedy": "Bei von der Installationsleiterplatte getrenntem TC1 den gemessenen Widerstandswert mit der Fühlertabelle in der Installationsanleitung vergleichen; Reparieren Sie das Fühlerkabel oder ersetzen Sie den Fühler, falls erforderlich"
+          "remedy": "Bei von der Installationsleiterplatte getrenntem TC1 den gemessenen Widerstandswert mit der Fühlertabelle in der Installationsanleitung vergleichen. Reparieren Sie das Fühlerkabel oder ersetzen Sie den Fühler, falls erforderlich"
         },
         {
           "text": "Defekte Installationsleiterplatte",
@@ -789,7 +789,7 @@
       "causes": [
         {
           "text": "Wärmeträger Austrittsfühler TC1/ Signalkabel kurzgeschlossen",
-          "remedy": "Bei von der Installationsleiterplatte getrenntem TC1 den gemessenen Widerstandswert mit der Fühlertabelle in der Installationsanleitung vergleichen; Reparieren Sie das Fühlerkabel oder ersetzen Sie den Fühler, falls erforderlich"
+          "remedy": "Bei von der Installationsleiterplatte getrenntem TC1 den gemessenen Widerstandswert mit der Fühlertabelle in der Installationsanleitung vergleichen. Reparieren Sie das Fühlerkabel oder ersetzen Sie den Fühler, falls erforderlich"
         },
         {
           "text": "Defekte Installationsleiterplatte",
@@ -825,7 +825,7 @@
         },
         {
           "text": "Wärmeträgerrücklauffühler TC0/ Signalkabel defekt",
-          "remedy": "Bei von der Installationsleiterplatte getrenntem Fühler den Ohm-Wert messen und mit dem Tabellenwert in der Installationsanleitung vergleichen; Reparieren Sie das Kabel oder ersetzen Sie den Fühler, falls erforderlich"
+          "remedy": "Bei von der Installationsleiterplatte getrenntem Fühler den Ohm-Wert messen und mit dem Tabellenwert in der Installationsanleitung vergleichen. Reparieren Sie das Kabel oder ersetzen Sie den Fühler, falls erforderlich"
         },
         {
           "text": "Defekte Installationsleiterplatte",
@@ -843,7 +843,7 @@
       "causes": [
         {
           "text": "Wärmeträgerrücklauffühler TC0/ Signalkabel kurzgeschlossen",
-          "remedy": "Bei von der Installationsleiterplatte getrenntem TC0 den gemessenen Widerstandswert mit der Fühlertabelle in der Installationsanleitung vergleichen; Reparieren Sie das Fühlerkabel oder ersetzen Sie den Fühler, falls erforderlich"
+          "remedy": "Bei von der Installationsleiterplatte getrenntem TC0 den gemessenen Widerstandswert mit der Fühlertabelle in der Installationsanleitung vergleichen. Reparieren Sie das Fühlerkabel oder ersetzen Sie den Fühler, falls erforderlich"
         },
         {
           "text": "Defekte Installationsleiterplatte",
@@ -879,7 +879,7 @@
         },
         {
           "text": "Defekter Fühler oder gebrochenes Signalkabel",
-          "remedy": "Bei vom Poolmodul getrenntem Fühler „TC1“ den Widerstand messen und mit der Fühlertabelle vergleichen; Reparieren Sie das Kabel oder ersetzen Sie den Fühler, falls erforderlich"
+          "remedy": "Bei vom Poolmodul getrenntem Fühler „TC1“ den Widerstand messen und mit der Fühlertabelle vergleichen. Reparieren Sie das Kabel oder ersetzen Sie den Fühler, falls erforderlich"
         },
         {
           "text": "Defektes Poolmodul",
@@ -901,7 +901,7 @@
         },
         {
           "text": "Pooltemperaturfühler TP1/ Signalkabel kurzgeschlossen",
-          "remedy": "Bei vom Poolmodul getrenntem Fühler TC1 den Widerstand messen und mit der Fühlertabelle vergleichen; Reparieren Sie das Kabel oder ersetzen Sie den Fühler, falls erforderlich"
+          "remedy": "Bei vom Poolmodul getrenntem Fühler TC1 den Widerstand messen und mit der Fühlertabelle vergleichen. Reparieren Sie das Kabel oder ersetzen Sie den Fühler, falls erforderlich"
         },
         {
           "text": "Poolmodul defelkt",
@@ -937,7 +937,7 @@
         },
         {
           "text": "Fühler TW1 oder Signalkabel defekt",
-          "remedy": "Bei von der Installationsleiterplatte getrenntem TW1 Fühler den Widerstand messen und mit der Fühlertabelle in der Installationsanleitung vergleichen; Reparieren Sie das Kabel oder ersetzen Sie den Fühler, falls erforderlich"
+          "remedy": "Bei von der Installationsleiterplatte getrenntem TW1 Fühler den Widerstand messen und mit der Fühlertabelle in der Installationsanleitung vergleichen. Reparieren Sie das Kabel oder ersetzen Sie den Fühler, falls erforderlich"
         },
         {
           "text": "Installationsleiterplatte defekt",
@@ -955,7 +955,7 @@
       "causes": [
         {
           "text": "Warmwasserfühler TW1/ Signalkabel kurzgeschlossen",
-          "remedy": "Bei abgezogenem Fühler von der Installationsleiterplatte den Widerstand messen und mit der Fühlertabelle in der Installationsanleitung vergleichen; Kabel reparieren oder Fühler ersetzen, falls erforderlich"
+          "remedy": "Bei abgezogenem Fühler von der Installationsleiterplatte den Widerstand messen und mit der Fühlertabelle in der Installationsanleitung vergleichen. Kabel reparieren oder Fühler ersetzen, falls erforderlich"
         },
         {
           "text": "Installationsleiterplatte defekt",
@@ -991,7 +991,7 @@
         },
         {
           "text": "Fühler TK1 oder Signalkabel ist defekt",
-          "remedy": "Bei vom Anschluss abgezogenem Fühler den Widerstand messen und mit der Fühlertabelle in der Installationsanleitung vergleichen; Reparieren Sie das Kabel oder ersetzen Sie den Fühler, falls erforderlich"
+          "remedy": "Bei vom Anschluss abgezogenem Fühler den Widerstand messen und mit der Fühlertabelle in der Installationsanleitung vergleichen. Reparieren Sie das Kabel oder ersetzen Sie den Fühler, falls erforderlich"
         }
       ],
       "remedies": [],
@@ -1005,7 +1005,7 @@
       "causes": [
         {
           "text": "Fühler TK1 oder Signalkabel ist kurzgeschlossen",
-          "remedy": "Bei von der Installationsleiterplatte getrenntem Fühler den Widerstand messen und mit der Fühlertabelle in der Installationsanleitung vergleichen; Reparieren Sie das Kabel oder ersetzen Sie den Fühler, falls erforderlich"
+          "remedy": "Bei von der Installationsleiterplatte getrenntem Fühler den Widerstand messen und mit der Fühlertabelle in der Installationsanleitung vergleichen. Reparieren Sie das Kabel oder ersetzen Sie den Fühler, falls erforderlich"
         }
       ],
       "remedies": [],
@@ -1041,7 +1041,7 @@
         },
         {
           "text": "Fühler TK1 oder Signalkabel ist defekt",
-          "remedy": "Bei von der Installationsleiterplatte getrenntem Fühler den Widerstand messen und mit der Fühlertabelle in der Installationsanleitung vergleichen; Reparieren Sie das Kabel oder ersetzen Sie den Fühler, falls erforderlich"
+          "remedy": "Bei von der Installationsleiterplatte getrenntem Fühler den Widerstand messen und mit der Fühlertabelle in der Installationsanleitung vergleichen. Reparieren Sie das Kabel oder ersetzen Sie den Fühler, falls erforderlich"
         }
       ],
       "remedies": [],
@@ -1055,7 +1055,7 @@
       "causes": [
         {
           "text": "Fühler TK2 oder Signalkabel ist kurzgeschlossen",
-          "remedy": "Bei von der Installationsleiterplatte getrenntem Fühler den Widerstand messen und mit der Fühlertabelle in der Installationsanleitung vergleichen; Reparieren Sie das Kabel oder ersetzen Sie den Fühler, falls erforderlich"
+          "remedy": "Bei von der Installationsleiterplatte getrenntem Fühler den Widerstand messen und mit der Fühlertabelle in der Installationsanleitung vergleichen. Reparieren Sie das Kabel oder ersetzen Sie den Fühler, falls erforderlich"
         }
       ],
       "remedies": [],
@@ -1115,7 +1115,7 @@
         },
         {
           "text": "Schütz der elektrischen Heizung bleibt geschlossen",
-          "remedy": "Stufen einzeln schalten, Steuer- und Ausgangsspannung je Schütz messen; Schütz ersetzen, wenn es ohne Steuerspannung aktiv ist; bleibt die Steuerspannung immer 0 V oder immer 230 V: Installationsleiterplatte tauschen"
+          "remedy": "Stufen einzeln schalten, Steuer- und Ausgangsspannung je Schütz messen. Schütz ersetzen, wenn es ohne Steuerspannung aktiv ist. Bleibt die Steuerspannung immer 0 V oder immer 230 V: Installationsleiterplatte tauschen"
         }
       ],
       "remedies": [],
@@ -1129,7 +1129,7 @@
       "causes": [
         {
           "text": "Schlechte Zirkulation im Wärmeträger/ Heizsystem",
-          "remedy": "Filter am Rücklaufrohr prüfen und reinigen; Einstellventile und Thermostate für die Heizungsanlage prüfen"
+          "remedy": "Filter am Rücklaufrohr prüfen und reinigen. Einstellventile und Thermostate für die Heizungsanlage prüfen"
         }
       ],
       "remedies": [],
@@ -1175,11 +1175,11 @@
         },
         {
           "text": "Schlechte Zirkulation im Wärmeübertragungssystem/ Heizungssystem. Eventuell zusätzliche Rückschlagventile in der Anlage vorhanden",
-          "remedy": "Einstellventile/ Thermostate für die Heizungsanlage prüfen; Auf ausreichenden Durchfluss achten; Rückschlagventile entfernen"
+          "remedy": "Einstellventile/ Thermostate für die Heizungsanlage prüfen. Auf ausreichenden Durchfluss achten. Rückschlagventile entfernen"
         },
         {
           "text": "Fühler TC1 defekt",
-          "remedy": "Bei von der Installationsleiterplatte getrenntem TC1 dessen Messwert mit der Fühlertabelle in der Installationsanleitung vergleichen; TC1-Fühler, falls erforderlich ersetzen"
+          "remedy": "Bei von der Installationsleiterplatte getrenntem TC1 dessen Messwert mit der Fühlertabelle in der Installationsanleitung vergleichen. TC1-Fühler, falls erforderlich ersetzen"
         }
       ],
       "remedies": [],
@@ -1193,11 +1193,11 @@
       "causes": [
         {
           "text": "Niedriger Systemdruck. Luft im Heizsystem",
-          "remedy": "Heizungsanlage gemäß den Anweisungen der Installationsanleitung entlüften; Heizungsanlage neu befüllen"
+          "remedy": "Heizungsanlage gemäß den Anweisungen der Installationsanleitung entlüften. Heizungsanlage neu befüllen"
         },
         {
           "text": "Geringer Durchfluss im Heizungssystem",
-          "remedy": "Filter am Rücklaufrohr reinigen; Einstellventile und Thermostate für die Heizungsanlage prüfen"
+          "remedy": "Filter am Rücklaufrohr reinigen. Einstellventile und Thermostate für die Heizungsanlage prüfen"
         },
         {
           "text": "Fühler T0 defekt",
@@ -1205,7 +1205,7 @@
         },
         {
           "text": "Die Anlage bleibt im Heizbetrieb, das Umschaltventil hat bei Anforderung nicht auf Warmwasserbetrieb umgeschaltet",
-          "remedy": "Betreiben Sie das 3-Wege-Ventil im Handbetrieb und prüfen Sie, ob im Warmwasserbetrieb 230 V an Klemme 53 (VW1) anliegen; Wenn dies der Fall ist, aber das Ventil nicht schaltet, den Motor/ das Kabel für das Umschaltventil austauschen; Wenn im Warmwasserbetrieb keine Spannung anliegt: Installationsleiterplatte austauschen"
+          "remedy": "Betreiben Sie das 3-Wege-Ventil im Handbetrieb und prüfen Sie, ob im Warmwasserbetrieb 230 V an Klemme 53 (VW1) anliegen. Wenn dies der Fall ist, aber das Ventil nicht schaltet, den Motor/ das Kabel für das Umschaltventil austauschen. Wenn im Warmwasserbetrieb keine Spannung anliegt: Installationsleiterplatte austauschen"
         }
       ],
       "remedies": [],
@@ -1245,7 +1245,7 @@
       "causes": [
         {
           "text": "Leckage oder unzureichend gefüllter Kälteträger.- Solekreislauf. Ausdehnungsgefäß im Solekreislauf falsch positioniert",
-          "remedy": "Auf Leckagen prüfen; Kälteträger.- Solekreislauf auffüllen; Der empfohlene Druck beträgt 2,5-3,0 bar; Richtige Position des Ausdehnungsgefäßes in der Saugseite prüfen; Der Drucksensor ist direkt vor der Umwälzpumpe in Strömungsrichtung montiert; Wenn die Pumpe anläuft, kann es zu einem kurzen Druckabfall kommen, der das Öffnen der Schutzvorrichtung bewirkt; Aus diesem Grund ist es ratsam, den Druck > 2,5 bar zu halten"
+          "remedy": "Auf Leckagen prüfen. Kälteträger.- Solekreislauf auffüllen. Der empfohlene Druck beträgt 2,5-3,0 bar. Richtige Position des Ausdehnungsgefäßes in der Saugseite prüfen. Der Drucksensor ist direkt vor der Umwälzpumpe in Strömungsrichtung montiert. Wenn die Pumpe anläuft, kann es zu einem kurzen Druckabfall kommen, der das Öffnen der Schutzvorrichtung bewirkt. Aus diesem Grund ist es ratsam, den Druck > 2,5 bar zu halten"
         },
         {
           "text": "Unterbrochener Stromkreis am Eingang \"I15\" (werkseitig montierter Druckwächter) oder am gewählten externen Eingang (externer Druckwächter)",
@@ -1267,7 +1267,7 @@
         },
         {
           "text": "Die Heizleistung des Zuheizers ist im Verhältnis zur Warmwassermenge zu niedrig eingestellt",
-          "remedy": "Wenn die Absicherung erfordert, dass das Heizgerät mit begrenzter Leistung läuft: Eventuell eine längere Zeit für die thermische Desinfektion einplanen müssen; Die Zeit kann unter [Servicemenü >> Warmwasser >> Maximale Zeit] eingestellt werden"
+          "remedy": "Wenn die Absicherung erfordert, dass das Heizgerät mit begrenzter Leistung läuft: Eventuell eine längere Zeit für die thermische Desinfektion einplanen müssen. Die Zeit kann unter [Servicemenü >> Warmwasser >> Maximale Zeit] eingestellt werden"
         },
         {
           "text": "Der Warmwasserfühler ist falsch platziert oder hat keinen guten Kontakt zur Temperaturerfassung",
@@ -1283,7 +1283,7 @@
         },
         {
           "text": "Falscher Messwert vom Temperaturfühler TW1",
-          "remedy": "Bei vom Installationsleiterplatte abgeklemmtem Fühler den Widerstand messen und mit dem Tabellenwert in der Installationsanleitung vergleichen; Ihn, wenn nötig ersetzen"
+          "remedy": "Bei vom Installationsleiterplatte abgeklemmtem Fühler den Widerstand messen und mit dem Tabellenwert in der Installationsanleitung vergleichen. Ihn, wenn nötig ersetzen"
         },
         {
           "text": "Vertauschte Rohrleitungen im Warmwasser-System",
@@ -1301,11 +1301,11 @@
       "causes": [
         {
           "text": "Defekter Fühler (T0, TC1, TC0)",
-          "remedy": "Verschiedenen Fühler überprüfen; Ohm-Werte mit den Angaben in der Installationsanleitung vergleichen; Fühler, falls erforderlich ersetzen"
+          "remedy": "Verschiedenen Fühler überprüfen. Ohm-Werte mit den Angaben in der Installationsanleitung vergleichen. Fühler, falls erforderlich ersetzen"
         },
         {
           "text": "Spannungsversorgung (230 V) zu Umwälzpumpe PC0 nicht vorhanden",
-          "remedy": "Prüfen, ob an der Klemme PC0 (51, N) auf der Installationsleiterplatte 230V anliegen; Wenn nicht: Auch prüfen, ob die Sicherung auf der Installationsleiterplatte in Ordnung ist"
+          "remedy": "Prüfen, ob an der Klemme PC0 (51, N) auf der Installationsleiterplatte 230V anliegen. Wenn nicht: Auch prüfen, ob die Sicherung auf der Installationsleiterplatte in Ordnung ist"
         },
         {
           "text": "Von der Modbus-gesteuerten Pumpe PC0 ist ein anderer Fehler aufgetreten",
@@ -1345,7 +1345,7 @@
         },
         {
           "text": "Installationsleiterplatte fehlerhaft",
-          "remedy": "Die Spannung an der Klemme MD1 (34, 35) auf der Installationsleiterplatte messen, wobei der Feuchtigkeitssensor abgeklemmt ist; Wenn die Spannung < 2,5 V DC liegt, ist die Installationsleiterplatte zu ersetzen"
+          "remedy": "Die Spannung an der Klemme MD1 (34, 35) auf der Installationsleiterplatte messen, wobei der Feuchtigkeitssensor abgeklemmt ist. Wenn die Spannung < 2,5 V DC liegt, ist die Installationsleiterplatte zu ersetzen"
         }
       ],
       "remedies": [],
@@ -1371,11 +1371,11 @@
         },
         {
           "text": "Fühler TC3, TC0 oder T0 fehlerhaft",
-          "remedy": "Temperaturen an den Fühlerpositionen mit einem externen Thermometer messen; Mit den im HMI angezeigten Temperaturen vergleichen; Fühler aus, wenn eine erhebliche Abweichung festgestellt wird tauschen"
+          "remedy": "Temperaturen an den Fühlerpositionen mit einem externen Thermometer messen. Mit den im HMI angezeigten Temperaturen vergleichen. Fühler aus, wenn eine erhebliche Abweichung festgestellt wird tauschen"
         },
         {
           "text": "Umschaltventil VW1 schaltet nicht von Warmwasserbereitung auf Heizung um",
-          "remedy": "Position von VW1 prüfen; A=Warmwasser, B=Heizsystem"
+          "remedy": "Position von VW1 prüfen. A=Warmwasser, B=Heizsystem"
         },
         {
           "text": "Defekte Installationsleiterplatte, fehlerhaftes Steuersignal für Umschaltventil",
@@ -1387,7 +1387,7 @@
         },
         {
           "text": "Defekte Installationsleiterplatte, Versorgungsspannung, 230 V, fehlt an der Umwälzpumpe PC0",
-          "remedy": "Spannung an Klemme 51-N messen; Wenn keine Spannung vorhanden ist, Installationsleiterplatte austauschen"
+          "remedy": "Spannung an Klemme 51-N messen. Wenn keine Spannung vorhanden ist, Installationsleiterplatte austauschen"
         }
       ],
       "remedies": [],
@@ -1415,7 +1415,7 @@
       "causes": [
         {
           "text": "Hohe Umgebungstemperatur oder schlechte Wärmeübertragung zwischen Inverter und Kühlschlange",
-          "remedy": "Bei vereinzeltem Auftreten dieses Fehlercodes wird empfohlen, das Gerät ohne weitere Maßnahmen neu zu starten; Sollte der Fehlercode häufiger auftreten, siehe Fehlercode 5303 für weitere Informationen"
+          "remedy": "Bei vereinzeltem Auftreten dieses Fehlercodes wird empfohlen, das Gerät ohne weitere Maßnahmen neu zu starten. Sollte der Fehlercode häufiger auftreten, siehe Fehlercode 5303 für weitere Informationen"
         }
       ],
       "remedies": [],
@@ -1429,7 +1429,7 @@
       "causes": [
         {
           "text": "Schlechte Wärmeübertragung zur Kühlschlange",
-          "remedy": "Schraubbefestigungen für die Kühlschlange und die Aluminiumkühlplatte prüfen; Kontaktflächen mit Wärmeleitpaste versehen"
+          "remedy": "Schraubbefestigungen für die Kühlschlange und die Aluminiumkühlplatte prüfen. Kontaktflächen mit Wärmeleitpaste versehen"
         },
         {
           "text": "Bei häufigen Alarmen ist der Inverter gegebenenfalls defekt",
@@ -1447,7 +1447,7 @@
       "causes": [
         {
           "text": "Sauggasüberhitzung zu hoch. Die Sauggasüberhitzung wird über TR5 - JR0 berechnet und steuert die Stellung des elektronischen Expansionsventils. Daher sind korrekte Messwerte von diesen Sensoren / Fühern wichtig",
-          "remedy": "Abgelesenen Wert vom Fühler TR5 mit dem Wert des externen Thermometers vergleichen; Manometer an den Kältemittelkreislauf anschließen und den Niederdruck messen; Den Wert der Verdampfungstemperatur mit dem Messwert von JR0 vergleichen"
+          "remedy": "Abgelesenen Wert vom Fühler TR5 mit dem Wert des externen Thermometers vergleichen. Manometer an den Kältemittelkreislauf anschließen und den Niederdruck messen. Den Wert der Verdampfungstemperatur mit dem Messwert von JR0 vergleichen"
         },
         {
           "text": "Wenn weder JR0 noch TR5 defekt sind, könnte eine mögliche Ursache das elektronisch regelnde Expansionsventil sein",
@@ -1465,11 +1465,11 @@
       "causes": [
         {
           "text": "Defekter Heißgastemperaturfühler TR6",
-          "remedy": "Tatsächliche Heißgastemperatur mit einem Thermometer messen; Mit dem von TR6 angezeigten Wert vergleichen"
+          "remedy": "Tatsächliche Heißgastemperatur mit einem Thermometer messen. Mit dem von TR6 angezeigten Wert vergleichen"
         },
         {
           "text": "Sauggasüberhitzung zu hoch. Die Sauggasüberhitzung wird über TR5 - JR0 berechnet und steuert die Stellung des elektronischen Expansionsventils. Es sind daher korrekte Messwerte von diesen Sensoren/ Fühlern notwendig",
-          "remedy": "Abgelesenen Wert vom Fühler TR5 mit dem Wert des externen Thermometers vergleichen; Manometer an den Kältemittelkreislauf anschließen und den Niederdruck messen; Den Wert der Verdampfungstemperatur mit dem Messwert von JR0 vergleichen"
+          "remedy": "Abgelesenen Wert vom Fühler TR5 mit dem Wert des externen Thermometers vergleichen. Manometer an den Kältemittelkreislauf anschließen und den Niederdruck messen. Den Wert der Verdampfungstemperatur mit dem Messwert von JR0 vergleichen"
         },
         {
           "text": "Wenn weder JR0 noch TR5 defekt sind, könnte eine mögliche Ursache das elektronisch regelnde Expansionsventil sein",
@@ -1477,7 +1477,7 @@
         },
         {
           "text": "Kältemittelmangel, entweder unzureichende Befüllung oder Verlust durch Leckage",
-          "remedy": "Nach Leckagen suchen; Diese, falls erforderlich beseitigen; Kältemittelfüllmenge prüfen und Kältekreis gegebenenfalls neu befüllen"
+          "remedy": "Nach Leckagen suchen. Diese, falls erforderlich beseitigen. Kältemittelfüllmenge prüfen und Kältekreis gegebenenfalls neu befüllen"
         }
       ],
       "remedies": [],
@@ -1491,7 +1491,7 @@
       "causes": [
         {
           "text": "Unterbrochener Stromkreis für den Heißgastemperaturfühler TR6",
-          "remedy": "Widerstand des Fühlers TR6 und des Signalkabels prüfen und mit dem Tabellenwert in der Installationsanleitung vergleichen; Die Messung wird bei von der Kältekreisleiterplatte getrenntem Fühler durchgeführt; Falls erforderlich, den Fühler austauschen"
+          "remedy": "Widerstand des Fühlers TR6 und des Signalkabels prüfen und mit dem Tabellenwert in der Installationsanleitung vergleichen. Die Messung wird bei von der Kältekreisleiterplatte getrenntem Fühler durchgeführt. Falls erforderlich, den Fühler austauschen"
         }
       ],
       "remedies": [],
@@ -1505,7 +1505,7 @@
       "causes": [
         {
           "text": "Heißgasfühler TR6 oder Signalkabel ist kurzgeschlossen",
-          "remedy": "Widerstand des Fühlers TR6 und des Signalkabels prüfen und mit dem Tabellenwert in der Installationsanleitung vergleichen; Die Messung erfolgt bei von der Installationsleiterplatte getrenntem Fühler; Falls erforderlich, Signalkabel oder Fühler austauschen"
+          "remedy": "Widerstand des Fühlers TR6 und des Signalkabels prüfen und mit dem Tabellenwert in der Installationsanleitung vergleichen. Die Messung erfolgt bei von der Installationsleiterplatte getrenntem Fühler. Falls erforderlich, Signalkabel oder Fühler austauschen"
         }
       ],
       "remedies": [],
@@ -1563,7 +1563,7 @@
       "causes": [
         {
           "text": "Kurzschluss am Kondensator Austrittsfühler TC3 oder am Signalkabel",
-          "remedy": "Bei von der Installationsleiterplatte getrenntem Fühler den Widerstand von Fühler und Signalkabel messen; Mit den Tabellenwerten in der Installationsanleitung vergleichen; Signalkabel reparieren oder Fühler austauschen"
+          "remedy": "Bei von der Installationsleiterplatte getrenntem Fühler den Widerstand von Fühler und Signalkabel messen. Mit den Tabellenwerten in der Installationsanleitung vergleichen. Signalkabel reparieren oder Fühler austauschen"
         },
         {
           "text": "Defekte Installationsleiterplatte",
@@ -1595,7 +1595,7 @@
       "causes": [
         {
           "text": "Fehlende Versorgungsspannung L3 für 1phasigen Wechselrichter oder L1/L3 für 3phasigen Wechselrichter",
-          "remedy": "Signalweg für die Versorgunsspannung des Wechselrichters überprüfen; Sicherungen der Phasen L1 und L3 überprüfen"
+          "remedy": "Signalweg für die Versorgunsspannung des Wechselrichters überprüfen. Sicherungen der Phasen L1 und L3 überprüfen"
         },
         {
           "text": "Modbus-Störung",
@@ -1613,15 +1613,15 @@
       "causes": [
         {
           "text": "Fehlende Versorgungsspannung L3 bei 1phasigem Wechselrichter oder L1/L3 bei 3phasigem Wechselrichter",
-          "remedy": "Signalweg für die Versorgunsspannung des Wechselrichters überprüfen; Sicherungen der Phasen L1 und L3 überprüfen"
+          "remedy": "Signalweg für die Versorgunsspannung des Wechselrichters überprüfen. Sicherungen der Phasen L1 und L3 überprüfen"
         },
         {
           "text": "Störung des Modbus oder wiederkehrende Unterbrechungen in der Kabelverbindung",
-          "remedy": "Modbus-Kabel/ Verbindungsklemmen zwischen Kältekreisleiterplatte und Wechselrichter prüfen; Stecker an beiden Enden der Verdrahtung abziehen und prüfen, ob die Kontakte in Ordnung sind; Modbus-Verdrahtung, falls erforderlich ersetzen"
+          "remedy": "Modbus-Kabel/ Verbindungsklemmen zwischen Kältekreisleiterplatte und Wechselrichter prüfen. Stecker an beiden Enden der Verdrahtung abziehen und prüfen, ob die Kontakte in Ordnung sind. Modbus-Verdrahtung, falls erforderlich ersetzen"
         },
         {
           "text": "Kältekreisleiterplatte defekt",
-          "remedy": "Prüfen, ob 12 V DC zwischen den Modbus-Klemmen 31-34 auf der Kältekreisleiterplatte verfügbar sind; Wenn 12 V DC fehlen, Kältekreisleiterplatte austauschen"
+          "remedy": "Prüfen, ob 12 V DC zwischen den Modbus-Klemmen 31-34 auf der Kältekreisleiterplatte verfügbar sind. Wenn 12 V DC fehlen, Kältekreisleiterplatte austauschen"
         },
         {
           "text": "Wechselrichter defekt",
@@ -1661,7 +1661,7 @@
       "causes": [
         {
           "text": "Versorgungsspannung außerhalb des zulässigen Bereichs",
-          "remedy": "Spannung messen; Sie muss zwischen 195-253 VAC liegen; System neu starten"
+          "remedy": "Spannung messen. Sie muss zwischen 195-253 VAC liegen. System neu starten"
         },
         {
           "text": "Schlechte Kabelverbindungen zwischen Inverter und Kompressor",
@@ -1673,7 +1673,7 @@
         },
         {
           "text": "Falsche Einstellung der Drehschalter auf der Kältekreisleiterplatte",
-          "remedy": "Prüfen, ob die A- und P-Einstellung (Drehgeber) gemäß dem Schaltplan eingestellt sind; Es ist ratsam, diese Einstellungen noch einmal zu überprüfen, wenn die Kältekreisleiterplatte zuvor ausgetauscht wurde"
+          "remedy": "Prüfen, ob die A- und P-Einstellung (Drehgeber) gemäß dem Schaltplan eingestellt sind. Es ist ratsam, diese Einstellungen noch einmal zu überprüfen, wenn die Kältekreisleiterplatte zuvor ausgetauscht wurde"
         }
       ],
       "remedies": [],
@@ -1705,7 +1705,7 @@
         },
         {
           "text": "Die Versorgungsspannung liegt nicht im zulässigen Bereich",
-          "remedy": "Versorgungsspannung messen; Sie muss zwischen 195-253 VAC liegen; System neu starten"
+          "remedy": "Versorgungsspannung messen. Sie muss zwischen 195-253 VAC liegen. System neu starten"
         }
       ],
       "remedies": [],
@@ -1727,7 +1727,7 @@
         },
         {
           "text": "Elektrischer Fehler im Kompressor",
-          "remedy": "Den Widerstand zwischen den Wicklungen und der Erde messen; Wenn der Widerstand < 10 KOhm liegt, den Kompressor austauschen"
+          "remedy": "Den Widerstand zwischen den Wicklungen und der Erde messen. Wenn der Widerstand < 10 KOhm liegt, den Kompressor austauschen"
         }
       ],
       "remedies": [],
@@ -1741,7 +1741,7 @@
       "causes": [
         {
           "text": "Die häufigste Ursache ist, dass der Kompressor aufgrund interner Eigenschaften nicht anspringt. Der Inverter reagiert daraufhin mit einem Überspannungsalarm",
-          "remedy": "Gelegentliche fehlgeschlagene Startversuche sind als normal anzusehen und erfordern keine weiteren Maßnahmen; Wenn der Fehlercode sehr häufig auftritt, z. B. 4-5 Mal hintereinander, und der Kompressor für längere Zeit blockiert ist, muss die Funktionsstörung weiter untersucht werden"
+          "remedy": "Gelegentliche fehlgeschlagene Startversuche sind als normal anzusehen und erfordern keine weiteren Maßnahmen. Wenn der Fehlercode sehr häufig auftritt, z. B. 4-5 Mal hintereinander, und der Kompressor für längere Zeit blockiert ist, muss die Funktionsstörung weiter untersucht werden"
         },
         {
           "text": "Unterbrochene Verbindung zu den Netzsicherungen",
@@ -1749,7 +1749,7 @@
         },
         {
           "text": "Zu hohe Versorgungsspannung am Inverter",
-          "remedy": "Achtung! Öffnen Sie den Inverter nicht, um die Zwischenkreisspannung zu messen! Messen Sie stattdessen die eingehende Versorgungsspannung des Inverters; Sie darf bei den 1-Phasen-Modellen höchstens 253 VAC und bei den 3-Phasen-Modellen höchstens 440 VAC betragen"
+          "remedy": "Achtung! Öffnen Sie den Inverter nicht, um die Zwischenkreisspannung zu messen! Messen Sie stattdessen die eingehende Versorgungsspannung des Inverters. Sie darf bei den 1-Phasen-Modellen höchstens 253 VAC und bei den 3-Phasen-Modellen höchstens 440 VAC betragen"
         }
       ],
       "remedies": [],
@@ -1839,7 +1839,7 @@
       "causes": [
         {
           "text": "Schlechte Wärmeübertragung zur Kühlschlange",
-          "remedy": "Befestigungen für die Kühlschlange und die Aluminiumkühlplatte überprüfen; Wärmeleitpaste an Kontaktflächen prüfen"
+          "remedy": "Befestigungen für die Kühlschlange und die Aluminiumkühlplatte überprüfen. Wärmeleitpaste an Kontaktflächen prüfen"
         },
         {
           "text": "Bei wiederholten Alarmen ist der Inverter gegebenenfalls defekt",
@@ -1869,7 +1869,7 @@
         },
         {
           "text": "Hohes Drehmoment im Kompressor. (Sehr geringe Fehlerwahrscheinlichkeit im Inverter.)",
-          "remedy": "Bei sporadischem Auftreten der Meldung starten Sie das Gerät neu; Weitere Maßnahmen sollten nur erforderlich sein, wenn die Funktionsstörung immer wieder auftritt; Siehe Fehlercode 5395 für weitere Informationen"
+          "remedy": "Bei sporadischem Auftreten der Meldung starten Sie das Gerät neu. Weitere Maßnahmen sollten nur erforderlich sein, wenn die Funktionsstörung immer wieder auftritt. Siehe Fehlercode 5395 für weitere Informationen"
         }
       ],
       "remedies": [],
@@ -1887,7 +1887,7 @@
         },
         {
           "text": "Defekter Kompressor. (Sehr geringe Fehlerwahrscheinlichkeit im Inverter.)",
-          "remedy": "Den Widerstand zwischen den Wicklungen des Kompressors und der Erde messen; Wenn der Widerstand < 10 kOhm liegt, den Kompressor austauschen"
+          "remedy": "Den Widerstand zwischen den Wicklungen des Kompressors und der Erde messen. Wenn der Widerstand < 10 kOhm liegt, den Kompressor austauschen"
         }
       ],
       "remedies": [],
@@ -1905,7 +1905,7 @@
         },
         {
           "text": "Fühler TR3/ Signalkabel ist defekt",
-          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler den Widerstand messen und mit den Werten in der Installationsanleitung vergleichen; Falls defekt, Fühler / Kabelverbindung austauschen"
+          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler den Widerstand messen und mit den Werten in der Installationsanleitung vergleichen. Falls defekt, Fühler / Kabelverbindung austauschen"
         },
         {
           "text": "Kältekreisleiterplatte defekt",
@@ -1923,11 +1923,11 @@
       "causes": [
         {
           "text": "Fühler TR3/ Signalkabel kurzgeschlossen",
-          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler den Widerstand messen und mit den Werten in der Installationsanleitung vergleichen; Falls defekt Fühler/ Kabelverbindung austauschen"
+          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler den Widerstand messen und mit den Werten in der Installationsanleitung vergleichen. Falls defekt Fühler/ Kabelverbindung austauschen"
         },
         {
           "text": "Kältekreisleiterplatte defekt",
-          "remedy": "Prüfung mit getrenntem TR3 Fühler ausführen; Wenn der gleiche Fehlercode 5415 weiterhin auftritt: Kältekreisleiterplatte austauschen"
+          "remedy": "Prüfung mit getrenntem TR3 Fühler ausführen. Wenn der gleiche Fehlercode 5415 weiterhin auftritt: Kältekreisleiterplatte austauschen"
         }
       ],
       "remedies": [],
@@ -1959,7 +1959,7 @@
         },
         {
           "text": "Fühler TR4/ Signalkabel Unterbrechung",
-          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler dessen Widerstand messen; Falls er defekt ist, Fühler austauschen"
+          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler dessen Widerstand messen. Falls er defekt ist, Fühler austauschen"
         },
         {
           "text": "Kältekreisleiterplatte defekt",
@@ -1977,7 +1977,7 @@
       "causes": [
         {
           "text": "Fühler TR4/ Signalkabel Kurzschluss",
-          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler dessen Widerstand messen; Falls ein Kurzschluss vorliegt, Fühler austauschen"
+          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler dessen Widerstand messen. Falls ein Kurzschluss vorliegt, Fühler austauschen"
         },
         {
           "text": "Kältekreisleiterplatte defekt",
@@ -2013,7 +2013,7 @@
         },
         {
           "text": "Fühler TR5/ Signalkabel Unterbrechung",
-          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler dessen Widerstand messen; Falls er defekt ist, Fühler austauschen"
+          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler dessen Widerstand messen. Falls er defekt ist, Fühler austauschen"
         },
         {
           "text": "Kältekreisleiterplatte defekt",
@@ -2031,7 +2031,7 @@
       "causes": [
         {
           "text": "Fühler TR5/ Signalkabel Kurzschluss",
-          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler dessen Widerstand messen; Falls ein Kurzschluss vorliegt, Fühler austauschen"
+          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler dessen Widerstand messen. Falls ein Kurzschluss vorliegt, Fühler austauschen"
         },
         {
           "text": "Kältekreisleiterplatte defekt",
@@ -2067,11 +2067,11 @@
         },
         {
           "text": "Kältekreisleiterplatte defekt",
-          "remedy": "Prüfen, ob zwischen den Klemmen 19 und 24 (Signalmasse) 5V Gleichstrom anliegen, wobei der Drucksensor abgeklemmt ist; Wenn die Spannung <0,5 V ist, die Kältekreisleiterplatte austauschen"
+          "remedy": "Prüfen, ob zwischen den Klemmen 19 und 24 (Signalmasse) 5V Gleichstrom anliegen, wobei der Drucksensor abgeklemmt ist. Wenn die Spannung <0,5 V ist, die Kältekreisleiterplatte austauschen"
         },
         {
           "text": "Drucksensor JR0 ist defekt",
-          "remedy": "Prüfen, ob zwischen Klemme 19 und 24 (Signalmasse) 5 V DC anliegen; Wenn Spannung 5V , Drucksensor austauschen"
+          "remedy": "Prüfen, ob zwischen Klemme 19 und 24 (Signalmasse) 5 V DC anliegen. Wenn Spannung 5V , Drucksensor austauschen"
         }
       ],
       "remedies": [],
@@ -2103,11 +2103,11 @@
         },
         {
           "text": "Kältekreisleiterplatte defekt",
-          "remedy": "Prüfen, ob zwischen den Klemmen 18 und 22 (Signalmasse) bei abgeklemmtem Drucksensor 5 V DC anliegen; Wenn die Spannung fehlt oder <0,5 V ist, Kältekreisleiterplatte austauschen"
+          "remedy": "Prüfen, ob zwischen den Klemmen 18 und 22 (Signalmasse) bei abgeklemmtem Drucksensor 5 V DC anliegen. Wenn die Spannung fehlt oder <0,5 V ist, Kältekreisleiterplatte austauschen"
         },
         {
           "text": "Drucksensor JR1 ist defekt",
-          "remedy": "Prüfen, ob zwischen Klemme 18 und 22 (Signalmasse) bei abgeklemmtem Drucksensor 5 V DC anliegen; Wenn die Spannung = 5 V DC, Drucksensor ersetzen"
+          "remedy": "Prüfen, ob zwischen Klemme 18 und 22 (Signalmasse) bei abgeklemmtem Drucksensor 5 V DC anliegen. Wenn die Spannung = 5 V DC, Drucksensor ersetzen"
         }
       ],
       "remedies": [],
@@ -2135,7 +2135,7 @@
       "causes": [
         {
           "text": "Zu wenig Kältemittel in der Wärmepumpe",
-          "remedy": "Kältemittelfüllung prüfen; Hinweis! Aktivieren Sie die Funktion \"Evakuieren/ Füllen\", wenn Sie Kältemittel evakuieren oder einfüllen"
+          "remedy": "Kältemittelfüllung prüfen. Hinweis! Aktivieren Sie die Funktion \"Evakuieren/ Füllen\", wenn Sie Kältemittel evakuieren oder einfüllen"
         },
         {
           "text": "Zu wenig Kältemittel in der Wärmepumpe",
@@ -2211,7 +2211,7 @@
         },
         {
           "text": "Falscher Typ des CAN-Bus-Kabels",
-          "remedy": "CAN-Bus-Kabel gegen den richtigen Typ austauschen; Installationsanleitung für weitere Informationen beachten"
+          "remedy": "CAN-Bus-Kabel gegen den richtigen Typ austauschen. Installationsanleitung für weitere Informationen beachten"
         },
         {
           "text": "Das CAN-Bus-Kabel ist direkt neben der Versorgungsspannung der Wärmepumpe verlegt",
@@ -2265,11 +2265,11 @@
       "causes": [
         {
           "text": "Der Wärmeträgerstrom ist zu gering. Grund dafür können lange Rohrleitungen oder ein ganz oder teilweise geschlossenes Heizsystem sein",
-          "remedy": "Versuchen Sie, den Druckabfall im Heizsystem zu verringern; Eventuell sind zusätzliche Rückschlagklappen vorhanden"
+          "remedy": "Versuchen Sie, den Druckabfall im Heizsystem zu verringern. Eventuell sind zusätzliche Rückschlagklappen vorhanden"
         },
         {
           "text": "Defekter Druckwächter, d.h. unterbrochener Stromkreis, obwohl der aktuelle Druck unter dem Grenzwert liegt",
-          "remedy": "Druckwächter auswechseln, wenn er zu früh auslöst; Der normale Ausschaltdruck beträgt 44 bar (R410A)"
+          "remedy": "Druckwächter auswechseln, wenn er zu früh auslöst. Der normale Ausschaltdruck beträgt 44 bar (R410A)"
         },
         {
           "text": "Unterbrechung oder schlechte Verbindung in der Verdrahtung zwischen MR1 und Inverter",
@@ -2277,7 +2277,7 @@
         },
         {
           "text": "Das Expansionsventil VR0/ EEV0 bleibt geschlossen. (Aufgrund des Empfängers zwischen den beiden Expansionsventilen kann ein Hochdruckalarm vor einem Niederdruckalarm ausgelöst werden)",
-          "remedy": "Funktionstest aktivieren und Funktion des Expansionsventils überprüfen; Wenn es nicht regelt zuerst die Verdrahtung zwischen Kältekreis-LP und Spule bzw. die Spule selbst prüfen: Komplette Expansionsventil austauschen bevor"
+          "remedy": "Funktionstest aktivieren und Funktion des Expansionsventils überprüfen. Wenn es nicht regelt zuerst die Verdrahtung zwischen Kältekreis-LP und Spule bzw. die Spule selbst prüfen: Komplette Expansionsventil austauschen bevor"
         }
       ],
       "remedies": [],
@@ -2305,7 +2305,7 @@
       "causes": [
         {
           "text": "Zu niedrige Verdampfungstemperatur im Verhältnis zur Kondensationstemperatur",
-          "remedy": "Die wahrscheinlichste Ursache ist ein Betrieb im Grenzbereich des Kompressors; Siehe Diagramm in der Serviceanleitung"
+          "remedy": "Die wahrscheinlichste Ursache ist ein Betrieb im Grenzbereich des Kompressors. Siehe Diagramm in der Serviceanleitung"
         }
       ],
       "remedies": [],
@@ -2319,7 +2319,7 @@
       "causes": [
         {
           "text": "Zu niedrige Verdampfungstemperatur im Verhältnis zur Kondensationstemperatur",
-          "remedy": "Die wahrscheinlichste Ursache ist ein Betrieb im Grenzbereich des Kompressors; Siehe Envelope Diagramme in der Serviceanleitung"
+          "remedy": "Die wahrscheinlichste Ursache ist ein Betrieb im Grenzbereich des Kompressors. Siehe Envelope Diagramme in der Serviceanleitung"
         },
         {
           "text": "Zu geringer Durchfluss oder zu hohe Temperaturspreizung in der Heizungsanlage",
@@ -2341,7 +2341,7 @@
         },
         {
           "text": "Eines der Expansionsventile ist in der geschlossenen Position blockiert",
-          "remedy": "Steuerkabel zu den Expansionsventilen prüfen; Testzyklus für das Kältekreismodul durchführen und prüfen, ob sich die Expansionsventile öffnen"
+          "remedy": "Steuerkabel zu den Expansionsventilen prüfen. Testzyklus für das Kältekreismodul durchführen und prüfen, ob sich die Expansionsventile öffnen"
         },
         {
           "text": "Kältekreisleiterplatte defekt",
@@ -2359,7 +2359,7 @@
       "causes": [
         {
           "text": "Falsche Kombination von P-Einstellungen auf der Installationsleiterplatte und/ oder der Kältekreisleiterplatte. In vielen Fällen kann es sein, dass eine Leiterplatte ausgetauscht und die neue nicht richtig konfiguriert wurde",
-          "remedy": "Wenn möglich: Einstellungen der alten Leiterplatte aus dem Gerät kopieren; Alternativ die Drehgebereinstellungen mit den zugelassenen Kombinationen, die in der Installationsanleitung angegeben sind vergleichen; In vielen Fällen kann es sein, dass eine Leiterplatte ausgetauscht wurde und die neue nicht richtig konfiguriert wurde"
+          "remedy": "Wenn möglich: Einstellungen der alten Leiterplatte aus dem Gerät kopieren. Alternativ die Drehgebereinstellungen mit den zugelassenen Kombinationen, die in der Installationsanleitung angegeben sind vergleichen. In vielen Fällen kann es sein, dass eine Leiterplatte ausgetauscht wurde und die neue nicht richtig konfiguriert wurde"
         }
       ],
       "remedies": [],
@@ -2377,7 +2377,7 @@
         },
         {
           "text": "Interner Fehler im Inverter",
-          "remedy": "Vorübergehende Störung; Weitere Alarme in der Kundenebene (Code 5524) abwarten, bis weitere Maßnahmen ergriffen werden"
+          "remedy": "Vorübergehende Störung. Weitere Alarme in der Kundenebene (Code 5524) abwarten, bis weitere Maßnahmen ergriffen werden"
         }
       ],
       "remedies": [],
@@ -2423,7 +2423,7 @@
         },
         {
           "text": "Unterbrechung am Temperaturfühler TR1 des Kompressors oder am Signalkabel",
-          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler den Widerstand messen; Wenn der Stromkreis unterbrochen ist (unendlicher Widerstand), den Fühler ersetzen"
+          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler den Widerstand messen. Wenn der Stromkreis unterbrochen ist (unendlicher Widerstand), den Fühler ersetzen"
         },
         {
           "text": "Wenn der Fühler nachweislich funktioniert, der Fehlercode aber trotzdem erzeugt wird, kann die Kältekreisleiterplatte defekt sein",
@@ -2441,7 +2441,7 @@
       "causes": [
         {
           "text": "Kompressorfühler TR1/ Signalkabel ist kurzgeschlossen",
-          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler den Widerstand des Fühlers messen; Falls Kurzschluss, Fühler TR1 austauschen"
+          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler den Widerstand des Fühlers messen. Falls Kurzschluss, Fühler TR1 austauschen"
         },
         {
           "text": "Wenn der Fühler nachweislich funktioniert, der Fehlercode aber trotzdem erzeugt wird, kann die Kältekreisleiterplatte defekt sein",
@@ -2481,7 +2481,7 @@
         },
         {
           "text": "Ungeeignetes CAN-Bus-Kabel",
-          "remedy": "Zum passenden Kabeltyp wechseln; Weitere Informationen finden Sie in der Installationsanleitung"
+          "remedy": "Zum passenden Kabeltyp wechseln. Weitere Informationen finden Sie in der Installationsanleitung"
         },
         {
           "text": "Das CAN-Bus-Kabel ist direkt neben Spannungsversorgung der Wärmepumpe verlegt",
@@ -2503,11 +2503,11 @@
       "causes": [
         {
           "text": "Falscher Messwert vom Sauggastemperaturfühler TR5",
-          "remedy": "Temperatur mit einem externen Thermometer messen; Wenn der angezeigte Wert nicht mit dem gemessenen Wert übereinstimmt Fühler austauschen"
+          "remedy": "Temperatur mit einem externen Thermometer messen. Wenn der angezeigte Wert nicht mit dem gemessenen Wert übereinstimmt Fühler austauschen"
         },
         {
           "text": "Falscher Messwert vom Niederdrucksensor JR0",
-          "remedy": "Manometer anschließen und den Druck auf der Niederdruckseite prüfen; Niederdrucksensor aus, wenn die Werte nicht übereinstimmen tauschen"
+          "remedy": "Manometer anschließen und den Druck auf der Niederdruckseite prüfen. Niederdrucksensor aus, wenn die Werte nicht übereinstimmen tauschen"
         },
         {
           "text": "Fehlerhafter Anschluss am Steuersignalkabel für das Expansionsventil",
@@ -2515,7 +2515,7 @@
         },
         {
           "text": "Kältemittelmangel oder defektes Expansionsventil",
-          "remedy": "Eine Überhitzung des Sauggases unter 6 K für 10 Minuten kann ein Zeichen für einen Kältemittel Mangel sein, aber die Symptome können auch durch ein Expansionsventil verursacht werden, das nicht richtig öffnet; Kältekreis prüfen"
+          "remedy": "Eine Überhitzung des Sauggases unter 6 K für 10 Minuten kann ein Zeichen für einen Kältemittel Mangel sein, aber die Symptome können auch durch ein Expansionsventil verursacht werden, das nicht richtig öffnet. Kältekreis prüfen"
         }
       ],
       "remedies": [],
@@ -2533,7 +2533,7 @@
         },
         {
           "text": "Falscher Messwert vom Fühler TB0",
-          "remedy": "Messwert des Fühlers mit der tatsächlichen Temperatur vergleichen; Bei einer Abweichung den Fühler austauschen"
+          "remedy": "Messwert des Fühlers mit der tatsächlichen Temperatur vergleichen. Bei einer Abweichung den Fühler austauschen"
         }
       ],
       "remedies": [],
@@ -2561,7 +2561,7 @@
       "causes": [
         {
           "text": "Falscher Messwert vom Fühler TB1",
-          "remedy": "Messwert des Fühlers mit der tatsächlichen Temperatur vergleichen; Bei einer Abweichung den Fühler austauschen"
+          "remedy": "Messwert des Fühlers mit der tatsächlichen Temperatur vergleichen. Bei einer Abweichung den Fühler austauschen"
         }
       ],
       "remedies": [],
@@ -2589,7 +2589,7 @@
       "causes": [
         {
           "text": "Falscher Messwert vom Fühler TB0",
-          "remedy": "Messwert des Fühlers mit der tatsächlichen Temperatur vergleichen; Bei einer Abweichung TB0 austauschen"
+          "remedy": "Messwert des Fühlers mit der tatsächlichen Temperatur vergleichen. Bei einer Abweichung TB0 austauschen"
         }
       ],
       "remedies": [],
@@ -2617,7 +2617,7 @@
       "causes": [
         {
           "text": "Falscher Messwert vom Fühler TB1",
-          "remedy": "Messwert des Fühlers mit der tatsächlichen Temperatur vergleichen; Bei einer Abweichung TB1 austauschen"
+          "remedy": "Messwert des Fühlers mit der tatsächlichen Temperatur vergleichen. Bei einer Abweichung TB1 austauschen"
         }
       ],
       "remedies": [],
@@ -2631,7 +2631,7 @@
       "causes": [
         {
           "text": "Falscher Messwert vom Fühler TB1",
-          "remedy": "Messwert des Fühlers mit der tatsächlichen Temperatur vergleichen; Bei einer Abweichung TB1 austauschen"
+          "remedy": "Messwert des Fühlers mit der tatsächlichen Temperatur vergleichen. Bei einer Abweichung TB1 austauschen"
         }
       ],
       "remedies": [],
@@ -2657,7 +2657,7 @@
         },
         {
           "text": "Falscher Messwert vom Solefühler TB0/TB1",
-          "remedy": "Angezeigten Werte mit den tatsächlichen Temperaturen, die mit einem externen Thermometer gemessen wurden vergleichen; Ersetzen Sie den/ die Fühler, wenn Sie eine Abweichung feststellen"
+          "remedy": "Angezeigten Werte mit den tatsächlichen Temperaturen, die mit einem externen Thermometer gemessen wurden vergleichen. Ersetzen Sie den/ die Fühler, wenn Sie eine Abweichung feststellen"
         }
       ],
       "remedies": [],
@@ -2683,7 +2683,7 @@
         },
         {
           "text": "Falscher Messwert vom Solefühler TB0/ TB1",
-          "remedy": "Angezeigten Werte mit den tatsächlichen Temperaturen, die mit einem externen Thermometer gemessen wurden vergleichen; Ersetzen Sie den/ die Fühler, wenn Sie eine Abweichung feststellen"
+          "remedy": "Angezeigten Werte mit den tatsächlichen Temperaturen, die mit einem externen Thermometer gemessen wurden vergleichen. Ersetzen Sie den/ die Fühler, wenn Sie eine Abweichung feststellen"
         }
       ],
       "remedies": [],
@@ -2697,7 +2697,7 @@
       "causes": [
         {
           "text": "Defekter Fühler TB0 oder kurzgeschlossenes Signalkabel",
-          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler den Widerstand des Fühlers messen; Falls Kurzschluss TB0 austauschen"
+          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler den Widerstand des Fühlers messen. Falls Kurzschluss TB0 austauschen"
         },
         {
           "text": "Wenn der Fühler nachweislich funktioniert, der Fehlercode aber trotzdem ausgegeben wird, ist möglicherweise die Kältekreisleiterplatte defekt",
@@ -2715,7 +2715,7 @@
       "causes": [
         {
           "text": "Soleeintrittsfühler TB0/Signalkabel Unterbrechung",
-          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler den Widerstand messen; Falls defekt, TB0 austauschen"
+          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler den Widerstand messen. Falls defekt, TB0 austauschen"
         },
         {
           "text": "Schraubklemme für Solefühler TB0 nicht richtig angezogen, oder Stecker defekt",
@@ -2751,7 +2751,7 @@
       "causes": [
         {
           "text": "Soleaustrittsfühler TB1/ Signalkabel ist kurzgeschlossen",
-          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler den Widerstand messen; Falls Kurzschluss, Fühler austauschen"
+          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler den Widerstand messen. Falls Kurzschluss, Fühler austauschen"
         },
         {
           "text": "Wenn der Fühler nachweislich funktioniert, der Fehlercode aber trotzdem auftritt, ist möglicherweise die Kältekreisleiterplatte defekt",
@@ -2769,7 +2769,7 @@
       "causes": [
         {
           "text": "Unterbrechung an Soleaustrittsfühler TB1/ Signalkabel",
-          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler den Widerstand messen; Falls Unterbrechung, Fühler austauschen"
+          "remedy": "Bei von der Kältekreisleiterplatte getrenntem Fühler den Widerstand messen. Falls Unterbrechung, Fühler austauschen"
         },
         {
           "text": "Schraubklemme für Soleaustrittsfühler TB1 nicht richtig angezogen",
@@ -2833,7 +2833,7 @@
       "causes": [
         {
           "text": "Der Durchfluss wird durch ein Ventil oder Filter blockiert",
-          "remedy": "Einige Minuten, bis das Gerät abgekühlt ist warten; Prüfen, ob der Durchfluss durch ein geschlossenes Ventil blockiert wird; Filter prüfen und bei Bedarf reinigen"
+          "remedy": "Einige Minuten, bis das Gerät abgekühlt ist warten. Prüfen, ob der Durchfluss durch ein geschlossenes Ventil blockiert wird. Filter prüfen und bei Bedarf reinigen"
         },
         {
           "text": "Der Durchfluss ist aufgrund einer schlechten elektrischen Verbindung zur Umwälzpumpe blockiert",
@@ -2841,7 +2841,7 @@
         },
         {
           "text": "Wenn der Durchfluss nicht blockiert wird, befindet sich eventuell Luft im Gerät",
-          "remedy": "Befüllung und Entlüftung gemäß der in der Installationsanleitung beschriebenen Vorgehensweise erneut durchführen; Sicherstellen, dass die gesamte Luft aus dem Gerät und dem Heizsystem entfernt wurde"
+          "remedy": "Befüllung und Entlüftung gemäß der in der Installationsanleitung beschriebenen Vorgehensweise erneut durchführen. Sicherstellen, dass die gesamte Luft aus dem Gerät und dem Heizsystem entfernt wurde"
         }
       ],
       "remedies": [],
@@ -2872,7 +2872,7 @@
       "causes": [
         {
           "text": "Niedrige Versorgungsspannung. Zwischen jeder Phase und dem Nullleiter müssen mindestens 195 VAC vorhanden sein",
-          "remedy": "Spannungen messen; Sich an den Stromversorger, um eine protokollierte Messung durchzuführen, wenn das Problem immer wieder auftritt wenden"
+          "remedy": "Spannungen messen. Sich an den Stromversorger, um eine protokollierte Messung durchzuführen, wenn das Problem immer wieder auftritt wenden"
         }
       ],
       "remedies": [],
@@ -2914,7 +2914,7 @@
       "causes": [
         {
           "text": "Die Versorgungsspannung ist niedriger als 195 VAC",
-          "remedy": "Phasen zum Inverter messen; Sich an den Stromversorger, wenn das Problem weiterhin besteht wenden"
+          "remedy": "Phasen zum Inverter messen. Sich an den Stromversorger, wenn das Problem weiterhin besteht wenden"
         }
       ],
       "remedies": [],
@@ -2928,7 +2928,7 @@
       "causes": [
         {
           "text": "Wenn das Problem immer wieder auftritt, ist es wahrscheinlich, dass der Rotor blockiert ist oder schwergängig ist",
-          "remedy": "Versorgung des Kompressors prüfen; Versorgung trennen; Wicklungen des Kompressors zwischen U-V, V-W, U-W messen"
+          "remedy": "Versorgung des Kompressors prüfen. Versorgung trennen. Wicklungen des Kompressors zwischen U-V, V-W, U-W messen"
         }
       ],
       "remedies": [],
@@ -3002,7 +3002,7 @@
       "causes": [
         {
           "text": "Der Rotor ist blockiert, z. B. durch Fremdkörper oder Ablagerungen, die eine Drehung verhindern",
-          "remedy": "Filter und Wasserqualität prüfen; Pumpenmotor aus dem Pumpengehäuse entfernen, reinigen und instandsetzen"
+          "remedy": "Filter und Wasserqualität prüfen. Pumpenmotor aus dem Pumpengehäuse entfernen, reinigen und instandsetzen"
         }
       ],
       "remedies": [],
@@ -3016,7 +3016,7 @@
       "causes": [
         {
           "text": "Die Versorgungsspannung für PC0 ist niedriger als 195 V",
-          "remedy": "Netzspannung prüfen; Sicherungen prüfen; Wenn die Spannung zu niedrig ist: Sich an den Stromversorger wenden; Protokollierte Messung verlangen"
+          "remedy": "Netzspannung prüfen. Sicherungen prüfen. Wenn die Spannung zu niedrig ist: Sich an den Stromversorger wenden. Protokollierte Messung verlangen"
         }
       ],
       "remedies": [],
@@ -3030,7 +3030,7 @@
       "causes": [
         {
           "text": "Interner elektrischer Fehler",
-          "remedy": "Versorgungsspannung an PC0 unterbrechen; Wieder einschalten; Wenn die Fehlermeldung erneut auftritt: Umwälzpumpe austauschen"
+          "remedy": "Versorgungsspannung an PC0 unterbrechen. Wieder einschalten. Wenn die Fehlermeldung erneut auftritt: Umwälzpumpe austauschen"
         }
       ],
       "remedies": [],
@@ -3044,7 +3044,7 @@
       "causes": [
         {
           "text": "Die Versorgungsspannung an PC0 ist zu hoch",
-          "remedy": "Netzspannung u; Sicherungen prüfen; Wenn die Spannung zu hoch ist: Sich an den Stromversorger wenden; Protokollierte Messung der Spannung verlangen"
+          "remedy": "Netzspannung u. Sicherungen prüfen. Wenn die Spannung zu hoch ist: Sich an den Stromversorger wenden. Protokollierte Messung der Spannung verlangen"
         }
       ],
       "remedies": [],
@@ -3086,7 +3086,7 @@
       "causes": [
         {
           "text": "Die Umgebungstemperatur im Aufstellungsraum ist zu hoch. Wie im Leitfaden für Installateure empfohlen, sollte die Raumtemperatur 35°C nicht überschreiten",
-          "remedy": "Warten Sie, bis die Temperatur gesunken ist; Umbebungstemperatur reduzieren"
+          "remedy": "Warten Sie, bis die Temperatur gesunken ist. Umbebungstemperatur reduzieren"
         },
         {
           "text": "Wenn die Umgebungstemperatur < 25°C ist und der Fehlercode weiterhin angezeigt wird, ist die Umwälzpumpe möglicherweise defekt",
@@ -3104,7 +3104,7 @@
       "causes": [
         {
           "text": "Die Versorgungsspannung für PC0 ist niedriger als 195 V",
-          "remedy": "Netzspannung und Sicherungen prüfen; Wenn die Spannung zu niedrig ist: Sich an den Stromversorger wenden; Protokollierte Messung verlangen"
+          "remedy": "Netzspannung und Sicherungen prüfen. Wenn die Spannung zu niedrig ist: Sich an den Stromversorger wenden. Protokollierte Messung verlangen"
         }
       ],
       "remedies": [],
@@ -3192,7 +3192,7 @@
       "causes": [
         {
           "text": "Bei 3-phasigem Inverter fehlt die Versorgunsspannung L1 oder L3. (Eine fehlende L2 würde den Fehlercode 5273 auslösen)",
-          "remedy": "Den Signalweg zwischen Inverter und Versorungsspannung überprüfen; Sicherungen für L1/L3 überprüfen"
+          "remedy": "Den Signalweg zwischen Inverter und Versorungsspannung überprüfen. Sicherungen für L1/L3 überprüfen"
         },
         {
           "text": "Schlechte Verbindung zwischen Inverter und Kompressor",
@@ -3200,7 +3200,7 @@
         },
         {
           "text": "Beschädigte Wicklungen im Kompressor",
-          "remedy": "Den Widerstand der Kompressorwicklungen (U-V, V-W, U-W) messen; Bei Kurzschluss oder Unterbrechung des Stromkreises den Kompressor austauschen"
+          "remedy": "Den Widerstand der Kompressorwicklungen (U-V, V-W, U-W) messen. Bei Kurzschluss oder Unterbrechung des Stromkreises den Kompressor austauschen"
         }
       ],
       "remedies": [],
@@ -3232,7 +3232,7 @@
         },
         {
           "text": "Beschädigte Wicklungen im Kompressor",
-          "remedy": "Widerstand der Kompressorwicklungen (U-V, V-W, U-W) messen; Bei Kurzschluss oder Unterbrechung der Verbindung den Kompressor austauschen"
+          "remedy": "Widerstand der Kompressorwicklungen (U-V, V-W, U-W) messen. Bei Kurzschluss oder Unterbrechung der Verbindung den Kompressor austauschen"
         },
         {
           "text": "Inverter defekt",
@@ -3250,7 +3250,7 @@
       "causes": [
         {
           "text": "Niedrige Versorgungsspannung. Zwischen jeder Phase und dem Nullleiter müssen mindestens 195 VAC vorhanden sein",
-          "remedy": "Spannungen messen; Sich an den Stromversorger, um eine protokollierte Messung durchzuführen, wenn das Problem immer wieder auftritt wenden"
+          "remedy": "Spannungen messen. Sich an den Stromversorger, um eine protokollierte Messung durchzuführen, wenn das Problem immer wieder auftritt wenden"
         }
       ],
       "remedies": [],
@@ -3278,7 +3278,7 @@
       "causes": [
         {
           "text": "Leckage oder unzureichend gefüllter Solekreislauf",
-          "remedy": "Auf Leckagen prüfen; Solekreislauf auffüllen; Der empfohlene Druck beträgt 2,5-3,0 bar"
+          "remedy": "Auf Leckagen prüfen. Solekreislauf auffüllen. Der empfohlene Druck beträgt 2,5-3,0 bar"
         }
       ],
       "remedies": [],
@@ -3296,7 +3296,7 @@
         },
         {
           "text": "Fehlerhafte CAN-Bus Verdrahtung",
-          "remedy": "Anschlüsse überprüfen; Verdrahtung, falls erforderlich ersetzen"
+          "remedy": "Anschlüsse überprüfen. Verdrahtung, falls erforderlich ersetzen"
         },
         {
           "text": "Wenn die CAN-Bus Verdrahtung intakt und richtig angeschlossen ist, ist möglicherweise die Erweiterungsplatine defekt",
@@ -3332,7 +3332,7 @@
       "causes": [
         {
           "text": "Defekter Fühler oder Kurzschluss im Signalkabel",
-          "remedy": "Widerstand des Fühlers, während er von der Installationsleiterplatte getrennt ist messen; Wenn ein Kurzschluss vorliegt, den Fühler austauschen"
+          "remedy": "Widerstand des Fühlers, während er von der Installationsleiterplatte getrennt ist messen. Wenn ein Kurzschluss vorliegt, den Fühler austauschen"
         }
       ],
       "remedies": [],
@@ -3350,7 +3350,7 @@
         },
         {
           "text": "Defekter Fühler oder Bruch im Signalkabel",
-          "remedy": "Widerstand des Fühlers, wenn er von der Installationsleiterplatte getrennt ist messen; Bei unterbrochenen Stromkreis Fühler austauschen"
+          "remedy": "Widerstand des Fühlers, wenn er von der Installationsleiterplatte getrennt ist messen. Bei unterbrochenen Stromkreis Fühler austauschen"
         }
       ],
       "remedies": [],
@@ -3382,7 +3382,7 @@
       "causes": [
         {
           "text": "Siehe Beschreibung",
-          "remedy": "Wenn die Nachricht auf Kundenebene bestätigt wird, wird sie nach 24 Stunden ein zweites Mal angezeigt; Nach erneuter Bestätigung folgt nach weiteren 24 Stunden eine dritte und letzte Erinnerung; Wenn der Techniker den Fehlercode 6220 auf Installateursebene quittiert, werden weitere Mahnungen auf Kundenebene blockiert"
+          "remedy": "Wenn die Nachricht auf Kundenebene bestätigt wird, wird sie nach 24 Stunden ein zweites Mal angezeigt. Nach erneuter Bestätigung folgt nach weiteren 24 Stunden eine dritte und letzte Erinnerung. Wenn der Techniker den Fehlercode 6220 auf Installateursebene quittiert, werden weitere Mahnungen auf Kundenebene blockiert"
         }
       ],
       "remedies": [],

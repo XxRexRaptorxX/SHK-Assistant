@@ -15,7 +15,7 @@
     "Vitodens 333-F"
   ],
   "controller": "Vitotronic-Regelung (2-stellige Störungscodes)",
-  "validity": "Laut Viessmann gilt die Liste für die Gas-Wandgeräte der Serien 200 und 300 mit Vitotronic-Regelung; neuere Modelle können abweichen, die Liste ist nicht vollständig. Gerätetypen und Baujahre nennt die Seite nicht. Abgerufen am 02.12.2026.",
+  "validity": "Laut Viessmann gilt die Liste für die Gas-Wandgeräte der Serien 200 und 300 mit Vitotronic-Regelung. Neuere Modelle können abweichen, die Liste ist nicht vollständig. Gerätetypen und Baujahre nennt die Seite nicht. Abgerufen am 02.12.2026.",
   "documents": [
     {
       "title": "Viessmann Webseite „Fehlercodes Vitodens 200-W und 300-W“",
@@ -122,7 +122,7 @@
     },
     {
       "code": "48",
-      "meaning": "Vorlauffühler Heizkreis 2 (mit Mischer): laut Webseite Kurzschluss wie Code 40; die Serviceanleitung B3HA nennt hier Unterbrechung",
+      "meaning": "Vorlauffühler Heizkreis 2 (mit Mischer): laut Webseite Kurzschluss wie Code 40. Die Serviceanleitung B3HA nennt hier Unterbrechung",
       "behavior": "Mischer wird zugefahren",
       "causes": [],
       "remedies": [

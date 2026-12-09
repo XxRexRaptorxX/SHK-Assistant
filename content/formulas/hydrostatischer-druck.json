@@ -6,7 +6,7 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Hydrostatischer Druck",
-  "description": "Berechnet den Druck einer ruhenden Flüssigkeitssäule aus Dichte und Höhe der Flüssigkeitssäule.\n\nDer Druck hängt nur von der Höhe der Flüssigkeitssäule ab, nicht von Form oder Inhalt des Gefäßes.\n\n**Wichtig:** Der Luftdruck an der Oberfläche ist nicht enthalten; das Ergebnis ist ein Überdruck.\n\n**Praxis:** Statischer Druck einer Heizungsanlage aus der Gebäudehöhe, z. B. für Fülldruck und Vordruck des Ausdehnungsgefäßes, oder Druckunterschiede zwischen Geschossen in der Trinkwasserinstallation.",
+  "description": "Berechnet den Druck einer ruhenden Flüssigkeitssäule aus Dichte und Höhe der Flüssigkeitssäule.\n\nDer Druck hängt nur von der Höhe der Flüssigkeitssäule ab, nicht von Form oder Inhalt des Gefäßes.\n\n**Wichtig:** Der Luftdruck an der Oberfläche ist nicht enthalten. Das Ergebnis ist ein Überdruck.\n\n**Praxis:** Statischer Druck einer Heizungsanlage aus der Gebäudehöhe, z. B. für Fülldruck und Vordruck des Ausdehnungsgefäßes, oder Druckunterschiede zwischen Geschossen in der Trinkwasserinstallation.",
   "explanation": {
     "working": "Eine ruhende Flüssigkeitssäule drückt mit ihrem Gewicht auf die Fläche darunter. Für eine Säule mit der Grundfläche A und der Höhe h gilt:\n– Volumen: A · h\n– Masse: ρ · A · h\n– Gewichtskraft: ρ · A · h · g\n– Druck = Kraft / Fläche = ρ · A · h · g / A = ρ · g · h\n\nDie Grundfläche kürzt sich heraus, deshalb zählt nur die Höhe.\n\n1. Dichte mal Normfallbeschleunigung mal Höhe: ρ · g · h (kg/m³ · m/s² · m = N/m² = Pa).\n2. In bar umrechnen: 100 000 Pa = 1 bar (macht die App).",
     "meaning": "p ist der Überdruck, den die Flüssigkeitssäule am unteren Punkt zusätzlich zum Luftdruck an der Oberfläche erzeugt. In einer Heizungsanlage ist das der statische Druck an einem tiefen Punkt (z. B. am Manometer im Keller), der allein aus der Höhe der Anlage über diesem Punkt entsteht."
@@ -64,8 +64,8 @@
       "decimals": 2,
       "description": "Berechnet die Höhe einer ruhenden Flüssigkeitssäule aus hydrostatischem Druck und Dichte.\n\n**Praxis:** Statische Höhe einer Heizungsanlage aus dem Manometerwert abschätzen, z. B. bei der Kontrolle des Fülldrucks.",
       "explanation": {
-        "working": "Ausgangspunkt ist p = ρ · g · h. Beide Seiten durch ρ · g geteilt ergibt h = p / (ρ · g).\n\n1. Druck in Pa umrechnen (1 bar = 100 000 Pa; macht die App).\n2. Durch Dichte mal Normfallbeschleunigung teilen (Pa / (kg/m³ · m/s²) = m).",
-        "meaning": "h ist die Höhe der Flüssigkeitssäule, die genau diesen Druck erzeugt. Aus einem Überdruck lässt sich so abschätzen, wie hoch die Flüssigkeit über dem Messpunkt steht; bei Wasser entspricht 1 bar rund 10 m."
+        "working": "Ausgangspunkt ist p = ρ · g · h. Beide Seiten durch ρ · g geteilt ergibt h = p / (ρ · g).\n\n1. Druck in Pa umrechnen (1 bar = 100 000 Pa, macht die App).\n2. Durch Dichte mal Normfallbeschleunigung teilen (Pa / (kg/m³ · m/s²) = m).",
+        "meaning": "h ist die Höhe der Flüssigkeitssäule, die genau diesen Druck erzeugt. Aus einem Überdruck lässt sich so abschätzen, wie hoch die Flüssigkeit über dem Messpunkt steht. Bei Wasser entspricht 1 bar rund 10 m."
       }
     }
   ]

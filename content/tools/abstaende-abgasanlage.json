@@ -443,7 +443,7 @@
     {
       "objects": ["schornstein", "abgasleitung", "abgasleitungSchacht", "verbindungsstueck"],
       "components": ["durchfuehrung"],
-      "text": "Werden Zwischenräume an der Durchführung verschlossen, nur nichtbrennbare Baustoffe mit geringer Wärmeleitfähigkeit verwenden; die 85 °C bzw. 100 °C am Bauteil müssen trotzdem eingehalten sein.",
+      "text": "Werden Zwischenräume an der Durchführung verschlossen, nur nichtbrennbare Baustoffe mit geringer Wärmeleitfähigkeit verwenden. Die 85 °C bzw. 100 °C am Bauteil müssen trotzdem eingehalten sein.",
       "ref": { "source": "mfeuv", "where": "§ 8 Abs. 4, S. 10" }
     },
 
@@ -474,9 +474,9 @@
     {
       "objects": ["schornstein", "abgasleitung", "abgasleitungSchacht", "verbindungsstueck"],
       "components": ["durchfuehrung"],
-      "text": "Werden Zwischenräume an der Durchführung verschlossen, nur nichtbrennbare Baustoffe mit geringer Wärmeleitfähigkeit verwenden; die 85 °C bzw. 100 °C am Bauteil müssen trotzdem eingehalten sein.",
+      "text": "Werden Zwischenräume an der Durchführung verschlossen, nur nichtbrennbare Baustoffe mit geringer Wärmeleitfähigkeit verwenden. Die 85 °C bzw. 100 °C am Bauteil müssen trotzdem eingehalten sein.",
       "ref": { "source": "bayfeuv", "where": "§ 8 Abs. 4" }
     }
   ],
-  "closingNote": "Die MFeuV ist nur das Muster; in anderen Bundesländern gilt deren Feuerungsverordnung. Anleitung des Herstellers und Kennzeichnung der Abgasanlage immer zusätzlich prüfen."
+  "closingNote": "Die MFeuV ist nur das Muster. In anderen Bundesländern gilt deren Feuerungsverordnung. Anleitung des Herstellers und Kennzeichnung der Abgasanlage immer zusätzlich prüfen."
 }

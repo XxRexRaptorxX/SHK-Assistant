@@ -18,7 +18,7 @@
     "Vitocal 300-G, 333-G"
   ],
   "controller": "Vitotronic 200, Typ WO1C",
-  "validity": "Serviceanleitung 5841005 DE, Ausgabe 9/2020. Die Datei stammt aus der Viessmann-Community (Anhang eines Forenbeitrags). Meldungen der Wärmepumpenregelung. Welche Meldungen auftreten können, hängt vom Wärmepumpentyp und der Ausstattung ab. Die Codes der Kältekreisregler und der Lüftungsgeräte (Vitovent) stehen in eigenen Codesätzen. Code 03: Zusatzcode aus 2 Stellen, jede Stelle getrennt auswerten. „Experte“ in der Anleitung: von Viessmann zertifizierter Heizungsfachbetrieb für Wärmepumpen; einige Störungen darf nur er beheben.",
+  "validity": "Serviceanleitung 5841005 DE, Ausgabe 9/2020. Die Datei stammt aus der Viessmann-Community (Anhang eines Forenbeitrags). Meldungen der Wärmepumpenregelung. Welche Meldungen auftreten können, hängt vom Wärmepumpentyp und der Ausstattung ab. Die Codes der Kältekreisregler und der Lüftungsgeräte (Vitovent) stehen in eigenen Codesätzen. Code 03: Zusatzcode aus 2 Stellen, jede Stelle getrennt auswerten. „Experte“ in der Anleitung: von Viessmann zertifizierter Heizungsfachbetrieb für Wärmepumpen. Einige Störungen darf nur er beheben.",
   "documents": [
     {
       "title": "Serviceanleitung Vitotronic 200, Typ WO1C, Wärmepumpenregelung",
@@ -186,10 +186,10 @@
     {
       "code": "04",
       "meaning": "Heizwasser-Durchlauferhitzer nicht freigegeben (Anzeige „E-Heizung gesperrt“)",
-      "behavior": "Heizwasser-Durchlauferhitzer schaltet nicht ein, auch nicht zum Frostschutz. Achtung: Schaltet auch der Verdichter nicht ein, ist der Frostschutz der Anlage ggf. nicht gewährleistet; Frostschutz bauseits sicherstellen",
+      "behavior": "Heizwasser-Durchlauferhitzer schaltet nicht ein, auch nicht zum Frostschutz. Achtung: Schaltet auch der Verdichter nicht ein, ist der Frostschutz der Anlage ggf. nicht gewährleistet. Frostschutz bauseits sicherstellen",
       "causes": [
         {
-          "text": "Abfrage „Sekundärkreis befüllt?“ bei der Freigabe mit „Nein“ beantwortet; „Freigabe Heizwasser-Durchlauferhitzer 7900“ steht dann automatisch auf „2“"
+          "text": "Abfrage „Sekundärkreis befüllt?“ bei der Freigabe mit „Nein“ beantwortet. „Freigabe Heizwasser-Durchlauferhitzer 7900“ steht dann automatisch auf „2“"
         }
       ],
       "remedies": [
@@ -359,7 +359,7 @@
     {
       "code": "21",
       "meaning": "Rücklauftemperaturfühler Sekundärkreis: Kurzschluss (Anzeige „Rücklaufsens. Sekundär“)",
-      "behavior": "Weiterbetrieb mit Vorlauftemperatur Sekundärkreis minus 5 K. Sind Vorlauf- und Rücklauffühler des Sekundärkreises gleichzeitig defekt, schaltet die Wärmepumpe aus; nach 24 h erscheint „A9 Wärmepumpe“",
+      "behavior": "Weiterbetrieb mit Vorlauftemperatur Sekundärkreis minus 5 K. Sind Vorlauf- und Rücklauffühler des Sekundärkreises gleichzeitig defekt, schaltet die Wärmepumpe aus. Nach 24 h erscheint „A9 Wärmepumpe“",
       "causes": [],
       "remedies": [
         "Widerstandswert (Pt500A) an Klemmen X25.11/X25.12 prüfen (Plan „Regler- und Sensorleiterplatte“)"
@@ -399,7 +399,7 @@
     {
       "code": "29",
       "meaning": "Rücklauftemperaturfühler Sekundärkreis: Unterbrechung (Anzeige „Rücklaufsens. Sekundär“)",
-      "behavior": "Weiterbetrieb mit Vorlauftemperatur Sekundärkreis minus 5 K. Sind Vorlauf- und Rücklauffühler des Sekundärkreises gleichzeitig defekt, schaltet die Wärmepumpe aus; nach 24 h erscheint „A9 Wärmepumpe“",
+      "behavior": "Weiterbetrieb mit Vorlauftemperatur Sekundärkreis minus 5 K. Sind Vorlauf- und Rücklauffühler des Sekundärkreises gleichzeitig defekt, schaltet die Wärmepumpe aus. Nach 24 h erscheint „A9 Wärmepumpe“",
       "causes": [],
       "remedies": [
         "Widerstandswert (Pt500A) an Klemmen X25.11/X25.12 prüfen (Plan „Regler- und Sensorleiterplatte“)"
@@ -464,7 +464,7 @@
       "causes": [],
       "remedies": [
         "Ölstand im Verdichter prüfen, bei Bedarf Öl nachfüllen",
-        "Prüfen, ob zu viel Öl im Ölabscheider ist; Kältekreis ggf. durch Kältetechniker prüfen lassen"
+        "Prüfen, ob zu viel Öl im Ölabscheider ist. Kältekreis ggf. durch Kältetechniker prüfen lassen"
       ],
       "page": "94"
     },
@@ -475,7 +475,7 @@
       "causes": [],
       "remedies": [
         "Ölstand im Verdichter prüfen, bei Bedarf Öl nachfüllen",
-        "Prüfen, ob zu viel Öl im Ölabscheider ist; Kältekreis ggf. durch Kältetechniker prüfen lassen"
+        "Prüfen, ob zu viel Öl im Ölabscheider ist. Kältekreis ggf. durch Kältetechniker prüfen lassen"
       ],
       "page": "94"
     },
@@ -505,7 +505,7 @@
       "behavior": "Keine Raumbeheizung und Raumkühlung, nur Abtauen. Zum Abtauen dient ersatzweise der Luftaustrittstemperaturfühler",
       "causes": [],
       "remedies": [
-        "Widerstandswert (Pt500A) am Anschluss auf der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [2]“; die Anleitung nennt hier kein Gerät, bei Meldung 32 ist es Vitocal 200-A, Typ AWCI-AC 201.A)",
+        "Widerstandswert (Pt500A) am Anschluss auf der EEV-Leiterplatte prüfen (Plan „EEV-Leiterplatte [2]“, die Anleitung nennt hier kein Gerät, bei Meldung 32 ist es Vitocal 200-A, Typ AWCI-AC 201.A)",
         "Vitocal 100-S/111-S: Widerstandswert (NTC 15 kΩ) am Anschluss auf der Hauptleiterplatte der Außeneinheit prüfen (Plan „Hauptleiterplatte [7] / [7-1]“)"
       ],
       "page": "95"
@@ -892,7 +892,7 @@
       ],
       "remedies": [
         "Vitovent 200-C/300-F: Außenluft- und Abluftfilter tauschen, Filter nicht reinigen",
-        "Vitovent 200-W/300-C/300-W: Außenluft- und Abluftfilter reinigen; bei starker Verschmutzung beide tauschen, mindestens 1-mal jährlich"
+        "Vitovent 200-W/300-C/300-W: Außenluft- und Abluftfilter reinigen. Bei starker Verschmutzung beide tauschen, mindestens 1-mal jährlich"
       ],
       "page": "102"
     },
@@ -933,7 +933,7 @@
         "Motorströme/Motorschutz prüfen",
         "Sicherheitshochdruckschalter prüfen",
         "Ölstand im Verdichter prüfen, bei Bedarf Öl nachfüllen",
-        "Prüfen, ob zu viel Öl im Ölabscheider ist; Kältekreis ggf. durch Kältetechniker prüfen lassen",
+        "Prüfen, ob zu viel Öl im Ölabscheider ist. Kältekreis ggf. durch Kältetechniker prüfen lassen",
         "Nach Beheben der Störung Gerät aus- und wieder einschalten",
         "Hinweis: Der Ereigniszähler wird zurückgesetzt, sobald der Verdichter einmal durchgehend für „Optimale Laufzeit Verdichter 500A“ gelaufen ist"
       ],
@@ -976,7 +976,7 @@
         "Motorströme/Motorschutz prüfen",
         "Sicherheitshochdruckschalter prüfen",
         "Ölstand im Verdichter prüfen, bei Bedarf Öl nachfüllen",
-        "Prüfen, ob zu viel Öl im Ölabscheider ist; Kältekreis ggf. durch Kältetechniker prüfen lassen",
+        "Prüfen, ob zu viel Öl im Ölabscheider ist. Kältekreis ggf. durch Kältetechniker prüfen lassen",
         "Nach Beheben der Störung Gerät aus- und wieder einschalten",
         "Hinweis: Der Ereigniszähler wird zurückgesetzt, sobald der Verdichter einmal durchgehend für „Optimale Laufzeit Verdichter 500A“ gelaufen ist"
       ],
@@ -1342,7 +1342,7 @@
         }
       ],
       "remedies": [
-        "Sicherheitselemente an X3.8 und X3.9 prüfen (Plan „Rangierleiterplatte“/„Lüsterklemmen“); ohne Sicherheitselemente oder mit Feuchteanbauschalter 24 V– an F11: Brücke zwischen X3.9/X3.8 prüfen",
+        "Sicherheitselemente an X3.8 und X3.9 prüfen (Plan „Rangierleiterplatte“/„Lüsterklemmen“). Ohne Sicherheitselemente oder mit Feuchteanbauschalter 24 V– an F11: Brücke zwischen X3.9/X3.8 prüfen",
         "Brücke an Stecker F11 prüfen, falls für die Kühlung ein Feuchteanbauschalter 230 V~ an X3.8/X3.9 oder ein Feuchteanbauschalter 24 V– an der NC-Box verwendet wird",
         "Sole/Wasser-Wärmepumpen: Primärkreis, Primärpumpe und/oder Brunnenpumpe prüfen, Pumpe bei Bedarf tauschen",
         "Luft/Wasser-Wärmepumpen für Innen- oder Außenaufstellung (Monoblock): elektrische Anschlüsse am Ventilator prüfen, Ventilator mechanisch prüfen",
@@ -1367,7 +1367,7 @@
       "behavior": "Wärmepumpe geht nicht in Betrieb",
       "causes": [],
       "remedies": [
-        "Wärmepumpe ausschalten, Sitz des Codiersteckers prüfen, bei Bedarf neu einstecken; hilft das nicht, Codierstecker tauschen",
+        "Wärmepumpe ausschalten, Sitz des Codiersteckers prüfen, bei Bedarf neu einstecken. Hilft das nicht, Codierstecker tauschen",
         "Regler- und Sensorleiterplatte prüfen, bei Bedarf tauschen"
       ],
       "page": "110"

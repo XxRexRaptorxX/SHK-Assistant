@@ -8,8 +8,8 @@
   "title": "Volumenstrom",
   "description": "Berechnet den Volumenstrom aus Strömungsquerschnitt und mittlerer Strömungsgeschwindigkeit.\n\n**Praxis:** Rohr- und Kanalberechnungen in Heizung, Trinkwasser und Lüftung, z. B. Luftvolumenstrom aus der gemessenen Luftgeschwindigkeit an einem Auslass.",
   "explanation": {
-    "working": "Strömt ein Medium mit der Geschwindigkeit v durch einen Querschnitt A, schiebt sich pro Sekunde eine Säule der Länge v durch den Querschnitt. Ihr Volumen ist Querschnitt mal Länge:\n\n1. Strömungsquerschnitt bestimmen (z. B. Kreis: π · d² / 4, Rechteckkanal: Breite · Höhe).\n2. Mit der mittleren Geschwindigkeit multiplizieren: V̇ = A · v (m² · m/s = m³/s).\n\nFür m³/h mit 3600 multiplizieren; die App rechnet in die gewählte Einheit um.",
-    "meaning": "V̇ ist das Volumen, das pro Zeit durch den Querschnitt fließt. Für ein richtiges Ergebnis muss v der Mittelwert über den ganzen Querschnitt sein; eine einzelne Messung in der Kanal- oder Rohrmitte liegt meist darüber."
+    "working": "Strömt ein Medium mit der Geschwindigkeit v durch einen Querschnitt A, schiebt sich pro Sekunde eine Säule der Länge v durch den Querschnitt. Ihr Volumen ist Querschnitt mal Länge:\n\n1. Strömungsquerschnitt bestimmen (z. B. Kreis: π · d² / 4, Rechteckkanal: Breite · Höhe).\n2. Mit der mittleren Geschwindigkeit multiplizieren: V̇ = A · v (m² · m/s = m³/s).\n\nFür m³/h mit 3600 multiplizieren. Die App rechnet in die gewählte Einheit um.",
+    "meaning": "V̇ ist das Volumen, das pro Zeit durch den Querschnitt fließt. Für ein richtiges Ergebnis muss v der Mittelwert über den ganzen Querschnitt sein. Eine einzelne Messung in der Kanal- oder Rohrmitte liegt meist darüber."
   },
   "category": "Hydraulik",
   "subcategory": "Volumenstrom und Strömung",

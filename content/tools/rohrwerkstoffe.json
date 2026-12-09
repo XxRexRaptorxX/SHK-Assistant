@@ -8,7 +8,7 @@
   "kind": "pipeMaterials",
   "title": "Rohrwerkstoffe",
   "summary": "Zeigt passende Rohrwerkstoffe je Anlagensystem und Verlegung, mit Vor- und Nachteilen.",
-  "description": "Anlagensystem wählen, bei manchen Systemen noch das Untersystem und, wo es einen Unterschied macht, die Verlegung. Das Tool listet die Rohrwerkstoffe mit Bewertung, Bedingung und Quelle, darunter Vor- und Nachteile des Werkstoffs.\n\nGrundlage sind deutsche Quellen, vor allem Herstellerunterlagen für den deutschen Markt. Sie gelten für das jeweilige Rohrsystem; vor der Ausführung die Zulassung des eingesetzten Systems prüfen.",
+  "description": "Anlagensystem wählen, bei manchen Systemen noch das Untersystem und, wo es einen Unterschied macht, die Verlegung. Das Tool listet die Rohrwerkstoffe mit Bewertung, Bedingung und Quelle, darunter Vor- und Nachteile des Werkstoffs.\n\nGrundlage sind deutsche Quellen, vor allem Herstellerunterlagen für den deutschen Markt. Sie gelten für das jeweilige Rohrsystem. Vor der Ausführung die Zulassung des eingesetzten Systems prüfen.",
   "category": "Planung",
   "tags": [
     "heizung",
@@ -60,15 +60,15 @@
       ],
       "cons": [
         {
-          "text": "Hohe Kosten; deshalb meist dort eingesetzt, wo besondere Anforderungen an die Trinkwasserqualität bestehen.",
+          "text": "Hohe Kosten. Deshalb meist dort eingesetzt, wo besondere Anforderungen an die Trinkwasserqualität bestehen.",
           "source": "BauNetz Wissen"
         },
         {
-          "text": "Kein Kontakt mit chloridhaltigen Baustoffen oder Mörtel; Dämmstoffe dürfen höchstens 0,05 % wasserlösliche Chlorid-Ionen enthalten.",
+          "text": "Kein Kontakt mit chloridhaltigen Baustoffen oder Mörtel. Dämmstoffe dürfen höchstens 0,05 % wasserlösliche Chlorid-Ionen enthalten.",
           "source": "Viega Sanpress Inox"
         },
         {
-          "text": "Nicht unmittelbar mit verzinktem Stahl verbinden; dafür Übergänge aus Rotguss oder Siliziumbronze.",
+          "text": "Nicht unmittelbar mit verzinktem Stahl verbinden. Dafür Übergänge aus Rotguss oder Siliziumbronze.",
           "source": "Viega Sanpress Inox"
         },
         {
@@ -109,7 +109,7 @@
           "source": "Viega 2008"
         },
         {
-          "text": "Durch den Verzicht auf Nickel preiswerter als Edelstahl 1.4401; Mischinstallation mit 1.4401 möglich.",
+          "text": "Durch den Verzicht auf Nickel preiswerter als Edelstahl 1.4401. Mischinstallation mit 1.4401 möglich.",
           "source": "Viega 2008"
         },
         {
@@ -123,11 +123,11 @@
       ],
       "cons": [
         {
-          "text": "Kein Kontakt mit chloridhaltigen Baustoffen oder Mörtel; Dämmstoffe dürfen höchstens 0,05 % wasserlösliche Chlorid-Ionen enthalten.",
+          "text": "Kein Kontakt mit chloridhaltigen Baustoffen oder Mörtel. Dämmstoffe dürfen höchstens 0,05 % wasserlösliche Chlorid-Ionen enthalten.",
           "source": "Viega Sanpress Inox"
         },
         {
-          "text": "Nicht unmittelbar mit verzinktem Stahl verbinden; dafür Übergänge aus Rotguss oder Siliziumbronze.",
+          "text": "Nicht unmittelbar mit verzinktem Stahl verbinden. Dafür Übergänge aus Rotguss oder Siliziumbronze.",
           "source": "Viega Sanpress Inox"
         },
         {
@@ -162,7 +162,7 @@
           "source": "Esta Rohr 2011"
         },
         {
-          "text": "Verarbeitung wie bei Edelstahl 1.4401 und 1.4521; bis Größe 28 mm mit r = 3,5 × d biegbar.",
+          "text": "Verarbeitung wie bei Edelstahl 1.4401 und 1.4521. Bis Größe 28 mm mit r = 3,5 × d biegbar.",
           "source": "Esta Rohr 2011"
         }
       ],
@@ -172,7 +172,7 @@
           "source": "Esta Rohr 2011"
         },
         {
-          "text": "Mit Profipress-Pressverbindern aus Kupfer die Verbindungsstellen mit Korrosionsschutzbinde schützen; Viega empfiehlt Sanpress-, Sanpress Inox- oder Temponox-Pressverbinder.",
+          "text": "Mit Profipress-Pressverbindern aus Kupfer die Verbindungsstellen mit Korrosionsschutzbinde schützen. Viega empfiehlt Sanpress-, Sanpress Inox- oder Temponox-Pressverbinder.",
           "source": "Viega Medienliste 2025"
         }
       ],
@@ -320,7 +320,7 @@
           "source": "BauNetz Wissen"
         },
         {
-          "text": "Korrosionsbeständig; frei verlegt in Räumen normalerweise ohne äußeren Korrosionsschutz.",
+          "text": "Korrosionsbeständig. Frei verlegt in Räumen normalerweise ohne äußeren Korrosionsschutz.",
           "source": "BauNetz Wissen; Viega Profipress"
         },
         {
@@ -411,7 +411,7 @@
           "source": "UBA 2026"
         },
         {
-          "text": "Korrodiert durch kupferhaltiges Wasser; darf deshalb nie hinter kupfernen Bauteilen eingebaut werden.",
+          "text": "Korrodiert durch kupferhaltiges Wasser. Darf deshalb nie hinter kupfernen Bauteilen eingebaut werden.",
           "source": "BauNetz Wissen"
         }
       ],
@@ -444,7 +444,7 @@
           "source": "TECE TECEflex 2024"
         },
         {
-          "text": "Biegefest und formstabil, dadurch leicht zu verlegen; korrosionsbeständig.",
+          "text": "Biegefest und formstabil, dadurch leicht zu verlegen. Korrosionsbeständig.",
           "source": "TECE TECEflex 2024"
         },
         {
@@ -458,7 +458,7 @@
       ],
       "cons": [
         {
-          "text": "Bauteile dürfen nie über 100 °C erwärmt werden; offene Flammen sind verboten.",
+          "text": "Bauteile dürfen nie über 100 °C erwärmt werden. Offene Flammen sind verboten.",
           "source": "TECE TECEflex 2024"
         },
         {
@@ -541,7 +541,7 @@
           "source": "BauNetz Wissen"
         },
         {
-          "text": "Empfindlich gegen mechanische Beanspruchung; UV-Strahlung und niedrige Temperaturen führen zur Versprödung.",
+          "text": "Empfindlich gegen mechanische Beanspruchung. UV-Strahlung und niedrige Temperaturen führen zur Versprödung.",
           "source": "BauNetz Wissen"
         }
       ],
@@ -603,7 +603,7 @@
           "source": "BauNetz Wissen"
         },
         {
-          "text": "Empfindlich gegen mechanische Beanspruchung; UV-Strahlung und niedrige Temperaturen führen zur Versprödung.",
+          "text": "Empfindlich gegen mechanische Beanspruchung. UV-Strahlung und niedrige Temperaturen führen zur Versprödung.",
           "source": "BauNetz Wissen"
         }
       ],
@@ -638,7 +638,7 @@
           "source": "BauNetz Wissen"
         },
         {
-          "text": "Empfindlich gegen mechanische Beanspruchung; UV-Strahlung und niedrige Temperaturen führen zur Versprödung.",
+          "text": "Empfindlich gegen mechanische Beanspruchung. UV-Strahlung und niedrige Temperaturen führen zur Versprödung.",
           "source": "BauNetz Wissen"
         }
       ],
@@ -698,7 +698,7 @@
       ],
       "cons": [
         {
-          "text": "Belegte Schallwerte nennt die Quelle nicht; bei Schallschutzanforderungen Prüfbericht für Rohr und Schelle verlangen.",
+          "text": "Belegte Schallwerte nennt die Quelle nicht. Bei Schallschutzanforderungen Prüfbericht für Rohr und Schelle verlangen.",
           "source": "BauNetz Wissen; Fraunhofer IBP 2016"
         }
       ],
@@ -771,7 +771,7 @@
       "description": "Muffenloses, schutzbeschichtetes Rohr aus Grauguss nach DIN EN 877, DN 40–300, verbunden mit Spannhülsen oder Schellen.",
       "pros": [
         {
-          "text": "Hohe Masse dämpft Schall; die Werte hängen stark von der Befestigung ab.",
+          "text": "Hohe Masse dämpft Schall. Die Werte hängen stark von der Befestigung ab.",
           "source": "Düker Schallschutz"
         }
       ],
@@ -827,7 +827,7 @@
       "pros": [],
       "cons": [
         {
-          "text": "Nur eingeschränkt zu reinigen; Einsatz auf das Notwendige beschränken.",
+          "text": "Nur eingeschränkt zu reinigen. Einsatz auf das Notwendige beschränken.",
           "source": "BauNetz Lüftungskanäle"
         }
       ],
@@ -934,7 +934,7 @@
       ],
       "pros": [
         {
-          "text": "Dickwandiger als HT- und KG-Rohre; meist als Grundleitung eingebaut, z. B. für Regenwasser.",
+          "text": "Dickwandiger als HT- und KG-Rohre. Meist als Grundleitung eingebaut, z. B. für Regenwasser.",
           "source": "BauNetz Abwasserleitungen"
         }
       ],
@@ -1024,7 +1024,7 @@
           "source": "BauNetz Wissen"
         },
         {
-          "text": "Empfindlich gegen mechanische Beanspruchung; UV-Strahlung und niedrige Temperaturen führen zur Versprödung.",
+          "text": "Empfindlich gegen mechanische Beanspruchung. UV-Strahlung und niedrige Temperaturen führen zur Versprödung.",
           "source": "BauNetz Wissen"
         }
       ],
@@ -1048,7 +1048,7 @@
       ],
       "cons": [
         {
-          "text": "In Kühl-, Kälte- und Frostschutzkreisläufen Korrosionsschutz der Rohre nach AGI Q151 vorsehen; die Megapress-Verbinder sind Zink-Nickel-beschichtet.",
+          "text": "In Kühl-, Kälte- und Frostschutzkreisläufen Korrosionsschutz der Rohre nach AGI Q151 vorsehen. Die Megapress-Verbinder sind Zink-Nickel-beschichtet.",
           "source": "Viega Medienliste 2025"
         }
       ],
@@ -1111,7 +1111,7 @@
       ],
       "pros": [
         {
-          "text": "Auf der UBA-Positivliste; für Trinkwasser, Gas, Heizung und Druckluft einsetzbar.",
+          "text": "Auf der UBA-Positivliste. Für Trinkwasser, Gas, Heizung und Druckluft einsetzbar.",
           "source": "TECE TECEflex 2024"
         },
         {
@@ -1142,11 +1142,11 @@
       ],
       "pros": [
         {
-          "text": "Gleichwertig mit Rotguss und international einheitlich verwendbar; Mischinstallation mit Rotguss uneingeschränkt möglich.",
+          "text": "Gleichwertig mit Rotguss und international einheitlich verwendbar. Mischinstallation mit Rotguss uneingeschränkt möglich.",
           "source": "TECE TECEflex 2024"
         },
         {
-          "text": "Auf der UBA-Positivliste; für Trinkwasser, Gas, Heizung und Druckluft einsetzbar.",
+          "text": "Auf der UBA-Positivliste. Für Trinkwasser, Gas, Heizung und Druckluft einsetzbar.",
           "source": "TECE TECEflex 2024"
         },
         {
@@ -1178,7 +1178,7 @@
       ],
       "pros": [
         {
-          "text": "Für hohe Temperaturen und Betriebsdrücke ausgelegt; überwiegend als Hauptleitung größerer Fernwärmenetze.",
+          "text": "Für hohe Temperaturen und Betriebsdrücke ausgelegt. Überwiegend als Hauptleitung größerer Fernwärmenetze.",
           "source": "HCU Hamburg 2025"
         },
         {
@@ -1207,11 +1207,11 @@
       ],
       "pros": [
         {
-          "text": "Korrosionsbeständig, chemisch beständig, sehr geringe Rauigkeit; Sauerstoffsperre aus EVOH nach DIN 4726.",
+          "text": "Korrosionsbeständig, chemisch beständig, sehr geringe Rauigkeit. Sauerstoffsperre aus EVOH nach DIN 4726.",
           "source": "REHAU TI Nahwärme 2020"
         },
         {
-          "text": "Ringbunde bis 570 m für lange Trassen ohne Kupplungen; keine Dehnpolster oder Kompensatoren nötig.",
+          "text": "Ringbunde bis 570 m für lange Trassen ohne Kupplungen. Keine Dehnpolster oder Kompensatoren nötig.",
           "source": "REHAU TI Nahwärme 2020"
         },
         {
@@ -1297,11 +1297,11 @@
           "source": "BauNetz Wissen"
         },
         {
-          "text": "Bei verschiedenen Rohrwerkstoffen die Fließregel einhalten: kein Kupfer in Fließrichtung vor verzinktem Stahl; Edelstahl und verzinkten Stahl nicht unmittelbar verbinden.",
+          "text": "Bei verschiedenen Rohrwerkstoffen die Fließregel einhalten: kein Kupfer in Fließrichtung vor verzinktem Stahl. Edelstahl und verzinkten Stahl nicht unmittelbar verbinden.",
           "source": "Viega Profipress; Viega Sanpress Inox"
         },
         {
-          "text": "Viega-Pressverbindersysteme für Trinkwasser bis 1,0 MPa (10 bar) und 80 °C, kurzzeitig bis 95 °C für höchstens 60 Minuten; Werkstoffauswahl nach DIN EN 12502-1.",
+          "text": "Viega-Pressverbindersysteme für Trinkwasser bis 1,0 MPa (10 bar) und 80 °C, kurzzeitig bis 95 °C für höchstens 60 Minuten. Werkstoffauswahl nach DIN EN 12502-1.",
           "source": "Viega Medienliste 2025"
         },
         {
@@ -1316,7 +1316,7 @@
           "installations": [
             "aufputz"
           ],
-          "note": "Für Trinkwasser nach DIN 1988-200 und EN 806-2; Chlorid im Wasser höchstens 250 mg/l.",
+          "note": "Für Trinkwasser nach DIN 1988-200 und EN 806-2. Chlorid im Wasser höchstens 250 mg/l.",
           "source": "Viega Sanpress Inox; BauNetz Wissen"
         },
         {
@@ -1325,7 +1325,7 @@
           "installations": [
             "unterputz"
           ],
-          "note": "Für Trinkwasser nach DIN 1988-200 und EN 806-2; Chlorid im Wasser höchstens 250 mg/l. Kein Kontakt mit chloridhaltigen Baustoffen oder Mörtel.",
+          "note": "Für Trinkwasser nach DIN 1988-200 und EN 806-2. Chlorid im Wasser höchstens 250 mg/l. Kein Kontakt mit chloridhaltigen Baustoffen oder Mörtel.",
           "source": "Viega Sanpress Inox; BauNetz Wissen"
         },
         {
@@ -1334,7 +1334,7 @@
           "installations": [
             "aufputz"
           ],
-          "note": "Preis/Leistung: nickelfrei und dadurch günstiger als 1.4401. Für Trinkwasser nach DIN 1988-200 und EN 806-2; Chlorid im Wasser höchstens 250 mg/l.",
+          "note": "Preis/Leistung: nickelfrei und dadurch günstiger als 1.4401. Für Trinkwasser nach DIN 1988-200 und EN 806-2. Chlorid im Wasser höchstens 250 mg/l.",
           "source": "Viega Sanpress Inox; Viega 2008"
         },
         {
@@ -1343,13 +1343,13 @@
           "installations": [
             "unterputz"
           ],
-          "note": "4401. Für Trinkwasser nach DIN 1988-200 und EN 806-2; Chlorid im Wasser höchstens 250 mg/l. Kein Kontakt mit chloridhaltigen Baustoffen oder Mörtel. Starres Rohr: unter Putz werden nur flexible Rohre empfohlen.",
+          "note": "4401. Für Trinkwasser nach DIN 1988-200 und EN 806-2. Chlorid im Wasser höchstens 250 mg/l. Kein Kontakt mit chloridhaltigen Baustoffen oder Mörtel. Starres Rohr: unter Putz werden nur flexible Rohre empfohlen.",
           "source": "Viega Sanpress Inox; Viega 2008"
         },
         {
           "material": "mehrschichtverbund",
           "level": "suitable",
-          "note": "DVGW-zertifiziert; Anwendungsklasse 2 bei 10 bar nach ISO 10508. Unterputzmontage möglich. Flexibles Rohr: auf Putz werden nur starre Rohre empfohlen.",
+          "note": "DVGW-zertifiziert. Anwendungsklasse 2 bei 10 bar nach ISO 10508. Unterputzmontage möglich. Flexibles Rohr: auf Putz werden nur starre Rohre empfohlen.",
           "source": "TECE TECEflex 2024; sanier.de",
           "installations": [
             "aufputz"
@@ -1358,7 +1358,7 @@
         {
           "material": "mehrschichtverbund",
           "level": "recommended",
-          "note": "Preis/Leistung: flexibel und leicht zu verlegen, ein Rohrsystem für Trinkwasser, Heizung, Druckluft und Gas. DVGW-zertifiziert; Anwendungsklasse 2 bei 10 bar nach ISO 10508. Unterputzmontage möglich.",
+          "note": "Preis/Leistung: flexibel und leicht zu verlegen, ein Rohrsystem für Trinkwasser, Heizung, Druckluft und Gas. DVGW-zertifiziert. Anwendungsklasse 2 bei 10 bar nach ISO 10508. Unterputzmontage möglich.",
           "source": "TECE TECEflex 2024; sanier.de",
           "installations": [
             "unterputz"
@@ -1376,7 +1376,7 @@
         {
           "material": "peXSperre",
           "level": "recommended",
-          "note": "Vollkunststoffrohr von der Rolle, leicht zu verlegen; Anwendungsklasse 2 bei 10 bar nach ISO 10508.",
+          "note": "Vollkunststoffrohr von der Rolle, leicht zu verlegen. Anwendungsklasse 2 bei 10 bar nach ISO 10508.",
           "source": "TECE TECEflex 2024",
           "installations": [
             "unterputz"
@@ -1391,19 +1391,19 @@
         {
           "material": "peX",
           "level": "suitable",
-          "note": "Bei 10 bar bis 95 °C; Zulassung für Trinkwasser erforderlich.",
+          "note": "Bei 10 bar bis 95 °C. Zulassung für Trinkwasser erforderlich.",
           "source": "BauNetz Wissen"
         },
         {
           "material": "pb",
           "level": "suitable",
-          "note": "Wie PE-X; Zulassung für Trinkwasser erforderlich.",
+          "note": "Wie PE-X. Zulassung für Trinkwasser erforderlich.",
           "source": "BauNetz Wissen"
         },
         {
           "material": "pvcC",
           "level": "suitable",
-          "note": "Für Kalt- und Warmwasser; Zulassung für Trinkwasser erforderlich.",
+          "note": "Für Kalt- und Warmwasser. Zulassung für Trinkwasser erforderlich.",
           "source": "BauNetz Wissen"
         },
         {
@@ -1433,13 +1433,13 @@
         {
           "material": "cStahlVerzinkt",
           "level": "avoid",
-          "note": "Laut Hersteller nicht für Trinkwasser geeignet; Rohre und Pressverbinder tragen das Symbol „Kein Trinkwasser“.",
+          "note": "Laut Hersteller nicht für Trinkwasser geeignet. Rohre und Pressverbinder tragen das Symbol „Kein Trinkwasser“.",
           "source": "Viega Prestabo"
         },
         {
           "material": "cStahlKunststoffmantel",
           "level": "avoid",
-          "note": "Laut Hersteller nicht für Trinkwasser geeignet; Rohre und Pressverbinder tragen das Symbol „Kein Trinkwasser“.",
+          "note": "Laut Hersteller nicht für Trinkwasser geeignet. Rohre und Pressverbinder tragen das Symbol „Kein Trinkwasser“.",
           "source": "Viega Prestabo"
         },
         {
@@ -1451,7 +1451,7 @@
         {
           "material": "pp",
           "level": "suitable",
-          "note": "Als Kunststoff für Trinkwasser genannt; Zulassung erforderlich.",
+          "note": "Als Kunststoff für Trinkwasser genannt. Zulassung erforderlich.",
           "source": "BauNetz Wissen"
         },
         {
@@ -1475,7 +1475,7 @@
         {
           "material": "messing",
           "level": "limited",
-          "note": "Standardmessing ist für Trinkwasser nicht freigegeben; nur Kupfer-Zink-Legierungen aus der UBA-Positivliste.",
+          "note": "Standardmessing ist für Trinkwasser nicht freigegeben. Nur Kupfer-Zink-Legierungen aus der UBA-Positivliste.",
           "source": "TECE TECEflex 2024; UBA 2026"
         }
       ],
@@ -1496,13 +1496,13 @@
             {
               "material": "pvcU",
               "level": "limited",
-              "note": "Nur bis 20 °C; Zulassung für Trinkwasser erforderlich.",
+              "note": "Nur bis 20 °C. Zulassung für Trinkwasser erforderlich.",
               "source": "BauNetz Wissen"
             }
           ],
           "protection": [
             {
-              "text": "Kaltwasser gegen Erwärmung schützen: Kaltwasserleitungen ausreichend stark dämmen; in Vorwänden kalt unten und warm oben führen, Hohlräume gegebenenfalls mit Dämmstoff verfüllen.",
+              "text": "Kaltwasser gegen Erwärmung schützen: Kaltwasserleitungen ausreichend stark dämmen. In Vorwänden kalt unten und warm oben führen, Hohlräume gegebenenfalls mit Dämmstoff verfüllen.",
               "source": "TECE TECEflex 2024"
             },
             {
@@ -1542,11 +1542,11 @@
       ],
       "protection": [
         {
-          "text": "Edelstahl: Dämmstoffe dürfen höchstens 0,05 % wasserlösliche Chlorid-Ionen enthalten; geschlossenzellige Dämmschläuche an allen Stoß- und Schnittkanten sorgfältig verkleben.",
+          "text": "Edelstahl: Dämmstoffe dürfen höchstens 0,05 % wasserlösliche Chlorid-Ionen enthalten. Geschlossenzellige Dämmschläuche an allen Stoß- und Schnittkanten sorgfältig verkleben.",
           "source": "Viega Sanpress Inox"
         },
         {
-          "text": "Kupferrohr wird werkseitig oft kunststoffummantelt (Schutz gegen Schwitzwasser und äußere Einflüsse); eine Ummantelung mit Wärmedämmung ist üblich.",
+          "text": "Kupferrohr wird werkseitig oft kunststoffummantelt (Schutz gegen Schwitzwasser und äußere Einflüsse). Eine Ummantelung mit Wärmedämmung ist üblich.",
           "source": "BauNetz Wissen"
         },
         {
@@ -1575,7 +1575,7 @@
               "source": "Viega Sanpress Inox"
             },
             {
-              "text": "Laut Medienliste für Pumpen-Warmwasserheizungen nach DIN EN 12828 bis 105 °C; Systeme mit FKM-Dichtelement (z. B. Profipress S, Megapress S) für -5 bis +140 °C.",
+              "text": "Laut Medienliste für Pumpen-Warmwasserheizungen nach DIN EN 12828 bis 105 °C. Systeme mit FKM-Dichtelement (z. B. Profipress S, Megapress S) für -5 bis +140 °C.",
               "source": "Viega Medienliste 2025"
             }
           ],
@@ -1595,7 +1595,7 @@
               "installations": [
                 "unterputz"
               ],
-              "note": "Vom Hersteller für Fußbodenbereich und Unterputz empfohlen; Pressverbinder und Rohrenden zusätzlich mit Korrosionsschutzbinde versehen. Starres Rohr: unter Putz werden nur flexible Rohre empfohlen.",
+              "note": "Vom Hersteller für Fußbodenbereich und Unterputz empfohlen. Pressverbinder und Rohrenden zusätzlich mit Korrosionsschutzbinde versehen. Starres Rohr: unter Putz werden nur flexible Rohre empfohlen.",
               "source": "Viega Prestabo"
             },
             {
@@ -1637,7 +1637,7 @@
             {
               "material": "edelstahl4520",
               "level": "recommended",
-              "note": "Preis/Leistung: laut Hersteller kostengünstige Edelstahl-Alternative. Speziell für Heizungsanlagen; bis 16 bar und 110 °C.",
+              "note": "Preis/Leistung: laut Hersteller kostengünstige Edelstahl-Alternative. Speziell für Heizungsanlagen. Bis 16 bar und 110 °C.",
               "source": "Esta Rohr 2011",
               "installations": [
                 "aufputz"
@@ -1646,7 +1646,7 @@
             {
               "material": "edelstahl4520",
               "level": "suitable",
-              "note": "Speziell für Heizungsanlagen; bis 16 bar und 110 °C. Starres Rohr: unter Putz werden nur flexible Rohre empfohlen.",
+              "note": "Speziell für Heizungsanlagen. Bis 16 bar und 110 °C. Starres Rohr: unter Putz werden nur flexible Rohre empfohlen.",
               "source": "Esta Rohr 2011",
               "installations": [
                 "unterputz"
@@ -1658,7 +1658,7 @@
               "installations": [
                 "aufputz"
               ],
-              "note": "Für Heizungswasser in Pumpen-Warmwasser-Heizungsanlagen; frei verlegt normalerweise ohne äußeren Korrosionsschutz.",
+              "note": "Für Heizungswasser in Pumpen-Warmwasser-Heizungsanlagen. Frei verlegt normalerweise ohne äußeren Korrosionsschutz.",
               "source": "Viega Profipress"
             },
             {
@@ -1673,7 +1673,7 @@
             {
               "material": "mehrschichtverbund",
               "level": "suitable",
-              "note": "Anwendungsklasse 5 nach ISO 10508 (Hochtemperatur-Radiatorenanbindung); bei konstantem Heizbetrieb Vorlauf höchstens 70 °C. Unterputzmontage möglich. Flexibles Rohr: auf Putz werden nur starre Rohre empfohlen.",
+              "note": "Anwendungsklasse 5 nach ISO 10508 (Hochtemperatur-Radiatorenanbindung). Bei konstantem Heizbetrieb Vorlauf höchstens 70 °C. Unterputzmontage möglich. Flexibles Rohr: auf Putz werden nur starre Rohre empfohlen.",
               "source": "TECE TECEflex 2024",
               "installations": [
                 "aufputz"
@@ -1682,7 +1682,7 @@
             {
               "material": "mehrschichtverbund",
               "level": "recommended",
-              "note": "Preis/Leistung: leicht zu verlegen, ein Rohrsystem für mehrere Gewerke. Anwendungsklasse 5 nach ISO 10508 (Hochtemperatur-Radiatorenanbindung); bei konstantem Heizbetrieb Vorlauf höchstens 70 °C. Unterputzmontage möglich.",
+              "note": "Preis/Leistung: leicht zu verlegen, ein Rohrsystem für mehrere Gewerke. Anwendungsklasse 5 nach ISO 10508 (Hochtemperatur-Radiatorenanbindung). Bei konstantem Heizbetrieb Vorlauf höchstens 70 °C. Unterputzmontage möglich.",
               "source": "TECE TECEflex 2024",
               "installations": [
                 "unterputz"
@@ -1694,7 +1694,7 @@
               "installations": [
                 "aufputz"
               ],
-              "note": "Nur in warmer, trockener Umgebung ohne dauerhafte Feuchtigkeit; nur geschlossene Kreisläufe ohne Sauerstoffeintrag.",
+              "note": "Nur in warmer, trockener Umgebung ohne dauerhafte Feuchtigkeit. Nur geschlossene Kreisläufe ohne Sauerstoffeintrag.",
               "source": "Viega Prestabo"
             },
             {
@@ -1703,7 +1703,7 @@
               "installations": [
                 "unterputz"
               ],
-              "note": "Der Hersteller empfiehlt unter Putz das PP-ummantelte Rohr. Die Verzinkung schützt bei Feuchtigkeit nicht dauerhaft; Kontakt mit Spachtelmasse oder Ausgleichsestrich vermeiden.",
+              "note": "Der Hersteller empfiehlt unter Putz das PP-ummantelte Rohr. Die Verzinkung schützt bei Feuchtigkeit nicht dauerhaft. Kontakt mit Spachtelmasse oder Ausgleichsestrich vermeiden.",
               "source": "Viega Prestabo"
             },
             {
@@ -1727,7 +1727,7 @@
               "installations": [
                 "unterputz"
               ],
-              "note": "Für die Heizkörperanbindung vorgesehen, Anwendungsklasse 5 bei 6 bar; Vollkunststoffrohr von der Rolle, leicht zu verlegen.",
+              "note": "Für die Heizkörperanbindung vorgesehen, Anwendungsklasse 5 bei 6 bar. Vollkunststoffrohr von der Rolle, leicht zu verlegen.",
               "source": "TECE TECEflex 2024"
             },
             {
@@ -1765,7 +1765,7 @@
           ],
           "protection": [
             {
-              "text": "C-Stahl: außerhalb feuchtigkeitsgefährdeter Bereiche verlegen; im Fußbodenaufbau mit wasserundurchlässiger, dicht verklebter Trennfolie gegen Estrichfeuchte schützen; geschlossenzellige Dämmschläuche an Stoß- und Schnittkanten verkleben (kein Ersatz für Korrosionsschutz).",
+              "text": "C-Stahl: außerhalb feuchtigkeitsgefährdeter Bereiche verlegen. Im Fußbodenaufbau mit wasserundurchlässiger, dicht verklebter Trennfolie gegen Estrichfeuchte schützen. Geschlossenzellige Dämmschläuche an Stoß- und Schnittkanten verkleben (kein Ersatz für Korrosionsschutz).",
               "source": "Viega Prestabo"
             },
             {
@@ -1799,7 +1799,7 @@
             {
               "material": "peXSperre",
               "level": "recommended",
-              "note": "Vollkunststoffrohr von der Rolle, unempfindlich gegen Außenfeuchte. Mit innenliegender Diffusionssperre; für Fußbodenheizung vorgesehen, Anwendungsklasse 5 bei 6 bar nach ISO 10508.",
+              "note": "Vollkunststoffrohr von der Rolle, unempfindlich gegen Außenfeuchte. Mit innenliegender Diffusionssperre. Für Fußbodenheizung vorgesehen, Anwendungsklasse 5 bei 6 bar nach ISO 10508.",
               "source": "TECE TECEflex 2024"
             }
           ]
@@ -1828,7 +1828,7 @@
               "source": "Viega Sanpress Inox; Viega Profipress"
             },
             {
-              "text": "Laut Medienliste ab -25 °C; offene Kühlsysteme nur nach Rücksprache mit dem Hersteller. Frostschutzmittel und Kühlsolen (z. B. Antifrogen N/L, Tyfocor, Ethylen- oder Propylenglykol) bis 50 % Konzentration, 1,6 MPa, -25 bis 105 °C.",
+              "text": "Laut Medienliste ab -25 °C. Offene Kühlsysteme nur nach Rücksprache mit dem Hersteller. Frostschutzmittel und Kühlsolen (z. B. Antifrogen N/L, Tyfocor, Ethylen- oder Propylenglykol) bis 50 % Konzentration, 1,6 MPa, -25 bis 105 °C.",
               "source": "Viega Medienliste 2025"
             }
           ],
@@ -1860,19 +1860,19 @@
             {
               "material": "cStahlVerzinkt",
               "level": "limited",
-              "note": "Nur mit lückenlosem äußerem Korrosionsschutz, weil Tauwasser sonst zu Korrosion führt; nur ohne Sauerstoffeintrag. Korrosionsschutz nach AGI Q151.",
+              "note": "Nur mit lückenlosem äußerem Korrosionsschutz, weil Tauwasser sonst zu Korrosion führt. Nur ohne Sauerstoffeintrag. Korrosionsschutz nach AGI Q151.",
               "source": "Viega Prestabo; Viega Medienliste 2025"
             },
             {
               "material": "cStahlKunststoffmantel",
               "level": "limited",
-              "note": "Nur mit lückenlosem äußerem Korrosionsschutz, weil Tauwasser sonst zu Korrosion führt; nur ohne Sauerstoffeintrag.",
+              "note": "Nur mit lückenlosem äußerem Korrosionsschutz, weil Tauwasser sonst zu Korrosion führt. Nur ohne Sauerstoffeintrag.",
               "source": "Viega Prestabo"
             },
             {
               "material": "cStahlInnenAussenVerzinkt",
               "level": "avoid",
-              "note": "Mit Frostschutz-Zusätzen kann sich die Zinkschicht lösen und Anlagenteile verstopfen; laut Hersteller nicht für Kühlanlagen. Widerspruch: Die Viega-Medienliste nennt das sendzimirverzinkte Prestabo-Rohr für Kühlwasser im geschlossenen Kreislauf ohne Zusätze und mit Korrosionsschutz nach AGI Q151; bis zur Klärung beim Hersteller hier als nicht geeignet geführt.",
+              "note": "Mit Frostschutz-Zusätzen kann sich die Zinkschicht lösen und Anlagenteile verstopfen. Laut Hersteller nicht für Kühlanlagen. Widerspruch: Die Viega-Medienliste nennt das sendzimirverzinkte Prestabo-Rohr für Kühlwasser im geschlossenen Kreislauf ohne Zusätze und mit Korrosionsschutz nach AGI Q151. Bis zur Klärung beim Hersteller hier als nicht geeignet geführt.",
               "source": "Viega Prestabo; Viega Medienliste 2025"
             },
             {
@@ -1918,7 +1918,7 @@
             {
               "material": "kupfer",
               "level": "recommended",
-              "note": "Kältemittelleitungen werden aus Kupfer ausgeführt, wie in den Anleitungen der Klimageräte; nicht mit Pressverbindern verbinden.",
+              "note": "Kältemittelleitungen werden aus Kupfer ausgeführt, wie in den Anleitungen der Klimageräte. Nicht mit Pressverbindern verbinden.",
               "source": "Vorgabe Inhaber 12.11.2026; Viega Planungswissen Prozesswässer"
             }
           ]
@@ -1990,7 +1990,7 @@
           "source": "Viega Profipress G"
         },
         {
-          "text": "Laut Medienliste für Erdgas und Flüssiggas (nach G 260) nur die Systeme mit HNBR-Dichtelement (Profipress G, Sanpress Inox G, Megapress G), bis 0,5 MPa; bei HTB-Anforderung mit Profipress G und Sanpress Inox G höchstens 0,1 MPa Betriebsdruck.",
+          "text": "Laut Medienliste für Erdgas und Flüssiggas (nach G 260) nur die Systeme mit HNBR-Dichtelement (Profipress G, Sanpress Inox G, Megapress G), bis 0,5 MPa. Bei HTB-Anforderung mit Profipress G und Sanpress Inox G höchstens 0,1 MPa Betriebsdruck.",
           "source": "Viega Medienliste 2025"
         }
       ],
@@ -2001,7 +2001,7 @@
           "installations": [
             "aufputz"
           ],
-          "note": "Ohne die Grenze von 100 mbar der Verbundrohre. Mit Gas-Pressverbindern (gelb gekennzeichnet); Niederdruck bis 100 mbar und Mitteldruck bis 1 bar. Frei verlegt normalerweise ohne äußeren Korrosionsschutz.",
+          "note": "Ohne die Grenze von 100 mbar der Verbundrohre. Mit Gas-Pressverbindern (gelb gekennzeichnet). Niederdruck bis 100 mbar und Mitteldruck bis 1 bar. Frei verlegt normalerweise ohne äußeren Korrosionsschutz.",
           "source": "Viega Profipress G"
         },
         {
@@ -2010,7 +2010,7 @@
           "installations": [
             "unterputz"
           ],
-          "note": "Mit Gas-Pressverbindern (gelb gekennzeichnet). Bei Kontakt mit aggressiven, z. B. nitrit- oder ammoniumhaltigen Baustoffen äußeren Korrosionsschutz vorsehen; in Aussparungen in Rohdecken oder in der Ausgleichsschicht wie erdverlegte Leitungen schützen. Starres Rohr: unter Putz werden nur flexible Rohre empfohlen.",
+          "note": "Mit Gas-Pressverbindern (gelb gekennzeichnet). Bei Kontakt mit aggressiven, z. B. nitrit- oder ammoniumhaltigen Baustoffen äußeren Korrosionsschutz vorsehen. In Aussparungen in Rohdecken oder in der Ausgleichsschicht wie erdverlegte Leitungen schützen. Starres Rohr: unter Putz werden nur flexible Rohre empfohlen.",
           "source": "Viega Profipress G"
         },
         {
@@ -2043,7 +2043,7 @@
           "installations": [
             "aufputz"
           ],
-          "note": "Edelstahl-Gassystem ausschließlich mit Rohr 1.4401; Niederdruck, Mitteldruck bis 1 bar und Flüssiggas bis 5 bar.",
+          "note": "Edelstahl-Gassystem ausschließlich mit Rohr 1.4401. Niederdruck, Mitteldruck bis 1 bar und Flüssiggas bis 5 bar.",
           "source": "Viega Sanpress Inox G"
         },
         {
@@ -2052,7 +2052,7 @@
           "installations": [
             "unterputz"
           ],
-          "note": "Ausschließlich Rohr 1.4401; kein Kontakt mit chloridhaltigen Baustoffen oder Mörtel. Starres Rohr: unter Putz werden nur flexible Rohre empfohlen.",
+          "note": "Ausschließlich Rohr 1.4401. Kein Kontakt mit chloridhaltigen Baustoffen oder Mörtel. Starres Rohr: unter Putz werden nur flexible Rohre empfohlen.",
           "source": "Viega Sanpress Inox G; Viega Sanpress Inox"
         },
         {
@@ -2089,7 +2089,7 @@
       ],
       "protection": [
         {
-          "text": "In Aussparungen in Rohdecken oder in der Ausgleichsschicht Gasleitungen wie erdverlegte Leitungen gegen Korrosion schützen; bei Kontakt mit nitrit- oder ammoniumhaltigen Baustoffen äußerer Korrosionsschutz.",
+          "text": "In Aussparungen in Rohdecken oder in der Ausgleichsschicht Gasleitungen wie erdverlegte Leitungen gegen Korrosion schützen. Bei Kontakt mit nitrit- oder ammoniumhaltigen Baustoffen äußerer Korrosionsschutz.",
           "source": "Viega Profipress G"
         }
       ]
@@ -2107,7 +2107,7 @@
           "source": "Viega Sanpress Inox; Viega Profipress; Viega Prestabo"
         },
         {
-          "text": "Frostschutzmittel (z. B. Antifrogen Sol, Tyfocor L) bis 50 % Konzentration; Viega-Systeme mit EPDM bis 105 °C, mit FKM-Dichtelement (Profipress S, Megapress S) -5 bis +140 °C.",
+          "text": "Frostschutzmittel (z. B. Antifrogen Sol, Tyfocor L) bis 50 % Konzentration. Viega-Systeme mit EPDM bis 105 °C, mit FKM-Dichtelement (Profipress S, Megapress S) -5 bis +140 °C.",
           "source": "Viega Medienliste 2025"
         }
       ],
@@ -2127,7 +2127,7 @@
         {
           "material": "edelstahl4520",
           "level": "suitable",
-          "note": "Für Solaranlagen; bis 16 bar und 110 °C.",
+          "note": "Für Solaranlagen. Bis 16 bar und 110 °C.",
           "source": "Esta Rohr 2011"
         },
         {
@@ -2139,7 +2139,7 @@
         {
           "material": "cStahlVerzinkt",
           "level": "suitable",
-          "note": "Für Solaranlagen mit Flach- und Vakuum-Röhrenkollektoren; nur in warmer, trockener Umgebung. Laut Medienliste mit Korrosionsschutz nach AGI Q151.",
+          "note": "Für Solaranlagen mit Flach- und Vakuum-Röhrenkollektoren. Nur in warmer, trockener Umgebung. Laut Medienliste mit Korrosionsschutz nach AGI Q151.",
           "source": "Viega Prestabo; Viega Medienliste 2025"
         },
         {
@@ -2152,7 +2152,7 @@
           "material": "stahlDickwandig",
           "level": "limited",
           "installations": [],
-          "note": "Nur mit Korrosionsschutz der Rohre nach AGI Q151; mit Megapress S (FKM) für -5 bis +140 °C.",
+          "note": "Nur mit Korrosionsschutz der Rohre nach AGI Q151. Mit Megapress S (FKM) für -5 bis +140 °C.",
           "source": "Viega Medienliste 2025"
         },
         {
@@ -2177,15 +2177,15 @@
           "source": "Viega Sanpress Inox; Viega Profipress; Viega Prestabo"
         },
         {
-          "text": "Viega-Systeme für Druckluft bis 1,6 MPa und 60 °C; Reinheitsklassen nach ISO 8573-1.",
+          "text": "Viega-Systeme für Druckluft bis 1,6 MPa und 60 °C. Reinheitsklassen nach ISO 8573-1.",
           "source": "Viega Medienliste 2025"
         },
         {
-          "text": "Ölgehalt Klasse 0 bis 3: nur LABS-freie Systeme (Sanpress Inox LF, Prestabo LF), Klasse 0 nur nach Rücksprache; alle anderen Systeme erst ab Klasse 4. Ölgehalt Klasse X nur mit FKM- oder HNBR-Dichtelement.",
+          "text": "Ölgehalt Klasse 0 bis 3: nur LABS-freie Systeme (Sanpress Inox LF, Prestabo LF), Klasse 0 nur nach Rücksprache. Alle anderen Systeme erst ab Klasse 4. Ölgehalt Klasse X nur mit FKM- oder HNBR-Dichtelement.",
           "source": "Viega Medienliste 2025"
         },
         {
-          "text": "Feststoffpartikel und Restfeuchte Klasse 0 nur nach Rücksprache mit dem Hersteller; bei Feststoffklassen 1 bis 3 die Leitung vor Inbetriebnahme spülen.",
+          "text": "Feststoffpartikel und Restfeuchte Klasse 0 nur nach Rücksprache mit dem Hersteller. Bei Feststoffklassen 1 bis 3 die Leitung vor Inbetriebnahme spülen.",
           "source": "Viega Medienliste 2025"
         }
       ],
@@ -2217,13 +2217,13 @@
         {
           "material": "cStahlInnenAussenVerzinkt",
           "level": "limited",
-          "note": "Für trockene Druckluft vorgesehen; laut Medienliste erst ab Feststoffklasse 4 (Klassen 0–3 nicht einsetzbar) und nicht bei Restfeuchte Klasse X.",
+          "note": "Für trockene Druckluft vorgesehen. Laut Medienliste erst ab Feststoffklasse 4 (Klassen 0–3 nicht einsetzbar) und nicht bei Restfeuchte Klasse X.",
           "source": "Viega Prestabo; Viega Medienliste 2025"
         },
         {
           "material": "mehrschichtverbund",
           "level": "suitable",
-          "note": "Vom TÜV Süd als Druckluftsystem zertifiziert; Nenndruck 16 bar, Betriebsüberdruck 12 bar, höchstens 60 °C. Zur Beständigkeit gegen ölhaltige Druckluft nennt die Quelle nichts; beim Hersteller klären.",
+          "note": "Vom TÜV Süd als Druckluftsystem zertifiziert. Nenndruck 16 bar, Betriebsüberdruck 12 bar, höchstens 60 °C. Zur Beständigkeit gegen ölhaltige Druckluft nennt die Quelle nichts. Beim Hersteller klären.",
           "source": "TECE TECEflex 2024"
         },
         {
@@ -2262,7 +2262,7 @@
           "material": "kupferNickelEisen",
           "level": "limited",
           "installations": [],
-          "note": "Seapress: nicht bei Restfeuchte Klasse X; Ölgehalt nur Klasse 4 (mit FKM auch X).",
+          "note": "Seapress: nicht bei Restfeuchte Klasse X. Ölgehalt nur Klasse 4 (mit FKM auch X).",
           "source": "Viega Medienliste 2025"
         }
       ]
@@ -2277,7 +2277,7 @@
       ],
       "requirements": [
         {
-          "text": "Planung, Errichtung, Betrieb und Instandhaltung nach DIN 14462; Druckbereich der genannten Systeme 1,6 MPa.",
+          "text": "Planung, Errichtung, Betrieb und Instandhaltung nach DIN 14462. Druckbereich der genannten Systeme 1,6 MPa.",
           "source": "Viega Löschwasser DIN 14462"
         }
       ],
@@ -2365,7 +2365,7 @@
           "note": "",
           "requirements": [
             {
-              "text": "Heizöl nach DIN 51603-1 und Diesel nach DIN EN 590 gemäß TRbF; laut Medienliste nur Systeme mit HNBR-Dichtelement (Profipress G, Sanpress Inox G, Megapress G), 12–54 mm bzw. ½–2 Zoll, bis 0,5 MPa und 40 °C.",
+              "text": "Heizöl nach DIN 51603-1 und Diesel nach DIN EN 590 gemäß TRbF. Laut Medienliste nur Systeme mit HNBR-Dichtelement (Profipress G, Sanpress Inox G, Megapress G), 12–54 mm bzw. ½–2 Zoll, bis 0,5 MPa und 40 °C.",
               "source": "Viega Medienliste 2025"
             }
           ],
@@ -2459,21 +2459,21 @@
               "material": "edelstahl4521",
               "level": "recommended",
               "installations": [],
-              "note": "Preis/Leistung: nickelfrei und dadurch günstiger als 1.4401. Mit Sanpress Inox G-Pressverbindern (HNBR); laut Medienliste mit Edelstahlrohr 1.4521, 1.4520 und 1.4401.",
+              "note": "Preis/Leistung: nickelfrei und dadurch günstiger als 1.4401. Mit Sanpress Inox G-Pressverbindern (HNBR). Laut Medienliste mit Edelstahlrohr 1.4521, 1.4520 und 1.4401.",
               "source": "Viega Medienliste 2025; Viega 2008"
             },
             {
               "material": "edelstahl4401",
               "level": "suitable",
               "installations": [],
-              "note": "Mit Sanpress Inox G-Pressverbindern (HNBR); laut Medienliste mit Edelstahlrohr 1.4521, 1.4520 und 1.4401.",
+              "note": "Mit Sanpress Inox G-Pressverbindern (HNBR). Laut Medienliste mit Edelstahlrohr 1.4521, 1.4520 und 1.4401.",
               "source": "Viega Medienliste 2025"
             },
             {
               "material": "edelstahl4520",
               "level": "suitable",
               "installations": [],
-              "note": "Mit Sanpress Inox G-Pressverbindern (HNBR); laut Medienliste mit Edelstahlrohr 1.4521, 1.4520 und 1.4401.",
+              "note": "Mit Sanpress Inox G-Pressverbindern (HNBR). Laut Medienliste mit Edelstahlrohr 1.4521, 1.4520 und 1.4401.",
               "source": "Viega Medienliste 2025"
             },
             {
@@ -2507,21 +2507,21 @@
               "material": "edelstahl4521",
               "level": "recommended",
               "installations": [],
-              "note": "Preis/Leistung: nickelfrei und dadurch günstiger als 1.4401. Mit Sanpress Inox G-Pressverbindern (HNBR); laut Medienliste mit Edelstahlrohr 1.4521, 1.4520 und 1.4401.",
+              "note": "Preis/Leistung: nickelfrei und dadurch günstiger als 1.4401. Mit Sanpress Inox G-Pressverbindern (HNBR). Laut Medienliste mit Edelstahlrohr 1.4521, 1.4520 und 1.4401.",
               "source": "Viega Medienliste 2025; Viega 2008"
             },
             {
               "material": "edelstahl4401",
               "level": "suitable",
               "installations": [],
-              "note": "Mit Sanpress Inox G-Pressverbindern (HNBR); laut Medienliste mit Edelstahlrohr 1.4521, 1.4520 und 1.4401.",
+              "note": "Mit Sanpress Inox G-Pressverbindern (HNBR). Laut Medienliste mit Edelstahlrohr 1.4521, 1.4520 und 1.4401.",
               "source": "Viega Medienliste 2025"
             },
             {
               "material": "edelstahl4520",
               "level": "suitable",
               "installations": [],
-              "note": "Mit Sanpress Inox G-Pressverbindern (HNBR); laut Medienliste mit Edelstahlrohr 1.4521, 1.4520 und 1.4401.",
+              "note": "Mit Sanpress Inox G-Pressverbindern (HNBR). Laut Medienliste mit Edelstahlrohr 1.4521, 1.4520 und 1.4401.",
               "source": "Viega Medienliste 2025"
             },
             {
@@ -2540,7 +2540,7 @@
           "note": "",
           "requirements": [
             {
-              "text": "Laut Medienliste bis 1,0 MPa und 90 °C; alle genannten Systeme nur nach Austausch der Dichtelemente gegen FKM.",
+              "text": "Laut Medienliste bis 1,0 MPa und 90 °C. Alle genannten Systeme nur nach Austausch der Dichtelemente gegen FKM.",
               "source": "Viega Medienliste 2025"
             }
           ],
@@ -2574,7 +2574,7 @@
       ],
       "requirements": [
         {
-          "text": "Abflussrohre müssen europäischen Normen oder Zulassungen entsprechen; trifft das nicht zu, müssen die Rohrwerkstoffe DIN 1986-4 entsprechen.",
+          "text": "Abflussrohre müssen europäischen Normen oder Zulassungen entsprechen. Trifft das nicht zu, müssen die Rohrwerkstoffe DIN 1986-4 entsprechen.",
           "source": "BauNetz Wissen"
         }
       ],
@@ -2592,35 +2592,35 @@
             {
               "material": "htRohr",
               "level": "recommended",
-              "note": "Preis/Leistung: geringes Gewicht und Steckmuffen, einfach zu verlegen; für häusliches Abwasser bis 130 °C. Ohne belegte Schallwerte: bei Schallschutzanforderungen Prüfbericht für Rohr und Schelle verlangen.",
+              "note": "Preis/Leistung: geringes Gewicht und Steckmuffen, einfach zu verlegen. Für häusliches Abwasser bis 130 °C. Ohne belegte Schallwerte: bei Schallschutzanforderungen Prüfbericht für Rohr und Schelle verlangen.",
               "source": "BauNetz Wissen; Fraunhofer IBP 2016"
             },
             {
               "material": "schallschutzrohr",
               "level": "recommended",
-              "note": "Bei Schallschutzanforderungen, z. B. gegenüber fremden Wohnungen; erfüllt je nach Produkt DIN 4109 (30 dB) oder VDI 4100 (20 dB). Einsatz nach Zulassung.",
+              "note": "Bei Schallschutzanforderungen, z. B. gegenüber fremden Wohnungen. Erfüllt je nach Produkt DIN 4109 (30 dB) oder VDI 4100 (20 dB). Einsatz nach Zulassung.",
               "source": "BauNetz Wissen"
             },
             {
               "material": "sml",
               "level": "suitable",
-              "note": "Herstellerwerte bei 2 l/s: 20 dB(A) mit Elastomer-Schelle, unter 10 dB(A) mit Schall-Entkoppler (Prüfbericht 2010; laut IBP sind Berichte vor 2014 nur eingeschränkt vergleichbar).",
+              "note": "Herstellerwerte bei 2 l/s: 20 dB(A) mit Elastomer-Schelle, unter 10 dB(A) mit Schall-Entkoppler (Prüfbericht 2010, laut IBP sind Berichte vor 2014 nur eingeschränkt vergleichbar).",
               "source": "Düker Schallschutz; Fraunhofer IBP 2016"
             }
           ],
           "requirements": [
             {
-              "text": "Schallschutz nach DIN 4109: Geräusche aus Wasser- und Abwasserinstallationen einer fremden Wohnung höchstens 30 dB(A) in Wohn- und Schlafräumen; erhöhter Schallschutz 25 dB(A).",
+              "text": "Schallschutz nach DIN 4109: Geräusche aus Wasser- und Abwasserinstallationen einer fremden Wohnung höchstens 30 dB(A) in Wohn- und Schlafräumen. Erhöhter Schallschutz 25 dB(A).",
               "source": "Düker Schallschutz"
             },
             {
-              "text": "Prüfberichte nach DIN EN 14366 gelten nur für die Kombination aus Rohr und Rohrschelle; allein die Montage der Schelle kann den Wert um bis zu 15 dB(A) ändern. Zum Vergleich mit DIN 4109 den Wert bei 2 l/s heranziehen.",
+              "text": "Prüfberichte nach DIN EN 14366 gelten nur für die Kombination aus Rohr und Rohrschelle. Allein die Montage der Schelle kann den Wert um bis zu 15 dB(A) ändern. Zum Vergleich mit DIN 4109 den Wert bei 2 l/s heranziehen.",
               "source": "Fraunhofer IBP 2016"
             }
           ],
           "protection": [
             {
-              "text": "Wand- und Deckendurchführungen ohne Körperschallbrücken ausführen, z. B. mit Mineralwolle oder PE-Dämmung; auch Brandschutzmanschetten dürfen keine Schallbrücken bilden. Rohrschellen mit Elastomer-Einlage oder Schall-Entkoppler.",
+              "text": "Wand- und Deckendurchführungen ohne Körperschallbrücken ausführen, z. B. mit Mineralwolle oder PE-Dämmung. Auch Brandschutzmanschetten dürfen keine Schallbrücken bilden. Rohrschellen mit Elastomer-Einlage oder Schall-Entkoppler.",
               "source": "Düker Schallschutz"
             }
           ]
@@ -2647,13 +2647,13 @@
             {
               "material": "peHd",
               "level": "suitable",
-              "note": "Dickwandiger als HT- und KG-Rohre; meist als Grundleitung eingebaut.",
+              "note": "Dickwandiger als HT- und KG-Rohre. Meist als Grundleitung eingebaut.",
               "source": "BauNetz Abwasserleitungen"
             },
             {
               "material": "steinzeug",
               "level": "limited",
-              "note": "Deutlich teurer; heute meist nicht mehr verwendet.",
+              "note": "Deutlich teurer. Heute meist nicht mehr verwendet.",
               "source": "BauNetz Abwasserleitungen"
             }
           ]
@@ -2666,10 +2666,10 @@
             "Hausanschluss",
             "Grundstücksentwässerung"
           ],
-          "note": "Der Anschlusskanal liegt zwischen öffentlichem Abwasserkanal und Grundstücksgrenze bzw. erster Reinigungsöffnung; die Nennweite legt die Behörde fest.",
+          "note": "Der Anschlusskanal liegt zwischen öffentlichem Abwasserkanal und Grundstücksgrenze bzw. erster Reinigungsöffnung. Die Nennweite legt die Behörde fest.",
           "requirements": [
             {
-              "text": "Nur zugelassene Rohrmaterialien verwenden; hydraulische Auslegung nach DIN 1986-100.",
+              "text": "Nur zugelassene Rohrmaterialien verwenden. Hydraulische Auslegung nach DIN 1986-100.",
               "source": "Stadt Münster"
             },
             {
@@ -2685,13 +2685,13 @@
             {
               "material": "kgRohr",
               "level": "recommended",
-              "note": "Preis/Leistung: Standardrohr für den Außenbereich; nicht hitzebeständig.",
+              "note": "Preis/Leistung: Standardrohr für den Außenbereich. Nicht hitzebeständig.",
               "source": "BauNetz Abwasserleitungen"
             },
             {
               "material": "kgGruen",
               "level": "recommended",
-              "note": "Wenn höhere Belastbarkeit gefragt ist; auch freiliegend verlegbar.",
+              "note": "Wenn höhere Belastbarkeit gefragt ist. Auch freiliegend verlegbar.",
               "source": "BauNetz Abwasserleitungen"
             },
             {
@@ -2709,7 +2709,7 @@
             {
               "material": "steinzeug",
               "level": "limited",
-              "note": "Deutlich teurer; heute meist nicht mehr verwendet.",
+              "note": "Deutlich teurer. Heute meist nicht mehr verwendet.",
               "source": "BauNetz Abwasserleitungen"
             }
           ]
@@ -2723,19 +2723,19 @@
           "note": "",
           "requirements": [
             {
-              "text": "Viega-Pressverbindersysteme nur für Kondensat von Gas-Brennwertgeräten, nicht von Öl-Brennwertgeräten; bis 1,6 MPa und 105 °C.",
+              "text": "Viega-Pressverbindersysteme nur für Kondensat von Gas-Brennwertgeräten, nicht von Öl-Brennwertgeräten. Bis 1,6 MPa und 105 °C.",
               "source": "Viega Medienliste 2025"
             },
             {
-              "text": "Nach ATV-DVWK-A 251 (Fassung 2003) für Kondensatleitungen von Brennwertfeuerstätten keine Kupfer- oder Messingwerkstoffe; bei Heizöl EL Standard überhaupt keine Metallwerkstoffe.",
+              "text": "Nach ATV-DVWK-A 251 (Fassung 2003) für Kondensatleitungen von Brennwertfeuerstätten keine Kupfer- oder Messingwerkstoffe. Bei Heizöl EL Standard überhaupt keine Metallwerkstoffe.",
               "source": "SBZ 8/2004 (ATV-DVWK-A 251)"
             },
             {
-              "text": "Neutralisation (Fassung 2003): bis 200 kW bei Gas und schwefelarmem Heizöl EL in der Regel nicht nötig, über 200 kW und bei Heizöl EL Standard immer; außerdem bei Kleinkläranlagen, nicht kondensatbeständigen Entwässerungsleitungen und unzureichender Vermischung mit häuslichem Abwasser. Kommunale Abwassersatzungen gehen vor.",
+              "text": "Neutralisation (Fassung 2003): bis 200 kW bei Gas und schwefelarmem Heizöl EL in der Regel nicht nötig, über 200 kW und bei Heizöl EL Standard immer. Außerdem bei Kleinkläranlagen, nicht kondensatbeständigen Entwässerungsleitungen und unzureichender Vermischung mit häuslichem Abwasser. Kommunale Abwassersatzungen gehen vor.",
               "source": "SBZ 8/2004 (ATV-DVWK-A 251)"
             },
             {
-              "text": "Bei einer Kesselsanierung prüfen, ob die vorhandenen Abwasserleitungen kondensatbeständig sind; sonst austauschen oder vor der Einleitung neutralisieren.",
+              "text": "Bei einer Kesselsanierung prüfen, ob die vorhandenen Abwasserleitungen kondensatbeständig sind. Sonst austauschen oder vor der Einleitung neutralisieren.",
               "source": "SBZ 8/2004 (ATV-DVWK-A 251)"
             }
           ],
@@ -2745,7 +2745,7 @@
               "material": "htRohr",
               "level": "recommended",
               "installations": [],
-              "note": "Kunststoff ist ohne Einschränkung kondensatbeständig: PP-Rohr nach DIN EN 1451-1 (graues HT-Rohr); Varianten mit mineralverstärkter Außenschicht nur mit Zulassung. Leicht, Steckmuffen, einfach zu verlegen.",
+              "note": "Kunststoff ist ohne Einschränkung kondensatbeständig: PP-Rohr nach DIN EN 1451-1 (graues HT-Rohr). Varianten mit mineralverstärkter Außenschicht nur mit Zulassung. Leicht, Steckmuffen, einfach zu verlegen.",
               "source": "SBZ 8/2004 (ATV-DVWK-A 251); BauNetz Wissen"
             },
             {
@@ -2773,7 +2773,7 @@
               "material": "pp",
               "level": "suitable",
               "installations": [],
-              "note": "Ohne Einschränkung kondensatbeständig (DIN EN 1451-1; mineralverstärkt mit Zulassung).",
+              "note": "Ohne Einschränkung kondensatbeständig (DIN EN 1451-1, mineralverstärkt mit Zulassung).",
               "source": "SBZ 8/2004 (ATV-DVWK-A 251)"
             },
             {
@@ -2787,28 +2787,28 @@
               "material": "edelstahl4521",
               "level": "suitable",
               "installations": [],
-              "note": "Nichtrostender Stahl ist nach A 251 mit Zulassung ohne Einschränkung beständig. Mit Sanpress-Pressverbindern aus Edelstahl; nur Gas-Kondensat.",
+              "note": "Nichtrostender Stahl ist nach A 251 mit Zulassung ohne Einschränkung beständig. Mit Sanpress-Pressverbindern aus Edelstahl. Nur Gas-Kondensat.",
               "source": "SBZ 8/2004 (ATV-DVWK-A 251); Viega Medienliste 2025"
             },
             {
               "material": "edelstahl4401",
               "level": "suitable",
               "installations": [],
-              "note": "Mit Sanpress-Pressverbindern aus Edelstahl; nur Gas-Kondensat.",
+              "note": "Mit Sanpress-Pressverbindern aus Edelstahl. Nur Gas-Kondensat.",
               "source": "SBZ 8/2004 (ATV-DVWK-A 251); Viega Medienliste 2025"
             },
             {
               "material": "edelstahl4520",
               "level": "suitable",
               "installations": [],
-              "note": "Mit Sanpress-Pressverbindern aus Edelstahl oder Temponox; nur Gas-Kondensat.",
+              "note": "Mit Sanpress-Pressverbindern aus Edelstahl oder Temponox. Nur Gas-Kondensat.",
               "source": "SBZ 8/2004 (ATV-DVWK-A 251); Viega Medienliste 2025"
             },
             {
               "material": "sml",
               "level": "limited",
               "installations": [],
-              "note": "Nur bei planmäßiger Vermischung mit häuslichem Abwasser und nur nach DIN EN 877; ältere Gussrohre mit Teerbeschichtung sind für nicht neutralisiertes Kondensat ungeeignet.",
+              "note": "Nur bei planmäßiger Vermischung mit häuslichem Abwasser und nur nach DIN EN 877. Ältere Gussrohre mit Teerbeschichtung sind für nicht neutralisiertes Kondensat ungeeignet.",
               "source": "SBZ 8/2004 (ATV-DVWK-A 251)"
             },
             {
@@ -2853,7 +2853,7 @@
           ],
           "requirements": [
             {
-              "text": "Bemessung nach DIN EN 12056-3 und DIN 1986-100; Metall-Regenfallrohre nach DIN EN 612.",
+              "text": "Bemessung nach DIN EN 12056-3 und DIN 1986-100. Metall-Regenfallrohre nach DIN EN 612.",
               "source": "Bauprofessor Regenfallrohr"
             },
             {
@@ -2910,7 +2910,7 @@
             {
               "material": "peHd",
               "level": "recommended",
-              "note": "Für Regenfallleitungen wird DIN EN 1519-1 (PE-Abwasserrohre innerhalb der Gebäudestruktur) genannt; dickwandiger als HT-Rohre.",
+              "note": "Für Regenfallleitungen wird DIN EN 1519-1 (PE-Abwasserrohre innerhalb der Gebäudestruktur) genannt. Dickwandiger als HT-Rohre.",
               "source": "Bauprofessor Regenfallrohr; BauNetz Abwasserleitungen"
             }
           ]
@@ -2943,7 +2943,7 @@
             {
               "material": "steinzeug",
               "level": "limited",
-              "note": "Deutlich teurer; heute meist nicht mehr verwendet.",
+              "note": "Deutlich teurer. Heute meist nicht mehr verwendet.",
               "source": "BauNetz Abwasserleitungen"
             }
           ]
@@ -2972,7 +2972,7 @@
         {
           "material": "stahlblechVerzinkt",
           "level": "recommended",
-          "note": "Weit verbreitet; kleine Querschnitte als rundes spiralgefalztes Rohr.",
+          "note": "Weit verbreitet. Kleine Querschnitte als rundes spiralgefalztes Rohr.",
           "source": "BauNetz Lüftungskanäle"
         },
         {
@@ -2984,7 +2984,7 @@
         {
           "material": "kunststoffKanal",
           "level": "limited",
-          "note": "Selten; brennbar, deshalb nur innerhalb eines Brandabschnitts. Für aggressive Chemikalien, z. B. Labore.",
+          "note": "Selten. Brennbar, deshalb nur innerhalb eines Brandabschnitts. Für aggressive Chemikalien, z. B. Labore.",
           "source": "BauNetz Lüftungskanäle"
         },
         {
@@ -3036,7 +3036,7 @@
           ],
           "protection": [
             {
-              "text": "Die Rohre sind werkseitig gedämmt und durch den Kunststoffmantel geschützt; Verbindungsstellen mit Muffen nachisolieren und die Hauseinführung abdichten.",
+              "text": "Die Rohre sind werkseitig gedämmt und durch den Kunststoffmantel geschützt. Verbindungsstellen mit Muffen nachisolieren und die Hauseinführung abdichten.",
               "source": "REHAU TI Nahwärme 2020; HCU Hamburg 2025"
             }
           ],
@@ -3044,13 +3044,13 @@
             {
               "material": "kmr",
               "level": "recommended",
-              "note": "Für Hauptleitungen größerer Netze mit hohen Temperaturen und Drücken; teurer als flexible Rohre.",
+              "note": "Für Hauptleitungen größerer Netze mit hohen Temperaturen und Drücken. Teurer als flexible Rohre.",
               "source": "HCU Hamburg 2025"
             },
             {
               "material": "nahwaermePeXa",
               "level": "recommended",
-              "note": "Preis/Leistung: kostengünstiger als KMR, lange Ringbunde ohne Kompensatoren; für Nahwärme bis 95 °C mit temperaturabhängigem Druck.",
+              "note": "Preis/Leistung: kostengünstiger als KMR, lange Ringbunde ohne Kompensatoren. Für Nahwärme bis 95 °C mit temperaturabhängigem Druck.",
               "source": "REHAU TI Nahwärme 2020; HCU Hamburg 2025"
             }
           ]
@@ -3064,7 +3064,7 @@
           ],
           "requirements": [
             {
-              "text": "Nur Sekundärkreisläufe von Fernwärme-Versorgungsanlagen; vor der Installation Rücksprache mit dem Versorgungsunternehmen halten.",
+              "text": "Nur Sekundärkreisläufe von Fernwärme-Versorgungsanlagen. Vor der Installation Rücksprache mit dem Versorgungsunternehmen halten.",
               "source": "Viega Sanpress Inox; Viega Profipress; Viega Prestabo"
             }
           ],
@@ -3072,7 +3072,7 @@
             {
               "material": "edelstahl4521",
               "level": "recommended",
-              "note": "Preis/Leistung: nickelfrei und dadurch günstiger als 1.4401; für Sekundärkreisläufe vorgesehen.",
+              "note": "Preis/Leistung: nickelfrei und dadurch günstiger als 1.4401. Für Sekundärkreisläufe vorgesehen.",
               "source": "Viega Sanpress Inox; Viega 2008"
             },
             {
@@ -3090,7 +3090,7 @@
             {
               "material": "cStahlVerzinkt",
               "level": "suitable",
-              "note": "Für Sekundärkreisläufe vorgesehen; nur in warmer, trockener Umgebung.",
+              "note": "Für Sekundärkreisläufe vorgesehen. Nur in warmer, trockener Umgebung.",
               "source": "Viega Prestabo"
             }
           ]
@@ -3108,7 +3108,7 @@
       ],
       "requirements": [
         {
-          "text": "Für Edelstahl ist der Chloridgehalt des Beckenwassers maßgeblich; im Kreislauf steigt er oft auf einige 100 mg/l. Chlorung erhöht die Aggressivität, die Wassertemperatur liegt meist bei 26 bis 32 °C.",
+          "text": "Für Edelstahl ist der Chloridgehalt des Beckenwassers maßgeblich. Im Kreislauf steigt er oft auf einige 100 mg/l. Chlorung erhöht die Aggressivität, die Wassertemperatur liegt meist bei 26 bis 32 °C.",
           "source": "ISER Merkblatt 831"
         }
       ],
@@ -3140,7 +3140,7 @@
             {
               "material": "edelstahl4401",
               "level": "avoid",
-              "note": "Sole kann über 10.000 mg/l Chlorid erreichen; dafür können höher legierte Stähle wie 1.4462, 1.4529 oder 1.4547 nötig sein.",
+              "note": "Sole kann über 10.000 mg/l Chlorid erreichen. Dafür können höher legierte Stähle wie 1.4462, 1.4529 oder 1.4547 nötig sein.",
               "source": "ISER Merkblatt 831"
             }
           ]
@@ -3156,7 +3156,7 @@
       ],
       "requirements": [
         {
-          "text": "Prozesswässer sind chemisch aggressiver als Trinkwasser; die Werkstoffwahl braucht eine Wasseranalyse und die Kenntnis möglicher Zusätze wie Korrosionsschutzmittel.",
+          "text": "Prozesswässer sind chemisch aggressiver als Trinkwasser. Die Werkstoffwahl braucht eine Wasseranalyse und die Kenntnis möglicher Zusätze wie Korrosionsschutzmittel.",
           "source": "Viega Planungswissen Prozesswässer"
         },
         {
@@ -3283,7 +3283,7 @@
       "note": "",
       "requirements": [
         {
-          "text": "Laut Medienliste nur für Brunnenwasser, das die Anforderungen der Trinkwasserverordnung erfüllt; bis 1,6 MPa und 80 °C.",
+          "text": "Laut Medienliste nur für Brunnenwasser, das die Anforderungen der Trinkwasserverordnung erfüllt. Bis 1,6 MPa und 80 °C.",
           "source": "Viega Medienliste 2025"
         }
       ],
@@ -3346,7 +3346,7 @@
           "note": "",
           "requirements": [
             {
-              "text": "Laut Medienliste nur Niederdruckdampfanlagen bis 0,1 MPa (1 bar) und 120 °C; Systeme mit EPDM-Dichtelement nur nach Austausch gegen FKM, meist nur für Dampf ohne Zusätze.",
+              "text": "Laut Medienliste nur Niederdruckdampfanlagen bis 0,1 MPa (1 bar) und 120 °C. Systeme mit EPDM-Dichtelement nur nach Austausch gegen FKM, meist nur für Dampf ohne Zusätze.",
               "source": "Viega Medienliste 2025"
             }
           ],
@@ -3356,7 +3356,7 @@
               "material": "kupfer",
               "level": "recommended",
               "installations": [],
-              "note": "Einziger hier ohne Bedingung genannter Werkstoff: Profipress S hat ab Werk FKM-Dichtelemente; Profipress nur nach Austausch gegen FKM.",
+              "note": "Einziger hier ohne Bedingung genannter Werkstoff: Profipress S hat ab Werk FKM-Dichtelemente. Profipress nur nach Austausch gegen FKM.",
               "source": "Viega Medienliste 2025"
             },
             {
@@ -3377,7 +3377,7 @@
               "material": "edelstahl4520",
               "level": "limited",
               "installations": [],
-              "note": "Nur für Dampf ohne Zusätze; mit Sanpress, Temponox oder Profipress Dichtelemente gegen FKM tauschen.",
+              "note": "Nur für Dampf ohne Zusätze. Mit Sanpress, Temponox oder Profipress Dichtelemente gegen FKM tauschen.",
               "source": "Viega Medienliste 2025"
             },
             {
@@ -3398,14 +3398,14 @@
               "material": "rotguss",
               "level": "limited",
               "installations": [],
-              "note": "Pressverbinder von Profipress und Sanpress nur nach Austausch der Dichtelemente gegen FKM und für Dampf ohne Zusätze; Profipress S hat ab Werk FKM.",
+              "note": "Pressverbinder von Profipress und Sanpress nur nach Austausch der Dichtelemente gegen FKM und für Dampf ohne Zusätze. Profipress S hat ab Werk FKM.",
               "source": "Viega Medienliste 2025"
             },
             {
               "material": "siliziumbronze",
               "level": "limited",
               "installations": [],
-              "note": "Pressverbinder von Profipress und Sanpress nur nach Austausch der Dichtelemente gegen FKM und für Dampf ohne Zusätze; Profipress S hat ab Werk FKM.",
+              "note": "Pressverbinder von Profipress und Sanpress nur nach Austausch der Dichtelemente gegen FKM und für Dampf ohne Zusätze. Profipress S hat ab Werk FKM.",
               "source": "Viega Medienliste 2025"
             }
           ]
@@ -3441,7 +3441,7 @@
               "material": "edelstahl4520",
               "level": "suitable",
               "installations": [],
-              "note": "Mit Sanpress-Pressverbindern aus Edelstahl oder Temponox; mit Profipress nur ohne Verunreinigung.",
+              "note": "Mit Sanpress-Pressverbindern aus Edelstahl oder Temponox. Mit Profipress nur ohne Verunreinigung.",
               "source": "Viega Medienliste 2025"
             },
             {
@@ -3575,7 +3575,7 @@
           "note": "",
           "requirements": [
             {
-              "text": "Leitungen öl- und fettfrei halten; laut Medienliste 12–54 mm bzw. ⅜–2 Zoll, bis 1,0 MPa und 60 °C. Nach Druckgeräterichtlinie 2014/68/EU Fluidgruppe 1 (gefährlich).",
+              "text": "Leitungen öl- und fettfrei halten. Laut Medienliste 12–54 mm bzw. ⅜–2 Zoll, bis 1,0 MPa und 60 °C. Nach Druckgeräterichtlinie 2014/68/EU Fluidgruppe 1 (gefährlich).",
               "source": "Viega Medienliste 2025"
             }
           ],
@@ -3592,14 +3592,14 @@
               "material": "edelstahl4521",
               "level": "limited",
               "installations": [],
-              "note": "Mit Sanpress nur 15–54 mm (Gutachten TÜV Rheinland); gilt auch für Sanpress Inox LF.",
+              "note": "Mit Sanpress nur 15–54 mm (Gutachten TÜV Rheinland). Gilt auch für Sanpress Inox LF.",
               "source": "Viega Medienliste 2025"
             },
             {
               "material": "edelstahl4401",
               "level": "limited",
               "installations": [],
-              "note": "Mit Sanpress oder Sanpress Inox G nur 15–54 mm (Gutachten TÜV Rheinland); gilt auch für Sanpress Inox LF.",
+              "note": "Mit Sanpress oder Sanpress Inox G nur 15–54 mm (Gutachten TÜV Rheinland). Gilt auch für Sanpress Inox LF.",
               "source": "Viega Medienliste 2025"
             },
             {
@@ -3613,14 +3613,14 @@
               "material": "rotguss",
               "level": "suitable",
               "installations": [],
-              "note": "Nur Pressverbinder von Profipress; Sanpress mit Rotguss-/Siliziumbronze-Verbindern ist für Sauerstoff nicht genannt.",
+              "note": "Nur Pressverbinder von Profipress. Sanpress mit Rotguss-/Siliziumbronze-Verbindern ist für Sauerstoff nicht genannt.",
               "source": "Viega Medienliste 2025"
             },
             {
               "material": "siliziumbronze",
               "level": "suitable",
               "installations": [],
-              "note": "Nur Pressverbinder von Profipress; Sanpress mit Rotguss-/Siliziumbronze-Verbindern ist für Sauerstoff nicht genannt.",
+              "note": "Nur Pressverbinder von Profipress. Sanpress mit Rotguss-/Siliziumbronze-Verbindern ist für Sauerstoff nicht genannt.",
               "source": "Viega Medienliste 2025"
             }
           ]
@@ -3634,7 +3634,7 @@
           "note": "",
           "requirements": [
             {
-              "text": "Nach dem Verdampfer; laut Medienliste bis 1,6 MPa (12–54 mm) bzw. 1,0 MPa (64–108 mm) und 60 °C. Nach Druckgeräterichtlinie 2014/68/EU Fluidgruppe 2.",
+              "text": "Nach dem Verdampfer. Laut Medienliste bis 1,6 MPa (12–54 mm) bzw. 1,0 MPa (64–108 mm) und 60 °C. Nach Druckgeräterichtlinie 2014/68/EU Fluidgruppe 2.",
               "source": "Viega Medienliste 2025"
             }
           ],
@@ -3741,7 +3741,7 @@
               "material": "stahlDickwandig",
               "level": "limited",
               "installations": [],
-              "note": "Für Argon nur Megapress S oder Megapress G; für Formiergas auch Megapress.",
+              "note": "Für Argon nur Megapress S oder Megapress G. Für Formiergas auch Megapress.",
               "source": "Viega Medienliste 2025"
             },
             {
@@ -3769,7 +3769,7 @@
           "note": "",
           "requirements": [
             {
-              "text": "Nur trocken; laut Medienliste bis 1,6 MPa (12–54 mm) bzw. 1,0 MPa (64–108 mm) und 60 °C. Nach Druckgeräterichtlinie 2014/68/EU Fluidgruppe 2.",
+              "text": "Nur trocken. Laut Medienliste bis 1,6 MPa (12–54 mm) bzw. 1,0 MPa (64–108 mm) und 60 °C. Nach Druckgeräterichtlinie 2014/68/EU Fluidgruppe 2.",
               "source": "Viega Medienliste 2025"
             }
           ],
@@ -3839,7 +3839,7 @@
               "material": "edelstahl4521",
               "level": "recommended",
               "installations": [],
-              "note": "Einziger genannter Werkstoff: Sanpress-Rohr 1.4521 mit Edelstahl-Pressverbindern, nur bis DN 25; gilt auch für Sanpress Inox LF.",
+              "note": "Einziger genannter Werkstoff: Sanpress-Rohr 1.4521 mit Edelstahl-Pressverbindern, nur bis DN 25. Gilt auch für Sanpress Inox LF.",
               "source": "Viega Medienliste 2025"
             }
           ]
@@ -3853,7 +3853,7 @@
           "note": "",
           "requirements": [
             {
-              "text": "Nur trocken; laut Medienliste bis 1,6 MPa (12–54 mm) bzw. 1,0 MPa (64–108 mm) und 60 °C. Nach Druckgeräterichtlinie 2014/68/EU Fluidgruppe 1 (gefährlich).",
+              "text": "Nur trocken. Laut Medienliste bis 1,6 MPa (12–54 mm) bzw. 1,0 MPa (64–108 mm) und 60 °C. Nach Druckgeräterichtlinie 2014/68/EU Fluidgruppe 1 (gefährlich).",
               "source": "Viega Medienliste 2025"
             }
           ],
@@ -4308,7 +4308,7 @@
           "note": "",
           "requirements": [
             {
-              "text": "Höchstens 40 % Konzentration; laut Medienliste bis 1,0 MPa und 40 °C.",
+              "text": "Höchstens 40 % Konzentration. Laut Medienliste bis 1,0 MPa und 40 °C.",
               "source": "Viega Medienliste 2025"
             }
           ],
@@ -4467,7 +4467,7 @@
           "note": "",
           "requirements": [
             {
-              "text": "30 % wässrige Lösung; laut Medienliste bis 1,0 MPa und 20 °C.",
+              "text": "30 % wässrige Lösung. Laut Medienliste bis 1,0 MPa und 20 °C.",
               "source": "Viega Medienliste 2025"
             }
           ],
@@ -4498,7 +4498,7 @@
           "note": "",
           "requirements": [
             {
-              "text": "50 % wässrige Lösung; laut Medienliste bis 1,0 MPa und 60 °C.",
+              "text": "50 % wässrige Lösung. Laut Medienliste bis 1,0 MPa und 60 °C.",
               "source": "Viega Medienliste 2025"
             }
           ],
@@ -4520,7 +4520,7 @@
           "note": "",
           "requirements": [
             {
-              "text": "Flüssig; laut Medienliste bis 0,5 MPa und -10 bis 40 °C.",
+              "text": "Flüssig. Laut Medienliste bis 0,5 MPa und -10 bis 40 °C.",
               "source": "Viega Medienliste 2025"
             }
           ],
@@ -4565,7 +4565,7 @@
           "note": "",
           "requirements": [
             {
-              "text": "Giftig. Medium frei von CO₂ und H₂O; laut Medienliste bis 0,2 MPa und 25 °C.",
+              "text": "Giftig. Medium frei von CO₂ und H₂O. Laut Medienliste bis 0,2 MPa und 25 °C.",
               "source": "Viega Medienliste 2025"
             }
           ],
@@ -4596,7 +4596,7 @@
               "material": "kupfer",
               "level": "avoid",
               "installations": [],
-              "note": "Kupfer ist für Ammoniak nicht geeignet; die Medienliste nennt hier auch kein Kupfersystem.",
+              "note": "Kupfer ist für Ammoniak nicht geeignet. Die Medienliste nennt hier auch kein Kupfersystem.",
               "source": "Vorgabe Inhaber 08.12.2026; Viega Medienliste 2025"
             }
           ]
@@ -4628,7 +4628,7 @@
           "note": "",
           "requirements": [
             {
-              "text": "45–70 % CH₄, 20–45 % CO₂, H₂S unter 30 mg/m³; laut Medienliste bis 0,5 MPa und 70 °C.",
+              "text": "45–70 % CH₄, 20–45 % CO₂, H₂S unter 30 mg/m³. Laut Medienliste bis 0,5 MPa und 70 °C.",
               "source": "Viega Medienliste 2025"
             }
           ],
@@ -4652,7 +4652,7 @@
           "note": "",
           "requirements": [
             {
-              "text": "Gemäß DVGW G 260 und G 262; laut Medienliste bis 0,5 MPa und 70 °C.",
+              "text": "Gemäß DVGW G 260 und G 262. Laut Medienliste bis 0,5 MPa und 70 °C.",
               "source": "Viega Medienliste 2025"
             }
           ],
@@ -4676,21 +4676,21 @@
               "material": "kupfer",
               "level": "limited",
               "installations": [],
-              "note": "Mit Profipress G; bei HTB-Anforderung höchstens 0,1 MPa Betriebsdruck.",
+              "note": "Mit Profipress G. Bei HTB-Anforderung höchstens 0,1 MPa Betriebsdruck.",
               "source": "Viega Medienliste 2025"
             },
             {
               "material": "rotguss",
               "level": "limited",
               "installations": [],
-              "note": "Pressverbinder von Profipress G; bei HTB-Anforderung höchstens 0,1 MPa Betriebsdruck.",
+              "note": "Pressverbinder von Profipress G. Bei HTB-Anforderung höchstens 0,1 MPa Betriebsdruck.",
               "source": "Viega Medienliste 2025"
             },
             {
               "material": "siliziumbronze",
               "level": "limited",
               "installations": [],
-              "note": "Pressverbinder von Profipress G; bei HTB-Anforderung höchstens 0,1 MPa Betriebsdruck.",
+              "note": "Pressverbinder von Profipress G. Bei HTB-Anforderung höchstens 0,1 MPa Betriebsdruck.",
               "source": "Viega Medienliste 2025"
             }
           ]
@@ -4702,7 +4702,7 @@
           "note": "",
           "requirements": [
             {
-              "text": "Substrattemperatur 65 °C; laut Medienliste bis 1,0 MPa und 105 °C.",
+              "text": "Substrattemperatur 65 °C. Laut Medienliste bis 1,0 MPa und 105 °C.",
               "source": "Viega Medienliste 2025"
             }
           ],

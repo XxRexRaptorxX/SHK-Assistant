@@ -8,7 +8,7 @@
   "kind": "choice",
   "title": "Badplanung: Montagehöhen, Abstände und Schutzbereiche",
   "summary": "Maße im Bad: Standard, barrierefrei und rollstuhlgerecht.",
-  "description": "Montagehöhen, Stellflächen, Bewegungsflächen, Abstände und elektrische Schutzbereiche im Bad. OK = Oberkante, UK = Unterkante. Maßgeblich sind die Herstellerangaben und der aktuelle Normtext; die DIN 18040-2 erscheint 2026 neu. Die Elektroinstallation gehört in die Hand einer Elektrofachkraft.",
+  "description": "Montagehöhen, Stellflächen, Bewegungsflächen, Abstände und elektrische Schutzbereiche im Bad. OK = Oberkante, UK = Unterkante. Maßgeblich sind die Herstellerangaben und der aktuelle Normtext. Die DIN 18040-2 erscheint 2026 neu. Die Elektroinstallation gehört in die Hand einer Elektrofachkraft.",
   "category": "Montage",
   "subcategory": "Abwasser und Sanitär",
   "tags": ["sanitaer", "planung"],
@@ -58,7 +58,7 @@
   ],
   "sections": [
     {
-      "title": "Sanitärgegenstände – Standard",
+      "title": "Sanitärgegenstände (Standard)",
       "when": {
         "ausfuehrung": "standard",
         "bereich": "objekte"
@@ -333,7 +333,7 @@
             "abstandObjekte": "20",
             "abstandTuer": "10",
             "abstandWand": "20",
-            "zone": "kein eigener; steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
+            "zone": "kein eigener. Steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
           }
         },
         {
@@ -346,8 +346,8 @@
             "abstandDuscheWanne": "15",
             "abstandObjekte": "20",
             "abstandTuer": "10",
-            "zone": "kein eigener; steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln",
-            "hinweisPlatte": "Oberkante Beckenrand wie beim Waschtisch; die Platte sitzt um die Beckenhöhe tiefer (Herstellerangabe)",
+            "zone": "kein eigener. Steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln",
+            "hinweisPlatte": "Oberkante Beckenrand wie beim Waschtisch. Die Platte sitzt um die Beckenhöhe tiefer (Herstellerangabe)",
             "hinweisVdi": "Werte für Einbauwaschtisch mit einem Becken"
           }
         },
@@ -361,7 +361,7 @@
             "abstandObjekte": "20",
             "abstandTuer": "10",
             "abstandWand": "20",
-            "zone": "kein eigener; steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
+            "zone": "kein eigener. Steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
           }
         },
         {
@@ -374,7 +374,7 @@
             "abstandObjekte": "20",
             "abstandTuer": "10",
             "abstandWand": "20",
-            "zone": "kein eigener; steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
+            "zone": "kein eigener. Steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
           }
         },
         {
@@ -387,7 +387,7 @@
             "stellflaeche": "90 × 60 cm",
             "flaeche": "90 × 120 cm",
             "abstandTuer": "10",
-            "zone": "kein eigener; steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
+            "zone": "kein eigener. Steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
           }
         },
         {
@@ -404,7 +404,7 @@
             "abstandTuer": "10",
             "abstandWand": "20",
             "abstandWandBeidseitig": "25",
-            "zone": "kein eigener; steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
+            "zone": "kein eigener. Steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
           }
         },
         {
@@ -420,7 +420,7 @@
             "abstandTuer": "10",
             "abstandWand": "20",
             "abstandWandBeidseitig": "25",
-            "zone": "kein eigener; steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
+            "zone": "kein eigener. Steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
           }
         },
         {
@@ -435,7 +435,7 @@
             "abstandObjekte": "25",
             "abstandTuer": "10",
             "abstandWand": "25",
-            "zone": "kein eigener; steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
+            "zone": "kein eigener. Steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
           }
         },
         {
@@ -500,7 +500,7 @@
             "abstandObjekte": "20",
             "abstandTuer": "10",
             "abstandWand": "20",
-            "zone": "kein eigener; steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln",
+            "zone": "kein eigener. Steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln",
             "hinweisAbwasser": "Höchstwert je nach Gerät 90–100 cm (Förderhöhe der Laugenpumpe), Herstellerangabe beachten",
             "hinweisWasser": "Wasserhahn mit ¾\"-Anschlussgewinde"
           }
@@ -511,7 +511,7 @@
             "oberkante": "65",
             "stellflaeche": "50 × 40 cm",
             "flaeche": "80 × 55 cm",
-            "zone": "kein eigener; steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
+            "zone": "kein eigener. Steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
           }
         },
         {
@@ -523,7 +523,7 @@
             "kindGriff36": "55 cm, Abstand 45 cm",
             "kindGriff711": "59 cm, Abstand 50 cm",
             "flaeche": "mind. 80 × 60 cm",
-            "zone": "kein eigener; steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
+            "zone": "kein eigener. Steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
           }
         },
         {
@@ -534,13 +534,13 @@
             "kindOk714": "65–75 cm",
             "stellKind13": "mind. 60 × 40 cm",
             "stellKind3": "mind. 70 × 45 cm",
-            "zone": "kein eigener; steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
+            "zone": "kein eigener. Steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
           }
         }
       ]
     },
     {
-      "title": "Badzubehör – Standard",
+      "title": "Badzubehör (Standard)",
       "when": {
         "ausfuehrung": "standard",
         "bereich": "zubehoer"
@@ -638,7 +638,7 @@
           "label": "Handtuchheizkörper, elektrisch",
           "values": {
             "hoehe": "unterstes beheiztes Rohr mind. 60 cm über Fußboden",
-            "hinweis": "Schutz für Kleinkinder (Herstellerangaben nach EN 60335-2-43); Schutzbereiche nach DIN VDE 0100-701 beachten"
+            "hinweis": "Schutz für Kleinkinder (Herstellerangaben nach EN 60335-2-43). Schutzbereiche nach DIN VDE 0100-701 beachten"
           }
         },
         {
@@ -664,14 +664,14 @@
           "label": "Spiegelschrank",
           "values": {
             "hoehe": "UK 115–125 cm, OK ca. 200 cm",
-            "hinweis": "Richtwert aus Händler-Ratgeber, keine Norm; Herstellerangabe beachten"
+            "hinweis": "Richtwert aus Händler-Ratgeber, keine Norm. Herstellerangabe beachten"
           }
         }
       ],
       "groupNotes": {}
     },
     {
-      "title": "Sanitärgegenstände – barrierefrei nutzbar",
+      "title": "Sanitärgegenstände (barrierefrei nutzbar)",
       "when": {
         "ausfuehrung": "barrierefrei",
         "bereich": "objekte"
@@ -895,7 +895,7 @@
             "wand": "mind. 20 cm",
             "zumWaschtisch": "mind. 20 cm",
             "hinweisGriffe": "müssen nachrüstbar sein",
-            "zone": "kein eigener; steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
+            "zone": "kein eigener. Steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
           }
         },
         {
@@ -908,7 +908,7 @@
             "hinweisNutzung": "muss auch im Sitzen möglich sein",
             "hinweisArmatur": "Einhebel- oder berührungslos",
             "hinweisTemperatur": "bei berührungsloser Armatur max. 45 °C am Auslauf",
-            "zone": "kein eigener; steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
+            "zone": "kein eigener. Steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
           }
         },
         {
@@ -923,7 +923,7 @@
             "ip12": "IPX4, bei Strahlwasser IPX5",
             "schalter": "in den Bereichen 0, 1 und 2 nicht zulässig",
             "rcd": "RCD ≤ 30 mA für alle Stromkreise",
-            "hinweisDuschplatz": "bodengleich; darf in die Bewegungsfläche einbezogen werden",
+            "hinweisDuschplatz": "bodengleich. Darf in die Bewegungsfläche einbezogen werden",
             "hinweisRutsch": "mind. Bewertungsgruppe B (DGUV I 207-006)",
             "hinweisSitz": "Nachrüstung empfohlen",
             "hinweisGriffe": "Nachrüstung empfohlen",
@@ -933,7 +933,7 @@
       ]
     },
     {
-      "title": "Badzubehör – barrierefrei nutzbar",
+      "title": "Badzubehör (barrierefrei nutzbar)",
       "when": {
         "ausfuehrung": "barrierefrei",
         "bereich": "zubehoer"
@@ -989,7 +989,7 @@
       "groupNotes": {}
     },
     {
-      "title": "Sanitärgegenstände – rollstuhlgerecht",
+      "title": "Sanitärgegenstände (rollstuhlgerecht)",
       "when": {
         "ausfuehrung": "rollstuhl",
         "bereich": "objekte"
@@ -1225,7 +1225,7 @@
             "zumWaschtisch": "mind. 20 cm",
             "hinweisGriffe": "beidseitig",
             "hinweisBedienung": "im Sitzen mit Hand oder Arm erreichbar",
-            "zone": "kein eigener; steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
+            "zone": "kein eigener. Steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
           }
         },
         {
@@ -1240,7 +1240,7 @@
             "zuWcDusche": "mind. 20 cm",
             "hinweisArmatur": "Einhebel- oder berührungslos",
             "hinweisTemperatur": "bei berührungsloser Armatur max. 45 °C am Auslauf",
-            "zone": "kein eigener; steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
+            "zone": "kein eigener. Steht der Gegenstand in Bereich 1 oder 2 einer Wanne oder Dusche, gelten deren Regeln"
           }
         },
         {
@@ -1258,7 +1258,7 @@
             "ip12": "IPX4, bei Strahlwasser IPX5",
             "schalter": "in den Bereichen 0, 1 und 2 nicht zulässig",
             "rcd": "RCD ≤ 30 mA für alle Stromkreise",
-            "hinweisDuschplatz": "bodengleich; darf in die Bewegungsfläche einbezogen werden",
+            "hinweisDuschplatz": "bodengleich. Darf in die Bewegungsfläche einbezogen werden",
             "hinweisRutsch": "mind. Bewertungsgruppe B (DGUV I 207-006)",
             "hinweisGriffe": "beidseitig des Sitzes nachrüstbar",
             "hinweisDuscharmatur": "Einhebelarmatur mit Handbrause, im Sitzen erreichbar, Hebel nach unten weisend"
@@ -1267,7 +1267,7 @@
       ]
     },
     {
-      "title": "Badzubehör – rollstuhlgerecht",
+      "title": "Badzubehör (rollstuhlgerecht)",
       "when": {
         "ausfuehrung": "rollstuhl",
         "bereich": "zubehoer"

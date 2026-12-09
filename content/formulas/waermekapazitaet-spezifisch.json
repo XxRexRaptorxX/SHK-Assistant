@@ -6,10 +6,10 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Spezifische Wärmekapazität",
-  "description": "Berechnet die spezifische Wärmekapazität aus Wärmemenge, Masse und Temperaturdifferenz.\n\n**Praxis:** Stoffwerte aus Messungen bestimmen, z. B. von Wärmeträgermedien; Grundlagenrechnung in der Ausbildung.",
+  "description": "Berechnet die spezifische Wärmekapazität aus Wärmemenge, Masse und Temperaturdifferenz.\n\n**Praxis:** Stoffwerte aus Messungen bestimmen, z. B. von Wärmeträgermedien. Grundlagenrechnung in der Ausbildung.",
   "explanation": {
-    "working": "Die spezifische Wärmekapazität ist die Wärme, die ein Kilogramm eines Stoffes für 1 K Erwärmung braucht. Aus einer Messung erhält man sie, indem man die zugeführte Wärme auf ein Kilogramm und ein Kelvin herunterrechnet:\n\n1. Masse mal Temperaturänderung: m · ΔT (kg · K).\n2. Wärmemenge durch diesen Wert teilen: c = Q / (m · ΔT) (kJ/(kg·K)).\n3. Die App gibt das Ergebnis in Wh/(kg·K) aus (1 Wh = 3,6 kJ); kJ/(kg·K) ist wählbar.",
-    "meaning": "c sagt, wie viel Wärme ein Stoff je Kilogramm und Kelvin aufnimmt bzw. speichert. Ein Stoff mit großem c eignet sich gut als Wärmeträger und Speichermedium; ein Medium mit kleinerem c braucht für dieselbe Leistung und Spreizung mehr Durchfluss."
+    "working": "Die spezifische Wärmekapazität ist die Wärme, die ein Kilogramm eines Stoffes für 1 K Erwärmung braucht. Aus einer Messung erhält man sie, indem man die zugeführte Wärme auf ein Kilogramm und ein Kelvin herunterrechnet:\n\n1. Masse mal Temperaturänderung: m · ΔT (kg · K).\n2. Wärmemenge durch diesen Wert teilen: c = Q / (m · ΔT) (kJ/(kg·K)).\n3. Die App gibt das Ergebnis in Wh/(kg·K) aus (1 Wh = 3,6 kJ). kJ/(kg·K) ist wählbar.",
+    "meaning": "c sagt, wie viel Wärme ein Stoff je Kilogramm und Kelvin aufnimmt bzw. speichert. Ein Stoff mit großem c eignet sich gut als Wärmeträger und Speichermedium. Ein Medium mit kleinerem c braucht für dieselbe Leistung und Spreizung mehr Durchfluss."
   },
   "category": "Thermodynamik",
   "subcategory": "Wärmemenge und Wärmeleistung",

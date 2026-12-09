@@ -9,7 +9,7 @@
   "description": "Berechnet die Mantelfläche eines Kreiszylinders aus Durchmesser und Höhe bzw. Länge.\n\n**Wichtig:** Grund- und Deckfläche sind nicht enthalten.\n\n**Praxis:** Oberfläche von Rohren und Speichermänteln, z. B. für Dämmung, Anstrich oder Wärmeverluste.",
   "explanation": {
     "working": "Den Mantel eines Zylinders kann man gedanklich aufschneiden und flach ausrollen: Es entsteht ein Rechteck. Seine eine Seite ist der Kreisumfang π · d, die andere die Höhe bzw. Länge h.\n\n1. Umfang berechnen: π · d.\n2. Mit der Höhe bzw. Länge multiplizieren: M = π · d · h.\n\nBoden und Deckel (die beiden Kreisflächen) gehören nicht zum Mantel.",
-    "meaning": "M ist die gewölbte Außenfläche, z. B. die Oberfläche eines Rohrs auf einer bestimmten Länge oder der Mantel eines Speichers. Sie gibt an, wie viel Dämmung, Ummantelung oder Anstrich nötig ist; beim Rohr mit dem Außendurchmesser rechnen."
+    "meaning": "M ist die gewölbte Außenfläche, z. B. die Oberfläche eines Rohrs auf einer bestimmten Länge oder der Mantel eines Speichers. Sie gibt an, wie viel Dämmung, Ummantelung oder Anstrich nötig ist. Beim Rohr mit dem Außendurchmesser rechnen."
   },
   "category": "Geometrie",
   "subcategory": "Körper",

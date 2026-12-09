@@ -13,7 +13,7 @@
     "msr"
   ],
   "tags": ["allgemein"],
-  "definition": "Der **Istwert** ist der aktuell gemessene oder ermittelte Wert einer überwachten oder geregelten Größe. Der Regler vergleicht ihn mit dem Sollwert; die Differenz ist die Regelabweichung.",
+  "definition": "Der **Istwert** ist der aktuell gemessene oder ermittelte Wert einer überwachten oder geregelten Größe. Der Regler vergleicht ihn mit dem Sollwert. Die Differenz ist die Regelabweichung.",
   "related": [
     "lexicon.sollwert",
     "lexicon.regler",

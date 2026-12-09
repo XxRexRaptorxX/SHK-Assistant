@@ -37,7 +37,7 @@
     "zu warm"
   ],
   "related": ["tool.waermepumpe-bivalenzpunkt", "tool.heizlast"],
-  "closingNote": "Die Kennlinie des Tools ist aus Anzeigewerten eines Viessmann-Reglers abgeleitet (Viessmann-Community), sie ist keine Herstellerangabe. Andere Regler können mit anderen Kennlinien rechnen; dieselbe Zahl für Neigung oder Niveau ergibt dort andere Vorlauftemperaturen. Die geschätzte Raumtemperatur setzt voraus, dass die Ausgangseinstellung zum Gebäude gepasst hat. Empfehlungen sind Startwerte: in kleinen Schritten übernehmen und beobachten. Die Anleitung des Reglers geht vor.",
+  "closingNote": "Die Kennlinie des Tools ist aus Anzeigewerten eines Viessmann-Reglers abgeleitet (Viessmann-Community), sie ist keine Herstellerangabe. Andere Regler können mit anderen Kennlinien rechnen. Dieselbe Zahl für Neigung oder Niveau ergibt dort andere Vorlauftemperaturen. Die geschätzte Raumtemperatur setzt voraus, dass die Ausgangseinstellung zum Gebäude gepasst hat. Empfehlungen sind Startwerte: in kleinen Schritten übernehmen und beobachten. Die Anleitung des Reglers geht vor.",
   "sources": [
     {
       "key": "viessmann",
@@ -75,7 +75,7 @@
       "key": "outdoor",
       "label": "Außentemperaturgeführt",
       "roomInfluence": false,
-      "text": "Der Vorlauf-Sollwert hängt nur von der Außentemperatur ab (Heizkurve). Wie warm es im Raum tatsächlich ist, sieht der Regler nicht; die Aufheizgeschwindigkeit lässt sich so nicht beeinflussen.",
+      "text": "Der Vorlauf-Sollwert hängt nur von der Außentemperatur ab (Heizkurve). Wie warm es im Raum tatsächlich ist, sieht der Regler nicht. Die Aufheizgeschwindigkeit lässt sich so nicht beeinflussen.",
       "ref": { "source": "raumaufschaltung", "where": "Absatz 2" }
     },
     {
@@ -87,7 +87,7 @@
     }
   ],
   "roomInfluenceModel": {
-    "text": "Die Abweichung (Raumsoll − Raum ist) wird mit dem Gewichtungsfaktor G multipliziert und zum Raumsoll addiert. Mit diesem korrigierten Raumsoll rechnet die Heizkurve. G = 0 schaltet den Einfluss ab. So beschreibt es die Loxone-Dokumentation; andere Regler können den Raumeinfluss anders einrechnen.",
+    "text": "Die Abweichung (Raumsoll − Raum ist) wird mit dem Gewichtungsfaktor G multipliziert und zum Raumsoll addiert. Mit diesem korrigierten Raumsoll rechnet die Heizkurve. G = 0 schaltet den Einfluss ab. So beschreibt es die Loxone-Dokumentation. Andere Regler können den Raumeinfluss anders einrechnen.",
     "ref": { "source": "loxone", "where": "Abschnitt Berechnungsbeispiele, Einfluss Raum-Temperaturabweichung" },
     "examples": [
       {
@@ -103,7 +103,7 @@
   "model": {
     "name": "Kennlinie nach Viessmann-Community",
     "coefficients": [1.4347, 0.021, 0.0002479],
-    "text": "VL ist der Vorlauf-Sollwert, RT_soll die eingestellte Raumtemperatur, AT die Außentemperatur, mit der der Regler rechnet; f(D) sorgt für die leichte Krümmung der Kurve. Die Gleichung wurde in der Viessmann-Community aus Anzeigewerten eines Reglers ermittelt. Bei AT = RT_soll liegt der Vorlauf bei RT_soll + Niveau.",
+    "text": "VL ist der Vorlauf-Sollwert, RT_soll die eingestellte Raumtemperatur, AT die Außentemperatur, mit der der Regler rechnet. F(D) sorgt für die leichte Krümmung der Kurve. Die Gleichung wurde in der Viessmann-Community aus Anzeigewerten eines Reglers ermittelt. Bei AT = RT_soll liegt der Vorlauf bei RT_soll + Niveau.",
     "ref": { "source": "kennlinie", "where": "Abschn. 1.1 und 1.2, S. 1" },
     "examples": [
       { "label": "Messung 1 (Tabelle 1)", "neigung": 1.4, "niveau": 0, "roomSetpoint": 17, "outdoor": -5, "flow": 50.7, "ref": { "source": "kennlinie", "where": "Abschn. 2.3.1, S. 5" } },
@@ -166,7 +166,7 @@
       "step": 0.5,
       "default": null,
       "start": 17,
-      "text": "Im reduzierten Betrieb, z. B. nachts, rechnet der Regler mit diesem Raumsoll; die Kurve liegt für diese Zeit tiefer. Nach der Absenkphase braucht das Haus ausreichend Zeit zum Aufheizen.",
+      "text": "Im reduzierten Betrieb, z. B. nachts, rechnet der Regler mit diesem Raumsoll. Die Kurve liegt für diese Zeit tiefer. Nach der Absenkphase braucht das Haus ausreichend Zeit zum Aufheizen.",
       "ref": { "source": "optimieren", "where": "Einflussfaktor 3, S. 2" }
     },
     "maxFlow": {
@@ -177,7 +177,7 @@
       "step": 1,
       "default": null,
       "start": 60,
-      "text": "Der Sollwert steigt nicht darüber, auch wenn die Kurve mehr verlangt; die Kurve läuft ab dort waagerecht weiter. Bei großer Kälte fehlt dann Vorlauf."
+      "text": "Der Sollwert steigt nicht darüber, auch wenn die Kurve mehr verlangt. Die Kurve läuft ab dort waagerecht weiter. Bei großer Kälte fehlt dann Vorlauf."
     },
     "minFlow": {
       "label": "Minimalbegrenzung (minimale Vorlauftemperatur)",
@@ -187,7 +187,7 @@
       "step": 1,
       "default": null,
       "start": 25,
-      "text": "Der Sollwert fällt nicht darunter, auch wenn die Kurve weniger verlangt; die Kurve läuft dort waagerecht. Das hebt den Vorlauf vor allem in der Übergangszeit an."
+      "text": "Der Sollwert fällt nicht darunter, auch wenn die Kurve weniger verlangt. Die Kurve läuft dort waagerecht. Das hebt den Vorlauf vor allem in der Übergangszeit an."
     },
     "heatingLimit": {
       "label": "Heizgrenze (Abschalttemperatur außen)",
@@ -207,7 +207,7 @@
       "step": 0.1,
       "default": null,
       "start": 1,
-      "text": "Wie stark die Abweichung der Raumtemperatur den Vorlauf verschiebt. Bei G = 1 rechnet der Regler mit einem Raumsoll, das um die volle Abweichung angehoben (Raum zu kalt) oder gesenkt (Raum zu warm) ist; G = 0 schaltet den Einfluss ab.",
+      "text": "Wie stark die Abweichung der Raumtemperatur den Vorlauf verschiebt. Bei G = 1 rechnet der Regler mit einem Raumsoll, das um die volle Abweichung angehoben (Raum zu kalt) oder gesenkt (Raum zu warm) ist. G = 0 schaltet den Einfluss ab.",
       "ref": { "source": "loxone", "where": "Abschnitt Berechnungsbeispiele, Parameter G" }
     },
     "roomActual": {

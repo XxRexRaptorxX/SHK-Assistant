@@ -11,8 +11,8 @@
     "CGB-2-14 (Heiztherme)",
     "CGB-2K-20, CGB-2K-24 (Kombitherme)"
   ],
-  "controller": "Warnungen · Regelungsplatine HCM-2, Platine GBC-e; Anzeige im Anzeigemodul AM oder Bedienmodul BM-2",
-  "validity": "Warnmeldungen aus der Betriebsanleitung für die Fachkraft 3063421_202405 (05/2024). Warnungen müssen nicht quittiert werden und schalten das Gerät nicht sofort ab; die Ursache sollte trotzdem behoben werden. Gleiche Nummern wie bei den Störungen haben hier eine eigene Bedeutung.",
+  "controller": "Warnungen · Regelungsplatine HCM-2, Platine GBC-e. Anzeige im Anzeigemodul AM oder Bedienmodul BM-2",
+  "validity": "Warnmeldungen aus der Betriebsanleitung für die Fachkraft 3063421_202405 (05/2024). Warnungen müssen nicht quittiert werden und schalten das Gerät nicht sofort ab. Die Ursache sollte trotzdem behoben werden. Gleiche Nummern wie bei den Störungen haben hier eine eigene Bedeutung.",
   "documents": [
     {
       "title": "Betriebsanleitung für die Fachkraft Gasbrennwerttherme CGB-2-14, CGB-2K-20/-24",
@@ -155,7 +155,7 @@
       "remedies": [
         "Gasarmatur: Kabel, Stecker, Spannungsversorgung und Ansteuerung prüfen",
         "Gasdruck: Gasanschlussdruck prüfen (Fließdruck), falls i.O",
-        "Ionisationselektrode: Zustand der Elektrode prüfen, ggf. reinigen oder austauschen; Abstand und Position einstellen oder ggf. austauschen"
+        "Ionisationselektrode: Zustand der Elektrode prüfen, ggf. reinigen oder austauschen. Abstand und Position einstellen oder ggf. austauschen"
       ],
       "page": "103"
     },
@@ -180,12 +180,12 @@
         }
       ],
       "remedies": [
-        "Abgasrezirkulation: Abgasweg im Gerät und außerhalb prüfen (undicht, blockiert, verstopft); Windeinfluss prüfen",
+        "Abgasrezirkulation: Abgasweg im Gerät und außerhalb prüfen (undicht, blockiert, verstopft). Windeinfluss prüfen",
         "Einstellung Gasart",
         "Gasarten Einstellung an der Gasarmatur und am AM/BM prüfen",
-        "Gasdrosselblende: Gasventilhalter demontieren; Prüfen ob die richtige Gasdrosselblende montiert ist; CGB-2-20/24: blau CGB-2-14: schwarz",
+        "Gasdrosselblende: Gasventilhalter demontieren. Prüfen ob die richtige Gasdrosselblende montiert ist. CGB-2-20/24: blau CGB-2-14: schwarz",
         "Gasarmatur: Kabel, Stecker, Spannungsversorgung und Ansteuerung prüfen, bei Armaturen defekt ggf. tauschen",
-        "Gebläse: auf Lagerschaden prüfen; Kabel, Steckerverbindungen, Spannungsversorgung und Ansteuerung prüfen; Falls Gebläse defekt, tauschen"
+        "Gebläse: auf Lagerschaden prüfen. Kabel, Steckerverbindungen, Spannungsversorgung und Ansteuerung prüfen. Falls Gebläse defekt, tauschen"
       ],
       "page": "104"
     },
@@ -198,7 +198,7 @@
         }
       ],
       "remedies": [
-        "Systemfehler: Prüfen ob starkes elektromagnetisches Störfeld in der Umgebung; Netz Ein/Aus und ggf. entstören"
+        "Systemfehler: Prüfen ob starkes elektromagnetisches Störfeld in der Umgebung. Netz Ein/Aus und ggf. entstören"
       ],
       "page": "104"
     },
@@ -243,7 +243,7 @@
       ],
       "remedies": [
         "Fehlerhafter EEPROM-Wert: Parameterstecker tauschen",
-        "Kabel und Steckverbindung prüfen; i. O. und keine Funktion: Gasarmatur tauschen"
+        "Kabel und Steckverbindung prüfen. I. O. und keine Funktion: Gasarmatur tauschen"
       ],
       "page": "104"
     },

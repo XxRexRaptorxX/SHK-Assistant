@@ -6,9 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Leistungszahl einer Wärmepumpe",
-  "description": "Berechnet die Leistungszahl (COP) einer Wärmepumpe aus abgegebener Heizleistung und aufgenommener elektrischer Leistung.\n\n**Wichtig:** Der COP gilt nur für einen Betriebspunkt (Quellen- und Vorlauftemperatur); für den Betrieb über ein Jahr siehe „Jahresarbeitszahl“.\n\n**Praxis:** Wärmepumpen anhand von Datenblattwerten vergleichen oder die Effizienz im Betrieb aus Momentanwerten prüfen.",
+  "description": "Berechnet die Leistungszahl (COP) einer Wärmepumpe aus abgegebener Heizleistung und aufgenommener elektrischer Leistung.\n\n**Wichtig:** Der COP gilt nur für einen Betriebspunkt (Quellen- und Vorlauftemperatur). Für den Betrieb über ein Jahr siehe „Jahresarbeitszahl“.\n\n**Praxis:** Wärmepumpen anhand von Datenblattwerten vergleichen oder die Effizienz im Betrieb aus Momentanwerten prüfen.",
   "explanation": {
-    "working": "Die Leistungszahl (COP) vergleicht, was eine Wärmepumpe in einem bestimmten Moment an Wärme abgibt, mit dem, was sie dafür an Strom aufnimmt:\n\n1. Heizleistung im Betriebspunkt: Q̇_h.\n2. Elektrische Leistungsaufnahme im selben Betriebspunkt: P_el.\n3. Teilen: ε = Q̇_h / P_el.\n\nBeide Leistungen in derselben Einheit; das Ergebnis hat keine Einheit.",
+    "working": "Die Leistungszahl (COP) vergleicht, was eine Wärmepumpe in einem bestimmten Moment an Wärme abgibt, mit dem, was sie dafür an Strom aufnimmt:\n\n1. Heizleistung im Betriebspunkt: Q̇_h.\n2. Elektrische Leistungsaufnahme im selben Betriebspunkt: P_el.\n3. Teilen: ε = Q̇_h / P_el.\n\nBeide Leistungen in derselben Einheit. Das Ergebnis hat keine Einheit.",
     "meaning": "ε gibt an, wie viele kW Wärme die Wärmepumpe je kW Strom liefert, und zwar nur in genau diesem Betriebspunkt (bestimmte Quellen- und Vorlauftemperatur). Je kleiner der Temperaturabstand zwischen Wärmequelle und Heizsystem, desto größer ist ε. Für den Betrieb über ein ganzes Jahr ist die Jahresarbeitszahl aussagekräftiger."
   },
   "category": "Heizungstechnik",

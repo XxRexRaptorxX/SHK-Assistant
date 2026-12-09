@@ -8,7 +8,7 @@
   "kind": "wireColors",
   "title": "Kabel Aderfarben",
   "summary": "Zeigt, welche Aderfarbe wofür genutzt wird.",
-  "description": "System, Kabeltyp und Aderzahl wählen. Das Tool zeigt, welche Farbe standardmäßig wofür genutzt wird. Grün-Gelb ist immer der Schutzleiter, als PEN-Leiter mit blauer Markierung an den Enden. Blau ist der Neutralleiter; nur wenn im Stromkreis keiner gebraucht wird, darf Blau anders genutzt werden, nie als Schutzleiter. Für alte Installationen und alte Typen wie NYA oder NYMHY gibt es das System „Altanlage“. Die Farbe ersetzt nicht das Prüfen vor Ort.",
+  "description": "System, Kabeltyp und Aderzahl wählen. Das Tool zeigt, welche Farbe standardmäßig wofür genutzt wird. Grün-Gelb ist immer der Schutzleiter, als PEN-Leiter mit blauer Markierung an den Enden. Blau ist der Neutralleiter. Nur wenn im Stromkreis keiner gebraucht wird, darf Blau anders genutzt werden, nie als Schutzleiter. Für alte Installationen und alte Typen wie NYA oder NYMHY gibt es das System „Altanlage“. Die Farbe ersetzt nicht das Prüfen vor Ort.",
   "category": "Montage",
   "subcategory": "Elektro",
   "tags": ["strom"],
@@ -22,7 +22,7 @@
       "key": "drehstrom",
       "label": "Starkstrom",
       "note": "Drehstrom 400 V",
-      "hint": "Die Norm legt L1, L2 und L3 auf keine Farbe fest. Die Zuordnung hier ist die Empfehlung des ZVEH; wichtig ist, sie in einer Anlage einheitlich zu halten."
+      "hint": "Die Norm legt L1, L2 und L3 auf keine Farbe fest. Die Zuordnung hier ist die Empfehlung des ZVEH. Wichtig ist, sie in einer Anlage einheitlich zu halten."
     },
     {
       "key": "gleichstrom",
@@ -59,7 +59,7 @@
       "key": "nyifJ",
       "name": "NYIF-J (Stegleitung)",
       "aliases": ["NYIF", "NYIFY", "Stegleitung", "Flachkabel", "Flachleitung", "Stegkabel"],
-      "note": "Flachkabel: nur im oder unter Putz in trockenen Räumen; ohne Putz nur in Hohlräumen von Decken und Wänden aus nicht brennbaren Baustoffen."
+      "note": "Flachkabel: nur im oder unter Putz in trockenen Räumen. Ohne Putz nur in Hohlräumen von Decken und Wänden aus nicht brennbaren Baustoffen."
     },
     { "key": "nya", "name": "NYA (heute H07V-U)", "aliases": ["NYA", "Aderleitung", "alte Einzelader"] },
     { "key": "nyaf", "name": "NYAF (heute H07V-K)", "aliases": ["NYAF", "Aderleitung", "alte Einzelader"] },
@@ -108,7 +108,7 @@
         { "color": "braun", "use": "Außenleiter (L)" },
         { "color": "schwarz", "use": "Weiterer Außenleiter", "note": "Oft als Schaltdraht genutzt." }
       ],
-      "note": "Leitung ohne Schutzleiter; diese Farbfolge nur für bestimmte Anwendungen.",
+      "note": "Leitung ohne Schutzleiter. Diese Farbfolge nur für bestimmte Anwendungen.",
       "source": "de 5/2015, Tabelle 2 (3a); Lapp, Tabelle T9; Schaltdraht: Angabe des Inhabers"
     },
     {
@@ -181,7 +181,7 @@
         { "color": "schwarz", "use": "Außenleiter (L)", "note": "Oft als Schaltdraht genutzt." },
         { "color": "grau", "use": "Außenleiter (L)" }
       ],
-      "note": "Außenleiter braun, schwarz oder grau; alle Außenleiter eines Stromkreises dürfen dieselbe Farbe haben.",
+      "note": "Außenleiter braun, schwarz oder grau. Alle Außenleiter eines Stromkreises dürfen dieselbe Farbe haben.",
       "source": "de 5/2015 (DIN VDE 0100-510, Abschnitt 514.3); Schaltdraht: Angabe des Inhabers"
     },
     {
@@ -294,7 +294,7 @@
         { "color": "schwarz", "use": "Außenleiter" },
         { "color": "grau", "use": "Außenleiter" }
       ],
-      "note": "Außenleiter braun, schwarz oder grau; alle Außenleiter eines Stromkreises dürfen dieselbe Farbe haben.",
+      "note": "Außenleiter braun, schwarz oder grau. Alle Außenleiter eines Stromkreises dürfen dieselbe Farbe haben.",
       "source": "de 5/2015 (DIN VDE 0100-510, Abschnitt 514.3)"
     },
     {
@@ -305,7 +305,7 @@
         { "color": "rot", "use": "Positiver Außenleiter (L+)" },
         { "color": "weiss", "use": "Negativer Außenleiter (L−)" }
       ],
-      "note": "Bevorzugte Farben nach DIN EN 60445 (VDE 0197):2018-02; die Ausgabe 2023-02 ist nicht geprüft.",
+      "note": "Bevorzugte Farben nach DIN EN 60445 (VDE 0197):2018-02. Die Ausgabe 2023-02 ist nicht geprüft.",
       "source": "FORUM VERLAG (30.11.2021); WEKA (03.08.2018)"
     },
     {
@@ -402,7 +402,7 @@
         { "color": "braun", "use": "Außenleiter" },
         { "color": "schwarz", "use": "Außenleiter" }
       ],
-      "note": "Alter Farbcode nach VDE 0293 für feste Verlegung; zwei Adern sind schwarz.",
+      "note": "Alter Farbcode nach VDE 0293 für feste Verlegung. Zwei Adern sind schwarz.",
       "source": "Lapp, Tabelle T9 (alter Code); Kiefer, Tabelle 19.10"
     },
     {
@@ -512,7 +512,7 @@
         { "color": "braun", "use": "Außenleiter" },
         { "color": "schwarz", "use": "Außenleiter" }
       ],
-      "note": "Alter Farbcode für ortsveränderliche Verbraucher; zwei Adern sind schwarz.",
+      "note": "Alter Farbcode für ortsveränderliche Verbraucher. Zwei Adern sind schwarz.",
       "source": "Lapp, Tabelle T9 (alter Code); Typname: DGUV Information 203-005"
     },
     {
@@ -539,7 +539,7 @@
         { "color": "grau", "use": "Früherer Neutralleiter (PEN)" },
         { "color": "schwarz", "use": "Außenleiter (Phase)" }
       ],
-      "note": "Altbauten vor 1965; die Farben wurden oft nicht einheitlich verwendet.",
+      "note": "Altbauten vor 1965. Die Farben wurden oft nicht einheitlich verwendet.",
       "source": "Bosch DIY, „Stromkabel Farben“; sanier.de (24.07.2025); BAYKA (grauer PEN-Leiter)"
     }
   ]

@@ -31,7 +31,7 @@
     "Hybridheizung"
   ],
   "related": ["tool.heizkurve", "tool.heizlast"],
-  "closingNote": "Die Heizlastgerade ist eine Vereinfachung; maßgeblich ist die Heizlastberechnung nach DIN EN 12831. Die Deckungsanteile gelten nach der Tabelle der Quelle (Auszug DIN 4701-10) und ersetzen keine Jahresarbeitszahl-Berechnung, z. B. nach VDI 4650. Datenblattangaben und Planungsunterlagen des Herstellers gehen vor.",
+  "closingNote": "Die Heizlastgerade ist eine Vereinfachung. Maßgeblich ist die Heizlastberechnung nach DIN EN 12831. Die Deckungsanteile gelten nach der Tabelle der Quelle (Auszug DIN 4701-10) und ersetzen keine Jahresarbeitszahl-Berechnung, z. B. nach VDI 4650. Datenblattangaben und Planungsunterlagen des Herstellers gehen vor.",
   "sources": [
     {
       "key": "sbz",
@@ -77,12 +77,12 @@
       "max": -2,
       "step": 1,
       "default": -12,
-      "text": "Das tiefste Zweitagesmittel der Außentemperatur, das zehnmal in 20 Jahren erreicht oder unterschritten wurde – ortsabhängig. Hier muss die Anlage die Norm-Heizlast bringen.",
+      "text": "Das tiefste Zweitagesmittel der Außentemperatur, das zehnmal in 20 Jahren erreicht oder unterschritten wurde (ortsabhängig). Hier muss die Anlage die Norm-Heizlast bringen.",
       "ref": { "source": "sbz", "where": "Abschnitt Norm-Außentemperatur" },
       "lookup": {
         "label": "Per PLZ nachschlagen",
         "url": "https://www.waermepumpe.de/normen-technik/klimakarte/",
-        "text": "In Deutschland gilt die Norm-Außentemperatur je Postleitzahlgebiet (DIN/TS 12831-1). Die Klimakarte des Bundesverbands Wärmepumpe zeigt sie nach Postleitzahl; Wert dort ablesen und hier eintragen. Braucht Internet.",
+        "text": "In Deutschland gilt die Norm-Außentemperatur je Postleitzahlgebiet (DIN/TS 12831-1). Die Klimakarte des Bundesverbands Wärmepumpe zeigt sie nach Postleitzahl. Wert dort ablesen und hier eintragen. Braucht Internet.",
         "ref": { "source": "bwp", "where": "Klimakarte nach DIN/TS 12831-1:2020-04" }
       }
     },
@@ -93,7 +93,7 @@
       "max": 22,
       "step": 1,
       "default": 20,
-      "text": "Außentemperatur, ab der kein Heizbedarf mehr besteht; dort ist die Heizlast 0. Üblich sind 20 °C, bei besonderen Anforderungen auch mehr oder weniger. Eine niedrigere Heizgrenze macht die Heizlastgerade steiler und verschiebt den Bivalenzpunkt nach unten.",
+      "text": "Außentemperatur, ab der kein Heizbedarf mehr besteht. Dort ist die Heizlast 0. Üblich sind 20 °C, bei besonderen Anforderungen auch mehr oder weniger. Eine niedrigere Heizgrenze macht die Heizlastgerade steiler und verschiebt den Bivalenzpunkt nach unten.",
       "ref": { "source": "sbz", "where": "Abschnitt Bivalenzpunkt, Heizgrenztemperatur" }
     },
     "lowerLimit": {
@@ -151,7 +151,7 @@
     {
       "key": "teilparallel",
       "label": "Bivalent-teilparallel",
-      "text": "Unter dem Bivalenzpunkt schaltet der zweite Erzeuger zu; unter einem weiteren, tieferen Punkt schaltet die Wärmepumpe ab und der zweite Erzeuger heizt allein.",
+      "text": "Unter dem Bivalenzpunkt schaltet der zweite Erzeuger zu. Unter einem weiteren, tieferen Punkt schaltet die Wärmepumpe ab und der zweite Erzeuger heizt allein.",
       "ref": { "source": "viessmann", "where": "Abschnitt Betriebsarten, bivalent-teilparallel" },
       "secondGenerator": true,
       "heatPumpOffBelow": "lowerLimit",
@@ -209,7 +209,7 @@
     {
       "key": "hoheStromkosten",
       "label": "Neue Heizflächen, niedrigerer Vorlauf",
-      "text": "Niedertemperatur-Heizkörper oder Flächenheizung erlauben einen niedrigeren Vorlauf; dann lässt sich auch der Bivalenzpunkt absenken.",
+      "text": "Niedertemperatur-Heizkörper oder Flächenheizung erlauben einen niedrigeren Vorlauf. Dann lässt sich auch der Bivalenzpunkt absenken.",
       "bivalence": "down",
       "ref": { "source": "viessmann", "where": "Abschnitt Einflussfaktoren, Heizflächen und Vorlauftemperatur" }
     },
@@ -260,7 +260,7 @@
     },
     {
       "title": "Bivalent statt überdimensioniert",
-      "text": "Eine bivalente Auslegung vermeidet eine Überdimensionierung der Wärmepumpe; monovalent bedeutet, die Wärmepumpe für die volle Norm-Heizlast auszulegen.",
+      "text": "Eine bivalente Auslegung vermeidet eine Überdimensionierung der Wärmepumpe. Monovalent bedeutet, die Wärmepumpe für die volle Norm-Heizlast auszulegen.",
       "ref": { "source": "sbz", "where": "Abschnitt Betriebsweise" }
     },
     {
@@ -270,7 +270,7 @@
     },
     {
       "title": "Luft-Wasser-Wärmepumpen",
-      "text": "Ihre Effizienz sinkt, wenn es draußen kälter wird – gerade dann, wenn das Gebäude am meisten Wärme braucht. Erdreich und Grundwasser bleiben dagegen relativ gleichmäßig temperiert.",
+      "text": "Ihre Effizienz sinkt, wenn es draußen kälter wird, gerade dann, wenn das Gebäude am meisten Wärme braucht. Erdreich und Grundwasser bleiben dagegen relativ gleichmäßig temperiert.",
       "ref": { "source": "watt42", "where": "Abschnitt Wärmequellen" }
     }
   ]

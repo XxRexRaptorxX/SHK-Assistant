@@ -10,7 +10,7 @@
   "series": [
     "Logamax plus GB172-14, GB172-20, GB172-24, GB172-24K"
   ],
-  "controller": "Basiscontroller Logamatic BC25 mit Kesselidentifikationsmodul (KIM); Anzeige Störungscode + Betriebscode",
+  "controller": "Basiscontroller Logamatic BC25 mit Kesselidentifikationsmodul (KIM). Anzeige Störungscode + Betriebscode",
   "validity": "Montage- und Wartungsanleitung 6 720 619 596 (02/2011), DE/AT/CH/LU. Die Datei stammt von einer Drittanbieter-Webseite, nicht direkt von Buderus.",
   "documents": [
     {
@@ -248,7 +248,7 @@
       "code": "4U",
       "subCode": "350",
       "meaning": "Vorlauffühler: Kurzschluss (Vorstufe)",
-      "behavior": "Blockierende Störung: Anlage läuft wieder an, sobald die Störung nicht mehr vorhanden ist; bleibt sie länger bestehen, erscheint 4U/222",
+      "behavior": "Blockierende Störung: Anlage läuft wieder an, sobald die Störung nicht mehr vorhanden ist. Bleibt sie länger bestehen, erscheint 4U/222",
       "causes": [],
       "remedies": [],
       "page": "69"
@@ -257,7 +257,7 @@
       "code": "4Y",
       "subCode": "351",
       "meaning": "Vorlauffühler: Unterbrechung (Vorstufe)",
-      "behavior": "Blockierende Störung: Anlage läuft wieder an, sobald die Störung nicht mehr vorhanden ist; bleibt sie länger bestehen, erscheint 4Y/223",
+      "behavior": "Blockierende Störung: Anlage läuft wieder an, sobald die Störung nicht mehr vorhanden ist. Bleibt sie länger bestehen, erscheint 4Y/223",
       "causes": [],
       "remedies": [],
       "page": "69"
@@ -266,7 +266,7 @@
       "code": "6L",
       "subCode": "229",
       "meaning": "Kein Ionisationssignal während des Brennerbetriebs",
-      "behavior": "Blockierende Störung: Brenner startet neu; misslingt das, folgt 6A/227",
+      "behavior": "Blockierende Störung: Brenner startet neu. Misslingt das, folgt 6A/227",
       "causes": [],
       "remedies": [],
       "page": "70"

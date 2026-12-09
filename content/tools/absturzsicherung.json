@@ -8,7 +8,7 @@
   "kind": "fallProtection",
   "title": "Absturzsicherung: Gerüst, Seitenschutz, Netze",
   "summary": "Zeigt je Arbeitsplatz und Absturzhöhe, ob gesichert werden muss, und wie Seitenschutz, Fanggerüst, Dachfanggerüst und Schutznetze richtig aufgebaut sind.",
-  "description": "Arbeitsplatz wählen und die Absturzhöhe eingeben. Das Tool zeigt, ob nach DGUV Vorschrift 38 eine Absturzsicherung nötig ist, und die Schutzmaßnahmen in der vorgeschriebenen Rangfolge: erst Absturzsicherung (z. B. Seitenschutz), dann Auffangeinrichtung (z. B. Fanggerüst, Schutznetz), zuletzt PSA gegen Absturz. Zu jeder Maßnahme stehen die Maße und Vorgaben für den richtigen Aufbau. Gerüste baut der Gerüstbauer auf; als Nutzer prüfst du vor der Arbeit, ob das Gerüst passt und vollständig ist.",
+  "description": "Arbeitsplatz wählen und die Absturzhöhe eingeben. Das Tool zeigt, ob nach DGUV Vorschrift 38 eine Absturzsicherung nötig ist, und die Schutzmaßnahmen in der vorgeschriebenen Rangfolge: erst Absturzsicherung (z. B. Seitenschutz), dann Auffangeinrichtung (z. B. Fanggerüst, Schutznetz), zuletzt PSA gegen Absturz. Zu jeder Maßnahme stehen die Maße und Vorgaben für den richtigen Aufbau. Gerüste baut der Gerüstbauer auf. Als Nutzer prüfst du vor der Arbeit, ob das Gerüst passt und vollständig ist.",
   "category": "Montage",
   "subcategory": "Arbeitsschutz und Transport",
   "tags": [
@@ -28,7 +28,7 @@
     "Bauarbeiten",
     "Randsicherung"
   ],
-  "closingNote": "Die DGUV Vorschrift 38 ist eine Muster-Unfallverhütungsvorschrift; maßgeblich ist die Fassung deines Unfallversicherungsträgers (für die BG BAU unter www.bgbau.de/38). Staatliche Regeln wie ASR A2.1 und TRBS 2121 gelten zusätzlich und sind hier noch nicht eingearbeitet. Bei Gerüsten gehen die Aufbau- und Verwendungsanleitung des Herstellers und der Plan für den Gebrauch vor. Das Tool ersetzt keine Gefährdungsbeurteilung.",
+  "closingNote": "Die DGUV Vorschrift 38 ist eine Muster-Unfallverhütungsvorschrift. Maßgeblich ist die Fassung deines Unfallversicherungsträgers (für die BG BAU unter www.bgbau.de/38). Staatliche Regeln wie ASR A2.1 und TRBS 2121 gelten zusätzlich und sind hier noch nicht eingearbeitet. Bei Gerüsten gehen die Aufbau- und Verwendungsanleitung des Herstellers und der Plan für den Gebrauch vor. Das Tool ersetzt keine Gefährdungsbeurteilung.",
   "sources": [
     {
       "key": "v38",
@@ -135,7 +135,7 @@
       "rules": [
         {
           "level": "required",
-          "text": "Laufstege und lastverteilende Beläge mindestens 0,50 m breit, höchstens 1:1,75 (etwa 30°) geneigt; steiler als 1:5 (etwa 11°) mit Trittleisten.",
+          "text": "Laufstege und lastverteilende Beläge mindestens 0,50 m breit, höchstens 1:1,75 (etwa 30°) geneigt. Steiler als 1:5 (etwa 11°) mit Trittleisten.",
           "ref": {
             "source": "v38",
             "where": "§ 8 Abs. 2, S. 9"
@@ -283,7 +283,7 @@
         },
         {
           "level": "note",
-          "text": "Bei Raureif, Schnee oder Eis kann man auch auf Dächern unter 22,5° abrutschen; das gehört in die Gefährdungsbeurteilung.",
+          "text": "Bei Raureif, Schnee oder Eis kann man auch auf Dächern unter 22,5° abrutschen. Das gehört in die Gefährdungsbeurteilung.",
           "ref": {
             "source": "i201011",
             "where": "Abschn. 6.4, S. 45"
@@ -291,7 +291,7 @@
         },
         {
           "level": "note",
-          "text": "Über 60° Neigung ist die Kante selbst eine Absturzkante; dafür sind hier keine eigenen Vorgaben hinterlegt.",
+          "text": "Über 60° Neigung ist die Kante selbst eine Absturzkante. Dafür sind hier keine eigenen Vorgaben hinterlegt.",
           "ref": {
             "source": "v38",
             "where": "§ 2 Abs. 5, S. 5"
@@ -575,7 +575,7 @@
         },
         {
           "level": "forbidden",
-          "text": "Material nicht an den Seitenschutz hängen oder dagegen lehnen; so lagern, dass nichts durch oder über den Seitenschutz fallen kann.",
+          "text": "Material nicht an den Seitenschutz hängen oder dagegen lehnen. So lagern, dass nichts durch oder über den Seitenschutz fallen kann.",
           "ref": {
             "source": "i201011",
             "where": "Abschn. 5.1, S. 33"
@@ -689,8 +689,8 @@
         },
         {
           "label": "Regelausführung Pfosten aus Rohr",
-          "value": "Abstand ≤ 3,00 m; Stahl 48,3 × 3,2 mm oder Alu 48,3 × 4,0 mm",
-          "note": "Holme aus gleichen Rohren mit Normalkupplungen nach DIN EN 74; Bordbretter müssen gehalten werden",
+          "value": "Abstand ≤ 3,00 m. Stahl 48,3 × 3,2 mm oder Alu 48,3 × 4,0 mm",
+          "note": "Holme aus gleichen Rohren mit Normalkupplungen nach DIN EN 74. Bordbretter müssen gehalten werden",
           "ref": {
             "source": "i201023",
             "where": "Anhang A.1.1, S. 44"
@@ -708,7 +708,7 @@
       "rules": [
         {
           "level": "required",
-          "text": "Die Schutzvorrichtung muss vorhanden sein, bevor an der Kante gearbeitet wird; Höhengrenzen siehe Ergebnis oben.",
+          "text": "Die Schutzvorrichtung muss vorhanden sein, bevor an der Kante gearbeitet wird. Höhengrenzen siehe Ergebnis oben.",
           "ref": {
             "source": "v38",
             "where": "§ 9 Abs. 2, S. 11–12"
@@ -716,7 +716,7 @@
         },
         {
           "level": "required",
-          "text": "Systeme nach DIN EN 13374 wählen; die Schutzklasse A, B oder C richtet sich nach der Neigung der Arbeitsfläche. Kennzeichnung und Aufbau- und Verwendungsanleitung beachten.",
+          "text": "Systeme nach DIN EN 13374 wählen. Die Schutzklasse A, B oder C richtet sich nach der Neigung der Arbeitsfläche. Kennzeichnung und Aufbau- und Verwendungsanleitung beachten.",
           "ref": {
             "source": "i201023",
             "where": "Abschn. 4.1 und 4.2.2, S. 23, 25"
@@ -795,7 +795,7 @@
         },
         {
           "label": "Neigung der Pfosten",
-          "value": "senkrecht; aus baulichen Gründen bis 45° zur Senkrechten",
+          "value": "senkrecht. Aus baulichen Gründen bis 45° zur Senkrechten",
           "note": "Bauliche Gründe sind z. B. Dachüberstände",
           "ref": {
             "source": "i201023",
@@ -822,7 +822,7 @@
         {
           "label": "Montage auf der Dachfläche: Auslenkung des unteren Netzrands über die Absturzkante",
           "value": "≤ 100 mm",
-          "note": "In Feldmitte darf der untere Rand bis 300 mm ausgelenkt werden; dann so weit zurückversetzen, dass höchstens 100 mm über die Kante hinausragen",
+          "note": "In Feldmitte darf der untere Rand bis 300 mm ausgelenkt werden. Dann so weit zurückversetzen, dass höchstens 100 mm über die Kante hinausragen",
           "ref": {
             "source": "i201023",
             "where": "Abschn. 4.7.1, Abb. 21, S. 42"
@@ -928,7 +928,7 @@
         },
         {
           "level": "required",
-          "text": "In Längsrichtung aussteifen. Netze und Schutzgitter allseitig Masche für Masche an Rohren befestigen (Stahl ≥ 3,2 mm, Alu ≥ 4,0 mm Wand, 48,3 mm); Netze nur vom Hersteller in den Abmessungen ändern.",
+          "text": "In Längsrichtung aussteifen. Netze und Schutzgitter allseitig Masche für Masche an Rohren befestigen (Stahl ≥ 3,2 mm, Alu ≥ 4,0 mm Wand, 48,3 mm). Netze nur vom Hersteller in den Abmessungen ändern.",
           "ref": {
             "source": "i201023",
             "where": "Abschn. 4.6.1 und 4.6.3, S. 33–34"
@@ -965,7 +965,7 @@
           }
         }
       ],
-      "todo": "TODO: Inhalt fehlt – Anforderungen an Tragfähigkeit und Kennzeichnung von Abdeckungen werden noch gebraucht, z. B. aus ASR A2.1 oder DGUV Information 201-023."
+      "todo": "TODO: Inhalt fehlt. Anforderungen an Tragfähigkeit und Kennzeichnung von Abdeckungen werden noch gebraucht, z. B. aus ASR A2.1 oder DGUV Information 201-023."
     },
     {
       "key": "scaffoldUse",
@@ -984,7 +984,7 @@
         {
           "label": "Lastklasse 1 (0,75 kN/m²)",
           "value": "nur Inspektion",
-          "note": "z. B. Ablesen, Begutachten, Funktionskontrollen; in der Praxis selten",
+          "note": "z. B. Ablesen, Begutachten, Funktionskontrollen. In der Praxis selten",
           "ref": {
             "source": "i201011",
             "where": "Abschn. 6.1, Tab. 2, und 6.1.2, S. 37, 39"
@@ -1096,7 +1096,7 @@
         },
         {
           "level": "required",
-          "text": "Nur so viel Material lagern, wie die Lastklasse zulässt; ausreichend Durchgang frei lassen.",
+          "text": "Nur so viel Material lagern, wie die Lastklasse zulässt. Ausreichend Durchgang frei lassen.",
           "ref": {
             "source": "i201011",
             "where": "Abschn. 5.1, S. 33"
@@ -1112,7 +1112,7 @@
         },
         {
           "level": "required",
-          "text": "Die vorgesehenen Auf- und Abstiege benutzen; Durchstiegsklappen während der Arbeit geschlossen halten.",
+          "text": "Die vorgesehenen Auf- und Abstiege benutzen. Durchstiegsklappen während der Arbeit geschlossen halten.",
           "ref": {
             "source": "i201011",
             "where": "Abschn. 5.1, S. 33"
@@ -1128,7 +1128,7 @@
         },
         {
           "level": "forbidden",
-          "text": "Fahrgerüst nicht verfahren, solange jemand darauf ist; gegen unbeabsichtigtes Fortbewegen sichern.",
+          "text": "Fahrgerüst nicht verfahren, solange jemand darauf ist. Gegen unbeabsichtigtes Fortbewegen sichern.",
           "ref": {
             "source": "i201011",
             "where": "Abschn. 6.7, S. 49"
@@ -1371,7 +1371,7 @@
       "rules": [
         {
           "level": "required",
-          "text": "Netze allseitig Masche für Masche an den Rohren befestigen; Netzstoß Masche für Masche mit Kopplungsseil nach DIN EN 1263-1 verbinden.",
+          "text": "Netze allseitig Masche für Masche an den Rohren befestigen. Netzstoß Masche für Masche mit Kopplungsseil nach DIN EN 1263-1 verbinden.",
           "ref": {
             "source": "i201011",
             "where": "Abschn. 6.4, S. 46"
@@ -1512,7 +1512,7 @@
         },
         {
           "level": "required",
-          "text": "Nur an tragfähigen Konstruktionen befestigen; Knoten an Aufhängeseilen dürfen sich nicht selbst lösen.",
+          "text": "Nur an tragfähigen Konstruktionen befestigen. Knoten an Aufhängeseilen dürfen sich nicht selbst lösen.",
           "ref": {
             "source": "r101011",
             "where": "Abschn. 4.1.2 und 4.2.3, S. 30, 34"
@@ -1528,7 +1528,7 @@
         },
         {
           "level": "required",
-          "text": "Alterungsprüfung: höchstens 12 Monate seit Herstellung oder letzter Prüfung; das Datum steht auf der Kennzeichnung am Netz.",
+          "text": "Alterungsprüfung: höchstens 12 Monate seit Herstellung oder letzter Prüfung. Das Datum steht auf der Kennzeichnung am Netz.",
           "ref": {
             "source": "r101011",
             "where": "Abschn. 5.3, S. 45–46"
@@ -1627,7 +1627,7 @@
         },
         {
           "level": "required",
-          "text": "Vor dem erstmaligen Gebrauch prüfen lassen; Alterungsprüfung höchstens 12 Monate zurück.",
+          "text": "Vor dem erstmaligen Gebrauch prüfen lassen. Alterungsprüfung höchstens 12 Monate zurück.",
           "ref": {
             "source": "r101011",
             "where": "Abschn. 4.1.6 und 5.3, S. 32, 45"
@@ -1651,7 +1651,7 @@
       "rules": [
         {
           "level": "required",
-          "text": "Nur mit geeigneten Anschlageinrichtungen; welche geeignet sind, legt der weisungsbefugte, fachkundige Vorgesetzte im Einzelfall fest.",
+          "text": "Nur mit geeigneten Anschlageinrichtungen. Welche geeignet sind, legt der weisungsbefugte, fachkundige Vorgesetzte im Einzelfall fest.",
           "ref": {
             "source": "v38",
             "where": "§ 9 Abs. 4, S. 12"
@@ -1667,7 +1667,7 @@
         },
         {
           "level": "required",
-          "text": "Rettungskonzept festlegen und Rettungsausrüstung vor Ort bereithalten; Anprallen und Hängetrauma berücksichtigen (Beispiel Gerüstbau).",
+          "text": "Rettungskonzept festlegen und Rettungsausrüstung vor Ort bereithalten. Anprallen und Hängetrauma berücksichtigen (Beispiel Gerüstbau).",
           "ref": {
             "source": "i201011",
             "where": "Abschn. 4.7.3, S. 25"
@@ -1675,7 +1675,7 @@
         },
         {
           "level": "note",
-          "text": "Am Gerüst Anschlagpunkte möglichst oberhalb, mindestens 1 m über der Standfläche; Schutzhelm mit Kinnriemen nach DIN EN 397 (Beispiel Gerüstbau).",
+          "text": "Am Gerüst Anschlagpunkte möglichst oberhalb, mindestens 1 m über der Standfläche. Schutzhelm mit Kinnriemen nach DIN EN 397 (Beispiel Gerüstbau).",
           "ref": {
             "source": "i201011",
             "where": "Abschn. 4.7.3, S. 26"

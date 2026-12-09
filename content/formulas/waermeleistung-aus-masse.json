@@ -8,7 +8,7 @@
   "title": "Wärmeleistung beim Erwärmen",
   "description": "Berechnet die Wärmeleistung zum Erwärmen einer Masse aus Masse, spezifischer Wärmekapazität, Temperaturdifferenz und Zeit.\n\n**Wichtig:** Wärmeverluste sind nicht berücksichtigt.\n\n**Praxis:** Nötige Heizleistung, um einen Speicher oder Puffer in einer bestimmten Zeit aufzuheizen, z. B. bei der Warmwasserbereitung.",
   "explanation": {
-    "working": "Zuerst wird die nötige Wärmemenge berechnet, dann auf die verfügbare Zeit verteilt:\n\n1. Wärmemenge: m · c · ΔT (kg · Wh/(kg·K) · K = Wh).\n2. Durch die Zeit teilen: Q̇ = m · c · ΔT / t.\n3. Wärme pro Zeit ist Leistung (1 kJ/s = 1 kW); Wh, kJ und Sekunden rechnet die App selbst um.\n\nHalbe Aufheizzeit braucht doppelte Leistung.",
+    "working": "Zuerst wird die nötige Wärmemenge berechnet, dann auf die verfügbare Zeit verteilt:\n\n1. Wärmemenge: m · c · ΔT (kg · Wh/(kg·K) · K = Wh).\n2. Durch die Zeit teilen: Q̇ = m · c · ΔT / t.\n3. Wärme pro Zeit ist Leistung (1 kJ/s = 1 kW). Wh, kJ und Sekunden rechnet die App selbst um.\n\nHalbe Aufheizzeit braucht doppelte Leistung.",
     "meaning": "Q̇ ist die Leistung, die mindestens zugeführt werden muss, um die Masse in der vorgegebenen Zeit um ΔT zu erwärmen. Weil währenddessen Wärme verloren geht, muss die tatsächliche Leistung etwas größer sein."
   },
   "category": "Thermodynamik",

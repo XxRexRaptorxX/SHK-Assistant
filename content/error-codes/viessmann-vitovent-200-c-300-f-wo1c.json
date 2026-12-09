@@ -12,7 +12,7 @@
     "Vitovent 300-F"
   ],
   "controller": "Anzeige an Vitotronic 200, Typ WO1C",
-  "validity": "Serviceanleitung 5841005 DE, Ausgabe 9/2020. Die Datei stammt aus der Viessmann-Community (Anhang eines Forenbeitrags). Codes aus der Meldungshistorie des Lüftungsgeräts („Diagnose“ → „Lüftung“ → „Meldungshistorie“). Meldungsart am Anfang des Verhaltens: „Störung“ (S) erscheint an der Wärmepumpenregelung als „0E“, „Hinweis“ (H) als „0F“, „Warnung“ (W) als „A0“; ohne Angabe = im Original „―“.",
+  "validity": "Serviceanleitung 5841005 DE, Ausgabe 9/2020. Die Datei stammt aus der Viessmann-Community (Anhang eines Forenbeitrags). Codes aus der Meldungshistorie des Lüftungsgeräts („Diagnose“ → „Lüftung“ → „Meldungshistorie“). Meldungsart am Anfang des Verhaltens: „Störung“ (S) erscheint an der Wärmepumpenregelung als „0E“, „Hinweis“ (H) als „0F“, „Warnung“ (W) als „A0“. Ohne Angabe = im Original „―“.",
   "documents": [
     {
       "title": "Serviceanleitung Vitotronic 200, Typ WO1C, Wärmepumpenregelung",
@@ -138,7 +138,7 @@
     },
     {
       "code": "0E",
-      "meaning": "„Grundbetrieb“ wegen einer anderen Störung aktiv, z. B. Sensorstörung; tritt nicht allein auf",
+      "meaning": "„Grundbetrieb“ wegen einer anderen Störung aktiv, z. B. Sensorstörung. Tritt nicht allein auf",
       "behavior": "Hinweis: „Grundbetrieb“ wird eingeschaltet, Bypass gesperrt",
       "causes": [],
       "remedies": [

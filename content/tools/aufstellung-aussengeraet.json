@@ -8,11 +8,11 @@
   "kind": "placement",
   "title": "Aufstellung Außengerät Wärmepumpe und Klimagerät",
   "summary": "Zeigt zu Kältemittel, Hersteller, Aufstellort und Umgebung den Schutzbereich, die Mindestabstände und was nicht zulässig ist.",
-  "description": "Kältemittel des Geräts wählen, optional den Hersteller, dann angeben, wo das Außengerät stehen soll und was sich in der Nähe befindet. Die allgemeinen Vorgaben stammen aus dem Leitfaden des Bundesverbands Wärmepumpe; für die Außenaufstellung gibt es keine offiziellen Vorschriften. Maße von Schutzbereich und Mindestabständen legt der Hersteller fest, je nach Baureihe auch unterschiedlich. Sie erscheinen, sobald ein Hersteller gewählt ist.",
+  "description": "Kältemittel des Geräts wählen, optional den Hersteller, dann angeben, wo das Außengerät stehen soll und was sich in der Nähe befindet. Die allgemeinen Vorgaben stammen aus dem Leitfaden des Bundesverbands Wärmepumpe. Für die Außenaufstellung gibt es keine offiziellen Vorschriften. Maße von Schutzbereich und Mindestabständen legt der Hersteller fest, je nach Baureihe auch unterschiedlich. Sie erscheinen, sobald ein Hersteller gewählt ist.",
   "category": "Montage",
   "subcategory": "Aufstellung und Abstände",
   "tags": ["heizung", "klima", "kaelte"],
-  "closingNote": "Der Leitfaden ist nicht rechtsverbindlich; die Angaben des Herstellers gehen immer vor. Maßgeblich ist die Anleitung des eingebauten Geräts in der aktuellen Ausgabe. Örtliche Vorschriften, z. B. zu Brandschutz, Schallschutz und Grenzabständen, gelten zusätzlich.",
+  "closingNote": "Der Leitfaden ist nicht rechtsverbindlich. Die Angaben des Herstellers gehen immer vor. Maßgeblich ist die Anleitung des eingebauten Geräts in der aktuellen Ausgabe. Örtliche Vorschriften, z. B. zu Brandschutz, Schallschutz und Grenzabständen, gelten zusätzlich.",
   "keywords": [
     "Aufstellung",
     "Außengerät",
@@ -36,7 +36,7 @@
     {
       "key": "airConditioner",
       "label": "Klimagerät",
-      "todo": "TODO: Inhalt fehlt – der Leitfaden behandelt nur Wärmepumpen. Für Klimageräte wird eine passende Quelle benötigt."
+      "todo": "TODO: Inhalt fehlt. Der Leitfaden behandelt nur Wärmepumpen. Für Klimageräte wird eine passende Quelle benötigt."
     }
   ],
   "refrigerants": [
@@ -358,7 +358,7 @@
       "refrigerants": [
         "a3"
       ],
-      "description": "Der Hersteller gibt einen Schutzbereich um das Außengerät an. Freistehend umschließt er das Gerät rundum; an einer geschlossenen Wand endet er an der Wand und wird zum Boden hin breiter. Die Maße sind herstellerspezifisch, der Leitfaden nennt keine Zahlen.",
+      "description": "Der Hersteller gibt einen Schutzbereich um das Außengerät an. Freistehend umschließt er das Gerät rundum. An einer geschlossenen Wand endet er an der Wand und wird zum Boden hin breiter. Die Maße sind herstellerspezifisch, der Leitfaden nennt keine Zahlen.",
       "page": "S. 6, 7"
     },
     "rules": [
@@ -456,7 +456,7 @@
       },
       {
         "level": "required",
-        "text": "Den Schutzbereich laut Herstelleranleitung dauerhaft freihalten; dafür ist der Betreiber verantwortlich.",
+        "text": "Den Schutzbereich laut Herstelleranleitung dauerhaft freihalten. Dafür ist der Betreiber verantwortlich.",
         "page": "S. 6",
         "refrigerants": [
           "a3"
@@ -472,7 +472,7 @@
       },
       {
         "level": "required",
-        "text": "Kabel- und Leitungsdurchführungen ins Gebäude gasdicht ausführen; Potenzialausgleich besonders sorgfältig ausführen.",
+        "text": "Kabel- und Leitungsdurchführungen ins Gebäude gasdicht ausführen. Potenzialausgleich besonders sorgfältig ausführen.",
         "page": "S. 8",
         "refrigerants": [
           "a2l",
@@ -576,7 +576,7 @@
           "type": "heatPump",
           "refrigerant": "a3",
           "name": "AERO ALM 2-18",
-          "covers": "Nur diese Baureihe geprüft; andere iDM-Baureihen können abweichen.",
+          "covers": "Nur diese Baureihe geprüft. Andere iDM-Baureihen können abweichen.",
           "refrigerantName": "R290",
           "source": "iDM, Montage- und Betriebsanleitung AERO ALM 2-18, Kapitel 4 „Aufstellung“, S. 39–47 (Ausgabe noch offen)",
           "zones": [
@@ -622,7 +622,7 @@
             {
               "label": "Ausblasseite",
               "value": "frei lassen",
-              "note": "Kein Hindernis, das den Luftstrom bremst oder zurückwirft; vom Gebäude abgewandt.",
+              "note": "Kein Hindernis, das den Luftstrom bremst oder zurückwirft. Vom Gebäude abgewandt.",
               "page": "S. 40, 44",
               "locations": []
             },
@@ -780,7 +780,7 @@
             },
             {
               "level": "required",
-              "text": "Untergrund eben und fest; Sockel bzw. Unterlage muss das Gerät tragen. Gerät mit den 4 Stellfüßen nivellieren (50 mm).",
+              "text": "Untergrund eben und fest. Sockel bzw. Unterlage muss das Gerät tragen. Gerät mit den 4 Stellfüßen nivellieren (50 mm).",
               "page": "S. 39, 46, 47"
             },
             {
@@ -795,7 +795,7 @@
             },
             {
               "level": "required",
-              "text": "Ausblasseite vom Gebäude abgewandt und frei. Mauern oder Wände dürfen die kalte Luft nicht stauen; sie darf nicht wieder angesaugt werden (Luftkurzschluss).",
+              "text": "Ausblasseite vom Gebäude abgewandt und frei. Mauern oder Wände dürfen die kalte Luft nicht stauen. Sie darf nicht wieder angesaugt werden (Luftkurzschluss).",
               "page": "S. 40, 44"
             },
             {
@@ -844,7 +844,7 @@
             },
             {
               "level": "required",
-              "text": "Bei Eckaufstellung die Mindestabstände zur Wand einhalten; der Schutzbereich reicht 1,5 m zu den offenen Seiten.",
+              "text": "Bei Eckaufstellung die Mindestabstände zur Wand einhalten. Der Schutzbereich reicht 1,5 m zu den offenen Seiten.",
               "page": "S. 41",
               "locations": [
                 "corner"
@@ -876,7 +876,7 @@
             },
             {
               "level": "required",
-              "text": "Gerät vor starker Wärmestrahlung schützen. Brandlasten vermeiden oder so anordnen, dass sich das Gerät bei einem Brand nicht gefährlich erwärmt; örtliche Brandschutzvorschriften prüfen.",
+              "text": "Gerät vor starker Wärmestrahlung schützen. Brandlasten vermeiden oder so anordnen, dass sich das Gerät bei einem Brand nicht gefährlich erwärmt. Örtliche Brandschutzvorschriften prüfen.",
               "page": "S. 39",
               "features": [
                 "fireLoad"
@@ -884,7 +884,7 @@
             },
             {
               "level": "required",
-              "text": "Bei mehreren Wärmepumpen die Mindestabstände zwischen den Geräten einhalten; die Schutzbereiche dürfen sich überlappen.",
+              "text": "Bei mehreren Wärmepumpen die Mindestabstände zwischen den Geräten einhalten. Die Schutzbereiche dürfen sich überlappen.",
               "page": "S. 44",
               "features": [
                 "multiple"
@@ -892,7 +892,7 @@
             },
             {
               "level": "avoid",
-              "text": "Einfassung auf mehreren Seiten vermeiden, z. B. Ecke mit Überdachung. Wenn doch: ausreichende Luftzu- und -abfuhr sicherstellen; Kernbohrungen durch Mauern reichen meist nicht.",
+              "text": "Einfassung auf mehreren Seiten vermeiden, z. B. Ecke mit Überdachung. Wenn doch: ausreichende Luftzu- und -abfuhr sicherstellen. Kernbohrungen durch Mauern reichen meist nicht.",
               "page": "S. 44",
               "features": [
                 "roofed"
@@ -930,7 +930,7 @@
           "type": "heatPump",
           "refrigerant": "a3",
           "name": "Logatherm WLW MB AR",
-          "covers": "Außeneinheit WLW-4 bis WLW-12 MB AR zu Logatherm WLW176i AR und WLW186i AR; Schutzbereich in beiden Anleitungen gleich.",
+          "covers": "Außeneinheit WLW-4 bis WLW-12 MB AR zu Logatherm WLW176i AR und WLW186i AR. Schutzbereich in beiden Anleitungen gleich.",
           "refrigerantName": "R290",
           "source": "Buderus, Installationsanleitung Logatherm WLW MB AR, WLW-4 MB AR – WLW-7 MB AR, 6721843846 (2023/11), S. 6–9, und WLW-10 MB AR – WLW-12 MB AR, 6721843844 (2025/06), S. 6 (gelesen über https://www.heizungsdiscount24.de/pdf/Buderus-Luft-Wasser-Waermepumpe-WLW-MB-4-7-AR-Installationsanleitung.pdf und https://www.heizungsdiscount24.de/pdf/Buderus-Logatherm-WLW-MB-10-12-AR-Installationsanleitung.pdf, abgerufen am 07.11.2026)",
           "zones": [
@@ -938,7 +938,7 @@
               "locations": [
                 "wall"
               ],
-              "value": "1.000 mm seitlich und 1.000 mm nach vorn; hinten bis zur Wand",
+              "value": "1.000 mm seitlich und 1.000 mm nach vorn. Hinten bis zur Wand",
               "page": "S. 6, Bild 7",
               "note": "In der Ansicht von vorn zum Boden hin breiter, auch bei erhöhter Aufstellung bis zum Boden."
             },
@@ -958,7 +958,7 @@
               "page": "S. 6, Bild 9"
             }
           ],
-          "zoneNote": "Der Schutzbereich gilt auch auf Schrägdächern; unter dem Gerät dürfen dort keine Gebäudeöffnungen und Zündquellen liegen (S. 6).",
+          "zoneNote": "Der Schutzbereich gilt auch auf Schrägdächern. Unter dem Gerät dürfen dort keine Gebäudeöffnungen und Zündquellen liegen (S. 6).",
           "clearances": [
             {
               "label": "Rückseite zur Wand",
@@ -1056,7 +1056,7 @@
             },
             {
               "level": "required",
-              "text": "Nicht dort aufstellen, wo korrosive Gase entstehen; vor salzigem Seewind schützen.",
+              "text": "Nicht dort aufstellen, wo korrosive Gase entstehen. Vor salzigem Seewind schützen.",
               "page": "S. 7"
             },
             {
@@ -1085,7 +1085,7 @@
             },
             {
               "level": "required",
-              "text": "Nicht dort aufstellen, wo große Wasser- oder Schneemengen vom Dach abrutschen können; sonst ein Schutzdach mindestens 1.000 mm über dem Gerät anbringen.",
+              "text": "Nicht dort aufstellen, wo große Wasser- oder Schneemengen vom Dach abrutschen können. Sonst ein Schutzdach mindestens 1.000 mm über dem Gerät anbringen.",
               "page": "S. 8",
               "features": [
                 "roofSlide"
@@ -1110,7 +1110,7 @@
             },
             {
               "level": "avoid",
-              "text": "Nicht in der Nähe schallsensibler Räume aufstellen; Schalldruckpegel gegenüber den Nachbarn beachten.",
+              "text": "Nicht in der Nähe schallsensibler Räume aufstellen. Schalldruckpegel gegenüber den Nachbarn beachten.",
               "page": "S. 8",
               "features": [
                 "bedroom"
@@ -1300,7 +1300,7 @@
             },
             {
               "level": "forbidden",
-              "text": "Nicht in Senken oder Bereichen ohne freie Abströmung der Luft aufstellen; Kältemittel darf sich nicht in Vertiefungen sammeln.",
+              "text": "Nicht in Senken oder Bereichen ohne freie Abströmung der Luft aufstellen. Kältemittel darf sich nicht in Vertiefungen sammeln.",
               "page": "S. 12, 23",
               "features": [
                 "depression"
@@ -1362,7 +1362,7 @@
             },
             {
               "level": "required",
-              "text": "Keine starken Winde auf den Lufteintritt; Gerät möglichst quer zur Hauptwindrichtung stellen, sonst eine Schutzwand planen.",
+              "text": "Keine starken Winde auf den Lufteintritt. Gerät möglichst quer zur Hauptwindrichtung stellen, sonst eine Schutzwand planen.",
               "page": "S. 23",
               "features": [
                 "windy"
@@ -1378,7 +1378,7 @@
             },
             {
               "level": "required",
-              "text": "Aufstellort unter 2.000 m über dem Meer, im Winter frei von großen Schneeansammlungen; Kies- und Schotterbett für das Kondensat.",
+              "text": "Aufstellort unter 2.000 m über dem Meer, im Winter frei von großen Schneeansammlungen. Kies- und Schotterbett für das Kondensat.",
               "page": "S. 23"
             },
             {

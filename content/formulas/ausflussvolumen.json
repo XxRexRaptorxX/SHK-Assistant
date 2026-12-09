@@ -8,7 +8,7 @@
   "title": "Ausflussvolumen",
   "description": "Berechnet das Volumen, das in einer bestimmten Zeit durch einen Querschnitt strömt, aus Strömungsquerschnitt, Strömungsgeschwindigkeit und Zeit.\n\n**Wichtig:** Gilt bei gleichbleibendem Querschnitt und gleichbleibender Geschwindigkeit.\n\n**Praxis:** Abschätzen, wie viel Wasser in einer Zeitspanne aus einer Leitung oder Öffnung läuft, z. B. beim Spülen, Entleeren oder bei einem Leck.",
   "explanation": {
-    "working": "Strömt ein Medium mit der Geschwindigkeit v durch einen Querschnitt A, schiebt sich in jeder Sekunde eine „Säule“ der Länge v (in Metern) durch diesen Querschnitt. Ihr Volumen ist A · v; das ist der Volumenstrom.\n\n1. Volumenstrom bilden: A · v (m² · m/s = m³/s).\n2. Mit der Zeit multiplizieren: V = A · v · t (m³/s · s = m³).\n\nGewählte Einheiten (z. B. cm², Minuten) rechnet die App selbst um.",
+    "working": "Strömt ein Medium mit der Geschwindigkeit v durch einen Querschnitt A, schiebt sich in jeder Sekunde eine „Säule“ der Länge v (in Metern) durch diesen Querschnitt. Ihr Volumen ist A · v. Das ist der Volumenstrom.\n\n1. Volumenstrom bilden: A · v (m² · m/s = m³/s).\n2. Mit der Zeit multiplizieren: V = A · v · t (m³/s · s = m³).\n\nGewählte Einheiten (z. B. cm², Minuten) rechnet die App selbst um.",
     "meaning": "V ist das Volumen, das in der angegebenen Zeit durch den Querschnitt geflossen ist, z. B. die ausgelaufene Wassermenge. Ändern sich Geschwindigkeit oder Querschnitt währenddessen (z. B. weil beim Entleeren der Druck sinkt), ist das Ergebnis nur ein Näherungswert."
   },
   "category": "Hydraulik",

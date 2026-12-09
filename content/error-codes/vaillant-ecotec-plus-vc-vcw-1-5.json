@@ -12,7 +12,7 @@
     "ecoTEC plus VCW 26CS/1-5, VCW 32CS/1-5"
   ],
   "controller": "Geräteelektronik mit Sitherm Pro (3-stellige Codes F.000 …)",
-  "validity": "Österreichische Ausgabe (N-AT) vom 24.05.2023. Weitgehend gleich mit ecoTEC exclusive und ecoTEC plus VCI; einzelne Codes fehlen und einige Ursachen weichen ab. Nicht jeder Code kommt bei jedem Gerät vor. Baujahre nennt die Anleitung nicht.",
+  "validity": "Österreichische Ausgabe (N-AT) vom 24.05.2023. Weitgehend gleich mit ecoTEC exclusive und ecoTEC plus VCI. Einzelne Codes fehlen und einige Ursachen weichen ab. Nicht jeder Code kommt bei jedem Gerät vor. Baujahre nennt die Anleitung nicht.",
   "documents": [
     {
       "title": "Installations- und Wartungsanleitung ecoTEC plus VC../VCW..",
@@ -157,7 +157,7 @@
       "causes": [
         {
           "text": "Im Produkt ist zu wenig/kein Wasser",
-          "remedy": "Heizungsanlage befüllen; Produkt und das System auf Leckagen prüfen"
+          "remedy": "Heizungsanlage befüllen. Produkt und das System auf Leckagen prüfen"
         },
         {
           "text": "Fehler in der elektrischen Anbindung des Vorlauftemperatursensors",
@@ -205,7 +205,7 @@
       "causes": [
         {
           "text": "Im Produkt ist zu wenig/kein Wasser",
-          "remedy": "Heizungsanlage befüllen; Produkt und das System auf Leckagen prüfen"
+          "remedy": "Heizungsanlage befüllen. Produkt und das System auf Leckagen prüfen"
         },
         {
           "text": "Fehler in der elektrischen Anbindung des Wasserdrucksensors",
@@ -225,11 +225,11 @@
         },
         {
           "text": "Magnetventil der automatischen Fülleinrichtung defekt",
-          "remedy": "Automatische Fülleinrichtung prüfen; Fülleinrichtung ggf. austauschen"
+          "remedy": "Automatische Fülleinrichtung prüfen. Fülleinrichtung ggf. austauschen"
         },
         {
           "text": "Internes Ausdehnungsgefäß defekt",
-          "remedy": "Interne Ausdehnungsgefäß prüfen; Ggf. austauschen"
+          "remedy": "Interne Ausdehnungsgefäß prüfen. Ggf. austauschen"
         }
       ],
       "remedies": [],
@@ -273,7 +273,7 @@
         },
         {
           "text": "Internes Ausdehnungsgefäß defekt",
-          "remedy": "Interne Ausdehnungsgefäß prüfen; Ggf. austauschen"
+          "remedy": "Interne Ausdehnungsgefäß prüfen. Ggf. austauschen"
         }
       ],
       "remedies": [],
@@ -321,7 +321,7 @@
         },
         {
           "text": "Internes Ausdehnungsgefäß defekt",
-          "remedy": "Interne Ausdehnungsgefäß prüfen; Ggf. austauschen"
+          "remedy": "Interne Ausdehnungsgefäß prüfen. Ggf. austauschen"
         }
       ],
       "remedies": [],
@@ -365,7 +365,7 @@
       "causes": [
         {
           "text": "Harte Zündung erfolgt",
-          "remedy": "Wärmetauscher, Siphon, Siphonadapter, Siphonschlauch (Verbindung zwischen Primär-Wärmetauscher und Siphon, sowie Siphonschlauch außerhalb des Produkts), Abgasrohradapter, Gerätegehäuse, Frontverkleidung und Seitenteile auf mögliche Beschädigungen prüfen; Beschädigte Teile nach Bedarf unbedingt austauschen"
+          "remedy": "Wärmetauscher, Siphon, Siphonadapter, Siphonschlauch (Verbindung zwischen Primär-Wärmetauscher und Siphon, sowie Siphonschlauch außerhalb des Produkts), Abgasrohradapter, Gerätegehäuse, Frontverkleidung und Seitenteile auf mögliche Beschädigungen prüfen. Beschädigte Teile nach Bedarf unbedingt austauschen"
         },
         {
           "text": "Gasabsperrhahn geschlossen",
@@ -393,7 +393,7 @@
         },
         {
           "text": "Zündung fehlgeschlagen",
-          "remedy": "Zündung mit Prüfprogramm P.021 prüfen; Produkt startet: Zündelektrode, Zündtrafo, Gasarmatur und Lüfter funktionieren, Gas strömt und Gasmenge ist korrekt, keine Blockade oder Rezirkulation festzustellen; Produkt startet nicht und zeigt wieder F.028: Nächsten Ursachenprüfungen durchführen"
+          "remedy": "Zündung mit Prüfprogramm P.021 prüfen. Produkt startet: Zündelektrode, Zündtrafo, Gasarmatur und Lüfter funktionieren, Gas strömt und Gasmenge ist korrekt, keine Blockade oder Rezirkulation festzustellen. Produkt startet nicht und zeigt wieder F.028: Nächsten Ursachenprüfungen durchführen"
         },
         {
           "text": "Gasfließdruck zu gering",
@@ -401,7 +401,7 @@
         },
         {
           "text": "Regelungselektrode hat Kontakt zum Brenner",
-          "remedy": "Abstand zwischen Regelungselektrode und Brenner prüfen; Regelungselektrode prüfen, ggf. austauschen"
+          "remedy": "Abstand zwischen Regelungselektrode und Brenner prüfen. Regelungselektrode prüfen, ggf. austauschen"
         },
         {
           "text": "Zündelektrode defekt",
@@ -413,7 +413,7 @@
         },
         {
           "text": "Kondensatpumpe (falls vorhanden) defekt",
-          "remedy": "Kondensatpumpe prüfen und reinigen; Kondensatpumpe ggf. austauschen"
+          "remedy": "Kondensatpumpe prüfen und reinigen. Kondensatpumpe ggf. austauschen"
         },
         {
           "text": "Gasarmatur defekt/Falsche ET- Gasarmatur",
@@ -441,7 +441,7 @@
         },
         {
           "text": "Zündtransformator defekt",
-          "remedy": "Zündtransformator auf Funktionsfähigkeit prüfen; Ggf. austauschen"
+          "remedy": "Zündtransformator auf Funktionsfähigkeit prüfen. Ggf. austauschen"
         },
         {
           "text": "Leiterplatte defekt",
@@ -449,7 +449,7 @@
         },
         {
           "text": "Kondensat in Brennkammer wegen eines verstopften Kondensatablaufs",
-          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen; Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen; Dämmmatten in der Brennkammer ggf. tauschen"
+          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen. Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen. Dämmmatten in der Brennkammer ggf. tauschen"
         }
       ],
       "remedies": [],
@@ -481,11 +481,11 @@
         },
         {
           "text": "Kondensatpumpe (falls vorhanden) defekt",
-          "remedy": "Kondensatpumpe prüfen und reinigen; Kondensatpumpe ggf. austauschen"
+          "remedy": "Kondensatpumpe prüfen und reinigen. Kondensatpumpe ggf. austauschen"
         },
         {
           "text": "Regelungselektrode hat Kontakt zum Brenner",
-          "remedy": "Abstand zwischen Regelungselektrode und Brenner prüfen; Regelungselektrode prüfen, ggf. austauschen"
+          "remedy": "Abstand zwischen Regelungselektrode und Brenner prüfen. Regelungselektrode prüfen, ggf. austauschen"
         },
         {
           "text": "Brenner defekt",
@@ -505,7 +505,7 @@
         },
         {
           "text": "Kondensat in Brennkammer wegen eines verstopften Kondensatablaufs",
-          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen; Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen; Dämmmatten in der Brennkammer ggf. tauschen"
+          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen. Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen. Dämmmatten in der Brennkammer ggf. tauschen"
         }
       ],
       "remedies": [],
@@ -545,7 +545,7 @@
       "causes": [
         {
           "text": "Luft-Abgas-Führung bei Erstinbetriebnahme blockiert",
-          "remedy": "Kompletten Abgasweg prüfen; Anschließend D.145 deaktivieren"
+          "remedy": "Kompletten Abgasweg prüfen. Anschließend D.145 deaktivieren"
         },
         {
           "text": "Luftansaugrohr blockiert",
@@ -561,11 +561,11 @@
         },
         {
           "text": "Kondensat in Brennkammer wegen eines verstopften Kondensatablaufs",
-          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen; Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen; Dämmmatten in der Brennkammer ggf. tauschen"
+          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen. Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen. Dämmmatten in der Brennkammer ggf. tauschen"
         },
         {
           "text": "Kondensatpumpe (falls vorhanden) defekt",
-          "remedy": "Kondensatpumpe prüfen und reinigen; Kondensatpumpe ggf. austauschen"
+          "remedy": "Kondensatpumpe prüfen und reinigen. Kondensatpumpe ggf. austauschen"
         },
         {
           "text": "Verbrennungsluftzufuhr nicht ausreichend",
@@ -601,11 +601,11 @@
         },
         {
           "text": "Kondensat in Brennkammer wegen eines verstopften Kondensatablaufs",
-          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen; Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen; Dämmmatten in der Brennkammer ggf. tauschen"
+          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen. Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen. Dämmmatten in der Brennkammer ggf. tauschen"
         },
         {
           "text": "Kondensatpumpe (falls vorhanden) defekt",
-          "remedy": "Kondensatpumpe prüfen und reinigen; Kondensatpumpe ggf. austauschen"
+          "remedy": "Kondensatpumpe prüfen und reinigen. Kondensatpumpe ggf. austauschen"
         },
         {
           "text": "Falsche Gasart eingestellt",
@@ -641,7 +641,7 @@
         },
         {
           "text": "Luftmassenstromsensor verschmutzt oder defekt (Nur in Verbindung mit dem Umbausatz Luftansaugrohr mit integrierter Rückströmsicherung und Luftmassenstromsensor)",
-          "remedy": "Luftmassenstromsensor auf Verschmutzung prüfen; Komplette Luftansaugrohr ggf. austauschen"
+          "remedy": "Luftmassenstromsensor auf Verschmutzung prüfen. Komplette Luftansaugrohr ggf. austauschen"
         }
       ],
       "remedies": [],
@@ -673,11 +673,11 @@
         },
         {
           "text": "Kondensat in Brennkammer wegen eines verstopften Kondensatablaufs",
-          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen; Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen; Dämmmatten in der Brennkammer ggf. tauschen"
+          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen. Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen. Dämmmatten in der Brennkammer ggf. tauschen"
         },
         {
           "text": "Kondensatpumpe (falls vorhanden) defekt",
-          "remedy": "Kondensatpumpe prüfen und reinigen; Kondensatpumpe ggf. austauschen"
+          "remedy": "Kondensatpumpe prüfen und reinigen. Kondensatpumpe ggf. austauschen"
         },
         {
           "text": "Gasfließdruck zu gering",
@@ -761,7 +761,7 @@
       "causes": [
         {
           "text": "Notbetrieb fehlgeschlagen",
-          "remedy": "Notbetriebs- und Fehlerhistorie prüfen; Notwendigen Maßnahmen durchführen"
+          "remedy": "Notbetriebs- und Fehlerhistorie prüfen. Notwendigen Maßnahmen durchführen"
         },
         {
           "text": "Störung im Abgasweg durch Rezirkulation oder Abgasblockade",
@@ -773,11 +773,11 @@
         },
         {
           "text": "Kondensat in Brennkammer wegen eines verstopften Kondensatablaufs",
-          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen; Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen; Dämmmatten in der Brennkammer ggf. tauschen"
+          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen. Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen. Dämmmatten in der Brennkammer ggf. tauschen"
         },
         {
           "text": "Kondensatpumpe (falls vorhanden) defekt",
-          "remedy": "Kondensatpumpe prüfen und reinigen; Kondensatpumpe ggf. austauschen"
+          "remedy": "Kondensatpumpe prüfen und reinigen. Kondensatpumpe ggf. austauschen"
         },
         {
           "text": "Gasfließdruck zu gering",
@@ -801,7 +801,7 @@
         },
         {
           "text": "Luftmassenstromsensor verschmutzt oder defekt (Nur in Verbindung mit dem Umbausatz Luftansaugrohr mit integrierter Rückströmsicherung und Luftmassenstromsensor)",
-          "remedy": "Luftmassenstromsensor auf Verschmutzung prüfen; Komplette Luftansaugrohr ggf. austauschen"
+          "remedy": "Luftmassenstromsensor auf Verschmutzung prüfen. Komplette Luftansaugrohr ggf. austauschen"
         }
       ],
       "remedies": [],
@@ -921,7 +921,7 @@
       "causes": [
         {
           "text": "Gerätekennung nach gleichzeitigem Austausch von Leiterplatte und Display nicht richtig eingestellt",
-          "remedy": "Richtige Gerätekennung einstellen; Nach gleichzeitigem Austausch von Leiterplatte und Display die Regelungselektrode austauschen"
+          "remedy": "Richtige Gerätekennung einstellen. Nach gleichzeitigem Austausch von Leiterplatte und Display die Regelungselektrode austauschen"
         },
         {
           "text": "Fehler in der elektrischen Anbindung der Gasarmatur",
@@ -1005,11 +1005,11 @@
         },
         {
           "text": "Internes Ausdehnungsgefäß defekt",
-          "remedy": "Interne Ausdehnungsgefäß prüfen; Ggf. austauschen"
+          "remedy": "Interne Ausdehnungsgefäß prüfen. Ggf. austauschen"
         },
         {
           "text": "Im Produkt ist zu wenig/kein Wasser",
-          "remedy": "Heizungsanlage befüllen; Produkt und das System auf Leckagen prüfen"
+          "remedy": "Heizungsanlage befüllen. Produkt und das System auf Leckagen prüfen"
         },
         {
           "text": "Luft im Produkt",
@@ -1073,7 +1073,7 @@
         },
         {
           "text": "Fehler in der elektrischen Anbindung des Warmwasseranschluss-Temperatursensors",
-          "remedy": "Bei Produkten ohne integrierte Warmwasserbereitung: Prüfen, ob die Brücke am Stecker X2 zwischen den Kontakten 2 und 5 gesteckt und ohne Unterbrechung ist; Wenn die Brücke fehlerfrei ist: Kabelbaum zwischen Leiterplatte und Sensor prüfen, ggf. austauschen"
+          "remedy": "Bei Produkten ohne integrierte Warmwasserbereitung: Prüfen, ob die Brücke am Stecker X2 zwischen den Kontakten 2 und 5 gesteckt und ohne Unterbrechung ist. Wenn die Brücke fehlerfrei ist: Kabelbaum zwischen Leiterplatte und Sensor prüfen, ggf. austauschen"
         }
       ],
       "remedies": [],
@@ -1161,7 +1161,7 @@
         },
         {
           "text": "Im Produkt ist zu wenig/kein Wasser",
-          "remedy": "Heizungsanlage befüllen; Produkt und das System auf Leckagen prüfen"
+          "remedy": "Heizungsanlage befüllen. Produkt und das System auf Leckagen prüfen"
         }
       ],
       "remedies": [],
@@ -1209,7 +1209,7 @@
         },
         {
           "text": "Zündtransformator defekt",
-          "remedy": "Zündtransformator auf Funktionsfähigkeit prüfen; Ggf. austauschen"
+          "remedy": "Zündtransformator auf Funktionsfähigkeit prüfen. Ggf. austauschen"
         }
       ],
       "remedies": [],
@@ -1229,7 +1229,7 @@
         },
         {
           "text": "Kurzschluss im Kabelbaum",
-          "remedy": "Kabelbaum prüfen; Kabelbaum ggf. austauschen"
+          "remedy": "Kabelbaum prüfen. Kabelbaum ggf. austauschen"
         }
       ],
       "remedies": [],
@@ -1285,11 +1285,11 @@
         },
         {
           "text": "Kondensat in Brennkammer wegen eines verstopften Kondensatablaufs",
-          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen; Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen; Dämmmatten in der Brennkammer ggf. tauschen"
+          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen. Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen. Dämmmatten in der Brennkammer ggf. tauschen"
         },
         {
           "text": "Kondensatpumpe (falls vorhanden) defekt",
-          "remedy": "Kondensatpumpe prüfen und reinigen; Kondensatpumpe ggf. austauschen"
+          "remedy": "Kondensatpumpe prüfen und reinigen. Kondensatpumpe ggf. austauschen"
         },
         {
           "text": "Falsche Gasart eingestellt",
@@ -1321,7 +1321,7 @@
         },
         {
           "text": "Luftmassenstromsensor verschmutzt oder defekt (Nur in Verbindung mit dem Umbausatz Luftansaugrohr mit integrierter Rückströmsicherung und Luftmassenstromsensor)",
-          "remedy": "Luftmassenstromsensor auf Verschmutzung prüfen; Komplette Luftansaugrohr ggf. austauschen"
+          "remedy": "Luftmassenstromsensor auf Verschmutzung prüfen. Komplette Luftansaugrohr ggf. austauschen"
         }
       ],
       "remedies": [],
@@ -1349,11 +1349,11 @@
         },
         {
           "text": "Kondensat in Brennkammer wegen eines verstopften Kondensatablaufs",
-          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen; Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen; Dämmmatten in der Brennkammer ggf. tauschen"
+          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen. Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen. Dämmmatten in der Brennkammer ggf. tauschen"
         },
         {
           "text": "Kondensatpumpe (falls vorhanden) defekt",
-          "remedy": "Kondensatpumpe prüfen und reinigen; Kondensatpumpe ggf. austauschen"
+          "remedy": "Kondensatpumpe prüfen und reinigen. Kondensatpumpe ggf. austauschen"
         },
         {
           "text": "Fehler in der elektrischen Anbindung der Gasarmatur",
@@ -1377,7 +1377,7 @@
         },
         {
           "text": "Luftmassenstromsensor verschmutzt oder defekt (Nur in Verbindung mit dem Umbausatz Luftansaugrohr mit integrierter Rückströmsicherung und Luftmassenstromsensor)",
-          "remedy": "Luftmassenstromsensor auf Verschmutzung prüfen; Komplette Luftansaugrohr ggf. austauschen"
+          "remedy": "Luftmassenstromsensor auf Verschmutzung prüfen. Komplette Luftansaugrohr ggf. austauschen"
         }
       ],
       "remedies": [],
@@ -1429,7 +1429,7 @@
       "causes": [
         {
           "text": "Unterspannung in der Stromversorgung",
-          "remedy": "Netzspannung prüfen; Wenn die Netzspannung nicht in Ordnung ist: Energieversorger kontaktieren"
+          "remedy": "Netzspannung prüfen. Wenn die Netzspannung nicht in Ordnung ist: Energieversorger kontaktieren"
         },
         {
           "text": "Pumpe defekt",
@@ -1649,7 +1649,7 @@
       "causes": [
         {
           "text": "Abgasanlagenkonfiguration nicht abgeschlossen",
-          "remedy": "Abgasanlagenkonfiguration prüfen; Konfiguration abschließen"
+          "remedy": "Abgasanlagenkonfiguration prüfen. Konfiguration abschließen"
         }
       ],
       "remedies": [],
@@ -1777,7 +1777,7 @@
       "causes": [
         {
           "text": "Kondensat in Brennkammer wegen eines verstopften Kondensatablaufs",
-          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen; Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen; Dämmmatten in der Brennkammer ggf. tauschen"
+          "remedy": "Kondensatablaufleitung inkl. Siphon prüfen, ggf. reinigen. Brennkammer (Elektroden, Dämmmatten, Brenner) prüfen. Dämmmatten in der Brennkammer ggf. tauschen"
         }
       ],
       "remedies": [],
@@ -1801,7 +1801,7 @@
       "causes": [
         {
           "text": "Kommunikation zwischen Display und Leiterplatte ist gestört",
-          "remedy": "Verbindung zwischen Display und Leiterplatte prüfen; Kabel zwischen Display und Leiterplatte ggf. austauschen; Display oder die Leiterplatte ggf. austauschen"
+          "remedy": "Verbindung zwischen Display und Leiterplatte prüfen. Kabel zwischen Display und Leiterplatte ggf. austauschen. Display oder die Leiterplatte ggf. austauschen"
         }
       ],
       "remedies": [],
@@ -1813,7 +1813,7 @@
       "causes": [
         {
           "text": "Überstrom an der Kommunikationsschnittstelle",
-          "remedy": "Verbindung zwischen Leiterplatte und den an der Schnittstelle angeschlossenen Modulen prüfen; Angeschlossenen Module prüfen; Ggf. austauschen"
+          "remedy": "Verbindung zwischen Leiterplatte und den an der Schnittstelle angeschlossenen Modulen prüfen. Angeschlossenen Module prüfen. Ggf. austauschen"
         }
       ],
       "remedies": [],
@@ -1826,7 +1826,7 @@
       "causes": [
         {
           "text": "Wartungsintervall abgelaufen",
-          "remedy": "Wartung durchführen; Serviceintervall zurücksetzen"
+          "remedy": "Wartung durchführen. Serviceintervall zurücksetzen"
         }
       ],
       "remedies": [],
@@ -1852,7 +1852,7 @@
       "causes": [
         {
           "text": "Der Elektroden Drift Test hat den maximal zulässigen Wert erreicht",
-          "remedy": "Regelungselektrode austauschen; Drift Korrekturwerte über D.146 und D.147 zurücksetzen"
+          "remedy": "Regelungselektrode austauschen. Drift Korrekturwerte über D.146 und D.147 zurücksetzen"
         }
       ],
       "remedies": [],
@@ -1873,7 +1873,7 @@
         },
         {
           "text": "Kurzschluss im Verbindungskabel",
-          "remedy": "Verbindungskabel prüfen; Ggf. austauschen"
+          "remedy": "Verbindungskabel prüfen. Ggf. austauschen"
         }
       ],
       "remedies": [],
@@ -1890,11 +1890,11 @@
         },
         {
           "text": "Kurzschluss im Verbindungskabel",
-          "remedy": "Prüfen, ob die unter D.003 angezeigte Auslauftemperatur 116 °C beträgt; Kabelbaum inkl. aller Steckverbindungen prüfen, ggf. tauschen"
+          "remedy": "Prüfen, ob die unter D.003 angezeigte Auslauftemperatur 116 °C beträgt. Kabelbaum inkl. aller Steckverbindungen prüfen, ggf. tauschen"
         },
         {
           "text": "Unterbrechung im Kabelbaum",
-          "remedy": "Prüfen, ob die unter D.003 angezeigte Auslauftemperatur -13,5 °C beträgt; Kabelbaum inkl. aller Steckverbindungen prüfen, ggf. tauschen"
+          "remedy": "Prüfen, ob die unter D.003 angezeigte Auslauftemperatur -13,5 °C beträgt. Kabelbaum inkl. aller Steckverbindungen prüfen, ggf. tauschen"
         },
         {
           "text": "Warmwasseranschluss-Temperatursensor falsch montiert",
@@ -1985,7 +1985,7 @@
         },
         {
           "text": "Luftmassenstromsensor verschmutzt oder defekt (Nur in Verbindung mit dem Umbausatz Luftansaugrohr mit integrierter Rückströmsicherung und Luftmassenstromsensor)",
-          "remedy": "Luftmassenstromsensor auf Verschmutzung prüfen; Komplette Luftansaugrohr ggf. austauschen"
+          "remedy": "Luftmassenstromsensor auf Verschmutzung prüfen. Komplette Luftansaugrohr ggf. austauschen"
         }
       ],
       "remedies": [],
@@ -2022,7 +2022,7 @@
         },
         {
           "text": "Luftmassenstromsensor verschmutzt oder defekt (Nur in Verbindung mit dem Umbausatz Luftansaugrohr mit integrierter Rückströmsicherung und Luftmassenstromsensor)",
-          "remedy": "Luftmassenstromsensor auf Verschmutzung prüfen; Komplette Luftansaugrohr ggf. austauschen"
+          "remedy": "Luftmassenstromsensor auf Verschmutzung prüfen. Komplette Luftansaugrohr ggf. austauschen"
         }
       ],
       "remedies": [],
@@ -2075,7 +2075,7 @@
         },
         {
           "text": "Luftmassenstromsensor verschmutzt oder defekt (Nur in Verbindung mit dem Umbausatz Luftansaugrohr mit integrierter Rückströmsicherung und Luftmassenstromsensor)",
-          "remedy": "Luftmassenstromsensor auf Verschmutzung prüfen; Komplette Luftansaugrohr ggf. austauschen"
+          "remedy": "Luftmassenstromsensor auf Verschmutzung prüfen. Komplette Luftansaugrohr ggf. austauschen"
         }
       ],
       "remedies": [],
@@ -2158,12 +2158,12 @@
     },
     {
       "code": "N.270",
-      "meaning": "Spreizung über den Sekundär-Wärmetauscher (Heizungsvorlauf – Warmwasseranschluss) zu hoch; Gerät steuert statt zu regeln, bis der Kundendienst die Ursache behebt",
+      "meaning": "Spreizung über den Sekundär-Wärmetauscher (Heizungsvorlauf – Warmwasseranschluss) zu hoch. Gerät steuert statt zu regeln, bis der Kundendienst die Ursache behebt",
       "behavior": "Irreversibler Notbetrieb: hebt sich nicht selbst auf",
       "causes": [
         {
           "text": "Sieb am Kaltwassereingang verschmutzt",
-          "remedy": "Sieb am Kaltwassereingang auf Verschmutzung prüfen und reinigen; Ggf. austauschen"
+          "remedy": "Sieb am Kaltwassereingang auf Verschmutzung prüfen und reinigen. Ggf. austauschen"
         },
         {
           "text": "Kaltwasser-Einstellventil nicht installiert (nur bei Produkt ohne werksseitig montierten Durchfluss-Mengenbegrenzer)",

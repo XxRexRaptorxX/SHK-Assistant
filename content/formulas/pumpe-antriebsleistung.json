@@ -8,8 +8,8 @@
   "title": "Antriebsleistung einer Pumpe",
   "description": "Berechnet die nötige Antriebsleistung einer Pumpe aus Druckerhöhung, Volumenstrom und Wirkungsgrad.\n\nDie Antriebsleistung ist größer als die hydraulische Leistung, weil ein Teil im Motor und in der Pumpe verloren geht.\n\n**Wichtig:** Den Wirkungsgrad für den Betriebspunkt aus Datenblatt oder Pumpenkennlinie nehmen.\n\n**Praxis:** Leistungsaufnahme und Stromverbrauch von Umwälz-, Zirkulations- und Druckerhöhungspumpen abschätzen.",
   "explanation": {
-    "working": "Die hydraulische Leistung Δp · V̇ ist das, was im Wasser ankommt. Weil Pumpe und Motor Verluste haben (Reibung, Wärme), muss mehr Leistung hineingesteckt werden. Der Wirkungsgrad η gibt den Anteil an, der ankommt:\n\n1. Hydraulische Leistung berechnen: Δp · V̇ (Pa · m³/s = W; die App rechnet bar und m³/h selbst um).\n2. Durch den Wirkungsgrad teilen: P = Δp · V̇ / η.\n\nη als Dezimalzahl einsetzen (25 % = 0,25). Bei η = 0,25 ist die Antriebsleistung viermal so groß wie die hydraulische Leistung.",
-    "meaning": "P ist die Leistung, die die Pumpe im Betriebspunkt aufnimmt; bezieht sich η auf Pumpe und Motor zusammen, ist das die elektrische Leistungsaufnahme. Mit der Laufzeit multipliziert ergibt sie den Stromverbrauch."
+    "working": "Die hydraulische Leistung Δp · V̇ ist das, was im Wasser ankommt. Weil Pumpe und Motor Verluste haben (Reibung, Wärme), muss mehr Leistung hineingesteckt werden. Der Wirkungsgrad η gibt den Anteil an, der ankommt:\n\n1. Hydraulische Leistung berechnen: Δp · V̇ (Pa · m³/s = W, die App rechnet bar und m³/h selbst um).\n2. Durch den Wirkungsgrad teilen: P = Δp · V̇ / η.\n\nη als Dezimalzahl einsetzen (25 % = 0,25). Bei η = 0,25 ist die Antriebsleistung viermal so groß wie die hydraulische Leistung.",
+    "meaning": "P ist die Leistung, die die Pumpe im Betriebspunkt aufnimmt. Bezieht sich η auf Pumpe und Motor zusammen, ist das die elektrische Leistungsaufnahme. Mit der Laufzeit multipliziert ergibt sie den Stromverbrauch."
   },
   "category": "Hydraulik",
   "subcategory": "Pumpen",

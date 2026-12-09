@@ -185,7 +185,7 @@
         "VR10",
         "NTC 2,7k"
       ],
-      "note": "Standardfühler, Bauart NTC 2,7K; Kennlinie aus der Anleitung auroMATIC 560 (Tab. 10.1).",
+      "note": "Standardfühler, Bauart NTC 2,7K. Kennlinie aus der Anleitung auroMATIC 560 (Tab. 10.1).",
       "source": "Vaillant, Installationsanleitung auroMATIC 560 (VRS 560), 838303_01, Kap. 10 Fühlerkennlinien, S. 26, https://Vaillant.it/downloads/vgoa-vaillant-it-doc/archivio-documentazione-fuori-listino/auromatic-vrs-560-838303-01-1956723.pdf",
       "temperatures": [0, 5, 10, 20, 25, 30, 40, 50, 60, 70, 80, 120],
       "resistances": [9191, 7064, 5214, 3384, 2692, 2158, 1416, 954, 658, 463, 333, 105]
@@ -197,7 +197,7 @@
         "VR11",
         "Kollektorfühler"
       ],
-      "note": "Kollektorfühler, Bauart NTC 10K; Kennlinie aus der Anleitung auroMATIC 560 (Tab. 10.2).",
+      "note": "Kollektorfühler, Bauart NTC 10K. Kennlinie aus der Anleitung auroMATIC 560 (Tab. 10.2).",
       "source": "Vaillant, Installationsanleitung auroMATIC 560 (VRS 560), 838303_01, Kap. 10 Fühlerkennlinien, S. 26, https://Vaillant.it/downloads/vgoa-vaillant-it-doc/archivio-documentazione-fuori-listino/auromatic-vrs-560-838303-01-1956723.pdf",
       "temperatures": [-20, -10, -5, 0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100, 110, 120, 130],
       "resistances": [97070, 55330, 42320, 32650, 25390, 19900, 15710, 12490, 10000, 8057, 6532, 5327, 3603, 2488, 1752, 1258, 918, 680, 511, 389, 301]
@@ -217,7 +217,7 @@
         "Kesselfühler",
         "Warmwasserfühler"
       ],
-      "note": "Außenfühler Type ZAF 200, Anlegefühler MES 008 (Type ZVF 210), Kessel- und Warmwasserfühler MES 009M (Type ZTF 222); NTC, 5000 Ω bei 25 °C.",
+      "note": "Außenfühler Type ZAF 200, Anlegefühler MES 008 (Type ZVF 210), Kessel- und Warmwasserfühler MES 009M (Type ZTF 222). NTC, 5000 Ω bei 25 °C.",
       "resultNote": "Messgenauigkeit laut Windhager: Außenfühler ± 2 K (−20 bis 50 °C), Anlege-, Kessel- und Warmwasserfühler ± 0,5 K (0 bis 70 °C).",
       "source": "Windhager, Bedienungsanleitung Infinity TA Funktionsmodul Heizkreis (INF B20 TA, INF F20 TA), 024344/00 (04/2022), Kap. 4 Fühler, S. 10, https://www.windhager.com/fileadmin/PDF_Documents/Bedienungsanleitungen/Bedienungsanleitung_Heizkreis.pdf",
       "temperatures": [-20, -15, -10, -5, 0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95],

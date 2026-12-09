@@ -6,7 +6,7 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Kugelvolumen",
-  "description": "Berechnet das Volumen einer Kugel aus dem Durchmesser.\n\n**Praxis:** Inhalt kugelförmiger Behälter; Grundlagenrechnung in der Ausbildung.",
+  "description": "Berechnet das Volumen einer Kugel aus dem Durchmesser.\n\n**Praxis:** Inhalt kugelförmiger Behälter. Grundlagenrechnung in der Ausbildung.",
   "explanation": {
     "working": "Das Kugelvolumen wird oft als V = 4/3 · π · r³ angegeben. Mit r = d / 2 ist r³ = d³ / 8, also V = 4/3 · π · d³ / 8 = π · d³ / 6.\n\n1. Durchmesser hoch drei: d³ = d · d · d.\n2. Mit π multiplizieren.\n3. Durch 6 teilen.\n\nDas Volumen wächst mit der dritten Potenz: Eine Kugel mit doppeltem Durchmesser fasst achtmal so viel. Einheit: m³.",
     "meaning": "V ist der Rauminhalt der Kugel, also wie viel sie fasst. 1 m³ sind 1000 Liter."

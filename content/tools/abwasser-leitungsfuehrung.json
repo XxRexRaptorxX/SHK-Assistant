@@ -8,7 +8,7 @@
   "kind": "choice",
   "title": "Abwasser Leitungsführung und Gefälle",
   "summary": "Gefälle, Länge, Abzweige, Fallleitung und Lüftung je Abwasserleitung, mit Skizzen.",
-  "description": "Leitung wählen und Gefälle, Länge, Nennweitenwechsel, Bögen und Abzweige ablesen; bei der Fallleitung zusätzlich Einbindung von WC und Wanne und die Umlenkung nach Fallhöhe, bei der Lüftungsleitung Hauptlüftung, Austritt über Dach, Belüftungsventile und Sonderfälle. Die erste Skizze zeigt, wo die Leitung im Rohrsystem liegt.",
+  "description": "Leitung wählen und Gefälle, Länge, Nennweitenwechsel, Bögen und Abzweige ablesen. Bei der Fallleitung zusätzlich Einbindung von WC und Wanne und die Umlenkung nach Fallhöhe, bei der Lüftungsleitung Hauptlüftung, Austritt über Dach, Belüftungsventile und Sonderfälle. Die erste Skizze zeigt, wo die Leitung im Rohrsystem liegt.",
   "category": "Montage",
   "subcategory": "Abwasser und Sanitär",
   "tags": [
@@ -394,7 +394,7 @@
           "values": {
             "fuehrung": "ohne Nennweitenänderung und möglichst geradlinig durch die Geschosse bis über Dach",
             "anschluss": "nur mit 87,5°-Abzweig",
-            "wohnungen": "gemeinsame Fallleitung nur, wenn Schall- und Brandschutz berücksichtigt sind; bei Neubauten empfohlen: getrennte Fallstränge",
+            "wohnungen": "gemeinsame Fallleitung nur, wenn Schall- und Brandschutz berücksichtigt sind. Bei Neubauten empfohlen: getrennte Fallstränge",
             "reinigung": "unmittelbar am Übergang in die liegende Leitung"
           },
           "figure": "figure.abwasser-system-fallleitung"
@@ -522,7 +522,7 @@
           "label": "Ausführung 3: Doppelabzweig",
           "values": {
             "winkel": "180° (gegenüber)",
-            "bedingung": "Doppelabzweig 87,5° mit Innenradius; beide Anschlüsse in gleicher Nennweite"
+            "bedingung": "Doppelabzweig 87,5° mit Innenradius. Beide Anschlüsse in gleicher Nennweite"
           },
           "figure": "figure.fallleitung-einbindung-doppelabzweig"
         }
@@ -615,7 +615,7 @@
           "label": "Umlenkung 10–22 m Fallhöhe",
           "values": {
             "bogen": "2 × 45°-Bögen mit Zwischenstück (ca. 25 cm)",
-            "einbindung": "keine im Bereich der Umlenkung; Abstände je nach Verzug unten"
+            "einbindung": "keine im Bereich der Umlenkung. Abstände je nach Verzug unten"
           }
         }
       ]
@@ -677,8 +677,8 @@
         {
           "label": "Verzug kürzer als 2 m",
           "values": {
-            "umgehung": "mit Umgehungsleitung, dann ohne Zwischenstück; gleiche Dimension wie die Fallleitung, höchstens DN 110",
-            "frei": "mindestens 2 m Fallleitung über der oberen Umlenkung; die Umgehungsleitung mündet mindestens 1 m unter der unteren Umlenkung",
+            "umgehung": "mit Umgehungsleitung, dann ohne Zwischenstück. Gleiche Dimension wie die Fallleitung, höchstens DN 110",
+            "frei": "mindestens 2 m Fallleitung über der oberen Umlenkung. Die Umgehungsleitung mündet mindestens 1 m unter der unteren Umlenkung",
             "anschluss": "an die Umgehungsleitung"
           },
           "figure": "figure.fallleitung-verzug-kurz"
@@ -712,9 +712,9 @@
         {
           "label": "Umlenkung über 22 m Fallhöhe",
           "values": {
-            "umgehung": "grundsätzlich vorsehen; gleiche Dimension wie die Fallleitung, höchstens DN 110",
+            "umgehung": "grundsätzlich vorsehen. Gleiche Dimension wie die Fallleitung, höchstens DN 110",
             "bogen": "2 × 45°-Bögen mit Zwischenstück (ca. 25 cm)",
-            "einbindung": "keine im Bereich der Umlenkung; Abstände unten"
+            "einbindung": "keine im Bereich der Umlenkung. Abstände unten"
           }
         }
       ]
@@ -944,7 +944,7 @@
             "raumluft": "darf die Lüftungsleitung nicht mitbenutzen",
             "gefaelle": "2 % empfohlen (die Norm nennt keinen Wert): Kondensat läuft schnell ab",
             "umlenkung": "mit 45°-Bögen und 45°-Abzweigen",
-            "zusammen": "erst oberhalb der höchsten Anschlussleitung; Dimensionierung beachten",
+            "zusammen": "erst oberhalb der höchsten Anschlussleitung. Dimensionierung beachten",
             "daemmung": "empfohlen: im Dachraum (ca. 3 m) gegen Kondensat dämmen"
           },
           "figure": "figure.abwasser-system-lueftung"
@@ -989,7 +989,7 @@
             "umgebung": "Ansaugstellen von Lüftungs-, Kälte- und Klimaanlagen und die Hauptwindrichtung beachten",
             "ueberstand": "mindestens 15 cm senkrecht aus dem Dach führen",
             "flexibel": "nur knickfest und flexibel, höchstens 1 m lang",
-            "endrohr": "nach oben offen, mindestens mit dem Querschnitt der Lüftungsleitung; keine Abdeckungen"
+            "endrohr": "nach oben offen, mindestens mit dem Querschnitt der Lüftungsleitung. Keine Abdeckungen"
           }
         }
       ],
@@ -1030,7 +1030,7 @@
           "values": {
             "ersatz": "Umlüftungen oder indirekte Nebenlüftungen, wenn eine Hauptlüftung vorhanden ist",
             "efh": "auch als Ersatz für Hauptlüftungsleitungen, wenn mindestens die Fallleitung mit der größten Nennweite über Dach geführt ist",
-            "ausfuehrung": "nach DIN EN 12380; bei Defekt ohne bauliche Maßnahmen austauschbar; ausreichender Luftzutritt",
+            "ausfuehrung": "nach DIN EN 12380. Bei Defekt ohne bauliche Maßnahmen austauschbar. Ausreichender Luftzutritt",
             "auswahl": "Lage der Rückstauebene und Betriebstemperatur",
             "verbot": "in rückstaugefährdeten Bereichen und zur Lüftung von Behältern, z. B. Hebeanlagen"
           }
@@ -1116,7 +1116,7 @@
           "label": "Fettabscheider",
           "values": {
             "pflicht": "unmittelbar über Dach be- und entlüften",
-            "anschluss": "keine anderen Lüftungen anschließen; die Lüftung der Zulaufleitung und ggf. des Abscheiders dürfen zu einer Sammellüftung zusammengeführt werden"
+            "anschluss": "keine anderen Lüftungen anschließen. Die Lüftung der Zulaufleitung und ggf. des Abscheiders dürfen zu einer Sammellüftung zusammengeführt werden"
           }
         }
       ],

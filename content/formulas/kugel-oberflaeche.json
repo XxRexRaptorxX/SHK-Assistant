@@ -6,7 +6,7 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Kugeloberfläche",
-  "description": "Berechnet die Oberfläche einer Kugel aus dem Durchmesser.\n\n**Praxis:** Oberfläche kugelförmiger Behälter, z. B. für Dämmung oder Wärmeverluste; Grundlagenrechnung in der Ausbildung.",
+  "description": "Berechnet die Oberfläche einer Kugel aus dem Durchmesser.\n\n**Praxis:** Oberfläche kugelförmiger Behälter, z. B. für Dämmung oder Wärmeverluste. Grundlagenrechnung in der Ausbildung.",
   "explanation": {
     "working": "Die Oberfläche einer Kugel ist genau viermal so groß wie die Fläche ihres größten Querschnitts, eines Kreises mit dem Kugeldurchmesser: O = 4 · π · r². Mit r = d / 2 wird 4 · r² = d², also:\n\n1. Durchmesser quadrieren: d².\n2. Mit π multiplizieren: O = π · d².\n\nDie Oberfläche wächst mit dem Quadrat des Durchmessers. Einheit: m².",
     "meaning": "O ist die gesamte äußere Fläche der Kugel. Sie bestimmt, wie viel Dämm- oder Beschichtungsmaterial nötig ist und über welche Fläche ein kugelförmiger Behälter Wärme an die Umgebung abgibt."

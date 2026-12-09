@@ -9,7 +9,7 @@
   "description": "Berechnet die elektrische Leistung aus Spannung und Stromstärke.\n\n**Wichtig:** Gilt für Gleichstrom und für Wechselstrom bei ohmscher Last (cos φ = 1), z. B. Heizstäbe. Bei Motoren den Leistungsfaktor berücksichtigen.\n\n**Praxis:** Leistung von Heizstäben, Begleitheizungen oder anderen ohmschen Verbrauchern aus gemessenem Strom bestimmen.",
   "explanation": {
     "working": "Die Spannung gibt an, wie viel Energie jede Ladung mitbringt (1 V = 1 J/C), der Strom, wie viele Ladungen pro Sekunde fließen (1 A = 1 C/s). Ihr Produkt ist Energie pro Sekunde, also Leistung:\n\n1. Spannung mal Strom: P = U · I (J/C · C/s = J/s = W).",
-    "meaning": "P ist die Leistung, die der Verbraucher aufnimmt. Bei ohmschen Verbrauchern wie Heizstäben wird sie vollständig in Wärme umgesetzt. Bei Motoren und anderen induktiven Lasten ist U · I nur die Scheinleistung; die Wirkleistung ist um den Leistungsfaktor kleiner."
+    "meaning": "P ist die Leistung, die der Verbraucher aufnimmt. Bei ohmschen Verbrauchern wie Heizstäben wird sie vollständig in Wärme umgesetzt. Bei Motoren und anderen induktiven Lasten ist U · I nur die Scheinleistung. Die Wirkleistung ist um den Leistungsfaktor kleiner."
   },
   "category": "Elektrotechnik",
   "subcategory": "Leistung und Arbeit",

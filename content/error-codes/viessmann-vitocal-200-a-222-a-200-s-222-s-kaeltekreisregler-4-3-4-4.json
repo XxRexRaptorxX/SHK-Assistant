@@ -13,7 +13,7 @@
     "Vitocal 200-S, 222-S (Innen-/Außeneinheit, Split)"
   ],
   "controller": "Kältekreisregler [4-3] und [4-4] (Vitotronic 200, Typ WO1C)",
-  "validity": "Serviceanleitung 5841005 DE, Ausgabe 9/2020. Die Datei stammt aus der Viessmann-Community (Anhang eines Forenbeitrags). Codes aus der Meldungshistorie des Kältekreisreglers („Diagnose“ → „Kältekreis“ → „Meldungshistorie“), nicht die Meldungen der Wärmepumpenregelung. Meldungsart am Anfang des Verhaltens: „Störung“ (S) erscheint an der Wärmepumpenregelung als „05 Kältekreis“, „Hinweis“ (H) als „07 Kältekreis“; ohne Angabe = im Original „―“. „Experte“ in der Anleitung: von Viessmann zertifizierter Heizungsfachbetrieb für Wärmepumpen; einige Störungen darf nur er beheben. Regler [4-3]: Vitocal 200-A und 222-A, Regler [4-4]: Vitocal 200-S und 222-S; gemeinsame Tabelle.",
+  "validity": "Serviceanleitung 5841005 DE, Ausgabe 9/2020. Die Datei stammt aus der Viessmann-Community (Anhang eines Forenbeitrags). Codes aus der Meldungshistorie des Kältekreisreglers („Diagnose“ → „Kältekreis“ → „Meldungshistorie“), nicht die Meldungen der Wärmepumpenregelung. Meldungsart am Anfang des Verhaltens: „Störung“ (S) erscheint an der Wärmepumpenregelung als „05 Kältekreis“, „Hinweis“ (H) als „07 Kältekreis“. Ohne Angabe = im Original „―“. „Experte“ in der Anleitung: von Viessmann zertifizierter Heizungsfachbetrieb für Wärmepumpen. Einige Störungen darf nur er beheben. Regler [4-3]: Vitocal 200-A und 222-A, Regler [4-4]: Vitocal 200-S und 222-S. Gemeinsame Tabelle.",
   "documents": [
     {
       "title": "Serviceanleitung Vitotronic 200, Typ WO1C, Wärmepumpenregelung",
@@ -429,7 +429,7 @@
       "behavior": "Hinweis: Verdichter aus",
       "causes": [],
       "remedies": [
-        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)"
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen. Alle Wicklungen müssen ähnliche Werte haben (±10 %)"
       ],
       "page": "175"
     },
@@ -439,7 +439,7 @@
       "behavior": "Hinweis: Verdichter aus",
       "causes": [],
       "remedies": [
-        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)"
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen. Alle Wicklungen müssen ähnliche Werte haben (±10 %)"
       ],
       "page": "175"
     },
@@ -449,7 +449,7 @@
       "behavior": "Hinweis: Verdichter aus",
       "causes": [],
       "remedies": [
-        "Netzspannung an den Netzanschlussklemmen messen; zu hoch (+10 %): Ursache mit dem Energieversorger klären"
+        "Netzspannung an den Netzanschlussklemmen messen. Zu hoch (+10 %): Ursache mit dem Energieversorger klären"
       ],
       "page": "176"
     },
@@ -459,7 +459,7 @@
       "behavior": "Hinweis: Verdichter aus",
       "causes": [],
       "remedies": [
-        "Netzspannung an den Netzanschlussklemmen messen; zu niedrig (–10 %): Ursache mit dem Energieversorger klären"
+        "Netzspannung an den Netzanschlussklemmen messen. Zu niedrig (–10 %): Ursache mit dem Energieversorger klären"
       ],
       "page": "176"
     },
@@ -480,7 +480,7 @@
       "behavior": "Hinweis: Verdichter aus",
       "causes": [],
       "remedies": [
-        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)"
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen. Alle Wicklungen müssen ähnliche Werte haben (±10 %)"
       ],
       "page": "176"
     },
@@ -490,7 +490,7 @@
       "behavior": "Störung: Verdichter aus",
       "causes": [],
       "remedies": [
-        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)",
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen. Alle Wicklungen müssen ähnliche Werte haben (±10 %)",
         "Bei Bedarf Verdichter und/oder Inverter tauschen"
       ],
       "page": "176"
@@ -613,7 +613,7 @@
       "behavior": "Hinweis: Verdichter aus",
       "causes": [],
       "remedies": [
-        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)",
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen. Alle Wicklungen müssen ähnliche Werte haben (±10 %)",
         "Bei Bedarf Verdichter und/oder Inverter tauschen"
       ],
       "page": "177"
@@ -624,7 +624,7 @@
       "behavior": "Hinweis: Verdichter aus",
       "causes": [],
       "remedies": [
-        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)",
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen. Alle Wicklungen müssen ähnliche Werte haben (±10 %)",
         "Bei Bedarf Verdichter und/oder Inverter tauschen"
       ],
       "page": "177"
@@ -635,7 +635,7 @@
       "behavior": "Hinweis: Verdichter aus",
       "causes": [],
       "remedies": [
-        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)",
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen. Alle Wicklungen müssen ähnliche Werte haben (±10 %)",
         "Bei Bedarf Verdichter und/oder Inverter tauschen"
       ],
       "page": "177"
@@ -646,7 +646,7 @@
       "behavior": "Hinweis: Verdichter aus",
       "causes": [],
       "remedies": [
-        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)",
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen. Alle Wicklungen müssen ähnliche Werte haben (±10 %)",
         "Bei Bedarf Verdichter und/oder Inverter tauschen"
       ],
       "page": "177"

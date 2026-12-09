@@ -8,7 +8,7 @@
   "title": "Elektrische Arbeit aus Leistung und Stunden",
   "description": "Berechnet die elektrische Arbeit aus Leistung und Betriebszeit.\n\n**Praxis:** Stromverbrauch und Betriebskosten von Pumpen, Heizstäben, Wärmepumpen oder Lüftungsgeräten abschätzen.",
   "explanation": {
-    "working": "Arbeit ist Leistung mal Zeit. Ein Verbraucher mit 50 W, der 10 Stunden läuft, setzt 500 Wh = 0,5 kWh um.\n\n1. Leistung in W und Zeit in Stunden nehmen (die App rechnet andere Einheiten selbst um).\n2. Multiplizieren: W = P · t (W · h = Wh); 1000 Wh = 1 kWh.",
+    "working": "Arbeit ist Leistung mal Zeit. Ein Verbraucher mit 50 W, der 10 Stunden läuft, setzt 500 Wh = 0,5 kWh um.\n\n1. Leistung in W und Zeit in Stunden nehmen (die App rechnet andere Einheiten selbst um).\n2. Multiplizieren: W = P · t (W · h = Wh). 1000 Wh = 1 kWh.",
     "meaning": "W ist die verbrauchte elektrische Energie, wie sie der Stromzähler misst. Mit dem Strompreis je kWh multipliziert ergeben sich die Betriebskosten. Bei Geräten mit wechselnder Leistung (z. B. geregelten Pumpen) die mittlere Leistung einsetzen."
   },
   "category": "Elektrotechnik",

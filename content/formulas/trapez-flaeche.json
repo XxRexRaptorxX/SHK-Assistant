@@ -6,7 +6,7 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Trapezfläche",
-  "description": "Berechnet die Fläche eines Trapezes aus den beiden parallelen Seiten und der Höhe.\n\n**Praxis:** Aufmaß von Wandflächen unter Dachschrägen oder an Giebeln; Querschnitte von Gräben.",
+  "description": "Berechnet die Fläche eines Trapezes aus den beiden parallelen Seiten und der Höhe.\n\n**Praxis:** Aufmaß von Wandflächen unter Dachschrägen oder an Giebeln. Querschnitte von Gräben.",
   "explanation": {
     "working": "Ein Trapez hat zwei parallele Seiten unterschiedlicher Länge. Seine Fläche entspricht einem Rechteck, dessen Länge der Mittelwert der beiden parallelen Seiten ist (die Mittellinie) und dessen zweite Seite die Höhe ist:\n\n1. Beide parallelen Seiten addieren: l_1 + l_2.\n2. Durch 2 teilen: Mittellinie (l_1 + l_2) / 2.\n3. Mit der senkrechten Höhe h zwischen den parallelen Seiten multiplizieren.\n\nAnschaulich: Was an der langen Seite übersteht, füllt die Lücke an der kurzen Seite auf.",
     "meaning": "A ist die Fläche des Trapezes, z. B. einer Wand unter einer Dachschräge oder eines Grabenquerschnitts. Die Höhe ist der senkrechte Abstand der parallelen Seiten, nicht die Länge der schrägen Seite."

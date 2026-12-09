@@ -6,7 +6,7 @@
   "verifiedBy": "",
   "verifiedAt": "",
   "title": "Ölbrenner (Blaubrenner)",
-  "description": "Öl-Gebläsebrenner mit blauer Flamme. Arbeitsschritte nach dem Beispiel Buderus Logatop BE-A K; für andere Brenner gelten die Angaben des jeweiligen Herstellers.",
+  "description": "Öl-Gebläsebrenner mit blauer Flamme. Arbeitsschritte nach dem Beispiel Buderus Logatop BE-A K. Für andere Brenner gelten die Angaben des jeweiligen Herstellers.",
   "category": "Wartung Brenner",
   "tools": ["tool.abgaswerte", "tool.feuerungsautomat-startablauf", "tool.oelduese", "tool.russ-leistungsminderung", "tool.wartungsintervalle"],
   "sections": [
@@ -16,7 +16,7 @@
         {
           "id": "exhaust-measured-before",
           "text": "Abgasmessung durchgeführt",
-          "note": "Abgastemperatur, Lufttemperatur, CO₂, CO, Förderdruck, Abgasverlust, Rußtest; Sonde in den Kernstrom, Kesselwasser ca. 60 °C, Brenner länger als 5 Minuten in Betrieb"
+          "note": "Abgastemperatur, Lufttemperatur, CO₂, CO, Förderdruck, Abgasverlust, Rußtest. Sonde in den Kernstrom, Kesselwasser ca. 60 °C, Brenner länger als 5 Minuten in Betrieb"
         },
         {
           "id": "burner-inspected",
@@ -58,7 +58,7 @@
         {
           "id": "ignition-electrode-checked",
           "text": "Zündelektrode geprüft, ggf. getauscht",
-          "note": "muss frei von Ablagerungen sein; Maße laut Herstellerangabe"
+          "note": "muss frei von Ablagerungen sein. Maße laut Herstellerangabe"
         },
         {
           "id": "mixing-device-checked",
@@ -83,12 +83,12 @@
         {
           "id": "flame-tube-checked",
           "text": "Flammrohr geprüft, ggf. getauscht",
-          "note": "Keramik-Flammrohr ist stoßempfindlich; beim Tausch neue Dichtung einsetzen"
+          "note": "Keramik-Flammrohr ist stoßempfindlich. Beim Tausch neue Dichtung einsetzen"
         },
         {
           "id": "burner-seal-checked",
           "text": "Brennerdichtung geprüft",
-          "note": "Dichtung zwischen Mischeinrichtung und Flammrohr; schadhafte Dichtung erneuern"
+          "note": "Dichtung zwischen Mischeinrichtung und Flammrohr. Schadhafte Dichtung erneuern"
         },
         {
           "id": "door-screws-tightened",
@@ -119,12 +119,12 @@
         {
           "id": "flame-monitoring-tested",
           "text": "Flammenüberwachung geprüft",
-          "note": "Flammenfühler bei laufendem Brenner abdecken: Störabschaltung muss erfolgen; Fühler mit weichem Tuch reinigen"
+          "note": "Flammenfühler bei laufendem Brenner abdecken: Störabschaltung muss erfolgen. Fühler mit weichem Tuch reinigen"
         },
         {
           "id": "exhaust-measured",
           "text": "Abgasmessung durchgeführt",
-          "note": "Abgastemperatur, Lufttemperatur, CO₂, CO, Förderdruck, Abgasverlust, Rußtest; Sonde in den Kernstrom, Kesselwasser ca. 60 °C, Brenner länger als 5 Minuten in Betrieb; laut Buderus CO unter 50 ppm, Rußzahl 0"
+          "note": "Abgastemperatur, Lufttemperatur, CO₂, CO, Förderdruck, Abgasverlust, Rußtest. Sonde in den Kernstrom, Kesselwasser ca. 60 °C, Brenner länger als 5 Minuten in Betrieb. Laut Buderus CO unter 50 ppm, Rußzahl 0"
         },
         {
           "id": "burner-readjusted",

@@ -14,7 +14,7 @@
     "Etagenstation, Frischwasserstation, Lüftungsgerät, Gas-Wärmepumpe und Wärmepumpen (soweit im Handbuch)"
   ],
   "controller": "Logamatic EMS / EMS plus",
-  "validity": "Servicehandbuch 8737803973, Stand 2017/08, Download von buderus.lu. „code“ = Störungscode, „subCode“ = Zusatzcode. Nur Code, Störungsklasse und kurze Bedeutung erfasst; Prüfvorgänge und Maßnahmen fehlen hier bewusst und stehen im Handbuch. Das Handbuch führt alle Geräte in einer gemeinsamen Tabelle und ordnet die Codes nur teilweise einem Gerät zu. Nicht jeder Code kommt an jedem Gerät vor; im Zweifel gilt die Anleitung des Geräts. Die Störungen der Logatherm WPL AR stehen in einem eigenen Codesatz.",
+  "validity": "Servicehandbuch 8737803973, Stand 2017/08, Download von buderus.lu. „code“ = Störungscode, „subCode“ = Zusatzcode. Nur Code, Störungsklasse und kurze Bedeutung erfasst. Prüfvorgänge und Maßnahmen fehlen hier bewusst und stehen im Handbuch. Das Handbuch führt alle Geräte in einer gemeinsamen Tabelle und ordnet die Codes nur teilweise einem Gerät zu. Nicht jeder Code kommt an jedem Gerät vor. Im Zweifel gilt die Anleitung des Geräts. Die Störungen der Logatherm WPL AR stehen in einem eigenen Codesatz.",
   "documents": [
     {
       "title": "Servicehandbuch Logamatic EMS und Logamatic EMS plus",
@@ -1403,7 +1403,7 @@
     {
       "code": "3F",
       "subCode": "273",
-      "meaning": "Betriebsunterbrechung – Brenner und Gebläse",
+      "meaning": "Betriebsunterbrechung: Brenner und Gebläse",
       "behavior": "Störungsklasse 10: blockierend, endet nach Beheben der Ursache",
       "causes": [],
       "remedies": [],
@@ -9596,7 +9596,7 @@
     {
       "code": "A51",
       "subCode": "6022",
-      "meaning": "Speichertemperaturfühler unten defekt – Ersatzbetrieb aktiv",
+      "meaning": "Speichertemperaturfühler unten defekt. Ersatzbetrieb aktiv",
       "behavior": "Störungsklasse 14: Anlagenstörung, eingeschränkte Funktion",
       "causes": [],
       "remedies": [],
@@ -12891,7 +12891,7 @@
     {
       "code": "C4",
       "subCode": "273",
-      "meaning": "Betriebsunterbrechung – Brenner und Gebläse",
+      "meaning": "Betriebsunterbrechung: Brenner und Gebläse",
       "behavior": "Betriebsmeldung, keine Störung (Störungsklasse 4)",
       "causes": [],
       "remedies": [],

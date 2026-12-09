@@ -9,7 +9,7 @@
   "description": "Berechnet den Massenstrom aus Dichte und Volumenstrom.\n\n**Wichtig:** Die Dichte hängt von Medium und Temperatur ab, z. B. bei Frostschutzgemischen.\n\n**Praxis:** Umrechnen zwischen Pumpen- und Ventildaten (meist Volumenstrom) und Wärmeberechnungen (meist Massenstrom).",
   "explanation": {
     "working": "Die Dichte gibt an, wie viel Masse in einem Kubikmeter steckt. Fließen pro Stunde V̇ Kubikmeter, sind das pro Stunde ρ · V̇ Kilogramm:\n\n1. Dichte des Mediums bei Betriebstemperatur bestimmen.\n2. Mit dem Volumenstrom multiplizieren: ṁ = ρ · V̇ (kg/m³ · m³/h = kg/h).",
-    "meaning": "ṁ ist die Masse, die pro Zeit durch die Leitung fließt. Wärmeberechnungen arbeiten mit der Masse (Wärmekapazität je kg), Pumpen- und Ventildaten meist mit dem Volumen; diese Formel verbindet beides."
+    "meaning": "ṁ ist die Masse, die pro Zeit durch die Leitung fließt. Wärmeberechnungen arbeiten mit der Masse (Wärmekapazität je kg), Pumpen- und Ventildaten meist mit dem Volumen. Diese Formel verbindet beides."
   },
   "category": "Hydraulik",
   "subcategory": "Volumenstrom und Strömung",

@@ -6,10 +6,10 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Schmelzwärme",
-  "description": "Berechnet die Wärme, die zum Schmelzen eines Stoffes nötig ist, aus Masse und spezifischer Schmelzwärme.\n\nWährend des Schmelzens bleibt die Temperatur gleich; die Wärme wird nur für den Phasenwechsel gebraucht.\n\n**Praxis:** Auftauen eingefrorener Leitungen, Eisspeicher bei Wärmepumpen und Latentwärmespeicher.",
+  "description": "Berechnet die Wärme, die zum Schmelzen eines Stoffes nötig ist, aus Masse und spezifischer Schmelzwärme.\n\nWährend des Schmelzens bleibt die Temperatur gleich. Die Wärme wird nur für den Phasenwechsel gebraucht.\n\n**Praxis:** Auftauen eingefrorener Leitungen, Eisspeicher bei Wärmepumpen und Latentwärmespeicher.",
   "explanation": {
-    "working": "Hat ein fester Stoff seine Schmelztemperatur erreicht, braucht er zusätzlich Wärme, um vom festen in den flüssigen Zustand überzugehen; seine Temperatur steigt dabei nicht. Diese Wärme je Kilogramm ist die spezifische Schmelzwärme q, ein Stoffwert.\n\n1. Spezifische Schmelzwärme des Stoffes nachschlagen.\n2. Mit der Masse multiplizieren: Q_s = m · q (kg · kJ/kg = kJ).\n\nDie Wärme zum Erwärmen bis zur Schmelztemperatur ist nicht enthalten; sie wird mit „Wärmemenge“ (m · c · ΔT) getrennt berechnet und addiert.",
-    "meaning": "Q_s ist die Wärme, die nur für den Übergang von fest zu flüssig nötig ist. Beim Erstarren wird genau diese Wärme wieder frei; darauf beruhen Eis- und Latentwärmespeicher. 1 kWh = 3600 kJ."
+    "working": "Hat ein fester Stoff seine Schmelztemperatur erreicht, braucht er zusätzlich Wärme, um vom festen in den flüssigen Zustand überzugehen. Seine Temperatur steigt dabei nicht. Diese Wärme je Kilogramm ist die spezifische Schmelzwärme q, ein Stoffwert.\n\n1. Spezifische Schmelzwärme des Stoffes nachschlagen.\n2. Mit der Masse multiplizieren: Q_s = m · q (kg · kJ/kg = kJ).\n\nDie Wärme zum Erwärmen bis zur Schmelztemperatur ist nicht enthalten. Sie wird mit „Wärmemenge“ (m · c · ΔT) getrennt berechnet und addiert.",
+    "meaning": "Q_s ist die Wärme, die nur für den Übergang von fest zu flüssig nötig ist. Beim Erstarren wird genau diese Wärme wieder frei. Darauf beruhen Eis- und Latentwärmespeicher. 1 kWh = 3600 kJ."
   },
   "category": "Thermodynamik",
   "subcategory": "Schmelzen und Verdampfen",

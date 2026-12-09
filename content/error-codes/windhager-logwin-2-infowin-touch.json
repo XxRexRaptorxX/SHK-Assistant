@@ -47,7 +47,7 @@
     },
     {
       "code": "Info 578",
-      "meaning": "Saugzuggebläse beim Holzkessel gesperrt – Holzkessel nicht anheizen",
+      "meaning": "Saugzuggebläse beim Holzkessel gesperrt. Holzkessel nicht anheizen",
       "causes": [],
       "remedies": [
         "Der Pelletskessel befindet sich momentan in einer Betriebsart, in der der Holzkessel nicht in Betrieb genommen werden darf"
@@ -186,8 +186,8 @@
       "causes": [],
       "remedies": [
         "Kessel ausbrennen lassen, Fehler muss behoben werden",
-        "Nach dem Ausbrand: Verkleidungstür offen – Gebläse muss laufen",
-        "Verkleidungstür schließen und Anheizabbruch drücken – Gebläse muss stoppen",
+        "Nach dem Ausbrand: Verkleidungstür offen. Gebläse muss laufen",
+        "Verkleidungstür schließen und Anheizabbruch drücken: Gebläse muss stoppen",
         "Ist das nicht der Fall:",
         "Verkleidungstürschalter Schaltweg (hörbares Klicken) kontrollieren bzw. einstellen",
         "Verkleidungstürschalter defekt, Windhager-Kundendienst oder Heizungsfachmann verständigen"
@@ -199,7 +199,7 @@
       "meaning": "Interne Spannungsversorgung defekt",
       "causes": [],
       "remedies": [
-        "Geräte-Sicherung defekt – kontrollieren und ggf. ersetzen",
+        "Geräte-Sicherung defekt: kontrollieren und ggf. ersetzen",
         "Meldung zurücksetzen",
         "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
       ],
@@ -290,10 +290,10 @@
       "behavior": "Kesseltemperatur ist über 90 °C, Kessel geht in den Ausbrand, Saugzuggebläse wird sofort ausgeschaltet",
       "causes": [],
       "remedies": [
-        "Wasserstand bzw. Druck in der Heizungsanlage kontrollieren – nachfüllen, entlüften",
-        "Luft in der Heizungsanlage – entlüften",
-        "Heizungspumpe- oder Boilerladepumpe steckt bzw. ist defekt – Pumpe anwerfen oder reparieren",
-        "Mischer für Rücklaufhochaltung überprüfen – entlüften",
+        "Wasserstand bzw. Druck in der Heizungsanlage kontrollieren, nachfüllen, entlüften",
+        "Luft in der Heizungsanlage: entlüften",
+        "Heizungspumpe- oder Boilerladepumpe steckt bzw. ist defekt: Pumpe anwerfen oder reparieren",
+        "Mischer für Rücklaufhochaltung überprüfen, entlüften",
         "Nach Absinken der Kesselwassertemperatur unter 80 °C, Abdeckkappe entfernen, Entriegelungsknopf B7.1 des Sicherheitsthermostates fest drücken. Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
       ],
       "page": "39"
@@ -304,9 +304,9 @@
       "causes": [],
       "remedies": [
         "Sicherheitstemperaturbegrenzer oder externe Sicherheitseinrichtung hat ausgelöst",
-        "Wasserstand bzw. Druck in der Heizungsanlage kontrollieren – nachfüllen, entlüften",
-        "Luft in der Heizungsanlage – entlüften",
-        "Heizungspumpe- oder Boilerladepumpe steckt bzw. ist defekt – Pumpe anwerfen oder reparieren",
+        "Wasserstand bzw. Druck in der Heizungsanlage kontrollieren, nachfüllen, entlüften",
+        "Luft in der Heizungsanlage: entlüften",
+        "Heizungspumpe- oder Boilerladepumpe steckt bzw. ist defekt: Pumpe anwerfen oder reparieren",
         "Externe Sicherheitseinrichtung (z.B. Wassermangelsicherung usw.) kontrollieren",
         "Nach Absinken der Kesselwassertemperatur unter 80 °C, Abdeckung hinten nehmen, Abdeckkappe entfernen, Entriegelungsknopf des Sicherheitstemperaturbegrenzers fest drücken. Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
       ],
@@ -317,7 +317,7 @@
       "meaning": "Wassermangelsicherung hat angesprochen",
       "causes": [],
       "remedies": [
-        "Wasserstand bzw. Druck in der Heizungsanlage kontrollieren – nachfüllen, entlüften",
+        "Wasserstand bzw. Druck in der Heizungsanlage kontrollieren, nachfüllen, entlüften",
         "Externe Sicherheitseinrichtung (z.B. Wassermangelsicherung usw.) kontrollieren",
         "Bei Wiederholung: Windhager-Kundendienst oder Heizungsfachmann verständigen"
       ],

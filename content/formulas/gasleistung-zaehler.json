@@ -8,7 +8,7 @@
   "title": "Gasleistung aus der Zählermessung",
   "description": "Berechnet die Belastung (Leistung) eines Gasgeräts aus dem in einer Messzeit am Zähler gemessenen Betriebsvolumen, der Zustandszahl und dem Heiz- bzw. Brennwert im Normzustand.\n\nZählermethode: Das Betriebsvolumen wird mit der Zustandszahl auf den Normzustand umgerechnet.\n\n**Wichtig:** Je nachdem, worauf sich die Angabe des Geräts bezieht, Heizwert oder Brennwert im Normzustand einsetzen. Während der Messung dürfen keine anderen Gasgeräte am Zähler laufen.\n\n**Praxis:** Inbetriebnahme und Wartung von Gasgeräten: Belastung nach dem volumetrischen Verfahren prüfen und mit den Herstellerangaben vergleichen.",
   "explanation": {
-    "working": "Bei der volumetrischen Messung (Zählermethode) misst man, wie viel Gas das Gerät in einer bestimmten Zeit verbraucht, und rechnet daraus die Leistung:\n\n1. Gemessenes Betriebsvolumen mit der Zustandszahl auf den Normzustand umrechnen: V_B · Z.\n2. Mit dem Heiz- bzw. Brennwert multiplizieren: V_B · Z · H ist die verbrauchte Energie.\n3. Durch die Messzeit teilen: Energie pro Zeit ist Leistung, P = V_B · Z · H / t.\n4. Einheiten: Liter in m³ (durch 1000), Sekunden in Stunden (durch 3600); kWh/h = kW. Die App rechnet das selbst um.",
+    "working": "Bei der volumetrischen Messung (Zählermethode) misst man, wie viel Gas das Gerät in einer bestimmten Zeit verbraucht, und rechnet daraus die Leistung:\n\n1. Gemessenes Betriebsvolumen mit der Zustandszahl auf den Normzustand umrechnen: V_B · Z.\n2. Mit dem Heiz- bzw. Brennwert multiplizieren: V_B · Z · H ist die verbrauchte Energie.\n3. Durch die Messzeit teilen: Energie pro Zeit ist Leistung, P = V_B · Z · H / t.\n4. Einheiten: Liter in m³ (durch 1000), Sekunden in Stunden (durch 3600). kWh/h = kW. Die App rechnet das selbst um.",
     "meaning": "P ist die Belastung des Gasgeräts, also die mit dem Gas zugeführte Leistung, nicht die abgegebene Wärmeleistung. Je nachdem, ob mit Heizwert oder Brennwert gerechnet wurde, wird sie mit der heizwert- oder brennwertbezogenen Belastung in den Herstellerangaben verglichen."
   },
   "category": "Gastechnik",
@@ -90,7 +90,7 @@
       "description": "Berechnet, wie lange der Gaszähler für ein bestimmtes Betriebsvolumen brauchen muss, damit das Gerät die gewünschte Belastung hat.\n\n**Wichtig:** Maßgeblich sind die Angaben des Geräteherstellers.\n\n**Praxis:** Einstellen von Gasgeräten nach dem volumetrischen Verfahren: Sollzeit für ein bestimmtes Zählervolumen ermitteln und mit der Stoppuhr vergleichen.",
       "explanation": {
         "working": "Ausgangspunkt ist P = V_B · Z · H / t. Beide Seiten mal t und durch P ergibt t = V_B · Z · H / P.\n\n1. Energie im Messvolumen: V_B · Z · H.\n2. Durch die gewünschte Belastung teilen (Energie / Leistung = Zeit).",
-        "meaning": "t ist die Zeit, die das Gerät bei der gewünschten Belastung braucht, um das angegebene Volumen durch den Zähler zu ziehen. Ist das Volumen schneller durchgelaufen, ist die Belastung höher; dauert es länger, ist sie niedriger."
+        "meaning": "t ist die Zeit, die das Gerät bei der gewünschten Belastung braucht, um das angegebene Volumen durch den Zähler zu ziehen. Ist das Volumen schneller durchgelaufen, ist die Belastung höher. Dauert es länger, ist sie niedriger."
       }
     }
   ]

@@ -8,7 +8,7 @@
   "title": "Differenz des spezifischen Volumens",
   "description": "Berechnet die Änderung des spezifischen Volumens zwischen Anfangs- und Endzustand.\n\n**Praxis:** Zwischenschritt für die Volumenänderung beim Erwärmen, z. B. wie stark sich Heiz- oder Trinkwasser ausdehnt (siehe „Volumenänderung“).",
   "explanation": {
-    "working": "Das spezifische Volumen v gibt an, wie viel Raum ein Kilogramm eines Stoffes einnimmt (Kehrwert der Dichte). Es hängt von der Temperatur ab; bei Wasser wird es im üblichen Heiz- und Warmwasserbereich beim Erwärmen größer.\n\n1. Spezifisches Volumen für Anfangs- und Endzustand aus der Stoffwerttabelle ablesen.\n2. Anfangswert vom Endwert abziehen: Δv = v_2 − v_1.\n\nEinheit: dm³/kg (= Liter je kg).",
+    "working": "Das spezifische Volumen v gibt an, wie viel Raum ein Kilogramm eines Stoffes einnimmt (Kehrwert der Dichte). Es hängt von der Temperatur ab. Bei Wasser wird es im üblichen Heiz- und Warmwasserbereich beim Erwärmen größer.\n\n1. Spezifisches Volumen für Anfangs- und Endzustand aus der Stoffwerttabelle ablesen.\n2. Anfangswert vom Endwert abziehen: Δv = v_2 − v_1.\n\nEinheit: dm³/kg (= Liter je kg).",
     "meaning": "Δv ist die Volumenänderung je Kilogramm zwischen den beiden Zuständen. Positiv bedeutet Ausdehnung, negativ Schrumpfen. Mit der Masse multipliziert ergibt sich die gesamte Volumenänderung (siehe „Volumenänderung“)."
   },
   "category": "Thermodynamik",

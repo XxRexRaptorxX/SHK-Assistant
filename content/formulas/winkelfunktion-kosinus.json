@@ -8,7 +8,7 @@
   "title": "Kosinus: Ankathete aus Hypotenuse und Winkel",
   "description": "Berechnet im rechtwinkligen Dreieck die Ankathete b aus der Hypotenuse c und dem Winkel α, der an der Kathete b anliegt.\n\nEs gilt cos α = Ankathete ÷ Hypotenuse.\n\n**Praxis:** Rohretagen und Schrägen: waagerechten Versatz einer schräg verlaufenden Leitung aus Länge und Winkel bestimmen.",
   "explanation": {
-    "working": "Im rechtwinkligen Dreieck ist der Kosinus eines Winkels als Seitenverhältnis festgelegt: cos α = Ankathete / Hypotenuse = b / c. Die Ankathete ist die Kathete, die am Winkel α anliegt.\n\n1. Kosinus des Winkels bilden: cos α (auf dem Taschenrechner im Grad-Modus; die App rechnet Grad selbst um).\n2. Mit der Hypotenuse multiplizieren: b = c · cos α.\n\nDer Kosinus liegt zwischen 0 (bei 90°) und 1 (bei 0°); deshalb ist b nie länger als c. Bei 60° ist cos α = 0,5.",
+    "working": "Im rechtwinkligen Dreieck ist der Kosinus eines Winkels als Seitenverhältnis festgelegt: cos α = Ankathete / Hypotenuse = b / c. Die Ankathete ist die Kathete, die am Winkel α anliegt.\n\n1. Kosinus des Winkels bilden: cos α (auf dem Taschenrechner im Grad-Modus, die App rechnet Grad selbst um).\n2. Mit der Hypotenuse multiplizieren: b = c · cos α.\n\nDer Kosinus liegt zwischen 0 (bei 90°) und 1 (bei 0°). Deshalb ist b nie länger als c. Bei 60° ist cos α = 0,5.",
     "meaning": "b ist die Länge der am Winkel anliegenden Kathete, z. B. der waagerechte Versatz einer schrägen Leitung, wenn ihre Länge und ihr Winkel zur Waagerechten bekannt sind."
   },
   "category": "Geometrie",

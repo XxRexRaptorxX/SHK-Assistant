@@ -6,7 +6,7 @@
   "verifiedBy": "",
   "verifiedAt": "",
   "title": "Gasbrenner (Gebläsebrenner)",
-  "description": "Gas-Gebläsebrenner zum Anbau an einen Kessel. Arbeitsschritte nach dem Beispiel Weishaupt WG10…/1-D ZM-LN; für andere Brenner gelten die Angaben des jeweiligen Herstellers.",
+  "description": "Gas-Gebläsebrenner zum Anbau an einen Kessel. Arbeitsschritte nach dem Beispiel Weishaupt WG10…/1-D ZM-LN. Für andere Brenner gelten die Angaben des jeweiligen Herstellers.",
   "category": "Wartung Brenner",
   "tools": ["tool.abgaswerte", "tool.feuerungsautomat-startablauf", "tool.wartungsintervalle"],
   "sections": [
@@ -35,7 +35,7 @@
         {
           "id": "mixing-device-checked",
           "text": "Mischeinrichtung geprüft und eingestellt",
-          "note": "beim Einbau auf Sitz und Sauberkeit der Dichtung achten, sonst tritt Gas aus; Maße laut Herstellerangabe"
+          "note": "beim Einbau auf Sitz und Sauberkeit der Dichtung achten, sonst tritt Gas aus. Maße laut Herstellerangabe"
         },
         {
           "id": "flame-tube-checked",
@@ -57,7 +57,7 @@
         {
           "id": "ionisation-electrode-checked",
           "text": "Ionisationselektrode geprüft und eingestellt, ggf. gereinigt oder getauscht",
-          "note": "Abstände laut Herstellerangabe; Weishaupt empfiehlt den Tausch mindestens alle 2 Jahre"
+          "note": "Abstände laut Herstellerangabe. Weishaupt empfiehlt den Tausch mindestens alle 2 Jahre"
         },
         {
           "id": "ionisation-cable-checked",
@@ -143,7 +143,7 @@
         {
           "id": "exhaust-measured",
           "text": "Abgasmessung durchgeführt",
-          "note": "O₂, Luftzahl λ, CO, Abgastemperatur, Verbrennungslufttemperatur, Abgasverlust; CO laut Weishaupt max. 50 ppm; Abgasverlust bei Großlast ermitteln"
+          "note": "O₂, Luftzahl λ, CO, Abgastemperatur, Verbrennungslufttemperatur, Abgasverlust. CO laut Weishaupt max. 50 ppm. Abgasverlust bei Großlast ermitteln"
         },
         {
           "id": "burner-readjusted",

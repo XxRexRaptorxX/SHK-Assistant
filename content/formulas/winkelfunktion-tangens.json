@@ -8,7 +8,7 @@
   "title": "Tangens: Gegenkathete aus Ankathete und Winkel",
   "description": "Berechnet im rechtwinkligen Dreieck die Gegenkathete a aus der Ankathete b und dem Winkel α.\n\nEs gilt tan α = Gegenkathete ÷ Ankathete.\n\n**Praxis:** Höhenunterschied einer Leitung aus waagerechter Länge und Neigungswinkel, z. B. bei Abwasser- oder Kondensatleitungen.",
   "explanation": {
-    "working": "Im rechtwinkligen Dreieck ist der Tangens eines Winkels als Seitenverhältnis festgelegt: tan α = Gegenkathete / Ankathete = a / b. Er beschreibt die Steigung: wie weit es nach oben geht je Länge in waagerechter Richtung.\n\n1. Tangens des Winkels bilden: tan α (auf dem Taschenrechner im Grad-Modus; die App rechnet Grad selbst um).\n2. Mit der Ankathete multiplizieren: a = b · tan α.\n\nBei 45° ist tan α = 1, beide Katheten sind gleich lang. Gegen 90° wächst der Tangens unbegrenzt.",
+    "working": "Im rechtwinkligen Dreieck ist der Tangens eines Winkels als Seitenverhältnis festgelegt: tan α = Gegenkathete / Ankathete = a / b. Er beschreibt die Steigung: wie weit es nach oben geht je Länge in waagerechter Richtung.\n\n1. Tangens des Winkels bilden: tan α (auf dem Taschenrechner im Grad-Modus, die App rechnet Grad selbst um).\n2. Mit der Ankathete multiplizieren: a = b · tan α.\n\nBei 45° ist tan α = 1, beide Katheten sind gleich lang. Gegen 90° wächst der Tangens unbegrenzt.",
     "meaning": "a ist der Höhenunterschied (Gegenkathete) bei gegebener waagerechter Länge und gegebenem Neigungswinkel. Das Verhältnis a / b ist das Gefälle bzw. die Steigung, mal 100 in Prozent."
   },
   "category": "Geometrie",

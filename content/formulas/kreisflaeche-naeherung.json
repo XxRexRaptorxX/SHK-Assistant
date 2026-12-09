@@ -6,10 +6,10 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Kreisfläche (Näherung)",
-  "description": "Berechnet die Kreisfläche näherungsweise aus dem Durchmesser.\n\n0,785 ist π / 4 gerundet.\n\n**Wichtig:** Durch die Rundung weicht das Ergebnis leicht vom genauen Wert ab; für genaue Rechnungen „Kreisfläche“ nehmen.\n\n**Praxis:** Schnelles Überschlagen auf der Baustelle, z. B. von Rohr- oder Kanalquerschnitten.",
+  "description": "Berechnet die Kreisfläche näherungsweise aus dem Durchmesser.\n\n0,785 ist π / 4 gerundet.\n\n**Wichtig:** Durch die Rundung weicht das Ergebnis leicht vom genauen Wert ab. Für genaue Rechnungen „Kreisfläche“ nehmen.\n\n**Praxis:** Schnelles Überschlagen auf der Baustelle, z. B. von Rohr- oder Kanalquerschnitten.",
   "explanation": {
     "working": "Die genaue Kreisfläche ist A = π · d² / 4. Der Faktor π / 4 ist eine feste Zahl (0,785398…), gerundet 0,785. So bleibt nur eine Multiplikation:\n\n1. Durchmesser quadrieren: d² = d · d.\n2. Mit 0,785 multiplizieren: A = 0,785 · d².\n\nAnschaulich: Ein Kreis füllt etwa 78,5 % des Quadrats aus, das ihn umschließt (Seitenlänge d, Fläche d²). Durch die Rundung ist das Ergebnis um etwa 0,05 % kleiner als der genaue Wert.",
-    "meaning": "A ist die Kreisfläche, z. B. der Querschnitt eines Rohrs oder Kanals, als schneller Überschlag. Für das Kopfrechnen reicht die Genauigkeit; für genaue Rechnungen die Formel „Kreisfläche“ nehmen."
+    "meaning": "A ist die Kreisfläche, z. B. der Querschnitt eines Rohrs oder Kanals, als schneller Überschlag. Für das Kopfrechnen reicht die Genauigkeit. Für genaue Rechnungen die Formel „Kreisfläche“ nehmen."
   },
   "category": "Geometrie",
   "subcategory": "Kreis",

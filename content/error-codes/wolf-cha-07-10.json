@@ -115,7 +115,7 @@
       "causes": [
         {
           "text": "Unbekannte oder nicht dem Gerätetyp entsprechende Komponenten vorhanden",
-          "remedy": "Verwendete Ersatzteile prüfen und ggf. korrigieren; Konfiguration der verwendeten Ersatzteile prüfen und ggf. korrigieren"
+          "remedy": "Verwendete Ersatzteile prüfen und ggf. korrigieren. Konfiguration der verwendeten Ersatzteile prüfen und ggf. korrigieren"
         }
       ],
       "remedies": [],
@@ -160,7 +160,7 @@
         },
         {
           "text": "Elektroheizelement nicht angeschlossen",
-          "remedy": "Zuleitung und Steckverbindung prüfen; Fachmannparameter WP094 (Typ Elektroheizelement) prüfen"
+          "remedy": "Zuleitung und Steckverbindung prüfen. Fachmannparameter WP094 (Typ Elektroheizelement) prüfen"
         },
         {
           "text": "Sicherheitstemperaturbegrenzer des Elektroheizelements hat ausgelöst. Vor Inbetriebnahme der Wärmepumpe",
@@ -168,7 +168,7 @@
         },
         {
           "text": "Sicherheitstemperaturbegrenzer des Elektroheizelements hat ausgelöst Durch Verkalkung des Elektroheizelements",
-          "remedy": "Wurden die Angaben zur Heizwasserbehandlung in der Betriebsanleitung für die Fachkraft beachtet?; Sicherheitstemperaturbegrenzer-Reset an Elektroheizelement durchführen, nach max. 3 x Reset das Elektroheizelement tauschen!"
+          "remedy": "Wurden die Angaben zur Heizwasserbehandlung in der Betriebsanleitung für die Fachkraft beachtet? Sicherheitstemperaturbegrenzer-Reset an Elektroheizelement durchführen, nach max. 3 x Reset das Elektroheizelement tauschen!"
         },
         {
           "text": "Sicherheitstemperaturbegrenzer des Elektroheizelements hat ausgelöst durch Luft in der E-Heizung",
@@ -279,7 +279,7 @@
       "causes": [
         {
           "text": "Meldung der ODU (Sensor-Wert außerhalb zulässigem Wertebereich)",
-          "remedy": "Einzelmeldungen im Normalbetrieb möglich, bei gehäuftem Auftreten Fachkraft / WOLF‑Kundendienst kontaktieren; Sauggastemperatur (T_Sauggas) prüfen"
+          "remedy": "Einzelmeldungen im Normalbetrieb möglich, bei gehäuftem Auftreten Fachkraft / WOLF‑Kundendienst kontaktieren. Sauggastemperatur (T_Sauggas) prüfen"
         },
         {
           "text": "Fühler sitzt nicht ordnungsgemäß an Messstelle",
@@ -304,7 +304,7 @@
       "causes": [
         {
           "text": "Meldung der ODU (Sensor-Wert außerhalb zulässigem Wertebereich)",
-          "remedy": "Einzelmeldungen im Normalbetrieb möglich, bei gehäuftem Auftreten Fachkraft / WOLF‑Kundendienst kontaktieren; Heißgastemperatur (T_Heißgas) prüfen"
+          "remedy": "Einzelmeldungen im Normalbetrieb möglich, bei gehäuftem Auftreten Fachkraft / WOLF‑Kundendienst kontaktieren. Heißgastemperatur (T_Heißgas) prüfen"
         },
         {
           "text": "Fühler sitzt nicht ordnungsgemäß an Messstelle",
@@ -352,7 +352,7 @@
       "causes": [
         {
           "text": "Meldung einer externen Störung an parametrierbarem Eingang E1 oder E3 oder E4",
-          "remedy": "Externe Störung beheben; Zuleitung und Steckverbindung prüfen"
+          "remedy": "Externe Störung beheben. Zuleitung und Steckverbindung prüfen"
         }
       ],
       "remedies": [],
@@ -365,7 +365,7 @@
       "causes": [
         {
           "text": "Busverbindung zwischen IDU und ODU unterbrochen",
-          "remedy": "Busleitung und Steckverbindungen zwischen den Geräten prüfen; Busleitung und Steckverbindungen in den Geräten prüfen, HCM-4-Platine und CWO-Board prüfen (IDU), Anschlusskasten und HPM-2-Platine prüfen (ODU)"
+          "remedy": "Busleitung und Steckverbindungen zwischen den Geräten prüfen. Busleitung und Steckverbindungen in den Geräten prüfen, HCM-4-Platine und CWO-Board prüfen (IDU), Anschlusskasten und HPM-2-Platine prüfen (ODU)"
         },
         {
           "text": "ODU ohne Spannungsversorgung",
@@ -382,7 +382,7 @@
       "causes": [
         {
           "text": "Abtauenergie in Heizkreis zu gering während Abtauung (Vorlauftemperatur/ Rücklauftemperatur/ Durchfluss zu gering)",
-          "remedy": "Vorlauftemperatur (Kesseltemperatur, T_Kessel) prüfen, Rücklauftemperatur prüfen, E-Heizung prüfen, Durchfluss prüfen → Durchfluss zu gering → Schmutzsieb (in der ODU) und Schmutzfänger (im Rücklauf zur ODU) prüfen; Anlage entlüften; System mit E‑Heizung auf Rücklauftemperatur >20 °C hochheizen, ggf. kurzzeitig Heizkreisvolumen reduzieren"
+          "remedy": "Vorlauftemperatur (Kesseltemperatur, T_Kessel) prüfen, Rücklauftemperatur prüfen, E-Heizung prüfen, Durchfluss prüfen → Durchfluss zu gering → Schmutzsieb (in der ODU) und Schmutzfänger (im Rücklauf zur ODU) prüfen. Anlage entlüften. System mit E‑Heizung auf Rücklauftemperatur >20 °C hochheizen, ggf. kurzzeitig Heizkreisvolumen reduzieren"
         }
       ],
       "remedies": [],

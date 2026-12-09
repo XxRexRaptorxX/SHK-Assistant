@@ -50,7 +50,7 @@
       "description": "Berechnet den Durchmesser eines Kreises aus seinem Umfang.\n\n**Praxis:** Außendurchmesser eines Rohrs oder Behälters mit dem Maßband ermitteln, wenn kein Messschieber passt.",
       "explanation": {
         "working": "Ausgangspunkt ist der Kreisumfang U = π · d. Beide Seiten durch π geteilt ergibt d = U / π.\n\n1. Umfang messen, z. B. mit einem Maßband um das Rohr.\n2. Durch π (≈ 3,14159) teilen.",
-        "meaning": "d ist der Durchmesser des Kreises mit diesem Umfang. Misst man außen um ein Rohr, erhält man den Außendurchmesser; das hilft, wenn man an den Durchmesser selbst nicht herankommt, z. B. bei eingebauten Leitungen."
+        "meaning": "d ist der Durchmesser des Kreises mit diesem Umfang. Misst man außen um ein Rohr, erhält man den Außendurchmesser. Das hilft, wenn man an den Durchmesser selbst nicht herankommt, z. B. bei eingebauten Leitungen."
       }
     }
   ]

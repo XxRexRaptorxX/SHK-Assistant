@@ -8,7 +8,7 @@
   "title": "Sinus: Gegenkathete aus Hypotenuse und Winkel",
   "description": "Berechnet im rechtwinkligen Dreieck die Gegenkathete a aus der Hypotenuse c und dem Winkel α, der der Kathete a gegenüberliegt.\n\nEs gilt sin α = Gegenkathete ÷ Hypotenuse.\n\n**Praxis:** Höhenunterschied einer schrägen Leitung oder Rohretage aus Länge und Winkel bestimmen.",
   "explanation": {
-    "working": "Im rechtwinkligen Dreieck ist der Sinus eines Winkels als Seitenverhältnis festgelegt: sin α = Gegenkathete / Hypotenuse = a / c. Die Gegenkathete liegt dem Winkel α gegenüber.\n\n1. Sinus des Winkels bilden: sin α (auf dem Taschenrechner im Grad-Modus; die App rechnet Grad selbst um).\n2. Mit der Hypotenuse multiplizieren: a = c · sin α.\n\nDer Sinus liegt zwischen 0 (bei 0°) und 1 (bei 90°); a ist deshalb nie länger als c. Bei 30° ist sin α = 0,5, die Gegenkathete also halb so lang wie die Hypotenuse.",
+    "working": "Im rechtwinkligen Dreieck ist der Sinus eines Winkels als Seitenverhältnis festgelegt: sin α = Gegenkathete / Hypotenuse = a / c. Die Gegenkathete liegt dem Winkel α gegenüber.\n\n1. Sinus des Winkels bilden: sin α (auf dem Taschenrechner im Grad-Modus, die App rechnet Grad selbst um).\n2. Mit der Hypotenuse multiplizieren: a = c · sin α.\n\nDer Sinus liegt zwischen 0 (bei 0°) und 1 (bei 90°). A ist deshalb nie länger als c. Bei 30° ist sin α = 0,5, die Gegenkathete also halb so lang wie die Hypotenuse.",
     "meaning": "a ist die dem Winkel gegenüberliegende Kathete, z. B. der Höhenunterschied, den eine schräge Leitung mit bekannter Länge und bekanntem Winkel zur Waagerechten überwindet."
   },
   "category": "Geometrie",

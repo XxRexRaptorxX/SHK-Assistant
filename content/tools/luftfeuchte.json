@@ -8,7 +8,7 @@
   "kind": "factor",
   "title": "Luftfeuchte und Taupunkt",
   "summary": "Rechnet relative in absolute Luftfeuchte um und umgekehrt, dazu Taupunkt und Reifpunkt.",
-  "description": "Oben wählen, welche Feuchte bekannt ist, dann Lufttemperatur und Feuchte eingeben. Das Tool zeigt die jeweils andere Feuchte, den Taupunkt sowie Sättigungswerte und Dampfdruck. Absolute Feuchte meint hier die Wasserdampfmenge je Kubikmeter Luft in g/m³, nicht den Wassergehalt in g/kg trockener Luft. Gerechnet wird mit der Magnus-Formel über Wasser, gültig von −45 °C bis 60 °C; relative Feuchte und Taupunkt beziehen sich auch unter 0 °C auf Wasser. Kühlt eine Oberfläche unter den Taupunkt der Raumluft ab, kann sich dort Kondenswasser bilden. Liegt der Taupunkt unter 0 °C, bildet sich stattdessen Reif; der Reifpunkt kommt aus der Magnus-Formel über Eis und liegt etwas über dem Taupunkt.",
+  "description": "Oben wählen, welche Feuchte bekannt ist, dann Lufttemperatur und Feuchte eingeben. Das Tool zeigt die jeweils andere Feuchte, den Taupunkt sowie Sättigungswerte und Dampfdruck. Absolute Feuchte meint hier die Wasserdampfmenge je Kubikmeter Luft in g/m³, nicht den Wassergehalt in g/kg trockener Luft. Gerechnet wird mit der Magnus-Formel über Wasser, gültig von −45 °C bis 60 °C. Relative Feuchte und Taupunkt beziehen sich auch unter 0 °C auf Wasser. Kühlt eine Oberfläche unter den Taupunkt der Raumluft ab, kann sich dort Kondenswasser bilden. Liegt der Taupunkt unter 0 °C, bildet sich stattdessen Reif. Der Reifpunkt kommt aus der Magnus-Formel über Eis und liegt etwas über dem Taupunkt.",
   "category": "Wartung",
   "subcategory": "Luft und Kälte",
   "tags": ["lueftung", "klima"],
@@ -290,7 +290,7 @@
         "tau": 10
       },
       "tolerance": 0.005,
-      "note": "Wikipedia „Luftfeuchtigkeit“: bei 10 °C maximal 9,41 g Wasser je m³ (Tabellenwert; Magnus ergibt 9,38 g/m³)"
+      "note": "Wikipedia „Luftfeuchtigkeit“: bei 10 °C maximal 9,41 g Wasser je m³ (Tabellenwert, Magnus ergibt 9,38 g/m³)"
     },
     {
       "inputs": {
@@ -304,7 +304,7 @@
         "rhoW": 30.38
       },
       "tolerance": 0.005,
-      "note": "Wikipedia „Luftfeuchtigkeit“: bei 30 °C maximal 30,38 g Wasser je m³ (Tabellenwert; Magnus ergibt 30,26 g/m³)"
+      "note": "Wikipedia „Luftfeuchtigkeit“: bei 30 °C maximal 30,38 g Wasser je m³ (Tabellenwert, Magnus ergibt 30,26 g/m³)"
     },
     {
       "inputs": {

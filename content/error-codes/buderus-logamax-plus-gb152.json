@@ -10,8 +10,8 @@
   "series": [
     "Logamax plus GB152-16, GB152-24, GB152-24K"
   ],
-  "controller": "Feuerungsautomat UBA 3 mit Basiscontroller Logamatic BC10; „code“ = Haupt-Displaycode, „subCode“ = Sub-Displaycode",
-  "validity": "Montage- und Wartungsanleitung 6 720 614 021 (11/2009), DE/AT/LU. Download vom Bosch-Dokumentenserver. Die Tabelle nennt keine Maßnahmen; Einzelheiten zur Fehlerbehebung stehen laut Anleitung in der Serviceanleitung. Sub-Displaycodes der Betriebsmeldungen sind nur am Service-Tool oder an bestimmten RC-Regelungen sichtbar. Verriegelnde Störungen blinken im Display.",
+  "controller": "Feuerungsautomat UBA 3 mit Basiscontroller Logamatic BC10. „code“ = Haupt-Displaycode, „subCode“ = Sub-Displaycode",
+  "validity": "Montage- und Wartungsanleitung 6 720 614 021 (11/2009), DE/AT/LU. Download vom Bosch-Dokumentenserver. Die Tabelle nennt keine Maßnahmen. Einzelheiten zur Fehlerbehebung stehen laut Anleitung in der Serviceanleitung. Sub-Displaycodes der Betriebsmeldungen sind nur am Service-Tool oder an bestimmten RC-Regelungen sichtbar. Verriegelnde Störungen blinken im Display.",
   "documents": [
     {
       "title": "Montage- und Wartungsanleitung Gas-Brennwertgerät Logamax plus GB152-16/24/24K",
@@ -196,7 +196,7 @@
     {
       "code": "2E",
       "subCode": "207",
-      "meaning": "Betriebsdruck zu niedrig (unter 0,2 bar); Code erlischt, sobald wieder 1 bar oder mehr anliegt",
+      "meaning": "Betriebsdruck zu niedrig (unter 0,2 bar). Code erlischt, sobald wieder 1 bar oder mehr anliegt",
       "behavior": "Blockierende Störung (kein Reset erforderlich). Kein Heizbetrieb und kein warmes Wasser",
       "causes": [],
       "remedies": [],
@@ -1186,7 +1186,7 @@
     },
     {
       "code": "rE",
-      "meaning": "Reset wird durchgeführt; erscheint nach Drücken der Taste „Reset“ 5 Sekunden lang",
+      "meaning": "Reset wird durchgeführt. Erscheint nach Drücken der Taste „Reset“ 5 Sekunden lang",
       "behavior": "Störung",
       "causes": [],
       "remedies": [],

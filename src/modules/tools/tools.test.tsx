@@ -571,7 +571,7 @@ describe('Tools', () => {
     expect(html).toContain('<option value="px32" selected="">32 mm</option>')
     expect(html).not.toContain('value="cu22"')
     expect(html).toContain('L = 1,00 m')
-    expect(html).toContain('verbindlich sind die Angaben des Rohrherstellers')
+    expect(html).toContain('Verbindlich sind die Angaben des Rohrherstellers')
     expect(html).not.toContain('Alle Werte eingeben.')
   })
 
@@ -590,7 +590,7 @@ describe('Tools', () => {
     expect(start).toMatch(/aria-pressed="true"[^>]*><span[^>]*>Sanitärgegenstände<\/span>/)
     expect(start.match(/<h2 /g)).toHaveLength(1)
     // Titel nur für Screenreader, die Leisten zeigen schon, welcher Abschnitt das ist
-    expect(start).toMatch(/<h2 id="[^"]*" class="sr-only">Sanitärgegenstände – Standard<\/h2>/)
+    expect(start).toMatch(/<h2 id="[^"]*" class="sr-only">Sanitärgegenstände \(Standard\)<\/h2>/)
 
     const wc = html({ 0: 'WC' })
     // Jede Gruppe ein eigener Block mit Überschrift
@@ -646,7 +646,7 @@ describe('Tools', () => {
     const vessel = html({ 0: 'Aufsatzwaschbecken' })
     expect(vessel).toMatch(/Gegenstand<\/dt><dd[^>]*>70 × 60 cm<\/dd>/)
     expect(vessel).toMatch(/Dusche, Badewanne<\/dt><dd[^>]*>15 cm<\/dd>/)
-    expect(vessel).toContain('die Platte sitzt um die Beckenhöhe tiefer')
+    expect(vessel).toContain('Die Platte sitzt um die Beckenhöhe tiefer')
     // Zubehör mit Einheit im Wert, Griffe und Handtuchheizkörper
     const accessory = (label: string, ausfuehrung = 'standard') => html({ 1: label, 3: label, 5: label }, { ausfuehrung, bereich: 'zubehoer' })
     expect(accessory('Seifenhalter an der Badewanne')).toContain('10 cm über Wannenrand')
@@ -675,7 +675,7 @@ describe('Tools', () => {
     expect(shower).toMatch(/Schutzart Bereich 0<\/dt><dd[^>]*>IPX7<\/dd>/)
     expect(shower).toMatch(/entfällt<\/dd><\/div><\/dl><h4 class="mt-4 text-lg font-bold text-accent">Anforderungen Elektroinstallation<\/h4><dl[^>]*><div[^>]*><dt[^>]*>Schutzart Bereich 0/)
     expect(tub).toMatch(/Bereich 1<\/dt><dd[^>]*>über der Wanne bis 225 cm über OKFF/)
-    expect(wc).toMatch(/Schutzbereich<\/dt><dd[^>]*>kein eigener;/)
+    expect(wc).toMatch(/Schutzbereich<\/dt><dd[^>]*>kein eigener\./)
     // Hinweise bleiben der letzte Block
     const blocks = (markup: string) => [...markup.matchAll(/<h3 class="text-lg font-bold text-accent">([^<]+)<\/h3>/g)].map((m) => m[1])
     expect(blocks(html({ 0: 'Dusche' }, { ausfuehrung: 'rollstuhl' }))).toEqual([
@@ -696,7 +696,7 @@ describe('Tools', () => {
       'rollstuhl + zubehoer',
     ])
     const wheelchair = html({ 0: 'WC' }, { ausfuehrung: 'rollstuhl' })
-    expect(wheelchair).toContain('Sanitärgegenstände – rollstuhlgerecht</h2>')
+    expect(wheelchair).toContain('Sanitärgegenstände (rollstuhlgerecht)</h2>')
     expect(wheelchair).toContain('46–48 cm inkl. Sitz')
     expect(wheelchair).toMatch(/Tiefe \(WC-Ausladung\)<\/dt><dd[^>]*>mind. 70 cm<\/dd>/)
     expect(wheelchair).toMatch(/Stützklappgriffe, Oberkante über Sitzhöhe<\/dt><dd[^>]*>28 cm<\/dd>/)
@@ -758,7 +758,7 @@ describe('Tools', () => {
     )
     expect(checkChoiceTool({ ...tool, sections })).toEqual([
       'bars: kein Abschnitt für rollstuhl + zubehoer',
-      'sections[5] (Badzubehör – rollstuhlgerecht): unbekannte Option "unbekannt" bei "ausfuehrung"',
+      'sections[5] (Badzubehör (rollstuhlgerecht)): unbekannte Option "unbekannt" bei "ausfuehrung"',
     ])
   })
 

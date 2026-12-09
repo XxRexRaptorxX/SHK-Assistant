@@ -6,10 +6,10 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Geschwindigkeit aus dynamischem Druck",
-  "description": "Berechnet die Strömungsgeschwindigkeit aus dynamischem Druck und Dichte des strömenden Mediums.\n\n**Praxis:** Luftgeschwindigkeit in Lüftungskanälen aus einer Staudruckmessung bestimmen; mit dem Querschnitt ergibt sich daraus der Volumenstrom.",
+  "description": "Berechnet die Strömungsgeschwindigkeit aus dynamischem Druck und Dichte des strömenden Mediums.\n\n**Praxis:** Luftgeschwindigkeit in Lüftungskanälen aus einer Staudruckmessung bestimmen. Mit dem Querschnitt ergibt sich daraus der Volumenstrom.",
   "explanation": {
-    "working": "Die Formel ist der nach v umgestellte dynamische Druck p_dy = ρ · v² / 2:\n\n1. Beide Seiten mal 2 und durch ρ: v² = 2 · p_dy / ρ.\n2. Wurzel ziehen: v = √(2 · p_dy / ρ).\n\nEinheit: Pa / (kg/m³) = m²/s², die Wurzel ergibt m/s. Je kleiner die Dichte, desto größer die Geschwindigkeit bei gleichem Druck; bei Luft ergibt derselbe dynamische Druck deshalb eine viel höhere Geschwindigkeit als bei Wasser.",
-    "meaning": "v ist die Strömungsgeschwindigkeit an der Messstelle, z. B. die Luftgeschwindigkeit im Kanal aus dem Unterschied zwischen Gesamt- und statischem Druck am Staurohr. Mit dem Querschnitt multipliziert ergibt sie den Volumenstrom; dafür muss v dem Mittelwert über den Querschnitt entsprechen."
+    "working": "Die Formel ist der nach v umgestellte dynamische Druck p_dy = ρ · v² / 2:\n\n1. Beide Seiten mal 2 und durch ρ: v² = 2 · p_dy / ρ.\n2. Wurzel ziehen: v = √(2 · p_dy / ρ).\n\nEinheit: Pa / (kg/m³) = m²/s², die Wurzel ergibt m/s. Je kleiner die Dichte, desto größer die Geschwindigkeit bei gleichem Druck. Bei Luft ergibt derselbe dynamische Druck deshalb eine viel höhere Geschwindigkeit als bei Wasser.",
+    "meaning": "v ist die Strömungsgeschwindigkeit an der Messstelle, z. B. die Luftgeschwindigkeit im Kanal aus dem Unterschied zwischen Gesamt- und statischem Druck am Staurohr. Mit dem Querschnitt multipliziert ergibt sie den Volumenstrom. Dafür muss v dem Mittelwert über den Querschnitt entsprechen."
   },
   "category": "Hydraulik",
   "subcategory": "Druck",

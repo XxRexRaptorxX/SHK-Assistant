@@ -8,8 +8,8 @@
   "title": "Wirkungsgrad",
   "description": "Berechnet den Wirkungsgrad aus abgegebener (genutzter) und zugeführter Leistung.\n\nDie Differenz zwischen zugeführter und abgegebener Leistung sind die Verluste.\n\n**Wichtig:** Bei Wärmeerzeugern darauf achten, ob sich die zugeführte Leistung auf den Heizwert oder den Brennwert bezieht.\n\n**Praxis:** Wärmeerzeuger, Pumpen und Motoren bewerten, z. B. den Kesselwirkungsgrad aus Wärmeleistung und Gasbelastung.",
   "explanation": {
-    "working": "Bei jeder Energieumwandlung gibt es Verluste (Wärme, Reibung, Abgas). Der Wirkungsgrad vergleicht den genutzten Teil mit dem, was hineingesteckt wurde:\n\n1. Abgegebene (genutzte) und zugeführte Leistung in derselben Einheit bestimmen.\n2. Teilen: η = P_ab / P_zu.\n\nDas Ergebnis hat keine Einheit; mal 100 ergibt es Prozent. Die Verluste sind P_zu − P_ab.",
-    "meaning": "η gibt an, welcher Anteil der zugeführten Leistung nutzbar ankommt; 0,95 bedeutet 95 % Nutzen und 5 % Verlust. Mehr als 100 % sind physikalisch nicht möglich; solche Werte entstehen nur rechnerisch bei Brennwertgeräten, wenn die zugeführte Leistung auf den Heizwert bezogen wird, der die Kondensationswärme nicht enthält."
+    "working": "Bei jeder Energieumwandlung gibt es Verluste (Wärme, Reibung, Abgas). Der Wirkungsgrad vergleicht den genutzten Teil mit dem, was hineingesteckt wurde:\n\n1. Abgegebene (genutzte) und zugeführte Leistung in derselben Einheit bestimmen.\n2. Teilen: η = P_ab / P_zu.\n\nDas Ergebnis hat keine Einheit. Mal 100 ergibt es Prozent. Die Verluste sind P_zu − P_ab.",
+    "meaning": "η gibt an, welcher Anteil der zugeführten Leistung nutzbar ankommt. 0,95 bedeutet 95 % Nutzen und 5 % Verlust. Mehr als 100 % sind physikalisch nicht möglich. Solche Werte entstehen nur rechnerisch bei Brennwertgeräten, wenn die zugeführte Leistung auf den Heizwert bezogen wird, der die Kondensationswärme nicht enthält."
   },
   "category": "Heizungstechnik",
   "subcategory": "Wärmeerzeuger und Wärmepumpe",

@@ -6,7 +6,7 @@
   "verifiedBy": "",
   "verifiedAt": "",
   "title": "Ölbrenner (Gelbbrenner)",
-  "description": "Öl-Gebläsebrenner mit gelber Flamme. Arbeitsschritte nach dem Beispiel Weishaupt WL5/2-B; für andere Brenner gelten die Angaben des jeweiligen Herstellers.",
+  "description": "Öl-Gebläsebrenner mit gelber Flamme. Arbeitsschritte nach dem Beispiel Weishaupt WL5/2-B. Für andere Brenner gelten die Angaben des jeweiligen Herstellers.",
   "category": "Wartung Brenner",
   "tools": ["tool.abgaswerte", "tool.feuerungsautomat-startablauf", "tool.oelduese", "tool.russ-leistungsminderung", "tool.wartungsintervalle"],
   "sections": [
@@ -34,7 +34,7 @@
         {
           "id": "nozzle-replaced",
           "text": "Düse getauscht",
-          "note": "Düse nicht reinigen, immer neue Düse einsetzen; danach Düsenabstand und Zündelektroden einstellen"
+          "note": "Düse nicht reinigen, immer neue Düse einsetzen. Danach Düsenabstand und Zündelektroden einstellen"
         },
         {
           "id": "oil-pump-filter-checked",
@@ -48,7 +48,7 @@
         {
           "id": "mixing-device-checked",
           "text": "Mischeinrichtung geprüft und eingestellt",
-          "note": "Düsenabstand zur Stauscheibe mit Einstelllehre prüfen; Maße laut Herstellerangabe"
+          "note": "Düsenabstand zur Stauscheibe mit Einstelllehre prüfen. Maße laut Herstellerangabe"
         },
         {
           "id": "flame-tube-checked",
@@ -61,7 +61,7 @@
         {
           "id": "ignition-electrode-checked",
           "text": "Zündelektrode geprüft und eingestellt, ggf. gereinigt oder getauscht",
-          "note": "Elektroden dürfen nicht im Zerstäubungskegel liegen; Abstände laut Herstellerangabe, ggf. nachbiegen"
+          "note": "Elektroden dürfen nicht im Zerstäubungskegel liegen. Abstände laut Herstellerangabe, ggf. nachbiegen"
         },
         {
           "id": "ignition-cable-checked",
@@ -116,7 +116,7 @@
         {
           "id": "oil-pump-tested",
           "text": "Ölpumpe geprüft",
-          "note": "Pumpendruck und Saugwiderstand messen; Öldruckmessgeräte danach entfernen"
+          "note": "Pumpendruck und Saugwiderstand messen. Öldruckmessgeräte danach entfernen"
         },
         {
           "id": "safety-devices-tested",
@@ -126,7 +126,7 @@
         {
           "id": "exhaust-measured",
           "text": "Abgasmessung durchgeführt",
-          "note": "O₂, Luftzahl λ, CO, Abgastemperatur, Verbrennungslufttemperatur, Abgasverlust; CO laut Weishaupt max. 50 ppm"
+          "note": "O₂, Luftzahl λ, CO, Abgastemperatur, Verbrennungslufttemperatur, Abgasverlust. CO laut Weishaupt max. 50 ppm"
         },
         {
           "id": "burner-readjusted",
