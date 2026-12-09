@@ -3,6 +3,7 @@ import { ClearInputsButton, HeadingWithClear } from '../../components/ClearInput
 import { EqualsIcon, WorkingIcon } from '../../components/icons'
 import { updateSettings, useSettings } from '../../settings/settings'
 import { formatResult, formatSignificant, parseDecimal } from '../../lib/number'
+import { useSessionState } from '../../lib/sessionState'
 import { alternativeUnits } from '../units/alternatives'
 import { formatAnyUnit } from '../units/labels'
 import { evaluateFormula, FormulaError, NOT_COMPUTABLE, rangeError, toMainUnit, type Quantity } from './engine'
@@ -117,9 +118,10 @@ export function Calculator({
       formula.variables.flatMap((v) => (v.default === undefined ? [] : [[v.symbol, defaultFormat.format(v.default)]])),
     )
   const initialUnits = (): Record<string, string> => Object.fromEntries(formula.variables.map((v) => [v.symbol, v.unit]))
-  const [values, setValues] = useState<Record<string, string>>(initialValues)
-  const [units, setUnits] = useState<Record<string, string>>(initialUnits)
-  const [resultUnit, setResultUnit] = useState(result?.unit ?? '')
+  // Eingaben bleiben bis zum Neustart der App bzw. bis zum nächsten Tag erhalten
+  const [values, setValues] = useSessionState<Record<string, string>>(`formula:${formula.id}:values`, initialValues)
+  const [units, setUnits] = useSessionState<Record<string, string>>(`formula:${formula.id}:units`, initialUnits)
+  const [resultUnit, setResultUnit] = useSessionState(`formula:${formula.id}:resultUnit`, result?.unit ?? '')
   /** Hinweis nach dem Knopf „GPS“ je Symbol */
   const [locateMessages, setLocateMessages] = useState<Record<string, AltitudeMessage | undefined>>({})
   const changed =

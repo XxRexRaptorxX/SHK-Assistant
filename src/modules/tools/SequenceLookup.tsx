@@ -1,4 +1,5 @@
 import { useEffect, useId, useState } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { RichText } from '../../components/RichText'
 import { dangerButton, primaryButton, secondaryButton } from '../../components/buttons'
 import { ChevronRightIcon, StopwatchIcon } from '../../components/icons'
@@ -61,11 +62,11 @@ export function SequenceLookup({
   initialWatch?: Stopwatch
   initialFault?: string
 }) {
-  const [variantKey, setVariantKey] = useState(initialVariant ?? tool.variants[0]!.key)
+  const [variantKey, setVariantKey] = useScopedState('variant', initialVariant ?? tool.variants[0]!.key)
   const variant = tool.variants.find((candidate) => candidate.key === variantKey) ?? tool.variants[0]!
-  const [watch, setWatch] = useState<Stopwatch>(initialWatch)
-  const [selected, setSelected] = useState(activePhase(initialWatch) ?? 0)
-  const [fault, setFault] = useState<string | undefined>(initialFault)
+  const [watch, setWatch] = useScopedState<Stopwatch>('watch', initialWatch)
+  const [selected, setSelected] = useScopedState('phase', activePhase(initialWatch) ?? 0)
+  const [fault, setFault] = useScopedState<string | undefined>('fault', initialFault)
 
   function selectVariant(key: string) {
     setVariantKey(key)

@@ -1,4 +1,5 @@
 import { useId, useState } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { ClearInputsButton, HeadingWithClear } from '../../components/ClearInputsButton'
 import { InfoIcon } from '../../components/icons'
 import { renderSymbol } from '../formulas/SymbolText'
@@ -47,10 +48,10 @@ export function FactorCalculator({
     Object.fromEntries(
       tool.inputs.map((input) => [input.symbol, input.default === undefined ? '' : defaultFormat.format(input.default)]),
     )
-  const [raw, setRaw] = useState<Record<string, string>>(() => ({ ...defaults(), ...initialInputs }))
+  const [raw, setRaw] = useScopedState<Record<string, string>>('raw', () => ({ ...defaults(), ...initialInputs }))
   const changed = tool.inputs.some((input) => (raw[input.symbol] ?? '') !== defaults()[input.symbol])
   // Vorauswahl (default oder erste angebotene Option), damit gleich ein Ergebnis erscheint
-  const [selection, setSelection] = useState<Record<string, string>>(() =>
+  const [selection, setSelection] = useScopedState<Record<string, string>>('selection', () =>
     normalizeSelection(
       tool,
       initialSelection ?? Object.fromEntries(tool.choices.map((choice) => [choice.key, choice.default ?? choice.options[0]!.key])),

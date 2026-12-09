@@ -1,4 +1,5 @@
-import { useState, type ReactNode } from 'react'
+import { type ReactNode } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { Link } from 'react-router'
 import { RichText } from '../../components/RichText'
 import { listCard } from '../../components/surfaces'
@@ -212,9 +213,9 @@ export function WorkSafetyLookup({
   initialActivities?: string[]
   initialAnswers?: WorkAnswers
 }) {
-  const [selected, setSelected] = useState<string[]>(initialActivities)
-  const [answers, setAnswers] = useState<WorkAnswers>(initialAnswers)
-  const [checked, setChecked] = useState<ReadonlySet<string>>(new Set())
+  const [selected, setSelected] = useScopedState<string[]>('activities', initialActivities)
+  const [answers, setAnswers] = useScopedState<WorkAnswers>('answers', initialAnswers)
+  const [checked, setChecked] = useScopedState<ReadonlySet<string>>('checked', new Set())
 
   const activities = selectedActivities(tool, selected)
   const ppe = combinedPpe(tool, activities, answers)

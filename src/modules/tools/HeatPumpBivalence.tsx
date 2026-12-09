@@ -1,4 +1,5 @@
-import { useId, useState } from 'react'
+import { useId } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { secondaryButton } from '../../components/buttons'
 import { LocationIcon } from '../../components/icons'
 import { RichText } from '../../components/RichText'
@@ -226,7 +227,7 @@ export function HeatPumpBivalence({
   initialInputs?: Partial<BivalenceInputs>
   initialProblem?: string
 }) {
-  const [problemKey, setProblemKey] = useState(initialProblem)
+  const [problemKey, setProblemKey] = useScopedState('problem', initialProblem)
   const problem = tool.problems.find((candidate) => candidate.key === problemKey)
   const defaults: BivalenceInputs = {
     heatLoad: tool.inputs.heatLoad.default,
@@ -234,12 +235,12 @@ export function HeatPumpBivalence({
     heatingLimit: tool.inputs.heatingLimit.default,
     lowerLimit: tool.inputs.lowerLimit.default,
   }
-  const [inputs, setInputs] = useState<BivalenceInputs>({ ...defaults, ...initialInputs })
+  const [inputs, setInputs] = useScopedState<BivalenceInputs>('inputs', { ...defaults, ...initialInputs })
   const exampleRows = tool.examplePoints.map((point): PointRow => [format(point.outdoor), String(point.power).replace('.', ',')])
-  const [rows, setRows] = useState<PointRow[]>(initialRows ?? exampleRows)
-  const [modeKey, setModeKey] = useState(initialMode ?? tool.defaultMode)
+  const [rows, setRows] = useScopedState<PointRow[]>('rows', initialRows ?? exampleRows)
+  const [modeKey, setModeKey] = useScopedState('mode', initialMode ?? tool.defaultMode)
   const showsExample = JSON.stringify(rows) === JSON.stringify(exampleRows)
-  const [base, setBase] = useState<Snapshot | null>(null)
+  const [base, setBase] = useScopedState<Snapshot | null>('base', null)
   const idPrefix = useId()
   const mode = tool.modes.find((candidate) => candidate.key === modeKey) ?? tool.modes[0]!
   const { points, invalid } = readPoints(rows)

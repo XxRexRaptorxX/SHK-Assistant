@@ -1,4 +1,5 @@
-import { useId, useMemo, useState } from 'react'
+import { useId, useMemo } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { Link } from 'react-router'
 import { secondaryButton } from '../../components/buttons'
 import { content } from '../../content'
@@ -153,28 +154,28 @@ export function PipeHeatLossComparison({ tool }: { tool: PipeHeatLossTool }) {
   const firstSeries = tool.pipeSeries.find((series) => series.key === tool.defaultSeries) ?? tool.pipeSeries[0]!
   const firstMaterial = tool.insulationMaterials.find((material) => material.key === tool.defaultInsulation) ?? tool.insulationMaterials[0]!
 
-  const [seriesKey, setSeriesKey] = useState(firstSeries.key)
-  const [size, setSize] = useState(firstSeries.defaultSize)
-  const [customDiameter, setCustomDiameter] = useState('')
-  const [diameterUnit, setDiameterUnit] = useState(DIAMETER)
-  const [orientation, setOrientation] = useState<PipeOrientation>('horizontal')
-  const [medium, setMedium] = useState(tool.inputs.medium.default)
-  const [ambient, setAmbient] = useState(tool.inputs.ambient.default)
-  const [bareKey, setBareKey] = useState(tool.bareSurfaces[0]!.key)
-  const [materialKey, setMaterialKey] = useState(firstMaterial.key)
-  const [lambdaText, setLambdaText] = useState(fieldText(firstMaterial.lambda))
-  const [lambdaUnit, setLambdaUnit] = useState(LAMBDA)
-  const [insulationSurfaceKey, setInsulationSurfaceKey] = useState(tool.defaultInsulationSurface)
-  const [thicknesses, setThicknesses] = useState<ThicknessRow[]>(() =>
+  const [seriesKey, setSeriesKey] = useScopedState('seriesKey', firstSeries.key)
+  const [size, setSize] = useScopedState('size', firstSeries.defaultSize)
+  const [customDiameter, setCustomDiameter] = useScopedState('customDiameter', '')
+  const [diameterUnit, setDiameterUnit] = useScopedState('diameterUnit', DIAMETER)
+  const [orientation, setOrientation] = useScopedState<PipeOrientation>('orientation', 'horizontal')
+  const [medium, setMedium] = useScopedState('medium', tool.inputs.medium.default)
+  const [ambient, setAmbient] = useScopedState('ambient', tool.inputs.ambient.default)
+  const [bareKey, setBareKey] = useScopedState('bareKey', tool.bareSurfaces[0]!.key)
+  const [materialKey, setMaterialKey] = useScopedState('materialKey', firstMaterial.key)
+  const [lambdaText, setLambdaText] = useScopedState('lambdaText', fieldText(firstMaterial.lambda))
+  const [lambdaUnit, setLambdaUnit] = useScopedState('lambdaUnit', LAMBDA)
+  const [insulationSurfaceKey, setInsulationSurfaceKey] = useScopedState('insulationSurfaceKey', tool.defaultInsulationSurface)
+  const [thicknesses, setThicknesses] = useScopedState<ThicknessRow[]>('thicknesses', () =>
     tool.defaultThicknesses.map((value, index) => ({ key: `t${index}`, value: fieldText(value), unit: THICKNESS })),
   )
-  const [nextKey, setNextKey] = useState(tool.defaultThicknesses.length)
-  const [length, setLength] = useState('')
-  const [lengthUnit, setLengthUnit] = useState(LENGTH)
-  const [hours, setHours] = useState('')
-  const [hoursUnit, setHoursUnit] = useState(HOURS)
-  const [price, setPrice] = useState('')
-  const [priceUnit, setPriceUnit] = useState(PRICE)
+  const [nextKey, setNextKey] = useScopedState('nextKey', tool.defaultThicknesses.length)
+  const [length, setLength] = useScopedState('length', '')
+  const [lengthUnit, setLengthUnit] = useScopedState('lengthUnit', LENGTH)
+  const [hours, setHours] = useScopedState('hours', '')
+  const [hoursUnit, setHoursUnit] = useScopedState('hoursUnit', HOURS)
+  const [price, setPrice] = useScopedState('price', '')
+  const [priceUnit, setPriceUnit] = useScopedState('priceUnit', PRICE)
 
   const series = tool.pipeSeries.find((candidate) => candidate.key === seriesKey) ?? firstSeries
   const bareSurface = tool.bareSurfaces.find((surface) => surface.key === bareKey) ?? tool.bareSurfaces[0]!

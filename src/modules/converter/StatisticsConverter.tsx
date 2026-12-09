@@ -1,4 +1,5 @@
-import { useId, useLayoutEffect, useRef, useState } from 'react'
+import { useId, useLayoutEffect, useRef } from 'react'
+import { useSessionState } from '../../lib/sessionState'
 import { fieldBase } from '../../components/surfaces'
 import { formatSignificant } from '../../lib/number'
 import { ResultsTable, type ResultRow } from './converterUi'
@@ -40,7 +41,7 @@ function overviewRows(stats: ListStatistics): ResultRow[] {
 
 export function StatisticsConverter({ initialValue = '' }: { initialValue?: string }) {
   const id = useId()
-  const [raw, setRaw] = useState(initialValue)
+  const [raw, setRaw] = useSessionState('converter:statistics:value', initialValue)
   const textareaRef = useRef<HTMLTextAreaElement>(null)
   // Feld startet zweizeilig und wächst mit dem Inhalt, damit nichts außerhalb des Sichtbereichs liegt
   useLayoutEffect(() => {

@@ -1,4 +1,5 @@
-import { useId, useState } from 'react'
+import { useId } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { HeadingWithClear } from '../../components/ClearInputsButton'
 import { fieldBase } from '../../components/surfaces'
 import { math } from '../../lib/math'
@@ -115,12 +116,12 @@ export function SensorLookup({
 }) {
   const idPrefix = useId()
   const stored = lastSensor.useValue()
-  const [chosen, setChosen] = useState(initialSensor)
-  const [mode, setMode] = useState<SensorQuantity>(initialMode)
-  const [scale, setScale] = useState<ResistanceScale>(initialScale)
-  const [temperatureUnit, setTemperatureUnit] = useState<TemperatureUnit>(initialTemperatureUnit)
+  const [chosen, setChosen] = useScopedState('sensor', initialSensor)
+  const [mode, setMode] = useScopedState<SensorQuantity>('mode', initialMode)
+  const [scale, setScale] = useScopedState<ResistanceScale>('scale', initialScale)
+  const [temperatureUnit, setTemperatureUnit] = useScopedState<TemperatureUnit>('temperatureUnit', initialTemperatureUnit)
   // Je Richtung eigene Eingabe, damit beim Umschalten kein Widerstand als Temperatur gelesen wird
-  const [raw, setRaw] = useState<Record<SensorQuantity, string>>({
+  const [raw, setRaw] = useScopedState<Record<SensorQuantity, string>>('raw', {
     temperature: initialMode === 'temperature' ? initialValue : '',
     resistance: initialMode === 'resistance' ? initialValue : '',
   })

@@ -1,4 +1,5 @@
-import { useId, useState } from 'react'
+import { useId } from 'react'
+import { useSessionState } from '../../lib/sessionState'
 import { formatSignificant } from '../../lib/number'
 import { useSettings } from '../../settings/settings'
 import { ResultsTable, Select, ValueInput } from './converterUi'
@@ -41,8 +42,8 @@ export function RatioConverter({ initialValue = '75', initialForm = 'percent', r
   const hideRare = hideRareUnits ?? settings.hideRareUnits
   const forms = RATIO_FORMS.filter((f) => !(hideRare && rare.includes(f)))
   const options = forms.map((f) => ({ value: f, label: RATIO_LABELS[f] }))
-  const [raw, setRaw] = useState(initialValue)
-  const [chosenForm, setForm] = useState<RatioForm>(initialForm)
+  const [raw, setRaw] = useSessionState('converter:ratio:value', initialValue)
+  const [chosenForm, setForm] = useSessionState<RatioForm>('converter:ratio:form', initialForm)
   const form = forms.includes(chosenForm) ? chosenForm : (forms[0] ?? 'percent')
   const value = toDecimal(raw, form)
   const invalid = raw.trim() !== '' && value === undefined

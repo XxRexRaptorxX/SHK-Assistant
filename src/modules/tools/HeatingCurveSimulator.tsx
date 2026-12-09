@@ -1,4 +1,5 @@
 import { useId, useState } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { primaryButton, secondaryButton } from '../../components/buttons'
 import { RichText } from '../../components/RichText'
 import { fieldBase } from '../../components/surfaces'
@@ -828,13 +829,13 @@ function FinderSection({
   /** Gesetzt: Einstellart Fußpunkt/Endpunkt; „Wunsch-Vorlauf“ entfällt, weil man die Punkte oben direkt einstellt */
   endOutdoor?: number
 }) {
-  const [chosenMode, setMode] = useState<FinderMode>(initialMode)
+  const [chosenMode, setMode] = useScopedState<FinderMode>('finder.mode', initialMode)
   const modes = endOutdoor === undefined ? FINDER_MODES : FINDER_MODES.filter((candidate) => candidate.key !== 'target')
   const mode = modes.some((candidate) => candidate.key === chosenMode) ? chosenMode : modes[0]!.key
-  const [symptomKey, setSymptomKey] = useState(initialSymptom)
-  const [deviation, setDeviation] = useState(initialDeviation)
-  const [measurementRows, setMeasurementRows] = useState<PointRows>(initialMode === 'measurement' ? initialRows : EMPTY_ROWS)
-  const [targetRows, setTargetRows] = useState<PointRows>(initialMode === 'target' ? initialRows : EMPTY_ROWS)
+  const [symptomKey, setSymptomKey] = useScopedState('finder.symptom', initialSymptom)
+  const [deviation, setDeviation] = useScopedState('finder.deviation', initialDeviation)
+  const [measurementRows, setMeasurementRows] = useScopedState<PointRows>('finder.measurementRows', initialMode === 'measurement' ? initialRows : EMPTY_ROWS)
+  const [targetRows, setTargetRows] = useScopedState<PointRows>('finder.targetRows', initialMode === 'target' ? initialRows : EMPTY_ROWS)
   const symptom = tool.symptoms.find((candidate) => candidate.key === symptomKey)
   const neigungLabel = (direction: 'up' | 'down' | 'keep') => (direction === 'up' ? 'erhöhen' : direction === 'down' ? 'senken' : '')
 
@@ -1051,10 +1052,10 @@ export function HeatingCurveSimulator({
   initialDeviation?: number
   initialRows?: PointRows
 }) {
-  const [base, setBase] = useState<CurveSettings>(() => ({ ...defaultSettings(tool), ...initialBase }))
-  const [settings, setSettings] = useState<CurveSettings>(() => ({ ...defaultSettings(tool), ...initialBase, ...initialSettings }))
+  const [base, setBase] = useScopedState<CurveSettings>('base', () => ({ ...defaultSettings(tool), ...initialBase }))
+  const [settings, setSettings] = useScopedState<CurveSettings>('settings', () => ({ ...defaultSettings(tool), ...initialBase, ...initialSettings }))
   const comparePoint = tool.comparePoints[Math.floor(tool.comparePoints.length / 2)]!
-  const [readout, setReadout] = useState(comparePoint.outdoor)
+  const [readout, setReadout] = useScopedState('readout', comparePoint.outdoor)
   const readoutId = useId()
   const changed = changedParameters(base, settings).length > 0
   const controlMode = controlModeOf(tool, settings)
@@ -1064,8 +1065,8 @@ export function HeatingCurveSimulator({
   const { outdoorFrom, outdoorTo } = tool.chart
   const mainParameters: CurveParameterKey[] = ['neigung', 'niveau', 'roomSetpoint']
   const extraParameters: CurveParameterKey[] = ['reducedSetpoint', 'maxFlow', 'minFlow', 'heatingLimit']
-  const [settingMode, setSettingMode] = useState<SettingMode>(initialSettingMode)
-  const [endOutdoor, setEndOutdoor] = useState(tool.twoPoint.endOutdoor.default)
+  const [settingMode, setSettingMode] = useScopedState<SettingMode>('settingMode', initialSettingMode)
+  const [endOutdoor, setEndOutdoor] = useScopedState('endOutdoor', tool.twoPoint.endOutdoor.default)
   const [pointWarning, setPointWarning] = useState('')
   const usePoints = settingMode === 'points'
   const points = pointsFromSettings(tool, settings, endOutdoor)

@@ -1,4 +1,5 @@
-import { useId, useState } from 'react'
+import { useId } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { fieldBase } from '../../components/surfaces'
 import { SelectionBar } from './ChoiceLookup'
 import { FlueDiagram } from './FlueDiagram'
@@ -194,9 +195,9 @@ export function TypeResult({
 
 /** Einbausituation antippen, Schritt für Schritt bis zur Art */
 function SituationFinder({ tool }: { tool: FlueTypeTool }) {
-  const [answers, setAnswers] = useState<Record<string, string>>({})
-  const [digit, setDigit] = useState<string>()
-  const [chosen, setChosen] = useState<string[]>([])
+  const [answers, setAnswers] = useScopedState<Record<string, string>>('situation.answers', {})
+  const [digit, setDigit] = useScopedState<string | undefined>('situation.digit', undefined)
+  const [chosen, setChosen] = useScopedState<string[]>('situation.chosen', [])
   const { steps, candidates } = narrow(tool, answers)
   const group = steps.every((step) => step.selected) && candidates.length === 1 ? candidates[0] : undefined
 
@@ -317,7 +318,7 @@ function Regulations({ tool }: { tool: FlueTypeTool }) {
 /** Art eingeben und ihre Einbaukriterien sehen */
 function TypeSearch({ tool, initialQuery = '' }: { tool: FlueTypeTool; initialQuery?: string }) {
   const id = useId()
-  const [query, setQuery] = useState(initialQuery)
+  const [query, setQuery] = useScopedState('search.query', initialQuery)
   const result = query.trim() ? lookupType(tool, query) : undefined
   return (
     <>
@@ -392,7 +393,7 @@ export function FlueTypeLookup({
   initialMode?: Mode
   initialQuery?: string
 }) {
-  const [mode, setMode] = useState<Mode>(initialMode)
+  const [mode, setMode] = useScopedState<Mode>('mode', initialMode)
   return (
     <section>
       <SelectionBar

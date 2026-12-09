@@ -1,4 +1,5 @@
-import { useId, useState } from 'react'
+import { useId } from 'react'
+import { useSessionState } from '../../lib/sessionState'
 import { formatSignificant, parseDecimal } from '../../lib/number'
 import { ResultsTable, Select, ValueInput } from './converterUi'
 import { ratioToSlope, SLOPE_FORMS, SLOPE_LABELS, slopeToRatio, type SlopeForm } from './slope'
@@ -13,8 +14,8 @@ function formatSlope(value: number | undefined, form: SlopeForm): string {
 
 export function SlopeConverter({ initialValue = '2', initialForm = 'percent' as SlopeForm }) {
   const id = useId()
-  const [raw, setRaw] = useState(initialValue)
-  const [form, setForm] = useState<SlopeForm>(initialForm)
+  const [raw, setRaw] = useSessionState('converter:slope:value', initialValue)
+  const [form, setForm] = useSessionState<SlopeForm>('converter:slope:form', initialForm)
   const value = parseDecimal(raw)
   const ratio = value === undefined ? undefined : slopeToRatio(value, form)
   const invalid = raw.trim() !== '' && ratio === undefined

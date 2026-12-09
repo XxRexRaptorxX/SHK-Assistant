@@ -1,4 +1,5 @@
-import { useId, useState } from 'react'
+import { useId } from 'react'
+import { useSessionState } from '../../lib/sessionState'
 import { useSettings } from '../../settings/settings'
 import { ResultsTable, Select, ValueInput } from './converterUi'
 import { formatNumeral, MAX_DIGITS, NUMERAL_LABELS, NUMERAL_SYSTEMS, parseNumeral, type NumeralSystem } from './numeral'
@@ -18,8 +19,8 @@ export function NumeralConverter({ initialValue = '255', initialSystem = 'dec', 
   const hideRare = hideRareUnits ?? settings.hideRareUnits
   const systems = NUMERAL_SYSTEMS.filter((s) => !(hideRare && rare.includes(s)))
   const options = systems.map((s) => ({ value: s, label: NUMERAL_LABELS[s] }))
-  const [raw, setRaw] = useState(initialValue)
-  const [chosenSystem, setSystem] = useState<NumeralSystem>(initialSystem)
+  const [raw, setRaw] = useSessionState('converter:numeral:value', initialValue)
+  const [chosenSystem, setSystem] = useSessionState<NumeralSystem>('converter:numeral:system', initialSystem)
   const system = systems.includes(chosenSystem) ? chosenSystem : (systems[0] ?? 'dec')
   const value = parseNumeral(raw, system)
   const invalid = raw.trim() !== '' && value === undefined

@@ -1,4 +1,5 @@
-import { useId, useState, type ReactNode } from 'react'
+import { useId, type ReactNode } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { ClearInputsButton } from '../../components/ClearInputsButton'
 import { InfoIcon, WarningIcon } from '../../components/icons'
 import { RichText } from '../../components/RichText'
@@ -311,12 +312,12 @@ export function PlacementLookup({
   initialFeatures?: string[]
 }) {
   const idPrefix = useId()
-  const [type, setType] = useState(initialType ?? tool.deviceTypes[0]!.key)
-  const [refrigerant, setRefrigerant] = useState(initialRefrigerant)
-  const [manufacturerKey, setManufacturerKey] = useState(initialManufacturer ?? '')
-  const [seriesKey, setSeriesKey] = useState(initialSeries)
-  const [location, setLocation] = useState(initialLocation)
-  const [features, setFeatures] = useState<string[]>(initialFeatures)
+  const [type, setType] = useScopedState('type', initialType ?? tool.deviceTypes[0]!.key)
+  const [refrigerant, setRefrigerant] = useScopedState('refrigerant', initialRefrigerant)
+  const [manufacturerKey, setManufacturerKey] = useScopedState('manufacturer', initialManufacturer ?? '')
+  const [seriesKey, setSeriesKey] = useScopedState('series', initialSeries)
+  const [location, setLocation] = useScopedState('location', initialLocation)
+  const [features, setFeatures] = useScopedState<string[]>('features', initialFeatures)
 
   const deviceType = tool.deviceTypes.find((entry) => entry.key === type)!
   const covered = tool.guide.deviceTypes.includes(type)

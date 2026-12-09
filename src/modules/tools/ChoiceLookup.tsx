@@ -1,4 +1,5 @@
-import { Fragment, useId, useState } from 'react'
+import { Fragment, useId } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { ClearInputsButton } from '../../components/ClearInputsButton'
 import { fieldBase } from '../../components/surfaces'
 import { parseDecimal } from '../../lib/number'
@@ -48,8 +49,8 @@ export function ChoiceLookup({
   /** Vorbelegung des Fußbodenaufbaus (Tests) */
   initialBuildUp?: string
 }) {
-  const [bars, setBars] = useState(() => ({ ...defaultBarSelection(tool), ...initialBars }))
-  const [buildUpText, setBuildUpText] = useState(initialBuildUp)
+  const [bars, setBars] = useScopedState('bars', () => ({ ...defaultBarSelection(tool), ...initialBars }))
+  const [buildUpText, setBuildUpText] = useScopedState('buildUp', initialBuildUp)
   const buildUpId = useId()
   const buildUp = parseDecimal(buildUpText)
   const buildUpInvalid = buildUpText.trim() !== '' && (buildUp === undefined || buildUp < 0 || buildUp > MAX_BUILD_UP)
@@ -58,7 +59,7 @@ export function ChoiceLookup({
       ? { buildUp, baseLabel: tool.floorBuildUp.baseLabel, raisedLabel: tool.floorBuildUp.raisedLabel }
       : undefined
   // Auswahl je Eingabe (z. B. „Sanitärgegenstand“), damit „WC“ beim Wechsel der Ausführung stehen bleibt
-  const [labels, setLabels] = useState<Record<string, string>>(() =>
+  const [labels, setLabels] = useScopedState<Record<string, string>>('labels', () =>
     Object.fromEntries(
       Object.entries(initialSelection).map(([index, label]) => [tool.sections[Number(index)]!.inputName, label]),
     ),

@@ -1,4 +1,5 @@
-import { useId, useState } from 'react'
+import { useId } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { HeadingWithClear } from '../../components/ClearInputsButton'
 import { ChevronRightIcon } from '../../components/icons'
 import { fieldBase } from '../../components/surfaces'
@@ -102,7 +103,7 @@ export function SymbolLookup({
 }) {
   const idPrefix = useId()
   const inputId = `${idPrefix}-input`
-  const [query, setQuery] = useState(initialQuery)
+  const [query, setQuery] = useScopedState('query', initialQuery)
   const stored = useCollapsedGroups(tool.id)
   const collapsed = collapsedOverride ?? stored
   const searching = query.trim() !== ''

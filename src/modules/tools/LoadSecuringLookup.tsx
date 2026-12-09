@@ -1,4 +1,5 @@
-import { useId, useState, type ReactNode } from 'react'
+import { useId, type ReactNode } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { RichText } from '../../components/RichText'
 import { fieldBase } from '../../components/surfaces'
 import { math } from '../../lib/math'
@@ -212,11 +213,11 @@ function ForcesSection({
   initialForceUnit: ForceUnit
 }) {
   const idPrefix = useId()
-  const [weight, setWeight] = useState(initialWeight)
-  const [weightUnit, setWeightUnit] = useState<WeightUnit>(initialWeightUnit)
-  const [forceUnit, setForceUnit] = useState<ForceUnit>(initialForceUnit)
-  const [vehicleKey, setVehicleKey] = useState(initialVehicle)
-  const [tipping, setTipping] = useState(initialTipping)
+  const [weight, setWeight] = useScopedState('forces.weight', initialWeight)
+  const [weightUnit, setWeightUnit] = useScopedState<WeightUnit>('forces.weightUnit', initialWeightUnit)
+  const [forceUnit, setForceUnit] = useScopedState<ForceUnit>('forces.forceUnit', initialForceUnit)
+  const [vehicleKey, setVehicleKey] = useScopedState('forces.vehicle', initialVehicle)
+  const [tipping, setTipping] = useScopedState('forces.tipping', initialTipping)
   const vehicleClass = tool.vehicleClasses.find((candidate) => candidate.key === vehicleKey)
   const parsedWeight = readPositive(weight)
   const weightKg = parsedWeight.value !== undefined ? convert(parsedWeight.value, weightUnit, 'kg') : undefined
@@ -315,10 +316,10 @@ function TippingSection({
   initialDistanceUnit: LengthUnit
 }) {
   const idPrefix = useId()
-  const [height, setHeight] = useState(initialHeight)
-  const [distance, setDistance] = useState(initialDistance)
-  const [heightUnit, setHeightUnit] = useState<LengthUnit>(initialHeightUnit)
-  const [distanceUnit, setDistanceUnit] = useState<LengthUnit>(initialDistanceUnit)
+  const [height, setHeight] = useScopedState('tipping.height', initialHeight)
+  const [distance, setDistance] = useScopedState('tipping.distance', initialDistance)
+  const [heightUnit, setHeightUnit] = useScopedState<LengthUnit>('tipping.heightUnit', initialHeightUnit)
+  const [distanceUnit, setDistanceUnit] = useScopedState<LengthUnit>('tipping.distanceUnit', initialDistanceUnit)
   const parsedHeight = readPositive(height)
   const parsedDistance = readPositive(distance)
   const ready = parsedHeight.value !== undefined && parsedDistance.value !== undefined
@@ -402,7 +403,7 @@ export function LoadSecuringLookup({
   initialHeightUnit?: LengthUnit
   initialDistanceUnit?: LengthUnit
 }) {
-  const [cargoKey, setCargoKey] = useState(initialCargo)
+  const [cargoKey, setCargoKey] = useScopedState('cargo', initialCargo)
   const cargo = tool.cargos.find((candidate) => candidate.key === cargoKey)
   const groups = cargo ? measuresByGroup(tool, cargo) : []
 

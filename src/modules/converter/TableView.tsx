@@ -1,11 +1,11 @@
-import { useState } from 'react'
+import { useSessionState } from '../../lib/sessionState'
 import { SearchInput } from '../../components/SearchInput'
 import { normalizeForSearch } from '../../lib/text'
 import type { ConverterEntry } from './schema'
 
 /** Nachschlagetabelle mit Filter über alle Zellen */
 export function TableView({ entry, initialQuery = '' }: { entry: ConverterEntry; initialQuery?: string }) {
-  const [query, setQuery] = useState(initialQuery)
+  const [query, setQuery] = useSessionState(`converter:${entry.id}:query`, initialQuery)
   const needle = normalizeForSearch(query)
   const rows = needle === '' ? entry.rows : entry.rows.filter((row) => row.some((cell) => normalizeForSearch(cell).includes(needle)))
 

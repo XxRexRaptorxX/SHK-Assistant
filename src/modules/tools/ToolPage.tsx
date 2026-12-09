@@ -5,6 +5,7 @@ import { RichText } from '../../components/RichText'
 import { FavoriteButton } from '../../favorites/FavoriteButton'
 import { usePageTitle } from '../../lib/usePageTitle'
 import { FormulaBody } from '../formulas/FormulaDetailPage'
+import { SessionScope } from '../../lib/sessionState'
 import { ensureCustomUnits } from '../units/customUnits'
 import { valueSourceGroups } from '../materials/materials'
 import { ToolLinks } from './ToolLinks'
@@ -123,6 +124,8 @@ export default function ToolPage({ entries = toolEntries }: { entries?: ToolEntr
       meta={<TopicTags tags={tool.tags} linked />}
     >
       <RichText text={tool.description} />
+      {/* Eingaben je Tool bis zum Neustart der App bzw. bis zum nächsten Tag merken; key: bei Toolwechsel neu lesen */}
+      <SessionScope key={tool.id} name={`tool:${tool.id}`}>
       {isTableTool(tool) ? (
         <TableLookup tool={tool} />
       ) : isChoiceTool(tool) ? (
@@ -202,6 +205,7 @@ export default function ToolPage({ entries = toolEntries }: { entries?: ToolEntr
       ) : (
         <FormulaBody formula={tool} />
       )}
+      </SessionScope>
       <RelatedTools tool={tool} entries={entries} />
     </ContentPage>
   )

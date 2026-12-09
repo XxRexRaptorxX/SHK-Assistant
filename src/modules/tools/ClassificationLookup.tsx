@@ -1,4 +1,5 @@
-import { useId, useState } from 'react'
+import { useId } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { RichText } from '../../components/RichText'
 import { fieldBase } from '../../components/surfaces'
 import { parseDecimal } from '../../lib/number'
@@ -185,12 +186,12 @@ export function ClassificationLookup({
 }) {
   const idPrefix = useId()
   // Antworten je Frage bleiben beim Wechsel von Brennstoff oder Regelwerk stehen; irrelevante zählen nicht
-  const [answers, setAnswers] = useState<ClassificationAnswers>(initialAnswers)
+  const [answers, setAnswers] = useScopedState<ClassificationAnswers>('answers', initialAnswers)
   const answer = (key: string, value: boolean | undefined) => setAnswers((current) => ({ ...current, [key]: value }))
-  const [regulationKey, setRegulationKey] = useState(initialRegulation ?? tool.regulations[0]!.key)
-  const [fuelKey, setFuelKey] = useState(initialFuel)
-  const [amount, setAmount] = useState(initialAmount)
-  const [inputUnit, setInputUnit] = useState('')
+  const [regulationKey, setRegulationKey] = useScopedState('regulation', initialRegulation ?? tool.regulations[0]!.key)
+  const [fuelKey, setFuelKey] = useScopedState('fuel', initialFuel)
+  const [amount, setAmount] = useScopedState('amount', initialAmount)
+  const [inputUnit, setInputUnit] = useScopedState('inputUnit', '')
 
   const regulation = findRegulation(tool, regulationKey) ?? tool.regulations[0]!
   const limit = limitFor(tool, regulation.key, fuelKey)

@@ -1,4 +1,5 @@
-import { useState, type ReactNode } from 'react'
+import { type ReactNode } from 'react'
+import { useScopedState } from '../../lib/sessionState'
 import { Link } from 'react-router'
 import { RichText } from '../../components/RichText'
 import { listCard } from '../../components/surfaces'
@@ -180,15 +181,15 @@ export function LpgInspection({
   initialComponents?: string[]
   initialAnswers?: LpgAnswers
 }) {
-  const [regimeKey, setRegimeKey] = useState(initialRegime ?? tool.regimes[0]!.key)
+  const [regimeKey, setRegimeKey] = useScopedState('regime', initialRegime ?? tool.regimes[0]!.key)
   const regime = tool.regimes.find((candidate) => candidate.key === regimeKey) ?? tool.regimes[0]!
   const occasions = occasionsFor(tool, regime.key)
-  const [occasionKey, setOccasionKey] = useState(initialOccasion ?? occasions[0]!.key)
+  const [occasionKey, setOccasionKey] = useScopedState('occasion', initialOccasion ?? occasions[0]!.key)
   // Kennt das neue Regelwerk den Anlass nicht, gilt der erste passende
   const occasion = occasions.find((candidate) => candidate.key === occasionKey) ?? occasions[0]!
-  const [selected, setSelected] = useState<string[]>(initialComponents)
-  const [answers, setAnswers] = useState<LpgAnswers>(initialAnswers)
-  const [checked, setChecked] = useState<ReadonlySet<string>>(new Set())
+  const [selected, setSelected] = useScopedState<string[]>('components', initialComponents)
+  const [answers, setAnswers] = useScopedState<LpgAnswers>('answers', initialAnswers)
+  const [checked, setChecked] = useScopedState<ReadonlySet<string>>('checked', new Set())
 
   const selection: LpgSelection = { regime: regime.key, occasion: occasion.key }
   const available = componentsFor(tool, regime.key)
