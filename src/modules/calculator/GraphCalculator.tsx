@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react'
 import { useSessionState } from '../../lib/sessionState'
 import { secondaryButton } from '../../components/buttons'
+import { ResetViewIcon } from '../../components/icons'
 import { chip, fieldBase } from '../../components/surfaces'
 import {
   compileFunction,
@@ -124,12 +125,14 @@ export function GraphCalculator({ initialInputs = ['x^2', '', ''] }: { initialIn
         <button
           type="button"
           className={secondaryButton}
+          aria-label="Ansicht zurücksetzen"
+          title="Ansicht zurücksetzen"
           onClick={() => {
             setView(DEFAULT_VIEW)
             setTraceX(undefined)
           }}
         >
-          Ansicht zurücksetzen
+          <ResetViewIcon className="size-6" />
         </button>
       </div>
       <p className="mt-2 text-base text-muted">
