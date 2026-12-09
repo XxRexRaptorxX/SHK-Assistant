@@ -1,0 +1,32 @@
+{
+  "id": "unit.grad-reaumur",
+  "visibility": "public",
+  "status": "verified",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-09",
+  "source": "Wikipedia „Réaumur-Skala“, https://de.wikipedia.org/wiki/R%C3%A9aumur-Skala – 0 °Ré = Schmelzpunkt von Eis, 80 °Ré = Siedepunkt von Wasser; t in °C = t in °Ré × 1,25. Abgerufen am 09.12.2026.",
+  "symbol": "gradRe",
+  "name": "Grad Réaumur",
+  "label": "°Ré",
+  "definition": "1.25 K",
+  "offset": 218.52,
+  "aliases": [],
+  "offerInFormulas": false,
+  "examples": [
+    {
+      "value": "80 gradRe",
+      "expected": "100 degC",
+      "tolerance": 0.001
+    },
+    {
+      "value": "0 gradRe",
+      "expected": "273.15 K",
+      "tolerance": 0.001
+    },
+    {
+      "value": "20 gradRe",
+      "expected": "77 degF",
+      "tolerance": 0.001
+    }
+  ]
+}

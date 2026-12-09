@@ -1,0 +1,62 @@
+{
+  "id": "formula.thermodynamik.festpunktkraft-axialkompensator",
+  "visibility": "public",
+  "status": "verified",
+  "source": "Sikla Technik-Handbuch, Kap. 18.7 „Festpunktkraft für Rohrleitungen aus Stahl“ (2014-04), https://www.sikla.de/fast/600/18%20Rohrleitungstechnik.pdf",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-09",
+  "title": "Festpunktkraft bei Axialkompensatoren",
+  "description": "Berechnet die Kraft auf einen Festpunkt neben einem Axial-Kompensator aus Druckkraft, Federkraft des Kompensators und Reibungskraft der Gleitschellen.\n\nDie Druckkraft ist meist der größte Anteil, Federkraft und Reibung kommen hinzu.\n\n**Wichtig:** Die Druckkraft mit dem Balgquerschnitt nach Herstellerangabe rechnen. Federkraft und Reibungskraft stehen im Datenblatt des Kompensators bzw. ergeben sich aus Reibungszahl und Rohrgewicht. Die Angaben des Befestigungsherstellers zur Belastbarkeit des Festpunkts beachten.\n\n**Praxis:** Festpunkte und Befestigungen an Leitungen mit Axial-Kompensatoren in Heizung und Trinkwasser bemessen.",
+  "explanation": {
+    "working": "Ein Axial-Kompensator ist in Achsrichtung nachgiebig. Er kann die Kräfte in der Leitung deshalb nicht selbst aufnehmen, sie wirken auf die Festpunkte. Drei Anteile addieren sich: die Druckkraft F_H (Innendruck mal Balgquerschnitt, Formel Druckkraft), die Federkraft F_F (der Balg wehrt sich gegen das Zusammendrücken) und die Reibungskraft F_R (die Gleitschellen bremsen die Bewegung der Leitung).\n\n1. Die drei Kräfte in dieselbe Einheit bringen (die App rechnet N und kN selbst um).\n2. Addieren: F_P = F_H + F_F + F_R.",
+    "meaning": "F_P ist die gesamte Kraft, die der Festpunkt in Leitungsrichtung aufnehmen muss. Danach werden Festpunktschelle, Konsole und Dübel ausgewählt."
+  },
+  "category": "Thermodynamik",
+  "subcategory": "Ausdehnung und Volumen",
+  "tags": [
+    "heizung",
+    "trinkwasser"
+  ],
+  "variables": [
+    {
+      "symbol": "FH",
+      "label": "F_H",
+      "name": "Druckkraft",
+      "unit": "kN"
+    },
+    {
+      "symbol": "FF",
+      "label": "F_F",
+      "name": "Federkraft des Kompensators",
+      "unit": "kN",
+      "min": 0
+    },
+    {
+      "symbol": "FR",
+      "label": "F_R",
+      "name": "Reibungskraft der Gleitschellen",
+      "unit": "kN",
+      "min": 0
+    }
+  ],
+  "constants": [],
+  "result": {
+    "symbol": "FP",
+    "label": "F_P",
+    "name": "Festpunktkraft",
+    "unit": "kN",
+    "decimals": 2
+  },
+  "expression": "FH + FF + FR",
+  "examples": [
+    {
+      "inputs": {
+        "FH": 15,
+        "FF": 1,
+        "FR": 0.5
+      },
+      "expected": 16.5,
+      "note": "Druckkraft 15 kN aus dem Beispiel Sikla 18.7 (DN 100, 16 bar), Feder- und Reibungskraft angenommen, eigene Rechnung"
+    }
+  ]
+}

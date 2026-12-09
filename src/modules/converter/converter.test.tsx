@@ -108,6 +108,29 @@ describe('Zusatzeinheiten', () => {
     expect(registerCustomUnits([testUnit({ symbol: 'bar' })])[0]).toMatch(/gibt es in mathjs bereits/)
   })
 
+  it('registriert Temperaturskalen mit Nullpunkt-Verschiebung', () => {
+    expect(registerCustomUnits([testUnit({ symbol: 'zzTemp', definition: '2 K', offset: 100 })])).toEqual([])
+    // 0 zzTemp = (0 + 100) · 2 K = 200 K
+    expect(math.unit(0, 'zzTemp').toNumber('K')).toBeCloseTo(200)
+    expect(math.unit(373.15, 'K').toNumber('zzTemp')).toBeCloseTo(86.575)
+  })
+
+  it('rechnet die unüblichen Einheiten aus content/units und mathjs richtig um', () => {
+    ensureCustomUnits()
+    expect(math.unit(80, 'gradRe').toNumber('degC')).toBeCloseTo(100)
+    expect(math.unit(-10, 'degC').toNumber('gradRe')).toBeCloseTo(-8)
+    // °F und °Ra rechnet mathjs mit Brüchen; das darf an Rundungsrauschen nicht scheitern
+    expect(math.unit(20, 'gradRe').toNumber('degF')).toBeCloseTo(77)
+    expect(math.unit(20.3, 'gradRe').toNumber('degR')).toBeCloseTo(537.345)
+    expect(math.unit(100, 'degF').toNumber('gradRe')).toBeCloseTo(30.2222)
+    expect(math.unit(491.67, 'degR').toNumber('degC')).toBeCloseTo(0)
+    expect(math.unit(100, 'degC').toNumber('degR')).toBeCloseTo(671.67)
+    expect(math.unit(1, 'Fussballfeld').toNumber('m^2')).toBeCloseTo(7140)
+    expect(math.unit(1, 'Olympiabecken').toNumber('l')).toBeCloseTo(2_500_000)
+    expect(formatAnyUnit('degR')).toBe('°Ra')
+    expect(formatAnyUnit('gradRe')).toBe('°Ré')
+  })
+
   it('überspringt Entwürfe ohne Definition', () => {
     expect(registerCustomUnits([testUnit({ symbol: 'zzD', definition: '' })])).toEqual([])
     expect(() => math.unit(1, 'zzD')).toThrow()

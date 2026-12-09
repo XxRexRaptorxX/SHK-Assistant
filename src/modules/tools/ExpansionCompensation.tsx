@@ -23,6 +23,8 @@ import {
   compensatorCount,
   compensatorFor,
   expansionResult,
+  fixpointForce,
+  pressureForce,
   legCapacity,
   maxSectionLength,
   resolveExpansionFormulas,
@@ -45,11 +47,12 @@ const infoCard = 'rounded-2xl border-2 border-line bg-surface p-5'
 const statGrid = 'mt-3 grid grid-cols-2 gap-3'
 const warning = 'mt-3 rounded-xl border-2 border-warn-ink bg-warn p-3 text-base font-semibold text-warn-ink'
 
-export type ExpansionTask = 'size' | 'split' | 'clamps'
+export type ExpansionTask = 'size' | 'split' | 'clamps' | 'fixpoints'
 const TASKS: { key: ExpansionTask; label: string; note: string }[] = [
   { key: 'size', label: 'Ausgleich bemessen', note: 'Schenkel, Kompensator' },
   { key: 'split', label: 'Leitung aufteilen', note: 'Anzahl und Abstände' },
   { key: 'clamps', label: 'Gleitschellen', note: 'Abstand und Anzahl' },
+  { key: 'fixpoints', label: 'Festpunkte', note: 'Kräfte am Kompensator' },
 ]
 
 export type SplitMethod = 'compensator' | 'uBend' | 'bendingLeg'
@@ -399,6 +402,10 @@ export function ExpansionCompensation({
     outerDiameter?: string
     space?: string
     absorption?: string
+    pressure?: string
+    area?: string
+    spring?: string
+    friction?: string
   }
 }) {
   const idPrefix = useId()
@@ -413,6 +420,11 @@ export function ExpansionCompensation({
   const length = useUnitField('length', LENGTH_UNIT, initial.length)
   const diameter = useUnitField('diameter', DIAMETER_UNIT, initial.outerDiameter)
   const space = useUnitField('space', 'mm', initial.space)
+  const pressure = useUnitField('pressure', 'bar', initial.pressure)
+  const spring = useUnitField('spring', 'N', initial.spring)
+  const friction = useUnitField('friction', 'N', initial.friction)
+  // undefined: Feld folgt dem Balgquerschnitt aus der Tabelle; sonst der eingetippte Text
+  const [areaText, setAreaText] = useScopedState<string | undefined>('area', initial.area)
   // undefined: Feld folgt dem Tabellenwert des Kompensators; sonst der eingetippte Text
   const [absorptionText, setAbsorptionText] = useScopedState<string | undefined>('absorption', initial.absorption)
   const [minTemperature, setMinTemperature] = useScopedState('minTemperature', initial.minTemperature ?? '')
@@ -429,6 +441,7 @@ export function ExpansionCompensation({
     setFields(fieldsFor(next))
     setAlphaUnit(ALPHA_UNIT)
     setAbsorptionText(undefined)
+    setAreaText(undefined)
     setPicked({})
   }
 
@@ -541,7 +554,7 @@ export function ExpansionCompensation({
           Eingaben
         </h2>
         <div className="mt-2 space-y-4">
-          {task !== 'clamps' && (
+          {(task === 'size' || task === 'split') && (
             <>
               <NumberField
                 id={`${idPrefix}-alpha`}
@@ -625,18 +638,33 @@ export function ExpansionCompensation({
               </div>
             </>
           )}
-          <NumberField
-            id={`${idPrefix}-length`}
-            label={lengthLabel}
-            hint={lengthHint}
-            units={alternativeUnits(LENGTH_UNIT)}
-            unit={length.unit}
-            onUnitChange={length.setUnit}
-            value={length.text}
-            onChange={length.setText}
-            error={length.read.error}
-          />
-          {task !== 'clamps' && (
+          {task !== 'fixpoints' && (
+            <NumberField
+              id={`${idPrefix}-length`}
+              label={lengthLabel}
+              hint={lengthHint}
+              units={alternativeUnits(LENGTH_UNIT)}
+              unit={length.unit}
+              onUnitChange={length.setUnit}
+              value={length.text}
+              onChange={length.setText}
+              error={length.read.error}
+            />
+          )}
+          {task === 'fixpoints' && (
+            <NumberField
+              id={`${idPrefix}-pressure`}
+              label="Betriebsdruck (Überdruck)"
+              hint="Höchster Druck an der Leitung im Betrieb. Für die Druckprobe mit dem Prüfdruck rechnen."
+              units={alternativeUnits('bar')}
+              unit={pressure.unit}
+              onUnitChange={pressure.setUnit}
+              value={pressure.text}
+              onChange={pressure.setText}
+              error={pressure.read.error}
+            />
+          )}
+          {(task === 'size' || task === 'split') && (
             <>
               <NumberField
                 id={`${idPrefix}-tmin`}
@@ -675,7 +703,7 @@ export function ExpansionCompensation({
         </div>
       </section>
 
-      {outsideRange && task !== 'clamps' && (
+      {outsideRange && (task === 'size' || task === 'split') && (
         <p role="note" className={warning}>
           Die Werkstoffkonstanten dieses Systems gelten laut Quelle nur bis {formatNumber(system.maxDiameter!, 1)} mm
           Außendurchmesser.
@@ -748,6 +776,22 @@ export function ExpansionCompensation({
             clampTable={clampTable}
           />
         </section>
+      )}
+
+      {task === 'fixpoints' && (
+        <FixpointResult
+          tool={tool}
+          formulas={resolved}
+          idPrefix={idPrefix}
+          compensatorSet={compensatorSet}
+          compensator={compensator}
+          outerDiameter={outerDiameter}
+          pressure={pressure.read.value}
+          areaText={areaText}
+          onAreaChange={setAreaText}
+          spring={spring}
+          friction={friction}
+        />
       )}
 
       {task === 'clamps' && (
@@ -938,7 +982,7 @@ function CompensatorAbsorption({
       label="Dehnungsaufnahme je Kompensator"
       hint={
         !compensator
-          ? 'Aus dem Datenblatt des Kompensators; für dieses System und diesen Durchmesser liegt keine Tabelle vor'
+          ? 'Aus dem Datenblatt des Kompensators. Für dieses System und diesen Durchmesser liegt keine Tabelle vor.'
           : fromTable
             ? `${compensatorSet!.label} ${compensator.label}`
             : `Eigener Wert (Tabelle ${compensatorSet!.label} ${compensator.label}: ${formatNumber(compensator.absorption, 1)} mm)`
@@ -1083,5 +1127,137 @@ function SplitResult({
         />
       </div>
     </div>
+  )
+}
+
+/** Festpunkte: Druckkraft aus Betriebsdruck und Balgquerschnitt, Summe mit Feder- und Reibungskraft (Sikla 18.7) */
+function FixpointResult({
+  tool,
+  formulas,
+  idPrefix,
+  compensatorSet,
+  compensator,
+  outerDiameter,
+  pressure,
+  areaText,
+  onAreaChange,
+  spring,
+  friction,
+}: {
+  tool: ExpansionTool
+  formulas: ExpansionFormulas
+  idPrefix: string
+  compensatorSet: ExpansionTool['compensators'][number] | undefined
+  compensator: ExpansionTool['compensators'][number]['sizes'][number] | undefined
+  outerDiameter: number | undefined
+  /** Überdruck in bar */
+  pressure: number | undefined
+  /** undefined: Balgquerschnitt aus der Tabelle */
+  areaText: string | undefined
+  onAreaChange: (value: string) => void
+  spring: ReturnType<typeof useUnitField>
+  friction: ReturnType<typeof useUnitField>
+}) {
+  const tableArea = compensator?.area
+  const tableText = tableArea !== undefined ? fieldText(tableArea) : ''
+  const areaValue = areaText ?? tableText
+  const area = readField(areaValue, 'cm^2', 'cm^2')
+  const fromTable = tableArea !== undefined && areaValue === tableText
+  const thrust = pressure !== undefined && area.value !== undefined ? pressureForce(formulas, { pressure, area: area.value }) : undefined
+  const springValue = readField(spring.text, spring.unit, 'N', { positive: false })
+  const frictionValue = readField(friction.text, friction.unit, 'N', { positive: false })
+  const total =
+    thrust !== undefined
+      ? fixpointForce(formulas, { pressure: thrust, spring: springValue.value ?? 0, friction: frictionValue.value ?? 0 })
+      : undefined
+  const complete = springValue.value !== undefined && frictionValue.value !== undefined
+  const forceText = (newton: number) =>
+    newton >= 1000 ? `${formatNumber(newton, 0)} N (${formatNumber(newton / 1000, 2)} kN)` : `${formatNumber(newton, 0)} N`
+
+  return (
+    <section aria-labelledby={`${idPrefix}-fixpoints`} aria-live="polite" className="space-y-4">
+      <div className="space-y-4">
+        <NumberField
+          id={`${idPrefix}-area`}
+          label="Wirksamer Balgquerschnitt"
+          hint={
+            fromTable
+              ? `${compensatorSet!.label} ${compensator!.label}`
+              : tableArea !== undefined
+                ? `Eigener Wert (Tabelle ${compensatorSet!.label} ${compensator!.label}: ${formatNumber(tableArea, 2)} cm²)`
+                : 'Aus dem Datenblatt des Kompensators. Für dieses System und diesen Durchmesser liegt kein Wert vor.'
+          }
+          units={['cm^2']}
+          unit="cm^2"
+          value={areaValue}
+          onChange={onAreaChange}
+          error={area.error}
+          prefilled={fromTable}
+        >
+          {fromTable && <SourceLine tool={tool} refValue={compensatorSet!.ref} />}
+        </NumberField>
+        <div className="grid grid-cols-2 gap-3">
+          <NumberField
+            id={`${idPrefix}-spring`}
+            label="Federkraft"
+            hint="aus dem Datenblatt"
+            units={alternativeUnits('N')}
+            unit={spring.unit}
+            onUnitChange={spring.setUnit}
+            value={spring.text}
+            onChange={spring.setText}
+            error={springValue.error}
+          />
+          <NumberField
+            id={`${idPrefix}-friction`}
+            label="Reibungskraft"
+            hint="Gleitschellen bis zum Kompensator"
+            units={alternativeUnits('N')}
+            unit={friction.unit}
+            onUnitChange={friction.setUnit}
+            value={friction.text}
+            onChange={friction.setText}
+            error={frictionValue.error}
+          />
+        </div>
+      </div>
+      <h2 id={`${idPrefix}-fixpoints`} className="text-xl font-bold">
+        Ergebnis
+      </h2>
+      <div className={resultCard}>
+        <CardTitle>Kraft auf den Festpunkt</CardTitle>
+        {outerDiameter === undefined && tableArea === undefined && areaText === undefined ? (
+          <p className="mt-2 text-base text-muted">Außendurchmesser eingeben.</p>
+        ) : thrust === undefined ? (
+          <p className="mt-2 text-base text-muted">Betriebsdruck und Balgquerschnitt eingeben.</p>
+        ) : (
+          <div className={statGrid}>
+            <Stat label={<>Druckkraft {renderSymbol('F_H')}</>} value={forceText(thrust)} detail="Druck mal Balgquerschnitt" />
+            <Stat
+              label={<>Festpunktkraft {renderSymbol('F_P')}</>}
+              value={forceText(total!)}
+              detail={complete ? 'Druck-, Feder- und Reibungskraft' : 'ohne fehlende Feder- bzw. Reibungskraft'}
+            />
+            {compensator?.maxFixpointLoad !== undefined && compensatorSet?.pressure !== undefined && (
+              <Stat
+                label="Maximale Festpunktbelastung laut Hersteller"
+                value={forceText(compensator.maxFixpointLoad)}
+                detail={`${compensatorSet.label} ${compensator.label}, bezogen auf ${formatNumber(compensatorSet.pressure * 10, 0)} bar`}
+                wide
+              />
+            )}
+          </div>
+        )}
+        <CardFooter>
+          {!complete && thrust !== undefined && (
+            <p className="text-sm text-muted">
+              Feder- und Reibungskraft ergänzen, sobald sie bekannt sind. Die Druckkraft ist meist der größte Anteil.
+            </p>
+          )}
+          <FormulaLink formula={formulas.pressureForce} />
+          <FormulaLink formula={formulas.fixpointForce} />
+        </CardFooter>
+      </div>
+    </section>
   )
 }

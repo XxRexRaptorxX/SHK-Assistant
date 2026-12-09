@@ -40,7 +40,8 @@ describe('Taschenrechner-Seiten', () => {
       INITIAL_STATE,
     )
     const html = renderToStaticMarkup(<KeypadCalculator mode="standard" initialState={state} />)
-    expect(html.match(/<button/g)).toHaveLength(20)
+    // 20 Tasten und der Knopf für den Verlauf
+    expect(html.match(/<button/g)).toHaveLength(21)
     expect(html).toContain('grid-cols-4')
     expect(html).toContain('7×6 =')
     expect(html).toMatch(/aria-label="Eingabe"[^>]*>42<\/output>/)
@@ -48,7 +49,7 @@ describe('Taschenrechner-Seiten', () => {
 
   it('zeigt den wissenschaftlichen Rechner mit Winkelmaß und Zweitbelegung', () => {
     const html = renderToStaticMarkup(<KeypadCalculator mode="scientific" />)
-    expect(html.match(/<button/g)).toHaveLength(35)
+    expect(html.match(/<button/g)).toHaveLength(36)
     expect(html).toContain('grid-cols-5')
     expect(html).toContain('>DEG</span>')
     expect(html).toContain('aria-label="Sinus"')

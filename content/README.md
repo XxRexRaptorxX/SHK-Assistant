@@ -766,29 +766,34 @@ Der Build prüft doppelte Schlüssel, unbekannte und ungenutzte Quellen, Vorausw
 rechenbar sind, und die Beispiele.
 
 **Dehnungsausgleich-Tools** (`"kind": "expansion"`): Rohrsystem wählen (füllt α, C und U vor, alle drei änderbar), dann eine
-von drei Aufgaben. **Ausgleich bemessen:** Rohrlänge, tiefste und höchste Temperatur und Außendurchmesser eingeben; das Tool
+von drei Aufgaben. **Ausgleich bemessen:** Rohrlänge, tiefste und höchste Temperatur und Außendurchmesser eingeben. Das Tool
 zeigt die Längenänderung, die Biegeschenkellänge für L-, Z- und T-Form und die Schenkellänge eines U-Bogens (mit Bogenbreite
 ≈ L_U/2), jeweils mit Skizze, bei Systemen mit Kompensator-Tabelle die nötige Zahl Axial-Kompensatoren und die Gleitschellen
 auf dieser Länge (erste Gleitschelle frühestens im Abstand L_BS vom Bogen). **Leitung aufteilen:** Gesamtlänge einer geraden
 Strecke und Ausgleichsart (Kompensator mit Dehnungsaufnahme aus der Tabelle oder frei eingegeben, U-Bogen oder Biegeschenkel
-mit dem vorhandenen Platz) eingeben; das Tool rechnet die aufnehmbare Längenänderung, die größte Abschnittslänge, die Zahl der
+mit dem vorhandenen Platz) eingeben. Das Tool rechnet die aufnehmbare Längenänderung, die größte Abschnittslänge, die Zahl der
 Ausgleichsstellen, den Abstand bei gleichmäßiger Teilung, die Festpunkte und die Gleitschellen je Abschnitt.
-**Gleitschellen:** größter Schellenabstand und Zahl der Gleitschellen zwischen zwei Festpunkten. Beispiel: Dehnungsausgleich auslegen. Felder: `title`,
-`summary`, `description`, `category`, `keywords`, `related`, `sources` (je `key`, `name`, `source`; zitiert über `ref` mit
-`source` und `where`; auf der Seite unten unter „Quellen der Werte“) und:
+**Gleitschellen:** größter Schellenabstand und Zahl der Gleitschellen zwischen zwei Festpunkten. **Festpunkte:** Betriebsdruck
+und Balgquerschnitt (aus der Kompensator-Tabelle vorbelegt oder eigener Wert) ergeben die Druckkraft auf den Festpunkt,
+zusammen mit Feder- und Reibungskraft (eigene Werte aus dem Datenblatt) die Festpunktkraft nach Sikla 18.7. Nennt der
+Hersteller eine maximale Festpunktbelastung, steht sie daneben. Beispiel: Dehnungsausgleich auslegen. Felder: `title`,
+`summary`, `description`, `category`, `keywords`, `related`, `sources` (je `key`, `name`, `source`, zitiert über `ref` mit
+`source` und `where`, auf der Seite unten unter „Quellen der Werte“) und:
 
-- `formulas`: Kennungen der Formeln, mit denen gerechnet wird; keine eigene Fachlogik. `lengthChange` (Symbole alpha, l0,
+- `formulas`: Kennungen der Formeln, mit denen gerechnet wird, keine eigene Fachlogik. `lengthChange` (Symbole alpha, l0,
   dT), `bendingLeg` (C, da, dl), `uBend` (U, da, dl). Zum Aufteilen nutzt das Tool deren Umstellungen nach `l0` bzw. `dl`
-  (`rearrangements` der Formeln); sie müssen dort vorhanden sein. Ein Test prüft die Symbole.
+  (`rearrangements` der Formeln), sie müssen dort vorhanden sein. Für die Festpunkte: `pressureForce` (p, A → F) und
+  `fixpointForce` (FH, FF, FR → FP). Ein Test prüft die Symbole.
 - `figures`: `bendingLeg`, `uBend` und `sections` (gerade Strecke mit Festpunkten, Kompensatoren und Gleitschellen), Skizzen aus `figures/`.
 - `systems` (je `key`, `label`, `group` für die Gruppen im Auswahlfeld, optional `note`): `alpha` in mm/(m·K), optional `c`
-  und `u` (fehlt = Quelle nennt keinen Wert; das Feld bleibt leer mit Hinweis), je mit `value`, `ref` und optional
-  `derived` (wie der Wert hergeleitet wurde, wenn die Quelle ihn nur als Diagramm zeigt; erscheint als „Ungeprüft“),
+  und `u` (fehlt = Quelle nennt keinen Wert, das Feld bleibt leer mit Hinweis), je mit `value`, `ref` und optional
+  `derived` (wie der Wert hergeleitet wurde, wenn die Quelle ihn nur als Diagramm zeigt, erscheint als „Ungeprüft“),
   optional `maxDiameter` (Gültigkeit der Konstanten in mm, darüber ein Warnhinweis), `compensators` (key einer Tabelle),
   `clamps` (key einer Schellenabstands-Tabelle) und `notes` (Hinweise nur für dieses System, je `text` und `ref`).
   `defaultSystem` ist vorausgewählt.
 - `compensators` (je `key`, `label`, `note` mit den Einsatzbedingungen, `ref`, `sizes` aufsteigend mit `label`,
-  `outerDiameter` und `absorption` (größte Dehnungsaufnahme) in mm). Passt kein Durchmesser genau, nennt das Tool die
+  `outerDiameter` und `absorption` (größte Dehnungsaufnahme) in mm, optional `area` (wirksamer Balgquerschnitt in cm²) und
+  `maxFixpointLoad` (maximale Festpunktbelastung laut Hersteller in N), dann ist `pressure` (Bezugsdruck in MPa) Pflicht). Passt kein Durchmesser genau, nennt das Tool die
   vorhandenen Größen. Zahl der Kompensatoren = Längenänderung / Dehnungsaufnahme, aufgerundet (je einer zwischen zwei Fixpunkten).
 - `clampTables` (je `key`, `label`, optional `note` (z. B. „Empfehlung für den Werkstoff, nicht speziell für das
   Rohrsystem“), `ref`, `sizes` aufsteigend mit `outerDiameter` in mm, `spacing` (größter Schellenabstand waagerecht) in m,
@@ -798,7 +803,7 @@ Ausgleichsstellen, den Abstand bei gleichmäßiger Teilung, die Festpunkte und d
   „Rohrschellenabstand“ übereinstimmen.
 - `rules`: Montagehinweise als eigene Kurzfassung mit `text` und `ref`.
 - `examples`: Rechenbeispiele der Quellen (`system`, `length` in m, `temperatureDifference` in K, `outerDiameter` in mm,
-  `expected` mit `lengthChange`, optional `bendingLeg` und `uBend` in mm, `tolerance` relativ); der Test rechnet sie nach.
+  `expected` mit `lengthChange`, optional `bendingLeg` und `uBend` in mm, `tolerance` relativ). Der Test rechnet sie nach.
 
 Der Build prüft doppelte Schlüssel, unbekannte und ungenutzte Quellen, Vorauswahl, Verweise und Reihenfolge der Kompensator-
 und Schellenabstands-Tabellen und Beispiele, deren System keine passende Konstante hat.
@@ -983,6 +988,7 @@ Einheiten, die mathjs nicht kennt (z. B. mWS, kcal). Sie gelten danach überall:
 | `symbol`     | Name in Formeln und Umrechner, z. B. `mWS` (nur Buchstaben, Ziffern, `_`) |
 | `name`       | Ausgeschrieben, z. B. „Meter Wassersäule“                               |
 | `definition` | Über vorhandene Einheiten, z. B. `"1000 mmH2O"`; leer = noch nicht nutzbar |
+| `offset`     | Nur Temperaturskalen: Nullpunkt-Verschiebung wie bei mathjs, Wert in dieser Einheit, um den ihr Nullpunkt über dem der Definitionseinheit liegt. Réaumur: `"definition": "1.25 K"`, `"offset": 218.52` (0 K = −218,52 °Ré). Standard 0 |
 | `aliases`    | Weitere Namen                                                           |
 | `offerInFormulas` | `false` = in Formeln nicht automatisch anbieten (z. B. PS: nur mechanische Leistung, kcal: nur Wärme); Formeln können sie über `units` gezielt anbieten |
 | `examples`   | Testbeispiele: `value` und `expected` jeweils mit Einheit, z. B. `"1 mWS"` → `"98.0665 hPa"` |
@@ -1026,7 +1032,8 @@ zwei Einheiten müssen übrig bleiben.
 Namen, z. B. `{ "hl": "Hektoliter" }`. Die App zeigt ihn grau hinter der Einheit (abschaltbar in den
 Einstellungen). Der Build bricht ab, wenn ein Name fehlt oder zu keiner Einheit gehört.
 
-Für Temperaturen `degC`, `K`, `degF` verwenden; die Nullpunkt-Verschiebung rechnet mathjs selbst.
+Für Temperaturen `degC`, `K`, `degF`, `degR` (Rankine, angezeigt als °Ra) und die Zusatzeinheit `gradRe`
+(Réaumur) verwenden; die Nullpunkt-Verschiebung rechnet mathjs selbst.
 In `units` dürfen Zusatzeinheiten stehen, die in `content/units` noch ohne Definition angekündigt
 sind (z. B. `kcal/h`, `gradDH`). Die App zeigt sie dann als „noch ohne Definition“, bis die
 Definition eingetragen ist.
