@@ -1,0 +1,26 @@
+{
+  "id": "unit.fussballfeld",
+  "visibility": "public",
+  "status": "verified",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-09",
+  "source": "Wikipedia „Fußballregeln“, https://de.wikipedia.org/wiki/Fu%C3%9Fballregeln – übliche Spielfeldgröße 68 m × 105 m = 7140 m² (vorgeschrieben für Europapokal und Länderspiele). Abgerufen am 09.12.2026.",
+  "symbol": "Fussballfeld",
+  "name": "Fußballfeld",
+  "label": "Fußballfeld",
+  "definition": "7140 m^2",
+  "aliases": [],
+  "offerInFormulas": false,
+  "examples": [
+    {
+      "value": "1 Fussballfeld",
+      "expected": "7140 m^2",
+      "tolerance": 0.001
+    },
+    {
+      "value": "1 hectare",
+      "expected": "1.4006 Fussballfeld",
+      "tolerance": 0.001
+    }
+  ]
+}

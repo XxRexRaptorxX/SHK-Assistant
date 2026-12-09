@@ -2,6 +2,7 @@
 const UNIT_LABELS: Record<string, string> = {
   degC: '°C',
   degF: '°F',
+  degR: '°Ra', // Rankine; „°R“ wäre mit Réaumur verwechselbar
   deg: '°',
   grad: 'gon', // mathjs "grad" = Neugrad (Gon), 400 gon = Vollkreis
   arcmin: '′',

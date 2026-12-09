@@ -2,9 +2,9 @@
   "id": "converter.flaeche",
   "visibility": "public",
   "status": "verified",
-  "source": "Einheiten und Umrechnung aus mathjs; Auswahl vom Inhaber bestätigt",
+  "source": "Einheiten und Umrechnung aus mathjs; Auswahl vom Inhaber bestätigt; Fußballfeld = 105 m × 68 m = 7140 m², übliche Spielfeldgröße laut Wikipedia „Fußballregeln“, https://de.wikipedia.org/wiki/Fu%C3%9Fballregeln",
   "verifiedBy": "AI",
-  "verifiedAt": "2026-10-30",
+  "verifiedAt": "2026-12-09",
   "title": "Fläche",
   "symbol": "A",
   "category": "Geometrie",
@@ -21,7 +21,8 @@
     "ft^2",
     "yd^2",
     "mile^2",
-    "acre"
+    "acre",
+    "Fussballfeld"
   ],
   "rare": [
     "km^2",
@@ -29,7 +30,8 @@
     "ft^2",
     "yd^2",
     "mile^2",
-    "acre"
+    "acre",
+    "Fussballfeld"
   ],
   "names": {
     "mm^2": "Quadratmillimeter",
@@ -42,7 +44,8 @@
     "ft^2": "Quadratfuß",
     "yd^2": "Quadratyard",
     "mile^2": "Quadratmeile",
-    "acre": "Acre"
+    "acre": "Acre",
+    "Fussballfeld": "Fußballfeld"
   },
   "from": "m^2",
   "to": "cm^2"

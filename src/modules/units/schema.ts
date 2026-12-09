@@ -15,6 +15,12 @@ export const unitEntrySchema = defineEntrySchema({
   label: z.string().trim().min(1).optional(),
   /** Definition über vorhandene Einheiten, z. B. "1000 mmH2O"; bei draft darf sie fehlen */
   definition: z.string().trim().default(''),
+  /**
+   * Nullpunkt-Verschiebung wie bei mathjs (nur für Temperaturskalen): Wert in dieser Einheit, um den
+   * ihr Nullpunkt über dem der Definitionseinheit liegt. Beispiel Réaumur: Definition "1.25 K",
+   * offset 218.52, denn 0 K = −218,52 °Ré.
+   */
+  offset: z.number().default(0),
   aliases: z.array(unitName).default([]),
   /**
    * In Formeln automatisch als Alternative anbieten? false z. B. für PS (nur mechanische Leistung)

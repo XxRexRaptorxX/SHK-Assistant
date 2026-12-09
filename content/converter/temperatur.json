@@ -2,25 +2,31 @@
   "id": "converter.temperatur",
   "visibility": "public",
   "status": "verified",
-  "source": "Einheiten und Umrechnung aus mathjs; Auswahl vom Inhaber bestätigt",
+  "source": "Einheiten und Umrechnung aus mathjs; Auswahl vom Inhaber bestätigt; Wikipedia „Rankine-Skala“, https://de.wikipedia.org/wiki/Rankine-Skala (T in K = T in °Ra × 5/9); °Ré siehe Zusatzeinheit Grad Réaumur",
   "verifiedBy": "AI",
-  "verifiedAt": "2026-10-30",
+  "verifiedAt": "2026-12-09",
   "title": "Temperatur",
   "symbol": "T",
   "category": "Thermodynamik",
-  "description": "",
+  "description": "Rankine (°Ra) ist eine absolute Skala wie Kelvin, aber mit Fahrenheit-Schritten (0 °Ra = 0 K). Réaumur (°Ré) setzt den Gefrierpunkt von Wasser auf 0 °Ré und den Siedepunkt auf 80 °Ré.",
   "units": [
     "degC",
     "K",
-    "degF"
+    "degF",
+    "degR",
+    "gradRe"
   ],
   "rare": [
-    "degF"
+    "degF",
+    "degR",
+    "gradRe"
   ],
   "names": {
     "degC": "Grad Celsius",
     "K": "Kelvin",
-    "degF": "Grad Fahrenheit"
+    "degF": "Grad Fahrenheit",
+    "degR": "Grad Rankine",
+    "gradRe": "Grad Réaumur"
   },
   "from": "degC",
   "to": "K"

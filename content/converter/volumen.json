@@ -2,9 +2,9 @@
   "id": "converter.volumen",
   "visibility": "public",
   "status": "verified",
-  "source": "Einheiten und Umrechnung aus mathjs; Auswahl vom Inhaber bestätigt",
+  "source": "Einheiten und Umrechnung aus mathjs; Auswahl vom Inhaber bestätigt; Olympiabecken siehe Zusatzeinheit Olympiabecken",
   "verifiedBy": "AI",
-  "verifiedAt": "2026-10-30",
+  "verifiedAt": "2026-12-09",
   "title": "Volumen",
   "symbol": "V",
   "category": "Geometrie",
@@ -23,7 +23,8 @@
     "pint",
     "quart",
     "gal",
-    "oilbarrel"
+    "oilbarrel",
+    "Olympiabecken"
   ],
   "rare": [
     "dm^3",
@@ -33,7 +34,8 @@
     "pint",
     "quart",
     "gal",
-    "oilbarrel"
+    "oilbarrel",
+    "Olympiabecken"
   ],
   "names": {
     "ml": "Milliliter",
@@ -49,7 +51,8 @@
     "pint": "Pint (US)",
     "quart": "Quart (US)",
     "gal": "Gallone (US)",
-    "oilbarrel": "Barrel (Erdöl, US)"
+    "oilbarrel": "Barrel (Erdöl, US)",
+    "Olympiabecken": "Olympiabecken (50 m × 25 m × 2 m)"
   },
   "from": "l",
   "to": "m^3"

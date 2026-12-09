@@ -1,0 +1,26 @@
+{
+  "id": "unit.olympiabecken",
+  "visibility": "public",
+  "status": "verified",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-09",
+  "source": "Wikipedia „Olympic-size swimming pool“, https://en.wikipedia.org/wiki/Olympic-size_swimming_pool – 50 m × 25 m, Mindesttiefe 2 m, Volumen 2500 m³ bei 2 m Tiefe; dort auch als umgangssprachliche Volumeneinheit genannt. Abgerufen am 09.12.2026.",
+  "symbol": "Olympiabecken",
+  "name": "Olympiabecken (50 m × 25 m × 2 m)",
+  "label": "Olympiabecken",
+  "definition": "2500 m^3",
+  "aliases": [],
+  "offerInFormulas": false,
+  "examples": [
+    {
+      "value": "1 Olympiabecken",
+      "expected": "2500000 l",
+      "tolerance": 0.001
+    },
+    {
+      "value": "10000 m^3",
+      "expected": "4 Olympiabecken",
+      "tolerance": 0.001
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 // Wird auch beim Build geladen: Importe mit Dateiendung .ts.
+import type { Unit } from 'mathjs'
 import { math } from '../../lib/math.ts'
 
 /** Was zum Registrieren einer Zusatzeinheit nötig ist (Teil eines Einheiten-Eintrags) */
@@ -6,6 +7,8 @@ export interface CustomUnitDefinition {
   id: string
   symbol: string
   definition: string
+  /** Nullpunkt-Verschiebung (nur Temperaturskalen), Standard 0 */
+  offset?: number
   aliases: string[]
   examples: { value: string; expected: string; tolerance: number }[]
 }
@@ -43,6 +46,18 @@ export function isPendingUnit(expression: string): boolean {
 }
 
 /**
+ * Definition für mathjs. Temperaturskalen mit Nullpunkt-Verschiebung bekommen ihren Faktor als Bruch:
+ * °F und °Ra rechnet mathjs mit Brüchen, und Rundungsrauschen wie 218,52 · 1,25 = 273,15000000000003
+ * ließe die Umrechnung dorthin sonst scheitern.
+ */
+function definitionFor(unit: CustomUnitDefinition): string | Unit {
+  if (!unit.offset) return unit.definition
+  const parsed = math.unit(unit.definition)
+  const unitName = parsed.formatUnits()
+  return math.unit(math.fraction(parsed.toNumber(unitName)), unitName)
+}
+
+/**
  * Registriert Zusatzeinheiten in mathjs und rechnet ihre Testbeispiele nach.
  * Einträge ohne Definition (Entwürfe) werden nur als angekündigt vermerkt.
  * Mehrfacher Aufruf ist unschädlich. Liefert Fehlermeldungen.
@@ -63,7 +78,11 @@ export function registerCustomUnits(units: readonly CustomUnitDefinition[]): str
       continue
     }
     try {
-      math.createUnit(unit.symbol, { definition: unit.definition, aliases: unit.aliases }, { override: true })
+      math.createUnit(
+        unit.symbol,
+        { definition: definitionFor(unit), aliases: unit.aliases, offset: unit.offset ?? 0 },
+        { override: true },
+      )
       for (const name of names) {
         registered.set(name, unit.definition)
         pending.delete(name)
