@@ -1179,7 +1179,11 @@ function OffsetCalculator({
           {system.manufacturer} {system.label}, {sizeText(system, size)}
         </p>
         <h3 className="text-xl font-bold">Rohr ablängen auf</h3>
-        <p className="text-4xl font-bold text-accent">{pipeText ?? '–'}</p>
+        {/* Zu kurzes Rohr: Ergebnis ausgegraut und durchgestrichen, die Warnung darunter nennt die Mindestlänge */}
+        <p className={`text-4xl font-bold ${pipeTooShort ? 'text-muted line-through decoration-2' : 'text-accent'}`}>
+          {pipeText ?? '–'}
+          {pipeTooShort && pipeText && <span className="sr-only"> (zu kurz)</span>}
+        </p>
         {pipeText && state.unit !== MM && <p className="text-base">= {mmText(result!.length)}</p>}
         {measured.mm === undefined && <p className="mt-1">Bitte {state.atWall ? 'die gemessene Länge' : 'den Versatz'} eintragen.</p>}
         {wall.mm === undefined && <p className="mt-1">Bitte den Wandabstand eintragen.</p>}
@@ -1282,6 +1286,7 @@ function StraightCalculator({
   const pipeText = result && !tooShort ? lengthText(result.length, state.unit) : undefined
   // Mindestrohrlänge nur, wenn das Rohr an beiden Enden in einem Fitting steckt
   const minPipe = minPipeLength(system, size, [start.pick, end.pick])
+  const belowMin = result !== undefined && minPipe !== undefined && result.length < minPipe.min - 0.05
   const measureText = measured.mm === undefined ? undefined : lengthText(measured.mm, state.unit)
   const wallText = state.atWall && wall.mm !== undefined ? lengthText(wall.mm, state.wallUnit) : undefined
   const refs = [
@@ -1409,7 +1414,11 @@ function StraightCalculator({
           {system.manufacturer} {system.label}, {sizeText(system, size)}
         </p>
         <h3 className="text-xl font-bold">Rohr ablängen auf</h3>
-        <p className="text-4xl font-bold text-accent">{pipeText ?? '–'}</p>
+        {/* Zu kurzes Rohr: Ergebnis ausgegraut und durchgestrichen, die Warnung darunter nennt die Mindestlänge */}
+        <p className={`text-4xl font-bold ${belowMin ? 'text-muted line-through decoration-2' : 'text-accent'}`}>
+          {pipeText ?? '–'}
+          {belowMin && pipeText && <span className="sr-only"> (zu kurz)</span>}
+        </p>
         {pipeText && state.unit !== MM && <p className="text-base">= {mmText(result!.length)}</p>}
         {measured.mm === undefined && <p className="mt-1">Bitte die gemessene Länge eintragen.</p>}
         {wall.mm === undefined && <p className="mt-1">Bitte den Wandabstand eintragen.</p>}

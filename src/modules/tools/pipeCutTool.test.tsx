@@ -233,6 +233,10 @@ describe('Rohrzuschnitt mit Z-Maßen', () => {
     // Mitte Bogen bis Mitte Bogen 70 mm: 70 − 2 × 26 = 18 mm < 46 mm
     const html = calculate({ measure: '70' })
     expect(html).toContain('Rohr zu kurz: Mindestrohrlänge <strong>46 mm</strong>')
+    // Zu kurzes Ergebnis ausgegraut und durchgestrichen, gültiges in Akzentfarbe
+    expect(html).toContain('text-4xl font-bold text-muted line-through decoration-2')
+    expect(html).toContain('(zu kurz)')
+    expect(calculate({ measure: '200' })).toContain('text-4xl font-bold text-accent')
     expect(calculate({ measure: '200' })).toContain('Mindestrohrlänge <strong>46 mm</strong>')
     expect(calculate({ measure: '200' })).not.toContain('Rohr zu kurz')
   })
