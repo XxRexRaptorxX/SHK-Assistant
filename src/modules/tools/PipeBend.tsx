@@ -228,7 +228,7 @@ function LengthField({
         <UnitSelect id={`${id}-unit`} label={`Einheit für ${label}`} units={LENGTH_UNITS} value={unit} onChange={onUnit} />
         {sketch && (
           <span className="-mt-7 ml-auto self-end">
-            <MeasureHint kind={sketch} />
+            <MeasureHint kind={sketch} solid />
           </span>
         )}
       </div>

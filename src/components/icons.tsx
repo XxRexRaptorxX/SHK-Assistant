@@ -386,3 +386,13 @@ export function OffsetTriangleIcon(props: IconProps) {
     </Icon>
   )
 }
+
+/** Bezeichnungen: Etikett mit Loch */
+export function LabelIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="M3 12V4h8l10 10-7 7Z" />
+      <circle cx="7.5" cy="8.5" r="1.5" />
+    </Icon>
+  )
+}

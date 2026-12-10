@@ -147,12 +147,12 @@ export function lowerSides(turns: readonly BendTurn[]): number[] {
 export function lowerSideText(side: number): string {
   switch (side) {
     case 0:
-      return 'Unten an der Biegeform liegt der Längsstrich.'
+      return 'Längsstrich liegt unten.'
     case 180:
-      return 'Unten an der Biegeform liegt die Gegenseite des Längsstrichs.'
+      return 'Gegenseite des Längsstrichs liegt unten.'
     case 90:
-      return 'Unten an der Biegeform liegt die Seite 90° im Uhrzeigersinn neben dem Längsstrich, vom gemessenen Rohrende aus gesehen.'
+      return 'Unten liegt die Seite 90° im Uhrzeigersinn neben dem Längsstrich, Blick vom gemessenen Rohrende.'
     default:
-      return 'Unten an der Biegeform liegt die Seite 90° gegen den Uhrzeigersinn neben dem Längsstrich, vom gemessenen Rohrende aus gesehen.'
+      return 'Unten liegt die Seite 90° gegen den Uhrzeigersinn neben dem Längsstrich, Blick vom gemessenen Rohrende.'
   }
 }

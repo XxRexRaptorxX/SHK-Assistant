@@ -2,7 +2,7 @@ import { renderToStaticMarkup } from 'react-dom/server'
 import { describe, expect, it } from 'vitest'
 import { PipeBend } from './PipeBend'
 import { CENTER_LINE_DASH } from './PipeBendSketch'
-import { angleLabelAt, AXIS_COLORS, bestView, DEFAULT_LENGTH_UNIT, crossDirections, isoGrid, nearestNode, offsetTriangles, presetState, PipeBendSequence, sequencePoints, sequencePoints3d, snapCorners, viewScore } from './PipeBendSequence'
+import { angleLabelAt, placeLabels, AXIS_COLORS, bestView, DEFAULT_LENGTH_UNIT, crossDirections, isoGrid, nearestNode, offsetTriangles, presetState, PipeBendSequence, sequencePoints, sequencePoints3d, snapCorners, viewScore } from './PipeBendSequence'
 import { lowerSides, offsetLeg, sequenceAngles, sequenceResult, tangentLength, type SequenceBend } from './pipeBendSequenceCalc'
 import { methodOf, rowKey, type BendAngle, type PipeBendMethod, type PipeBendRow, type PipeBendTool } from './pipeBendTool'
 
@@ -130,11 +130,11 @@ describe('Biegefolge: Oberfläche', () => {
     state.bends[1]!.leg = '300'
     const html = renderToStaticMarkup(<PipeBendSequence method={pull} row={r12} markLabel="0°-Marke der Biegeform" initialState={state} />)
     expect(html).toContain('96,0 cm')
-    expect(html).toContain('Bogen 1: Anzeichnung bei 460,0 mm')
-    expect(html).toContain('Bogen 2: Anzeichnung bei 640,0 mm')
-    expect(html).toContain('Rohr vorher nicht drehen')
+    expect(html).toContain('Bogen 1: Markierung bei 46,0 cm')
+    expect(html).toContain('Bogen 2: Markierung bei 64,0 cm')
+    expect(html).toContain('Rohr nicht drehen')
     expect(html).toContain('aria-label="Skizze: fertiges Teil"')
-    expect(html).toContain('aria-label="Skizze: Anzeichnungen auf dem geraden Rohr"')
+    expect(html).toContain('aria-label="Skizze: Markierungen auf dem geraden Rohr"')
   })
 
   it('sagt beim Etagenbogen, dass das Rohr vor dem zweiten Bogen gedreht wird', () => {
@@ -142,8 +142,8 @@ describe('Biegefolge: Oberfläche', () => {
     state.first = '500'
     state.offset = '100'
     const html = renderToStaticMarkup(<PipeBendSequence method={pull} row={r12} markLabel="0°-Marke" initialState={state} />)
-    expect(html).toContain('141,4 mm')
-    expect(html).toContain('um 180° um die eigene Achse drehen')
+    expect(html).toContain('14,1 cm')
+    expect(html).toContain('Rohr vorher um 180° drehen')
   })
 
   it('meldet Geräte ohne Mindermaß', () => {
@@ -212,7 +212,7 @@ describe('Biegefolge räumlich (Phase 2)', () => {
     ]
     const html = renderToStaticMarkup(<PipeBendSequence method={pull} row={r12} markLabel="0°-Marke" initialState={state} />)
     expect(html).toContain('aria-label="Skizze: fertiges Teil im Schrägbild"')
-    expect(html).toContain('vom noch geraden Rohrende aus gesehen im Uhrzeigersinn')
+    expect(html).toContain('um 90° im Uhrzeigersinn drehen, Blick vom noch geraden Rohrende')
     expect(html).toContain('>Rechts herum<')
   })
 })
@@ -403,9 +403,9 @@ describe('Untere Seite an der Biegeform je Bogen', () => {
     state.offset = '100'
     const html = renderToStaticMarkup(<PipeBendSequence method={pull} row={r12} markLabel="0°-Marke" initialState={state} />)
     expect(html.split('data-testid="lower-side"').length - 1).toBe(2)
-    expect(html).toContain('auf die Seite, die beim ersten Bogen unten an der Biegeform liegt')
-    expect(html).toContain('Unten an der Biegeform liegt der Längsstrich.')
-    expect(html).toContain('Unten an der Biegeform liegt die Gegenseite des Längsstrichs.')
+    expect(html).toContain('Längsstrich auf die Seite ziehen, die bei Bogen 1 unten an')
+    expect(html).toContain('Längsstrich liegt unten.')
+    expect(html).toContain('Gegenseite des Längsstrichs liegt unten.')
     expect(html).toContain('Biegeform, diese Seite liegt unten</span>')
   })
 })
@@ -459,8 +459,8 @@ describe('Anzeichnungs-Skizze: gedrehte Querschnitte und Kettenmaß', () => {
       return Number(match[1])
     }
     // Bogen 1: Längsstrich unten an der Biegeform, Bogen 2 (Gegenrichtung): Längsstrich oben
-    expect(dotY(groups[0]!)).toBeCloseTo(104 + 9)
-    expect(dotY(groups[1]!)).toBeCloseTo(104 - 9)
+    expect(dotY(groups[0]!)).toBeCloseTo(116 + 9)
+    expect(dotY(groups[1]!)).toBeCloseTo(116 - 9)
     // Biegeform als Schale außen unten am Ring, nicht als Teil des Rings
     for (const group of groups) expect(group).toMatch(/A 14 14 0 0 1/)
   })
@@ -551,5 +551,56 @@ describe('Schenkel in der Anzeichnungs-Skizze', () => {
     const html = renderToStaticMarkup(<PipeBendSequence method={pull} row={r12} markLabel="x" initialState={state} />)
     const labels = [...html.matchAll(/data-testid="mark-leg"[^>]*>L(\d)</g)].map((match) => match[1])
     expect(labels).toEqual(['1', '2', '3'])
+  })
+})
+
+describe('Beschriftungen frei vom Rohr', () => {
+  const bounds = { width: 400, height: 250 }
+
+  it('setzt eine Beschriftung neben das Rohr statt darauf, auch gegen die bevorzugte Richtung', () => {
+    // waagrechtes Rohr, ein zweites Rohrstück direkt darunter: die Beschriftung muss nach oben
+    const pipe = [{ x: 50, y: 100 }, { x: 350, y: 100 }]
+    const below = [{ x: 50, y: 118 }, { x: 350, y: 118 }]
+    const [at] = placeLabels([{ anchor: { x: 200, y: 100 }, prefer: { x: 0, y: 1 }, width: 16, height: 12 }], [...pipe, ...below.reverse()], [], bounds)
+    expect(at!.y).toBeLessThan(100 - 6 - 6)
+  })
+
+  it('lässt zwei Beschriftungen am selben Anker nicht übereinanderliegen', () => {
+    const pipe = [{ x: 50, y: 100 }, { x: 350, y: 100 }]
+    const request = { anchor: { x: 200, y: 100 }, prefer: { x: 0, y: -1 }, width: 20, height: 12 }
+    const [a, b] = placeLabels([request, request], pipe, [], bounds)
+    const overlapX = Math.abs(a!.x - b!.x) < 20
+    const overlapY = Math.abs(a!.y - b!.y) < 12
+    expect(overlapX && overlapY).toBe(false)
+  })
+})
+
+describe('Ergebnisblock', () => {
+  const state = () => {
+    const value = mmState('free', ['45', '90'])
+    value.first = '500'
+    value.bends = [
+      { angle: '45', turn: 'same', leg: '300', unit: 'mm' },
+      { angle: '90', turn: 'right', leg: '200', unit: 'mm' },
+    ]
+    return value
+  }
+
+  it('fasst Skizze und Zuschnitt in einem Block zusammen, Knöpfe in der Titelzeile', () => {
+    const html = renderToStaticMarkup(<PipeBendSequence method={pull} row={r12} markLabel="x" initialState={state()} />)
+    const block = html.slice(html.indexOf('aria-label="Ergebnis Biegefolge"'))
+    expect(block.indexOf('>Ergebnis</h3>')).toBeGreaterThan(0)
+    for (const label of ['Bezeichnungen ausblenden', 'Versatzdreiecke ausblenden', 'Raster ausblenden']) {
+      expect(block.indexOf(`aria-label="${label}"`)).toBeLessThan(block.indexOf('Skizze: fertiges Teil im Schrägbild'))
+    }
+    expect(block).toContain('Skizze: Markierungen auf dem geraden Rohr')
+    expect(html).toContain('So wird angezeichnet:')
+    expect(html).toContain('+ Bogen hinzufügen')
+    expect(html).not.toContain('Gerechnet wie die Gesamtlänge der Quelle')
+  })
+
+  it('beschriftet beide Teile der Markierungs-Skizze', () => {
+    const html = renderToStaticMarkup(<PipeBendSequence method={pull} row={r12} markLabel="x" initialState={state()} />)
+    expect(html.indexOf('Gerades Rohr, Blick von der Seite')).toBeLessThan(html.indexOf('Querschnitt, Blick vom gemessenen Rohrende'))
   })
 })

@@ -1,7 +1,7 @@
 import { useId, type ReactNode } from 'react'
 import { OptionalTag } from '../../components/OptionalTag'
 import { secondaryButton } from '../../components/buttons'
-import { IsoGridIcon, OffsetTriangleIcon } from '../../components/icons'
+import { IsoGridIcon, LabelIcon, OffsetTriangleIcon } from '../../components/icons'
 import { HeadingWithClear } from '../../components/ClearInputsButton'
 import { fieldBase } from '../../components/surfaces'
 import { useScopedState } from '../../lib/sessionState'
@@ -65,7 +65,6 @@ function toMm(text: string, unit: string): number | undefined {
   return unit === LENGTH_UNIT ? value : math.unit(value, unit).toNumber(LENGTH_UNIT)
 }
 
-const mm = (value: number) => `${formatNumber(value, 1)} mm`
 const cm = (value: number) => `${formatNumber(value / 10, 1)} cm`
 
 type Point = { x: number; y: number }
@@ -85,6 +84,105 @@ export function angleLabelAt(before: Point, point: Point, after: Point, distance
   return { x: point.x + out.x * distance, y: point.y + out.y * distance }
 }
 
+/** Beschriftung, die frei platziert wird: Ankerpunkt, bevorzugte Richtung und Größe der Schrift */
+export interface LabelRequest {
+  anchor: Point
+  /** Bevorzugte Richtung vom Anker aus (Einheitsvektor) */
+  prefer: Point
+  width: number
+  height: number
+}
+
+const segmentDistance = (p: Point, a: Point, b: Point) => {
+  const dx = b.x - a.x
+  const dy = b.y - a.y
+  const t = Math.max(0, Math.min(1, ((p.x - a.x) * dx + (p.y - a.y) * dy) / (dx * dx + dy * dy || 1)))
+  return Math.hypot(p.x - a.x - t * dx, p.y - a.y - t * dy)
+}
+
+/**
+ * Setzt Beschriftungen nacheinander so, dass sie nicht auf dem Rohr, den Nummern oder schon gesetzten Beschriftungen
+ * liegen: um den Anker werden Lagen in 16 Richtungen und mehreren Abständen geprüft. Gewählt wird die mit genug
+ * Freiraum, die am nächsten am Anker und an der bevorzugten Richtung liegt. Liefert die Mittelpunkte
+ */
+export function placeLabels(
+  requests: readonly LabelRequest[],
+  pipe: readonly Point[],
+  badges: readonly Point[],
+  bounds: { width: number; height: number },
+): Point[] {
+  const PIPE_HALF = 6
+  const BADGE = 9
+  const placed: { center: Point; width: number; height: number }[] = []
+  return requests.map((request) => {
+    let best = request.anchor
+    let bestScore = -Infinity
+    for (const distance of [12, 16, 22, 30, 40]) {
+      for (let step = 0; step < 16; step++) {
+        const angle = (step * Math.PI) / 8
+        const dir = { x: Math.cos(angle), y: Math.sin(angle) }
+        const center = { x: request.anchor.x + dir.x * distance, y: request.anchor.y + dir.y * distance }
+        const hw = request.width / 2
+        const hh = request.height / 2
+        const samples = [-1, 0, 1].flatMap((sx) => [-1, 0, 1].map((sy) => ({ x: center.x + sx * hw, y: center.y + sy * hh })))
+        let clear = Infinity
+        for (const sample of samples) {
+          for (let i = 1; i < pipe.length; i++) clear = Math.min(clear, segmentDistance(sample, pipe[i - 1]!, pipe[i]!) - PIPE_HALF)
+          for (const badge of badges) clear = Math.min(clear, Math.hypot(sample.x - badge.x, sample.y - badge.y) - BADGE)
+        }
+        for (const other of placed) {
+          const gapX = Math.abs(center.x - other.center.x) - (hw + other.width / 2)
+          const gapY = Math.abs(center.y - other.center.y) - (hh + other.height / 2)
+          clear = Math.min(clear, Math.max(gapX, gapY))
+        }
+        const inside = center.x - hw >= 2 && center.x + hw <= bounds.width - 2 && center.y - hh >= 2 && center.y + hh <= bounds.height - 2
+        const deviation = 1 - (dir.x * request.prefer.x + dir.y * request.prefer.y)
+        const score = Math.min(clear, 4) * 10 - distance * 0.3 - deviation * 2 - (inside ? 0 : 100)
+        if (score > bestScore) {
+          bestScore = score
+          best = center
+        }
+      }
+    }
+    placed.push({ center: best, width: request.width, height: request.height })
+    return best
+  })
+}
+
+/** Richtung als Einheitsvektor */
+const toward = (from: Point, to: Point): Point => {
+  const len = Math.hypot(to.x - from.x, to.y - from.y) || 1
+  return { x: (to.x - from.x) / len, y: (to.y - from.y) / len }
+}
+
+/** Beschriftungen einer Ergebnis-Skizze: Gradzahl je Bogen, Schenkelname je Schenkel, beide frei vom Rohr */
+export function sketchLabels(
+  corners: readonly Point[],
+  angles: readonly string[],
+  open: boolean,
+  pipe: readonly Point[],
+  bounds: { width: number; height: number },
+): { angles: Point[]; legs: (Point | undefined)[] } {
+  const inner = corners.slice(1, -1)
+  const angleRequests = inner.map((point, index) => ({
+    anchor: point,
+    prefer: toward(point, angleLabelAt(corners[index]!, point, corners[index + 2]!, 1)),
+    width: angles[index]!.length * 6 + 8,
+    height: 11,
+  }))
+  const legIndexes = corners.slice(0, -1).map((_, index) => index).filter((index) => !(open && index === corners.length - 2))
+  const legRequests = legIndexes.map((index) => {
+    const a = corners[index]!
+    const b = corners[index + 1]!
+    const d = toward(a, b)
+    return { anchor: { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 }, prefer: { x: d.y, y: -d.x }, width: 16, height: 12 }
+  })
+  const centers = placeLabels([...angleRequests, ...legRequests], pipe, inner, bounds)
+  const legs: (Point | undefined)[] = corners.slice(0, -1).map(() => undefined)
+  legIndexes.forEach((index, i) => (legs[index] = centers[angleRequests.length + i]))
+  return { angles: centers.slice(0, angleRequests.length), legs }
+}
+
 /** Gradzahl eines Bogens in den Skizzen */
 function AngleLabel({ at, angle }: { at: Point; angle: string }) {
   return (
@@ -99,6 +197,7 @@ function Field({
   label,
   name,
   sketch,
+  solid = false,
   optional = false,
   value,
   unit,
@@ -111,6 +210,8 @@ function Field({
   name?: string
   /** Hilfsskizze: welches Maß gemeint ist */
   sketch: MeasureHintKind
+  /** Feld außerhalb eines Blocks: Hilfsskizze deckend */
+  solid?: boolean
   /** Freiwillige Eingabe: „optional“ rechts in der Beschriftungszeile */
   optional?: boolean
   value: string
@@ -142,7 +243,7 @@ function Field({
         />
         <UnitSelect id={`${id}-unit`} label={`Einheit für ${label}`} units={LENGTH_UNITS} value={unit} onChange={onUnit} />
         <span className="-mt-7 ml-auto self-end">
-          <MeasureHint kind={sketch} />
+          <MeasureHint kind={sketch} solid={solid} />
         </span>
       </div>
     </div>
@@ -419,9 +520,23 @@ export function offsetTriangles(corners: readonly Vec[]): Vec[][] {
  * Schrägbild des fertigen Teils bei räumlich gedrehten Bögen: randlos im Rahmen, isometrisches Raster (abschaltbar),
  * Dimensionskreuz auf einem Rasterknoten, Rohr auf Rasterknoten eingerastet. Nicht maßstäblich
  */
-function SequenceSpaceSketch({ firstLeg, bends, radius, open }: { firstLeg: number; bends: SequenceBend[]; radius: number; open: boolean }) {
-  const [showGrid, setShowGrid] = useScopedState('isoGrid', true)
-  const [showOffsets, setShowOffsets] = useScopedState('offsetTriangles', true)
+function SequenceSpaceSketch({
+  firstLeg,
+  bends,
+  radius,
+  open,
+  showGrid,
+  showOffsets,
+  showLabels,
+}: {
+  firstLeg: number
+  bends: SequenceBend[]
+  radius: number
+  open: boolean
+  showGrid: boolean
+  showOffsets: boolean
+  showLabels: boolean
+}) {
   const known = [firstLeg, ...bends.map((item) => item.leg).filter((leg): leg is number => leg !== undefined)]
   const { corners } = sequencePoints3d(firstLeg, bends, Math.max(...known) * 0.4, radius)
   // Ansicht so drehen, dass kein Schenkel verkürzt oder auf einem anderen liegt
@@ -452,6 +567,7 @@ function SequenceSpaceSketch({ firstLeg, bends, radius, open }: { firstLeg: numb
   const { scale, map } = fit([...path.map((p) => iso(turnView(p, quarter))), ...flatCorners])
   const screen = path.map((p) => map(iso(turnView(p, quarter))))
   const screenCorners = flatCorners.map(map)
+  const labels = sketchLabels(screenCorners, bends.map((item) => item.angle), open, screen, { width, height })
   const triangles = offsetTriangles(snapped).map((triangle) => triangle.map((p) => map(iso(turnView(p, quarter)))))
   const d = screen.map((p, index) => `${index === 0 ? 'M' : 'L'} ${p.x} ${p.y}`).join(' ')
   const end = screen.at(-1)!
@@ -470,37 +586,13 @@ function SequenceSpaceSketch({ firstLeg, bends, radius, open }: { firstLeg: numb
     { x: margin, y: height - margin },
     { x: width - margin, y: height - margin },
     { x: margin, y: margin },
-    { x: width - margin - 70, y: margin + 20 },
+    { x: width - margin, y: margin },
   ].map((spot) => nearestNode(origin, cell, spot, bounds))
   const clearance = (spot: { x: number; y: number }) => Math.min(...screen.map((p) => Math.hypot(p.x - spot.x, p.y - spot.y)))
   const crossAt = spots.reduce((best, spot) => (clearance(spot) > clearance(best) ? spot : best))
 
   return (
     <SketchFrame bleed>
-      <button
-        type="button"
-        aria-pressed={showGrid}
-        aria-label={showGrid ? 'Raster ausblenden' : 'Raster einblenden'}
-        title={showGrid ? 'Raster ausblenden' : 'Raster einblenden'}
-        onClick={() => setShowGrid(!showGrid)}
-        className={`absolute top-2 right-2 inline-flex size-12 items-center justify-center rounded-xl border-2 ${
-          showGrid ? 'border-accent bg-accent text-accent-ink' : 'border-line bg-surface'
-        }`}
-      >
-        <IsoGridIcon className="size-6" />
-      </button>
-      <button
-        type="button"
-        aria-pressed={showOffsets}
-        aria-label={showOffsets ? 'Versatzdreiecke ausblenden' : 'Versatzdreiecke einblenden'}
-        title={showOffsets ? 'Versatzdreiecke ausblenden' : 'Versatzdreiecke einblenden'}
-        onClick={() => setShowOffsets(!showOffsets)}
-        className={`absolute top-2 right-16 inline-flex size-12 items-center justify-center rounded-xl border-2 ${
-          showOffsets ? 'border-accent bg-accent text-accent-ink' : 'border-line bg-surface'
-        }`}
-      >
-        <OffsetTriangleIcon className="size-6" />
-      </button>
       <svg viewBox={`0 0 ${width} ${height}`} role="img" aria-label="Skizze: fertiges Teil im Schrägbild" className="block w-full">
         {showGrid && (
           <g data-testid="iso-grid" stroke="currentColor" strokeOpacity={0.15} strokeWidth={0.75}>
@@ -557,20 +649,35 @@ function SequenceSpaceSketch({ firstLeg, bends, radius, open }: { firstLeg: numb
             <text x={point.x} y={point.y + 4} fontSize={10} fontWeight="bold" textAnchor="middle" fill="var(--color-accent-ink, white)">
               {index + 1}
             </text>
-            <AngleLabel at={angleLabelAt(screenCorners[index]!, point, screenCorners[index + 2]!, 20)} angle={bends[index]!.angle} />
+            {showLabels && <AngleLabel at={labels.angles[index]!} angle={bends[index]!.angle} />}
           </g>
         ))}
-        {screenCorners.slice(0, -1).map((point, index) => {
-          if (open && index === screenCorners.length - 2) return null
-          const next = screenCorners[index + 1]!
+        {labels.legs.map((at, index) => {
+          if (!at || !showLabels) return null
           return (
-            <text key={`l${index}`} x={(point.x + next.x) / 2 + 10} y={(point.y + next.y) / 2 - 6} fontSize={11} fill="currentColor">
+            <text key={`l${index}`} x={at.x} y={at.y + 4} fontSize={11} textAnchor="middle" fill="currentColor">
               L{index + 1}
             </text>
           )
         })}
       </svg>
     </SketchFrame>
+  )
+}
+
+/** Umschalter in der Titelzeile des Ergebnisses: Symbol, gedrückt in Akzentfarbe */
+function ToggleButton({ pressed, onToggle, show, hide, children }: { pressed: boolean; onToggle: () => void; show: string; hide: string; children: ReactNode }) {
+  return (
+    <button
+      type="button"
+      aria-pressed={pressed}
+      aria-label={pressed ? hide : show}
+      title={pressed ? hide : show}
+      onClick={onToggle}
+      className={`inline-flex size-12 items-center justify-center rounded-xl border-2 ${pressed ? 'border-accent bg-accent text-accent-ink' : 'border-line bg-surface'}`}
+    >
+      {children}
+    </button>
   )
 }
 
@@ -584,7 +691,6 @@ function CrossSectionLegend() {
   )
   return (
     <span className="flex flex-col items-center gap-1">
-      <span>Querschnitt, Blick vom gemessenen Rohrende</span>
       <span className="flex flex-wrap justify-center gap-x-5 gap-y-1">
         <span className="inline-flex items-center gap-1.5">
           {swatch(<circle cx={14} cy={5.5} r={2.6} fill={AXIS_COLORS.z} />)}
@@ -670,13 +776,13 @@ function TurnPicker({ name, selected, onSelect }: { name: string; selected: Bend
 export function turnInstruction(turn: BendTurn): string {
   switch (turn) {
     case 'same':
-      return 'Rohr vorher nicht drehen, der Bogen geht in dieselbe Richtung.'
+      return 'Rohr nicht drehen, Bogen in dieselbe Richtung.'
     case 'opposite':
-      return 'Rohr vorher um 180° um die eigene Achse drehen, der Bogen geht zurück.'
+      return 'Rohr vorher um 180° drehen, Bogen geht zurück.'
     case 'right':
-      return 'Rohr vorher um 90° um die eigene Achse drehen, vom noch geraden Rohrende aus gesehen im Uhrzeigersinn. Mit der Skizze vergleichen.'
+      return 'Rohr vorher um 90° im Uhrzeigersinn drehen, Blick vom noch geraden Rohrende. Mit der Skizze vergleichen.'
     case 'left':
-      return 'Rohr vorher um 90° um die eigene Achse drehen, vom noch geraden Rohrende aus gesehen gegen den Uhrzeigersinn. Mit der Skizze vergleichen.'
+      return 'Rohr vorher um 90° gegen den Uhrzeigersinn drehen, Blick vom noch geraden Rohrende. Mit der Skizze vergleichen.'
   }
 }
 
@@ -708,12 +814,15 @@ function SequenceShapeSketch({
   bends,
   radius,
   open,
+  showLabels,
 }: {
   firstLeg: number
   bends: SequenceBend[]
   radius: number
   /** Letzter Schenkel unbekannt: Rohr läuft weiter (Bruchwelle) */
   open: boolean
+  /** Gradzahlen und Schenkelnamen zeigen */
+  showLabels: boolean
 }) {
   const known = [firstLeg, ...bends.map((item) => item.leg).filter((leg): leg is number => leg !== undefined)]
   const tail = Math.max(...known) * 0.4
@@ -750,6 +859,7 @@ function SequenceShapeSketch({
   path += ` L ${end.x} ${end.y}`
   const endLen = Math.hypot(end.x - beforeEnd.x, end.y - beforeEnd.y)
   const endDir = { x: (end.x - beforeEnd.x) / endLen, y: (end.y - beforeEnd.y) / endLen }
+  const labels = sketchLabels(screen, turns.map((turn) => turn.angle), open, screen, { width, height })
 
   return (
     <SketchFrame>
@@ -771,18 +881,13 @@ function SequenceShapeSketch({
           <text x={point.x} y={point.y + 4} fontSize={10} fontWeight="bold" textAnchor="middle" fill="var(--color-accent-ink, white)">
             {index + 1}
           </text>
-          <AngleLabel at={angleLabelAt(screen[index]!, point, screen[index + 2]!, 20)} angle={bends[index]!.angle} />
+          {showLabels && <AngleLabel at={labels.angles[index]!} angle={bends[index]!.angle} />}
         </g>
       ))}
-      {screen.slice(0, -1).map((point, index) => {
-        if (open && index === screen.length - 2) return null
-        const next = screen[index + 1]!
-        const len = Math.hypot(next.x - point.x, next.y - point.y) || 1
-        // Beschriftung links neben dem Schenkel (in Laufrichtung)
-        const nx = (next.y - point.y) / len
-        const ny = -(next.x - point.x) / len
+      {labels.legs.map((at, index) => {
+        if (!at || !showLabels) return null
         return (
-          <text key={`l${index}`} x={(point.x + next.x) / 2 + nx * 14} y={(point.y + next.y) / 2 + ny * 14 + 4} fontSize={11} textAnchor="middle" fill="currentColor">
+          <text key={`l${index}`} x={at.x} y={at.y + 4} fontSize={11} textAnchor="middle" fill="currentColor">
             L{index + 1}
           </text>
         )
@@ -806,7 +911,7 @@ function SequenceMarkSketch({ steps, total }: { steps: SequenceStep[]; total?: n
   const r = 9
   const shell = r + 5
   const dimY = 72
-  const crossY = 104
+  const crossY = 116
   const marker = 'pb-arrow-chain'
   // Querschnitte nicht überlappen lassen: Mindestabstand, sonst nach rechts rücken
   const crossX: number[] = []
@@ -819,8 +924,15 @@ function SequenceMarkSketch({ steps, total }: { steps: SequenceStep[]; total?: n
   const segments = chain.slice(1).map((value, index) => ({ from: chain[index]!, to: value }))
   return (
     <SketchFrame caption={<CrossSectionLegend />}>
-      <svg viewBox="0 0 320 124" role="img" aria-label="Skizze: Anzeichnungen auf dem geraden Rohr" className="mx-auto w-full max-w-md">
+      <svg viewBox="0 0 320 152" role="img" aria-label="Skizze: Markierungen auf dem geraden Rohr" className="mx-auto w-full max-w-md">
         <ArrowMarker id={marker} />
+        <text x={160} y={10} fontSize={9} textAnchor="middle" fill="currentColor" fillOpacity={0.7}>
+          Gerades Rohr, Blick von der Seite
+        </text>
+        <g transform="translate(0 16)">
+        <text x={160} y={95} fontSize={9} textAnchor="middle" fill="currentColor" fillOpacity={0.7}>
+          Querschnitt, Blick vom gemessenen Rohrende
+        </text>
         <line x1={x0} y1={50} x2={x1} y2={50} stroke="currentColor" strokeOpacity={0.25} strokeWidth={12} />
         <line x1={x0} y1={50} x2={x1} y2={50} stroke="currentColor" strokeWidth={1} strokeDasharray={CENTER_LINE_DASH} />
         {total === undefined && <path d={wavePath(x1, 50, 1, 0)} fill="none" stroke="currentColor" strokeWidth={1.5} />}
@@ -886,6 +998,7 @@ function SequenceMarkSketch({ steps, total }: { steps: SequenceStep[]; total?: n
             </g>
           )
         })}
+        </g>
       </svg>
     </SketchFrame>
   )
@@ -933,6 +1046,11 @@ export function PipeBendSequence({
   })
   const firstLeg = toMm(state.first, state.firstUnit)
   const result = firstLeg !== undefined && Number.isFinite(firstLeg) ? sequenceResult(method, row, firstLeg, bends) : undefined
+  const [showGrid, setShowGrid] = useScopedState('isoGrid', true)
+  const [showOffsets, setShowOffsets] = useScopedState('offsetTriangles', true)
+  const [showLabels, setShowLabels] = useScopedState('sketchLabels', true)
+  // Seite an der Biegeform je Bogen, für die Anleitung
+  const sides = result ? lowerSides(result.steps.map((step) => step.turn)) : []
   const lastLeg = bends.at(-1)!.leg
   const pristine = state.first === '' && state.offset === '' && state.bends.every((item) => item.leg === '')
 
@@ -974,6 +1092,7 @@ export function PipeBendSequence({
           label="Rohrende bis Schnittpunkt 1"
           name="Schenkel L1"
           sketch="seqFirst"
+          solid
           value={state.first}
           unit={state.firstUnit}
           onChange={(first) => update({ first })}
@@ -985,6 +1104,7 @@ export function PipeBendSequence({
             label="Mitte bis Mitte quer zur Rohrrichtung"
             name="Versatz"
             sketch="offset"
+            solid
             value={state.offset}
             unit={state.offsetUnit}
             onChange={(offset) => update({ offset })}
@@ -1026,7 +1146,7 @@ export function PipeBendSequence({
             {state.preset === 'offset' && index === 0 ? (
               <p className="mt-3 text-base">
                 Mittelschenkel L2 aus dem Versatz:{' '}
-                <span className="font-bold">{bends[0]!.leg !== undefined ? mm(bends[0]!.leg) : 'Versatz eingeben'}</span>
+                <span className="font-bold">{bends[0]!.leg !== undefined ? cm(bends[0]!.leg) : 'Versatz eingeben'}</span>
                 <span className="block text-sm text-muted">Versatz geteilt durch sin {bends[0]!.angle}° (eigene Rechnung)</span>
               </p>
             ) : (
@@ -1049,27 +1169,47 @@ export function PipeBendSequence({
             className={`${secondaryButton} mt-3 w-full`}
             onClick={() => update({ bends: [...state.bends, bend(state.bends.at(-1)!.angle, 'same')] })}
           >
-            Bogen hinzufügen
+            + Bogen hinzufügen
           </button>
         )}
       </section>
 
-      {firstLeg !== undefined && Number.isFinite(firstLeg) && (
-        <>
-          <h3 className="mt-6 text-lg font-bold">Ergebnis</h3>
-          {isPlanar(bends) ? (
-            <SequenceShapeSketch firstLeg={firstLeg} bends={bends} radius={row.radius ?? row.innerRadius ?? 30} open={lastLeg === undefined} />
-          ) : (
-            <SequenceSpaceSketch firstLeg={firstLeg} bends={bends} radius={row.radius ?? row.innerRadius ?? 30} open={lastLeg === undefined} />
-          )}
-        </>
-      )}
-
       {result && (
-        <article className="mt-6 rounded-2xl border-2 border-accent bg-surface p-4" aria-label="Ergebnis Biegefolge">
+        <article className="mt-10 rounded-2xl border-2 border-accent bg-surface p-4" aria-label="Ergebnis Biegefolge">
+          <div className="flex items-center justify-between gap-2">
+            <h3 className="text-lg font-bold">Ergebnis</h3>
+            <div className="flex gap-2">
+              <ToggleButton pressed={showLabels} onToggle={() => setShowLabels(!showLabels)} show="Bezeichnungen einblenden" hide="Bezeichnungen ausblenden">
+                <LabelIcon className="size-6" />
+              </ToggleButton>
+              {!isPlanar(bends) && (
+                <>
+                  <ToggleButton pressed={showOffsets} onToggle={() => setShowOffsets(!showOffsets)} show="Versatzdreiecke einblenden" hide="Versatzdreiecke ausblenden">
+                    <OffsetTriangleIcon className="size-6" />
+                  </ToggleButton>
+                  <ToggleButton pressed={showGrid} onToggle={() => setShowGrid(!showGrid)} show="Raster einblenden" hide="Raster ausblenden">
+                    <IsoGridIcon className="size-6" />
+                  </ToggleButton>
+                </>
+              )}
+            </div>
+          </div>
+          {isPlanar(bends) ? (
+            <SequenceShapeSketch firstLeg={firstLeg!} bends={bends} radius={row.radius ?? row.innerRadius ?? 30} open={lastLeg === undefined} showLabels={showLabels} />
+          ) : (
+            <SequenceSpaceSketch
+              firstLeg={firstLeg!}
+              bends={bends}
+              radius={row.radius ?? row.innerRadius ?? 30}
+              open={lastLeg === undefined}
+              showGrid={showGrid}
+              showOffsets={showOffsets}
+              showLabels={showLabels}
+            />
+          )}
           {result.total !== undefined && (
             <>
-              <p className="text-sm font-semibold text-muted">Zuschnitt (gerades Rohr)</p>
+              <p className="mt-4 text-lg font-bold">Zuschnitt (gerades Rohr)</p>
               <p className="text-3xl font-bold">{cm(result.total)}</p>
             </>
           )}
@@ -1080,29 +1220,27 @@ export function PipeBendSequence({
           ))}
           {result.steps.length > 0 && (
             <>
-              <h4 className="mt-4 font-bold">So wird angezeichnet</h4>
+              <h4 className="mt-4 font-bold">So wird angezeichnet:</h4>
               <SequenceMarkSketch steps={result.steps} total={result.total} />
-              <ol className="mt-3 list-decimal space-y-2 pl-5 text-base">
-                <li>Vor dem ersten Bogen einen geraden Längsstrich auf das Rohr ziehen, und zwar auf die Seite, die beim ersten Bogen unten an der Biegeform liegt. Alle Maße ab demselben Rohrende messen.</li>
-                {result.steps.map((step) => (
-                  <li key={step.number}>
+              <div className="mt-3 space-y-2 text-base">
+                <p>
+                  <span className="font-bold">Vorbereitung:</span> Längsstrich auf die Seite ziehen, die bei Bogen 1 unten an
+                  der Biegeform liegt. Alle Maße ab demselben Rohrende.
+                </p>
+                {result.steps.map((step, index) => (
+                  <p key={step.number}>
                     <span className="font-bold">
-                      Bogen {step.number}: Anzeichnung bei {mm(step.mark)}
+                      Bogen {step.number}: Markierung bei {cm(step.mark)}
                     </span>
                     , an {markLabel} legen, {step.angle}° biegen.
-                    {step.number > 1 && ` ${turnInstruction(step.turn)}`} {lowerSideText(lowerSides(result.steps.map((item) => item.turn))[step.number - 1]!)}
+                    {step.number > 1 && ` ${turnInstruction(step.turn)}`} {lowerSideText(sides[index]!)}
                     <span className="block text-sm text-muted">
-                      Schnittpunkt {step.number} bei {mm(step.intersection)} minus Rückmaß {mm(step.setback)}
-                      {step.straightBefore !== undefined && `, gerades Rohr davor etwa ${mm(Math.max(0, step.straightBefore))}`}
+                      Schnittpunkt bei {cm(step.intersection)} minus Rückmaß {cm(step.setback)}
+                      {step.straightBefore !== undefined && `, davor etwa ${cm(Math.max(0, step.straightBefore))} gerades Rohr`}
                     </span>
-                  </li>
+                  </p>
                 ))}
-              </ol>
-              <p className="mt-3 text-sm text-muted">
-                Rechnung wie die Gesamtlänge der Quelle (L = L1 + L2 − LM), Bogen für Bogen fortgesetzt. Das gerade Rohr
-                zwischen den Bögen ist aus dem Biegeradius gerechnet (eigene Rechnung). Ob die Biegeform dort Platz hat, vor
-                dem Biegen am Gerät prüfen.
-              </p>
+              </div>
             </>
           )}
         </article>

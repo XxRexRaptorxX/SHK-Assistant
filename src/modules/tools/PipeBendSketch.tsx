@@ -34,8 +34,9 @@ export type MeasureHintKind =
  * Kleine Hilfsskizze neben einem Eingabefeld: Rohr grau, das gemeinte Maß farbig mit Endstrichen. Einzelner Bogen als
  * L-Form, Biegefolge als Etagenbogen (Schenkel, Versatz) bzw. U-Form (Breite)
  */
-export function MeasureHint({ kind }: { kind: MeasureHintKind }) {
-  const pipe = { fill: 'none', stroke: 'currentColor', strokeOpacity: 0.35, strokeWidth: 5, strokeLinejoin: 'round' as const }
+/** solid: deckend statt halbtransparent, für Skizzen ohne eigenen Hintergrund (außerhalb eines Blocks) */
+export function MeasureHint({ kind, solid = false }: { kind: MeasureHintKind; solid?: boolean }) {
+  const pipe = { fill: 'none', stroke: solid ? 'var(--color-muted, currentColor)' : 'currentColor', strokeOpacity: solid ? 1 : 0.35, strokeWidth: 5, strokeLinejoin: 'round' as const }
   const dim = { stroke: 'var(--color-accent, currentColor)', strokeWidth: 2 }
   const tick = (x: number, y: number, horizontal: boolean) =>
     horizontal ? <line x1={x} y1={y - 3} x2={x} y2={y + 3} {...dim} /> : <line x1={x - 3} y1={y} x2={x + 3} y2={y} {...dim} />
