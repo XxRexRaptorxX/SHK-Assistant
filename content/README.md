@@ -742,6 +742,14 @@ Verfahren ohne Rückmaß (REMS „Biegen nach Maß“) die Schenkellänge selbst
 dazu. Beispiel: Rohrbiegen: Anlegemaß. Gerät und Rohr-Ø sind Dropdowns, Geräte nach Hersteller gruppiert. Die Skizze steht
 im Code (`PipeBendSketch` in `PipeBend.tsx`), alle Werte im Inhalt.
 
+Oben schaltet „Ein Bogen“ / „Mehrere Bögen“ um. **Mehrere Bögen** (Biegefolge, `PipeBendSequence.tsx` und
+`pipeBendSequenceCalc.ts`) rechnet Bögen in einer Ebene mit den Werten desselben Geräts: Schenkel von Schnittpunkt zu
+Schnittpunkt der Rohrachsen, je Bogen Winkel und Richtung (gleich oder Gegenrichtung). Vorlagen: Etagenbogen
+(Mittelschenkel = Versatz / sin θ), U-Bogen und frei. Rechnung wie die Gesamtlänge der Quelle, fortgesetzt: Anzeichnung n =
+Schnittpunkt n − LR, Schnittpunkt n+1 = Schnittpunkt n + Schenkel − LM. Nur Tabellenwinkel mit Regel `sum` oder
+`minusReduction` und bekanntem Mindermaß, ohne 180°. Das gerade Rohr zwischen zwei Bögen rechnet das Tool aus R (eigene
+Rechnung) und warnt, wenn keins bleibt. Inhaltsfelder braucht die Biegefolge keine zusätzlichen.
+
 Eigene Geräte legt der Nutzer im Geräte-Dropdown an (`PipeBendEditor.tsx`): Name, Verfahren, Einheit und je Durchmesser
 Biegeradius (optional), Rückmaß und Mindermaß je Winkel. Sie stehen nur im localStorage dieses Browsers
 (`shk-pipe-bend-devices`, siehe `pipeBendDevices.ts`), nicht im Inhalt, und rechnen wie die Geräte aus dem Inhalt.

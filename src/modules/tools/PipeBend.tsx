@@ -8,7 +8,9 @@ import { formatNumber, parseDecimal } from '../../lib/number'
 import { UnitSelect } from '../formulas/Calculator'
 import { alternativeUnits } from '../units/alternatives'
 import { formatAnyUnit } from '../units/labels'
+import { SelectionBar } from './ChoiceLookup'
 import { OptionList } from './FlueTypeLookup'
+import { PipeBendSequence } from './PipeBendSequence'
 import {
   customDeviceKey,
   customMethod,
@@ -43,6 +45,9 @@ import {
 /** Rechen-Einheit aller Längen, wie in der Herstellertabelle */
 const LENGTH_UNIT = 'mm'
 const LENGTH_UNITS = alternativeUnits(LENGTH_UNIT)
+
+/** Ein Bogen (Anlegemaß) oder mehrere Bögen in einer Ebene (Biegefolge) */
+export type PipeBendMode = 'single' | 'sequence'
 
 /** Diese Winkel stehen immer als Knopf da, die übrigen hinter „Weitere“ */
 export const MAIN_ANGLES: readonly BendAngle[] = ['45', '90', '180']
@@ -376,6 +381,7 @@ export function PipeBend({
   initialSecondLeg = '',
   initialUnit = LENGTH_UNIT,
   customDevices: givenCustomDevices,
+  initialMode = 'single',
 }: {
   tool: PipeBendTool
   initialDevice?: string
@@ -387,6 +393,8 @@ export function PipeBend({
   initialWallOffset?: string
   initialSecondLeg?: string
   initialUnit?: string
+  /** Ein Bogen oder Biegefolge */
+  initialMode?: PipeBendMode
   /** Eigene Geräte statt der gespeicherten (Tests) */
   customDevices?: CustomBendDevice[]
 }) {
@@ -406,6 +414,7 @@ export function PipeBend({
   /** Gerät im Editor; isNew: noch nicht gespeichert */
   const [editing, setEditing] = useState<{ device: CustomBendDevice; isNew: boolean } | null>(null)
   const [confirmDelete, setConfirmDelete] = useState(false)
+  const [mode, setMode] = useScopedState<PipeBendMode>('mode', initialMode)
 
   const customDevices = customInputs
     .map((input) => ({ input, device: customToBendDevice(input, methodOf(tool, input)) }))
@@ -471,6 +480,18 @@ export function PipeBend({
 
   return (
     <>
+      <SelectionBar
+        bar={{
+          key: 'mode',
+          name: 'Was wird gebogen?',
+          options: [
+            { key: 'single', label: 'Ein Bogen', note: 'Anlegemaß' },
+            { key: 'sequence', label: 'Mehrere Bögen', note: 'Etagen- und U-Bogen' },
+          ],
+        }}
+        selected={mode}
+        onSelect={(key) => setMode(key as PipeBendMode)}
+      />
       <div className="mt-6">
         <label htmlFor={`${id}-device`} className="block font-semibold">
           Biegegerät
@@ -566,6 +587,10 @@ export function PipeBend({
               </p>
             ))}
           </div>
+          {mode === 'sequence' ? (
+            <PipeBendSequence method={method} row={row} markLabel={method.markLabel} />
+          ) : (
+          <>
           <AnglePicker angles={angles} derived={row.derived} selected={angle} onSelect={setAngle} />
           <OptionList
             name="Gemessen bis"
@@ -639,6 +664,8 @@ export function PipeBend({
               notes={row.notes}
               derivedNote={row.derived.includes(angle) ? baseMethod.derive?.note : undefined}
             />
+          )}
+          </>
           )}
         </>
       )}
