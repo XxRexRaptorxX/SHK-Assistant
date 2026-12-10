@@ -148,6 +148,20 @@ describe('Zusatzeinheiten', () => {
     expect(['poise', 'centipoise', 'stokes', 'centistokes', 'mPa s'].map(formatAnyUnit)).toEqual(['P', 'cP', 'St', 'cSt', 'mPa·s'])
   })
 
+  it('rechnet die Geschwindigkeits-Einheiten um', () => {
+    ensureCustomUnits()
+    // 1 kn = 1852 m/h, 1 fur/ftn = 201,168 m / 14 d
+    expect(convert(1, 'Knoten', 'km/h')).toBeCloseTo(1.852)
+    expect(convert(10, 'm/s', 'Knoten')).toBeCloseTo(19.4384, 3)
+    expect(convert(1, 'm/s', 'FurlongProFortnight')).toBeCloseTo(6012.8848, 3)
+    expect(convert(1, 'dm/s', 'cm/min')).toBeCloseTo(600)
+    expect(convert(1, 'm/h', 'mm/min')).toBeCloseTo(16.6667, 3)
+    expect(convert(6, 'dm/min', 'dm/h')).toBeCloseTo(360)
+    expect(convert(60, 'mi/h', 'km/h')).toBeCloseTo(96.56064)
+    expect(convert(1, 'm/s', 'ft/min')).toBeCloseTo(196.8504, 3)
+    expect(['Knoten', 'FurlongProFortnight'].map(formatAnyUnit)).toEqual(['kn', 'fur/ftn'])
+  })
+
   it('überspringt Entwürfe ohne Definition', () => {
     expect(registerCustomUnits([testUnit({ symbol: 'zzD', definition: '' })])).toEqual([])
     expect(() => math.unit(1, 'zzD')).toThrow()
