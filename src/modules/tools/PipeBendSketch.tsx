@@ -5,7 +5,7 @@ import type { BendAngle, PipeBendReference } from './pipeBendTool'
  * Rahmen um eine Skizze: gut sichtbar wie die übrigen Kästen der Tools (border-2 border-line). bleed: ohne Innenabstand,
  * die Skizze (z. B. das Raster) füllt den Rahmen bis an den Rand
  */
-export function SketchFrame({ children, caption, bleed = false }: { children: ReactNode; caption?: string; bleed?: boolean }) {
+export function SketchFrame({ children, caption, bleed = false }: { children: ReactNode; caption?: ReactNode; bleed?: boolean }) {
   return (
     <figure
       className={`relative mt-4 rounded-2xl border-2 border-line bg-surface break-inside-avoid ${bleed ? 'overflow-hidden' : 'p-3'}`}
@@ -111,7 +111,7 @@ export function MeasureHint({ kind }: { kind: MeasureHintKind }) {
 
 const PIPE = 12 // Rohrdicke in der Skizze
 
-function ArrowMarker({ id }: { id: string }) {
+export function ArrowMarker({ id }: { id: string }) {
   return (
     <defs>
       {/* refX an der Spitze: die Pfeilspitze endet genau auf der Hilfslinie */}

@@ -157,7 +157,7 @@ describe('Rohrbiegen: Anlegemaß', () => {
     expect(rowOf(python, '1 1/4″@590055').radius).toBeUndefined()
     expect(rowOf(python, '63@590060')).toMatchObject({ od: 63, innerRadius: 220, radius: 252 })
     const html = renderToStaticMarkup(
-      <PipeBend tool={tool} initialDevice="remsPython" initialSize="1 1/4″@590055" initialReference="center" initialMeasure="500" />,
+      <PipeBend initialUnit="mm" tool={tool} initialDevice="remsPython" initialSize="1 1/4″@590055" initialReference="center" initialMeasure="500" />,
     )
     expect(html).toContain('500,0 mm')
     expect(html).toContain('Biegeradius innen')
@@ -193,26 +193,26 @@ describe('Rohrbiegen: Anlegemaß', () => {
 
   it('zeigt das passende Biegesegment mit Art.-Nr. unter dem Rohr-Ø und im Ergebnis', () => {
     const html = renderToStaticMarkup(
-      <PipeBend tool={tool} initialDevice="remsSwing" initialSize="22@153200" initialReference="center" initialMeasure="400" />,
+      <PipeBend initialUnit="mm" tool={tool} initialDevice="remsSwing" initialSize="22@153200" initialReference="center" initialMeasure="400" />,
     )
     expect(html).toContain('Biegesegment 22, 18 U, 7/8″ (Art.-Nr. 153200)')
     expect(html).toContain('<dt class="font-semibold">Biegesegment</dt><dd>22, 18 U, 7/8″ (Art.-Nr. 153200)</dd>')
   })
 
   it('zeichnet oben L2 nur bei Verfahren mit Gesamtlänge, sonst das weiterlaufende Rohr mit Bruchwelle', () => {
-    const withTotal = renderToStaticMarkup(<PipeBend tool={tool} initialDevice="robendHw" initialAngle="90" />)
+    const withTotal = renderToStaticMarkup(<PipeBend initialUnit="mm" tool={tool} initialDevice="robendHw" initialAngle="90" />)
     expect(withTotal).toContain('>L2</text>')
     expect(withTotal).not.toContain('data-testid="pipe-continues"')
     expect(withTotal).toContain('refX="8"')
     // REMS Python, Stahlrohr: nur Radius der Innenseite, daher kein Mindermaß und keine Gesamtlänge
-    const withoutTotal = renderToStaticMarkup(<PipeBend tool={tool} initialDevice="remsPython" initialSize="1 1/4″@590055" />)
+    const withoutTotal = renderToStaticMarkup(<PipeBend initialUnit="mm" tool={tool} initialDevice="remsPython" initialSize="1 1/4″@590055" />)
     expect(withoutTotal).not.toContain('>L2</text>')
     expect(withoutTotal).toContain('data-testid="pipe-continues"')
   })
 
   it('zeigt im Ergebnis die Anlege-Skizze mit Anzeichnung, L1, Abzug, Marke und Biegeradius', () => {
     const html = renderToStaticMarkup(
-      <PipeBend tool={tool} initialDevice="robendHw" initialSize="12" initialAngle="90" initialReference="wall" initialMeasure="1200" initialWallOffset="30" />,
+      <PipeBend initialUnit="mm" tool={tool} initialDevice="robendHw" initialSize="12" initialAngle="90" initialReference="wall" initialMeasure="1200" initialWallOffset="30" />,
     )
     expect(html).toContain('So wird angelegt')
     expect(html).toContain('a = 1.130,0 mm</text>')
@@ -222,14 +222,14 @@ describe('Rohrbiegen: Anlegemaß', () => {
     expect(html).toContain('R 38,5 mm</text>')
     // Curvo: Korrekturmaß X statt LR
     const curvo = renderToStaticMarkup(
-      <PipeBend tool={tool} initialDevice="remsCurvo" initialSize="22@581460" initialReference="center" initialMeasure="400" />,
+      <PipeBend initialUnit="mm" tool={tool} initialDevice="remsCurvo" initialSize="22@581460" initialReference="center" initialMeasure="400" />,
     )
     expect(curvo).toContain('L − X = 319,0 mm</text>')
     expect(curvo).toContain('X = 81,0 mm</text>')
   })
 
   it('zeigt Biegegeräte und Durchmesser als Dropdown mit Herstellergruppen und Eintrag für eigene Geräte', () => {
-    const html = renderToStaticMarkup(<PipeBend tool={tool} />)
+    const html = renderToStaticMarkup(<PipeBend initialUnit="mm" tool={tool} />)
     expect(html).toContain('<optgroup label="Rothenberger">')
     expect(html).toContain('<optgroup label="REMS">')
     expect(html).toContain('+ Eigenes Gerät anlegen …')
@@ -364,12 +364,12 @@ describe('Hergeleitete Biegewinkel (doppelt geprüft)', () => {
   })
 
   it('setzt „Eigenes Gerät anlegen“ im Dropdown fett', () => {
-    expect(renderToStaticMarkup(<PipeBend tool={tool} />)).toContain('<option value="__new__" style="font-weight:bold">')
+    expect(renderToStaticMarkup(<PipeBend initialUnit="mm" tool={tool} />)).toContain('<option value="__new__" style="font-weight:bold">')
   })
 
   it('zeigt hergeleitete Winkel mit Hinweis und hergeleitetem Mindermaß', () => {
     const html = renderToStaticMarkup(
-      <PipeBend tool={tool} initialDevice="robendHw" initialSize="12" initialAngle="60" initialReference="center" initialMeasure="1170" />,
+      <PipeBend initialUnit="mm" tool={tool} initialDevice="robendHw" initialSize="12" initialAngle="60" initialReference="center" initialMeasure="1170" />,
     )
     expect(html).toContain('hergeleitet')
     expect(html).toContain('1.148,0 mm') // 1170 − 22
@@ -484,7 +484,7 @@ describe('Eigene Biegegeräte', () => {
 
   it('zeigt eigene Geräte im Dropdown und rechnet damit', () => {
     const html = renderToStaticMarkup(
-      <PipeBend tool={tool} customDevices={[own]} initialDevice="custom:abc" initialSize="18" initialMeasure="300" />,
+      <PipeBend initialUnit="mm" tool={tool} customDevices={[own]} initialDevice="custom:abc" initialSize="18" initialMeasure="300" />,
     )
     expect(html).toContain('<optgroup label="Eigene Geräte">')
     expect(html).toContain('Werkstattbieger')
@@ -498,7 +498,7 @@ describe('Eigene Biegegeräte', () => {
 describe('Rohrbiegen: Anzeige', () => {
   it('zeigt Ergebnis, Anleitung, Gesamtlänge und Quelle', () => {
     const html = renderToStaticMarkup(
-      <PipeBend tool={tool} initialDevice="robendHw" initialSize="12" initialAngle="90" initialReference="wall" initialMeasure="1200" initialWallOffset="30" initialSecondLeg="200" />,
+      <PipeBend initialUnit="mm" tool={tool} initialDevice="robendHw" initialSize="12" initialAngle="90" initialReference="wall" initialMeasure="1200" initialWallOffset="30" initialSecondLeg="200" />,
     )
     expect(html).toContain('1.130,0 mm')
     expect(html).toContain('0°-Marke')
@@ -518,7 +518,7 @@ describe('Rohrbiegen: Anzeige', () => {
 
   it('warnt, wenn der Schenkel kürzer als das Rückmaß ist', () => {
     const html = renderToStaticMarkup(
-      <PipeBend tool={tool} initialDevice="robendHw" initialSize="12" initialAngle="90" initialReference="center" initialMeasure="30" />,
+      <PipeBend initialUnit="mm" tool={tool} initialDevice="robendHw" initialSize="12" initialAngle="90" initialReference="center" initialMeasure="30" />,
     )
     expect(html).toContain('kürzer als das Rückmaß')
   })

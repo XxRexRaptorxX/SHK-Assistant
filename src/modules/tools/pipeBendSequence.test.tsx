@@ -2,9 +2,15 @@ import { renderToStaticMarkup } from 'react-dom/server'
 import { describe, expect, it } from 'vitest'
 import { PipeBend } from './PipeBend'
 import { CENTER_LINE_DASH } from './PipeBendSketch'
-import { bestView, crossDirections, isoGrid, nearestNode, presetState, PipeBendSequence, sequencePoints, sequencePoints3d, snapCorners, viewScore } from './PipeBendSequence'
-import { offsetLeg, sequenceAngles, sequenceResult, tangentLength, type SequenceBend } from './pipeBendSequenceCalc'
+import { angleLabelAt, AXIS_COLORS, bestView, DEFAULT_LENGTH_UNIT, crossDirections, isoGrid, nearestNode, offsetTriangles, presetState, PipeBendSequence, sequencePoints, sequencePoints3d, snapCorners, viewScore } from './PipeBendSequence'
+import { lowerSides, offsetLeg, sequenceAngles, sequenceResult, tangentLength, type SequenceBend } from './pipeBendSequenceCalc'
 import { methodOf, rowKey, type BendAngle, type PipeBendMethod, type PipeBendRow, type PipeBendTool } from './pipeBendTool'
+
+/** Vorlage mit mm in allen Längenfeldern: die Referenzwerte der Tests sind in mm */
+const mmState = (...args: Parameters<typeof presetState>) => {
+  const state = presetState(...args)
+  return { ...state, firstUnit: 'mm', offsetUnit: 'mm', bends: state.bends.map((item) => ({ ...item, unit: 'mm' })) }
+}
 import { isPipeBendTool } from './schema'
 import { toolEntries } from './tools'
 
@@ -110,20 +116,20 @@ describe('Biegefolge: Rechnung', () => {
 
 describe('Biegefolge: Oberfläche', () => {
   it('schaltet zwischen einem Bogen und mehreren Bögen um', () => {
-    const html = renderToStaticMarkup(<PipeBend tool={tool} initialMode="sequence" initialDevice="robendHw" initialSize="12" />)
+    const html = renderToStaticMarkup(<PipeBend initialUnit="mm" tool={tool} initialMode="sequence" initialDevice="robendHw" initialSize="12" />)
     expect(html).toContain('Mehrere Bögen')
     expect(html).toContain('Etagenbogen')
-    expect(html).toContain('Versatz, Mitte bis Mitte')
+    expect(html).toContain('Mitte bis Mitte quer zur Rohrrichtung')
     expect(html).not.toContain('Gemessen bis')
   })
 
   it('zeigt Anleitung, Zuschnitt und Skizzen für einen U-Bogen', () => {
-    const state = presetState('u', ['45', '90'])
+    const state = mmState('u', ['45', '90'])
     state.first = '500'
     state.bends[0]!.leg = '200'
     state.bends[1]!.leg = '300'
     const html = renderToStaticMarkup(<PipeBendSequence method={pull} row={r12} markLabel="0°-Marke der Biegeform" initialState={state} />)
-    expect(html).toContain('960,0 mm')
+    expect(html).toContain('96,0 cm')
     expect(html).toContain('Bogen 1: Anzeichnung bei 460,0 mm')
     expect(html).toContain('Bogen 2: Anzeichnung bei 640,0 mm')
     expect(html).toContain('Rohr vorher nicht drehen')
@@ -132,7 +138,7 @@ describe('Biegefolge: Oberfläche', () => {
   })
 
   it('sagt beim Etagenbogen, dass das Rohr vor dem zweiten Bogen gedreht wird', () => {
-    const state = presetState('offset', ['45', '90'])
+    const state = mmState('offset', ['45', '90'])
     state.first = '500'
     state.offset = '100'
     const html = renderToStaticMarkup(<PipeBendSequence method={pull} row={r12} markLabel="0°-Marke" initialState={state} />)
@@ -198,7 +204,7 @@ describe('Biegefolge räumlich (Phase 2)', () => {
   })
 
   it('zeigt bei räumlicher Drehung das Schrägbild und die Anleitung zum Drehen', () => {
-    const state = presetState('free', ['45', '90'])
+    const state = mmState('free', ['45', '90'])
     state.first = '500'
     state.bends = [
       { angle: '90', turn: 'same', leg: '300', unit: 'mm' },
@@ -207,14 +213,14 @@ describe('Biegefolge räumlich (Phase 2)', () => {
     const html = renderToStaticMarkup(<PipeBendSequence method={pull} row={r12} markLabel="0°-Marke" initialState={state} />)
     expect(html).toContain('aria-label="Skizze: fertiges Teil im Schrägbild"')
     expect(html).toContain('vom noch geraden Rohrende aus gesehen im Uhrzeigersinn')
-    expect(html).toContain('90° rechts herum')
+    expect(html).toContain('>Rechts herum<')
   })
 })
 
 describe('Skizzen: Rahmen, Raster, Hilfsskizzen', () => {
   it('rahmt alle Rohrskizzen ein wie die Abbildungen der anderen Tools', () => {
     const html = renderToStaticMarkup(
-      <PipeBend tool={tool} initialDevice="robendHw" initialSize="12" initialAngle="90" initialReference="center" initialMeasure="1170" />,
+      <PipeBend initialUnit="mm" tool={tool} initialDevice="robendHw" initialSize="12" initialAngle="90" initialReference="center" initialMeasure="1170" />,
     )
     const frames = html.match(/<figure class="relative mt-4 rounded-2xl border-2 border-line bg-surface break-inside-avoid p-3">/g) ?? []
     // So wird gemessen und So wird angelegt
@@ -222,7 +228,7 @@ describe('Skizzen: Rahmen, Raster, Hilfsskizzen', () => {
   })
 
   it('legt im Schrägbild ein isometrisches Raster randlos in den Rahmen, mit Knopf zum Ausblenden', () => {
-    const state = presetState('free', ['45', '90'])
+    const state = mmState('free', ['45', '90'])
     state.first = '500'
     state.bends = [
       { angle: '90', turn: 'same', leg: '300', unit: 'mm' },
@@ -253,10 +259,10 @@ describe('Skizzen: Rahmen, Raster, Hilfsskizzen', () => {
   })
 
   it('zeigt an jedem Maßfeld eine Hilfsskizze', () => {
-    const single = renderToStaticMarkup(<PipeBend tool={tool} initialDevice="robendHw" initialSize="12" initialAngle="90" initialReference="wall" />)
+    const single = renderToStaticMarkup(<PipeBend initialUnit="mm" tool={tool} initialDevice="robendHw" initialSize="12" initialAngle="90" initialReference="wall" />)
     // LW, AW und L2
     expect(single.split('class="h-[4.5rem] w-24 shrink-0"').length - 1).toBe(3)
-    const offset = renderToStaticMarkup(<PipeBendSequence method={pull} row={r12} markLabel="x" initialState={presetState('offset', ['45', '90'])} />)
+    const offset = renderToStaticMarkup(<PipeBendSequence method={pull} row={r12} markLabel="x" initialState={mmState('offset', ['45', '90'])} />)
     // L1, Versatz, letzter Schenkel
     expect(offset.split('class="h-[4.5rem] w-24 shrink-0"').length - 1).toBe(3)
   })
@@ -264,7 +270,7 @@ describe('Skizzen: Rahmen, Raster, Hilfsskizzen', () => {
 
 describe('Skizze: Messpunkt an der Kante, Linienarten', () => {
   const sketch = (reference: string) =>
-    renderToStaticMarkup(<PipeBend tool={tool} initialDevice="robendHw" initialSize="12" initialAngle="90" initialReference={reference} />)
+    renderToStaticMarkup(<PipeBend initialUnit="mm" tool={tool} initialDevice="robendHw" initialSize="12" initialAngle="90" initialReference={reference} />)
 
   it('setzt den Messpunkt bei Außen- und Innenkante auf die Kante des zweiten Schenkels, nicht auf die Achse', () => {
     // Achsen bei x = 96 und y = 86, Rohr 12 dick: Schnitt der Außenkanten (90 | 80), der Innenkanten (102 | 92)
@@ -307,7 +313,7 @@ describe('Schrägbild: Ansicht und Kompass', () => {
   })
 
   it('zeigt ein Dimensionskreuz mit den Orientierungen L, R, V, H, O, U', () => {
-    const state = presetState('free', ['45', '90'])
+    const state = mmState('free', ['45', '90'])
     state.first = '500'
     state.bends = [
       { angle: '45', turn: 'same', leg: '300', unit: 'mm' },
@@ -380,5 +386,170 @@ describe('Dimensionskreuz: ganz im Bild, farbig', () => {
     expect(colors.O).toBe(colors.U)
     expect(colors.V).toBe(colors.H)
     expect(new Set([colors.R, colors.O, colors.V]).size).toBe(3)
+  })
+})
+
+describe('Untere Seite an der Biegeform je Bogen', () => {
+  it('addiert die Drehungen relativ zum Längsstrich auf der Innenseite des ersten Bogens', () => {
+    expect(lowerSides(['same', 'same', 'opposite', 'right', 'right', 'left'])).toEqual([0, 0, 180, 270, 0, 270])
+    // U-Bogen: beide Bögen mit dem Längsstrich unten, Etagenbogen: zweiter mit der Gegenseite unten
+    expect(lowerSides(['same', 'same'])).toEqual([0, 0])
+    expect(lowerSides(['same', 'opposite'])).toEqual([0, 180])
+  })
+
+  it('zeigt je Anzeichnung einen Querschnitt und nennt die untere Seite in der Anleitung', () => {
+    const state = mmState('offset', ['45', '90'])
+    state.first = '500'
+    state.offset = '100'
+    const html = renderToStaticMarkup(<PipeBendSequence method={pull} row={r12} markLabel="0°-Marke" initialState={state} />)
+    expect(html.split('data-testid="lower-side"').length - 1).toBe(2)
+    expect(html).toContain('auf die Seite, die beim ersten Bogen unten an der Biegeform liegt')
+    expect(html).toContain('Unten an der Biegeform liegt der Längsstrich.')
+    expect(html).toContain('Unten an der Biegeform liegt die Gegenseite des Längsstrichs.')
+    expect(html).toContain('Biegeform, diese Seite liegt unten</span>')
+  })
+})
+
+describe('Richtungskacheln und Anzeichnungs-Skizze', () => {
+  const freeState = () => {
+    const state = mmState('free', ['45', '90'])
+    state.first = '500'
+    state.bends = [
+      { angle: '90', turn: 'same', leg: '300', unit: 'mm' },
+      { angle: '90', turn: 'opposite', leg: '200', unit: 'mm' },
+    ]
+    return state
+  }
+
+  it('ordnet die Richtungen 2 × 2 an: gleich und gegen oben, links und rechts herum unten, je mit Hilfsgrafik', () => {
+    const html = renderToStaticMarkup(<PipeBendSequence method={pull} row={r12} markLabel="x" initialState={freeState()} />)
+    const order = ['Gleiche Richtung', 'Gegenrichtung', 'Links herum', 'Rechts herum'].map((label) => html.indexOf(`>${label}<`))
+    expect(order.every((index) => index > 0)).toBe(true)
+    expect([...order].sort((a, b) => a - b)).toEqual(order)
+    expect(html).toContain('grid grid-cols-2 gap-2')
+    expect(html.split('class="h-12 w-12 shrink-0"').length - 1).toBe(4)
+  })
+
+  it('zeichnet den Längsstrich blau, ohne Verbindungslinien, Querschnitte mit grauer Rohrwand, Überschrift Ergebnis', () => {
+    const html = renderToStaticMarkup(<PipeBendSequence method={pull} row={r12} markLabel="x" initialState={freeState()} />)
+    expect(html).toContain('>Ergebnis</h3>')
+    expect(html).not.toContain('Fertiges Teil')
+    expect(html).toContain(`stroke="${AXIS_COLORS.z}" stroke-width="2"`)
+    expect(html).toContain('Längsstrich</span>')
+    // keine weiße Kontur mehr, keine gelbe Markierung auf dem Längsstrich am Rohr
+    expect(html).not.toContain('stroke-width="1.5"/><path d="M')
+    // je Querschnitt ein grauer Ring (Rohrwand)
+    expect(html.split('stroke-opacity="0.4" stroke-width="5"').length - 1).toBe(2)
+  })
+})
+
+describe('Anzeichnungs-Skizze: gedrehte Querschnitte und Kettenmaß', () => {
+  const offset = () => {
+    const state = mmState('offset', ['45', '90'])
+    state.first = '500'
+    state.offset = '100'
+    return state
+  }
+
+  it('dreht den Querschnitt so, dass die Biegeform immer unten liegt und der Längsstrich mitwandert', () => {
+    const html = renderToStaticMarkup(<PipeBendSequence method={pull} row={r12} markLabel="x" initialState={offset()} />)
+    const groups = html.split('data-testid="lower-side"').slice(1)
+    const dotY = (group: string) => {
+      const match = [...group.matchAll(/<circle cx="[^"]+" cy="([^"]+)" r="2.6"/g)][0]!
+      return Number(match[1])
+    }
+    // Bogen 1: Längsstrich unten an der Biegeform, Bogen 2 (Gegenrichtung): Längsstrich oben
+    expect(dotY(groups[0]!)).toBeCloseTo(104 + 9)
+    expect(dotY(groups[1]!)).toBeCloseTo(104 - 9)
+    // Biegeform als Schale außen unten am Ring, nicht als Teil des Rings
+    for (const group of groups) expect(group).toMatch(/A 14 14 0 0 1/)
+  })
+
+  it('bemaßt die Abstände vom Rohrende und zwischen den Anzeichnungen', () => {
+    const html = renderToStaticMarkup(<PipeBendSequence method={pull} row={r12} markLabel="x" initialState={offset()} />)
+    expect(html).toContain('data-testid="mark-chain"')
+    // Rohrende bis 1 und 1 bis 2, ohne letzten Schenkel ist das andere Rohrende offen
+    expect(html.split('data-testid="chain-segment"').length - 1).toBe(2)
+  })
+})
+
+describe('Versatzdreiecke', () => {
+  it('liefert kein Dreieck für achsparallele Schenkel, eins für schräg in einer Ebene, zwei für schräg im Raum', () => {
+    const o = { x: 0, y: 0, z: 0 }
+    expect(offsetTriangles([o, { x: 100, y: 0, z: 0 }])).toEqual([])
+    expect(offsetTriangles([o, { x: 50, y: 50, z: 0 }])).toEqual([[o, { x: 50, y: 0, z: 0 }, { x: 50, y: 50, z: 0 }]])
+    const space = offsetTriangles([o, { x: 30, y: 40, z: 20 }])
+    expect(space).toEqual([
+      [o, { x: 30, y: 0, z: 0 }, { x: 30, y: 0, z: 20 }],
+      [o, { x: 30, y: 0, z: 20 }, { x: 30, y: 40, z: 20 }],
+    ])
+  })
+
+  it('sind standardmäßig eingeblendet, der Knopf blendet sie aus', () => {
+    const state = mmState('free', ['45', '90'])
+    state.first = '500'
+    state.bends = [
+      { angle: '45', turn: 'same', leg: '300', unit: 'mm' },
+      { angle: '90', turn: 'right', leg: '200', unit: 'mm' },
+    ]
+    const html = renderToStaticMarkup(<PipeBendSequence method={pull} row={r12} markLabel="x" initialState={state} />)
+    expect(html).toContain('aria-label="Versatzdreiecke ausblenden"')
+    expect(html).toContain('data-testid="offset-triangles"')
+  })
+})
+
+describe('Standardeinheit', () => {
+  it('stellt alle Längenfelder auf cm, intern wird in mm gerechnet', () => {
+    const state = presetState('free', ['45', '90'])
+    expect(state.firstUnit).toBe('cm')
+    expect(state.offsetUnit).toBe('cm')
+    expect(state.bends.every((item) => item.unit === 'cm')).toBe(true)
+    expect(DEFAULT_LENGTH_UNIT).toBe('cm')
+  })
+})
+
+describe('Gradzahlen, Zuschnitt in cm und zweizeilige Beschriftungen', () => {
+  const uState = () => {
+    const state = mmState('u', ['45', '90'])
+    state.first = '500'
+    state.bends = state.bends.map((item, index) => ({ ...item, leg: index === 0 ? '200' : '300' }))
+    return state
+  }
+
+  it('legt die Gradzahl außen an den Knick, gegenüber der Winkelhalbierenden', () => {
+    // Schenkel nach links und nach unten: außen liegt rechts oben
+    const at = angleLabelAt({ x: -10, y: 0 }, { x: 0, y: 0 }, { x: 0, y: 10 }, 20)
+    expect(at.x).toBeCloseTo(20 / Math.SQRT2)
+    expect(at.y).toBeCloseTo(-20 / Math.SQRT2)
+  })
+
+  it('zeigt die Gradzahl in der Ergebnis-Skizze und in der Anzeichnungs-Skizze', () => {
+    const html = renderToStaticMarkup(<PipeBendSequence method={pull} row={r12} markLabel="x" initialState={uState()} />)
+    // zwei Bögen, je in beiden Skizzen
+    expect(html.split('data-testid="bend-angle"').length - 1).toBe(4)
+    expect(html).toContain('90°</text>')
+  })
+
+  it('nennt den Zuschnitt nur in cm mit einer Nachkommastelle', () => {
+    const html = renderToStaticMarkup(<PipeBendSequence method={pull} row={r12} markLabel="x" initialState={uState()} />)
+    expect(html).toMatch(/text-3xl font-bold">[\d.]+,\d cm<\/p>/)
+    expect(html).not.toMatch(/text-3xl font-bold">[^<]+<\/p><p class="text-base text-muted">= /)
+  })
+
+  it('schreibt die Strecke als Überschrift und den Namen des Maßes klein und grau darunter', () => {
+    const html = renderToStaticMarkup(<PipeBendSequence method={pull} row={r12} markLabel="x" initialState={uState()} />)
+    expect(html).toContain('<span class="block">Rohrende bis Schnittpunkt 1</span><span class="block text-sm font-normal text-muted">Schenkel L1</span>')
+    expect(html).toContain('<span class="block">Mitte bis Mitte</span><span class="block text-sm font-normal text-muted">Breite L2</span>')
+  })
+})
+
+describe('Schenkel in der Anzeichnungs-Skizze', () => {
+  it('beschriftet L1 bis Ln mittig zwischen den Schnittpunkten auf dem geraden Rohr', () => {
+    const state = mmState('offset', ['45', '90'])
+    state.first = '500'
+    state.offset = '100'
+    const html = renderToStaticMarkup(<PipeBendSequence method={pull} row={r12} markLabel="x" initialState={state} />)
+    const labels = [...html.matchAll(/data-testid="mark-leg"[^>]*>L(\d)</g)].map((match) => match[1])
+    expect(labels).toEqual(['1', '2', '3'])
   })
 })

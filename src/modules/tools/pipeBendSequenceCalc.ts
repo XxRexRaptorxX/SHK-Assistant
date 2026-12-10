@@ -129,3 +129,30 @@ export function sequenceResult(
 
 /** Mittelschenkel eines Etagenbogens aus dem Versatz (Mitte bis Mitte, quer zur Rohrrichtung): Versatz / sin θ */
 export const offsetLeg = (offset: number, angle: BendAngle) => offset / Math.sin((Number(angle) * Math.PI) / 180)
+
+/**
+ * Seite des Rohrs, die beim Biegen unten an der Biegeform liegt (Innenseite des Bogens), je Bogen in Grad relativ zum
+ * Längsstrich. Der Längsstrich wird vor dem ersten Bogen auf dessen Innenseite gezogen (0°). Jede Drehung der Biegeebene
+ * addiert sich, gemessen vom gemessenen Rohrende in Rohrrichtung gesehen im Uhrzeigersinn
+ */
+export function lowerSides(turns: readonly BendTurn[]): number[] {
+  let side = 0
+  return turns.map((turn, index) => {
+    if (index > 0) side = (side + TURN_DEGREES[turn]) % 360
+    return side
+  })
+}
+
+/** Satz für die Anleitung: welche Seite unten an der Biegeform liegt */
+export function lowerSideText(side: number): string {
+  switch (side) {
+    case 0:
+      return 'Unten an der Biegeform liegt der Längsstrich.'
+    case 180:
+      return 'Unten an der Biegeform liegt die Gegenseite des Längsstrichs.'
+    case 90:
+      return 'Unten an der Biegeform liegt die Seite 90° im Uhrzeigersinn neben dem Längsstrich, vom gemessenen Rohrende aus gesehen.'
+    default:
+      return 'Unten an der Biegeform liegt die Seite 90° gegen den Uhrzeigersinn neben dem Längsstrich, vom gemessenen Rohrende aus gesehen.'
+  }
+}

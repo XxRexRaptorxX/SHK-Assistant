@@ -46,6 +46,8 @@ import {
 /** Rechen-Einheit aller Längen, wie in der Herstellertabelle */
 const LENGTH_UNIT = 'mm'
 const LENGTH_UNITS = alternativeUnits(LENGTH_UNIT)
+/** Voreingestellte Einheit der Längenfelder, gerechnet wird intern in mm */
+export const DEFAULT_LENGTH_UNIT = 'cm'
 
 /** Ein Bogen (Anlegemaß) oder mehrere Bögen in einer Ebene (Biegefolge) */
 export type PipeBendMode = 'single' | 'sequence'
@@ -402,7 +404,7 @@ export function PipeBend({
   initialMeasure = '',
   initialWallOffset = '',
   initialSecondLeg = '',
-  initialUnit = LENGTH_UNIT,
+  initialUnit = DEFAULT_LENGTH_UNIT,
   customDevices: givenCustomDevices,
   initialMode = 'single',
 }: {

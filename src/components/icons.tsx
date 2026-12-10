@@ -376,3 +376,13 @@ export function IsoGridIcon(props: IconProps) {
     </Icon>
   )
 }
+
+/** Versatzdreieck: rechtwinkliges Dreieck mit Schraffur */
+export function OffsetTriangleIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="M4 20h16L4 6Z" />
+      <path d="M8 20V9.5M12 20v-7M16 20v-3.5" strokeWidth={1.25} />
+    </Icon>
+  )
+}
