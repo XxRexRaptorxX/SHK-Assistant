@@ -48,6 +48,8 @@ const pressure: ConverterEntry = {
   names: { bar: 'Bar', mbar: 'Millibar', Pa: 'Pascal' },
   columns: [],
   rows: [],
+  converters: [],
+  formulas: [],
   tools: [],
 }
 
@@ -58,7 +60,7 @@ function shownResult(html: string): string {
   return `${value} ${unit}`
 }
 
-const blank = { units: [], factors: [], from: '', to: '', names: {}, columns: [], rows: [], tools: [] }
+const blank = { units: [], factors: [], from: '', to: '', names: {}, columns: [], rows: [], converters: [], formulas: [], tools: [] }
 
 /** Prüfung ohne die Namens-Vollständigkeit (für Tests, die andere Felder variieren) */
 const checkWithoutNames = (entry: ConverterEntry) => checkConverter(entry).filter((issue) => !issue.startsWith('names:'))

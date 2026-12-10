@@ -1032,6 +1032,14 @@ zwei Einheiten müssen übrig bleiben.
 Namen, z. B. `{ "hl": "Hektoliter" }`. Die App zeigt ihn grau hinter der Einheit (abschaltbar in den
 Einstellungen). Der Build bricht ab, wenn ein Name fehlt oder zu keiner Einheit gehört.
 
+**Verwandte Umrechner, Formeln und Tools** stehen unten auf jeder Umrechner-Seite. Die Seite findet sie selbst über das
+Lexikon: Begriffe, die den Umrechner unter `converters` nennen (z. B. „Dichte“, „Pascal“), liefern ihre `formulas`, `tools`
+und weiteren `converters`. Weitere Umrechner kommen von deren Begriffen unter `related` (eine Stufe weit, z. B. Dichte →
+Massenstrom). Was öfter vorkommt, steht weiter oben. Angezeigt werden höchstens 4 Umrechner, 6 Formeln und 4 Tools.
+Fehlt etwas, am besten die Verknüpfung im Lexikon ergänzen. Für Verweise, die dort nicht passen, gibt es im Umrechner selbst
+die optionalen Listen `converters`, `formulas` und `tools` (IDs, z. B. `"tools": ["tool.oelduese"]`). Sie stehen vor den
+gefundenen und werden nicht gekürzt.
+
 Für Temperaturen `degC`, `K`, `degF`, `degR` (Rankine, angezeigt als °Ra) und die Zusatzeinheit `gradRe`
 (Réaumur) verwenden. Die Nullpunkt-Verschiebung rechnet mathjs selbst.
 In `units` dürfen Zusatzeinheiten stehen, die in `content/units` noch ohne Definition angekündigt
