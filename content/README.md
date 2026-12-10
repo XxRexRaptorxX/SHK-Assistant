@@ -17,6 +17,12 @@ Pflichtfelder jedes Eintrags:
 Der Build bricht ab bei fehlenden oder unbekannten Feldern, doppelten IDs,
 falschem Präfix, Verweisen auf nicht vorhandene IDs und unregistrierten Ordnern.
 
+**Brüche:** Die App zeigt Brüche je nach Einstellung als Bruchzeichen („½″“, Standard) oder mit
+Schrägstrich („1/2″“). Mit Schrägstrich werden nur Zollmaße (Zoll-Zeichen `″`, `"` oder „Zoll“
+dahinter) und Gewinde (`R`, `Rp`, `Rc`, `G` davor) erkannt, damit „75/65/20 °C“ oder „Kontakt 3/14“
+unverändert bleiben. Anteile ohne Zoll-Zeichen deshalb mit Bruchzeichen schreiben, z. B. „¼ Jahr“.
+Gemischte Zahlen mit Leerzeichen: „1 ¼“ bzw. „1 1/4″“.
+
 ## Formeln (`formulas/`, Präfix `formula.`)
 
 | Feld          | Inhalt                                                                 |

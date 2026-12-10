@@ -1,3 +1,4 @@
+import { useLayoutEffect } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router'
 import { CompanyLogoLink } from '../components/CompanyLogo'
 import { HomeIcon } from '../components/icons'
@@ -7,7 +8,9 @@ import { isInternalEdition } from '../config/edition'
 import { ShakeToReport } from '../feedback/ShakeToReport'
 import { useFavoriteIds } from '../favorites/favoritesStore'
 import { DisclaimerGate } from '../modules/legal/DisclaimerDialog'
+import { observeFractionNotation } from '../lib/fractionNotation'
 import { InstallHint } from '../settings/InstallHint'
+import { useSettings } from '../settings/settings'
 import { useApplyTheme } from '../theme/useTheme'
 import { modules, visibleBottomNavModules, type AppModule } from './modules'
 import { ScrollMemory } from './ScrollMemory'
@@ -111,8 +114,15 @@ function BottomNav() {
   )
 }
 
+/** Brüche überall in der gewählten Schreibweise („½″“ oder „1/2″“), auch in Dialogen außerhalb des Layouts */
+function useFractionNotation() {
+  const { fractionStyle } = useSettings()
+  useLayoutEffect(() => observeFractionNotation(document.body, fractionStyle), [fractionStyle])
+}
+
 export function Layout() {
   useApplyTheme()
+  useFractionNotation()
   return (
     <div className="flex min-h-dvh flex-col">
       <ScrollMemory />

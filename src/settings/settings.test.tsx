@@ -14,6 +14,21 @@ describe('Einstellungen', () => {
     expect(parseSettings('{"hideRareUnits":true}')).toEqual({ ...DEFAULT_SETTINGS, hideRareUnits: true })
     expect(parseSettings('{"showUnitNames":false}')).toEqual({ ...DEFAULT_SETTINGS, showUnitNames: false })
     expect(parseSettings('{"shakeToReport":false}')).toEqual({ ...DEFAULT_SETTINGS, shakeToReport: false })
+    expect(parseSettings('{"fractionStyle":"ascii"}')).toEqual({ ...DEFAULT_SETTINGS, fractionStyle: 'ascii' })
+    expect(parseSettings('{"fractionStyle":"quer"}')).toEqual(DEFAULT_SETTINGS)
+  })
+
+  it('schreibt Brüche standardmäßig mit Bruchzeichen und bietet beide Schreibweisen an', () => {
+    expect(DEFAULT_SETTINGS.fractionStyle).toBe('unicode')
+    const html = renderToStaticMarkup(
+      <MemoryRouter>
+        <SettingsPage />
+      </MemoryRouter>,
+    )
+    expect(html).toContain('aria-label="Brüche schreiben als"')
+    expect(html).toContain('data-keep-fractions')
+    expect(html).toContain('½″')
+    expect(html).toContain('1/2″')
   })
 
   it('blendet unübliche Einheiten standardmäßig nicht aus und zeigt Einheitennamen', () => {
@@ -62,8 +77,15 @@ describe('Einstellungen-Seite', () => {
   })
 
   it('bietet System, Hell und Dunkel zur Auswahl', () => {
-    expect(html.match(/role="radio"/g)).toHaveLength(3)
-    expect(html).toMatch(/role="radio" aria-checked="true"[^>]*>(?:(?!<\/button>).)*System<\/button>/) // System ist vorgewählt
+    const themeChoice = html.split('aria-label="Darstellung"')[1]!.split('</div>')[0]!
+    expect(themeChoice.match(/role="radio"/g)).toHaveLength(3)
+    expect(themeChoice).toMatch(/role="radio" aria-checked="true"[^>]*>(?:(?!<\/button>).)*System<\/button>/) // System ist vorgewählt
+  })
+
+  it('wählt bei den Brüchen das Bruchzeichen vor', () => {
+    const fractionChoice = html.split('aria-label="Brüche schreiben als"')[1]!.split('</div>')[0]!
+    expect(fractionChoice.match(/role="radio"/g)).toHaveLength(2)
+    expect(fractionChoice).toMatch(/role="radio" aria-checked="true"[^>]*>(?:(?!<\/button>).)*Bruchzeichen<\/button>/)
   })
 
   it('erklärt die Installation und nennt die Version', () => {

@@ -1,16 +1,16 @@
+// Mit Dateiendung, weil auch die Vite-Konfiguration diese Datei lädt
+import { fractionsToAscii } from './fractions.ts'
+
 /**
  * Vereinheitlicht Text für die Suche: Kleinschreibung, Umlaute und ß ausgeschrieben,
  * übrige Akzente entfernt. "Ausdehnungsgefäß" und "ausdehnungsgefaess" werden gleich.
  */
 export function normalizeForSearch(text: string): string {
-  return text
+  // Bruchzeichen ausschreiben, damit "1 1/4" auch "1 ¼" und "1¼" findet
+  return fractionsToAscii(text)
     .toLocaleLowerCase('de')
     // Weiche Trennstellen (z. B. „Heizungs&shy;unterstützung“ für schmale Knöpfe) ignorieren
     .replace(/\u00ad/g, '')
-    // Bruchzeichen ausschreiben, damit "1 1/4" auch "1 ¼" findet
-    .replace(/¼/g, '1/4')
-    .replace(/½/g, '1/2')
-    .replace(/¾/g, '3/4')
     .replace(/ä/g, 'ae')
     .replace(/ö/g, 'oe')
     .replace(/ü/g, 'ue')

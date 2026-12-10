@@ -8,6 +8,7 @@ import { currentBugReportUrl } from '../feedback/bugReport'
 import { requestMotionPermission } from '../feedback/shake'
 import { isInternalEdition } from '../config/edition'
 import { CONTACT_EMAIL, KOFI_URL } from '../config/links'
+import { FRACTION_STYLES, type FractionStyle } from '../lib/fractions'
 import { usePageTitle } from '../lib/usePageTitle'
 import { THEME_LABELS, THEME_PREFERENCES, type ThemePreference } from '../theme/theme'
 import { useTheme } from '../theme/useTheme'
@@ -90,6 +91,43 @@ function ThemeChoice({ value, onChange }: { value: ThemePreference; onChange: (v
           </button>
         )
       })}
+    </div>
+  )
+}
+
+const FRACTION_OPTIONS: Record<FractionStyle, { example: string; label: string }> = {
+  unicode: { example: '½″', label: 'Bruchzeichen' },
+  ascii: { example: '1/2″', label: 'Schrägstrich' },
+}
+
+/** Schreibweise von Brüchen. Steht in einem Bereich, der selbst nicht umgeschrieben wird, damit beide Beispiele sichtbar bleiben. */
+function FractionChoice({ value, onChange }: { value: FractionStyle; onChange: (value: FractionStyle) => void }) {
+  return (
+    <div data-keep-fractions className="rounded-2xl border border-edge bg-surface p-4">
+      <span className="block font-semibold">Brüche schreiben als</span>
+      <span className="mt-1 block text-base text-muted">
+        Gilt in der ganzen App für Maße und Anteile, z. B. Zollmaße wie „1 ¼″“ oder „Rp ½“. Standard: ½″.
+      </span>
+      <div role="radiogroup" aria-label="Brüche schreiben als" className="mt-3 grid grid-cols-2 gap-2">
+        {FRACTION_STYLES.map((option) => {
+          const selected = option === value
+          return (
+            <button
+              key={option}
+              type="button"
+              role="radio"
+              aria-checked={selected}
+              onClick={() => onChange(option)}
+              className={`flex min-h-20 flex-col items-center justify-center gap-1 rounded-2xl border-2 font-semibold ${
+                selected ? 'border-accent bg-accent text-accent-ink' : 'border-edge bg-page'
+              }`}
+            >
+              <span className="text-2xl">{FRACTION_OPTIONS[option].example}</span>
+              {FRACTION_OPTIONS[option].label}
+            </button>
+          )
+        })}
+      </div>
     </div>
   )
 }
@@ -241,6 +279,12 @@ export function SettingsPage() {
           <InstallSection />
         </Section>
         <Section title="Grundeinstellungen">
+          <div className="mb-3">
+            <FractionChoice
+              value={settings.fractionStyle}
+              onChange={(fractionStyle) => updateSettings({ fractionStyle })}
+            />
+          </div>
           <Switch
             label="Unübliche Einheiten ausblenden"
             description="Zeigt im Umrechner nur die gebräuchlichen Einheiten, z. B. ohne ft, psi oder µV. Standard: aus."
