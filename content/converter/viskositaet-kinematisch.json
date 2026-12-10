@@ -1,0 +1,34 @@
+{
+  "id": "converter.viskositaet-kinematisch",
+  "visibility": "public",
+  "status": "verified",
+  "source": "Einheiten und Umrechnung aus mathjs und content/units (Stokes, Centistokes); Wikipedia „Viskosität“, https://de.wikipedia.org/wiki/Viskosit%C3%A4t",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-10",
+  "title": "Kinematische Viskosität",
+  "symbol": "ν",
+  "category": "Hydraulik",
+  "description": "Die **kinematische Viskosität** ist die dynamische Viskosität bezogen auf die Dichte des Fluids. Mit ihr wird zum Beispiel die Reynolds-Zahl berechnet. 1 cSt entspricht genau 1 mm²/s.\n\nIn die dynamische Viskosität lässt sie sich nur mit der Dichte des Fluids bei derselben Temperatur umrechnen.",
+  "units": [
+    "mm^2/s",
+    "cm^2/s",
+    "m^2/s",
+    "centistokes",
+    "stokes",
+    "ft^2/s"
+  ],
+  "rare": [
+    "ft^2/s"
+  ],
+  "names": {
+    "mm^2/s": "Quadratmillimeter pro Sekunde",
+    "cm^2/s": "Quadratzentimeter pro Sekunde",
+    "m^2/s": "Quadratmeter pro Sekunde",
+    "centistokes": "Centistokes",
+    "stokes": "Stokes",
+    "ft^2/s": "Quadratfuß pro Sekunde"
+  },
+  "from": "mm^2/s",
+  "to": "centistokes",
+  "min": 0
+}

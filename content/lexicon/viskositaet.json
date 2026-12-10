@@ -17,9 +17,15 @@
   "related": [
     "lexicon.reynolds-zahl",
     "lexicon.sole-wasser-verhaeltnis",
-    "lexicon.druckverlust"
+    "lexicon.druckverlust",
+    "lexicon.poise",
+    "lexicon.stokes"
   ],
   "formulas": [
     "formula.hydraulik.reynolds-zahl"
+  ],
+  "converters": [
+    "converter.viskositaet-dynamisch",
+    "converter.viskositaet-kinematisch"
   ]
 }

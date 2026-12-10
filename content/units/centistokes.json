@@ -1,0 +1,25 @@
+{
+  "id": "unit.centistokes",
+  "visibility": "public",
+  "status": "verified",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-10",
+  "source": "Wikipedia „Stokes (Einheit)“, https://de.wikipedia.org/wiki/Stokes_(Einheit) – 1 St = 1 cm²/s = 0,0001 m²/s, 1 cSt = 1 mm²/s. Abgerufen am 10.12.2026.",
+  "symbol": "centistokes",
+  "name": "Centistokes",
+  "label": "cSt",
+  "definition": "1 mm^2/s",
+  "aliases": [],
+  "examples": [
+    {
+      "value": "1 centistokes",
+      "expected": "0.000001 m^2/s",
+      "tolerance": 0.001
+    },
+    {
+      "value": "100 centistokes",
+      "expected": "1 stokes",
+      "tolerance": 0.001
+    }
+  ]
+}

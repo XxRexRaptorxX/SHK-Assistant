@@ -1,0 +1,25 @@
+{
+  "id": "unit.poise",
+  "visibility": "public",
+  "status": "verified",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-10",
+  "source": "Wikipedia „Poise“, https://de.wikipedia.org/wiki/Poise – 1 P = 0,1 Pa·s, 1 cP = 1 mPa·s. Abgerufen am 10.12.2026.",
+  "symbol": "poise",
+  "name": "Poise",
+  "label": "P",
+  "definition": "0.1 Pa s",
+  "aliases": [],
+  "examples": [
+    {
+      "value": "1 poise",
+      "expected": "0.1 Pa s",
+      "tolerance": 0.001
+    },
+    {
+      "value": "1 poise",
+      "expected": "100 mPa s",
+      "tolerance": 0.001
+    }
+  ]
+}

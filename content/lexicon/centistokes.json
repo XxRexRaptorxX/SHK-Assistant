@@ -1,0 +1,24 @@
+{
+  "id": "lexicon.centistokes",
+  "visibility": "public",
+  "status": "verified",
+  "source": "Eigene Kurzbeschreibung; Umrechnung aus dem Umrechner „Kinematische Viskosität“; Wikipedia „Stokes (Einheit)“, https://de.wikipedia.org/wiki/Stokes_(Einheit)",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-10",
+  "term": "Centistokes",
+  "synonyms": [
+    "cSt"
+  ],
+  "categories": [
+    "einheiten"
+  ],
+  "tags": ["allgemein"],
+  "definition": "**Centistokes** (cSt) ist der hundertste Teil eines Stokes und eine Einheit für die kinematische Viskosität. 1 cSt = 1 mm²/s.",
+  "related": [
+    "lexicon.stokes",
+    "lexicon.viskositaet"
+  ],
+  "converters": [
+    "converter.viskositaet-kinematisch"
+  ]
+}

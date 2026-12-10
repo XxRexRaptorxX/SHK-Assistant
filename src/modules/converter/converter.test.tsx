@@ -131,6 +131,21 @@ describe('Zusatzeinheiten', () => {
     expect(formatAnyUnit('gradRe')).toBe('°Ré')
   })
 
+  it('rechnet die Viskositäts-Einheiten um', () => {
+    ensureCustomUnits()
+    // dynamisch: 1 P = 0,1 Pa·s, 1 cP = 1 mPa·s
+    expect(math.unit(1, 'poise').toNumber('Pa s')).toBeCloseTo(0.1)
+    expect(math.unit(1, 'centipoise').toNumber('mPa s')).toBeCloseTo(1)
+    expect(math.unit(1, 'Pa s').toNumber('centipoise')).toBeCloseTo(1000)
+    expect(convert(250, 'centipoise', 'poise')).toBeCloseTo(2.5)
+    // kinematisch: 1 St = 1 cm²/s, 1 cSt = 1 mm²/s
+    expect(math.unit(1, 'stokes').toNumber('m^2/s')).toBeCloseTo(1e-4, 10)
+    expect(math.unit(1, 'centistokes').toNumber('mm^2/s')).toBeCloseTo(1)
+    expect(convert(1, 'm^2/s', 'centistokes')).toBeCloseTo(1_000_000)
+    expect(convert(1, 'ft^2/s', 'stokes')).toBeCloseTo(929.0304)
+    expect(['poise', 'centipoise', 'stokes', 'centistokes', 'mPa s'].map(formatAnyUnit)).toEqual(['P', 'cP', 'St', 'cSt', 'mPa·s'])
+  })
+
   it('überspringt Entwürfe ohne Definition', () => {
     expect(registerCustomUnits([testUnit({ symbol: 'zzD', definition: '' })])).toEqual([])
     expect(() => math.unit(1, 'zzD')).toThrow()

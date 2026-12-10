@@ -1,0 +1,24 @@
+{
+  "id": "lexicon.poise",
+  "visibility": "public",
+  "status": "verified",
+  "source": "Eigene Kurzbeschreibung; Umrechnung aus dem Umrechner „Dynamische Viskosität“; Wikipedia „Poise“, https://de.wikipedia.org/wiki/Poise",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-10",
+  "term": "Poise",
+  "synonyms": [
+    "P"
+  ],
+  "categories": [
+    "einheiten"
+  ],
+  "tags": ["allgemein"],
+  "definition": "**Poise** (P) ist eine ältere Einheit für die dynamische Viskosität aus dem CGS-System. 1 P = 0,1 Pa·s.",
+  "related": [
+    "lexicon.centipoise",
+    "lexicon.viskositaet"
+  ],
+  "converters": [
+    "converter.viskositaet-dynamisch"
+  ]
+}
