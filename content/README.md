@@ -735,6 +735,55 @@ L − Z der Summe der Einschubtiefen der Pressseiten entsprechen (Test), sonst s
 und ungenutzte Quellen, doppelte Schlüssel und Abmessungen, Bögen ohne Winkel, Pflichtfelder je Art, die Anzahl der Werte
 je Zeile, L > Z und denselben Bogen in mehreren Fittings eines Systems.
 
+**Biege-Tools** (`"kind": "pipeBend"`): Biegegerät, Rohr-Ø, Biegewinkel und Messbezug wählen (Rohrmitte, Außenkante,
+Innenkante oder Wand), dann die Schenkellänge eingeben. Ergebnis ist das Maß, das vom Rohrende angezeichnet und an die
+Marke der Biegeform gelegt wird: Anlegemaß a (Ziehbiegen) bzw. Biegepunkt b (Stoßbiegen) = L1 − Rückmaß LR, bei
+Verfahren ohne Rückmaß (REMS „Biegen nach Maß“) die Schenkellänge selbst. Mit dem zweiten Schenkel kommt die Gesamtlänge
+dazu. Beispiel: Rohrbiegen: Anlegemaß. Gerät und Rohr-Ø sind Dropdowns, Geräte nach Hersteller gruppiert. Die Skizze steht
+im Code (`PipeBendSketch` in `PipeBend.tsx`), alle Werte im Inhalt.
+
+Eigene Geräte legt der Nutzer im Geräte-Dropdown an (`PipeBendEditor.tsx`): Name, Verfahren, Einheit und je Durchmesser
+Biegeradius (optional), Rückmaß und Mindermaß je Winkel. Sie stehen nur im localStorage dieses Browsers
+(`shk-pipe-bend-devices`, siehe `pipeBendDevices.ts`), nicht im Inhalt, und rechnen wie die Geräte aus dem Inhalt.
+
+Felder: `title`, `summary`, `description`, `category`,
+`keywords`, `related`, `closingNote`, `todos` (wie beim Abstands-Tool), `sources` (je `key`, `name`, `source`, zitiert
+über `ref` mit `source` und `where`) und:
+
+- `methods`: je Biegeverfahren `key`, `label` (z. B. „Ziehbiegen“), `resultLabel` und `resultSymbol` (z. B. „Anlegemaß“,
+  „a“), `resultFormula` (Zeile über dem Ergebnis, z. B. „a = L1 − LR“), `setbackLabel` (Name des Abzugs wie in der
+  Quelle, Standard „Rückmaß LR“, bei REMS Curvo „Korrekturmaß X“), `usesSetback` (Standard `true`, `false` bei Verfahren
+  ohne Abzug wie REMS Swing, dann haben die Zeilen kein `setback`), `instruction` (wo die Anzeichnung angelegt wird),
+  `markLabel` (Marke an der Biegeform wie in der Quelle, z. B. „0°-Marke der Biegeform“, steht in der Skizze „So wird
+  angelegt“),
+  `ref` und `total`: je Winkel (`45`, `90`, `180`) die Regel der Gesamtlänge laut Skizze der Quelle, `sum` (L1 + L2),
+  `minusReduction` (L1 + L2 − LM), `plusReduction` (L1 + L2 + LM) oder `none` (die Quelle nennt keine, das Feld für L2
+  entfällt). Winkel ohne Eintrag gibt es beim Verfahren nicht.
+- `devices`: je Gerät `key`, `manufacturer` (Gruppe im Dropdown), `label` (wie in der Quelle), `note` (z. B.
+  „Verbundrohr“), `method`, `ref` und `rows` (eine Zeile je Rohrgröße und Biegesegment): `d` (Durchmesser wie in der
+  Quelle, Zoll mit Leerzeichen wie „1 1/2“, ummantelt mit „ U“ wie „12 U“), `unit` (`mm` oder `inch`), optional `wall`
+  (Wanddicke wie in der Quelle), `od` (Außendurchmesser in mm, nur wenn die Quelle ihn nennt, auch bei Zoll wie „3/8″
+  (9,5 mm)“, sonst sind Außen- und Innenkante nicht wählbar), `radius` (R), `innerRadius` (Radius der Innenseite, wenn
+  die Quelle ihn nennt), `segment` (Biegesegment wie in der Tabelle, steht unter dem Rohr-Ø und im Ergebnis), `article`
+  (Art.-Nr. des Segments, unterscheidet Segmente gleicher Größe), `label` (Beschriftung im Dropdown, z. B. „22 mm · R 77“,
+  wenn eine Größe in mehreren Segmenten steht), `notes` (Fußnoten und nötiges Zubehör, eigene Kurzfassung), `setback`
+  (Abzug je Winkel) und `reduction` (LM je Winkel, bei „-“ in der Quelle weglassen).
+- `derive` (optional, je Verfahren): Rückmaß für Winkel, die die Tabelle nicht nennt, herleiten (eigene Rechnung, vom
+  Inhaber freigegeben, Rechnung in `pipeBendDerive.ts`). `angles` (Winkel aus 15, 30, 45, 60, 90, 135, 180, nicht schon in
+  `total`), `shape` (`start`: Marke am Bogenanfang, LR = A + B · tan(θ/2), `middle`: Marke in Bogenmitte, LR = A + B ·
+  (tan(θ/2) − θ/2)), `tolerance` (A und B kommen je Zeile aus den Tabellenwerten für 45° und 90°, hergeleitet wird nur,
+  wenn B höchstens so viel vom Biegeradius abweicht, z. B. 0,2), `note` (Hinweis im Ergebnis) und `totalNote` (warum es
+  für hergeleitete Winkel keine Gesamtlänge gibt). Geprüft wird doppelt: gegen eine numerische Konstruktion des Bogens
+  und gegen die 180°-Werte der Ziehbiege-Tabellen, die nicht in die Rechnung eingehen (höchstens 0,5 mm Abweichung).
+  Ohne Tabellenwerte für 45° und 90° (z. B. REMS Swing) wird nichts hergeleitet.
+- `references`: je Messbezug `key`, `label`, `note`, `angles`, `type` und `inputLabel`. `measure`: L1 = Maß +
+  `diameterFactor` × Außendurchmesser (0 Rohrmitte, −0,5 Außenkante, 0,5 Innenkante). `wall`: L1 = Rohrende bis Wand −
+  Wand bis Rohrmitte, dazu `wallLabel`. Jeder Winkel braucht einen Messbezug, der ohne Außendurchmesser geht.
+- `secondLeg`: `label` und `text` des Eingabefelds für den zweiten Schenkel.
+
+Der Build prüft unbekannte und ungenutzte Quellen, unbekannte Verfahren, doppelte Schlüssel und Durchmesser, Winkel, die
+das Verfahren nicht kennt, Mindermaße ohne Rückmaß, fehlende Abzüge und Abzüge bei Verfahren ohne Abzug.
+
 **Wärmeverlust-Tools** (`"kind": "pipeHeatLoss"`): Rohr (Reihe und Abmessung oder eigener Außendurchmesser),
 Verlegung, Temperaturen und Oberfläche wählen. Das Tool vergleicht den Wärmeverlust je Meter ohne Dämmung mit
 mehreren Dämmstärken, optional hochgerechnet auf Leitungslänge, Betriebsstunden und Wärmepreis. Beispiel: Wärmeverlust

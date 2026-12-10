@@ -91,6 +91,7 @@ describe('Tools', () => {
       'Mindestdämmdicke von Rohrleitungen',
       'Öldüse auslegen',
       'Regelwerk-Finder',
+      'Rohrbiegen: Anlegemaß',
       'Rohrlänge einer Fußbodenheizung',
       'Rohrschellenabstand',
       'Rohrwerkstoffe',

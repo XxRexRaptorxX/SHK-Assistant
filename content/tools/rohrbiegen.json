@@ -1,0 +1,4911 @@
+{
+  "id": "tool.rohrbiegen",
+  "visibility": "public",
+  "status": "draft",
+  "source": "Rothenberger, Biege-Tabellen (4 Seiten), enthalten in der Bedienungsanleitung TUBE BENDER MAXI Art.-Nr. 2.3020, Conrad-Dokument 000810852ML01, PDF-S. 3–6, PDF erstellt 2005, https://asset.conrad.com/media10/add/160267/c1/-/ml/000810852ML01/000810852ML01-ml.pdf (abgerufen am 09.12.2026); REMS GmbH & Co KG, Betriebsanleitung REMS Python, REMS Swing, REMS Hydro-Swing, PDF erstellt 2022, Fig. 3, 6, 8, 9 (PDF-S. 2–4) und Abschnitt 3.4 Biegen nach Maß (PDF-S. 7), https://cdn.shopify.com/s/files/1/0680/0913/2319/files/BA_REMS_153256R_V001.pdf (abgerufen am 09.12.2026); REMS GmbH & Co KG, Betriebsanleitung REMS Curvo, REMS Curvo 50, REMS Curvo 22V, PDF erstellt 2025, Fig. 2 (PDF-S. 4) und Abschnitt 3.2 Biegen nach Maß (PDF-S. 8), https://www.rems.de/dlbatv2/586003R (abgerufen am 09.12.2026)",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "kind": "pipeBend",
+  "title": "Rohrbiegen: Anlegemaß",
+  "summary": "Rechnet aus Schenkellänge, Rohrdurchmesser und Biegewinkel das Maß, an dem das Rohr an die Marke des Rohrbiegers gelegt wird.",
+  "description": "**Biegegerät**, **Rohrdurchmesser** und **Biegewinkel** wählen, dann eingeben, wie lang der Schenkel werden soll und bis wohin gemessen wurde: Rohrmitte, Außenkante, Innenkante oder Wand. Das Tool nennt das Maß, das vom Rohrende angezeichnet und an die Marke der Biegeform gelegt wird. Bei Rothenberger zieht es dafür das Rückmaß aus der Biegetabelle ab. Bei REMS Swing, Hydro-Swing und Python kommt der Maßstrich ohne Abzug an die Markierung des Biegesegments, bei REMS Curvo, Curvo 22 V, Curvo 50 und Sinus wird das Korrekturmaß X abgezogen und der Maßstrich an die 0-Marke gelegt. Unter dem Rohr-Ø steht, welches Biegesegment passt. Mit dem zweiten Schenkel kommt, wo die Quelle es nennt, die Gesamtlänge dazu, also die Länge, auf die das Rohr vor dem Biegen abgelängt wird.\n\nAlle Herstellerangaben messen jeden Schenkel bis zur Rohrmitte des anderen Schenkels. Für Außen- und Innenkante zieht das Tool den halben Außendurchmesser ab oder zählt ihn dazu.\n\n**Eigenes Gerät:** Im Dropdown „Eigenes Gerät anlegen“ wählen und Biegeradius, Rückmaß und Mindermaß aus der Anleitung des eigenen Biegers eintragen. Das Gerät bleibt in diesem Browser gespeichert.\n\n**Praxis:** Kupfer-, Präzisionsstahl- und Verbundrohre ohne Bogenfitting biegen, z. B. Heizkörperanbindung, Verzug um eine Ecke oder Leitungen im Heizraum und an Kälteanlagen.",
+  "category": "Montage",
+  "subcategory": "Rohre und Dämmung",
+  "tags": [
+    "heizung",
+    "sanitaer",
+    "kaelte"
+  ],
+  "keywords": [
+    "Rohrbiegen",
+    "Biegen",
+    "Rohrbieger",
+    "Biegezange",
+    "Anlegemaß",
+    "Biegepunkt",
+    "Rückmaß",
+    "Mindermaß",
+    "Schenkellänge",
+    "Biegeradius",
+    "Bogen biegen",
+    "Ziehbiegen",
+    "Stoßbiegen",
+    "Gesamtlänge",
+    "Kupferrohr",
+    "Maßstrich",
+    "Biegen nach Maß",
+    "Biegesegment",
+    "Rothenberger",
+    "REMS"
+  ],
+  "related": [
+    "tool.rohrzuschnitt"
+  ],
+  "sources": [
+    {
+      "key": "rothenberger",
+      "name": "Rothenberger Biege-Tabellen",
+      "source": "Rothenberger, Biege-Tabellen (4 Seiten), enthalten in der Bedienungsanleitung TUBE BENDER MAXI Art.-Nr. 2.3020, Conrad-Dokument 000810852ML01, PDF-S. 3–6, PDF erstellt 2005, https://asset.conrad.com/media10/add/160267/c1/-/ml/000810852ML01/000810852ML01-ml.pdf (abgerufen am 09.12.2026)"
+    },
+    {
+      "key": "rems",
+      "name": "REMS Betriebsanleitung Python, Swing, Hydro-Swing",
+      "source": "REMS GmbH & Co KG, Betriebsanleitung REMS Python, REMS Swing, REMS Hydro-Swing, PDF erstellt 2022, Fig. 3, 6, 8, 9 (PDF-S. 2–4) und Abschnitt 3.4 Biegen nach Maß (PDF-S. 7), https://cdn.shopify.com/s/files/1/0680/0913/2319/files/BA_REMS_153256R_V001.pdf (abgerufen am 09.12.2026)"
+    },
+    {
+      "key": "remsCurvo",
+      "name": "REMS Betriebsanleitung Curvo, Curvo 50, Curvo 22V",
+      "source": "REMS GmbH & Co KG, Betriebsanleitung REMS Curvo, REMS Curvo 50, REMS Curvo 22V, PDF erstellt 2025, Fig. 2 (PDF-S. 4) und Abschnitt 3.2 Biegen nach Maß (PDF-S. 8), https://www.rems.de/dlbatv2/586003R (abgerufen am 09.12.2026)"
+    }
+  ],
+  "methods": [
+    {
+      "key": "pull",
+      "label": "Ziehbiegen",
+      "resultLabel": "Anlegemaß",
+      "resultSymbol": "a",
+      "resultFormula": "a = L1 − LR",
+      "instruction": "Anlegemaß vom Rohrende abmessen und anzeichnen. Die Anzeichnung an die 0°-Marke der Biegeform legen und bis zum gewünschten Winkel biegen.",
+      "markLabel": "0°-Marke der Biegeform",
+      "derive": {
+        "angles": [
+          "15",
+          "30",
+          "60",
+          "135"
+        ],
+        "shape": "start",
+        "tolerance": 0.2,
+        "note": "Rückmaß für diesen Winkel hergeleitet (eigene Rechnung, nicht vom Hersteller): LR = A + B · tan(θ/2), A und B aus den Tabellenwerten für 45° und 90° dieses Durchmessers. Erst an einem Reststück prüfen.",
+        "totalNote": "Für hergeleitete Winkel rechnet das Tool keine Gesamtlänge. Das Mindermaß lässt sich aus den Tabellen nicht verlässlich herleiten."
+      },
+      "total": {
+        "45": "sum",
+        "90": "minusReduction",
+        "180": "plusReduction"
+      },
+      "ref": {
+        "source": "rothenberger",
+        "where": "PDF-S. 5, Berechnungs-Beispiel Ziehbiegen und Skizzen 45°, 90°, 180°"
+      }
+    },
+    {
+      "key": "push",
+      "label": "Stoßbiegen",
+      "resultLabel": "Biegepunkt",
+      "resultSymbol": "b",
+      "resultFormula": "b = L1 − LR",
+      "instruction": "Biegepunkt vom Rohrende abmessen und anzeichnen. Die Anzeichnung an die „Markierung zum Biegen“ in der Mitte der Biegeform legen.",
+      "markLabel": "Markierung zum Biegen",
+      "derive": {
+        "angles": [
+          "15",
+          "30",
+          "60"
+        ],
+        "shape": "middle",
+        "tolerance": 0.2,
+        "note": "Rückmaß für diesen Winkel hergeleitet (eigene Rechnung, nicht vom Hersteller): LR = A + B · (tan(θ/2) − θ/2), A und B aus den Tabellenwerten für 45° und 90° dieses Durchmessers. Erst an einem Reststück prüfen.",
+        "totalNote": "Für hergeleitete Winkel rechnet das Tool keine Gesamtlänge. Das Mindermaß lässt sich aus den Tabellen nicht verlässlich herleiten."
+      },
+      "total": {
+        "45": "minusReduction",
+        "90": "minusReduction"
+      },
+      "ref": {
+        "source": "rothenberger",
+        "where": "PDF-S. 3, Berechnungs-Beispiel Stoßbiegen und Skizzen 45°, 90°, PDF-S. 6 für ROBULL"
+      }
+    },
+    {
+      "key": "correction",
+      "label": "Biegen nach Maß mit Korrekturmaß",
+      "resultLabel": "Maßstrich",
+      "resultSymbol": "L − X",
+      "resultFormula": "Maßstrich = L1 − X",
+      "setbackLabel": "Korrekturmaß X",
+      "instruction": "Maßstrich vom Rohrende abmessen und anzeichnen. Den Maßstrich an die 0-Marke am Biegesegment legen und biegen.",
+      "markLabel": "0-Marke am Biegesegment",
+      "derive": {
+        "angles": [
+          "15",
+          "30",
+          "60"
+        ],
+        "shape": "start",
+        "tolerance": 0.2,
+        "note": "Korrekturmaß für diesen Winkel hergeleitet (eigene Rechnung, nicht vom Hersteller): X = A + B · tan(θ/2), A und B aus den Tabellenwerten für 45° und 90° dieses Durchmessers. Erst an einem Reststück prüfen.",
+        "totalNote": "Für hergeleitete Winkel rechnet das Tool keine Gesamtlänge. Das Mindermaß lässt sich aus den Tabellen nicht verlässlich herleiten."
+      },
+      "total": {
+        "45": "none",
+        "90": "none"
+      },
+      "ref": {
+        "source": "remsCurvo",
+        "where": "PDF-S. 8, Abschnitt 3.2 Biegen nach Maß, und PDF-S. 4, Fig. 2 (L bis Rohrachse)"
+      }
+    },
+    {
+      "key": "mark",
+      "label": "Biegen nach Maß",
+      "resultLabel": "Maßstrich",
+      "resultSymbol": "L",
+      "resultFormula": "L = L1, ohne Rückmaß",
+      "usesSetback": false,
+      "instruction": "Maßstrich vom Rohrende abmessen und anzeichnen. Den Maßstrich über die Mitte an die Markierung auf dem Biegesegment legen und den 90°-Bogen biegen.",
+      "markLabel": "Markierung am Biegesegment",
+      "total": {
+        "90": "none"
+      },
+      "ref": {
+        "source": "rems",
+        "where": "PDF-S. 7, Abschnitt 3.4 Biegen nach Maß, und PDF-S. 4, Fig. 9 (L bis Rohrachse)"
+      }
+    }
+  ],
+  "devices": [
+    {
+      "key": "robendHw",
+      "manufacturer": "Rothenberger",
+      "label": "ROBEND H + W / H + W PLUS",
+      "note": "",
+      "method": "pull",
+      "ref": {
+        "source": "rothenberger",
+        "where": "PDF-S. 6, Tabelle ROBEND H + W / H + W PLUS"
+      },
+      "rows": [
+        {
+          "d": "8",
+          "unit": "mm",
+          "od": 8,
+          "radius": 22,
+          "setback": {
+            "45": 9,
+            "90": 22,
+            "180": 22
+          },
+          "reduction": {
+            "90": 10,
+            "180": 26
+          }
+        },
+        {
+          "d": "10",
+          "unit": "mm",
+          "od": 10,
+          "radius": 32,
+          "setback": {
+            "45": 12,
+            "90": 32,
+            "180": 32
+          },
+          "reduction": {
+            "90": 15,
+            "180": 34
+          }
+        },
+        {
+          "d": "12",
+          "unit": "mm",
+          "od": 12,
+          "radius": 38.5,
+          "setback": {
+            "45": 15,
+            "90": 40,
+            "180": 40
+          },
+          "reduction": {
+            "90": 20,
+            "180": 39
+          }
+        },
+        {
+          "d": "14",
+          "unit": "mm",
+          "od": 14,
+          "radius": 45,
+          "setback": {
+            "45": 17,
+            "90": 44,
+            "180": 44
+          },
+          "reduction": {
+            "90": 22,
+            "180": 51
+          }
+        },
+        {
+          "d": "15",
+          "unit": "mm",
+          "od": 15,
+          "radius": 45,
+          "setback": {
+            "45": 17,
+            "90": 44,
+            "180": 44
+          },
+          "reduction": {
+            "90": 22,
+            "180": 51
+          }
+        },
+        {
+          "d": "16",
+          "unit": "mm",
+          "od": 16,
+          "radius": 64.5,
+          "setback": {
+            "45": 25,
+            "90": 67,
+            "180": 67
+          },
+          "reduction": {
+            "90": 30,
+            "180": 65
+          }
+        },
+        {
+          "d": "17",
+          "unit": "mm",
+          "od": 17,
+          "radius": 64.5,
+          "setback": {
+            "45": 25,
+            "90": 67,
+            "180": 67
+          },
+          "reduction": {
+            "90": 30,
+            "180": 65
+          }
+        },
+        {
+          "d": "18",
+          "unit": "mm",
+          "od": 18,
+          "radius": 64.5,
+          "setback": {
+            "45": 25,
+            "90": 67,
+            "180": 67
+          },
+          "reduction": {
+            "90": 30,
+            "180": 65
+          }
+        },
+        {
+          "d": "20",
+          "unit": "mm",
+          "od": 20,
+          "radius": 81.5,
+          "setback": {
+            "45": 30,
+            "90": 85,
+            "180": 85
+          },
+          "reduction": {
+            "90": 40,
+            "180": 83
+          }
+        },
+        {
+          "d": "22",
+          "unit": "mm",
+          "od": 22,
+          "radius": 81.5,
+          "setback": {
+            "45": 30,
+            "90": 85,
+            "180": 85
+          },
+          "reduction": {
+            "90": 40,
+            "180": 83
+          }
+        },
+        {
+          "d": "24",
+          "unit": "mm",
+          "od": 24,
+          "radius": 81.5,
+          "setback": {
+            "45": 30,
+            "90": 85,
+            "180": 85
+          },
+          "reduction": {
+            "90": 40,
+            "180": 83
+          }
+        },
+        {
+          "d": "25",
+          "unit": "mm",
+          "od": 25,
+          "radius": 81.5,
+          "setback": {
+            "45": 30,
+            "90": 85,
+            "180": 85
+          },
+          "reduction": {
+            "90": 40,
+            "180": 83
+          }
+        },
+        {
+          "d": "28",
+          "unit": "mm",
+          "od": 28,
+          "radius": 116.5,
+          "setback": {
+            "45": 43.5,
+            "90": 116.5,
+            "180": 116.5
+          },
+          "reduction": {
+            "90": 50,
+            "180": 113
+          }
+        },
+        {
+          "d": "5/16",
+          "unit": "inch",
+          "radius": 22,
+          "setback": {
+            "45": 9,
+            "90": 22,
+            "180": 22
+          },
+          "reduction": {
+            "90": 10,
+            "180": 26
+          }
+        },
+        {
+          "d": "3/8",
+          "unit": "inch",
+          "radius": 32,
+          "setback": {
+            "45": 12,
+            "90": 32,
+            "180": 32
+          },
+          "reduction": {
+            "90": 15,
+            "180": 34
+          }
+        },
+        {
+          "d": "1/2",
+          "unit": "inch",
+          "radius": 38.5,
+          "setback": {
+            "45": 15,
+            "90": 40,
+            "180": 40
+          },
+          "reduction": {
+            "90": 20,
+            "180": 39
+          }
+        },
+        {
+          "d": "5/8",
+          "unit": "inch",
+          "radius": 64.5,
+          "setback": {
+            "45": 25,
+            "90": 67,
+            "180": 67
+          },
+          "reduction": {
+            "90": 30,
+            "180": 65
+          }
+        },
+        {
+          "d": "3/4",
+          "unit": "inch",
+          "radius": 81.5,
+          "setback": {
+            "45": 30,
+            "90": 85,
+            "180": 85
+          },
+          "reduction": {
+            "90": 40,
+            "180": 83
+          }
+        },
+        {
+          "d": "7/8",
+          "unit": "inch",
+          "radius": 81.5,
+          "setback": {
+            "45": 30,
+            "90": 85,
+            "180": 85
+          },
+          "reduction": {
+            "90": 40,
+            "180": 83
+          }
+        },
+        {
+          "d": "1",
+          "unit": "inch",
+          "radius": 81.5,
+          "setback": {
+            "45": 30,
+            "90": 85,
+            "180": 85
+          },
+          "reduction": {
+            "90": 40,
+            "180": 83
+          }
+        },
+        {
+          "d": "1 1/8",
+          "unit": "inch",
+          "radius": 116.5,
+          "setback": {
+            "45": 43.5,
+            "90": 116.5,
+            "180": 116.5
+          },
+          "reduction": {
+            "90": 50,
+            "180": 113
+          }
+        }
+      ]
+    },
+    {
+      "key": "standard",
+      "manufacturer": "Rothenberger",
+      "label": "Standard-Bieger",
+      "note": "",
+      "method": "pull",
+      "ref": {
+        "source": "rothenberger",
+        "where": "PDF-S. 5, Tabelle Standard-Bieger"
+      },
+      "rows": [
+        {
+          "d": "6",
+          "unit": "mm",
+          "od": 6,
+          "radius": 18,
+          "setback": {
+            "45": 7,
+            "90": 18.5,
+            "180": 18.5
+          },
+          "reduction": {
+            "45": 0.8,
+            "90": 8,
+            "180": 20
+          }
+        },
+        {
+          "d": "8",
+          "unit": "mm",
+          "od": 8,
+          "radius": 24,
+          "setback": {
+            "45": 9.5,
+            "90": 24,
+            "180": 24
+          },
+          "reduction": {
+            "45": 1,
+            "90": 12,
+            "180": 27
+          }
+        },
+        {
+          "d": "10",
+          "unit": "mm",
+          "od": 10,
+          "radius": 30,
+          "setback": {
+            "45": 11.5,
+            "90": 30.5,
+            "180": 30.5
+          },
+          "reduction": {
+            "45": 1.3,
+            "90": 14.5,
+            "180": 34
+          }
+        },
+        {
+          "d": "12",
+          "unit": "mm",
+          "od": 12,
+          "radius": 36,
+          "setback": {
+            "45": 14,
+            "90": 36.5,
+            "180": 36.5
+          },
+          "reduction": {
+            "45": 1.5,
+            "90": 15,
+            "180": 37.5
+          }
+        },
+        {
+          "d": "14",
+          "unit": "mm",
+          "od": 14,
+          "radius": 47.5,
+          "setback": {
+            "45": 18.5,
+            "90": 48.5,
+            "180": 48.5
+          },
+          "reduction": {
+            "45": 2,
+            "90": 20.5,
+            "180": 52.5
+          }
+        },
+        {
+          "d": "15",
+          "unit": "mm",
+          "od": 15,
+          "radius": 54,
+          "setback": {
+            "45": 21,
+            "90": 56,
+            "180": 56
+          },
+          "reduction": {
+            "45": 2.3,
+            "90": 24.5,
+            "180": 58
+          }
+        },
+        {
+          "d": "16",
+          "unit": "mm",
+          "od": 16,
+          "radius": 58,
+          "setback": {
+            "45": 22.5,
+            "90": 64,
+            "180": 64
+          },
+          "reduction": {
+            "45": 2.5,
+            "90": 28.5,
+            "180": 67
+          }
+        },
+        {
+          "d": "18",
+          "unit": "mm",
+          "od": 18,
+          "radius": 66,
+          "setback": {
+            "45": 25.5,
+            "90": 68,
+            "180": 68
+          },
+          "reduction": {
+            "45": 2.8,
+            "90": 31,
+            "180": 72
+          }
+        },
+        {
+          "d": "1/4",
+          "unit": "inch",
+          "radius": 18,
+          "setback": {
+            "45": 7,
+            "90": 18.5,
+            "180": 18.5
+          },
+          "reduction": {
+            "45": 0.8,
+            "90": 8,
+            "180": 20
+          }
+        },
+        {
+          "d": "5/16",
+          "unit": "inch",
+          "radius": 24,
+          "setback": {
+            "45": 9.5,
+            "90": 24,
+            "180": 24
+          },
+          "reduction": {
+            "45": 1,
+            "90": 12,
+            "180": 27
+          }
+        },
+        {
+          "d": "3/8",
+          "unit": "inch",
+          "radius": 30,
+          "setback": {
+            "45": 11.5,
+            "90": 30.5,
+            "180": 30.5
+          },
+          "reduction": {
+            "45": 1.3,
+            "90": 14.5,
+            "180": 34
+          }
+        },
+        {
+          "d": "1/2",
+          "unit": "inch",
+          "radius": 42,
+          "setback": {
+            "45": 16.5,
+            "90": 49.5,
+            "180": 49.5
+          },
+          "reduction": {
+            "45": 1.8,
+            "90": 22.5,
+            "180": 53
+          }
+        },
+        {
+          "d": "5/8",
+          "unit": "inch",
+          "radius": 58,
+          "setback": {
+            "45": 22.5,
+            "90": 64,
+            "180": 64
+          },
+          "reduction": {
+            "45": 2.5,
+            "90": 28.5,
+            "180": 67
+          }
+        }
+      ]
+    },
+    {
+      "key": "multibend",
+      "manufacturer": "Rothenberger",
+      "label": "MULTIBEND",
+      "note": "",
+      "method": "pull",
+      "ref": {
+        "source": "rothenberger",
+        "where": "PDF-S. 5, Tabelle MULTIBEND"
+      },
+      "rows": [
+        {
+          "d": "8",
+          "unit": "mm",
+          "od": 8,
+          "radius": 24,
+          "setback": {
+            "45": 9.5,
+            "90": 24,
+            "180": 24
+          },
+          "reduction": {
+            "45": 1,
+            "90": 10,
+            "180": 26
+          }
+        },
+        {
+          "d": "10",
+          "unit": "mm",
+          "od": 10,
+          "radius": 30,
+          "setback": {
+            "45": 12,
+            "90": 30.5,
+            "180": 30.5
+          },
+          "reduction": {
+            "45": 1.3,
+            "90": 14.5,
+            "180": 32.5
+          }
+        },
+        {
+          "d": "12",
+          "unit": "mm",
+          "od": 12,
+          "radius": 36,
+          "setback": {
+            "45": 14,
+            "90": 36.5,
+            "180": 36.5
+          },
+          "reduction": {
+            "45": 1.5,
+            "90": 15.5,
+            "180": 37.5
+          }
+        },
+        {
+          "d": "14",
+          "unit": "mm",
+          "od": 14,
+          "radius": 42,
+          "setback": {
+            "45": 16.5,
+            "90": 42,
+            "180": 42.5
+          },
+          "reduction": {
+            "45": 1.8,
+            "90": 19.5,
+            "180": 44
+          }
+        },
+        {
+          "d": "15",
+          "unit": "mm",
+          "od": 15,
+          "radius": 48,
+          "setback": {
+            "45": 19,
+            "90": 48,
+            "180": 48
+          },
+          "reduction": {
+            "45": 2,
+            "90": 22,
+            "180": 53
+          }
+        },
+        {
+          "d": "16",
+          "unit": "mm",
+          "od": 16,
+          "radius": 48,
+          "setback": {
+            "45": 19,
+            "90": 48,
+            "180": 48
+          },
+          "reduction": {
+            "45": 2,
+            "90": 22,
+            "180": 53
+          }
+        },
+        {
+          "d": "18",
+          "unit": "mm",
+          "od": 18,
+          "radius": 54,
+          "setback": {
+            "45": 21,
+            "90": 54,
+            "180": 54.5
+          },
+          "reduction": {
+            "45": 2.3,
+            "90": 26,
+            "180": 58
+          }
+        }
+      ]
+    },
+    {
+      "key": "minibend",
+      "manufacturer": "Rothenberger",
+      "label": "MINIBEND",
+      "note": "",
+      "method": "pull",
+      "ref": {
+        "source": "rothenberger",
+        "where": "PDF-S. 5, Tabelle MINIBEND"
+      },
+      "rows": [
+        {
+          "d": "6",
+          "unit": "mm",
+          "od": 6,
+          "radius": 25,
+          "setback": {
+            "45": 10.4,
+            "90": 22,
+            "180": 22
+          },
+          "reduction": {
+            "45": 1,
+            "90": 10,
+            "180": 26
+          }
+        },
+        {
+          "d": "8",
+          "unit": "mm",
+          "od": 8,
+          "radius": 24,
+          "setback": {
+            "45": 9.9,
+            "90": 32,
+            "180": 32
+          },
+          "reduction": {
+            "45": 1,
+            "90": 15,
+            "180": 34
+          }
+        },
+        {
+          "d": "10",
+          "unit": "mm",
+          "od": 10,
+          "radius": 23,
+          "setback": {
+            "45": 9.5,
+            "90": 32,
+            "180": 32
+          },
+          "reduction": {
+            "45": 1,
+            "90": 15,
+            "180": 34
+          }
+        },
+        {
+          "d": "1/4",
+          "unit": "inch",
+          "radius": 25,
+          "setback": {
+            "45": 10.4,
+            "90": 22,
+            "180": 22
+          },
+          "reduction": {
+            "45": 1,
+            "90": 10,
+            "180": 26
+          }
+        },
+        {
+          "d": "5/16",
+          "unit": "inch",
+          "radius": 24,
+          "setback": {
+            "45": 9.9,
+            "90": 32,
+            "180": 32
+          },
+          "reduction": {
+            "45": 1,
+            "90": 15,
+            "180": 34
+          }
+        },
+        {
+          "d": "3/8",
+          "unit": "inch",
+          "radius": 23,
+          "setback": {
+            "45": 9.5,
+            "90": 32,
+            "180": 32
+          },
+          "reduction": {
+            "45": 1,
+            "90": 15,
+            "180": 34
+          }
+        }
+      ]
+    },
+    {
+      "key": "tubeBenderMaxi",
+      "manufacturer": "Rothenberger",
+      "label": "TUBE BENDER MAXI",
+      "note": "",
+      "method": "push",
+      "ref": {
+        "source": "rothenberger",
+        "where": "PDF-S. 3, Tabelle TUBE BENDER MAXI"
+      },
+      "rows": [
+        {
+          "d": "12",
+          "unit": "mm",
+          "od": 12,
+          "radius": 35,
+          "setback": {
+            "45": 0.8,
+            "90": 7.5
+          },
+          "reduction": {
+            "45": 10,
+            "90": 35
+          }
+        },
+        {
+          "d": "14",
+          "unit": "mm",
+          "od": 14,
+          "radius": 42.5,
+          "setback": {
+            "45": 0.9,
+            "90": 9
+          },
+          "reduction": {
+            "45": 12.5,
+            "90": 42.5
+          }
+        },
+        {
+          "d": "15",
+          "unit": "mm",
+          "od": 15,
+          "radius": 48.5,
+          "setback": {
+            "45": 1.1,
+            "90": 10.5
+          },
+          "reduction": {
+            "45": 14,
+            "90": 48.5
+          }
+        },
+        {
+          "d": "16",
+          "unit": "mm",
+          "od": 16,
+          "radius": 49,
+          "setback": {
+            "45": 1.1,
+            "90": 10.5
+          },
+          "reduction": {
+            "45": 14.5,
+            "90": 49
+          }
+        },
+        {
+          "d": "18",
+          "unit": "mm",
+          "od": 18,
+          "radius": 74,
+          "setback": {
+            "45": 1.7,
+            "90": 16
+          },
+          "reduction": {
+            "45": 22,
+            "90": 74
+          }
+        },
+        {
+          "d": "22",
+          "unit": "mm",
+          "od": 22,
+          "radius": 87,
+          "setback": {
+            "45": 1.9,
+            "90": 18.5
+          },
+          "reduction": {
+            "45": 25.5,
+            "90": 87
+          }
+        },
+        {
+          "d": "3/8",
+          "unit": "inch",
+          "radius": 35,
+          "setback": {
+            "45": 0.8,
+            "90": 7.5
+          },
+          "reduction": {
+            "45": 10,
+            "90": 35
+          }
+        },
+        {
+          "d": "1/2",
+          "unit": "inch",
+          "radius": 35,
+          "setback": {
+            "45": 0.8,
+            "90": 7.5
+          },
+          "reduction": {
+            "45": 10,
+            "90": 35
+          }
+        },
+        {
+          "d": "5/8",
+          "unit": "inch",
+          "radius": 49,
+          "setback": {
+            "45": 1.1,
+            "90": 10.5
+          },
+          "reduction": {
+            "45": 14.5,
+            "90": 49
+          }
+        },
+        {
+          "d": "3/4",
+          "unit": "inch",
+          "radius": 74,
+          "setback": {
+            "45": 1.7,
+            "90": 16
+          },
+          "reduction": {
+            "45": 22,
+            "90": 74
+          }
+        },
+        {
+          "d": "7/8",
+          "unit": "inch",
+          "radius": 87,
+          "setback": {
+            "45": 1.9,
+            "90": 18.5
+          },
+          "reduction": {
+            "45": 25.5,
+            "90": 87
+          }
+        }
+      ]
+    },
+    {
+      "key": "tubeBenderMaxiComposite",
+      "manufacturer": "Rothenberger",
+      "label": "TUBE BENDER MAXI",
+      "note": "Verbundrohr",
+      "method": "push",
+      "ref": {
+        "source": "rothenberger",
+        "where": "PDF-S. 4, Tabelle TUBE BENDER MAXI Verbundrohr"
+      },
+      "rows": [
+        {
+          "d": "14",
+          "unit": "mm",
+          "wall": "2,0",
+          "od": 14,
+          "radius": 42.5,
+          "setback": {
+            "45": 0.9,
+            "90": 9
+          },
+          "reduction": {
+            "45": 12.5,
+            "90": 42.5
+          }
+        },
+        {
+          "d": "16",
+          "unit": "mm",
+          "wall": "2,0",
+          "od": 16,
+          "radius": 49,
+          "setback": {
+            "45": 1.1,
+            "90": 10.5
+          },
+          "reduction": {
+            "45": 14.5,
+            "90": 49
+          }
+        },
+        {
+          "d": "18",
+          "unit": "mm",
+          "wall": "2,0",
+          "od": 18,
+          "radius": 49,
+          "setback": {
+            "45": 1.7,
+            "90": 16
+          },
+          "reduction": {
+            "45": 22,
+            "90": 49
+          }
+        },
+        {
+          "d": "25",
+          "unit": "mm",
+          "wall": "2,5",
+          "od": 25,
+          "radius": 74,
+          "setback": {
+            "45": 2,
+            "90": 19
+          },
+          "reduction": {
+            "45": 26,
+            "90": 74
+          }
+        },
+        {
+          "d": "32",
+          "unit": "mm",
+          "wall": "3,0",
+          "od": 32,
+          "radius": 128,
+          "setback": {
+            "45": 2.8,
+            "90": 27.5
+          },
+          "reduction": {
+            "45": 26,
+            "90": 74
+          }
+        }
+      ]
+    },
+    {
+      "key": "tubeBenderMaxiCt",
+      "manufacturer": "Rothenberger",
+      "label": "TUBE BENDER MAXI",
+      "note": "Tabelle CT",
+      "method": "push",
+      "ref": {
+        "source": "rothenberger",
+        "where": "PDF-S. 4, Tabelle TUBE BENDER MAXI CT"
+      },
+      "rows": [
+        {
+          "d": "10",
+          "unit": "mm",
+          "wall": "0,6",
+          "od": 10,
+          "radius": 42.5,
+          "setback": {
+            "45": 0.8,
+            "90": 9
+          },
+          "reduction": {
+            "45": 12.5,
+            "90": 42.5
+          }
+        },
+        {
+          "d": "12",
+          "unit": "mm",
+          "wall": "0,6",
+          "od": 12,
+          "radius": 49,
+          "setback": {
+            "45": 1.1,
+            "90": 10.5
+          },
+          "reduction": {
+            "45": 14.5,
+            "90": 49
+          }
+        },
+        {
+          "d": "15",
+          "unit": "mm",
+          "wall": "0,7",
+          "od": 15,
+          "radius": 74,
+          "setback": {
+            "45": 1.7,
+            "90": 16
+          },
+          "reduction": {
+            "45": 22,
+            "90": 74
+          }
+        },
+        {
+          "d": "18",
+          "unit": "mm",
+          "wall": "0,7",
+          "od": 18,
+          "radius": 87,
+          "setback": {
+            "45": 1.9,
+            "90": 18.5
+          },
+          "reduction": {
+            "45": 25.5,
+            "90": 87
+          }
+        }
+      ]
+    },
+    {
+      "key": "tubeBender",
+      "manufacturer": "Rothenberger",
+      "label": "TUBE BENDER",
+      "note": "",
+      "method": "push",
+      "ref": {
+        "source": "rothenberger",
+        "where": "PDF-S. 3, Tabelle TUBE BENDER"
+      },
+      "rows": [
+        {
+          "d": "4,75/5",
+          "unit": "mm",
+          "radius": 20,
+          "setback": {
+            "45": 4.5,
+            "90": 4.5
+          },
+          "reduction": {
+            "45": 1,
+            "90": 10
+          }
+        },
+        {
+          "d": "6",
+          "unit": "mm",
+          "od": 6,
+          "radius": 23.5,
+          "setback": {
+            "45": 5,
+            "90": 5
+          },
+          "reduction": {
+            "45": 1.2,
+            "90": 11.5
+          }
+        },
+        {
+          "d": "8",
+          "unit": "mm",
+          "od": 8,
+          "radius": 28,
+          "setback": {
+            "45": 7,
+            "90": 7
+          },
+          "reduction": {
+            "45": 1.4,
+            "90": 14
+          }
+        },
+        {
+          "d": "9",
+          "unit": "mm",
+          "od": 9,
+          "radius": 30,
+          "setback": {
+            "45": 7,
+            "90": 7
+          },
+          "reduction": {
+            "45": 1.5,
+            "90": 15
+          }
+        },
+        {
+          "d": "10",
+          "unit": "mm",
+          "od": 10,
+          "radius": 34,
+          "setback": {
+            "45": 7.5,
+            "90": 7.5
+          },
+          "reduction": {
+            "45": 1.8,
+            "90": 17.5
+          }
+        },
+        {
+          "d": "12",
+          "unit": "mm",
+          "od": 12,
+          "radius": 37.5,
+          "setback": {
+            "45": 8.5,
+            "90": 8.5
+          },
+          "reduction": {
+            "45": 1.9,
+            "90": 19
+          }
+        },
+        {
+          "d": "3/16",
+          "unit": "inch",
+          "radius": 20,
+          "setback": {
+            "45": 4.5,
+            "90": 4.5
+          },
+          "reduction": {
+            "45": 1,
+            "90": 10
+          }
+        },
+        {
+          "d": "1/4",
+          "unit": "inch",
+          "radius": 23.5,
+          "setback": {
+            "45": 5,
+            "90": 5
+          },
+          "reduction": {
+            "45": 1.2,
+            "90": 11.5
+          }
+        },
+        {
+          "d": "5/16",
+          "unit": "inch",
+          "radius": 28,
+          "setback": {
+            "45": 7,
+            "90": 7
+          },
+          "reduction": {
+            "45": 1.4,
+            "90": 14
+          }
+        },
+        {
+          "d": "3/8",
+          "unit": "inch",
+          "radius": 34,
+          "setback": {
+            "45": 7.5,
+            "90": 7.5
+          },
+          "reduction": {
+            "45": 1.8,
+            "90": 17.5
+          }
+        },
+        {
+          "d": "1/2",
+          "unit": "inch",
+          "radius": 37.5,
+          "setback": {
+            "45": 8.5,
+            "90": 8.5
+          },
+          "reduction": {
+            "45": 1.9,
+            "90": 19
+          }
+        }
+      ]
+    },
+    {
+      "key": "robullStandard",
+      "manufacturer": "Rothenberger",
+      "label": "ROBULL Standard 90°",
+      "note": "",
+      "method": "push",
+      "ref": {
+        "source": "rothenberger",
+        "where": "PDF-S. 6, Tabelle ROBULL Standard 90°"
+      },
+      "rows": [
+        {
+          "d": "3/8",
+          "unit": "inch",
+          "radius": 45,
+          "setback": {
+            "45": 1,
+            "90": 10
+          },
+          "reduction": {
+            "45": 2,
+            "90": 20
+          }
+        },
+        {
+          "d": "1/2",
+          "unit": "inch",
+          "radius": 49,
+          "setback": {
+            "45": 1,
+            "90": 10.5
+          },
+          "reduction": {
+            "45": 2,
+            "90": 21
+          }
+        },
+        {
+          "d": "3/4",
+          "unit": "inch",
+          "radius": 65,
+          "setback": {
+            "45": 1.5,
+            "90": 14
+          },
+          "reduction": {
+            "45": 3,
+            "90": 28
+          }
+        },
+        {
+          "d": "1",
+          "unit": "inch",
+          "radius": 89,
+          "setback": {
+            "45": 2,
+            "90": 19
+          },
+          "reduction": {
+            "45": 4,
+            "90": 38
+          }
+        },
+        {
+          "d": "1 1/4",
+          "unit": "inch",
+          "radius": 115,
+          "setback": {
+            "45": 2.5,
+            "90": 25
+          },
+          "reduction": {
+            "45": 5,
+            "90": 50
+          }
+        },
+        {
+          "d": "1 1/2",
+          "unit": "inch",
+          "radius": 137,
+          "setback": {
+            "45": 3,
+            "90": 29.5
+          },
+          "reduction": {
+            "45": 6,
+            "90": 59
+          }
+        },
+        {
+          "d": "2",
+          "unit": "inch",
+          "radius": 200,
+          "setback": {
+            "45": 4,
+            "90": 43
+          },
+          "reduction": {
+            "45": 8,
+            "90": 86
+          }
+        },
+        {
+          "d": "2 1/2",
+          "unit": "inch",
+          "radius": 340,
+          "setback": {
+            "45": 7,
+            "90": 73
+          },
+          "reduction": {
+            "45": 14,
+            "90": 146
+          }
+        },
+        {
+          "d": "3",
+          "unit": "inch",
+          "radius": 530,
+          "setback": {
+            "45": 11.5,
+            "90": 114
+          },
+          "reduction": {
+            "45": 23,
+            "90": 228
+          }
+        }
+      ]
+    },
+    {
+      "key": "robullLong",
+      "manufacturer": "Rothenberger",
+      "label": "ROBULL mit langen Radien",
+      "note": "",
+      "method": "push",
+      "ref": {
+        "source": "rothenberger",
+        "where": "PDF-S. 6, Tabelle ROBULL mit langen Radien"
+      },
+      "rows": [
+        {
+          "d": "3/8",
+          "unit": "inch",
+          "radius": 55,
+          "setback": {
+            "45": 1,
+            "90": 12
+          },
+          "reduction": {
+            "45": 2,
+            "90": 24
+          }
+        },
+        {
+          "d": "1/2",
+          "unit": "inch",
+          "radius": 82,
+          "setback": {
+            "45": 2,
+            "90": 17
+          },
+          "reduction": {
+            "45": 3.5,
+            "90": 34
+          }
+        },
+        {
+          "d": "3/4",
+          "unit": "inch",
+          "radius": 111,
+          "setback": {
+            "45": 2.5,
+            "90": 24
+          },
+          "reduction": {
+            "45": 5,
+            "90": 48
+          }
+        },
+        {
+          "d": "1",
+          "unit": "inch",
+          "radius": 141,
+          "setback": {
+            "45": 3,
+            "90": 30.5
+          },
+          "reduction": {
+            "45": 6,
+            "90": 61
+          }
+        },
+        {
+          "d": "1 1/4",
+          "unit": "inch",
+          "radius": 177,
+          "setback": {
+            "45": 4,
+            "90": 38
+          },
+          "reduction": {
+            "45": 8,
+            "90": 76
+          }
+        },
+        {
+          "d": "1 1/2",
+          "unit": "inch",
+          "radius": 210,
+          "setback": {
+            "45": 4.5,
+            "90": 45
+          },
+          "reduction": {
+            "45": 9,
+            "90": 90
+          }
+        },
+        {
+          "d": "2",
+          "unit": "inch",
+          "radius": 242,
+          "setback": {
+            "45": 5,
+            "90": 52
+          },
+          "reduction": {
+            "45": 10,
+            "90": 104
+          }
+        }
+      ]
+    },
+    {
+      "key": "remsSwing",
+      "manufacturer": "REMS",
+      "label": "Swing",
+      "note": "",
+      "method": "mark",
+      "ref": {
+        "source": "rems",
+        "where": "PDF-S. 3, Fig. 6"
+      },
+      "rows": [
+        {
+          "d": "10",
+          "unit": "mm",
+          "od": 10,
+          "segment": "10, 3/8″",
+          "article": "153155",
+          "radius": 30
+        },
+        {
+          "d": "10 U",
+          "unit": "mm",
+          "segment": "12, 10 U, 1/2″",
+          "article": "153160",
+          "radius": 36
+        },
+        {
+          "d": "12",
+          "unit": "mm",
+          "od": 12,
+          "segment": "12, 10 U, 1/2″",
+          "article": "153160",
+          "radius": 36
+        },
+        {
+          "d": "12 U",
+          "unit": "mm",
+          "segment": "14, 12 U",
+          "article": "153170",
+          "radius": 50,
+          "label": "12 mm ummantelt · R 50"
+        },
+        {
+          "d": "12 U",
+          "unit": "mm",
+          "segment": "15, 12 U, 5/8″",
+          "article": "153175",
+          "radius": 55,
+          "label": "12 mm ummantelt · R 55"
+        },
+        {
+          "d": "14",
+          "unit": "mm",
+          "od": 14,
+          "segment": "14, 12 U",
+          "article": "153170",
+          "radius": 50
+        },
+        {
+          "d": "14 U",
+          "unit": "mm",
+          "segment": "16, 14 U",
+          "article": "153180",
+          "radius": 55,
+          "label": "14 mm ummantelt · R 55"
+        },
+        {
+          "d": "14 U",
+          "unit": "mm",
+          "segment": "18, 14 U, 15 U, 16 U, 3/4″",
+          "article": "153190",
+          "radius": 72,
+          "label": "14 mm ummantelt · R 72"
+        },
+        {
+          "d": "15",
+          "unit": "mm",
+          "od": 15,
+          "segment": "15, 12 U, 5/8″",
+          "article": "153175",
+          "radius": 55
+        },
+        {
+          "d": "15 U",
+          "unit": "mm",
+          "segment": "17, 15 U",
+          "article": "153185",
+          "radius": 60,
+          "label": "15 mm ummantelt · R 60"
+        },
+        {
+          "d": "15 U",
+          "unit": "mm",
+          "segment": "18, 14 U, 15 U, 16 U, 3/4″",
+          "article": "153190",
+          "radius": 72,
+          "label": "15 mm ummantelt · R 72"
+        },
+        {
+          "d": "16",
+          "unit": "mm",
+          "od": 16,
+          "segment": "16, 14 U",
+          "article": "153180",
+          "radius": 55
+        },
+        {
+          "d": "16 U",
+          "unit": "mm",
+          "segment": "18, 14 U, 15 U, 16 U, 3/4″",
+          "article": "153190",
+          "radius": 72
+        },
+        {
+          "d": "17",
+          "unit": "mm",
+          "od": 17,
+          "segment": "17, 15 U",
+          "article": "153185",
+          "radius": 60
+        },
+        {
+          "d": "18",
+          "unit": "mm",
+          "od": 18,
+          "segment": "18, 14 U, 15 U, 16 U, 3/4″",
+          "article": "153190",
+          "radius": 72
+        },
+        {
+          "d": "18 U",
+          "unit": "mm",
+          "segment": "20, 18 U",
+          "article": "153195",
+          "radius": 79,
+          "label": "18 mm ummantelt · R 79"
+        },
+        {
+          "d": "18 U",
+          "unit": "mm",
+          "segment": "22, 18 U, 7/8″",
+          "article": "153200",
+          "radius": 86,
+          "label": "18 mm ummantelt · R 86"
+        },
+        {
+          "d": "20",
+          "unit": "mm",
+          "od": 20,
+          "segment": "20, 18 U",
+          "article": "153195",
+          "radius": 79
+        },
+        {
+          "d": "22",
+          "unit": "mm",
+          "od": 22,
+          "segment": "22, 18 U, 7/8″",
+          "article": "153200",
+          "radius": 86
+        },
+        {
+          "d": "25",
+          "unit": "mm",
+          "od": 25,
+          "segment": "25, 26",
+          "article": "153205",
+          "radius": 88
+        },
+        {
+          "d": "26",
+          "unit": "mm",
+          "od": 26,
+          "segment": "25, 26",
+          "article": "153205",
+          "radius": 88
+        },
+        {
+          "d": "32",
+          "unit": "mm",
+          "od": 32,
+          "segment": "32",
+          "article": "153210",
+          "radius": 128
+        },
+        {
+          "d": "3/8",
+          "unit": "inch",
+          "segment": "10, 3/8″",
+          "article": "153155",
+          "radius": 30
+        },
+        {
+          "d": "1/2",
+          "unit": "inch",
+          "segment": "12, 10 U, 1/2″",
+          "article": "153160",
+          "radius": 36
+        },
+        {
+          "d": "5/8",
+          "unit": "inch",
+          "segment": "15, 12 U, 5/8″",
+          "article": "153175",
+          "radius": 55
+        },
+        {
+          "d": "3/4",
+          "unit": "inch",
+          "segment": "18, 14 U, 15 U, 16 U, 3/4″",
+          "article": "153190",
+          "radius": 72
+        },
+        {
+          "d": "7/8",
+          "unit": "inch",
+          "segment": "22, 18 U, 7/8″",
+          "article": "153200",
+          "radius": 86
+        }
+      ]
+    },
+    {
+      "key": "remsHydroSwing",
+      "manufacturer": "REMS",
+      "label": "Hydro-Swing",
+      "note": "",
+      "method": "mark",
+      "ref": {
+        "source": "rems",
+        "where": "PDF-S. 4, Fig. 8"
+      },
+      "rows": [
+        {
+          "d": "10",
+          "unit": "mm",
+          "od": 10,
+          "segment": "10, 3/8″",
+          "article": "153155",
+          "radius": 30
+        },
+        {
+          "d": "10 U",
+          "unit": "mm",
+          "segment": "12, 10 U, 1/2″",
+          "article": "153160",
+          "radius": 36
+        },
+        {
+          "d": "12",
+          "unit": "mm",
+          "od": 12,
+          "segment": "12, 10 U, 1/2″",
+          "article": "153160",
+          "radius": 36
+        },
+        {
+          "d": "12 U",
+          "unit": "mm",
+          "segment": "14, 12 U",
+          "article": "153170",
+          "radius": 50,
+          "label": "12 mm ummantelt · R 50"
+        },
+        {
+          "d": "12 U",
+          "unit": "mm",
+          "segment": "15, 12 U, 5/8″",
+          "article": "153175",
+          "radius": 55,
+          "label": "12 mm ummantelt · R 55"
+        },
+        {
+          "d": "14",
+          "unit": "mm",
+          "od": 14,
+          "segment": "14, 12 U",
+          "article": "153170",
+          "radius": 50
+        },
+        {
+          "d": "14 U",
+          "unit": "mm",
+          "segment": "16, 14 U",
+          "article": "153180",
+          "radius": 55,
+          "label": "14 mm ummantelt · R 55"
+        },
+        {
+          "d": "14 U",
+          "unit": "mm",
+          "segment": "18, 14 U, 15 U, 16 U, 3/4″",
+          "article": "153190",
+          "radius": 72,
+          "label": "14 mm ummantelt · R 72"
+        },
+        {
+          "d": "15",
+          "unit": "mm",
+          "od": 15,
+          "segment": "15",
+          "article": "153531",
+          "radius": 55,
+          "label": "15 mm · R 55 · Aluminium"
+        },
+        {
+          "d": "15",
+          "unit": "mm",
+          "od": 15,
+          "segment": "15, 12 U, 5/8″",
+          "article": "153175",
+          "radius": 55,
+          "label": "15 mm · R 55 · Polyamid"
+        },
+        {
+          "d": "15 U",
+          "unit": "mm",
+          "segment": "17, 15 U",
+          "article": "153185",
+          "radius": 60,
+          "label": "15 mm ummantelt · R 60"
+        },
+        {
+          "d": "15 U",
+          "unit": "mm",
+          "segment": "18, 14 U, 15 U, 16 U, 3/4″",
+          "article": "153190",
+          "radius": 72,
+          "label": "15 mm ummantelt · R 72"
+        },
+        {
+          "d": "16",
+          "unit": "mm",
+          "od": 16,
+          "segment": "16, 14 U",
+          "article": "153180",
+          "radius": 55
+        },
+        {
+          "d": "16 U",
+          "unit": "mm",
+          "segment": "18, 14 U, 15 U, 16 U, 3/4″",
+          "article": "153190",
+          "radius": 72
+        },
+        {
+          "d": "17",
+          "unit": "mm",
+          "od": 17,
+          "segment": "17, 15 U",
+          "article": "153185",
+          "radius": 60
+        },
+        {
+          "d": "18",
+          "unit": "mm",
+          "od": 18,
+          "segment": "18",
+          "article": "153532",
+          "radius": 72,
+          "label": "18 mm · R 72 · Aluminium"
+        },
+        {
+          "d": "18",
+          "unit": "mm",
+          "od": 18,
+          "segment": "18, 14 U, 15 U, 16 U, 3/4″",
+          "article": "153190",
+          "radius": 72,
+          "label": "18 mm · R 72 · Polyamid"
+        },
+        {
+          "d": "18 U",
+          "unit": "mm",
+          "segment": "20, 18 U",
+          "article": "153195",
+          "radius": 79,
+          "label": "18 mm ummantelt · R 79"
+        },
+        {
+          "d": "18 U",
+          "unit": "mm",
+          "segment": "22, 18 U, 7/8″",
+          "article": "153540",
+          "radius": 86,
+          "label": "18 mm ummantelt · R 86"
+        },
+        {
+          "d": "20",
+          "unit": "mm",
+          "od": 20,
+          "segment": "20, 18 U",
+          "article": "153195",
+          "radius": 79
+        },
+        {
+          "d": "22",
+          "unit": "mm",
+          "od": 22,
+          "segment": "22, 18 U, 7/8″",
+          "article": "153540",
+          "radius": 86
+        },
+        {
+          "d": "25",
+          "unit": "mm",
+          "od": 25,
+          "segment": "25, 26",
+          "article": "153205",
+          "radius": 88
+        },
+        {
+          "d": "26",
+          "unit": "mm",
+          "od": 26,
+          "segment": "25, 26",
+          "article": "153205",
+          "radius": 88
+        },
+        {
+          "d": "32",
+          "unit": "mm",
+          "od": 32,
+          "segment": "32",
+          "article": "153210",
+          "radius": 128
+        },
+        {
+          "d": "3/8",
+          "unit": "inch",
+          "segment": "10, 3/8″",
+          "article": "153155",
+          "radius": 30
+        },
+        {
+          "d": "1/2",
+          "unit": "inch",
+          "segment": "12, 10 U, 1/2″",
+          "article": "153160",
+          "radius": 36
+        },
+        {
+          "d": "5/8",
+          "unit": "inch",
+          "segment": "15, 12 U, 5/8″",
+          "article": "153175",
+          "radius": 55
+        },
+        {
+          "d": "3/4",
+          "unit": "inch",
+          "segment": "18, 14 U, 15 U, 16 U, 3/4″",
+          "article": "153190",
+          "radius": 72
+        },
+        {
+          "d": "7/8",
+          "unit": "inch",
+          "segment": "22, 18 U, 7/8″",
+          "article": "153540",
+          "radius": 86
+        }
+      ]
+    },
+    {
+      "key": "remsCurvo",
+      "manufacturer": "REMS",
+      "label": "Curvo",
+      "note": "",
+      "method": "correction",
+      "ref": {
+        "source": "remsCurvo",
+        "where": "PDF-S. 4, Fig. 2"
+      },
+      "rows": [
+        {
+          "d": "10",
+          "unit": "mm",
+          "od": 10,
+          "segment": "10, Polyamid",
+          "article": "581400",
+          "radius": 40,
+          "setback": {
+            "45": 20,
+            "90": 45
+          }
+        },
+        {
+          "d": "10 U",
+          "unit": "mm",
+          "segment": "14, 10 U, 1/4″ (DN 6), Polyamid",
+          "article": "581420",
+          "radius": 50,
+          "setback": {
+            "45": 23,
+            "90": 53
+          }
+        },
+        {
+          "d": "12",
+          "unit": "mm",
+          "od": 12,
+          "segment": "12, Polyamid",
+          "article": "581410",
+          "radius": 45,
+          "setback": {
+            "45": 22,
+            "90": 49
+          }
+        },
+        {
+          "d": "12 U",
+          "unit": "mm",
+          "segment": "16, 12 U, Polyamid",
+          "article": "581440",
+          "radius": 60,
+          "setback": {
+            "45": 28,
+            "90": 62
+          }
+        },
+        {
+          "d": "14",
+          "unit": "mm",
+          "od": 14,
+          "segment": "14, 10 U, 1/4″ (DN 6), Polyamid",
+          "article": "581420",
+          "radius": 50,
+          "setback": {
+            "45": 23,
+            "90": 53
+          }
+        },
+        {
+          "d": "14 U",
+          "unit": "mm",
+          "segment": "18, 14 U, 15 U, 3/8″ (DN 10), Polyamid",
+          "article": "581450",
+          "radius": 70,
+          "setback": {
+            "45": 33,
+            "90": 75
+          }
+        },
+        {
+          "d": "15",
+          "unit": "mm",
+          "od": 15,
+          "segment": "15, Polyamid",
+          "article": "581430",
+          "radius": 55,
+          "setback": {
+            "45": 25,
+            "90": 56
+          },
+          "label": "15 mm · R 55"
+        },
+        {
+          "d": "15 U",
+          "unit": "mm",
+          "segment": "17, 15 U, Polyamid",
+          "article": "581110",
+          "radius": 56,
+          "setback": {
+            "45": 27,
+            "90": 60
+          },
+          "label": "15 mm ummantelt · R 56"
+        },
+        {
+          "d": "15",
+          "unit": "mm",
+          "od": 15,
+          "segment": "15, Polyamid",
+          "article": "581290",
+          "radius": 65,
+          "setback": {
+            "45": 32,
+            "90": 70
+          },
+          "label": "15 mm · R 65"
+        },
+        {
+          "d": "15 U",
+          "unit": "mm",
+          "segment": "18, 14 U, 15 U, 3/8″ (DN 10), Polyamid",
+          "article": "581450",
+          "radius": 70,
+          "setback": {
+            "45": 33,
+            "90": 75
+          },
+          "label": "15 mm ummantelt · R 70"
+        },
+        {
+          "d": "16",
+          "unit": "mm",
+          "od": 16,
+          "segment": "16, 12 U, Polyamid",
+          "article": "581440",
+          "radius": 60,
+          "setback": {
+            "45": 28,
+            "90": 62
+          }
+        },
+        {
+          "d": "16 U",
+          "unit": "mm",
+          "segment": "20, 16 U, 18 U, Polyamid",
+          "article": "581080",
+          "radius": 75,
+          "setback": {
+            "45": 36,
+            "90": 80
+          }
+        },
+        {
+          "d": "17",
+          "unit": "mm",
+          "od": 17,
+          "segment": "17, 15 U, Polyamid",
+          "article": "581110",
+          "radius": 56,
+          "setback": {
+            "45": 27,
+            "90": 60
+          }
+        },
+        {
+          "d": "18",
+          "unit": "mm",
+          "od": 18,
+          "segment": "18, 14 U, 15 U, 3/8″ (DN 10), Polyamid",
+          "article": "581450",
+          "radius": 70,
+          "setback": {
+            "45": 33,
+            "90": 75
+          }
+        },
+        {
+          "d": "18 U",
+          "unit": "mm",
+          "segment": "20, 16 U, 18 U, Polyamid",
+          "article": "581080",
+          "radius": 75,
+          "setback": {
+            "45": 36,
+            "90": 80
+          },
+          "label": "18 mm ummantelt · R 75"
+        },
+        {
+          "d": "18 U",
+          "unit": "mm",
+          "segment": "22, 18 U, 1/2″ (DN 15), Aluminium",
+          "article": "581460",
+          "radius": 77,
+          "setback": {
+            "45": 36,
+            "90": 81
+          },
+          "label": "18 mm ummantelt · R 77"
+        },
+        {
+          "d": "18 U",
+          "unit": "mm",
+          "segment": "22, 18 U, 1/2″ (DN 15), Polyamid",
+          "article": "581470",
+          "radius": 88,
+          "setback": {
+            "45": 41,
+            "90": 91
+          },
+          "label": "18 mm ummantelt · R 88"
+        },
+        {
+          "d": "20",
+          "unit": "mm",
+          "od": 20,
+          "segment": "20, 16 U, 18 U, Polyamid",
+          "article": "581080",
+          "radius": 75,
+          "setback": {
+            "45": 36,
+            "90": 80
+          }
+        },
+        {
+          "d": "22 U",
+          "unit": "mm",
+          "segment": "24, 22 U, Polyamid",
+          "article": "581130",
+          "radius": 75,
+          "setback": {
+            "45": 38,
+            "90": 85
+          }
+        },
+        {
+          "d": "22",
+          "unit": "mm",
+          "od": 22,
+          "segment": "22, 18 U, 1/2″ (DN 15), Aluminium",
+          "article": "581460",
+          "radius": 77,
+          "setback": {
+            "45": 36,
+            "90": 81
+          },
+          "label": "22 mm · R 77"
+        },
+        {
+          "d": "22",
+          "unit": "mm",
+          "od": 22,
+          "segment": "22, 18 U, 1/2″ (DN 15), Polyamid",
+          "article": "581470",
+          "radius": 88,
+          "setback": {
+            "45": 41,
+            "90": 91
+          },
+          "label": "22 mm · R 88"
+        },
+        {
+          "d": "24",
+          "unit": "mm",
+          "od": 24,
+          "segment": "24, 22 U, Polyamid",
+          "article": "581130",
+          "radius": 75,
+          "setback": {
+            "45": 38,
+            "90": 85
+          }
+        },
+        {
+          "d": "25",
+          "unit": "mm",
+          "od": 25,
+          "segment": "25, Polyamid",
+          "article": "581180",
+          "radius": 98,
+          "setback": {
+            "45": 46,
+            "90": 103
+          }
+        },
+        {
+          "d": "26",
+          "unit": "mm",
+          "od": 26,
+          "segment": "26, Aluminium",
+          "article": "581270",
+          "radius": 98,
+          "setback": {
+            "45": 49,
+            "90": 108
+          }
+        },
+        {
+          "d": "28 U",
+          "unit": "mm",
+          "segment": "30, 28 U, Polyamid",
+          "article": "581150",
+          "radius": 98,
+          "setback": {
+            "45": 47,
+            "90": 105
+          }
+        },
+        {
+          "d": "28",
+          "unit": "mm",
+          "od": 28,
+          "segment": "28, Polyamid",
+          "article": "581070",
+          "radius": 102,
+          "setback": {
+            "45": 49,
+            "90": 108
+          },
+          "notes": [
+            "Für harte und halbharte Kupferrohre, auch dünnwandig (EN 1057).",
+            "Laut Fußnote der Tabelle ist nach DVGW-Arbeitsblatt GW 392 für harte und halbharte Kupferrohre Ø 28 mm ein Mindestbiegeradius von 114 mm erforderlich, Wanddicke ab 0,9 mm."
+          ],
+          "label": "28 mm · R 102 · Polyamid"
+        },
+        {
+          "d": "28",
+          "unit": "mm",
+          "od": 28,
+          "segment": "28, 3/4″ (DN 20), Aluminium",
+          "article": "581260",
+          "radius": 102,
+          "setback": {
+            "45": 50,
+            "90": 110
+          },
+          "notes": [
+            "Für harte Kupferrohre (EN 1057).",
+            "Laut Fußnote der Tabelle ist nach DVGW-Arbeitsblatt GW 392 für harte und halbharte Kupferrohre Ø 28 mm ein Mindestbiegeradius von 114 mm erforderlich, Wanddicke ab 0,9 mm."
+          ],
+          "label": "28 mm · R 102 · Aluminium"
+        },
+        {
+          "d": "28",
+          "unit": "mm",
+          "od": 28,
+          "segment": "28, 3/4″ (DN 20), Aluminium",
+          "article": "581310",
+          "radius": 114,
+          "setback": {
+            "45": 54,
+            "90": 120
+          },
+          "notes": [
+            "Für harte Kupferrohre (EN 1057)."
+          ],
+          "label": "28 mm · R 114"
+        },
+        {
+          "d": "30",
+          "unit": "mm",
+          "od": 30,
+          "segment": "30, 28 U, Polyamid",
+          "article": "581150",
+          "radius": 98,
+          "setback": {
+            "45": 47,
+            "90": 105
+          }
+        },
+        {
+          "d": "32",
+          "unit": "mm",
+          "od": 32,
+          "segment": "32, Polyamid",
+          "article": "581280",
+          "radius": 98,
+          "setback": {
+            "45": 50,
+            "90": 110
+          },
+          "label": "32 mm · R 98"
+        },
+        {
+          "d": "32",
+          "unit": "mm",
+          "od": 32,
+          "segment": "32, Aluminium",
+          "article": "581320",
+          "radius": 114,
+          "setback": {
+            "45": 54,
+            "90": 121
+          },
+          "label": "32 mm · R 114"
+        },
+        {
+          "d": "35",
+          "unit": "mm",
+          "od": 35,
+          "segment": "35, Aluminium",
+          "article": "581350",
+          "radius": 140,
+          "setback": {
+            "45": 68,
+            "90": 150
+          }
+        },
+        {
+          "d": "40",
+          "unit": "mm",
+          "od": 40,
+          "segment": "40, Aluminium",
+          "article": "581330",
+          "radius": 140,
+          "setback": {
+            "45": 67,
+            "90": 148
+          }
+        },
+        {
+          "d": "1/4",
+          "unit": "inch",
+          "label": "1/4″ (DN 6)",
+          "segment": "14, 10 U, 1/4″ (DN 6), Polyamid",
+          "article": "581420",
+          "radius": 50,
+          "setback": {
+            "45": 23,
+            "90": 53
+          }
+        },
+        {
+          "d": "3/8",
+          "unit": "inch",
+          "label": "3/8″ (DN 10)",
+          "segment": "18, 14 U, 15 U, 3/8″ (DN 10), Polyamid",
+          "article": "581450",
+          "radius": 70,
+          "setback": {
+            "45": 33,
+            "90": 75
+          }
+        },
+        {
+          "d": "1/2",
+          "unit": "inch",
+          "label": "1/2″ (DN 15) · R 77",
+          "segment": "22, 18 U, 1/2″ (DN 15), Aluminium",
+          "article": "581460",
+          "radius": 77,
+          "setback": {
+            "45": 36,
+            "90": 81
+          }
+        },
+        {
+          "d": "1/2",
+          "unit": "inch",
+          "label": "1/2″ (DN 15) · R 88",
+          "segment": "22, 18 U, 1/2″ (DN 15), Polyamid",
+          "article": "581470",
+          "radius": 88,
+          "setback": {
+            "45": 41,
+            "90": 91
+          }
+        },
+        {
+          "d": "3/4",
+          "unit": "inch",
+          "label": "3/4″ (DN 20) · R 102",
+          "segment": "28, 3/4″ (DN 20), Aluminium",
+          "article": "581260",
+          "radius": 102,
+          "setback": {
+            "45": 50,
+            "90": 110
+          },
+          "notes": [
+            "Für harte Kupferrohre (EN 1057).",
+            "Laut Fußnote der Tabelle ist nach DVGW-Arbeitsblatt GW 392 für harte und halbharte Kupferrohre Ø 28 mm ein Mindestbiegeradius von 114 mm erforderlich, Wanddicke ab 0,9 mm."
+          ]
+        },
+        {
+          "d": "3/4",
+          "unit": "inch",
+          "label": "3/4″ (DN 20) · R 114",
+          "segment": "28, 3/4″ (DN 20), Aluminium",
+          "article": "581310",
+          "radius": 114,
+          "setback": {
+            "45": 54,
+            "90": 120
+          },
+          "notes": [
+            "Für harte Kupferrohre (EN 1057)."
+          ]
+        },
+        {
+          "d": "3/8",
+          "unit": "inch",
+          "od": 9.5,
+          "label": "3/8″ (9,5 mm)",
+          "segment": "3/8″ (9,5 mm), Polyamid",
+          "article": "581200",
+          "radius": 43,
+          "setback": {
+            "45": 22,
+            "90": 48
+          }
+        },
+        {
+          "d": "1/2",
+          "unit": "inch",
+          "od": 12.7,
+          "label": "1/2″ (12,7 mm)",
+          "segment": "1/2″ (12,7 mm), Polyamid",
+          "article": "581210",
+          "radius": 52,
+          "setback": {
+            "45": 27,
+            "90": 60
+          }
+        },
+        {
+          "d": "5/8",
+          "unit": "inch",
+          "od": 15.9,
+          "label": "5/8″ (15,9 mm)",
+          "segment": "5/8″ (15,9 mm), Polyamid",
+          "article": "581220",
+          "radius": 63,
+          "setback": {
+            "45": 32,
+            "90": 70
+          }
+        },
+        {
+          "d": "3/4",
+          "unit": "inch",
+          "od": 19.1,
+          "label": "3/4″ (19,1 mm)",
+          "segment": "3/4″ (19,1 mm), Polyamid",
+          "article": "581230",
+          "radius": 75,
+          "setback": {
+            "45": 37,
+            "90": 82
+          }
+        },
+        {
+          "d": "7/8",
+          "unit": "inch",
+          "od": 22.2,
+          "label": "7/8″ (22,2 mm)",
+          "segment": "7/8″ (22,2 mm), Polyamid",
+          "article": "581240",
+          "radius": 98,
+          "setback": {
+            "45": 48,
+            "90": 107
+          }
+        },
+        {
+          "d": "1",
+          "unit": "inch",
+          "od": 25.4,
+          "label": "1″ (25,4 mm) · R 101 · Aluminium",
+          "segment": "1″ (25,4 mm), Aluminium",
+          "article": "581360",
+          "radius": 101,
+          "setback": {
+            "45": 50,
+            "90": 112
+          }
+        },
+        {
+          "d": "1",
+          "unit": "inch",
+          "od": 25.4,
+          "label": "1″ (25,4 mm) · R 101 · Polyamid",
+          "segment": "1″ (25,4 mm), Polyamid",
+          "article": "581370",
+          "radius": 101,
+          "setback": {
+            "45": 50,
+            "90": 112
+          }
+        },
+        {
+          "d": "1 1/8",
+          "unit": "inch",
+          "od": 28.6,
+          "label": "1 1/8″ (28,6 mm) · R 102",
+          "segment": "1 1/8″ (28,6 mm), Aluminium",
+          "article": "581260",
+          "radius": 102,
+          "setback": {
+            "45": 44,
+            "90": 110
+          }
+        },
+        {
+          "d": "1 1/8",
+          "unit": "inch",
+          "od": 28.6,
+          "label": "1 1/8″ (28,6 mm) · R 115",
+          "segment": "1 1/8″ (28,6 mm), Aluminium",
+          "article": "581380",
+          "radius": 115,
+          "setback": {
+            "45": 53,
+            "90": 117
+          }
+        },
+        {
+          "d": "1 1/4",
+          "unit": "inch",
+          "od": 31.8,
+          "label": "1 1/4″ (31,8 mm) · R 114",
+          "segment": "1 1/4″ (31,8 mm), Aluminium",
+          "article": "581320",
+          "radius": 114,
+          "setback": {
+            "45": 55,
+            "90": 123
+          }
+        },
+        {
+          "d": "1 1/4",
+          "unit": "inch",
+          "od": 31.8,
+          "label": "1 1/4″ (31,8 mm) · R 133",
+          "segment": "1 1/4″ (31,8 mm), Aluminium",
+          "article": "581390",
+          "radius": 133,
+          "setback": {
+            "45": 65,
+            "90": 145
+          }
+        },
+        {
+          "d": "1 3/8",
+          "unit": "inch",
+          "od": 34.9,
+          "label": "1 3/8″ (34,9 mm)",
+          "segment": "1 3/8″ (34,9 mm), Aluminium",
+          "article": "581350",
+          "radius": 140,
+          "setback": {
+            "45": 68,
+            "90": 150
+          }
+        }
+      ]
+    },
+    {
+      "key": "remsCurvo22V",
+      "manufacturer": "REMS",
+      "label": "Curvo 22 V",
+      "note": "",
+      "method": "correction",
+      "ref": {
+        "source": "remsCurvo",
+        "where": "PDF-S. 4, Fig. 2"
+      },
+      "rows": [
+        {
+          "d": "10",
+          "unit": "mm",
+          "od": 10,
+          "segment": "10, Polyamid",
+          "article": "581400",
+          "radius": 40,
+          "setback": {
+            "45": 20,
+            "90": 45
+          }
+        },
+        {
+          "d": "10 U",
+          "unit": "mm",
+          "segment": "14, 10 U, 1/4″ (DN 6), Polyamid",
+          "article": "581420",
+          "radius": 50,
+          "setback": {
+            "45": 23,
+            "90": 53
+          }
+        },
+        {
+          "d": "12",
+          "unit": "mm",
+          "od": 12,
+          "segment": "12, Polyamid",
+          "article": "581410",
+          "radius": 45,
+          "setback": {
+            "45": 22,
+            "90": 49
+          }
+        },
+        {
+          "d": "12 U",
+          "unit": "mm",
+          "segment": "16, 12 U, Polyamid",
+          "article": "581440",
+          "radius": 60,
+          "setback": {
+            "45": 28,
+            "90": 62
+          }
+        },
+        {
+          "d": "14",
+          "unit": "mm",
+          "od": 14,
+          "segment": "14, 10 U, 1/4″ (DN 6), Polyamid",
+          "article": "581420",
+          "radius": 50,
+          "setback": {
+            "45": 23,
+            "90": 53
+          }
+        },
+        {
+          "d": "14 U",
+          "unit": "mm",
+          "segment": "18, 14 U, 15 U, 3/8″ (DN 10), Polyamid",
+          "article": "581450",
+          "radius": 70,
+          "setback": {
+            "45": 33,
+            "90": 75
+          }
+        },
+        {
+          "d": "15",
+          "unit": "mm",
+          "od": 15,
+          "segment": "15, Polyamid",
+          "article": "581430",
+          "radius": 55,
+          "setback": {
+            "45": 25,
+            "90": 56
+          },
+          "label": "15 mm · R 55"
+        },
+        {
+          "d": "15 U",
+          "unit": "mm",
+          "segment": "17, 15 U, Polyamid",
+          "article": "581110",
+          "radius": 56,
+          "setback": {
+            "45": 27,
+            "90": 60
+          },
+          "label": "15 mm ummantelt · R 56"
+        },
+        {
+          "d": "15",
+          "unit": "mm",
+          "od": 15,
+          "segment": "15, Polyamid",
+          "article": "581290",
+          "radius": 65,
+          "setback": {
+            "45": 32,
+            "90": 70
+          },
+          "label": "15 mm · R 65"
+        },
+        {
+          "d": "15 U",
+          "unit": "mm",
+          "segment": "18, 14 U, 15 U, 3/8″ (DN 10), Polyamid",
+          "article": "581450",
+          "radius": 70,
+          "setback": {
+            "45": 33,
+            "90": 75
+          },
+          "label": "15 mm ummantelt · R 70"
+        },
+        {
+          "d": "16",
+          "unit": "mm",
+          "od": 16,
+          "segment": "16, 12 U, Polyamid",
+          "article": "581440",
+          "radius": 60,
+          "setback": {
+            "45": 28,
+            "90": 62
+          }
+        },
+        {
+          "d": "16 U",
+          "unit": "mm",
+          "segment": "20, 16 U, 18 U, Polyamid",
+          "article": "581080",
+          "radius": 75,
+          "setback": {
+            "45": 36,
+            "90": 80
+          }
+        },
+        {
+          "d": "17",
+          "unit": "mm",
+          "od": 17,
+          "segment": "17, 15 U, Polyamid",
+          "article": "581110",
+          "radius": 56,
+          "setback": {
+            "45": 27,
+            "90": 60
+          }
+        },
+        {
+          "d": "18",
+          "unit": "mm",
+          "od": 18,
+          "segment": "18, 14 U, 15 U, 3/8″ (DN 10), Polyamid",
+          "article": "581450",
+          "radius": 70,
+          "setback": {
+            "45": 33,
+            "90": 75
+          }
+        },
+        {
+          "d": "18 U",
+          "unit": "mm",
+          "segment": "20, 16 U, 18 U, Polyamid",
+          "article": "581080",
+          "radius": 75,
+          "setback": {
+            "45": 36,
+            "90": 80
+          },
+          "label": "18 mm ummantelt · R 75"
+        },
+        {
+          "d": "18 U",
+          "unit": "mm",
+          "segment": "22, 18 U, 1/2″ (DN 15), Aluminium",
+          "article": "581460",
+          "radius": 77,
+          "setback": {
+            "45": 36,
+            "90": 81
+          },
+          "label": "18 mm ummantelt · R 77"
+        },
+        {
+          "d": "18 U",
+          "unit": "mm",
+          "segment": "22, 18 U, 1/2″ (DN 15), Polyamid",
+          "article": "581470",
+          "radius": 88,
+          "setback": {
+            "45": 41,
+            "90": 91
+          },
+          "label": "18 mm ummantelt · R 88"
+        },
+        {
+          "d": "20",
+          "unit": "mm",
+          "od": 20,
+          "segment": "20, 16 U, 18 U, Polyamid",
+          "article": "581080",
+          "radius": 75,
+          "setback": {
+            "45": 36,
+            "90": 80
+          }
+        },
+        {
+          "d": "22 U",
+          "unit": "mm",
+          "segment": "24, 22 U, Polyamid",
+          "article": "581130",
+          "radius": 75,
+          "setback": {
+            "45": 38,
+            "90": 85
+          }
+        },
+        {
+          "d": "22",
+          "unit": "mm",
+          "od": 22,
+          "segment": "22, 18 U, 1/2″ (DN 15), Aluminium",
+          "article": "581460",
+          "radius": 77,
+          "setback": {
+            "45": 36,
+            "90": 81
+          },
+          "label": "22 mm · R 77"
+        },
+        {
+          "d": "22",
+          "unit": "mm",
+          "od": 22,
+          "segment": "22, 18 U, 1/2″ (DN 15), Polyamid",
+          "article": "581470",
+          "radius": 88,
+          "setback": {
+            "45": 41,
+            "90": 91
+          },
+          "label": "22 mm · R 88"
+        },
+        {
+          "d": "24",
+          "unit": "mm",
+          "od": 24,
+          "segment": "24, 22 U, Polyamid",
+          "article": "581130",
+          "radius": 75,
+          "setback": {
+            "45": 38,
+            "90": 85
+          }
+        },
+        {
+          "d": "25",
+          "unit": "mm",
+          "od": 25,
+          "segment": "25, Polyamid",
+          "article": "581180",
+          "radius": 98,
+          "setback": {
+            "45": 46,
+            "90": 103
+          }
+        },
+        {
+          "d": "26",
+          "unit": "mm",
+          "od": 26,
+          "segment": "26, Aluminium",
+          "article": "581270",
+          "radius": 98,
+          "setback": {
+            "45": 49,
+            "90": 108
+          }
+        },
+        {
+          "d": "28 U",
+          "unit": "mm",
+          "segment": "30, 28 U, Polyamid",
+          "article": "581150",
+          "radius": 98,
+          "setback": {
+            "45": 47,
+            "90": 105
+          }
+        },
+        {
+          "d": "28",
+          "unit": "mm",
+          "od": 28,
+          "segment": "28, Polyamid",
+          "article": "581070",
+          "radius": 102,
+          "setback": {
+            "45": 49,
+            "90": 108
+          },
+          "notes": [
+            "Für harte und halbharte Kupferrohre, auch dünnwandig (EN 1057).",
+            "Laut Fußnote der Tabelle ist nach DVGW-Arbeitsblatt GW 392 für harte und halbharte Kupferrohre Ø 28 mm ein Mindestbiegeradius von 114 mm erforderlich, Wanddicke ab 0,9 mm."
+          ],
+          "label": "28 mm · R 102 · Polyamid"
+        },
+        {
+          "d": "28",
+          "unit": "mm",
+          "od": 28,
+          "segment": "28, 3/4″ (DN 20), Aluminium",
+          "article": "581260",
+          "radius": 102,
+          "setback": {
+            "45": 50,
+            "90": 110
+          },
+          "notes": [
+            "Für harte Kupferrohre (EN 1057).",
+            "Laut Fußnote der Tabelle ist nach DVGW-Arbeitsblatt GW 392 für harte und halbharte Kupferrohre Ø 28 mm ein Mindestbiegeradius von 114 mm erforderlich, Wanddicke ab 0,9 mm."
+          ],
+          "label": "28 mm · R 102 · Aluminium"
+        },
+        {
+          "d": "28",
+          "unit": "mm",
+          "od": 28,
+          "segment": "28, 3/4″ (DN 20), Aluminium",
+          "article": "581310",
+          "radius": 114,
+          "setback": {
+            "45": 54,
+            "90": 120
+          },
+          "notes": [
+            "Für harte Kupferrohre (EN 1057)."
+          ],
+          "label": "28 mm · R 114"
+        },
+        {
+          "d": "30",
+          "unit": "mm",
+          "od": 30,
+          "segment": "30, 28 U, Polyamid",
+          "article": "581150",
+          "radius": 98,
+          "setback": {
+            "45": 47,
+            "90": 105
+          }
+        },
+        {
+          "d": "32",
+          "unit": "mm",
+          "od": 32,
+          "segment": "32, Polyamid",
+          "article": "581280",
+          "radius": 98,
+          "setback": {
+            "45": 50,
+            "90": 110
+          },
+          "label": "32 mm · R 98"
+        },
+        {
+          "d": "32",
+          "unit": "mm",
+          "od": 32,
+          "segment": "32, Aluminium",
+          "article": "581320",
+          "radius": 114,
+          "setback": {
+            "45": 54,
+            "90": 121
+          },
+          "label": "32 mm · R 114"
+        },
+        {
+          "d": "40",
+          "unit": "mm",
+          "od": 40,
+          "segment": "40, Aluminium",
+          "article": "581330",
+          "radius": 140,
+          "setback": {
+            "45": 67,
+            "90": 148
+          }
+        },
+        {
+          "d": "1/4",
+          "unit": "inch",
+          "label": "1/4″ (DN 6)",
+          "segment": "14, 10 U, 1/4″ (DN 6), Polyamid",
+          "article": "581420",
+          "radius": 50,
+          "setback": {
+            "45": 23,
+            "90": 53
+          }
+        },
+        {
+          "d": "3/8",
+          "unit": "inch",
+          "label": "3/8″ (DN 10)",
+          "segment": "18, 14 U, 15 U, 3/8″ (DN 10), Polyamid",
+          "article": "581450",
+          "radius": 70,
+          "setback": {
+            "45": 33,
+            "90": 75
+          }
+        },
+        {
+          "d": "1/2",
+          "unit": "inch",
+          "label": "1/2″ (DN 15) · R 77",
+          "segment": "22, 18 U, 1/2″ (DN 15), Aluminium",
+          "article": "581460",
+          "radius": 77,
+          "setback": {
+            "45": 36,
+            "90": 81
+          }
+        },
+        {
+          "d": "1/2",
+          "unit": "inch",
+          "label": "1/2″ (DN 15) · R 88",
+          "segment": "22, 18 U, 1/2″ (DN 15), Polyamid",
+          "article": "581470",
+          "radius": 88,
+          "setback": {
+            "45": 41,
+            "90": 91
+          }
+        },
+        {
+          "d": "3/4",
+          "unit": "inch",
+          "label": "3/4″ (DN 20) · R 102",
+          "segment": "28, 3/4″ (DN 20), Aluminium",
+          "article": "581260",
+          "radius": 102,
+          "setback": {
+            "45": 50,
+            "90": 110
+          },
+          "notes": [
+            "Für harte Kupferrohre (EN 1057).",
+            "Laut Fußnote der Tabelle ist nach DVGW-Arbeitsblatt GW 392 für harte und halbharte Kupferrohre Ø 28 mm ein Mindestbiegeradius von 114 mm erforderlich, Wanddicke ab 0,9 mm."
+          ]
+        },
+        {
+          "d": "3/4",
+          "unit": "inch",
+          "label": "3/4″ (DN 20) · R 114",
+          "segment": "28, 3/4″ (DN 20), Aluminium",
+          "article": "581310",
+          "radius": 114,
+          "setback": {
+            "45": 54,
+            "90": 120
+          },
+          "notes": [
+            "Für harte Kupferrohre (EN 1057)."
+          ]
+        },
+        {
+          "d": "3/8",
+          "unit": "inch",
+          "od": 9.5,
+          "label": "3/8″ (9,5 mm)",
+          "segment": "3/8″ (9,5 mm), Polyamid",
+          "article": "581200",
+          "radius": 43,
+          "setback": {
+            "45": 22,
+            "90": 48
+          }
+        },
+        {
+          "d": "1/2",
+          "unit": "inch",
+          "od": 12.7,
+          "label": "1/2″ (12,7 mm)",
+          "segment": "1/2″ (12,7 mm), Polyamid",
+          "article": "581210",
+          "radius": 52,
+          "setback": {
+            "45": 27,
+            "90": 60
+          }
+        },
+        {
+          "d": "5/8",
+          "unit": "inch",
+          "od": 15.9,
+          "label": "5/8″ (15,9 mm)",
+          "segment": "5/8″ (15,9 mm), Polyamid",
+          "article": "581220",
+          "radius": 63,
+          "setback": {
+            "45": 32,
+            "90": 70
+          }
+        },
+        {
+          "d": "3/4",
+          "unit": "inch",
+          "od": 19.1,
+          "label": "3/4″ (19,1 mm)",
+          "segment": "3/4″ (19,1 mm), Polyamid",
+          "article": "581230",
+          "radius": 75,
+          "setback": {
+            "45": 37,
+            "90": 82
+          }
+        },
+        {
+          "d": "7/8",
+          "unit": "inch",
+          "od": 22.2,
+          "label": "7/8″ (22,2 mm)",
+          "segment": "7/8″ (22,2 mm), Polyamid",
+          "article": "581240",
+          "radius": 98,
+          "setback": {
+            "45": 48,
+            "90": 107
+          }
+        },
+        {
+          "d": "1",
+          "unit": "inch",
+          "od": 25.4,
+          "label": "1″ (25,4 mm) · R 101 · Aluminium",
+          "segment": "1″ (25,4 mm), Aluminium",
+          "article": "581360",
+          "radius": 101,
+          "setback": {
+            "45": 50,
+            "90": 112
+          }
+        },
+        {
+          "d": "1",
+          "unit": "inch",
+          "od": 25.4,
+          "label": "1″ (25,4 mm) · R 101 · Polyamid",
+          "segment": "1″ (25,4 mm), Polyamid",
+          "article": "581370",
+          "radius": 101,
+          "setback": {
+            "45": 50,
+            "90": 112
+          }
+        },
+        {
+          "d": "1 1/8",
+          "unit": "inch",
+          "od": 28.6,
+          "label": "1 1/8″ (28,6 mm) · R 102",
+          "segment": "1 1/8″ (28,6 mm), Aluminium",
+          "article": "581260",
+          "radius": 102,
+          "setback": {
+            "45": 44,
+            "90": 110
+          }
+        },
+        {
+          "d": "1 1/8",
+          "unit": "inch",
+          "od": 28.6,
+          "label": "1 1/8″ (28,6 mm) · R 115",
+          "segment": "1 1/8″ (28,6 mm), Aluminium",
+          "article": "581380",
+          "radius": 115,
+          "setback": {
+            "45": 53,
+            "90": 117
+          }
+        }
+      ]
+    },
+    {
+      "key": "remsCurvo50",
+      "manufacturer": "REMS",
+      "label": "Curvo 50",
+      "note": "",
+      "method": "correction",
+      "ref": {
+        "source": "remsCurvo",
+        "where": "PDF-S. 4, Fig. 2"
+      },
+      "rows": [
+        {
+          "d": "10",
+          "unit": "mm",
+          "od": 10,
+          "segment": "10, Polyamid",
+          "article": "581400",
+          "radius": 40,
+          "setback": {
+            "45": 20,
+            "90": 45
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "10 U",
+          "unit": "mm",
+          "segment": "14, 10 U, 1/4″ (DN 6), Polyamid",
+          "article": "581420",
+          "radius": 50,
+          "setback": {
+            "45": 23,
+            "90": 53
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "12",
+          "unit": "mm",
+          "od": 12,
+          "segment": "12, Polyamid",
+          "article": "581410",
+          "radius": 45,
+          "setback": {
+            "45": 22,
+            "90": 49
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "12 U",
+          "unit": "mm",
+          "segment": "16, 12 U, Polyamid",
+          "article": "581440",
+          "radius": 60,
+          "setback": {
+            "45": 28,
+            "90": 62
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "14",
+          "unit": "mm",
+          "od": 14,
+          "segment": "14, 10 U, 1/4″ (DN 6), Polyamid",
+          "article": "581420",
+          "radius": 50,
+          "setback": {
+            "45": 23,
+            "90": 53
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "14 U",
+          "unit": "mm",
+          "segment": "18, 14 U, 15 U, 3/8″ (DN 10), Polyamid",
+          "article": "581450",
+          "radius": 70,
+          "setback": {
+            "45": 33,
+            "90": 75
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "15",
+          "unit": "mm",
+          "od": 15,
+          "segment": "15, Polyamid",
+          "article": "581430",
+          "radius": 55,
+          "setback": {
+            "45": 25,
+            "90": 56
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ],
+          "label": "15 mm · R 55"
+        },
+        {
+          "d": "15 U",
+          "unit": "mm",
+          "segment": "17, 15 U, Polyamid",
+          "article": "581110",
+          "radius": 56,
+          "setback": {
+            "45": 27,
+            "90": 60
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ],
+          "label": "15 mm ummantelt · R 56"
+        },
+        {
+          "d": "15",
+          "unit": "mm",
+          "od": 15,
+          "segment": "15, Polyamid",
+          "article": "581290",
+          "radius": 65,
+          "setback": {
+            "45": 32,
+            "90": 70
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ],
+          "label": "15 mm · R 65"
+        },
+        {
+          "d": "15 U",
+          "unit": "mm",
+          "segment": "18, 14 U, 15 U, 3/8″ (DN 10), Polyamid",
+          "article": "581450",
+          "radius": 70,
+          "setback": {
+            "45": 33,
+            "90": 75
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ],
+          "label": "15 mm ummantelt · R 70"
+        },
+        {
+          "d": "16",
+          "unit": "mm",
+          "od": 16,
+          "segment": "16, 12 U, Polyamid",
+          "article": "581440",
+          "radius": 60,
+          "setback": {
+            "45": 28,
+            "90": 62
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "16 U",
+          "unit": "mm",
+          "segment": "20, 16 U, 18 U, Polyamid",
+          "article": "581080",
+          "radius": 75,
+          "setback": {
+            "45": 36,
+            "90": 80
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "17",
+          "unit": "mm",
+          "od": 17,
+          "segment": "17, 15 U, Polyamid",
+          "article": "581110",
+          "radius": 56,
+          "setback": {
+            "45": 27,
+            "90": 60
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "18",
+          "unit": "mm",
+          "od": 18,
+          "segment": "18, 14 U, 15 U, 3/8″ (DN 10), Polyamid",
+          "article": "581450",
+          "radius": 70,
+          "setback": {
+            "45": 33,
+            "90": 75
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "18 U",
+          "unit": "mm",
+          "segment": "20, 16 U, 18 U, Polyamid",
+          "article": "581080",
+          "radius": 75,
+          "setback": {
+            "45": 36,
+            "90": 80
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ],
+          "label": "18 mm ummantelt · R 75"
+        },
+        {
+          "d": "18 U",
+          "unit": "mm",
+          "segment": "22, 18 U, 1/2″ (DN 15), Aluminium",
+          "article": "581460",
+          "radius": 77,
+          "setback": {
+            "45": 36,
+            "90": 81
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ],
+          "label": "18 mm ummantelt · R 77"
+        },
+        {
+          "d": "18 U",
+          "unit": "mm",
+          "segment": "22, 18 U, 1/2″ (DN 15), Polyamid",
+          "article": "581470",
+          "radius": 88,
+          "setback": {
+            "45": 41,
+            "90": 91
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ],
+          "label": "18 mm ummantelt · R 88"
+        },
+        {
+          "d": "20",
+          "unit": "mm",
+          "od": 20,
+          "segment": "20, 16 U, 18 U, Polyamid",
+          "article": "581080",
+          "radius": 75,
+          "setback": {
+            "45": 36,
+            "90": 80
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "21,3",
+          "unit": "mm",
+          "od": 21.3,
+          "segment": "21,3, 1/2″ (s = 1,6/2,0/2,6), Sphäroguss",
+          "article": "581480",
+          "radius": 103,
+          "setback": {
+            "45": 50,
+            "90": 110
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 35–50 und Abstützung 35–50 (Art.-Nr. 582110) erforderlich."
+          ]
+        },
+        {
+          "d": "22 U",
+          "unit": "mm",
+          "segment": "24, 22 U, Polyamid",
+          "article": "581130",
+          "radius": 75,
+          "setback": {
+            "45": 38,
+            "90": 85
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "22",
+          "unit": "mm",
+          "od": 22,
+          "segment": "22, 18 U, 1/2″ (DN 15), Aluminium",
+          "article": "581460",
+          "radius": 77,
+          "setback": {
+            "45": 36,
+            "90": 81
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ],
+          "label": "22 mm · R 77"
+        },
+        {
+          "d": "22",
+          "unit": "mm",
+          "od": 22,
+          "segment": "22, 18 U, 1/2″ (DN 15), Polyamid",
+          "article": "581470",
+          "radius": 88,
+          "setback": {
+            "45": 41,
+            "90": 91
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ],
+          "label": "22 mm · R 88"
+        },
+        {
+          "d": "24",
+          "unit": "mm",
+          "od": 24,
+          "segment": "24, 22 U, Polyamid",
+          "article": "581130",
+          "radius": 75,
+          "setback": {
+            "45": 38,
+            "90": 85
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "25",
+          "unit": "mm",
+          "od": 25,
+          "segment": "25, Polyamid",
+          "article": "581180",
+          "radius": 98,
+          "setback": {
+            "45": 46,
+            "90": 103
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "26",
+          "unit": "mm",
+          "od": 26,
+          "segment": "26, Aluminium",
+          "article": "581270",
+          "radius": 98,
+          "setback": {
+            "45": 49,
+            "90": 108
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "26,9",
+          "unit": "mm",
+          "od": 26.9,
+          "segment": "26,9, 3/4″ (s = 1,6/2,0/2,6), Sphäroguss",
+          "article": "581490",
+          "radius": 102,
+          "setback": {
+            "45": 49,
+            "90": 108
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 35–50 und Abstützung 35–50 (Art.-Nr. 582110) erforderlich."
+          ]
+        },
+        {
+          "d": "28 U",
+          "unit": "mm",
+          "segment": "30, 28 U, Polyamid",
+          "article": "581150",
+          "radius": 98,
+          "setback": {
+            "45": 47,
+            "90": 105
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "28",
+          "unit": "mm",
+          "od": 28,
+          "segment": "28, Polyamid",
+          "article": "581070",
+          "radius": 102,
+          "setback": {
+            "45": 49,
+            "90": 108
+          },
+          "notes": [
+            "Für harte und halbharte Kupferrohre, auch dünnwandig (EN 1057).",
+            "Laut Fußnote der Tabelle ist nach DVGW-Arbeitsblatt GW 392 für harte und halbharte Kupferrohre Ø 28 mm ein Mindestbiegeradius von 114 mm erforderlich, Wanddicke ab 0,9 mm.",
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ],
+          "label": "28 mm · R 102 · Polyamid"
+        },
+        {
+          "d": "28",
+          "unit": "mm",
+          "od": 28,
+          "segment": "28, 3/4″ (DN 20), Aluminium",
+          "article": "581260",
+          "radius": 102,
+          "setback": {
+            "45": 50,
+            "90": 110
+          },
+          "notes": [
+            "Für harte Kupferrohre (EN 1057).",
+            "Laut Fußnote der Tabelle ist nach DVGW-Arbeitsblatt GW 392 für harte und halbharte Kupferrohre Ø 28 mm ein Mindestbiegeradius von 114 mm erforderlich, Wanddicke ab 0,9 mm.",
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ],
+          "label": "28 mm · R 102 · Aluminium"
+        },
+        {
+          "d": "28",
+          "unit": "mm",
+          "od": 28,
+          "segment": "28, 3/4″ (DN 20), Aluminium",
+          "article": "581310",
+          "radius": 114,
+          "setback": {
+            "45": 54,
+            "90": 120
+          },
+          "notes": [
+            "Für harte Kupferrohre (EN 1057).",
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ],
+          "label": "28 mm · R 114"
+        },
+        {
+          "d": "30",
+          "unit": "mm",
+          "od": 30,
+          "segment": "30, 28 U, Polyamid",
+          "article": "581150",
+          "radius": 98,
+          "setback": {
+            "45": 47,
+            "90": 105
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "32",
+          "unit": "mm",
+          "od": 32,
+          "segment": "32, Polyamid",
+          "article": "581280",
+          "radius": 98,
+          "setback": {
+            "45": 50,
+            "90": 110
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ],
+          "label": "32 mm · R 98"
+        },
+        {
+          "d": "32",
+          "unit": "mm",
+          "od": 32,
+          "segment": "32, Aluminium",
+          "article": "581320",
+          "radius": 114,
+          "setback": {
+            "45": 54,
+            "90": 121
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ],
+          "label": "32 mm · R 114"
+        },
+        {
+          "d": "33,7",
+          "unit": "mm",
+          "od": 33.7,
+          "segment": "33,7, 1″ (s = 1,6/2,0/2,6), Sphäroguss",
+          "article": "581520",
+          "radius": 100,
+          "setback": {
+            "45": 47,
+            "90": 105
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 35–50 und Abstützung 35–50 (Art.-Nr. 582110) erforderlich."
+          ]
+        },
+        {
+          "d": "35",
+          "unit": "mm",
+          "od": 35,
+          "segment": "35, Sphäroguss",
+          "article": "581500",
+          "radius": 100,
+          "setback": {
+            "45": 47,
+            "90": 105
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 35–50 und Abstützung 35–50 (Art.-Nr. 582110) erforderlich."
+          ],
+          "label": "35 mm · R 100"
+        },
+        {
+          "d": "35",
+          "unit": "mm",
+          "od": 35,
+          "segment": "35, Aluminium",
+          "article": "581350",
+          "radius": 140,
+          "setback": {
+            "45": 68,
+            "90": 150
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ],
+          "label": "35 mm · R 140"
+        },
+        {
+          "d": "40",
+          "unit": "mm",
+          "od": 40,
+          "segment": "40, Aluminium",
+          "article": "581330",
+          "radius": 140,
+          "setback": {
+            "45": 67,
+            "90": 148
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "42",
+          "unit": "mm",
+          "od": 42,
+          "segment": "42, Sphäroguss",
+          "article": "581510",
+          "radius": 140,
+          "setback": {
+            "45": 70,
+            "90": 155
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 35–50 und Abstützung 35–50 (Art.-Nr. 582110) erforderlich."
+          ]
+        },
+        {
+          "d": "42,4",
+          "unit": "mm",
+          "od": 42.4,
+          "segment": "42,4, 1 1/4″ (s = 2,0/2,6), Sphäroguss",
+          "article": "581530",
+          "radius": 140,
+          "setback": {
+            "45": 68,
+            "90": 150
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 35–50 und Abstützung 35–50 (Art.-Nr. 582110) erforderlich."
+          ]
+        },
+        {
+          "d": "50",
+          "unit": "mm",
+          "od": 50,
+          "segment": "50, Sphäroguss",
+          "article": "581540",
+          "radius": 135,
+          "setback": {
+            "45": 64,
+            "90": 143
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 35–50 und Abstützung 35–50 (Art.-Nr. 582110) erforderlich."
+          ]
+        },
+        {
+          "d": "1/4",
+          "unit": "inch",
+          "label": "1/4″ (DN 6)",
+          "segment": "14, 10 U, 1/4″ (DN 6), Polyamid",
+          "article": "581420",
+          "radius": 50,
+          "setback": {
+            "45": 23,
+            "90": 53
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "3/8",
+          "unit": "inch",
+          "label": "3/8″ (DN 10)",
+          "segment": "18, 14 U, 15 U, 3/8″ (DN 10), Polyamid",
+          "article": "581450",
+          "radius": 70,
+          "setback": {
+            "45": 33,
+            "90": 75
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "1/2",
+          "unit": "inch",
+          "label": "1/2″ (DN 15) · R 77",
+          "segment": "22, 18 U, 1/2″ (DN 15), Aluminium",
+          "article": "581460",
+          "radius": 77,
+          "setback": {
+            "45": 36,
+            "90": 81
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "1/2",
+          "unit": "inch",
+          "label": "1/2″ (DN 15) · R 88",
+          "segment": "22, 18 U, 1/2″ (DN 15), Polyamid",
+          "article": "581470",
+          "radius": 88,
+          "setback": {
+            "45": 41,
+            "90": 91
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "3/4",
+          "unit": "inch",
+          "label": "3/4″ (DN 20) · R 102",
+          "segment": "28, 3/4″ (DN 20), Aluminium",
+          "article": "581260",
+          "radius": 102,
+          "setback": {
+            "45": 50,
+            "90": 110
+          },
+          "notes": [
+            "Für harte Kupferrohre (EN 1057).",
+            "Laut Fußnote der Tabelle ist nach DVGW-Arbeitsblatt GW 392 für harte und halbharte Kupferrohre Ø 28 mm ein Mindestbiegeradius von 114 mm erforderlich, Wanddicke ab 0,9 mm.",
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "3/4",
+          "unit": "inch",
+          "label": "3/4″ (DN 20) · R 114",
+          "segment": "28, 3/4″ (DN 20), Aluminium",
+          "article": "581310",
+          "radius": 114,
+          "setback": {
+            "45": 54,
+            "90": 120
+          },
+          "notes": [
+            "Für harte Kupferrohre (EN 1057).",
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "1",
+          "unit": "inch",
+          "label": "1″ (DN 25)",
+          "segment": "1″ (DN 25), Sphäroguss",
+          "article": "581520",
+          "radius": 100,
+          "setback": {
+            "45": 47,
+            "90": 105
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 35–50 und Abstützung 35–50 (Art.-Nr. 582110) erforderlich."
+          ]
+        },
+        {
+          "d": "1 1/4",
+          "unit": "inch",
+          "label": "1 1/4″ (DN 32)",
+          "segment": "1 1/4″ (DN 32), Sphäroguss",
+          "article": "581530",
+          "radius": 140,
+          "setback": {
+            "45": 68,
+            "90": 150
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 35–50 und Abstützung 35–50 (Art.-Nr. 582110) erforderlich."
+          ]
+        },
+        {
+          "d": "3/8",
+          "unit": "inch",
+          "od": 9.5,
+          "label": "3/8″ (9,5 mm)",
+          "segment": "3/8″ (9,5 mm), Polyamid",
+          "article": "581200",
+          "radius": 43,
+          "setback": {
+            "45": 22,
+            "90": 48
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "1/2",
+          "unit": "inch",
+          "od": 12.7,
+          "label": "1/2″ (12,7 mm)",
+          "segment": "1/2″ (12,7 mm), Polyamid",
+          "article": "581210",
+          "radius": 52,
+          "setback": {
+            "45": 27,
+            "90": 60
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "5/8",
+          "unit": "inch",
+          "od": 15.9,
+          "label": "5/8″ (15,9 mm)",
+          "segment": "5/8″ (15,9 mm), Polyamid",
+          "article": "581220",
+          "radius": 63,
+          "setback": {
+            "45": 32,
+            "90": 70
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "3/4",
+          "unit": "inch",
+          "od": 19.1,
+          "label": "3/4″ (19,1 mm)",
+          "segment": "3/4″ (19,1 mm), Polyamid",
+          "article": "581230",
+          "radius": 75,
+          "setback": {
+            "45": 37,
+            "90": 82
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "7/8",
+          "unit": "inch",
+          "od": 22.2,
+          "label": "7/8″ (22,2 mm)",
+          "segment": "7/8″ (22,2 mm), Polyamid",
+          "article": "581240",
+          "radius": 98,
+          "setback": {
+            "45": 48,
+            "90": 107
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "1",
+          "unit": "inch",
+          "od": 25.4,
+          "label": "1″ (25,4 mm) · R 101 · Aluminium",
+          "segment": "1″ (25,4 mm), Aluminium",
+          "article": "581360",
+          "radius": 101,
+          "setback": {
+            "45": 50,
+            "90": 112
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "1",
+          "unit": "inch",
+          "od": 25.4,
+          "label": "1″ (25,4 mm) · R 101 · Polyamid",
+          "segment": "1″ (25,4 mm), Polyamid",
+          "article": "581370",
+          "radius": 101,
+          "setback": {
+            "45": 50,
+            "90": 112
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "1 1/8",
+          "unit": "inch",
+          "od": 28.6,
+          "label": "1 1/8″ (28,6 mm) · R 102",
+          "segment": "1 1/8″ (28,6 mm), Aluminium",
+          "article": "581260",
+          "radius": 102,
+          "setback": {
+            "45": 44,
+            "90": 110
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "1 1/8",
+          "unit": "inch",
+          "od": 28.6,
+          "label": "1 1/8″ (28,6 mm) · R 115",
+          "segment": "1 1/8″ (28,6 mm), Aluminium",
+          "article": "581380",
+          "radius": 115,
+          "setback": {
+            "45": 53,
+            "90": 117
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "1 1/4",
+          "unit": "inch",
+          "od": 31.8,
+          "label": "1 1/4″ (31,8 mm) · R 114",
+          "segment": "1 1/4″ (31,8 mm), Aluminium",
+          "article": "581320",
+          "radius": 114,
+          "setback": {
+            "45": 55,
+            "90": 123
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "1 1/4",
+          "unit": "inch",
+          "od": 31.8,
+          "label": "1 1/4″ (31,8 mm) · R 133",
+          "segment": "1 1/4″ (31,8 mm), Aluminium",
+          "article": "581390",
+          "radius": 133,
+          "setback": {
+            "45": 65,
+            "90": 145
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "1 3/8",
+          "unit": "inch",
+          "od": 34.9,
+          "label": "1 3/8″ (34,9 mm) · R 100",
+          "segment": "1 3/8″ (34,9 mm), Sphäroguss",
+          "article": "581500",
+          "radius": 100,
+          "setback": {
+            "45": 47,
+            "90": 105
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 35–50 und Abstützung 35–50 (Art.-Nr. 582110) erforderlich."
+          ]
+        },
+        {
+          "d": "1 3/8",
+          "unit": "inch",
+          "od": 34.9,
+          "label": "1 3/8″ (34,9 mm) · R 140",
+          "segment": "1 3/8″ (34,9 mm), Aluminium",
+          "article": "581350",
+          "radius": 140,
+          "setback": {
+            "45": 68,
+            "90": 150
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 10–40 und Abstützung 10–40 (Art.-Nr. 582120) erforderlich."
+          ]
+        },
+        {
+          "d": "1 5/8",
+          "unit": "inch",
+          "od": 41.3,
+          "label": "1 5/8″ (41,3 mm)",
+          "segment": "1 5/8″ (41,3 mm), Sphäroguss",
+          "article": "581510",
+          "radius": 140,
+          "setback": {
+            "45": 70,
+            "90": 155
+          },
+          "notes": [
+            "Am REMS Curvo 50: Vierkantmitnehmer 35–50 und Abstützung 35–50 (Art.-Nr. 582110) erforderlich."
+          ]
+        }
+      ]
+    },
+    {
+      "key": "remsSinus",
+      "manufacturer": "REMS",
+      "label": "Sinus",
+      "note": "Hand-Rohrbieger, Werte aus der Curvo-Anleitung",
+      "method": "correction",
+      "ref": {
+        "source": "remsCurvo",
+        "where": "PDF-S. 4, Fig. 2"
+      },
+      "rows": [
+        {
+          "d": "10",
+          "unit": "mm",
+          "od": 10,
+          "segment": "10, Polyamid",
+          "article": "581400",
+          "radius": 40,
+          "setback": {
+            "45": 20,
+            "90": 45
+          }
+        },
+        {
+          "d": "10 U",
+          "unit": "mm",
+          "segment": "14, 10 U, 1/4″ (DN 6), Polyamid",
+          "article": "581420",
+          "radius": 50,
+          "setback": {
+            "45": 23,
+            "90": 53
+          }
+        },
+        {
+          "d": "12",
+          "unit": "mm",
+          "od": 12,
+          "segment": "12, Polyamid",
+          "article": "581410",
+          "radius": 45,
+          "setback": {
+            "45": 22,
+            "90": 49
+          }
+        },
+        {
+          "d": "12 U",
+          "unit": "mm",
+          "segment": "16, 12 U, Polyamid",
+          "article": "581440",
+          "radius": 60,
+          "setback": {
+            "45": 28,
+            "90": 62
+          }
+        },
+        {
+          "d": "14",
+          "unit": "mm",
+          "od": 14,
+          "segment": "14, 10 U, 1/4″ (DN 6), Polyamid",
+          "article": "581420",
+          "radius": 50,
+          "setback": {
+            "45": 23,
+            "90": 53
+          }
+        },
+        {
+          "d": "14 U",
+          "unit": "mm",
+          "segment": "18, 14 U, 15 U, 3/8″ (DN 10), Polyamid",
+          "article": "581450",
+          "radius": 70,
+          "setback": {
+            "45": 33,
+            "90": 75
+          }
+        },
+        {
+          "d": "15",
+          "unit": "mm",
+          "od": 15,
+          "segment": "15, Polyamid",
+          "article": "581430",
+          "radius": 55,
+          "setback": {
+            "45": 25,
+            "90": 56
+          },
+          "label": "15 mm · R 55"
+        },
+        {
+          "d": "15 U",
+          "unit": "mm",
+          "segment": "17, 15 U, Polyamid",
+          "article": "581110",
+          "radius": 56,
+          "setback": {
+            "45": 27,
+            "90": 60
+          },
+          "label": "15 mm ummantelt · R 56"
+        },
+        {
+          "d": "15",
+          "unit": "mm",
+          "od": 15,
+          "segment": "15, Polyamid",
+          "article": "581290",
+          "radius": 65,
+          "setback": {
+            "45": 32,
+            "90": 70
+          },
+          "label": "15 mm · R 65"
+        },
+        {
+          "d": "15 U",
+          "unit": "mm",
+          "segment": "18, 14 U, 15 U, 3/8″ (DN 10), Polyamid",
+          "article": "581450",
+          "radius": 70,
+          "setback": {
+            "45": 33,
+            "90": 75
+          },
+          "label": "15 mm ummantelt · R 70"
+        },
+        {
+          "d": "16",
+          "unit": "mm",
+          "od": 16,
+          "segment": "16, 12 U, Polyamid",
+          "article": "581440",
+          "radius": 60,
+          "setback": {
+            "45": 28,
+            "90": 62
+          }
+        },
+        {
+          "d": "16 U",
+          "unit": "mm",
+          "segment": "20, 16 U, 18 U, Polyamid",
+          "article": "581080",
+          "radius": 75,
+          "setback": {
+            "45": 36,
+            "90": 80
+          }
+        },
+        {
+          "d": "17",
+          "unit": "mm",
+          "od": 17,
+          "segment": "17, 15 U, Polyamid",
+          "article": "581110",
+          "radius": 56,
+          "setback": {
+            "45": 27,
+            "90": 60
+          }
+        },
+        {
+          "d": "18",
+          "unit": "mm",
+          "od": 18,
+          "segment": "18, 14 U, 15 U, 3/8″ (DN 10), Polyamid",
+          "article": "581450",
+          "radius": 70,
+          "setback": {
+            "45": 33,
+            "90": 75
+          }
+        },
+        {
+          "d": "18 U",
+          "unit": "mm",
+          "segment": "20, 16 U, 18 U, Polyamid",
+          "article": "581080",
+          "radius": 75,
+          "setback": {
+            "45": 36,
+            "90": 80
+          },
+          "label": "18 mm ummantelt · R 75"
+        },
+        {
+          "d": "18 U",
+          "unit": "mm",
+          "segment": "22, 18 U, 1/2″ (DN 15), Aluminium",
+          "article": "581460",
+          "radius": 77,
+          "setback": {
+            "45": 36,
+            "90": 81
+          },
+          "label": "18 mm ummantelt · R 77"
+        },
+        {
+          "d": "20",
+          "unit": "mm",
+          "od": 20,
+          "segment": "20, 16 U, 18 U, Polyamid",
+          "article": "581080",
+          "radius": 75,
+          "setback": {
+            "45": 36,
+            "90": 80
+          }
+        },
+        {
+          "d": "22",
+          "unit": "mm",
+          "od": 22,
+          "segment": "22, 18 U, 1/2″ (DN 15), Aluminium",
+          "article": "581460",
+          "radius": 77,
+          "setback": {
+            "45": 36,
+            "90": 81
+          }
+        },
+        {
+          "d": "25",
+          "unit": "mm",
+          "od": 25,
+          "segment": "25, Polyamid",
+          "article": "581180",
+          "radius": 98,
+          "setback": {
+            "45": 46,
+            "90": 103
+          }
+        },
+        {
+          "d": "26",
+          "unit": "mm",
+          "od": 26,
+          "segment": "26, Aluminium",
+          "article": "581270",
+          "radius": 98,
+          "setback": {
+            "45": 49,
+            "90": 108
+          }
+        },
+        {
+          "d": "32",
+          "unit": "mm",
+          "od": 32,
+          "segment": "32, Polyamid",
+          "article": "581280",
+          "radius": 98,
+          "setback": {
+            "45": 50,
+            "90": 110
+          }
+        },
+        {
+          "d": "1/4",
+          "unit": "inch",
+          "label": "1/4″ (DN 6)",
+          "segment": "14, 10 U, 1/4″ (DN 6), Polyamid",
+          "article": "581420",
+          "radius": 50,
+          "setback": {
+            "45": 23,
+            "90": 53
+          }
+        },
+        {
+          "d": "3/8",
+          "unit": "inch",
+          "label": "3/8″ (DN 10)",
+          "segment": "18, 14 U, 15 U, 3/8″ (DN 10), Polyamid",
+          "article": "581450",
+          "radius": 70,
+          "setback": {
+            "45": 33,
+            "90": 75
+          }
+        },
+        {
+          "d": "1/2",
+          "unit": "inch",
+          "label": "1/2″ (DN 15)",
+          "segment": "22, 18 U, 1/2″ (DN 15), Aluminium",
+          "article": "581460",
+          "radius": 77,
+          "setback": {
+            "45": 36,
+            "90": 81
+          }
+        },
+        {
+          "d": "3/8",
+          "unit": "inch",
+          "od": 9.5,
+          "label": "3/8″ (9,5 mm)",
+          "segment": "3/8″ (9,5 mm), Polyamid",
+          "article": "581200",
+          "radius": 43,
+          "setback": {
+            "45": 22,
+            "90": 48
+          }
+        },
+        {
+          "d": "1/2",
+          "unit": "inch",
+          "od": 12.7,
+          "label": "1/2″ (12,7 mm)",
+          "segment": "1/2″ (12,7 mm), Polyamid",
+          "article": "581210",
+          "radius": 52,
+          "setback": {
+            "45": 27,
+            "90": 60
+          }
+        },
+        {
+          "d": "5/8",
+          "unit": "inch",
+          "od": 15.9,
+          "label": "5/8″ (15,9 mm)",
+          "segment": "5/8″ (15,9 mm), Polyamid",
+          "article": "581220",
+          "radius": 63,
+          "setback": {
+            "45": 32,
+            "90": 70
+          }
+        },
+        {
+          "d": "3/4",
+          "unit": "inch",
+          "od": 19.1,
+          "label": "3/4″ (19,1 mm)",
+          "segment": "3/4″ (19,1 mm), Polyamid",
+          "article": "581230",
+          "radius": 75,
+          "setback": {
+            "45": 37,
+            "90": 82
+          }
+        },
+        {
+          "d": "7/8",
+          "unit": "inch",
+          "od": 22.2,
+          "label": "7/8″ (22,2 mm)",
+          "segment": "7/8″ (22,2 mm), Polyamid",
+          "article": "581240",
+          "radius": 98,
+          "setback": {
+            "45": 48,
+            "90": 107
+          }
+        }
+      ]
+    },
+    {
+      "key": "remsPython",
+      "manufacturer": "REMS",
+      "label": "Python",
+      "note": "Stahlrohr und Verbundrohr",
+      "method": "mark",
+      "ref": {
+        "source": "rems",
+        "where": "PDF-S. 2, Fig. 3"
+      },
+      "rows": [
+        {
+          "d": "32",
+          "unit": "mm",
+          "od": 32,
+          "segment": "V 32 mm",
+          "article": "590061",
+          "radius": 128,
+          "innerRadius": 112
+        },
+        {
+          "d": "40",
+          "unit": "mm",
+          "od": 40,
+          "segment": "V 40 mm",
+          "article": "590058",
+          "radius": 160,
+          "innerRadius": 140
+        },
+        {
+          "d": "50",
+          "unit": "mm",
+          "od": 50,
+          "segment": "V 50 mm",
+          "article": "590059",
+          "radius": 200,
+          "innerRadius": 175
+        },
+        {
+          "d": "63",
+          "unit": "mm",
+          "od": 63,
+          "segment": "V 63 mm",
+          "article": "590060",
+          "radius": 252,
+          "innerRadius": 220
+        },
+        {
+          "d": "75",
+          "unit": "mm",
+          "od": 75,
+          "segment": "V 75 mm",
+          "article": "590062",
+          "radius": 298,
+          "innerRadius": 260,
+          "notes": [
+            "Gleitstück Ø 75 mm, 2er-Pack (Art.-Nr. 590111) erforderlich."
+          ]
+        },
+        {
+          "d": "3/8",
+          "unit": "inch",
+          "segment": "St 3/8″",
+          "article": "590051",
+          "innerRadius": 50
+        },
+        {
+          "d": "1/2",
+          "unit": "inch",
+          "segment": "St 1/2″",
+          "article": "590052",
+          "innerRadius": 65
+        },
+        {
+          "d": "3/4",
+          "unit": "inch",
+          "segment": "St 3/4″",
+          "article": "590053",
+          "innerRadius": 85
+        },
+        {
+          "d": "1",
+          "unit": "inch",
+          "segment": "St 1″",
+          "article": "590054",
+          "innerRadius": 100
+        },
+        {
+          "d": "1 1/4",
+          "unit": "inch",
+          "segment": "St 1 1/4″",
+          "article": "590055",
+          "innerRadius": 150
+        },
+        {
+          "d": "1 1/2",
+          "unit": "inch",
+          "segment": "St 1 1/2″",
+          "article": "590056",
+          "innerRadius": 170
+        },
+        {
+          "d": "2",
+          "unit": "inch",
+          "segment": "St 2″",
+          "article": "590057",
+          "innerRadius": 220
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "key": "center",
+      "label": "Rohrmitte",
+      "note": "Achse des anderen Schenkels, so misst die Herstellertabelle",
+      "angles": [
+        "15",
+        "30",
+        "45",
+        "60",
+        "90",
+        "135",
+        "180"
+      ],
+      "type": "measure",
+      "diameterFactor": 0,
+      "inputLabel": "Schenkellänge L1, Rohrende bis Rohrmitte",
+      "ref": {
+        "source": "rothenberger",
+        "where": "PDF-S. 3 und 5, Skizzen (L1 bis Rohrachse)"
+      }
+    },
+    {
+      "key": "outside",
+      "label": "Außenkante",
+      "note": "Maß minus halber Außendurchmesser",
+      "angles": [
+        "90",
+        "180"
+      ],
+      "type": "measure",
+      "diameterFactor": -0.5,
+      "inputLabel": "Rohrende bis Außenkante",
+      "ref": {
+        "source": "rothenberger",
+        "where": "PDF-S. 3 und 5, Skizzen (L1 bis Rohrachse), Umrechnung auf die Außenkante mit dem halben Außendurchmesser"
+      }
+    },
+    {
+      "key": "inside",
+      "label": "Innenkante",
+      "note": "Maß plus halber Außendurchmesser",
+      "angles": [
+        "90",
+        "180"
+      ],
+      "type": "measure",
+      "diameterFactor": 0.5,
+      "inputLabel": "Rohrende bis Innenkante",
+      "ref": {
+        "source": "rothenberger",
+        "where": "PDF-S. 3 und 5, Skizzen (L1 bis Rohrachse), Umrechnung auf die Innenkante mit dem halben Außendurchmesser"
+      }
+    },
+    {
+      "key": "wall",
+      "label": "Wand",
+      "note": "Rohrende bis Wand, minus Abstand Wand bis Rohrmitte",
+      "angles": [
+        "90"
+      ],
+      "type": "wall",
+      "inputLabel": "Rohrende bis Wand LW",
+      "wallLabel": "Wand bis Rohrmitte AW",
+      "ref": {
+        "source": "rothenberger",
+        "where": "PDF-S. 3 und 5, Berechnungs-Beispiel (L1 = LW − AW)"
+      }
+    }
+  ],
+  "secondLeg": {
+    "label": "Zweiter Schenkel L2",
+    "text": "Optional, für die Gesamtlänge. Gemessen bis zur gleichen Stelle wie der erste Schenkel, bei Messung ab Wand bis Rohrmitte."
+  },
+  "closingNote": "Rückmaß und Mindermaß sind laut Rothenberger Richtmaße und hängen von Werkstoff und Wandstärke ab. Sie gelten nur für das gewählte Gerät mit seiner Biegeform. Im Zweifel erst an einem Reststück biegen und nachmessen.",
+  "todos": [
+    "TODO: Inhalt fehlt: REMS Swing UP (Biegesegmente für Uponor Uni Pipe PLUS). Der Katalog nennt nur die Biegeradien, die Anleitung zum Biegen nach Maß fehlt.",
+    "TODO: Inhalt fehlt: Rothenberger ROBEND 4000 und 4000 E. Die Bedienungsanleitungen beschreiben nur die 0-Marke für die Startposition, keine Tabelle zum Biegen nach Maß.",
+    "TODO: Inhalt fehlt: RIDGID Handrohrbieger 600er-Serie. Gefunden wurde nur eine russische Übersetzung des Anleitungsblatts bei einem Händler, die englische Originalfassung fehlt.",
+    "TODO: Inhalt fehlt: Virax, Gedore und weitere Hersteller. Für sie wurden keine Anleitungen mit Biegetabelle gefunden.",
+    "TODO: Inhalt fehlt: Außendurchmesser der ummantelten Rohre (U) bei REMS. Ohne ihn geht dort nur die Messung bis Rohrmitte.",
+    "TODO: Inhalt fehlt: Klären, ob beim Ziehbiegen mit 45° das Mindermaß abgezogen wird. Die Tabellen MINIBEND, Standard-Bieger und MULTIBEND nennen eins, die Skizze auf PDF-S. 5 rechnet L = L1 + L2.",
+    "TODO: Inhalt fehlt: Aktuelle Biegetabellen von Rothenberger. Die hinterlegte Tabelle stammt aus einem PDF von 2005."
+  ]
+}

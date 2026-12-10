@@ -51,10 +51,12 @@ import {
   isFlueClearanceTool,
   isLpgInspectionTool,
   isPipeCutTool,
+  isPipeBendTool,
   type ToolEntry,
 } from './schema'
 import { LpgInspection } from './LpgInspection'
 import { PipeCut } from './PipeCut'
+import { PipeBend } from './PipeBend'
 import { PipeHeatLossComparison } from './PipeHeatLoss'
 import { ExpansionCompensation } from './ExpansionCompensation'
 import { CableLookup } from './CableLookup'
@@ -158,7 +160,9 @@ export default function ToolPage({ entries = toolEntries }: { entries?: ToolEntr
         <LpgInspection tool={tool} entries={entries} />
       ) : isPipeCutTool(tool) ? (
         <PipeCut tool={tool} />
-      ) : isChimneySweepTool(tool) ? (
+      ) : isPipeBendTool(tool) ? (
+        <PipeBend tool={tool} />
+      ) :isChimneySweepTool(tool) ? (
         <ChimneySweepFinder tool={tool} />
       ) : isPipeHeatLossTool(tool) ? (
         <PipeHeatLossComparison tool={tool} />
