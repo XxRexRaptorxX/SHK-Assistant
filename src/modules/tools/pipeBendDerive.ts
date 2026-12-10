@@ -47,21 +47,79 @@ export function fitSetback(method: PipeBendMethod, row: PipeBendRow): SetbackFit
   return { offset, slope, radiusRatio, plausible: Math.abs(radiusRatio - 1) <= derive.tolerance }
 }
 
-/** Zeile mit hergeleiteten Rückmaßen; derived nennt die hergeleiteten Winkel (leer, wenn nichts hergeleitet wurde) */
-export function withDerived(method: PipeBendMethod, row: PipeBendRow): PipeBendRow & { derived: BendAngle[] } {
-  const fit = fitSetback(method, row)
-  if (!method.derive || !fit?.plausible) return { ...row, derived: [] }
-  const derived = method.derive.angles.filter((angle) => row.setback[angle] === undefined)
-  const setback = { ...row.setback }
-  for (const angle of derived) setback[angle] = roundHalf(fit.offset + fit.slope * shapeValue(method.derive.shape, angle))
-  return { ...row, setback, derived }
+/**
+ * Geometrisches Mindermaß bei Messung bis zum Schnittpunkt der Achsen: zwei Tangentenlängen minus Bogenlänge,
+ * LM = 2 · r · tan(θ/2) − r · θ
+ */
+export function geometricReduction(radius: number, angle: BendAngle | number): number {
+  const theta = rad(angle)
+  return 2 * radius * Math.tan(theta / 2) - radius * theta
 }
 
-/** Verfahren mit den herleitbaren Winkeln; für sie gibt es keine Gesamtlänge */
-export function effectiveMethod(method: PipeBendMethod): PipeBendMethod {
-  if (!method.derive) return method
-  const extra = Object.fromEntries(
-    method.derive.angles.filter((angle) => method.total[angle] === undefined).map((angle) => [angle, 'none' as const]),
+/** Radius für das hergeleitete Mindermaß; undefined, wenn nichts hergeleitet werden darf */
+export function reductionRadius(method: PipeBendMethod, row: PipeBendRow): number | undefined {
+  const rule = method.deriveReduction
+  if (!rule) return undefined
+  const radius = rule.radius === 'fit' ? (fitSetback(method, row)?.plausible ? fitSetback(method, row)!.slope : undefined) : row.radius
+  if (radius === undefined) return undefined
+  // Prüfsperre: nennt die Tabelle ein Mindermaß für 90°, muss die Geometrie es treffen
+  const table90 = row.reduction['90']
+  if (table90 !== undefined && method.total['90'] === 'minusReduction' && Math.abs(geometricReduction(radius, 90) - table90) > rule.tolerance) {
+    return undefined
+  }
+  return radius
+}
+
+/** Winkel, für die ein Mindermaß hergeleitet werden kann: ohne 180°, ohne Winkel mit Regel „sum“ (die Quelle rechnet ohne) */
+const reductionAngles = (method: PipeBendMethod): BendAngle[] =>
+  [...new Set([...(Object.keys(method.total) as BendAngle[]), ...(method.derive?.angles ?? [])])].filter(
+    (angle) => angle !== '180' && method.total[angle] !== 'sum' && method.total[angle] !== 'plusReduction',
   )
-  return { ...method, total: { ...extra, ...method.total } }
+
+export type DerivedRow = PipeBendRow & {
+  /** Winkel mit hergeleitetem Rückmaß */
+  derived: BendAngle[]
+  /** Winkel mit hergeleitetem Mindermaß */
+  derivedReduction: BendAngle[]
+}
+
+/** Zeile mit hergeleiteten Rück- und Mindermaßen; Tabellenwerte bleiben unverändert */
+export function withDerived(method: PipeBendMethod, row: PipeBendRow): DerivedRow {
+  const fit = fitSetback(method, row)
+  const setback = { ...row.setback }
+  const derived: BendAngle[] = []
+  if (method.derive && fit?.plausible) {
+    for (const angle of method.derive.angles) {
+      if (setback[angle] !== undefined) continue
+      setback[angle] = roundHalf(fit.offset + fit.slope * shapeValue(method.derive.shape, angle))
+      derived.push(angle)
+    }
+  }
+  const reduction = { ...row.reduction }
+  const derivedReduction: BendAngle[] = []
+  const radius = reductionRadius(method, row)
+  if (radius !== undefined) {
+    for (const angle of reductionAngles(method)) {
+      // Ohne Rückmaß (bzw. ohne Verfahren ohne Rückmaß) gibt es den Winkel in dieser Zeile nicht
+      if (reduction[angle] !== undefined || (method.usesSetback && setback[angle] === undefined)) continue
+      reduction[angle] = roundHalf(geometricReduction(radius, angle))
+      derivedReduction.push(angle)
+    }
+  }
+  return { ...row, setback, reduction, derived, derivedReduction }
+}
+
+/**
+ * Verfahren mit den herleitbaren Winkeln. Mit deriveReduction rechnen Winkel ohne Gesamtlänge der Quelle (none) mit dem
+ * hergeleiteten Mindermaß (L1 + L2 − LM); ohne hergeleitetes Mindermaß bleibt die Gesamtlänge weg
+ */
+export function effectiveMethod(method: PipeBendMethod): PipeBendMethod {
+  const total = { ...method.total }
+  for (const angle of method.derive?.angles ?? []) total[angle] ??= 'none'
+  if (method.deriveReduction) {
+    for (const angle of Object.keys(total) as BendAngle[]) {
+      if (angle !== '180' && total[angle] === 'none') total[angle] = 'minusReduction'
+    }
+  }
+  return { ...method, total }
 }

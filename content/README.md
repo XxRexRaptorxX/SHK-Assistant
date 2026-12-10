@@ -748,7 +748,11 @@ Schnittpunkt der Rohrachsen, je Bogen Winkel und Richtung (gleich oder Gegenrich
 (Mittelschenkel = Versatz / sin θ), U-Bogen und frei. Rechnung wie die Gesamtlänge der Quelle, fortgesetzt: Anzeichnung n =
 Schnittpunkt n − LR, Schnittpunkt n+1 = Schnittpunkt n + Schenkel − LM. Nur Tabellenwinkel mit Regel `sum` oder
 `minusReduction` und bekanntem Mindermaß, ohne 180°. Das gerade Rohr zwischen zwei Bögen rechnet das Tool aus R (eigene
-Rechnung) und warnt, wenn keins bleibt. Inhaltsfelder braucht die Biegefolge keine zusätzlichen.
+Rechnung) und warnt, wenn keins bleibt. Inhaltsfelder braucht die Biegefolge keine zusätzlichen. Bei „Frei“ kann jeder
+Bogen auch räumlich gedreht sein („90° rechts herum“, „90° links herum“, Biegeebene vom gemessenen Rohrende in
+Rohrrichtung gesehen im bzw. gegen den Uhrzeigersinn gedreht). Die Anzeichnungen ändern sich dadurch nicht. Das Tool
+zeigt dann ein Schrägbild und sagt, wie das Rohr vor dem Bogen zu drehen ist (vom noch geraden Rohrende aus gesehen
+andersherum, weil das Rohr im feststehenden Bieger gedreht wird).
 
 Eigene Geräte legt der Nutzer im Geräte-Dropdown an (`PipeBendEditor.tsx`): Name, Verfahren, Einheit und je Durchmesser
 Biegeradius (optional), Rückmaß und Mindermaß je Winkel. Sie stehen nur im localStorage dieses Browsers
@@ -784,6 +788,13 @@ Felder: `title`, `summary`, `description`, `category`,
   für hergeleitete Winkel keine Gesamtlänge gibt). Geprüft wird doppelt: gegen eine numerische Konstruktion des Bogens
   und gegen die 180°-Werte der Ziehbiege-Tabellen, die nicht in die Rechnung eingehen (höchstens 0,5 mm Abweichung).
   Ohne Tabellenwerte für 45° und 90° (z. B. REMS Swing) wird nichts hergeleitet.
+- `deriveReduction` (optional, je Verfahren): Mindermaß herleiten, wo die Tabelle keins nennt (eigene Rechnung, vom
+  Inhaber freigegeben): LM = 2 · r · tan(θ/2) − r · θ. `radius` `fit` (r = aus dem Rückmaß kalibrierter Radius B, nur
+  wenn `derive` für die Zeile greift) oder `table` (r = Biegeradius der Tabelle), `tolerance` in mm (nennt die Zeile
+  ein Mindermaß für 90°, muss die Rechnung es so genau treffen, sonst wird nichts hergeleitet) und `note` (Hinweis im
+  Ergebnis). Nicht für 180° und nicht für Winkel mit Regel `sum`. Geprüft an den Rothenberger-Tabellen: mit B etwa
+  ±3,5 mm (ROBULL ±1 mm), mit R bis 5 mm zu niedrig. Damit rechnen Gesamtlänge und Biegefolge auch mit REMS und mit
+  hergeleiteten Winkeln.
 - `references`: je Messbezug `key`, `label`, `note`, `angles`, `type` und `inputLabel`. `measure`: L1 = Maß +
   `diameterFactor` × Außendurchmesser (0 Rohrmitte, −0,5 Außenkante, 0,5 Innenkante). `wall`: L1 = Rohrende bis Wand −
   Wand bis Rohrmitte, dazu `wallLabel`. Jeder Winkel braucht einen Messbezug, der ohne Außendurchmesser geht.

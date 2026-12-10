@@ -11,8 +11,17 @@ import type { BendAngle, PipeBendMethod, PipeBendRow } from './pipeBendTool'
 // des einzelnen Bogens. Der 180°-Bogen fehlt hier, weil seine Schenkel bis zum Scheitel statt zum Schnittpunkt gemessen
 // werden. Die Richtung (gleich oder Gegenrichtung) ändert die Maße nicht, nur Skizze und Anleitung.
 
-/** Richtung gegenüber dem vorigen Bogen: same = in dieselbe Richtung weiter (U-Form), opposite = zurück (Etagenbogen) */
-export type BendTurn = 'same' | 'opposite'
+/**
+ * Richtung gegenüber dem vorigen Bogen: same = in dieselbe Richtung weiter (U-Form), opposite = zurück (Etagenbogen),
+ * right / left = Biegeebene um 90° gedreht, vom gemessenen Rohrende in Rohrrichtung gesehen im bzw. gegen den Uhrzeigersinn
+ */
+export type BendTurn = 'same' | 'right' | 'opposite' | 'left'
+
+/** Drehung der Biegeebene gegenüber dem vorigen Bogen in Grad (rechte Hand um die Rohrrichtung) */
+export const TURN_DEGREES: Record<BendTurn, number> = { same: 0, right: 90, opposite: 180, left: 270 }
+
+/** Liegen alle Bögen in einer Ebene? */
+export const isPlanar = (bends: readonly { turn: BendTurn }[]) => bends.every((item, index) => index === 0 || item.turn === 'same' || item.turn === 'opposite')
 
 export interface SequenceBend {
   angle: BendAngle
@@ -47,10 +56,14 @@ export interface SequenceResult {
   problems: string[]
 }
 
+/** Rückmaß; bei Verfahren ohne Rückmaß (Maßstrich direkt an die Markierung) 0 */
+export const setbackOf = (method: PipeBendMethod, row: PipeBendRow, angle: BendAngle): number | undefined =>
+  method.usesSetback ? row.setback[angle] : (row.setback[angle] ?? 0)
+
 /** Winkel, die in einer Biegefolge gehen: Tabellenwerte mit Rückmaß und bekannter Regel für das Mindermaß, ohne 180° */
 export function sequenceAngles(method: PipeBendMethod, row: PipeBendRow): BendAngle[] {
   return (Object.keys(method.total) as BendAngle[])
-    .filter((angle) => angle !== '180' && row.setback[angle] !== undefined)
+    .filter((angle) => angle !== '180' && setbackOf(method, row, angle) !== undefined)
     .filter((angle) => {
       const rule = method.total[angle]
       return rule === 'sum' || (rule === 'minusReduction' && row.reduction[angle] !== undefined)
@@ -80,7 +93,7 @@ export function sequenceResult(
       problems.push(`Bogen ${index + 1}: ${bend.angle}° geht mit diesem Gerät in einer Biegefolge nicht.`)
       break
     }
-    const setback = row.setback[bend.angle]!
+    const setback = setbackOf(method, row, bend.angle)!
     const reduction = method.total[bend.angle] === 'minusReduction' ? row.reduction[bend.angle]! : 0
     const previous = steps.at(-1)
     const legBefore = index === 0 ? firstLeg : bends[index - 1]!.leg

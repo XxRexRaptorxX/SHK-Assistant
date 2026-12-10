@@ -8,7 +8,7 @@
   "kind": "pipeBend",
   "title": "Rohrbiegen: Anlegemaß",
   "summary": "Rechnet aus Schenkellänge, Rohrdurchmesser und Biegewinkel das Maß, an dem das Rohr an die Marke des Rohrbiegers gelegt wird.",
-  "description": "**Biegegerät**, **Rohrdurchmesser** und **Biegewinkel** wählen, dann eingeben, wie lang der Schenkel werden soll und bis wohin gemessen wurde: Rohrmitte, Außenkante, Innenkante oder Wand. Das Tool nennt das Maß, das vom Rohrende angezeichnet und an die Marke der Biegeform gelegt wird. Bei Rothenberger zieht es dafür das Rückmaß aus der Biegetabelle ab. Bei REMS Swing, Hydro-Swing und Python kommt der Maßstrich ohne Abzug an die Markierung des Biegesegments, bei REMS Curvo, Curvo 22 V, Curvo 50 und Sinus wird das Korrekturmaß X abgezogen und der Maßstrich an die 0-Marke gelegt. Unter dem Rohr-Ø steht, welches Biegesegment passt. Mit dem zweiten Schenkel kommt, wo die Quelle es nennt, die Gesamtlänge dazu, also die Länge, auf die das Rohr vor dem Biegen abgelängt wird.\n\nAlle Herstellerangaben messen jeden Schenkel bis zur Rohrmitte des anderen Schenkels. Für Außen- und Innenkante zieht das Tool den halben Außendurchmesser ab oder zählt ihn dazu.\n\n**Eigenes Gerät:** Im Dropdown „Eigenes Gerät anlegen“ wählen und Biegeradius, Rückmaß und Mindermaß aus der Anleitung des eigenen Biegers eintragen. Das Gerät bleibt in diesem Browser gespeichert.\n\n**Praxis:** Kupfer-, Präzisionsstahl- und Verbundrohre ohne Bogenfitting biegen, z. B. Heizkörperanbindung, Verzug um eine Ecke oder Leitungen im Heizraum und an Kälteanlagen.",
+  "description": "Zeigt, wo das Rohr vor dem Biegen angezeichnet und an die Marke des Rohrbiegers gelegt wird, für einen Bogen oder mehrere Bögen mit Zuschnitt. Werte aus den Biegetabellen von Rothenberger und REMS, eigene Geräte lassen sich anlegen.\n\n**Praxis:** Kupfer-, Stahl- und Verbundrohre ohne Bogenfitting biegen, z. B. Heizkörperanbindung, Etagenbogen oder Verzug um eine Ecke.",
   "category": "Montage",
   "subcategory": "Rohre und Dämmung",
   "tags": [
@@ -67,6 +67,11 @@
       "resultFormula": "a = L1 − LR",
       "instruction": "Anlegemaß vom Rohrende abmessen und anzeichnen. Die Anzeichnung an die 0°-Marke der Biegeform legen und bis zum gewünschten Winkel biegen.",
       "markLabel": "0°-Marke der Biegeform",
+      "deriveReduction": {
+        "radius": "fit",
+        "tolerance": 4,
+        "note": "Mindermaß für diesen Winkel hergeleitet (eigene Rechnung, nicht vom Hersteller): LM = 2 · r · tan(θ/2) − r · θ, r aus den Rückmaßen für 45° und 90°. An den Rothenberger-Tabellen geprüft trifft das die Werte für 90° auf etwa 3,5 mm. Erst an einem Reststück prüfen."
+      },
       "derive": {
         "angles": [
           "15",
@@ -77,7 +82,7 @@
         "shape": "start",
         "tolerance": 0.2,
         "note": "Rückmaß für diesen Winkel hergeleitet (eigene Rechnung, nicht vom Hersteller): LR = A + B · tan(θ/2), A und B aus den Tabellenwerten für 45° und 90° dieses Durchmessers. Erst an einem Reststück prüfen.",
-        "totalNote": "Für hergeleitete Winkel rechnet das Tool keine Gesamtlänge. Das Mindermaß lässt sich aus den Tabellen nicht verlässlich herleiten."
+        "totalNote": "Für diesen Durchmesser lässt sich das Mindermaß nicht verlässlich herleiten, daher keine Gesamtlänge."
       },
       "total": {
         "45": "sum",
@@ -97,6 +102,11 @@
       "resultFormula": "b = L1 − LR",
       "instruction": "Biegepunkt vom Rohrende abmessen und anzeichnen. Die Anzeichnung an die „Markierung zum Biegen“ in der Mitte der Biegeform legen.",
       "markLabel": "Markierung zum Biegen",
+      "deriveReduction": {
+        "radius": "fit",
+        "tolerance": 4,
+        "note": "Mindermaß für diesen Winkel hergeleitet (eigene Rechnung, nicht vom Hersteller): LM = 2 · r · tan(θ/2) − r · θ, r aus den Rückmaßen für 45° und 90°. An den ROBULL-Tabellen geprüft trifft das die Werte für 90° auf etwa 1 mm. Erst an einem Reststück prüfen."
+      },
       "derive": {
         "angles": [
           "15",
@@ -106,7 +116,7 @@
         "shape": "middle",
         "tolerance": 0.2,
         "note": "Rückmaß für diesen Winkel hergeleitet (eigene Rechnung, nicht vom Hersteller): LR = A + B · (tan(θ/2) − θ/2), A und B aus den Tabellenwerten für 45° und 90° dieses Durchmessers. Erst an einem Reststück prüfen.",
-        "totalNote": "Für hergeleitete Winkel rechnet das Tool keine Gesamtlänge. Das Mindermaß lässt sich aus den Tabellen nicht verlässlich herleiten."
+        "totalNote": "Für diesen Durchmesser lässt sich das Mindermaß nicht verlässlich herleiten, daher keine Gesamtlänge."
       },
       "total": {
         "45": "minusReduction",
@@ -126,6 +136,11 @@
       "setbackLabel": "Korrekturmaß X",
       "instruction": "Maßstrich vom Rohrende abmessen und anzeichnen. Den Maßstrich an die 0-Marke am Biegesegment legen und biegen.",
       "markLabel": "0-Marke am Biegesegment",
+      "deriveReduction": {
+        "radius": "fit",
+        "tolerance": 4,
+        "note": "Mindermaß für diesen Winkel hergeleitet (eigene Rechnung, nicht vom Hersteller): LM = 2 · r · tan(θ/2) − r · θ, r aus den Korrekturmaßen für 45° und 90°. REMS nennt kein Mindermaß. An den Rothenberger-Tabellen geprüft trifft die Rechnung die Werte für 90° auf etwa 3,5 mm. Erst an einem Reststück prüfen."
+      },
       "derive": {
         "angles": [
           "15",
@@ -135,7 +150,7 @@
         "shape": "start",
         "tolerance": 0.2,
         "note": "Korrekturmaß für diesen Winkel hergeleitet (eigene Rechnung, nicht vom Hersteller): X = A + B · tan(θ/2), A und B aus den Tabellenwerten für 45° und 90° dieses Durchmessers. Erst an einem Reststück prüfen.",
-        "totalNote": "Für hergeleitete Winkel rechnet das Tool keine Gesamtlänge. Das Mindermaß lässt sich aus den Tabellen nicht verlässlich herleiten."
+        "totalNote": "Für diesen Durchmesser lässt sich das Mindermaß nicht verlässlich herleiten, daher keine Gesamtlänge."
       },
       "total": {
         "45": "none",
@@ -155,6 +170,11 @@
       "usesSetback": false,
       "instruction": "Maßstrich vom Rohrende abmessen und anzeichnen. Den Maßstrich über die Mitte an die Markierung auf dem Biegesegment legen und den 90°-Bogen biegen.",
       "markLabel": "Markierung am Biegesegment",
+      "deriveReduction": {
+        "radius": "table",
+        "tolerance": 4,
+        "note": "Mindermaß für diesen Winkel hergeleitet (eigene Rechnung, nicht vom Hersteller): LM = 2 · r · tan(θ/2) − r · θ, r = Biegeradius des Segments. REMS nennt kein Mindermaß. An den Rothenberger-Tabellen geprüft liegt die Rechnung mit dem Tabellenradius bis etwa 5 mm unter den Herstellerwerten. Erst an einem Reststück prüfen."
+      },
       "total": {
         "90": "none"
       },
@@ -4896,16 +4916,8 @@
   ],
   "secondLeg": {
     "label": "Zweiter Schenkel L2",
-    "text": "Optional, für die Gesamtlänge. Gemessen bis zur gleichen Stelle wie der erste Schenkel, bei Messung ab Wand bis Rohrmitte."
+    "text": "Für die Gesamtlänge. Gemessen bis zur gleichen Stelle wie der erste Schenkel, bei Messung ab Wand bis Rohrmitte."
   },
   "closingNote": "Rückmaß und Mindermaß sind laut Rothenberger Richtmaße und hängen von Werkstoff und Wandstärke ab. Sie gelten nur für das gewählte Gerät mit seiner Biegeform. Im Zweifel erst an einem Reststück biegen und nachmessen.",
-  "todos": [
-    "TODO: Inhalt fehlt: REMS Swing UP (Biegesegmente für Uponor Uni Pipe PLUS). Der Katalog nennt nur die Biegeradien, die Anleitung zum Biegen nach Maß fehlt.",
-    "TODO: Inhalt fehlt: Rothenberger ROBEND 4000 und 4000 E. Die Bedienungsanleitungen beschreiben nur die 0-Marke für die Startposition, keine Tabelle zum Biegen nach Maß.",
-    "TODO: Inhalt fehlt: RIDGID Handrohrbieger 600er-Serie. Gefunden wurde nur eine russische Übersetzung des Anleitungsblatts bei einem Händler, die englische Originalfassung fehlt.",
-    "TODO: Inhalt fehlt: Virax, Gedore und weitere Hersteller. Für sie wurden keine Anleitungen mit Biegetabelle gefunden.",
-    "TODO: Inhalt fehlt: Außendurchmesser der ummantelten Rohre (U) bei REMS. Ohne ihn geht dort nur die Messung bis Rohrmitte.",
-    "TODO: Inhalt fehlt: Klären, ob beim Ziehbiegen mit 45° das Mindermaß abgezogen wird. Die Tabellen MINIBEND, Standard-Bieger und MULTIBEND nennen eins, die Skizze auf PDF-S. 5 rechnet L = L1 + L2.",
-    "TODO: Inhalt fehlt: Aktuelle Biegetabellen von Rothenberger. Die hinterlegte Tabelle stammt aus einem PDF von 2005."
-  ]
+  "todos": []
 }

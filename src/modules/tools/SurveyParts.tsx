@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef, useState, type FormEvent } from 'react'
+import { OptionalTag } from '../../components/OptionalTag'
 import { dangerButton, primaryButton, secondaryButton } from '../../components/buttons'
 import { MailIcon, PencilIcon, ShareIcon, TrashIcon } from '../../components/icons'
 import { card, chip, fieldBase } from '../../components/surfaces'
@@ -266,8 +267,9 @@ export function SurveyHeaderCard<S extends SurveyBase>({
         className={`${fieldBase} mt-1 w-full`}
       />
 
-      <label htmlFor={`${id}-note`} className="mt-3 block font-semibold">
-        Bemerkung <span className="font-normal text-muted">(optional)</span>
+      <label htmlFor={`${id}-note`} className="mt-3 flex items-baseline font-semibold">
+        Bemerkung
+        <OptionalTag />
       </label>
       <textarea
         id={`${id}-note`}
@@ -540,9 +542,11 @@ export function SharePanel({
       </p>
       {shareFailed && <WarnText text="Teilen hat nicht geklappt." />}
 
-      <label htmlFor={`${id}-recipients`} className="mt-4 block font-semibold">
-        E-Mail an <span className="font-normal text-muted">(optional, bleibt auf diesem Gerät gespeichert)</span>
+      <label htmlFor={`${id}-recipients`} className="mt-4 flex items-baseline font-semibold">
+        E-Mail an
+        <OptionalTag />
       </label>
+      <p className="text-sm text-muted">Bleibt auf diesem Gerät gespeichert.</p>
       <input
         id={`${id}-recipients`}
         type="text"

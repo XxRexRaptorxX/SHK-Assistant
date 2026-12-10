@@ -13,7 +13,8 @@ import {
   type PipeBendTool,
 } from './pipeBendTool'
 import { customDeviceErrors, customToBendDevice, parseCustomDevices, type CustomBendDevice } from './pipeBendDevices'
-import { fitSetback, shapeValue, withDerived } from './pipeBendDerive'
+import { effectiveMethod, fitSetback, geometricReduction, reductionRadius, shapeValue, withDerived } from './pipeBendDerive'
+import { sequenceAngles } from './pipeBendSequenceCalc'
 import { isPipeBendTool } from './schema'
 import { filterTools, toolEntries } from './tools'
 
@@ -203,7 +204,8 @@ describe('Rohrbiegen: Anlegemaß', () => {
     expect(withTotal).toContain('>L2</text>')
     expect(withTotal).not.toContain('data-testid="pipe-continues"')
     expect(withTotal).toContain('refX="8"')
-    const withoutTotal = renderToStaticMarkup(<PipeBend tool={tool} initialDevice="remsSwing" />)
+    // REMS Python, Stahlrohr: nur Radius der Innenseite, daher kein Mindermaß und keine Gesamtlänge
+    const withoutTotal = renderToStaticMarkup(<PipeBend tool={tool} initialDevice="remsPython" initialSize="1 1/4″@590055" />)
     expect(withoutTotal).not.toContain('>L2</text>')
     expect(withoutTotal).toContain('data-testid="pipe-continues"')
   })
@@ -365,15 +367,68 @@ describe('Hergeleitete Biegewinkel (doppelt geprüft)', () => {
     expect(renderToStaticMarkup(<PipeBend tool={tool} />)).toContain('<option value="__new__" style="font-weight:bold">')
   })
 
-  it('zeigt hergeleitete Winkel mit Hinweis und ohne Gesamtlänge', () => {
+  it('zeigt hergeleitete Winkel mit Hinweis und hergeleitetem Mindermaß', () => {
     const html = renderToStaticMarkup(
       <PipeBend tool={tool} initialDevice="robendHw" initialSize="12" initialAngle="60" initialReference="center" initialMeasure="1170" />,
     )
     expect(html).toContain('hergeleitet')
     expect(html).toContain('1.148,0 mm') // 1170 − 22
     expect(html).toContain('eigene Rechnung, nicht vom Hersteller')
-    expect(html).toContain('Mindermaß lässt sich aus den Tabellen nicht verlässlich herleiten')
-    expect(html).not.toContain('Zweiter Schenkel L2')
+    // Mindermaß 60° hergeleitet: Zweiter Schenkel wird abgefragt
+    expect(html).toContain('Zweiter Schenkel L2')
+  })
+})
+
+describe('Hergeleitetes Mindermaß (geprüft)', () => {
+  it('Formel stimmt mit der Konstruktion: zwei Tangentenlängen minus Bogenlänge', () => {
+    // 90°, r 40: 2 · 40 − 40 · π/2
+    expect(geometricReduction(40, 90)).toBeCloseTo(80 - 20 * Math.PI, 9)
+    expect(geometricReduction(40, 45)).toBeCloseTo(80 * Math.tan(Math.PI / 8) - 10 * Math.PI, 9)
+  })
+
+  it('trifft die Mindermaße der Ziehbiege- und ROBULL-Tabellen bei 90° auf 4 mm, wo die Sperre greift nicht', () => {
+    // MINIBEND fällt schon an der Rückmaß-Sperre heraus (B/R 0,79 bis 1,67)
+    for (const key of ['robendHw', 'standard', 'multibend', 'robullStandard', 'robullLong']) {
+      const device = deviceOf(key)
+      const method = methodOf(tool, device)
+      let passed = 0
+      for (const row of device.rows) {
+        const radius = reductionRadius(method, row)
+        if (radius === undefined) continue
+        expect(Math.abs(geometricReduction(radius, 90) - row.reduction['90']!)).toBeLessThanOrEqual(4)
+        passed++
+      }
+      expect(passed, key).toBeGreaterThan(0)
+    }
+  })
+
+  it('leitet beim TUBE BENDER MAXI nichts her, weil seine Tabelle nicht zur Geometrie passt', () => {
+    const maxi = deviceOf('tubeBenderMaxi')
+    expect(maxi.rows.every((row) => reductionRadius(methodOf(tool, maxi), row) === undefined)).toBe(true)
+  })
+
+  it('rechnet die Beispiele wie von Hand nachgerechnet', () => {
+    // ROBEND 12 mm, 60°: r = B = 42,68, LM = 2 · 42,68 · tan 30° − 42,68 · π/3 = 4,59 → 4,5
+    const robend = deviceOf('robendHw')
+    const r12 = withDerived(methodOf(tool, robend), rowOf(robend, '12'))
+    expect(r12.reduction['60']).toBe(4.5)
+    expect(r12.derivedReduction).toContain('60')
+    expect(r12.reduction['90']).toBe(20) // Tabellenwert bleibt
+    // REMS Swing 22 mm, R 86: LM90 = 86 · (2 − π/2) = 36,9 → 37
+    const swing = deviceOf('remsSwing')
+    expect(withDerived(methodOf(tool, swing), rowOf(swing, '22@153200')).reduction['90']).toBe(37)
+    // REMS Curvo 22 mm: r = B = 76,82, LM90 = 32,97 → 33
+    const curvo = deviceOf('remsCurvo')
+    expect(withDerived(methodOf(tool, curvo), rowOf(curvo, '22@581460')).reduction['90']).toBe(33)
+  })
+
+  it('gibt REMS Swing damit Gesamtlänge und Biegefolge', () => {
+    const swing = deviceOf('remsSwing')
+    const method = effectiveMethod(methodOf(tool, swing))
+    const row = withDerived(methodOf(tool, swing), rowOf(swing, '22@153200'))
+    const result = pipeBendResult(method, row, '90', referenceOf('center'), { measure: 400, secondLeg: 300 })!
+    expect(result.total).toBe(663)
+    expect(sequenceAngles(method, row)).toEqual(['90'])
   })
 })
 

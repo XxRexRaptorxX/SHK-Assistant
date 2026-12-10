@@ -1,4 +1,5 @@
 import { useId, useState } from 'react'
+import { OptionalTag } from '../../components/OptionalTag'
 import { useScopedState } from '../../lib/sessionState'
 import { ClearInputsButton, HeadingWithClear } from '../../components/ClearInputsButton'
 import { InfoIcon } from '../../components/icons'
@@ -130,9 +131,12 @@ export function FactorCalculator({
           const error = errors[input.symbol]
           return (
             <div key={input.symbol}>
-              <label htmlFor={inputId} className="block font-semibold">
-                {input.name}
-                {input.label && <span className="font-normal text-muted"> ({renderSymbol(input.label)})</span>}
+              <label htmlFor={inputId} className="flex items-baseline font-semibold">
+                <span>
+                  {input.name}
+                  {input.label && <span className="font-normal text-muted"> ({renderSymbol(input.label)})</span>}
+                </span>
+                {(input.optional || input.whenEmpty !== undefined) && <OptionalTag />}
               </label>
               <div className="mt-1 flex items-center gap-2">
                 <input
@@ -141,7 +145,6 @@ export function FactorCalculator({
                   inputMode="decimal"
                   autoComplete="off"
                   value={raw[input.symbol] ?? ''}
-                  placeholder={input.optional || input.whenEmpty !== undefined ? 'optional' : undefined}
                   aria-invalid={error !== undefined}
                   onChange={(event) => setRaw({ ...raw, [input.symbol]: event.target.value })}
                   className={`${fieldBase} w-full max-w-40 ${prefillText(

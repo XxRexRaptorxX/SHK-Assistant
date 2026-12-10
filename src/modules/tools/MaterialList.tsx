@@ -1,4 +1,5 @@
 import { useEffect, useId, useState, type FormEvent } from 'react'
+import { OptionalTag } from '../../components/OptionalTag'
 import { primaryButton, secondaryButton } from '../../components/buttons'
 import { PencilIcon } from '../../components/icons'
 import { SuggestInput } from '../../components/SuggestInput'
@@ -147,8 +148,9 @@ function ItemForm({
           </div>
         </div>
         <div className="min-w-24 flex-1">
-          <label htmlFor={`${id}-unit`} className="block font-semibold">
-            Einheit <span className="font-normal text-muted">(optional)</span>
+          <label htmlFor={`${id}-unit`} className="flex items-baseline font-semibold">
+            Einheit
+            <OptionalTag />
           </label>
           <input
             id={`${id}-unit`}

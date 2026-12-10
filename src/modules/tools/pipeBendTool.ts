@@ -67,6 +67,19 @@ const methodSchema = z.strictObject({
       totalNote: text,
     })
     .optional(),
+  /**
+   * Mindermaß herleiten, wo die Tabelle keins nennt (eigene Rechnung, siehe pipeBendDerive.ts): LM = 2 · r · tan(θ/2) − r · θ.
+   * r = fit: aus 45°- und 90°-Rückmaß kalibrierter Radius (derive muss stimmen), r = table: Biegeradius der Tabelle.
+   * Nennt die Zeile ein Mindermaß für 90°, muss die Geometrie es auf tolerance mm treffen, sonst wird nichts hergeleitet.
+   * Ohne 180° (Messung bis Scheitel)
+   */
+  deriveReduction: z
+    .strictObject({
+      radius: z.enum(['fit', 'table']),
+      tolerance: z.number().positive(),
+      note: text,
+    })
+    .optional(),
 })
 
 /** Eine Zeile der Biegetabelle */

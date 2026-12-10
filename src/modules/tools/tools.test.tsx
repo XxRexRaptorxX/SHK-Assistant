@@ -510,7 +510,7 @@ describe('Tools', () => {
     expect(warmwater).toContain('<p class="text-2xl font-bold">keine Anforderung</p>')
     expect(warmwater).toContain('trotzdem dämmen wegen Korrosionsschutz')
     // Wandstärke ist optional
-    expect(warmwater).toContain('placeholder="optional"')
+    expect(warmwater).toContain('italic text-muted">optional</span>')
     const withoutWall = renderToStaticMarkup(
       <FactorCalculator tool={tool} initialInputs={{ da: '42' }} initialSelection={{ medium: 'heizung', leitung: 'hRegel' }} />,
     )

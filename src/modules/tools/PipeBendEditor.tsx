@@ -1,4 +1,5 @@
 import { useId, useState } from 'react'
+import { OptionalTag } from '../../components/OptionalTag'
 import { primaryButton, secondaryButton } from '../../components/buttons'
 import { fieldBase } from '../../components/surfaces'
 import { UnitSelect } from '../formulas/Calculator'
@@ -17,17 +18,21 @@ function NumberInput({
   value,
   onChange,
   placeholder,
+  optional = false,
 }: {
   id: string
   label: string
   value: string
   onChange: (value: string) => void
   placeholder?: string
+  /** Freiwillige Eingabe: „optional“ rechts in der Beschriftungszeile */
+  optional?: boolean
 }) {
   return (
     <div>
-      <label htmlFor={id} className="block text-sm font-semibold">
+      <label htmlFor={id} className="flex items-baseline text-sm font-semibold">
         {label}
+        {optional && <OptionalTag />}
       </label>
       <input
         id={id}
@@ -148,7 +153,7 @@ export function PipeBendEditor({
             <NumberInput
               id={`${id}-${row.id}-r`}
               label="Biegeradius R"
-              placeholder="optional"
+              optional
               value={row.radius}
               onChange={(value) => updateRow(row.id, (current) => ({ ...current, radius: value }))}
             />
@@ -174,7 +179,7 @@ export function PipeBendEditor({
                     <NumberInput
                       id={`${id}-${row.id}-lm${angle}`}
                       label={`Mindermaß LM ${angle}°`}
-                      placeholder="optional"
+                      optional
                       value={row.reduction[angle] ?? ''}
                       onChange={(value) => setAngleValue(row.id, 'reduction', angle, value)}
                     />

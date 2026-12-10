@@ -762,7 +762,7 @@ describe('Tool-Seite', () => {
   })
 
   it('zeigt das Notizfeld und gespeicherte Notizen', () => {
-    expect(render([])).toMatch(/Notiz <span[^>]*>\(optional\)<\/span><\/label><textarea/)
+    expect(render([])).toMatch(/Notiz<span[^>]*italic[^>]*>optional<\/span><\/label><textarea/)
     expect(render([entry({ note: 'Rohr getauscht' })])).toContain('>Rohr getauscht</p>')
   })
 

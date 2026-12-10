@@ -211,7 +211,8 @@ describe('Einstufungs-Tools: optionale Fragen', () => {
 
   it('zeigt die Fragen aufklappbar und die Bedingung nur, solange sie offen ist', () => {
     const open = renderToStaticMarkup(<ClassificationLookup tool={heatingRoom} initialFuel="gas" initialAmount="30" />)
-    expect(open).toContain('Weitere Angaben (optional)')
+    expect(open).toContain('Weitere Angaben')
+    expect(open).toContain('italic text-muted">optional</span>')
     expect(open).toContain('0 von')
     expect(open).toContain('Gilt, wenn: Bei raumluftabhängigen Feuerstätten')
 

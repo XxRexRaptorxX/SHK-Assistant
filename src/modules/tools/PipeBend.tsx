@@ -1,4 +1,5 @@
 import { useId, useState } from 'react'
+import { OptionalTag } from '../../components/OptionalTag'
 import { dangerButton, secondaryButton } from '../../components/buttons'
 import { HeadingWithClear } from '../../components/ClearInputsButton'
 import { fieldBase } from '../../components/surfaces'
@@ -23,7 +24,7 @@ import {
 } from './pipeBendDevices'
 import { effectiveMethod, withDerived } from './pipeBendDerive'
 import { PipeBendEditor } from './PipeBendEditor'
-import { PipeBendMarkSketch, PipeBendSketch } from './PipeBendSketch'
+import { MeasureHint, PipeBendMarkSketch, PipeBendSketch, type MeasureHintKind } from './PipeBendSketch'
 import {
   anglesFor,
   methodOf,
@@ -179,6 +180,8 @@ function LengthField({
   id,
   label,
   hint,
+  sketch,
+  optional = false,
   value,
   unit,
   error,
@@ -188,6 +191,10 @@ function LengthField({
   id: string
   label: string
   hint?: string
+  /** Hilfsskizze: welches Maß gemeint ist */
+  sketch?: MeasureHintKind
+  /** Freiwillige Eingabe: „optional“ rechts in der Beschriftungszeile */
+  optional?: boolean
   value: string
   unit: string
   error: boolean
@@ -197,9 +204,12 @@ function LengthField({
   return (
     <div className="mt-4 flex flex-col">
       {/* Beschriftung wächst, damit die Eingaben nebeneinanderstehender Felder bündig sind */}
-      <label htmlFor={id} className="block flex-1 font-semibold">
-        {label}
-        <span className="sr-only"> in {formatAnyUnit(unit)}</span>
+      <label htmlFor={id} className={`flex flex-1 items-end gap-2 font-semibold ${sketch ? "pr-24" : ""}`}>
+        <span>
+          {label}
+          <span className="sr-only"> in {formatAnyUnit(unit)}</span>
+        </span>
+        {optional && <OptionalTag />}
       </label>
       {hint && <p className="text-sm text-muted">{hint}</p>}
       <div className="mt-1 flex items-center gap-2">
@@ -214,6 +224,11 @@ function LengthField({
           className={`${fieldBase} w-28 ${error ? 'border-warn-ink outline-2 outline-warn' : ''}`}
         />
         <UnitSelect id={`${id}-unit`} label={`Einheit für ${label}`} units={LENGTH_UNITS} value={unit} onChange={onUnit} />
+        {sketch && (
+          <span className="-mt-7 ml-auto self-end">
+            <MeasureHint kind={sketch} />
+          </span>
+        )}
       </div>
       {error && <p className={warning}>Bitte eine Zahl eingeben.</p>}
     </div>
@@ -231,7 +246,10 @@ function ResultCard({
   segment,
   notes = [],
   derivedNote,
+  reductionNote,
 }: {
+  /** Hinweis bei hergeleitetem Mindermaß */
+  reductionNote?: string
   /** Hinweis bei hergeleitetem Rückmaß (Winkel nicht in der Herstellertabelle) */
   derivedNote?: string
   /** Hinweise der Quelle zur Zeile, z. B. nötiges Zubehör */
@@ -336,6 +354,11 @@ function ResultCard({
           <p className="text-sm font-semibold text-muted">Gesamtlänge (Zuschnitt) {TOTAL_TEXT[result.totalRule]}</p>
           <p className="text-2xl font-bold">{bendLengthText(result.total)}</p>
           {unit !== LENGTH_UNIT && <p className="text-base text-muted">= {bendLengthText(result.total, unit)}</p>}
+          {reductionNote && (
+            <p role="note" className={warning}>
+              {reductionNote}
+            </p>
+          )}
           {result.totalRule === 'sum' && result.reduction !== undefined && !device.custom && (
             <p className="mt-1 text-sm text-muted">
               Die Tabelle nennt bei {angle}° ein Mindermaß, die Skizze der Quelle rechnet ohne.
@@ -429,13 +452,17 @@ export function PipeBend({
   // Eigene Geräte: alle gängigen Winkel mit eigenen Werten. Geräte aus dem Inhalt: Tabellenwinkel und hergeleitete Winkel
   const method = device.custom ? customMethod(baseMethod) : effectiveMethod(baseMethod)
   const tableRow = device.rows.find((candidate) => rowKey(candidate) === chosenSize) ?? device.rows[0]!
-  const row = device.custom ? { ...tableRow, derived: [] as BendAngle[] } : withDerived(baseMethod, tableRow)
+  const row = device.custom
+    ? { ...tableRow, derived: [] as BendAngle[], derivedReduction: [] as BendAngle[] }
+    : withDerived(baseMethod, tableRow)
   const angles = anglesFor(method, row)
   const angle = angles.includes(chosenAngle) ? chosenAngle : angles.includes('90') ? '90' : angles[0]!
   const references = referencesFor(tool, row, angle)
   const reference = references.find((candidate) => candidate.key === chosenReference) ?? references[0]!
   const isWall = reference.type === 'wall'
-  const hasTotal = method.total[angle] !== 'none'
+  // Gesamtlänge nur mit Regel der Quelle und, wo nötig, einem Mindermaß (aus der Tabelle oder hergeleitet)
+  const totalRule = method.total[angle]
+  const hasTotal = totalRule === 'sum' || ((totalRule === 'minusReduction' || totalRule === 'plusReduction') && row.reduction[angle] !== undefined)
 
   const first = readBendLength(measure, measureUnit)
   const wall = readBendLength(wallOffset, wallUnit)
@@ -607,10 +634,11 @@ export function PipeBend({
               Maße
             </HeadingWithClear>
             {/* Kurze Zahlenfelder nebeneinander, so viele wie Platz ist */}
-            <div className="grid grid-cols-[repeat(auto-fill,minmax(14rem,1fr))] gap-x-6">
+            <div className="grid grid-cols-[repeat(auto-fill,minmax(20rem,1fr))] gap-x-6">
             <LengthField
               id={`${id}-measure`}
               label={reference.inputLabel}
+              sketch={reference.type === 'wall' ? 'wall' : reference.diameterFactor < 0 ? 'outside' : reference.diameterFactor > 0 ? 'inside' : 'center'}
               value={measure}
               unit={measureUnit}
               error={first.error}
@@ -621,6 +649,7 @@ export function PipeBend({
               <LengthField
                 id={`${id}-wall`}
                 label={reference.wallLabel!}
+                sketch="wallOffset"
                 value={wallOffset}
                 unit={wallUnit}
                 error={wall.error}
@@ -632,6 +661,8 @@ export function PipeBend({
               <LengthField
                 id={`${id}-second`}
                 label={tool.secondLeg.label}
+                sketch="secondLeg"
+                optional
                 value={secondLeg}
                 unit={secondUnit}
                 error={second.error}
@@ -644,8 +675,8 @@ export function PipeBend({
               <p className="mt-2 text-sm text-muted">{tool.secondLeg.text}</p>
             ) : (
               <p className="mt-4 text-sm text-muted">
-                {row.derived.includes(angle) && baseMethod.derive
-                  ? baseMethod.derive.totalNote
+                {totalRule === 'minusReduction' || row.derived.includes(angle)
+                  ? (baseMethod.derive?.totalNote ?? 'Für diesen Durchmesser lässt sich kein Mindermaß herleiten, daher keine Gesamtlänge.')
                   : 'Für dieses Verfahren nennt die Quelle keine Gesamtlänge (Zuschnitt).'}
               </p>
             )}
@@ -663,6 +694,7 @@ export function PipeBend({
               segment={segmentText(row)?.replace(/^Biegesegment /, '')}
               notes={row.notes}
               derivedNote={row.derived.includes(angle) ? baseMethod.derive?.note : undefined}
+              reductionNote={row.derivedReduction.includes(angle) ? baseMethod.deriveReduction?.note : undefined}
             />
           )}
           </>

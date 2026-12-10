@@ -1,4 +1,5 @@
 import { useId } from 'react'
+import { OptionalTag } from '../../components/OptionalTag'
 import { useScopedState } from '../../lib/sessionState'
 import { RichText } from '../../components/RichText'
 import { fieldBase } from '../../components/surfaces'
@@ -44,7 +45,8 @@ function QuestionPanel({
   return (
     <details className="mt-6 rounded-2xl border-2 border-line bg-surface px-4">
       <summary className="min-h-14 cursor-pointer py-3 text-lg font-semibold">
-        Weitere Angaben (optional){' '}
+        <OptionalTag className="float-right mt-1" />
+        Weitere Angaben{' '}
         <span className="text-base font-normal text-muted">
           · {answered} von {questions.length} beantwortet
         </span>

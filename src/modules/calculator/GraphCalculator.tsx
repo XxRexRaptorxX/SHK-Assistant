@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react'
+import { OptionalTag } from '../../components/OptionalTag'
 import { useSessionState } from '../../lib/sessionState'
 import { secondaryButton } from '../../components/buttons'
 import { ResetViewIcon } from '../../components/icons'
@@ -72,7 +73,7 @@ export function GraphCalculator({ initialInputs = ['x^2', '', ''] }: { initialIn
                   onChange={(event) => setInputs(inputs.map((v, i) => (i === index ? event.target.value : v)))}
                   onFocus={(event) => (focused.current = { index, element: event.currentTarget })}
                   onSelect={(event) => (focused.current = { index, element: event.currentTarget })}
-                  placeholder={index === 0 ? 'z. B. 0,5x^2 − 2' : 'optional'}
+                  placeholder={index === 0 ? 'z. B. 0,5x^2 − 2' : undefined}
                   autoCapitalize="off"
                   autoCorrect="off"
                   autoComplete="off"
@@ -80,6 +81,7 @@ export function GraphCalculator({ initialInputs = ['x^2', '', ''] }: { initialIn
                   aria-invalid={error !== ''}
                   className={`${fieldBase} min-h-12 w-full min-w-0 font-mono`}
                 />
+                {index > 0 && <OptionalTag />}
               </label>
               {error && (
                 <p role="alert" className="mt-1 ml-16 text-base font-semibold text-warn-ink">

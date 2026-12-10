@@ -1,4 +1,108 @@
+import type { ReactNode } from 'react'
 import type { BendAngle, PipeBendReference } from './pipeBendTool'
+
+/**
+ * Rahmen um eine Skizze: gut sichtbar wie die übrigen Kästen der Tools (border-2 border-line). bleed: ohne Innenabstand,
+ * die Skizze (z. B. das Raster) füllt den Rahmen bis an den Rand
+ */
+export function SketchFrame({ children, caption, bleed = false }: { children: ReactNode; caption?: string; bleed?: boolean }) {
+  return (
+    <figure
+      className={`relative mt-4 rounded-2xl border-2 border-line bg-surface break-inside-avoid ${bleed ? 'overflow-hidden' : 'p-3'}`}
+    >
+      {children}
+      {caption && <figcaption className="mt-2 text-center text-sm text-muted">{caption}</figcaption>}
+    </figure>
+  )
+}
+
+/** Welches Maß eine Hilfsskizze am Eingabefeld zeigt */
+export type MeasureHintKind =
+  | 'center'
+  | 'outside'
+  | 'inside'
+  | 'wall'
+  | 'wallOffset'
+  | 'secondLeg'
+  | 'seqFirst'
+  | 'seqLeg'
+  | 'seqLast'
+  | 'offset'
+  | 'width'
+
+/**
+ * Kleine Hilfsskizze neben einem Eingabefeld: Rohr grau, das gemeinte Maß farbig mit Endstrichen. Einzelner Bogen als
+ * L-Form, Biegefolge als Etagenbogen (Schenkel, Versatz) bzw. U-Form (Breite)
+ */
+export function MeasureHint({ kind }: { kind: MeasureHintKind }) {
+  const pipe = { fill: 'none', stroke: 'currentColor', strokeOpacity: 0.35, strokeWidth: 5, strokeLinejoin: 'round' as const }
+  const dim = { stroke: 'var(--color-accent, currentColor)', strokeWidth: 2 }
+  const tick = (x: number, y: number, horizontal: boolean) =>
+    horizontal ? <line x1={x} y1={y - 3} x2={x} y2={y + 3} {...dim} /> : <line x1={x - 3} y1={y} x2={x + 3} y2={y} {...dim} />
+  // Maßlinie mit Endstrichen
+  const measure = (x1: number, y1: number, x2: number, y2: number) => {
+    const horizontal = y1 === y2
+    return (
+      <g>
+        <line x1={x1} y1={y1} x2={x2} y2={y2} {...dim} />
+        {tick(x1, y1, horizontal)}
+        {tick(x2, y2, horizontal)}
+      </g>
+    )
+  }
+  const dot = (x: number, y: number) => <circle cx={x} cy={y} r={2} fill="currentColor" />
+
+  let art: ReactNode
+  if (kind === 'seqFirst' || kind === 'seqLeg' || kind === 'seqLast' || kind === 'offset') {
+    // Etagenbogen: unten Rohrende, Schnittpunkte bei (24, 30) und (40, 14)
+    art = (
+      <>
+        <polyline points="24,44 24,30 40,14 40,2" {...pipe} />
+        {dot(24, 30)}
+        {dot(40, 14)}
+        {kind === 'seqFirst' && measure(14, 44, 14, 30)}
+        {kind === 'seqLeg' && (
+          <g>
+            <line x1={18} y1={24} x2={34} y2={8} {...dim} />
+            {dot(18, 24)}
+            {dot(34, 8)}
+          </g>
+        )}
+        {kind === 'seqLast' && measure(50, 14, 50, 2)}
+        {kind === 'offset' && measure(24, 46, 40, 46)}
+        {kind === 'offset' && <line x1={40} y1={18} x2={40} y2={46} stroke="currentColor" strokeWidth={0.75} />}
+      </>
+    )
+  } else if (kind === 'width') {
+    art = (
+      <>
+        <polyline points="16,44 16,10 48,10 48,44" {...pipe} />
+        {dot(16, 10)}
+        {dot(48, 10)}
+        {measure(16, 3, 48, 3)}
+      </>
+    )
+  } else {
+    // Einzelner Bogen: senkrechter Schenkel bis y = 16 (Achse des waagerechten Schenkels), Rohr 5 dick
+    art = (
+      <>
+        {(kind === 'wall' || kind === 'wallOffset') && <line x1={10} y1={4} x2={62} y2={4} stroke="currentColor" strokeWidth={1.5} />}
+        <polyline points="26,44 26,16 58,16" {...pipe} />
+        {kind === 'center' && measure(16, 44, 16, 16)}
+        {kind === 'outside' && measure(16, 44, 16, 13.5)}
+        {kind === 'inside' && measure(16, 44, 16, 18.5)}
+        {kind === 'wall' && measure(16, 44, 16, 4)}
+        {kind === 'wallOffset' && measure(52, 4, 52, 16)}
+        {kind === 'secondLeg' && measure(26, 8, 58, 8)}
+      </>
+    )
+  }
+  return (
+    <svg viewBox="0 0 64 48" aria-hidden="true" className="h-[4.5rem] w-24 shrink-0">
+      {art}
+    </svg>
+  )
+}
 
 // Zwei Schemaskizzen zum Rohrbiegen, beide nicht maßstäblich:
 // - PipeBendSketch („So wird gemessen“): das fertige Rohr mit L1, L2, Biegeradius R und gegebenenfalls Wand.
@@ -25,9 +129,20 @@ function Dimension({ x1, y1, x2, y2, marker }: { x1: number; y1: number; x2: num
   )
 }
 
-/** Hilfslinie (dünn, gestrichelt) */
+/**
+ * Linienarten wie im technischen Zeichnen (DIN EN ISO 128): Mittellinien (Rohrachsen und ihre Verlängerung) als schmale
+ * Strich-Punkt-Linie, Maßhilfslinien als schmale Volllinie
+ */
+export const CENTER_LINE_DASH = '10 2.5 1.5 2.5'
+
+/** Maßhilfslinie (schmal, durchgezogen) */
 function Helper({ x1, y1, x2, y2 }: { x1: number; y1: number; x2: number; y2: number }) {
-  return <line x1={x1} y1={y1} x2={x2} y2={y2} stroke="currentColor" strokeWidth={0.75} strokeDasharray="2 2" />
+  return <line x1={x1} y1={y1} x2={x2} y2={y2} stroke="currentColor" strokeWidth={0.75} />
+}
+
+/** Mittellinie (schmal, Strich-Punkt), z. B. verlängerte Rohrachse */
+function CenterLine({ x1, y1, x2, y2 }: { x1: number; y1: number; x2: number; y2: number }) {
+  return <line x1={x1} y1={y1} x2={x2} y2={y2} stroke="currentColor" strokeWidth={0.75} strokeDasharray={CENTER_LINE_DASH} />
 }
 
 /**
@@ -82,7 +197,18 @@ export function PipeBendSketch({
   // Bei 90° mit L2 braucht die Bemaßung über dem zweiten Schenkel Platz unter der Wand
   const wallY = axisY - (showSecondLeg ? 44 : 26)
   const dimL1 = x0 - 46
-  const topY = isWall ? wallY : refY
+  const factor = isWall ? 0 : reference.diameterFactor
+  // Messpunkt: bei Außen- oder Innenkante der Schnitt der beiden verlängerten Kanten (beide Schenkel); jede Kante liegt
+  // um factor · t neben ihrer Achse (außen = vom Bogenmittelpunkt weg, beim ersten Schenkel links)
+  const edge = { x: endX - factor * t * dirY, y: endY + factor * t * dirX }
+  const firstEdgeX = x0 + factor * t
+  const point =
+    angle === '180'
+      ? { x: cx, y: refY }
+      : factor === 0
+        ? { x: x0, y: axisY }
+        : { x: firstEdgeX, y: edge.y + ((firstEdgeX - edge.x) / dirX) * dirY }
+  const topY = isWall ? wallY : point.y
 
   // Biegeradius: Linie vom Mittelpunkt zur Bogenmitte
   const half = theta / 2
@@ -90,7 +216,8 @@ export function PipeBendSketch({
   const radiusY = tangent - r * Math.sin(half)
 
   return (
-    <svg viewBox="0 0 260 210" role="img" aria-label="Skizze: so wird gemessen" className="mx-auto mt-4 w-full max-w-sm">
+    <SketchFrame>
+    <svg viewBox="0 0 260 210" role="img" aria-label="Skizze: so wird gemessen" className="mx-auto w-full max-w-sm">
       <ArrowMarker id={marker} />
       {isWall && (
         <g>
@@ -109,15 +236,24 @@ export function PipeBendSketch({
         </g>
       )}
       <path d={axis} fill="none" stroke="currentColor" strokeOpacity={0.25} strokeWidth={t} strokeLinejoin="round" />
-      <path d={axis} fill="none" stroke="currentColor" strokeWidth={1} strokeDasharray="6 3" />
+      <path d={axis} fill="none" stroke="currentColor" strokeWidth={1} strokeDasharray={CENTER_LINE_DASH} />
       {!showSecondLeg && <path d={wavePath(tipX, tipY, dirX, dirY)} fill="none" stroke="currentColor" strokeWidth={1.5} data-testid="pipe-continues" />}
 
-      {/* Achsen bis zum Schnittpunkt verlängert: bis dorthin werden die Schenkel gemessen (nicht beim 180°-Bogen) */}
+      {/* Bis zum Messpunkt verlängert (nicht beim 180°-Bogen): Achse des ersten Schenkels als Mittellinie, beim Messen bis
+          Rohrmitte auch die Achse des zweiten Schenkels, bei Außen- oder Innenkante deren Kante als Maßhilfslinie */}
       {angle !== '180' && (
-        <g>
-          <Helper x1={x0} y1={tangent} x2={x0} y2={axisY} />
-          <Helper x1={endX} y1={endY} x2={x0} y2={axisY} />
-          <circle cx={x0} cy={axisY} r={2} fill="currentColor" />
+        <g data-testid="measure-point">
+          {factor === 0 ? (
+            <CenterLine x1={x0} y1={tangent} x2={x0} y2={point.y} />
+          ) : (
+            <Helper x1={firstEdgeX} y1={tangent} x2={point.x} y2={point.y} />
+          )}
+          {factor === 0 ? (
+            <CenterLine x1={endX} y1={endY} x2={point.x} y2={point.y} />
+          ) : (
+            <Helper x1={edge.x} y1={edge.y} x2={point.x} y2={point.y} />
+          )}
+          <circle cx={point.x} cy={point.y} r={2} fill="currentColor" />
         </g>
       )}
       {/* Biegeradius */}
@@ -130,7 +266,8 @@ export function PipeBendSketch({
 
       {/* L1 links */}
       <line x1={dimL1 - 6} y1={bottom} x2={x0 - t / 2} y2={bottom} stroke="currentColor" strokeWidth={0.75} />
-      <Helper x1={dimL1 - 6} y1={topY} x2={x0} y2={topY} />
+      {/* Maßhilfslinie bis zum Messpunkt: Schnittpunkt bzw. beim 180°-Bogen bis zum Scheitel */}
+      <Helper x1={dimL1 - 6} y1={topY} x2={isWall ? x0 : point.x} y2={topY} />
       <Dimension x1={dimL1} y1={bottom} x2={dimL1} y2={topY} marker={marker} />
       <text x={dimL1 - 8} y={(bottom + topY) / 2} fontSize={12} fill="currentColor" textAnchor="end">
         {isWall ? 'LW' : 'L1'}
@@ -138,6 +275,7 @@ export function PipeBendSketch({
 
       {showSecondLeg && <SecondLeg angle={angle} reference={reference} marker={marker} geometry={{ x0, axisY, refY, tipX, tipY, dirX, dirY, cx, r }} />}
     </svg>
+    </SketchFrame>
   )
 }
 
@@ -238,7 +376,8 @@ export function PipeBendMarkSketch({
   const formY = below + formR
 
   return (
-    <svg viewBox="0 0 320 150" role="img" aria-label="Skizze: so wird angelegt" className="mx-auto mt-3 w-full max-w-md">
+    <SketchFrame>
+    <svg viewBox="0 0 320 150" role="img" aria-label="Skizze: so wird angelegt" className="mx-auto w-full max-w-md">
       <ArrowMarker id={marker} />
       {/* Biegeform: Halbscheibe unter dem Rohr, ihre Marke an der Anzeichnung */}
       <path
@@ -271,7 +410,7 @@ export function PipeBendMarkSketch({
 
       {/* Gerades Rohr, rechts läuft es weiter */}
       <line x1={endX} y1={pipeY} x2={tipX} y2={pipeY} stroke="currentColor" strokeOpacity={0.25} strokeWidth={t} />
-      <line x1={endX} y1={pipeY} x2={tipX} y2={pipeY} stroke="currentColor" strokeWidth={1} strokeDasharray="6 3" />
+      <line x1={endX} y1={pipeY} x2={tipX} y2={pipeY} stroke="currentColor" strokeWidth={1} strokeDasharray={CENTER_LINE_DASH} />
       <path d={wavePath(tipX, pipeY, 1, 0)} fill="none" stroke="currentColor" strokeWidth={1.5} />
       {/* Anzeichnung */}
       <line x1={markX} y1={top - 4} x2={markX} y2={below} stroke="var(--color-accent, currentColor)" strokeWidth={3} />
@@ -297,5 +436,6 @@ export function PipeBendMarkSketch({
         </g>
       )}
     </svg>
+    </SketchFrame>
   )
 }

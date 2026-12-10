@@ -1,4 +1,5 @@
 import { useId, useState } from 'react'
+import { OptionalTag } from '../../components/OptionalTag'
 import { useScopedState } from '../../lib/sessionState'
 import { primaryButton, secondaryButton } from '../../components/buttons'
 import { RichText } from '../../components/RichText'
@@ -747,7 +748,8 @@ function PointRow({
   const id = useId()
   return (
     <fieldset className="mt-3 rounded-xl border-2 border-line p-3">
-      <legend className="px-1 font-semibold">Punkt {index + 1}{index === 1 ? ' (optional)' : ''}</legend>
+      <legend className="px-1 font-semibold">Punkt {index + 1}</legend>
+      {index === 1 && <OptionalTag className="float-right -mt-1" />}
       <div className="flex flex-wrap gap-4">
         <div>
           <label htmlFor={`${id}-outdoor`} className="block text-base">

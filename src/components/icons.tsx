@@ -366,3 +366,13 @@ export function ResetViewIcon(props: IconProps) {
     </Icon>
   )
 }
+
+/** Isometrisches Raster: Raute mit Linien in den drei Rasterrichtungen */
+export function IsoGridIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="M12 3 20 7.5v9L12 21l-8-4.5v-9Z" />
+      <path d="M12 3v18M4 7.5l16 9M20 7.5l-16 9" strokeWidth={1.25} />
+    </Icon>
+  )
+}
