@@ -26,5 +26,11 @@
   ],
   "formulas": [
     "formula.thermodynamik.laengenausdehnung"
+  ],
+  "converters": [
+    "converter.laenge"
+  ],
+  "tools": [
+    "tool.dehnungsausgleich"
   ]
 }

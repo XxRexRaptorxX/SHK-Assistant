@@ -9,5 +9,6 @@
   "symbol": "∠",
   "category": "Geometrie",
   "description": "",
-  "kind": "slope"
+  "kind": "slope",
+  "converters": ["converter.prozent-dezimal-bruch"]
 }

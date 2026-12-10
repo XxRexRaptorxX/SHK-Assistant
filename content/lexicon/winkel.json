@@ -18,7 +18,8 @@
     "lexicon.grad",
     "lexicon.kreisbogen",
     "lexicon.radiant",
-    "lexicon.rechtwinkliges-dreieck"
+    "lexicon.rechtwinkliges-dreieck",
+    "lexicon.gefaelle"
   ],
   "formulas": [
     "formula.geometrie.winkelfunktion-sinus",
@@ -27,5 +28,8 @@
   ],
   "converters": [
     "converter.winkel"
+  ],
+  "tools": [
+    "tool.daemmung-schnittwinkel"
   ]
 }

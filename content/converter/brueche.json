@@ -8,5 +8,6 @@
   "title": "Brüche",
   "category": "Allgemein",
   "description": "Erweitert einen Bruch auf andere Nenner, z. B. 3/4 = 6/8 = 12/16. Geht das nicht glatt, steht dort der nächste Bruch mit „≈“, z. B. 1/3 ≈ 3/8.",
-  "kind": "fractions"
+  "kind": "fractions",
+  "converters": ["converter.prozent-dezimal-bruch"]
 }

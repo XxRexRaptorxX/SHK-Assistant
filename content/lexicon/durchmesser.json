@@ -26,6 +26,7 @@
     "formula.geometrie.kreisflaeche"
   ],
   "converters": [
-    "converter.rohrdimensionen"
+    "converter.rohrdimensionen",
+    "converter.laenge"
   ]
 }

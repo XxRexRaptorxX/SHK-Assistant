@@ -28,5 +28,8 @@
     "formula.thermodynamik.temperaturanstieg-aus-waerme",
     "formula.thermodynamik.temperaturdifferenz",
     "formula.heizungstechnik.volumenstrom-aus-waermeleistung"
+  ],
+  "converters": [
+    "converter.temperatur"
   ]
 }

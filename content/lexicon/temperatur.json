@@ -19,9 +19,15 @@
     "lexicon.kelvin",
     "lexicon.grad-celsius",
     "lexicon.grad-fahrenheit",
-    "lexicon.thermometer"
+    "lexicon.thermometer",
+    "lexicon.waermemenge"
   ],
   "converters": [
     "converter.temperatur"
+  ],
+  "tools": [
+    "tool.temperaturfuehler",
+    "tool.trinkwasser-temperaturen",
+    "tool.thermostat-raumtemperatur"
   ]
 }

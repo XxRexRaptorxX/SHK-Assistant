@@ -26,5 +26,8 @@
   ],
   "formulas": [
     "formula.heizungstechnik.volumenstrom-aus-waermeleistung"
+  ],
+  "converters": [
+    "converter.temperatur"
   ]
 }
