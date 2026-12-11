@@ -1,0 +1,27 @@
+{
+  "id": "lexicon.siemens",
+  "visibility": "public",
+  "status": "verified",
+  "source": "Eigene Kurzbeschreibung; Wikipedia „Siemens (Einheit)“, https://de.wikipedia.org/wiki/Siemens_(Einheit)",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-11",
+  "term": "Siemens",
+  "synonyms": [
+    "S"
+  ],
+  "categories": [
+    "einheiten"
+  ],
+  "tags": ["strom"],
+  "definition": "**Siemens** (S) ist die SI-Einheit für den elektrischen Leitwert. Sie ist der Kehrwert des Ohm: 1 S = 1 A/V = 1/Ω.",
+  "related": [
+    "lexicon.ohm",
+    "lexicon.elektrischer-widerstand"
+  ],
+  "converters": [
+    "converter.leitwert"
+  ],
+  "formulas": [
+    "formula.elektrotechnik.leitwert"
+  ]
+}

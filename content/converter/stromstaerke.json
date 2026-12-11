@@ -14,17 +14,20 @@
     "uA",
     "mA",
     "A",
-    "kA"
+    "kA",
+    "MA"
   ],
   "rare": [
     "uA",
-    "kA"
+    "kA",
+    "MA"
   ],
   "names": {
     "uA": "Mikroampere",
     "mA": "Milliampere",
     "A": "Ampere",
-    "kA": "Kiloampere"
+    "kA": "Kiloampere",
+    "MA": "Megaampere"
   },
   "from": "A",
   "to": "mA"

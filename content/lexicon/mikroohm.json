@@ -1,0 +1,23 @@
+{
+  "id": "lexicon.mikroohm",
+  "visibility": "public",
+  "status": "verified",
+  "source": "Eigene Kurzbeschreibung; Umrechnung berechnet aus dem Umrechner „Elektr. Widerstand“; Wikipedia „Ohm“, https://de.wikipedia.org/wiki/Ohm",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-11",
+  "term": "Mikroohm",
+  "synonyms": [
+    "µΩ"
+  ],
+  "categories": [
+    "einheiten"
+  ],
+  "tags": ["strom"],
+  "definition": "**Mikroohm** (µΩ) ist eine Einheit für den elektrischen Widerstand. 1 µΩ = 0,000001 Ω.",
+  "related": [
+    "lexicon.ohm"
+  ],
+  "converters": [
+    "converter.widerstand"
+  ]
+}

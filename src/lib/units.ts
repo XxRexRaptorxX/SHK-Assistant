@@ -10,6 +10,7 @@ const UNIT_LABELS: Record<string, string> = {
   uV: 'µV',
   uA: 'µA',
   ohm: 'Ω',
+  uohm: 'µΩ',
   mohm: 'mΩ',
   kohm: 'kΩ',
   Mohm: 'MΩ',

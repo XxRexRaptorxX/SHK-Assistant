@@ -1,0 +1,36 @@
+{
+  "id": "converter.leitwert",
+  "visibility": "public",
+  "status": "verified",
+  "source": "Einheiten und Umrechnung aus mathjs; Wikipedia „Elektrischer Leitwert“, https://de.wikipedia.org/wiki/Elektrischer_Leitwert",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-11",
+  "title": "Elektr. Leitwert",
+  "symbol": "G",
+  "category": "Elektrotechnik",
+  "description": "Der Leitwert ist der Kehrwert des Widerstands. Umrechnung aus einem Widerstand siehe Formel „Elektrischer Leitwert“.",
+  "kind": "units",
+  "units": [
+    "nS",
+    "uS",
+    "mS",
+    "S",
+    "kS"
+  ],
+  "rare": [
+    "nS",
+    "kS"
+  ],
+  "names": {
+    "nS": "Nanosiemens",
+    "uS": "Mikrosiemens",
+    "mS": "Millisiemens",
+    "S": "Siemens",
+    "kS": "Kilosiemens"
+  },
+  "from": "S",
+  "to": "mS",
+  "min": 0,
+  "converters": ["converter.widerstand", "converter.leitfaehigkeit"],
+  "formulas": ["formula.elektrotechnik.leitwert"]
+}
