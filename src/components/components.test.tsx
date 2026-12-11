@@ -124,6 +124,11 @@ describe('splitSources', () => {
       'Abgerufen am 28.10.2026.',
     ])
     expect(splitSources('z. B. Lüftung nach DIN 1946-6')).toEqual(['z. B. Lüftung nach DIN 1946-6'])
+    // Abgekürzte Vornamen trennen nicht
+    expect(splitSources('K. Kulterer, M. Penz: Leitfaden, 2022. Wikipedia „X“')).toEqual([
+      'K. Kulterer, M. Penz: Leitfaden, 2022.',
+      'Wikipedia „X“',
+    ])
     expect(splitSources('  ')).toEqual([])
   })
 })
