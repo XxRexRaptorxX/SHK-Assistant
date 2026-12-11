@@ -1,0 +1,1014 @@
+{
+  "id": "error-codes.viessmann-vitodens-200-w-b2hb-us",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Vitodens 200-W B2HB 45, 57, 160, 199 Service, Troubleshooting (Auszug) (5680 495 - 15), S. 70–77",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Viessmann",
+  "deviceType": "Gas-Brennwert-Wandgerät",
+  "series": [
+    "Vitodens 200-W B2HB 45, 57, 160, 199 (nordamerikanische Ausführung)"
+  ],
+  "controller": "Eingebaute Regelung (2-stellige Störungscodes). „subCode“ = Detailcode aus Codieradresse 38:xx",
+  "validity": "Englischer Auszug aus der Serviceanleitung 5680 495 - 15 (S. 70–77), Ausgabe im Auszug nicht genannt. Nordamerikanische Geräte: Für deutsche Geräte nur als Orientierung, dort gilt die eigene Anleitung. Temperaturen nach °C übernommen. Die Datei stammt aus der Viessmann-Community.",
+  "documents": [
+    {
+      "title": "Vitodens 200-W B2HB 45, 57, 160, 199 Service, Troubleshooting (Auszug)",
+      "number": "5680 495 - 15",
+      "edition": "",
+      "url": "https://community.viessmann.de/viessmann/attachments/viessmann/customers-gas/86616/1/5680%20495%20-%2015.indd.pdf",
+      "pages": "70–77"
+    }
+  ],
+  "codes": [
+    {
+      "code": "0F",
+      "meaning": "Wartung fällig (nur in der Fehlerhistorie)",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Wartung durchführen, danach Codierung „24:0“ einstellen"
+      ],
+      "page": "70"
+    },
+    {
+      "code": "10",
+      "meaning": "Außentemperaturfühler: Kurzschluss",
+      "behavior": "Regelt nach 0 °C Außentemperatur",
+      "causes": [],
+      "remedies": [
+        "Außentemperaturfühler prüfen (S. 78)"
+      ],
+      "page": "70"
+    },
+    {
+      "code": "18",
+      "meaning": "Außentemperaturfühler: Unterbrechung",
+      "behavior": "Regelt nach 0 °C Außentemperatur",
+      "causes": [],
+      "remedies": [
+        "Außentemperaturfühler prüfen (S. 78)"
+      ],
+      "page": "70"
+    },
+    {
+      "code": "1A",
+      "meaning": "Vorlauffühler 1 defekt (im Original „DO NOT USE“)",
+      "behavior": "Brenner blockiert, läuft nach Beheben der Ursache wieder an",
+      "causes": [],
+      "remedies": [
+        "Fühler tauschen (S. 82)"
+      ],
+      "page": "70"
+    },
+    {
+      "code": "1B",
+      "meaning": "Vorlauffühler 2 defekt (im Original „DO NOT USE“)",
+      "behavior": "Brenner blockiert, läuft nach Beheben der Ursache wieder an",
+      "causes": [],
+      "remedies": [
+        "Fühler tauschen (S. 82)"
+      ],
+      "page": "70"
+    },
+    {
+      "code": "1F",
+      "meaning": "Durchflussdifferenz zu groß (im Original „DO NOT USE“)",
+      "behavior": "Brenner blockiert, läuft nach Beheben der Ursache wieder an",
+      "causes": [],
+      "remedies": [
+        "Wärmetauscher spülen"
+      ],
+      "page": "70"
+    },
+    {
+      "code": "20",
+      "meaning": "Vorlauftemperaturfühler Anlage: Kurzschluss",
+      "behavior": "Regelt ohne Vorlauffühler (hydraulische Weiche)",
+      "causes": [],
+      "remedies": [
+        "Fühler der hydraulischen Weiche prüfen (S. 79)"
+      ],
+      "page": "70"
+    },
+    {
+      "code": "28",
+      "meaning": "Vorlauftemperaturfühler Anlage: Unterbrechung",
+      "behavior": "Regelt ohne Vorlauffühler (hydraulische Weiche)",
+      "causes": [],
+      "remedies": [
+        "Fühler der hydraulischen Weiche prüfen (S. 79)",
+        "Ist kein Fühler angeschlossen: Codierung 52:0 einstellen"
+      ],
+      "page": "70"
+    },
+    {
+      "code": "30",
+      "subCode": "140",
+      "meaning": "Kesseltemperaturfühler: Kurzschluss",
+      "behavior": "Brenner blockiert, läuft nach Beheben der Ursache wieder an",
+      "causes": [],
+      "remedies": [
+        "Kesseltemperaturfühler prüfen (S. 79)"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "38",
+      "subCode": "140",
+      "meaning": "Kesseltemperaturfühler: Unterbrechung",
+      "behavior": "Brenner blockiert, läuft nach Beheben der Ursache wieder an",
+      "causes": [],
+      "remedies": [
+        "Kesseltemperaturfühler prüfen (S. 79)"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "40",
+      "meaning": "Vorlauftemperaturfühler Heizkreis 2 (mit Mischer): Kurzschluss",
+      "behavior": "Mischer schließt",
+      "causes": [],
+      "remedies": [
+        "Vorlauffühler prüfen (S. 79)"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "44",
+      "meaning": "Vorlauftemperaturfühler Heizkreis 3 (mit Mischer): Kurzschluss",
+      "behavior": "Mischer schließt",
+      "causes": [],
+      "remedies": [
+        "Vorlauffühler prüfen (S. 79)"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "48",
+      "meaning": "Vorlauftemperaturfühler Heizkreis 2 (mit Mischer): Unterbrechung",
+      "behavior": "Mischer schließt",
+      "causes": [],
+      "remedies": [
+        "Vorlauffühler prüfen (S. 79)"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "4C",
+      "meaning": "Vorlauftemperaturfühler Heizkreis 3 (mit Mischer): Unterbrechung",
+      "behavior": "Mischer schließt",
+      "causes": [],
+      "remedies": [
+        "Vorlauffühler prüfen (S. 79)"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "50",
+      "meaning": "Speichertemperaturfühler 5: Kurzschluss",
+      "behavior": "Keine Trinkwassererwärmung",
+      "causes": [],
+      "remedies": [
+        "Speicherfühler prüfen (S. 79)"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "58",
+      "meaning": "Speichertemperaturfühler 5: Unterbrechung",
+      "behavior": "Keine Trinkwassererwärmung",
+      "causes": [],
+      "remedies": [
+        "Speicherfühler prüfen (S. 79)"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "90",
+      "meaning": "Temperaturfühler 7: Kurzschluss",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Am Solarregelungsmodul prüfen: Fühler 7"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "91",
+      "meaning": "Temperaturfühler 10: Kurzschluss",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Am Solarregelungsmodul prüfen: Fühler 10"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "92",
+      "meaning": "Kollektortemperaturfühler 6: Kurzschluss",
+      "behavior": "Keine solare Trinkwassererwärmung",
+      "causes": [],
+      "remedies": [
+        "Am Solarregelungsmodul prüfen: Fühler 6"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "93",
+      "meaning": "Kollektortemperaturfühler 6: Kurzschluss (Wortlaut wie bei Code 92, Verhalten verschieden, so im Original)",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Am Solarregelungsmodul prüfen: Fühler 6"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "94",
+      "meaning": "Speichertemperaturfühler 5 am Solarmodul: Kurzschluss",
+      "behavior": "Keine solare Trinkwassererwärmung",
+      "causes": [],
+      "remedies": [
+        "Am Solarregelungsmodul prüfen: Fühler 5"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "98",
+      "meaning": "Temperaturfühler 7: Unterbrechung",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Am Solarregelungsmodul prüfen: Fühler 7"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "99",
+      "meaning": "Temperaturfühler 10: Unterbrechung",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Am Solarregelungsmodul prüfen: Fühler 10"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "9A",
+      "meaning": "Kollektortemperaturfühler 6: Unterbrechung",
+      "behavior": "Keine solare Trinkwassererwärmung",
+      "causes": [],
+      "remedies": [
+        "Am Solarregelungsmodul prüfen: Fühler 6"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "9B",
+      "meaning": "Speichertemperaturfühler: Unterbrechung (im Original „DO NOT USE“)",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Fühler an Anschluss S3 der Vitosolic prüfen"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "9C",
+      "meaning": "Speichertemperaturfühler 5 am Solarmodul: Unterbrechung",
+      "behavior": "Keine solare Trinkwassererwärmung",
+      "causes": [],
+      "remedies": [
+        "Am Solarregelungsmodul prüfen: Fühler 5"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "9E",
+      "meaning": "Kein oder zu geringer Volumenstrom im Kollektorkreis oder Temperaturbegrenzer hat angesprochen",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Solarkreispumpe und Solarkreis prüfen",
+        "Störungsmeldung quittieren"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "9F",
+      "meaning": "Solarregelungsmodul defekt",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Solarregelungsmodul tauschen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "A3",
+      "meaning": "Abgastemperaturfühler falsch positioniert",
+      "behavior": "Brenner blockiert, läuft nach Beheben der Ursache wieder an",
+      "causes": [],
+      "remedies": [
+        "Abgastemperaturfühler richtig einbauen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "A4",
+      "meaning": "Max. Anlagendruck überschritten",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Anlagendruck prüfen (max. 3 bar)",
+        "Funktion und Auslegung des Ausdehnungsgefäßes prüfen",
+        "Heizungsanlage entlüften"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "A7",
+      "meaning": "Bedieneinheit defekt",
+      "behavior": "Regelbetrieb (Werkseinstellung)",
+      "causes": [],
+      "remedies": [
+        "Bedieneinheit tauschen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "B0",
+      "subCode": "141",
+      "meaning": "Abgastemperaturfühler: Kurzschluss",
+      "behavior": "Brenner blockiert, läuft nach Beheben der Ursache wieder an",
+      "causes": [],
+      "remedies": [
+        "Abgastemperaturfühler prüfen (S. 79)"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "B1",
+      "meaning": "Kommunikationsfehler Bedieneinheit (intern)",
+      "behavior": "Regelbetrieb (Werkseinstellung)",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse prüfen, bei Bedarf Bedieneinheit tauschen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "B5",
+      "meaning": "Interner Fehler",
+      "behavior": "Regelbetrieb (Werkseinstellung)",
+      "causes": [],
+      "remedies": [
+        "Regelung tauschen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "B7",
+      "meaning": "Kesselcodierstecker fehlt, defekt oder falsch",
+      "behavior": "Brenner blockiert, läuft nach Beheben der Ursache wieder an",
+      "causes": [],
+      "remedies": [
+        "Kesselcodierstecker einstecken, falls defekt tauschen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "B8",
+      "subCode": "141",
+      "meaning": "Abgastemperaturfühler: Unterbrechung",
+      "behavior": "Brenner blockiert, läuft nach Beheben der Ursache wieder an",
+      "causes": [],
+      "remedies": [
+        "Abgastemperaturfühler prüfen (S. 79)"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "BA",
+      "meaning": "Kommunikationsfehler Erweiterungssatz Heizkreis 2 (mit Mischer)",
+      "behavior": "Mischer regelt auf 20 °C Vorlauftemperatur",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse und Codierung des Erweiterungssatzes prüfen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "BB",
+      "meaning": "Kommunikationsfehler Erweiterungssatz Heizkreis 3 (mit Mischer)",
+      "behavior": "Mischer regelt auf 20 °C Vorlauftemperatur",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse und Codierung des Erweiterungssatzes prüfen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "BC",
+      "meaning": "Kommunikationsfehler Fernbedienung Vitotrol, Heizkreis 1 (ohne Mischer)",
+      "behavior": "Regelbetrieb ohne Fernbedienung",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse, Leitung, Codieradresse „A0“ in Gruppe „Heizkreis“ und Einstellung der Fernbedienung prüfen"
+      ],
+      "page": "72"
+    },
+    {
+      "code": "BD",
+      "meaning": "Kommunikationsfehler Fernbedienung Vitotrol, Heizkreis 2 (mit Mischer)",
+      "behavior": "Regelbetrieb ohne Fernbedienung",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse, Leitung, Codieradresse „A0“ in Gruppe „Heizkreis“ und Einstellung der Fernbedienung prüfen"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "BE",
+      "meaning": "Kommunikationsfehler Fernbedienung Vitotrol, Heizkreis 3 (mit Mischer)",
+      "behavior": "Regelbetrieb ohne Fernbedienung",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse, Leitung, Codieradresse „A0“ in Gruppe „Heizkreis“ und Einstellung der Fernbedienung prüfen"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "BF",
+      "meaning": "Falsches LON-Kommunikationsmodul",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Kommunikationsmodul LON tauschen"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "C1",
+      "meaning": "Kommunikationsfehler Erweiterung EA1",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse prüfen"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "C2",
+      "meaning": "Kommunikationsfehler Solarregelungsmodul oder Vitosolic",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Solarregelungsmodul bzw. Vitosolic prüfen"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "C3",
+      "meaning": "Kommunikationsfehler Erweiterung AM1",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse prüfen"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "C4",
+      "meaning": "Kommunikationsfehler Erweiterung OpenTherm",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Erweiterung OpenTherm prüfen"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "C5",
+      "meaning": "Kommunikationsfehler drehzahlgeregelte interne Pumpe",
+      "behavior": "Regelbetrieb, max. Pumpendrehzahl",
+      "causes": [],
+      "remedies": [
+        "Einstellung der Codieradresse „30“ prüfen"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "CD",
+      "meaning": "Kommunikationsfehler Vitocom 100 (KM-BUS), im Original „NOT USED“",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse, Vitocom 100 und Codieradresse „95“ prüfen"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "CF",
+      "meaning": "Kommunikationsfehler Kommunikationsmodul LON",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Kommunikationsmodul LON tauschen"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "D6",
+      "meaning": "Eingang DE1 an Erweiterung EA1 meldet eine Störung",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Störung am betroffenen Gerät beseitigen"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "D7",
+      "meaning": "Eingang DE2 an Erweiterung EA1 meldet eine Störung",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Störung am betroffenen Gerät beseitigen"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "D8",
+      "meaning": "Eingang DE3 an Erweiterung EA1 meldet eine Störung",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Störung am betroffenen Gerät beseitigen"
+      ],
+      "page": "74"
+    },
+    {
+      "code": "DA",
+      "meaning": "Raumtemperaturfühler Heizkreis 1 (ohne Mischer): Kurzschluss",
+      "behavior": "Regelbetrieb ohne Raumeinfluss",
+      "causes": [],
+      "remedies": [
+        "Raumtemperaturfühler Heizkreis 1 prüfen"
+      ],
+      "page": "74"
+    },
+    {
+      "code": "DB",
+      "meaning": "Raumtemperaturfühler Heizkreis 2 (mit Mischer): Kurzschluss",
+      "behavior": "Regelbetrieb ohne Raumeinfluss",
+      "causes": [],
+      "remedies": [
+        "Raumtemperaturfühler Heizkreis 2 prüfen"
+      ],
+      "page": "74"
+    },
+    {
+      "code": "DC",
+      "meaning": "Raumtemperaturfühler Heizkreis 3 (mit Mischer): Kurzschluss",
+      "behavior": "Regelbetrieb ohne Raumeinfluss",
+      "causes": [],
+      "remedies": [
+        "Raumtemperaturfühler Heizkreis 3 prüfen"
+      ],
+      "page": "74"
+    },
+    {
+      "code": "DD",
+      "meaning": "Raumtemperaturfühler Heizkreis 1 (ohne Mischer): Unterbrechung",
+      "behavior": "Regelbetrieb ohne Raumeinfluss",
+      "causes": [],
+      "remedies": [
+        "Raumtemperaturfühler Heizkreis 1 und Einstellung der Fernbedienung prüfen (S. 79)"
+      ],
+      "page": "74"
+    },
+    {
+      "code": "DE",
+      "meaning": "Raumtemperaturfühler Heizkreis 2 (mit Mischer): Unterbrechung",
+      "behavior": "Regelbetrieb ohne Raumeinfluss",
+      "causes": [],
+      "remedies": [
+        "Raumtemperaturfühler Heizkreis 2 und Einstellung der Fernbedienung prüfen (S. 79)"
+      ],
+      "page": "74"
+    },
+    {
+      "code": "DF",
+      "meaning": "Raumtemperaturfühler Heizkreis 3 (mit Mischer): Unterbrechung",
+      "behavior": "Regelbetrieb ohne Raumeinfluss",
+      "causes": [],
+      "remedies": [
+        "Raumtemperaturfühler Heizkreis 3 und Einstellung der Fernbedienung prüfen (S. 79)"
+      ],
+      "page": "74"
+    },
+    {
+      "code": "E0",
+      "meaning": "Störung eines externen LON-Teilnehmers",
+      "behavior": "Regelbetrieb",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse und LON-Teilnehmer prüfen"
+      ],
+      "page": "74"
+    },
+    {
+      "code": "E1",
+      "subCode": "202",
+      "meaning": "Ionisationsstrom beim Kalibrieren zu hoch",
+      "behavior": "Brenner auf Störung, manuelle Entriegelung nötig",
+      "causes": [],
+      "remedies": [
+        "Abstand Ionisationselektrode – Brennergewebe prüfen (S. 22)",
+        "Raumluftabhängiger Betrieb: starke Staubbelastung der Verbrennungsluft vermeiden",
+        "Entriegelungstaste drücken"
+      ],
+      "page": "74"
+    },
+    {
+      "code": "E3",
+      "subCode": "204",
+      "meaning": "Wärmeabnahme beim Kalibrieren zu gering, Temperaturbegrenzer hat abgeschaltet",
+      "behavior": "Brenner auf Störung, manuelle Entriegelung nötig",
+      "causes": [],
+      "remedies": [
+        "Ausreichende Wärmeabnahme herstellen",
+        "Entriegelungstaste drücken"
+      ],
+      "page": "74"
+    },
+    {
+      "code": "E4",
+      "meaning": "Versorgungsspannung 24 V fehlerhaft",
+      "behavior": "Brenner blockiert, läuft nach Beheben der Ursache wieder an",
+      "causes": [],
+      "remedies": [
+        "Regelung tauschen"
+      ],
+      "page": "74"
+    },
+    {
+      "code": "E5",
+      "subCode": "226",
+      "meaning": "Flammenverstärker fehlerhaft",
+      "behavior": "Brenner blockiert, läuft nach Beheben der Ursache wieder an",
+      "causes": [],
+      "remedies": [
+        "Regelung tauschen"
+      ],
+      "page": "75"
+    },
+    {
+      "code": "E7",
+      "subCode": "192",
+      "meaning": "Ionisationsstrom beim Kalibrieren zu gering",
+      "behavior": "Brenner auf Störung, manuelle Entriegelung nötig",
+      "causes": [],
+      "remedies": [
+        "Ionisationselektrode prüfen: Abstand zum Brennergewebe (S. 22), Verschmutzung",
+        "Verbindungsleitung und Steckverbindungen prüfen",
+        "Abgassystem prüfen, Abgasrezirkulation beseitigen",
+        "Entriegelungstaste drücken"
+      ],
+      "page": "75"
+    },
+    {
+      "code": "E8",
+      "subCode": "189",
+      "meaning": "Ionisationsstrom außerhalb des gültigen Bereichs",
+      "behavior": "Brenner auf Störung, manuelle Entriegelung nötig",
+      "causes": [],
+      "remedies": [
+        "Gasversorgung (Gasdruck, Gasströmungswächter), Gaskombiregler und Verbindungsleitung prüfen",
+        "Zuordnung der Gasart prüfen (S. 15)",
+        "Ionisationselektrode prüfen: Abstand zum Brennergewebe (S. 22), Verschmutzung",
+        "Entriegelungstaste drücken"
+      ],
+      "page": "75"
+    },
+    {
+      "code": "EA",
+      "subCode": "193",
+      "meaning": "Ionisationsstrom beim Kalibrieren außerhalb des gültigen Bereichs (zu große Abweichung zum vorherigen Wert)",
+      "behavior": "Brenner auf Störung, manuelle Entriegelung nötig",
+      "causes": [],
+      "remedies": [
+        "Abgassystem prüfen, Abgasrezirkulation beseitigen",
+        "Raumluftabhängiger Betrieb: starke Staubbelastung der Verbrennungsluft vermeiden",
+        "Entriegelungstaste drücken",
+        "Nach mehreren erfolglosen Versuchen Kesselcodierstecker tauschen und erneut entriegeln"
+      ],
+      "page": "75"
+    },
+    {
+      "code": "EB",
+      "subCode": "194",
+      "meaning": "Wiederholter Flammenverlust beim Kalibrieren",
+      "behavior": "Brenner auf Störung, manuelle Entriegelung nötig",
+      "causes": [],
+      "remedies": [
+        "Abstand Ionisationselektrode – Brennergewebe prüfen (S. 22)",
+        "Zuordnung der Gasart prüfen (S. 15)",
+        "Abgassystem prüfen, Abgasrezirkulation beseitigen",
+        "Entriegelungstaste drücken"
+      ],
+      "page": "75"
+    },
+    {
+      "code": "EC",
+      "subCode": "67 oder 195",
+      "meaning": "Parameterfehler beim Kalibrieren",
+      "behavior": "Brenner auf Störung, manuelle Entriegelung nötig",
+      "causes": [],
+      "remedies": [
+        "Entriegelungstaste drücken oder Kesselcodierstecker tauschen und danach entriegeln"
+      ],
+      "page": "75"
+    },
+    {
+      "code": "ED",
+      "subCode": "191",
+      "meaning": "Interner Fehler",
+      "behavior": "Brenner auf Störung, manuelle Entriegelung nötig",
+      "causes": [],
+      "remedies": [
+        "Regelung tauschen"
+      ],
+      "page": "75"
+    },
+    {
+      "code": "EE",
+      "subCode": "132",
+      "meaning": "Beim Brennerstart kein oder zu schwaches Flammensignal",
+      "behavior": "Brenner auf Störung, manuelle Entriegelung nötig",
+      "causes": [],
+      "remedies": [
+        "Gasversorgung (Gasdruck, Gasströmungswächter) und Gaskombiregler prüfen",
+        "Ionisationselektrode und Verbindungsleitung prüfen",
+        "Zündung prüfen: Leitungen zu Zündbaustein und Zündelektrode, Elektrodenabstand und Verschmutzung (S. 22)",
+        "Kondenswasserablauf prüfen",
+        "Entriegelungstaste drücken"
+      ],
+      "page": "76"
+    },
+    {
+      "code": "EF",
+      "subCode": "138",
+      "meaning": "Flammenverlust direkt nach der Flammenbildung (in der Sicherheitszeit)",
+      "behavior": "Brenner auf Störung, manuelle Entriegelung nötig",
+      "causes": [],
+      "remedies": [
+        "Gasversorgung (Gasdruck, Gasströmungswächter) prüfen",
+        "Abgas-/Zuluftanlage auf Abgasrezirkulation prüfen",
+        "Ionisationselektrode prüfen: Abstand zum Brennergewebe (S. 22), Verschmutzung, bei Bedarf tauschen",
+        "Entriegelungstaste drücken"
+      ],
+      "page": "76"
+    },
+    {
+      "code": "F0",
+      "meaning": "Interner Fehler",
+      "behavior": "Brenner blockiert, läuft nach Beheben der Ursache wieder an",
+      "causes": [],
+      "remedies": [
+        "Regelung tauschen"
+      ],
+      "page": "76"
+    },
+    {
+      "code": "F1",
+      "subCode": "135",
+      "meaning": "Max. Abgastemperatur überschritten (110 °C)",
+      "behavior": "Brenner auf Störung, manuelle Entriegelung nötig",
+      "causes": [],
+      "remedies": [
+        "Füllstand der Heizungsanlage prüfen, entlüften",
+        "Umwälzpumpe prüfen",
+        "Kesseltemperaturfühler und Leitung prüfen",
+        "Entriegelungstaste R erst nach Abkühlen der Abgasanlage drücken"
+      ],
+      "page": "76"
+    },
+    {
+      "code": "F2",
+      "subCode": "129",
+      "meaning": "Temperaturbegrenzer hat ausgelöst",
+      "behavior": "Brenner auf Störung, manuelle Entriegelung nötig",
+      "causes": [],
+      "remedies": [
+        "Füllstand der Heizungsanlage prüfen, entlüften",
+        "Umwälzpumpe prüfen",
+        "Temperaturbegrenzer und Verbindungsleitungen prüfen",
+        "Entriegelungstaste drücken"
+      ],
+      "page": "76"
+    },
+    {
+      "code": "F3",
+      "subCode": "139",
+      "meaning": "Flammensignal schon beim Brennerstart vorhanden",
+      "behavior": "Brenner auf Störung, manuelle Entriegelung nötig",
+      "causes": [],
+      "remedies": [
+        "Ionisationselektrode und Verbindungsleitung prüfen",
+        "Entriegelungstaste drücken"
+      ],
+      "page": "76"
+    },
+    {
+      "code": "F6",
+      "meaning": "Temperaturwerte der Kesseltemperaturfühler weichen zu stark voneinander ab",
+      "behavior": "Brenner auf Störung, manuelle Entriegelung nötig",
+      "causes": [],
+      "remedies": [
+        "Kesseltemperaturfühler tauschen"
+      ],
+      "page": "76"
+    },
+    {
+      "code": "F8",
+      "subCode": "148",
+      "meaning": "Brennstoffventil schließt verspätet",
+      "behavior": "Brenner auf Störung, manuelle Entriegelung nötig",
+      "causes": [],
+      "remedies": [
+        "Gaskombiregler prüfen",
+        "Beide Ansteuerwege prüfen",
+        "Entriegelungstaste drücken"
+      ],
+      "page": "76"
+    },
+    {
+      "code": "F9",
+      "subCode": "151 oder 152",
+      "meaning": "Gebläsedrehzahl beim Brennerstart zu niedrig",
+      "behavior": "Brenner auf Störung, manuelle Entriegelung nötig",
+      "causes": [],
+      "remedies": [
+        "Gebläse, Leitungen, Spannungsversorgung und Ansteuerung prüfen",
+        "Entriegelungstaste drücken"
+      ],
+      "page": "77"
+    },
+    {
+      "code": "FA",
+      "subCode": "154",
+      "meaning": "Gebläse kommt nicht zum Stillstand",
+      "behavior": "Brenner auf Störung, manuelle Entriegelung nötig",
+      "causes": [],
+      "remedies": [
+        "Gebläse, Leitungen und Ansteuerung prüfen",
+        "Entriegelungstaste drücken"
+      ],
+      "page": "77"
+    },
+    {
+      "code": "FC",
+      "subCode": "190",
+      "meaning": "Gaskombiregler defekt, Modulationsventil fehlerhaft angesteuert oder Abgasweg versperrt",
+      "behavior": "Brenner auf Störung, manuelle Entriegelung nötig",
+      "causes": [],
+      "remedies": [
+        "Gaskombiregler prüfen",
+        "Abgasanlage prüfen",
+        "Entriegelungstaste drücken"
+      ],
+      "page": "77"
+    },
+    {
+      "code": "FD",
+      "subCode": "227",
+      "meaning": "Kesselcodierstecker fehlt",
+      "behavior": "Brenner auf Störung, zusätzlich wird B7 angezeigt",
+      "causes": [],
+      "remedies": [
+        "Kesselcodierstecker einstecken",
+        "Entriegelungstaste drücken",
+        "Bleibt die Störung: Regelung tauschen"
+      ],
+      "page": "77"
+    },
+    {
+      "code": "FD",
+      "meaning": "Fehler im Feuerungsautomaten",
+      "behavior": "Brenner auf Störung, manuelle Entriegelung nötig",
+      "causes": [],
+      "remedies": [
+        "Zündelektroden und Verbindungsleitungen prüfen",
+        "Prüfen, ob ein starkes Störfeld (EMV) in der Nähe ist",
+        "Entriegelungstaste drücken",
+        "Bleibt die Störung: Regelung tauschen"
+      ],
+      "page": "77"
+    },
+    {
+      "code": "FE",
+      "subCode": "158, 159, 162 oder 225",
+      "meaning": "Kesselcodierstecker oder Grundleiterplatte defekt oder falscher Codierstecker",
+      "behavior": "Brenner auf Störung, manuelle Entriegelung nötig",
+      "causes": [],
+      "remedies": [
+        "Entriegelungstaste drücken",
+        "Bleibt die Störung: Kesselcodierstecker prüfen, Codierstecker oder Regelung tauschen"
+      ],
+      "page": "77"
+    },
+    {
+      "code": "FF",
+      "subCode": "224",
+      "meaning": "Interner Fehler oder Entriegelungstaste R blockiert",
+      "behavior": "Brenner auf Störung, manuelle Entriegelung nötig",
+      "causes": [],
+      "remedies": [
+        "Gerät neu einschalten",
+        "Startet es nicht: Regelung tauschen"
+      ],
+      "page": "77"
+    },
+    {
+      "code": "ohne Anzeige",
+      "subCode": "2",
+      "meaning": "Gasversorgung: kein oder zu geringer Gasdruck",
+      "behavior": "Brenner wartet, keine Störungsanzeige. Detailcode über Codieradresse 38:xx ablesen",
+      "causes": [],
+      "remedies": [
+        "Gas-Anschlussdruck prüfen"
+      ],
+      "page": "77"
+    },
+    {
+      "code": "ohne Anzeige",
+      "subCode": "3",
+      "meaning": "Kein Wasserumlauf im Kessel erkannt",
+      "behavior": "Brenner wartet, keine Störungsanzeige. Detailcode über Codieradresse 38:xx ablesen",
+      "causes": [],
+      "remedies": [
+        "Kesselwasserstrom prüfen"
+      ],
+      "page": "77"
+    },
+    {
+      "code": "ohne Anzeige",
+      "subCode": "5",
+      "meaning": "Flammenausfall während der Stabilisierung",
+      "behavior": "Brenner wartet, keine Störungsanzeige. Detailcode über Codieradresse 38:xx ablesen",
+      "causes": [],
+      "remedies": [
+        "Ionisationselektrode prüfen"
+      ],
+      "page": "77"
+    },
+    {
+      "code": "ohne Anzeige",
+      "subCode": "6",
+      "meaning": "Kesseltemperatur hat die Überwachungsgrenze überschritten",
+      "behavior": "Brenner wartet, keine Störungsanzeige. Detailcode über Codieradresse 38:xx ablesen",
+      "causes": [],
+      "remedies": [
+        "Kesseltemperaturfühler prüfen"
+      ],
+      "page": "77"
+    },
+    {
+      "code": "ohne Anzeige",
+      "subCode": "8",
+      "meaning": "Abgastemperatur hat die Überwachungsgrenze überschritten",
+      "behavior": "Brenner wartet, keine Störungsanzeige. Detailcode über Codieradresse 38:xx ablesen",
+      "causes": [],
+      "remedies": [
+        "Abgastemperaturfühler prüfen"
+      ],
+      "page": "77"
+    },
+    {
+      "code": "ohne Anzeige",
+      "subCode": "29",
+      "meaning": "Offener Stromkreis an Klemme 1 und L der Mehrfachklemme des Pumpenmoduls",
+      "behavior": "Brenner wartet, keine Störungsanzeige. Detailcode über Codieradresse 38:xx ablesen",
+      "causes": [],
+      "remedies": [
+        "Verbindung an Klemme 1 und L prüfen (Brücke oder eingebaute Sicherheitseinrichtung)"
+      ],
+      "page": "77"
+    },
+    {
+      "code": "ohne Anzeige",
+      "subCode": "33",
+      "meaning": "Versorgungsspannung unter dem Mindestwert, interne Sicherung defekt",
+      "behavior": "Brenner wartet, keine Störungsanzeige. Detailcode über Codieradresse 38:xx ablesen",
+      "causes": [],
+      "remedies": [
+        "Spannungsversorgung prüfen, Regelung tauschen"
+      ],
+      "page": "77"
+    }
+  ]
+}
