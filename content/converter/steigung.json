@@ -6,9 +6,10 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-10-30",
   "title": "Steigung",
-  "symbol": "∠",
+  "symbol": "𝑚",
   "category": "Geometrie",
   "description": "",
   "kind": "slope",
+  "rare": ["permille", "fraction", "decimal"],
   "converters": ["converter.prozent-dezimal-bruch"]
 }

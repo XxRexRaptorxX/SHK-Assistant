@@ -56,7 +56,7 @@ export function converterSummaryParts(entry: ConverterEntry): string[] {
     case 'factors':
       return entry.factors.map((factor) => factor.label)
     case 'slope':
-      return ['%', '‰', '°', '1 : x']
+      return ['Dezimal', '%', '‰', '°', '1 : x', 'Bruch']
     case 'ratio':
       return ['%', '‰', '‱', 'ppm', 'ppb', 'pu', 'Bruch']
     case 'fractions':

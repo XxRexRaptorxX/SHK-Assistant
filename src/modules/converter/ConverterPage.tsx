@@ -30,7 +30,7 @@ function ConverterBody({ entry }: { entry: ConverterEntry }) {
     case 'factors':
       return <FactorConverter entry={entry} />
     case 'slope':
-      return <SlopeConverter />
+      return <SlopeConverter rare={entry.rare} />
     case 'ratio':
       return <RatioConverter rare={entry.rare} />
     case 'fractions':

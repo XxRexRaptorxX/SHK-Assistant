@@ -15,6 +15,7 @@ import { parseFraction, toDecimal, toFraction } from './ratio'
 import { convertByFactors, FactorConverter } from './FactorConverter'
 import { checkConverter, type ConverterEntry, type ConverterFactor } from './schema'
 import { ratioToSlope, slopeToRatio } from './slope'
+import { SlopeConverter } from './SlopeConverter'
 import { normalizeForSearch } from '../../lib/text'
 import { TableView } from './TableView'
 import { convert, UnitConverter } from './UnitConverter'
@@ -433,6 +434,36 @@ describe('Steigung', () => {
     expect(slopeToRatio(0, 'oneTo')).toBeUndefined()
     expect(ratioToSlope(0, 'oneTo')).toBeUndefined()
   })
+
+  it('rechnet Dezimalzahl und Bruch als Verhältnis Höhe/Länge', () => {
+    expect(ratioToSlope(slopeToRatio(0.02, 'decimal')!, 'percent')).toBeCloseTo(2)
+    expect(ratioToSlope(slopeToRatio(0.75, 'fraction')!, 'oneTo')).toBeCloseTo(4 / 3)
+  })
+
+  it('zeigt Dezimalzahl zuerst, Bruch zuletzt und blendet unübliche Formen aus', () => {
+    const rare = ['permille', 'fraction', 'decimal']
+    const all = renderToStaticMarkup(<SlopeConverter initialValue="2" rare={rare} hideRareUnits={false} />)
+    expect(all).toContain('Promille')
+    expect(all).toContain('Grad (°)')
+    expect(all).toContain('Verhältnis (1 : x)')
+    const results = all.slice(all.indexOf('<table'))
+    expect(results.indexOf('0,02')).toBeGreaterThan(-1)
+    expect(results.indexOf('0,02')).toBeLessThan(results.indexOf('Prozent'))
+    expect(results.indexOf('1/50')).toBeGreaterThan(results.indexOf('Verhältnis'))
+    const common = renderToStaticMarkup(<SlopeConverter initialValue="2" rare={rare} hideRareUnits />)
+    expect(common).not.toContain('Promille')
+    expect(common).not.toContain('Bruch')
+    expect(common).not.toContain('Dezimalzahl')
+  })
+
+  it('liest einen Bruch als Eingabe', () => {
+    const html = renderToStaticMarkup(<SlopeConverter initialValue="1/50" initialForm="fraction" />)
+    expect(html).toContain('1 : 50')
+  })
+
+  it('führt Promille, Bruch und Dezimalzahl im Inhalt als unüblich', () => {
+    expect(converterEntries.find((e) => e.id === 'converter.steigung')?.rare).toEqual(['permille', 'fraction', 'decimal'])
+  })
 })
 
 describe('Anteile (Prozent, Dezimalzahl, Bruch)', () => {
@@ -709,7 +740,8 @@ describe('Datenmenge, Leitfähigkeit und angloamerikanische Einheiten', () => {
 
   it('hat Formelzeichen für Rohrdimensionen, Steigung und Stückmaß', () => {
     const symbol = (slug: string) => converterEntries.find((e) => e.id === `converter.${slug}`)?.symbol
-    expect([symbol('rohrdimensionen'), symbol('steigung'), symbol('stueckmass')]).toEqual(['⌀', '∠', 'n'])
+    expect([symbol('rohrdimensionen'), symbol('steigung'), symbol('stueckmass')]).toEqual(['⌀', '𝑚', 'n'])
+    expect([symbol('prozent-dezimal-bruch'), symbol('brueche')]).toEqual(['x⁄y', 'a⁄b'])
   })
 })
 
@@ -763,6 +795,17 @@ describe('Brüche', () => {
     expect(html).toContain('Vierundsechzigstel')
     const hidden = renderToStaticMarkup(<FractionsConverter rare={['5', '100']} hideRareUnits />)
     expect(hidden).not.toContain('Fünftel')
+  })
+
+  it('zeigt jeden Bruch dahinter in Klammern mit Zähler über Nenner, unabhängig von der Bruch-Einstellung', () => {
+    const html = renderToStaticMarkup(<FractionsConverter initialValue="3/2" hideRareUnits={false} />)
+    expect(html).toContain('data-keep-fractions')
+    // 6/4 = 1 2/4 → in Klammern 1 und 2 über 4
+    expect(html).toMatch(/6\/4 = 1 2\/4<span aria-hidden="true" class="[^"]*ml-4[^"]*"><span[^>]*>\(<.*>1<.*>2<.*>4<.*>\)<\/span>/)
+    // Geht der Bruch glatt auf, stehen Zähler und Nenner ungekürzt da
+    expect(renderToStaticMarkup(<FractionsConverter initialValue="2" hideRareUnits={false} />)).toMatch(
+      /16\/8 = 2<span aria-hidden="true" class="[^"]*ml-4[^"]*"><span[^>]*>\(<.*>16<.*>8<.*>\)<\/span>/,
+    )
   })
 
   it('prüft die Felder beim Build', () => {
