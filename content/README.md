@@ -32,6 +32,7 @@ Gemischte Zahlen mit Leerzeichen: „1 ¼“ bzw. „1 1/4″“.
 | `explanation` | Ausführliche Erklärung im eingeklappten Block „So funktioniert die Formel“ unter dem Ergebnis: `working` und `meaning`, Aufbau siehe unten (Pflicht für jede Formel, ein Test prüft das) |
 | `category`    | Gruppe in der Liste, z. B. „Hydraulik“ (leer = „Allgemein“)            |
 | `subcategory` | Optional: Unterkategorie in der Liste, z. B. „Pumpen“. Hat eine Formel der Kategorie eine, brauchen alle eine (ein Test prüft das). Kleine Kategorien bleiben ungeteilt |
+| `shape`       | Optional, nur Geometrie: Form, z. B. „Kreis“. Alle Formeln derselben Form stehen zuerst unter „Verwandte Formeln“. Körper tragen die Form, zu der sie gehören: Kugel und Kegel → „Kreis“, Quader → „Rechteck“, Pyramiden → „Dreieck“, n-Eck-Prisma → „Vieleck“ |
 | `tags`        | Themen-Tags wie bei den Tools (siehe dort), mindestens einer. Bestimmen, in welchen Modi die Formel erscheint, und filtern die Suche |
 | `variables`   | Eingaben: `symbol`, `name`, `unit`, optional `label` (Anzeige, z. B. „ΔT“, Indizes mit Unterstrich, z. B. `p_amb` oder `ΔT_1`, keine Unicode-Indizes wie ₁), `units` (weitere wählbare Einheiten), `description`, `term` (siehe unten), `min`/`max`, `default` (Vorbelegung im Rechner, z. B. ein Faustwert), `locate` (`"altitude"`: Knopf „GPS“ neben dem Feld trägt die vom Gerät gemeldete Höhe ein, auf ganze Meter gerundet, nur bei Längeneinheiten, ohne Internet) |
 | `constants`   | Feste Werte: `symbol`, `name`, `value` mit Einheit, z. B. `"1.163 Wh/(kg*K)"` |
@@ -1052,6 +1053,10 @@ Screenreader) und `kreis.svg` (die Zeichnung). Mehrere Formeln dürfen dieselbe 
 - Der Build prüft: SVG beginnt mit `<svg` und hat eine `viewBox`. Keine Skripte, `on…`-Attribute,
   `<foreignObject>` oder externen Verweise. Jede Formel verweist nur auf vorhandene Skizzen.
 - IDs von Pfeilspitzen (`<marker id="…">`) mit dem Dateinamen beginnen lassen, z. B. `kreis-dim`.
+- Linienarten wie im technischen Zeichnen (DIN ISO 128): `dash` (gestrichelt) nur für verdeckte Kanten,
+  `dash-dot` (Strichpunkt) nur für Symmetrie- und Mittellinien (z. B. Achse eines Kegels). Höhen, die keine
+  Achse sind, als schmale Volllinie (`dim`).
+- Rechter Winkel: Viertelkreis mit Punkt (`thin`-Bogen und `dim-head`-Kreis mit `r="1.8"`), kein Quadrat.
 
 ## Zusatzeinheiten (`units/`, Präfix `unit.`)
 

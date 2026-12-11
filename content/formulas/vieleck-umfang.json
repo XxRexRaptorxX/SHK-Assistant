@@ -1,0 +1,54 @@
+{
+  "id": "formula.geometrie.vieleck-umfang",
+  "visibility": "public",
+  "status": "draft",
+  "source": "Wikipedia „Regelmäßiges Polygon“, Abschnitt „Umfang und Flächeninhalt“: U = n · a, https://de.wikipedia.org/wiki/Regelmäßiges_Polygon",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "title": "Vieleckumfang (regelmäßiges n-Eck)",
+  "description": "Berechnet den Umfang eines regelmäßigen Vielecks aus der Anzahl der Ecken und der Seitenlänge.\n\nAlle n Seiten sind gleich lang, der Umfang ist ihre Summe.\n\n**Wichtig:** Nur für regelmäßige Vielecke mit gleich langen Seiten und gleichen Winkeln.\n\n**Praxis:** Länge von Dichtband, Kantenprofil oder Dämmstreifen um sechs- oder achteckige Behälter, Schächte und Abdeckungen.",
+  "explanation": {
+    "working": "Bei einem regelmäßigen Vieleck sind alle Seiten gleich lang, und ein n-Eck hat genauso viele Seiten wie Ecken.\n\n1. Seitenlänge messen: a.\n2. Mit der Anzahl der Ecken multiplizieren: U = n · a.\n\nEinheit: wie die Seitenlänge, z. B. m.",
+    "meaning": "U ist die Länge einmal ganz um das Vieleck herum, z. B. wie viel Dichtband oder Kantenprofil man braucht."
+  },
+  "category": "Geometrie",
+  "subcategory": "Flächen und Umfänge",
+  "shape": "Vieleck",
+  "tags": [
+    "allgemein"
+  ],
+  "variables": [
+    {
+      "symbol": "n",
+      "name": "Anzahl der Ecken",
+      "unit": "",
+      "min": 3
+    },
+    {
+      "symbol": "a",
+      "name": "Seitenlänge",
+      "term": "Länge",
+      "unit": "m"
+    }
+  ],
+  "constants": [],
+  "result": {
+    "symbol": "U",
+    "label": "U⬡",
+    "name": "Umfang",
+    "unit": "m",
+    "decimals": 3
+  },
+  "expression": "n * a",
+  "examples": [
+    {
+      "inputs": {
+        "n": 6,
+        "a": 2
+      },
+      "expected": 12,
+      "note": "Eigenes Rechenbeispiel zur Kontrolle (nicht vom Inhaber): 6 Seiten zu je 2 m"
+    }
+  ],
+  "figure": "figure.vieleck"
+}

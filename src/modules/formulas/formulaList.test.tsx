@@ -65,7 +65,11 @@ describe('Formelliste', () => {
   it('zeigt Unterkategorien als einklappbare Zwischenüberschriften', () => {
     const html = list()
     expect(html).toMatch(/<h3[^>]*><button[^>]*aria-controls="formula-category-hydraulik--pumpen"/)
-    expect(toggles(html).get('formula-category-geometrie--kreis')).toBe(true)
+    const geometry = [...toggles(html)].filter(([id]) => id.startsWith('formula-category-geometrie--'))
+    expect(geometry.length).toBeGreaterThan(0)
+    expect(geometry.every(([, open]) => open)).toBe(true)
+    // Kreisformeln stehen in „Flächen und Umfänge“ bzw. „Körper“, nicht in einer eigenen Unterkategorie
+    expect(toggles(html).has('formula-category-geometrie--kreis')).toBe(false)
   })
 
   it('klappt Kategorien standardmäßig auf, eingeklappt nur per Einstellung', () => {
@@ -117,10 +121,12 @@ describe('Formelliste', () => {
   it('zeigt in der Formel unter dem Namen die normalen Zeichen ohne Zusatzzeichen', () => {
     expect(plainSymbol('V▮')).toBe('V')
     expect(plainSymbol('A⏢')).toBe('A')
+    expect(plainSymbol('A⬡')).toBe('A')
+    expect(plainSymbol('V⬢')).toBe('V')
     expect(plainSymbol('b◠')).toBe('b')
     expect(plainSymbol('V̇_2')).toBe('V̇_2')
     for (const entry of formulaEntries) {
-      expect(renderToStaticMarkup(<FormulaPreview entry={entry} />)).not.toMatch(/[■-◿⏢]/u)
+      expect(renderToStaticMarkup(<FormulaPreview entry={entry} />)).not.toMatch(/[■-◿⏢⬡⬢]/u)
     }
     const volume = formulaEntries.find((entry) => entry.result?.label === 'V▮')
     expect(renderToStaticMarkup(<FormulaPreview entry={volume!} />)).toMatch(/^<span[^>]*>V = /)

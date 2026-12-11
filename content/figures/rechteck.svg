@@ -7,7 +7,7 @@
   <!-- Fläche A -->
   <rect class="area" x="50" y="30" width="200" height="110"/>
   <rect class="line" x="50" y="30" width="200" height="110"/>
-  <text class="sym" x="142" y="92">A</text>
+  <text class="sym" x="150" y="90" text-anchor="middle">A</text>
   <!-- Umfang U: Pfeil um die Ecke entlang der Kontur -->
   <path class="dim" d="M38 72V38Q38 18 58 18H112" marker-end="url(#rechteck-dim)"/>
   <text class="sym" x="18" y="30">U</text>

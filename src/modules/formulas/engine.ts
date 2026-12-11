@@ -285,6 +285,21 @@ export const BUILTIN_CONSTANTS: Record<string, { label: string; name: string; va
   e: { label: 'e', name: 'Eulersche Zahl', value: Math.E },
 }
 
+/** Seltene mathjs-Funktionen, die in der Legende erklärt werden (Name verlinkt ins Lexikon) */
+export const EXPLAINED_FUNCTIONS: Record<string, { label: string; name: string; detail: string }> = {
+  cot: { label: 'cot', name: 'Kotangens', detail: '= 1 / tan' },
+}
+
+/** Erklärte Funktionen, die die Formel verwendet (in der Reihenfolge des ersten Auftretens) */
+export function explainedFunctionsUsed(formula: FormulaEntry): string[] {
+  if (formula.expression === '') return []
+  const used = new Set<string>()
+  math.parse(formula.expression).traverse((node) => {
+    if (math.isFunctionNode(node) && node.fn.name in EXPLAINED_FUNCTIONS) used.add(node.fn.name)
+  })
+  return [...used]
+}
+
 /** Eingebaute Konstanten, die die Formel verwendet (in der Reihenfolge des ersten Auftretens) */
 export function builtinConstantsUsed(formula: FormulaEntry): string[] {
   if (formula.expression === '') return []

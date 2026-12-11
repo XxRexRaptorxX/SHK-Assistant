@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 232">
+  <defs>
+    <marker id="prisma-n-eck-dim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path class="dim-head" d="M0 0L10 5L0 10z"/>
+    </marker>
+  </defs>
+  <!-- Gerades Prisma über einem regelmäßigen n-Eck, gezeichnet als Sechseck -->
+  <path class="area" d="M60 45L105 19H195L240 45V175L195 201H105L60 175Z"/>
+  <path class="area" d="M60 45L105 19H195L240 45L195 71H105Z"/>
+  <path class="line" d="M60 45L105 19H195L240 45L195 71H105ZM60 45V175L105 201H195L240 175V45M105 71V201M195 71V201"/>
+  <!-- verdeckte Kanten -->
+  <path class="thin dash" d="M240 175L195 149H105L60 175M105 19V149M195 19V149"/>
+  <text class="sym" x="150" y="120" text-anchor="middle">V</text>
+  <!-- Ecken n: eine Ecke markiert -->
+  <circle class="dim-head" cx="60" cy="45" r="2.5"/>
+  <text class="sym" x="44" y="50">n</text>
+  <!-- Höhe h -->
+  <line class="dim" x1="245" y1="45" x2="296" y2="45"/>
+  <line class="dim" x1="245" y1="175" x2="296" y2="175"/>
+  <line class="dim" x1="290" y1="46" x2="290" y2="174" marker-start="url(#prisma-n-eck-dim)" marker-end="url(#prisma-n-eck-dim)"/>
+  <text class="sym" x="274" y="115">h</text>
+  <!-- Seitenlänge a -->
+  <line class="dim" x1="105" y1="206" x2="105" y2="228"/>
+  <line class="dim" x1="195" y1="206" x2="195" y2="228"/>
+  <line class="dim" x1="106" y1="222" x2="194" y2="222" marker-start="url(#prisma-n-eck-dim)" marker-end="url(#prisma-n-eck-dim)"/>
+  <text class="sym" x="146" y="216">a</text>
+</svg>

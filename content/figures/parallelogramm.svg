@@ -7,11 +7,12 @@
   <!-- Fläche A -->
   <path class="area" d="M40 150L210 150L260 40L90 40Z"/>
   <path class="line" d="M40 150L210 150L260 40L90 40Z"/>
-  <text class="sym" x="160" y="108">A</text>
-  <!-- Höhe h: senkrecht auf der Grundseite -->
-  <line class="dim dash" x1="90" y1="40" x2="90" y2="150"/>
-  <path class="thin" d="M90 140H100V150"/>
-  <text class="sym" x="96" y="100">h</text>
+  <text class="sym" x="150" y="100" text-anchor="middle">A</text>
+  <!-- Höhe h: senkrecht zur Grundseite, außen bemaßt -->
+  <line class="dim" x1="265" y1="40" x2="292" y2="40"/>
+  <line class="dim" x1="215" y1="150" x2="292" y2="150"/>
+  <line class="dim" x1="286" y1="41" x2="286" y2="149" marker-start="url(#parallelogramm-dim)" marker-end="url(#parallelogramm-dim)"/>
+  <text class="sym" x="270" y="100">h</text>
   <!-- Grundseite l -->
   <line class="dim" x1="40" y1="155" x2="40" y2="188"/>
   <line class="dim" x1="210" y1="155" x2="210" y2="188"/>

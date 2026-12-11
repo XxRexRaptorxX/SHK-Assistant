@@ -11,7 +11,7 @@
   <line class="dim" x1="61" y1="95" x2="199" y2="95" marker-start="url(#kreis-dim)" marker-end="url(#kreis-dim)"/>
   <circle class="dim-head" cx="130" cy="95" r="2.5"/>
   <text class="sym" x="124" y="86">d</text>
-  <text class="sym" x="122" y="140">A</text>
+  <text class="sym" x="130" y="131" text-anchor="middle">A</text>
   <!-- Umfang U: Bogen außen entlang der Kreislinie -->
   <path class="dim" d="M171 24A82 82 0 0 1 207 67" marker-end="url(#kreis-dim)"/>
   <text class="sym" x="214" y="38">U</text>

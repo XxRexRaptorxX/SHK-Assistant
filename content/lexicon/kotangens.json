@@ -1,0 +1,28 @@
+{
+  "id": "lexicon.kotangens",
+  "visibility": "public",
+  "status": "draft",
+  "source": "Eigene Kurzbeschreibung; Wikipedia „Tangens und Kotangens“, Abschnitt „Definition am rechtwinkligen Dreieck“, https://de.wikipedia.org/wiki/Tangens_und_Kotangens",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "term": "Kotangens",
+  "synonyms": [
+    "cot",
+    "ctg",
+    "Cotangens"
+  ],
+  "categories": [
+    "physik"
+  ],
+  "tags": ["allgemein"],
+  "definition": "Der **Kotangens** cot ist eine Winkelfunktion. Im rechtwinkligen Dreieck ist er das Verhältnis von Ankathete zu Gegenkathete, also der Kehrwert des Tangens: cot α = 1 / tan α = cos α / sin α.\n\nTaschenrechner haben meist keine eigene Taste dafür. Man rechnet dann 1 / tan. In der Formelsammlung steckt er in den Formeln für regelmäßige Vielecke, Prismen und Pyramiden.",
+  "related": [
+    "lexicon.winkel",
+    "lexicon.rechtwinkliges-dreieck"
+  ],
+  "formulas": [
+    "formula.geometrie.vieleck-flaeche",
+    "formula.geometrie.prisma-n-eck-volumen",
+    "formula.geometrie.pyramide-n-eck-volumen"
+  ]
+}

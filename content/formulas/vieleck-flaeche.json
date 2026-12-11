@@ -1,0 +1,62 @@
+{
+  "id": "formula.geometrie.vieleck-flaeche",
+  "visibility": "public",
+  "status": "draft",
+  "source": "Wikipedia „Regelmäßiges Polygon“, Abschnitt „Umfang und Flächeninhalt“: A = n · a² / 4 · cot(π / n), https://de.wikipedia.org/wiki/Regelmäßiges_Polygon",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "title": "Vieleckfläche (regelmäßiges n-Eck)",
+  "description": "Berechnet die Fläche eines regelmäßigen Vielecks aus der Anzahl der Ecken und der Seitenlänge.\n\nDas Vieleck besteht aus n gleichen Dreiecken mit der Spitze im Mittelpunkt. Je mehr Ecken, desto näher kommt die Fläche der eines Kreises.\n\n**Wichtig:** Nur für regelmäßige Vielecke mit gleich langen Seiten und gleichen Winkeln.\n\n**Praxis:** Querschnitt sechs- oder achteckiger Behälter und Schächte. Grundfläche mehreckiger Räume für Heizlast und Lüftung.",
+  "explanation": {
+    "working": "Das regelmäßige Vieleck lässt sich in n gleiche Dreiecke zerlegen, deren Spitzen im Mittelpunkt liegen. Jedes hat die Seite a als Grundseite.\n\n1. Halben Mittelpunktswinkel eines Dreiecks bilden: π / n.\n2. Höhe eines Dreiecks: a / 2 · cot(π / n).\n3. Fläche aller n Dreiecke: A = n · a² / 4 · cot(π / n).\n\nBei n = 4 ist cot(π / 4) = 1. Es bleibt a² wie beim Quadrat.\n\nEinheit: m² bei Seitenlänge in m.",
+    "meaning": "A ist die Fläche innerhalb des Vielecks, z. B. der Querschnitt eines mehreckigen Behälters oder die Grundfläche eines Raums."
+  },
+  "category": "Geometrie",
+  "subcategory": "Flächen und Umfänge",
+  "shape": "Vieleck",
+  "tags": [
+    "allgemein"
+  ],
+  "variables": [
+    {
+      "symbol": "n",
+      "name": "Anzahl der Ecken",
+      "unit": "",
+      "min": 3
+    },
+    {
+      "symbol": "a",
+      "name": "Seitenlänge",
+      "term": "Länge",
+      "unit": "m"
+    }
+  ],
+  "constants": [],
+  "result": {
+    "symbol": "A",
+    "label": "A⬡",
+    "name": "Fläche",
+    "unit": "m^2",
+    "decimals": 3
+  },
+  "expression": "n * a^2 / 4 * cot(pi / n)",
+  "examples": [
+    {
+      "inputs": {
+        "n": 4,
+        "a": 3
+      },
+      "expected": 9,
+      "note": "Eigenes Rechenbeispiel zur Kontrolle (nicht vom Inhaber): gleich a² des Quadrats"
+    },
+    {
+      "inputs": {
+        "n": 6,
+        "a": 2
+      },
+      "expected": 10.3923,
+      "note": "Eigenes Rechenbeispiel zur Kontrolle (nicht vom Inhaber): gleich a² · 3√3 / 2 für das Sechseck aus der Tabelle der Quelle"
+    }
+  ],
+  "figure": "figure.vieleck"
+}

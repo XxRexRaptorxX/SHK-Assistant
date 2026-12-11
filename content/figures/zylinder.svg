@@ -10,7 +10,7 @@
   <ellipse class="line" cx="130" cy="45" rx="70" ry="18"/>
   <path class="line" d="M60 45V185A70 18 0 0 0 200 185V45"/>
   <path class="thin dash" d="M60 185A70 18 0 0 1 200 185"/>
-  <text class="sym" x="122" y="130">V</text>
+  <text class="sym" x="130" y="120" text-anchor="middle">V</text>
   <!-- Durchmesser d -->
   <line class="dim" x1="61" y1="45" x2="199" y2="45" marker-start="url(#zylinder-dim)" marker-end="url(#zylinder-dim)"/>
   <text class="sym" x="124" y="40">d</text>

@@ -18,7 +18,7 @@ import { ensureCustomUnits } from '../units/customUnits'
 import { valueSourceGroups } from '../materials/materials'
 import { Calculator } from './Calculator'
 import { FormulaExplanation } from './FormulaExplanation'
-import { BUILTIN_CONSTANTS, builtinConstantsUsed, formatExpression } from './engine'
+import { BUILTIN_CONSTANTS, builtinConstantsUsed, EXPLAINED_FUNCTIONS, explainedFunctionsUsed, formatExpression } from './engine'
 import { findFormula, formulaEntries, formulaPath, formulaRearrangementGroups, relatedFormulas } from './formulas'
 import { rearrangementTargets } from './rearrangements'
 import { FormulaTitle } from './FormulaTitle'
@@ -110,6 +110,19 @@ export function FormulaBody({ formula }: { formula: FormulaEntry }) {
         unit: '',
         unitHref: undefined,
         detail: `≈ ${approximate(builtin.value)}`,
+      }
+    }),
+    // Seltene Funktionen wie cot
+    ...explainedFunctionsUsed(formula).map((name) => {
+      const fn = EXPLAINED_FUNCTIONS[name]!
+      return {
+        key: `function-${name}`,
+        label: fn.label,
+        name: fn.name,
+        nameHref: lexiconPathFor([fn.name]),
+        unit: '',
+        unitHref: undefined,
+        detail: fn.detail,
       }
     }),
   ]

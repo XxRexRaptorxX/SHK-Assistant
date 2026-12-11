@@ -8,7 +8,7 @@
   <path class="area" fill-rule="evenodd" d="M50 100a80 80 0 1 0 160 0a80 80 0 1 0 -160 0ZM85 100a45 45 0 1 0 90 0a45 45 0 1 0 -90 0Z"/>
   <circle class="line" cx="130" cy="100" r="80"/>
   <circle class="line" cx="130" cy="100" r="45"/>
-  <text class="sym" x="168" y="62">A</text>
+  <text class="sym" x="130" y="43" text-anchor="middle">A</text>
   <!-- Innendurchmesser d -->
   <line class="dim" x1="86" y1="100" x2="174" y2="100" marker-start="url(#kreisring-dim)" marker-end="url(#kreisring-dim)"/>
   <text class="sym" x="126" y="93">d</text>

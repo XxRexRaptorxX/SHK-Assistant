@@ -1,0 +1,60 @@
+{
+  "id": "formula.geometrie.pyramide-volumen",
+  "visibility": "public",
+  "status": "draft",
+  "source": "Wikipedia „Pyramide (Geometrie)“, Abschnitt „Allgemeine Pyramide“: V = 1/3 · G · h, https://de.wikipedia.org/wiki/Pyramide_(Geometrie). Rechteckige Grundfläche G = l · b eingesetzt",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "title": "Pyramidenvolumen",
+  "description": "Berechnet das Volumen einer Pyramide mit rechteckiger Grundfläche aus Länge und Breite der Grundfläche und der Höhe.\n\nEine Pyramide hat ein Drittel des Volumens eines Quaders mit gleicher Grundfläche und gleicher Höhe.\n\n**Wichtig:** Die Höhe ist der senkrechte Abstand der Spitze von der Grundfläche, nicht die Länge einer Seitenkante.\n\n**Praxis:** Inhalt pyramidenförmiger Behälterteile wie rechteckiger Trichter. Luftvolumen unter einem Zeltdach für Lüftung und Heizlast.",
+  "explanation": {
+    "working": "Eine Pyramide hat genau ein Drittel des Volumens eines Quaders mit gleicher Grundfläche und gleicher Höhe.\n\n1. Grundfläche aus Länge und Breite: l · b.\n2. Mit der Höhe multiplizieren: l · b · h wäre das Volumen des passenden Quaders.\n3. Durch 3 teilen: V = l · b · h / 3.\n\nDas gilt auch, wenn die Spitze nicht mittig über der Grundfläche steht. Entscheidend ist nur der senkrechte Abstand der Spitze von der Grundfläche.\n\nEinheit: m² · m = m³.",
+    "meaning": "V ist der Rauminhalt der Pyramide: wie viel Flüssigkeit, Schüttgut oder Luft hineinpasst. 1 m³ sind 1000 Liter."
+  },
+  "category": "Geometrie",
+  "subcategory": "Körper",
+  "shape": "Dreieck",
+  "tags": [
+    "allgemein"
+  ],
+  "variables": [
+    {
+      "symbol": "l",
+      "name": "Länge der Grundfläche",
+      "term": "Länge",
+      "unit": "m"
+    },
+    {
+      "symbol": "b",
+      "name": "Breite der Grundfläche",
+      "term": "Länge",
+      "unit": "m"
+    },
+    {
+      "symbol": "h",
+      "name": "Höhe",
+      "unit": "m"
+    }
+  ],
+  "constants": [],
+  "result": {
+    "symbol": "V",
+    "label": "V◭",
+    "name": "Volumen",
+    "unit": "m^3",
+    "decimals": 3
+  },
+  "expression": "l * b * h / 3",
+  "examples": [
+    {
+      "inputs": {
+        "l": 2,
+        "b": 3,
+        "h": 1.5
+      },
+      "expected": 3,
+      "note": "Eigenes Rechenbeispiel zur Kontrolle (nicht vom Inhaber): Quader mit 9 m³, davon ein Drittel"
+    }
+  ],
+  "figure": "figure.pyramide"
+}

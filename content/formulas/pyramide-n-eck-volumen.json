@@ -1,0 +1,69 @@
+{
+  "id": "formula.geometrie.pyramide-n-eck-volumen",
+  "visibility": "public",
+  "status": "draft",
+  "source": "Wikipedia „Pyramide (Geometrie)“, Tabelle „Formeln für gerade regelmäßige Pyramiden“, allgemeiner Fall: V = n · a² · h / 12 · cot(π / n), https://de.wikipedia.org/wiki/Pyramide_(Geometrie)",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "title": "Pyramidenvolumen (regelmäßiges n-Eck)",
+  "description": "Berechnet das Volumen einer geraden Pyramide, deren Grundfläche ein regelmäßiges Vieleck mit n gleich langen Seiten ist, aus Eckenzahl, Seitenlänge und Höhe.\n\nFür n = 4 ergibt sich die quadratische Pyramide. Je mehr Ecken, desto näher kommt das Volumen dem eines Kegels.\n\n**Wichtig:** Nur für regelmäßige Grundflächen mit gleich langen Seiten und gleichen Winkeln. Die Höhe ist der senkrechte Abstand der Spitze von der Grundfläche, nicht die Länge einer Seitenkante.\n\n**Praxis:** Inhalt von Behälterteilen und Trichtern mit drei-, sechs- oder achteckigem Querschnitt. Luftvolumen unter Zeltdächern mit mehreckigem Grundriss für Lüftung und Heizlast.",
+  "explanation": {
+    "working": "Das Volumen jeder Pyramide ist ein Drittel von Grundfläche mal Höhe. Die Formel setzt dafür die Fläche des regelmäßigen n-Ecks ein.\n\n1. Fläche des n-Ecks: n · a² / 4 · cot(π / n). Das n-Eck besteht aus n gleichen Dreiecken mit der Seite a als Grundseite.\n2. Mit der Höhe multiplizieren und durch 3 teilen: V = n · a² · h / 12 · cot(π / n).\n\nBei n = 4 ist cot(π / 4) = 1. Es bleibt a² · h / 3 wie bei der quadratischen Pyramide.\n\nEinheit: m² · m = m³.",
+    "meaning": "V ist der Rauminhalt der Pyramide: wie viel Flüssigkeit, Schüttgut oder Luft hineinpasst. 1 m³ sind 1000 Liter."
+  },
+  "category": "Geometrie",
+  "subcategory": "Körper",
+  "shape": "Dreieck",
+  "tags": [
+    "allgemein"
+  ],
+  "variables": [
+    {
+      "symbol": "n",
+      "name": "Anzahl der Ecken",
+      "unit": "",
+      "min": 3
+    },
+    {
+      "symbol": "a",
+      "name": "Seitenlänge der Grundfläche",
+      "term": "Länge",
+      "unit": "m"
+    },
+    {
+      "symbol": "h",
+      "name": "Höhe",
+      "unit": "m"
+    }
+  ],
+  "constants": [],
+  "result": {
+    "symbol": "V",
+    "label": "V◭",
+    "name": "Volumen",
+    "unit": "m^3",
+    "decimals": 3
+  },
+  "expression": "n * a^2 * h / 12 * cot(pi / n)",
+  "examples": [
+    {
+      "inputs": {
+        "n": 4,
+        "a": 3,
+        "h": 2
+      },
+      "expected": 6,
+      "note": "Eigenes Rechenbeispiel zur Kontrolle (nicht vom Inhaber): gleich a² · h / 3 der quadratischen Pyramide aus derselben Tabelle"
+    },
+    {
+      "inputs": {
+        "n": 6,
+        "a": 2,
+        "h": 3
+      },
+      "expected": 10.3923,
+      "note": "Eigenes Rechenbeispiel zur Kontrolle (nicht vom Inhaber): cot 30° = √3, also 6 · √3"
+    }
+  ],
+  "figure": "figure.pyramide-n-eck"
+}

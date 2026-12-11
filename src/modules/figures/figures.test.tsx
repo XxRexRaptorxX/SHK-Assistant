@@ -64,6 +64,6 @@ describe('Skizze auf der Formelseite', () => {
       ...toolEntries.filter(isExpansionTool).flatMap((tool) => Object.values(tool.figures)),
     ])
     for (const entry of content.figures) expect(used).toContain(entry.id)
-    expect(content.figures).toHaveLength(67)
+    expect(content.figures).toHaveLength(71)
   })
 })

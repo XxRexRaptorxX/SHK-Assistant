@@ -1,0 +1,69 @@
+{
+  "id": "formula.geometrie.prisma-n-eck-volumen",
+  "visibility": "public",
+  "status": "draft",
+  "source": "Wikipedia „Prisma (Geometrie)“, Abschnitt „Reguläres Prisma“, Tabelle allgemeiner Fall: V = n · a² · h / 4 · cot(π / n), https://de.wikipedia.org/wiki/Prisma_(Geometrie)",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "title": "Prismenvolumen (regelmäßiges n-Eck)",
+  "description": "Berechnet das Volumen eines geraden Prismas, dessen Grundfläche ein regelmäßiges Vieleck ist, aus Eckenzahl, Seitenlänge und Höhe.\n\nWie bei Quader und Zylinder ist das Volumen Grundfläche mal Höhe.\n\n**Wichtig:** Nur für regelmäßige Grundflächen mit gleich langen Seiten und gleichen Winkeln. Die Höhe ist der Abstand zwischen Grund- und Deckfläche.\n\n**Praxis:** Inhalt sechs- oder achteckiger Behälter und Schächte. Raumvolumen mehreckiger Räume für Lüftung und Heizlast.",
+  "explanation": {
+    "working": "Das Volumen eines Prismas ist Grundfläche mal Höhe. Als Grundfläche dient das regelmäßige n-Eck.\n\n1. Fläche des n-Ecks: n · a² / 4 · cot(π / n).\n2. Mit der Höhe multiplizieren: V = n · a² · h / 4 · cot(π / n).\n\nBei n = 4 ist cot(π / 4) = 1. Es bleibt a² · h wie beim quadratischen Prisma.\n\nEinheit: m² · m = m³.",
+    "meaning": "V ist der Rauminhalt des Prismas: wie viel Flüssigkeit, Schüttgut oder Luft hineinpasst. 1 m³ sind 1000 Liter."
+  },
+  "category": "Geometrie",
+  "subcategory": "Körper",
+  "shape": "Vieleck",
+  "tags": [
+    "allgemein"
+  ],
+  "variables": [
+    {
+      "symbol": "n",
+      "name": "Anzahl der Ecken",
+      "unit": "",
+      "min": 3
+    },
+    {
+      "symbol": "a",
+      "name": "Seitenlänge der Grundfläche",
+      "term": "Länge",
+      "unit": "m"
+    },
+    {
+      "symbol": "h",
+      "name": "Höhe",
+      "unit": "m"
+    }
+  ],
+  "constants": [],
+  "result": {
+    "symbol": "V",
+    "label": "V⬢",
+    "name": "Volumen",
+    "unit": "m^3",
+    "decimals": 3
+  },
+  "expression": "n * a^2 * h / 4 * cot(pi / n)",
+  "examples": [
+    {
+      "inputs": {
+        "n": 4,
+        "a": 3,
+        "h": 2
+      },
+      "expected": 18,
+      "note": "Eigenes Rechenbeispiel zur Kontrolle (nicht vom Inhaber): gleich a² · h des quadratischen Prismas aus derselben Tabelle"
+    },
+    {
+      "inputs": {
+        "n": 6,
+        "a": 2,
+        "h": 3
+      },
+      "expected": 31.1769,
+      "note": "Eigenes Rechenbeispiel zur Kontrolle (nicht vom Inhaber): Sechseckfläche 6 · √3 m², mal 3 m Höhe"
+    }
+  ],
+  "figure": "figure.prisma-n-eck"
+}
