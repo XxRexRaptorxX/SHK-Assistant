@@ -353,7 +353,7 @@ function AboutSection() {
         <dt className="font-semibold">Version</dt>
         <dd>{__APP_VERSION__}</dd>
         <dt className="font-semibold">Ausgabe</dt>
-        <dd>{isInternalEdition ? 'Intern' : 'Öffentlich'}</dd>
+        <dd>{isInternalEdition ? 'Beta' : 'Öffentlich'}</dd>
         {counts.map(([label, count]) => (
           <div key={label} className="contents">
             <dt className="font-semibold">{label}</dt>

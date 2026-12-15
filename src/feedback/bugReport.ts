@@ -31,6 +31,6 @@ export function currentBugReportUrl(page?: string): string {
   return bugReportUrl({
     page,
     version: __APP_VERSION__,
-    edition: import.meta.env.VITE_EDITION === 'internal' ? 'intern' : 'öffentlich',
+    edition: import.meta.env.VITE_EDITION === 'internal' ? 'Beta' : 'öffentlich',
   })
 }
