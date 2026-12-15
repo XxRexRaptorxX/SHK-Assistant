@@ -1,4 +1,5 @@
 import { Fragment, useId } from 'react'
+import { OptionalTag } from '../../components/OptionalTag'
 import { useScopedState } from '../../lib/sessionState'
 import { ClearInputsButton } from '../../components/ClearInputsButton'
 import { fieldBase } from '../../components/surfaces'
@@ -73,8 +74,9 @@ export function ChoiceLookup({
       {tool.floorBuildUp && (
         <div className="mt-6">
           <div className="flex items-center justify-between gap-3">
-            <label htmlFor={buildUpId} className="block font-semibold">
+            <label htmlFor={buildUpId} className="flex flex-1 items-baseline font-semibold">
               {tool.floorBuildUp.name}
+              <OptionalTag />
             </label>
             <ClearInputsButton onClear={() => setBuildUpText('')} disabled={buildUpText === ''} />
           </div>
@@ -85,7 +87,6 @@ export function ChoiceLookup({
               inputMode="decimal"
               autoComplete="off"
               value={buildUpText}
-              placeholder="optional"
               aria-invalid={buildUpInvalid}
               aria-describedby={buildUpInvalid || tool.floorBuildUp.hint ? `${buildUpId}-hint` : undefined}
               onChange={(event) => setBuildUpText(event.target.value)}

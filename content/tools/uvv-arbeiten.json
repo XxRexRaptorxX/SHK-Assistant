@@ -7,8 +7,8 @@
   "verifiedAt": "",
   "kind": "workSafety",
   "title": "UVV-Helfer: Arbeitsschutz bei SHK-Arbeiten",
-  "summary": "Sammelt für die anstehenden Arbeiten – vom Löten bis zum Einstieg in den Schacht – Schutzausrüstung, Prüfliste vor Beginn, Erlaubnisse und Vorgaben mit Fundstelle.",
-  "description": "Wähle die Arbeiten, die anstehen (mehrere möglich), oder einen typischen Auftrag. Das Tool sammelt die Schutzausrüstung, eine Prüfliste zum Abhaken vor Arbeitsbeginn und je Tätigkeit die Vorgaben mit Fundstelle: Erlaubnis und Qualifikation, Regeln bei und nach der Arbeit, Prüfungen der Arbeitsmittel und arbeitsmedizinische Vorsorge. Manche Vorgaben gelten nur in bestimmten Situationen; dafür gibt es die Fragen unter „Angaben zur Arbeit“. Ganz unten stehen die Grundpflichten, die in jedem Betrieb gelten.",
+  "summary": "Sammelt für die anstehenden Arbeiten (vom Löten bis zum Einstieg in den Schacht) Schutzausrüstung, Prüfliste vor Beginn, Erlaubnisse und Vorgaben mit Fundstelle.",
+  "description": "Wähle die Arbeiten, die anstehen (mehrere möglich), oder einen typischen Auftrag. Das Tool sammelt die Schutzausrüstung, eine Prüfliste zum Abhaken vor Arbeitsbeginn und je Tätigkeit die Vorgaben mit Fundstelle: Erlaubnis und Qualifikation, Regeln bei und nach der Arbeit, Prüfungen der Arbeitsmittel und arbeitsmedizinische Vorsorge. Manche Vorgaben gelten nur in bestimmten Situationen. Dafür gibt es die Fragen unter „Angaben zur Arbeit“. Ganz unten stehen die Grundpflichten, die in jedem Betrieb gelten.",
   "category": "Montage",
   "subcategory": "Arbeitsschutz und Transport",
   "tags": [
@@ -186,7 +186,7 @@
         {
           "topic": "permit",
           "level": "required",
-          "text": "Eine Leiter nur als Arbeitsplatz nutzen, wenn die Gefährdungsbeurteilung das begründet; sicherere Arbeitsmittel wie Gerüst oder Hubarbeitsbühne haben Vorrang.",
+          "text": "Eine Leiter nur als Arbeitsplatz nutzen, wenn die Gefährdungsbeurteilung das begründet. Sicherere Arbeitsmittel wie Gerüst oder Hubarbeitsbühne haben Vorrang.",
           "ref": { "source": "i208016", "where": "Abschn. 2" }
         },
         {
@@ -258,7 +258,7 @@
         {
           "topic": "during",
           "level": "required",
-          "text": "Stehleiter nur mit voll gespannter Spreizsicherung benutzen; ohne Haltevorrichtung höchstens bis zur drittobersten Stufe steigen.",
+          "text": "Stehleiter nur mit voll gespannter Spreizsicherung benutzen. Ohne Haltevorrichtung höchstens bis zur drittobersten Stufe steigen.",
           "ref": { "source": "i208016", "where": "Abschn. 5.3" }
         },
         {
@@ -276,7 +276,7 @@
         {
           "topic": "inspection",
           "level": "required",
-          "text": "Leitern wiederkehrend prüfen lassen; Art, Umfang und Fristen legt der Unternehmer fest, mindestens jährlich wird empfohlen. Ergebnis festhalten, z. B. in einem Kontrollbuch.",
+          "text": "Leitern wiederkehrend prüfen lassen. Art, Umfang und Fristen legt der Unternehmer fest, mindestens jährlich wird empfohlen. Ergebnis festhalten, z. B. in einem Kontrollbuch.",
           "ref": { "source": "i208016", "where": "Abschn. 6" }
         },
         {
@@ -309,7 +309,7 @@
         {
           "topic": "info",
           "level": "note",
-          "text": "Die Verordnung nennt keine festen Gewichtsgrenzen; maßgeblich ist die Beurteilung nach den Merkmalen im Anhang.",
+          "text": "Die Verordnung nennt keine festen Gewichtsgrenzen. Maßgeblich ist die Beurteilung nach den Merkmalen im Anhang.",
           "ref": { "source": "lasthandhabv", "where": "Anhang" }
         },
         {
@@ -327,7 +327,7 @@
         {
           "topic": "permit",
           "level": "forbidden",
-          "text": "Schwangere nicht ohne mechanische Hilfsmittel regelmäßig mehr als 5 kg oder gelegentlich mehr als 10 kg von Hand heben, halten, bewegen oder tragen lassen; mit Hilfsmitteln nicht, wenn die Belastung gleich hoch ist.",
+          "text": "Schwangere nicht ohne mechanische Hilfsmittel regelmäßig mehr als 5 kg oder gelegentlich mehr als 10 kg von Hand heben, halten, bewegen oder tragen lassen. Mit Hilfsmitteln nicht, wenn die Belastung gleich hoch ist.",
           "ref": { "source": "muschg", "where": "§ 11 Abs. 5 Nr. 1 und 2" }
         },
         {
@@ -344,7 +344,7 @@
       "label": "Gräben und Baugruben",
       "note": "z. B. Hausanschluss, Grundleitung, Erdsonde",
       "aliases": ["Graben", "Baugrube", "Verbau", "Böschung"],
-      "todo": "TODO: Inhalt fehlt – Vorgaben zur Sicherung von Gräben und Baugruben (Verbau, Böschung, Zugang); bitte Quelle benennen, z. B. die einschlägige DGUV-Vorschrift oder einen BG-BAU-Baustein."
+      "todo": "TODO: Inhalt fehlt. Vorgaben zur Sicherung von Gräben und Baugruben (Verbau, Böschung, Zugang). Bitte Quelle benennen, z. B. die einschlägige DGUV-Vorschrift oder einen BG-BAU-Baustein."
     },
     {
       "key": "hotWork",
@@ -387,7 +387,7 @@
         {
           "topic": "info",
           "level": "note",
-          "text": "Löten zählt zu den verwandten Verfahren; das Kapitel gilt also auch für Hart- und Weichlöten mit Flamme.",
+          "text": "Löten zählt zu den verwandten Verfahren. Das Kapitel gilt also auch für Hart- und Weichlöten mit Flamme.",
           "ref": { "source": "r226", "where": "Abschn. 2 Nr. 3" }
         },
         {
@@ -431,13 +431,13 @@
         {
           "topic": "before",
           "level": "required",
-          "text": "Brennbare Stoffe aus dem Gefahrenbereich entfernen; das hat Vorrang vor dem Abdecken.",
+          "text": "Brennbare Stoffe aus dem Gefahrenbereich entfernen. Das hat Vorrang vor dem Abdecken.",
           "ref": { "source": "r226", "where": "Abschn. 3.8.2" }
         },
         {
           "topic": "before",
           "level": "required",
-          "text": "Nicht entfernbare brennbare Stoffe abdecken, z. B. mit schwer entflammbaren Tüchern, Sand oder Pasten; Feuchthalten verbessert den Schutz.",
+          "text": "Nicht entfernbare brennbare Stoffe abdecken, z. B. mit schwer entflammbaren Tüchern, Sand oder Pasten. Feuchthalten verbessert den Schutz.",
           "ref": { "source": "r226", "where": "Abschn. 3.8.3" },
           "when": [{ "question": "fireRisk", "is": ["yes"] }]
         },
@@ -471,13 +471,13 @@
         {
           "topic": "during",
           "level": "required",
-          "text": "Rauch an der Entstehungsstelle absaugen oder technisch bzw. natürlich lüften; reicht das nicht, Atemschutz tragen.",
+          "text": "Rauch an der Entstehungsstelle absaugen oder technisch bzw. natürlich lüften. Reicht das nicht, Atemschutz tragen.",
           "ref": { "source": "r226", "where": "Abschn. 3.5.1" }
         },
         {
           "topic": "during",
           "level": "required",
-          "text": "Kleidung muss den Körper bedecken und darf nicht mit entzündlichen Stoffen verschmutzt sein; Kunstfasern mit hohem Schmelzanteil meiden.",
+          "text": "Kleidung muss den Körper bedecken und darf nicht mit entzündlichen Stoffen verschmutzt sein. Kunstfasern mit hohem Schmelzanteil meiden.",
           "ref": { "source": "r226", "where": "Abschn. 3.4.1" }
         },
         {
@@ -495,7 +495,7 @@
         {
           "topic": "during",
           "level": "required",
-          "text": "Im engen Raum absaugen oder technisch lüften: keine Anreicherung mit Schadstoffen, Brenngas oder Sauerstoff, Sauerstoff nicht unter 19 Vol.-%; sonst Atemschutz.",
+          "text": "Im engen Raum absaugen oder technisch lüften: keine Anreicherung mit Schadstoffen, Brenngas oder Sauerstoff, Sauerstoff nicht unter 19 Vol.-%. Sonst Atemschutz.",
           "ref": { "source": "r226", "where": "Abschn. 3.7.1 Nr. 1" },
           "when": [{ "question": "confined", "is": ["yes"] }]
         },
@@ -589,13 +589,13 @@
         {
           "topic": "before",
           "level": "required",
-          "text": "Im Arbeitsraum bis 500 m³ höchstens eine Flasche bis 33 kg oder zwei Flaschen bis je 16 kg; Ausnahmen nennt die Quelle.",
+          "text": "Im Arbeitsraum bis 500 m³ höchstens eine Flasche bis 33 kg oder zwei Flaschen bis je 16 kg. Ausnahmen nennt die Quelle.",
           "ref": { "source": "r110010", "where": "Abschn. 5.1.3.1" }
         },
         {
           "topic": "before",
           "level": "required",
-          "text": "Flaschen stehend und standsicher aufstellen; bei Zug über den Schlauch gegen Umfallen sichern, z. B. mit einer Kette.",
+          "text": "Flaschen stehend und standsicher aufstellen. Bei Zug über den Schlauch gegen Umfallen sichern, z. B. mit einer Kette.",
           "ref": { "source": "r110010", "where": "Abschn. 5.1.3.1 Nr. 9" }
         },
         {
@@ -613,7 +613,7 @@
         {
           "topic": "during",
           "level": "forbidden",
-          "text": "Beim Flaschenwechsel keine offenen Flammen an Ventil und Regler; in Aufstellräumen keine Zündquellen.",
+          "text": "Beim Flaschenwechsel keine offenen Flammen an Ventil und Regler. In Aufstellräumen keine Zündquellen.",
           "ref": { "source": "r110010", "where": "Abschn. 5.1.1.3" }
         },
         {
@@ -637,7 +637,7 @@
         {
           "topic": "inspection",
           "level": "required",
-          "text": "Schlauchleitungen bei der Prüfung auf Brüchigkeit, Risse, Aufquellen, Schäden und Alter ansehen; nach außergewöhnlichen Ereignissen ersetzen.",
+          "text": "Schlauchleitungen bei der Prüfung auf Brüchigkeit, Risse, Aufquellen, Schäden und Alter ansehen. Nach außergewöhnlichen Ereignissen ersetzen.",
           "ref": { "source": "r110010", "where": "Abschn. 6.4 und 6.5" }
         },
         {
@@ -654,10 +654,10 @@
       "label": "Arbeiten an Gasleitungen",
       "note": "Trennen, Anschließen, Außer- und Inbetriebnahme",
       "aliases": ["Gasleitung", "Gasinstallation", "Gas trennen", "Gaszähler", "Überbrückung", "Kupferseil", "Gasfreiheit", "Ausblasen"],
-      "todo": "TODO: Inhalt fehlt – Die DGUV Information 203-090 (Juli 2024) ersetzt Kapitel 2.31 der DGUV Regel 100-500 und gilt laut DGUV auch für Arbeiten im Bereich der Gasinstallation; ihr Volltext ist noch nicht ausgewertet. Die Angaben unten stammen aus dem BG-BAU-Baustein C 482 (07/2021).",
+      "todo": "TODO: Inhalt fehlt. Die DGUV Information 203-090 (Juli 2024) ersetzt Kapitel 2.31 der DGUV Regel 100-500 und gilt laut DGUV auch für Arbeiten im Bereich der Gasinstallation. Ihr Volltext ist noch nicht ausgewertet. Die Angaben unten stammen aus dem BG-BAU-Baustein C 482 (07/2021).",
       "hazards": [
         {
-          "text": "Ausströmendes Gas kann zu Bränden, Verpuffungen und Explosionen führen; außerdem besteht Erstickungsgefahr.",
+          "text": "Ausströmendes Gas kann zu Bränden, Verpuffungen und Explosionen führen. Außerdem besteht Erstickungsgefahr.",
           "ref": { "source": "c482", "where": "S. 1, Gefährdungen" }
         }
       ],
@@ -671,7 +671,7 @@
       "ppe": [
         {
           "item": "flameSuit",
-          "text": "flammhemmend und antistatisch; darunter keine leicht schmelzenden Textilien",
+          "text": "flammhemmend und antistatisch. Darunter keine leicht schmelzenden Textilien",
           "ref": { "source": "c482", "where": "S. 2, Persönliche Schutzausrüstung" }
         },
         {
@@ -705,7 +705,7 @@
         {
           "topic": "permit",
           "level": "required",
-          "text": "Bei Gesundheits-, Brand- oder Explosionsgefahr nur unter Aufsicht einer geeigneten, dafür unterwiesenen Person; Aufsicht und Weisungsbefugnis schriftlich übertragen.",
+          "text": "Bei Gesundheits-, Brand- oder Explosionsgefahr nur unter Aufsicht einer geeigneten, dafür unterwiesenen Person. Aufsicht und Weisungsbefugnis schriftlich übertragen.",
           "ref": { "source": "c482", "where": "S. 1, Allgemeines" }
         },
         {
@@ -742,7 +742,7 @@
         {
           "topic": "during",
           "level": "forbidden",
-          "text": "Zum Trennen keine funkenreißenden Geräte verwenden; geeignet sind z. B. Rohrschneider oder funkenarmes Werkzeug.",
+          "text": "Zum Trennen keine funkenreißenden Geräte verwenden. Geeignet sind z. B. Rohrschneider oder funkenarmes Werkzeug.",
           "ref": { "source": "c482", "where": "S. 1, Allgemeines" }
         },
         {
@@ -778,7 +778,7 @@
         {
           "topic": "after",
           "level": "required",
-          "text": "Vor der Wiederinbetriebnahme mit Betriebsgas entlüften, bis die Luft verdrängt ist; das Gas-Luft-Gemisch gefahrlos ins Freie ableiten.",
+          "text": "Vor der Wiederinbetriebnahme mit Betriebsgas entlüften, bis die Luft verdrängt ist. Das Gas-Luft-Gemisch gefahrlos ins Freie ableiten.",
           "ref": { "source": "c482", "where": "S. 2, Schutzmaßnahmen" }
         },
         {
@@ -835,7 +835,7 @@
         {
           "topic": "after",
           "level": "required",
-          "text": "Festgestellte Mängel unverzüglich beheben; bei dringender Gefahr die Anlage im mangelhaften Zustand nicht verwenden.",
+          "text": "Festgestellte Mängel unverzüglich beheben. Bei dringender Gefahr die Anlage im mangelhaften Zustand nicht verwenden.",
           "ref": { "source": "v3", "where": "§ 3 Abs. 2" }
         }
       ]
@@ -846,7 +846,7 @@
       "label": "Elektrowerkzeuge, Leitungen, Baustrom",
       "note": "Prüffristen und tägliche Kontrolle",
       "aliases": ["Elektrowerkzeug", "Verlängerungskabel", "Kabeltrommel", "Baustromverteiler", "RCD", "FI-Schalter", "Prüfplakette", "Prüffrist", "DGUV V3 Prüfung"],
-      "todo": "TODO: Inhalt fehlt – Vorgaben der DGUV Information 203-006 (Mai 2022) zu Anschlusspunkt, Bemessungsfehlerstrom der RCD, Leitungsbauart und Leitungsrollern; der Volltext lag nicht vor.",
+      "todo": "TODO: Inhalt fehlt. Vorgaben der DGUV Information 203-006 (Mai 2022) zu Anschlusspunkt, Bemessungsfehlerstrom der RCD, Leitungsbauart und Leitungsrollern. Der Volltext lag nicht vor.",
       "questions": [
         {
           "key": "site",
@@ -858,14 +858,14 @@
         {
           "topic": "before",
           "level": "required",
-          "text": "Fehlerstrom-Schutzschalter im Baustromverteiler arbeitstäglich mit der Prüftaste testen und den Verteiler auf sichtbare Mängel ansehen; das dürfen eingewiesene Laien.",
+          "text": "Fehlerstrom-Schutzschalter im Baustromverteiler arbeitstäglich mit der Prüftaste testen und den Verteiler auf sichtbare Mängel ansehen. Das dürfen eingewiesene Laien.",
           "ref": { "source": "b172", "where": "S. 1" },
           "when": [{ "question": "site", "is": ["yes"] }]
         },
         {
           "topic": "inspection",
           "level": "required",
-          "text": "Ortsveränderliche Betriebsmittel wie Verlängerungs- und Geräteanschlussleitungen wiederkehrend prüfen: Richtwert 6 Monate, auf Baustellen 3 Monate; Höchstwert auf Baustellen und in Werkstätten 1 Jahr.",
+          "text": "Ortsveränderliche Betriebsmittel wie Verlängerungs- und Geräteanschlussleitungen wiederkehrend prüfen: Richtwert 6 Monate, auf Baustellen 3 Monate. Höchstwert auf Baustellen und in Werkstätten 1 Jahr.",
           "ref": { "source": "v3", "where": "Durchführungsanweisung zu § 5, Tabelle 1B" }
         },
         {
@@ -883,13 +883,13 @@
         {
           "topic": "inspection",
           "level": "required",
-          "text": "Prüfen darf eine Elektrofachkraft; mit geeigneten Mess- und Prüfgeräten auch eine elektrotechnisch unterwiesene Person.",
+          "text": "Prüfen darf eine Elektrofachkraft. Mit geeigneten Mess- und Prüfgeräten auch eine elektrotechnisch unterwiesene Person.",
           "ref": { "source": "v3", "where": "Durchführungsanweisung zu § 5, Tabelle 1B" }
         },
         {
           "topic": "inspection",
           "level": "required",
-          "text": "Prüfungen dokumentieren (Ort, Datum, Arbeitsmittel, Prüfer, Art, Umfang, Ergebnis) und mindestens bis zur nächsten Prüfung aufbewahren; am Gerät sichtbar machen, z. B. mit Prüfplakette.",
+          "text": "Prüfungen dokumentieren (Ort, Datum, Arbeitsmittel, Prüfer, Art, Umfang, Ergebnis) und mindestens bis zur nächsten Prüfung aufbewahren. Am Gerät sichtbar machen, z. B. mit Prüfplakette.",
           "ref": { "source": "b172", "where": "S. 1, Prüfungen" }
         },
         {
@@ -907,7 +907,7 @@
       "label": "Stemmen, Schlitzen, Kernbohren, Trennen",
       "note": "Staub, Lärm und Vibration",
       "aliases": ["Stemmen", "Schlitzen", "Kernbohrung", "Kernbohren", "Bohrhammer", "Trennschleifer", "Mauernutfräse", "Quarzstaub", "Staub", "Lärm", "Gehörschutz", "Vibration"],
-      "todo": "TODO: Inhalt fehlt – aktuelle TRGS 559 (Quarzhaltiger Staub) und TRGS 500 (Staub) auswerten: Staubklasse der Entstauber, verbotene Reinigungsarten, Grenzwerte.",
+      "todo": "TODO: Inhalt fehlt. Aktuelle TRGS 559 (Quarzhaltiger Staub) und TRGS 500 (Staub) auswerten: Staubklasse der Entstauber, verbotene Reinigungsarten, Grenzwerte.",
       "ppe": [
         {
           "item": "hearing",
@@ -948,7 +948,7 @@
         {
           "topic": "during",
           "level": "required",
-          "text": "Lärm zuerst an der Quelle mindern; Gehörschutz kommt danach.",
+          "text": "Lärm zuerst an der Quelle mindern. Gehörschutz kommt danach.",
           "ref": { "source": "laermv", "where": "§ 7 Abs. 1" }
         },
         {
@@ -960,7 +960,7 @@
         {
           "topic": "during",
           "level": "required",
-          "text": "Ab 85 dB(A) oder 137 dB(C) muss Gehörschutz getragen werden; den Lärmbereich kennzeichnen.",
+          "text": "Ab 85 dB(A) oder 137 dB(C) muss Gehörschutz getragen werden. Den Lärmbereich kennzeichnen.",
           "ref": { "source": "laermv", "where": "§ 7 Abs. 4 und § 8 Abs. 3" }
         },
         {
@@ -972,7 +972,7 @@
         {
           "topic": "during",
           "level": "required",
-          "text": "Hand-Arm-Vibration: ab einem Tageswert A(8) von 2,5 m/s² ein Programm mit Gegenmaßnahmen umsetzen; der Grenzwert von 5 m/s² darf nicht überschritten werden.",
+          "text": "Hand-Arm-Vibration: ab einem Tageswert A(8) von 2,5 m/s² ein Programm mit Gegenmaßnahmen umsetzen. Der Grenzwert von 5 m/s² darf nicht überschritten werden.",
           "ref": { "source": "laermv", "where": "§ 9 Abs. 1 und § 10 Abs. 3 und 4" }
         },
         {
@@ -996,13 +996,13 @@
         {
           "topic": "health",
           "level": "note",
-          "text": "Silikogener Staub (Quarz) und A-Staub: Pflichtvorsorge u. a., wenn der Arbeitsplatzgrenzwert nicht eingehalten wird; sonst Angebotsvorsorge, wenn eine Belastung nicht ausgeschlossen ist.",
+          "text": "Silikogener Staub (Quarz) und A-Staub: Pflichtvorsorge u. a., wenn der Arbeitsplatzgrenzwert nicht eingehalten wird. Sonst Angebotsvorsorge, wenn eine Belastung nicht ausgeschlossen ist.",
           "ref": { "source": "arbmedvv", "where": "Teil 1 Abs. 1 Nr. 1 und Abs. 2 Nr. 1" }
         },
         {
           "topic": "health",
           "level": "note",
-          "text": "Atemschutzgeräte der Gruppen 2 und 3: Pflichtvorsorge; Gruppe 1: Angebotsvorsorge.",
+          "text": "Atemschutzgeräte der Gruppen 2 und 3: Pflichtvorsorge. Gruppe 1: Angebotsvorsorge.",
           "ref": { "source": "arbmedvv", "where": "Teil 4 Abs. 1 Nr. 1 und Abs. 2 Nr. 2" }
         }
       ]
@@ -1013,7 +1013,7 @@
       "label": "Asbest im Bestand",
       "note": "Altbau: Kessel, Leitungen, Bad, Bodenbeläge",
       "aliases": ["Asbest", "Asbestzement", "Eternit", "Floor-Flex", "Nachtspeicher", "Fliesenkleber", "Spachtelmasse", "TRGS 519", "Asbestverdacht", "Asbestsachkunde"],
-      "todo": "TODO: Inhalt fehlt – TRGS 519 (Fassung 2025) und GefStoffV Anhang I Nr. 3 (Risikobereiche, Sachkunde, Fristen) auswerten; Liste typischer asbesthaltiger Bauteile im SHK-Bereich ergänzen (z. B. BG BAU Bausteine C 311 und C 312).",
+      "todo": "TODO: Inhalt fehlt. TRGS 519 (Fassung 2025) und GefStoffV Anhang I Nr. 3 (Risikobereiche, Sachkunde, Fristen) auswerten. Liste typischer asbesthaltiger Bauteile im SHK-Bereich ergänzen (z. B. BG BAU Bausteine C 311 und C 312).",
       "questions": [
         {
           "key": "built",
@@ -1043,13 +1043,13 @@
         {
           "topic": "info",
           "level": "forbidden",
-          "text": "Tätigkeiten an asbesthaltigen Materialien in Gebäuden und Anlagen sind grundsätzlich verboten; erlaubt sind nur Ausnahmen wie Abbruch, bestimmte Sanierungen sowie Wartung und Instandhaltung.",
+          "text": "Tätigkeiten an asbesthaltigen Materialien in Gebäuden und Anlagen sind grundsätzlich verboten. Erlaubt sind nur Ausnahmen wie Abbruch, bestimmte Sanierungen sowie Wartung und Instandhaltung.",
           "ref": { "source": "gefstoffv", "where": "§ 11 Abs. 1 Nr. 3 und Abs. 2" }
         },
         {
           "topic": "permit",
           "level": "required",
-          "text": "Gefährdungsbeurteilung, Schutzmaßnahmen und Unterweisung durch eine sachkundige Person. Eine weisungsbefugte sachkundige Person beaufsichtigt ständig vor Ort; ausführen dürfen nur Beschäftigte mit Fachkunde.",
+          "text": "Gefährdungsbeurteilung, Schutzmaßnahmen und Unterweisung durch eine sachkundige Person. Eine weisungsbefugte sachkundige Person beaufsichtigt ständig vor Ort. Ausführen dürfen nur Beschäftigte mit Fachkunde.",
           "ref": { "source": "gefstoffv", "where": "§ 11a Abs. 5" }
         },
         {
@@ -1067,19 +1067,19 @@
         {
           "topic": "permit",
           "level": "note",
-          "text": "Ab dem 20.12.2026 brauchen auch Abbrucharbeiten mit niedrigem oder mittlerem Risiko eine Genehmigung; Instandhaltung braucht keine Genehmigung, aber die Anzeige.",
+          "text": "Ab dem 20.12.2026 brauchen auch Abbrucharbeiten mit niedrigem oder mittlerem Risiko eine Genehmigung. Instandhaltung braucht keine Genehmigung, aber die Anzeige.",
           "ref": { "source": "bgbauAsbest", "where": "Meldung vom 03.11.2026; GefStoffV § 11a Abs. 4a" }
         },
         {
           "topic": "permit",
           "level": "exception",
-          "text": "Liegt die Belastung unter 1 000 Fasern/m³, entfallen diese besonderen Pflichten; staubmindernde Maßnahmen bleiben nötig.",
+          "text": "Liegt die Belastung unter 1 000 Fasern/m³, entfallen diese besonderen Pflichten. Staubmindernde Maßnahmen bleiben nötig.",
           "ref": { "source": "gefstoffv", "where": "§ 11a Abs. 6" }
         },
         {
           "topic": "before",
           "level": "required",
-          "text": "Vom Auftraggeber die vorliegenden Angaben zu vorhandenen oder vermuteten Gefahrstoffen einholen, mindestens das Baujahr (bei Baujahr 1993 bis 1996 den Baubeginn); das gilt auch für Privathaushalte.",
+          "text": "Vom Auftraggeber die vorliegenden Angaben zu vorhandenen oder vermuteten Gefahrstoffen einholen, mindestens das Baujahr (bei Baujahr 1993 bis 1996 den Baubeginn). Das gilt auch für Privathaushalte.",
           "ref": { "source": "gefstoffv", "where": "§ 5a Abs. 1, 2 und 4" }
         },
         {
@@ -1091,7 +1091,7 @@
         {
           "topic": "before",
           "level": "required",
-          "text": "Asbestverdacht lässt sich in der Regel nur durch technische Erkundung, Probenahme und Analyse ausräumen; Putz- und Spachtelproben emissionsarm entnehmen.",
+          "text": "Asbestverdacht lässt sich in der Regel nur durch technische Erkundung, Probenahme und Analyse ausräumen. Putz- und Spachtelproben emissionsarm entnehmen.",
           "ref": { "source": "bgbauAsbest", "where": "Seite „Beprobung bis Befund“" },
           "when": [{ "question": "built", "is": ["before"] }]
         },
@@ -1121,10 +1121,10 @@
       "label": "Alte Mineralwolle ausbauen",
       "note": "Rohr- und Kesseldämmung aus Glas- oder Steinwolle",
       "aliases": ["Mineralwolle", "KMF", "Glaswolle", "Steinwolle", "Rohrdämmung", "Kesseldämmung", "TRGS 521"],
-      "todo": "TODO: Inhalt fehlt – Expositionskategorien und Schutzmaßnahmen mit der TRGS 521 vom 2. März 2026 abgleichen; die Maßnahmen stammen aus dem BG-BAU-Baustein C 320 (07/2021), der sich auf die frühere Fassung stützt.",
+      "todo": "TODO: Inhalt fehlt. Expositionskategorien und Schutzmaßnahmen mit der TRGS 521 vom 2. März 2026 abgleichen. Die Maßnahmen stammen aus dem BG-BAU-Baustein C 320 (07/2021), der sich auf die frühere Fassung stützt.",
       "hazards": [
         {
-          "text": "Beim Ausbau alter Mineralwolle wird Faserstaub frei; die BG BAU geht bei Einbau vor dem Jahr 2000 grundsätzlich von Krebsverdacht aus.",
+          "text": "Beim Ausbau alter Mineralwolle wird Faserstaub frei. Die BG BAU geht bei Einbau vor dem Jahr 2000 grundsätzlich von Krebsverdacht aus.",
           "ref": { "source": "c320", "where": "S. 1, Gefährdungen" }
         }
       ],
@@ -1148,7 +1148,7 @@
         },
         {
           "item": "respirator",
-          "text": "Halb- oder Viertelmaske mit P2-Filter, FFP2 oder Gebläsefiltergerät TM 1P; bei E2 bereitstellen, bei E3 tragen",
+          "text": "Halb- oder Viertelmaske mit P2-Filter, FFP2 oder Gebläsefiltergerät TM 1P. Bei E2 bereitstellen, bei E3 tragen",
           "ref": { "source": "c320", "where": "S. 2, Kategorien E2 und E3" },
           "when": [{ "question": "exposure", "is": ["e2", "e3"] }]
         },
@@ -1175,7 +1175,7 @@
         {
           "topic": "info",
           "level": "note",
-          "text": "Beispiele: E1 Öffnen einzelner Abschnitte unter 3 m²; E2 Demontage thermisch belasteter Anlagenteile im Freien bis 20 m²; E3 Demontage thermisch belasteter Anlagen in engen, schlecht belüfteten Räumen.",
+          "text": "Beispiele: E1 Öffnen einzelner Abschnitte unter 3 m². E2 Demontage thermisch belasteter Anlagenteile im Freien bis 20 m². E3 Demontage thermisch belasteter Anlagen in engen, schlecht belüfteten Räumen.",
           "ref": { "source": "c320", "where": "S. 1–2, Expositionskategorien" }
         },
         {
@@ -1194,13 +1194,13 @@
         {
           "topic": "before",
           "level": "required",
-          "text": "In der Gefährdungsbeurteilung klären, ob es alte Mineralwolle ist; Tätigkeiten mit alten Dämmstoffen ins Gefahrstoffverzeichnis aufnehmen.",
+          "text": "In der Gefährdungsbeurteilung klären, ob es alte Mineralwolle ist. Tätigkeiten mit alten Dämmstoffen ins Gefahrstoffverzeichnis aufnehmen.",
           "ref": { "source": "c320", "where": "S. 1, Allgemeines" }
         },
         {
           "topic": "before",
           "level": "required",
-          "text": "Arbeitsbereich abgrenzen und kennzeichnen; schwer zu reinigende Gegenstände mit Folie abdecken; Waschmöglichkeit vorsehen.",
+          "text": "Arbeitsbereich abgrenzen und kennzeichnen. Schwer zu reinigende Gegenstände mit Folie abdecken. Waschmöglichkeit vorsehen.",
           "ref": { "source": "c320", "where": "S. 2, Kategorie E2" },
           "when": [{ "question": "exposure", "is": ["e2", "e3"] }]
         },
@@ -1220,7 +1220,7 @@
         {
           "topic": "during",
           "level": "required",
-          "text": "Motorgetriebene Sägen beim Ausbau nur mit Absaugung verwenden; für gute Durchlüftung sorgen und Staub nicht aufwirbeln.",
+          "text": "Motorgetriebene Sägen beim Ausbau nur mit Absaugung verwenden. Für gute Durchlüftung sorgen und Staub nicht aufwirbeln.",
           "ref": { "source": "c320", "where": "S. 1–2, Kategorie E1" }
         },
         {
@@ -1232,7 +1232,7 @@
         {
           "topic": "during",
           "level": "required",
-          "text": "Faserstaub direkt an der Austritts- oder Entstehungsstelle erfassen, soweit möglich; die Zahl der Beschäftigten begrenzen.",
+          "text": "Faserstaub direkt an der Austritts- oder Entstehungsstelle erfassen, soweit möglich. Die Zahl der Beschäftigten begrenzen.",
           "ref": { "source": "c320", "where": "S. 2, Kategorie E2" },
           "when": [{ "question": "exposure", "is": ["e2", "e3"] }]
         },
@@ -1246,13 +1246,13 @@
         {
           "topic": "after",
           "level": "required",
-          "text": "Abfälle am Entstehungsort möglichst staubdicht verpacken und kennzeichnen; für den Transport geschlossene Behälter wie Tonnen, reißfeste Säcke oder Big-Bags.",
+          "text": "Abfälle am Entstehungsort möglichst staubdicht verpacken und kennzeichnen. Für den Transport geschlossene Behälter wie Tonnen, reißfeste Säcke oder Big-Bags.",
           "ref": { "source": "c320", "where": "S. 2, Kategorie E1" }
         },
         {
           "topic": "after",
           "level": "required",
-          "text": "Nach der Arbeit Staub mit Wasser von der Haut spülen; bei empfindlicher Haut Pflegemittel verwenden.",
+          "text": "Nach der Arbeit Staub mit Wasser von der Haut spülen. Bei empfindlicher Haut Pflegemittel verwenden.",
           "ref": { "source": "c320", "where": "S. 2, Kategorie E1" }
         },
         {
@@ -1281,13 +1281,13 @@
         {
           "topic": "permit",
           "level": "required",
-          "text": "Schriftliche Betriebsanweisung in verständlicher Form und Sprache zugänglich machen; Zugang zu den Sicherheitsdatenblättern ermöglichen.",
+          "text": "Schriftliche Betriebsanweisung in verständlicher Form und Sprache zugänglich machen. Zugang zu den Sicherheitsdatenblättern ermöglichen.",
           "ref": { "source": "gefstoffv", "where": "§ 14 Abs. 1" }
         },
         {
           "topic": "permit",
           "level": "required",
-          "text": "Anhand der Betriebsanweisung mündlich unterweisen: vor Aufnahme der Beschäftigung und danach mindestens jährlich; Inhalt und Zeitpunkt schriftlich festhalten und unterschreiben lassen.",
+          "text": "Anhand der Betriebsanweisung mündlich unterweisen: vor Aufnahme der Beschäftigung und danach mindestens jährlich. Inhalt und Zeitpunkt schriftlich festhalten und unterschreiben lassen.",
           "ref": { "source": "gefstoffv", "where": "§ 14 Abs. 2" }
         },
         {
@@ -1305,13 +1305,13 @@
         {
           "topic": "before",
           "level": "forbidden",
-          "text": "Mit ungekennzeichneten Gefahrstoffen nicht arbeiten; abgefüllte Behälter selbst kennzeichnen.",
+          "text": "Mit ungekennzeichneten Gefahrstoffen nicht arbeiten. Abgefüllte Behälter selbst kennzeichnen.",
           "ref": { "source": "gefstoffv", "where": "§ 8 Abs. 2" }
         },
         {
           "topic": "info",
           "level": "required",
-          "text": "Gefahrstoffverzeichnis führen (Bezeichnung, Einstufung, Mengenbereich, Arbeitsbereich, Verweis auf das Sicherheitsdatenblatt); es entfällt bei Tätigkeiten mit nur geringer Gefährdung.",
+          "text": "Gefahrstoffverzeichnis führen (Bezeichnung, Einstufung, Mengenbereich, Arbeitsbereich, Verweis auf das Sicherheitsdatenblatt). Es entfällt bei Tätigkeiten mit nur geringer Gefährdung.",
           "ref": { "source": "gefstoffv", "where": "§ 6 Abs. 12" }
         },
         {
@@ -1341,7 +1341,7 @@
         {
           "topic": "during",
           "level": "required",
-          "text": "Schutzausrüstung vor Gebrauch prüfen, nach Gebrauch reinigen und bei Schäden ersetzen; belastende Schutzausrüstung darf keine Dauermaßnahme sein.",
+          "text": "Schutzausrüstung vor Gebrauch prüfen, nach Gebrauch reinigen und bei Schäden ersetzen. Belastende Schutzausrüstung darf keine Dauermaßnahme sein.",
           "ref": { "source": "gefstoffv", "where": "§ 7 Abs. 5 und 6" }
         },
         {
@@ -1359,7 +1359,7 @@
       "note": "Heizöltank, Tankraum, Schacht, Kriechkeller",
       "aliases": ["enger Raum", "Behälter", "Öltank", "Heizöltank", "Tankreinigung", "Tanktasse", "Kriechkeller", "Schacht", "Sicherungsposten", "Freimessen", "Befahren"],
       "related": ["tool.absturzsicherung"],
-      "todo": "TODO: Inhalt fehlt – DGUV Regel 113-004 ab Abschnitt 3 auswerten (Erlaubnisschein, Lüftung, Absperren von Zuleitungen, elektrische Betriebsmittel in engen leitfähigen Räumen, Rettung); der Volltext lag nicht vor.",
+      "todo": "TODO: Inhalt fehlt. DGUV Regel 113-004 ab Abschnitt 3 auswerten (Erlaubnisschein, Lüftung, Absperren von Zuleitungen, elektrische Betriebsmittel in engen leitfähigen Räumen, Rettung). Der Volltext lag nicht vor.",
       "rules": [
         {
           "topic": "info",
@@ -1388,13 +1388,13 @@
         {
           "topic": "permit",
           "level": "forbidden",
-          "text": "Auszubildende grundsätzlich nicht als Sicherungsposten einsetzen; Ausnahmen nur bei nachgewiesener Eignung und verstärkter Kontrolle.",
+          "text": "Auszubildende grundsätzlich nicht als Sicherungsposten einsetzen. Ausnahmen nur bei nachgewiesener Eignung und verstärkter Kontrolle.",
           "ref": { "source": "faq113", "where": "Frage 2.5" }
         },
         {
           "topic": "before",
           "level": "required",
-          "text": "Sauerstoffmangel lässt sich meist nur durch Messen und Lüften ausschließen. Freimessen braucht Fachkunde; die Dauerüberwachung mit Gaswarngerät eine Unterweisung.",
+          "text": "Sauerstoffmangel lässt sich meist nur durch Messen und Lüften ausschließen. Freimessen braucht Fachkunde. Die Dauerüberwachung mit Gaswarngerät eine Unterweisung.",
           "ref": { "source": "faq113", "where": "Fragen 2.2 und 2.6" }
         },
         {
@@ -1406,7 +1406,7 @@
         {
           "topic": "before",
           "level": "required",
-          "text": "Öffnungen technisch gegen unbefugtes Einsteigen sichern; ein Warnschild genügt nicht.",
+          "text": "Öffnungen technisch gegen unbefugtes Einsteigen sichern. Ein Warnschild genügt nicht.",
           "ref": { "source": "faq113", "where": "Frage 1.4" }
         },
         {
@@ -1429,7 +1429,7 @@
       "label": "Abwasseranlagen und Schächte",
       "note": "Hebeanlage, Pumpensumpf, Revisionsschacht",
       "aliases": ["Abwasser", "Hebeanlage", "Pumpensumpf", "Revisionsschacht", "Kontrollschacht", "Kanal", "Grundleitung", "Faulgas", "Schwefelwasserstoff", "Gaswarngerät", "Hepatitis A"],
-      "todo": "TODO: Inhalt fehlt – Ausgabe der DGUV Regel 103-003 und die TRBA 220 (Hygiene, Handschuhe, Augenschutz) prüfen.",
+      "todo": "TODO: Inhalt fehlt. Ausgabe der DGUV Regel 103-003 und die TRBA 220 (Hygiene, Handschuhe, Augenschutz) prüfen.",
       "questions": [
         {
           "key": "enter",
@@ -1455,26 +1455,26 @@
         {
           "topic": "permit",
           "level": "required",
-          "text": "Erlaubnisschein bei besonderen Gefahren, z. B. beim Öffnen geschlossener Systeme (Leitung trennen, Revisionsöffnung öffnen) oder bei Löten, Schleifen und Bohren; er gilt meist nur eine Schicht.",
+          "text": "Erlaubnisschein bei besonderen Gefahren, z. B. beim Öffnen geschlossener Systeme (Leitung trennen, Revisionsöffnung öffnen) oder bei Löten, Schleifen und Bohren. Er gilt meist nur eine Schicht.",
           "ref": { "source": "r103003", "where": "Abschn. 2 Nr. 11, 4.1.7.3 und 4.1.7.4" }
         },
         {
           "topic": "permit",
           "level": "required",
-          "text": "Bei zwei oder mehr Personen eine aufsichtführende Person benennen; begonnen wird erst, wenn alle Schutzmaßnahmen getroffen sind.",
+          "text": "Bei zwei oder mehr Personen eine aufsichtführende Person benennen. Begonnen wird erst, wenn alle Schutzmaßnahmen getroffen sind.",
           "ref": { "source": "r103003", "where": "Abschn. 4.1.5.3 und 4.1.8.1" }
         },
         {
           "topic": "permit",
           "level": "required",
-          "text": "Mindestens ein Sicherungsposten mit ständiger Verbindung; weitere Personen steigen erst auf sein Signal ein.",
+          "text": "Mindestens ein Sicherungsposten mit ständiger Verbindung. Weitere Personen steigen erst auf sein Signal ein.",
           "ref": { "source": "r103003", "where": "Abschn. 4.1.6.1 bis 4.1.6.4" },
           "when": [{ "question": "enter", "is": ["yes"] }]
         },
         {
           "topic": "before",
           "level": "required",
-          "text": "Vor dem Einsteigen von oben freimessen, z. B. mit Mehrfach-Gaswarngerät und Schlauch; die messende Person braucht Sachkunde.",
+          "text": "Vor dem Einsteigen von oben freimessen, z. B. mit Mehrfach-Gaswarngerät und Schlauch. Die messende Person braucht Sachkunde.",
           "ref": { "source": "r103003", "where": "Abschn. 4.2.1 bis 4.2.1.4" },
           "when": [{ "question": "enter", "is": ["yes"] }]
         },
@@ -1488,26 +1488,26 @@
         {
           "topic": "before",
           "level": "required",
-          "text": "Zu- und Abläufe wirksam unterbrechen; Pumpen, die gefährliche Wassermengen fördern, abschalten und gegen Wiedereinschalten sichern.",
+          "text": "Zu- und Abläufe wirksam unterbrechen. Pumpen, die gefährliche Wassermengen fördern, abschalten und gegen Wiedereinschalten sichern.",
           "ref": { "source": "r103003", "where": "Abschn. 4.2.3.1 und 4.10.1.1" }
         },
         {
           "topic": "before",
           "level": "required",
-          "text": "Rettungsausrüstung direkt am Einstieg bereithalten, z. B. Dreibock mit Hubgerät; bei zwei oder mehr Personen steht ein Ersthelfer außerhalb bereit.",
+          "text": "Rettungsausrüstung direkt am Einstieg bereithalten, z. B. Dreibock mit Hubgerät. Bei zwei oder mehr Personen steht ein Ersthelfer außerhalb bereit.",
           "ref": { "source": "r103003", "where": "Abschn. 6.1.2, 6.1.3 und 6.1.7.1" },
           "when": [{ "question": "enter", "is": ["yes"] }]
         },
         {
           "topic": "before",
           "level": "required",
-          "text": "Offene Einstiege gegen Absturz sichern; Schachtdeckel mit Deckelheber öffnen, festgefrorene nicht mit offenem Feuer auftauen.",
+          "text": "Offene Einstiege gegen Absturz sichern. Schachtdeckel mit Deckelheber öffnen, festgefrorene nicht mit offenem Feuer auftauen.",
           "ref": { "source": "r103003", "where": "Abschn. 4.7.1 und 4.9.1" }
         },
         {
           "topic": "during",
           "level": "forbidden",
-          "text": "Nicht mit reinem Sauerstoff belüften; beim Absaugen nur explosionsgeschützte Geräte.",
+          "text": "Nicht mit reinem Sauerstoff belüften. Beim Absaugen nur explosionsgeschützte Geräte.",
           "ref": { "source": "r103003", "where": "Abschn. 4.2.4.5" },
           "when": [{ "question": "enter", "is": ["yes"] }]
         },
@@ -1540,7 +1540,7 @@
         {
           "topic": "during",
           "level": "required",
-          "text": "Hände vor dem Essen, Trinken und Rauchen reinigen; beim Hochdruckspülen Aerosole vermeiden.",
+          "text": "Hände vor dem Essen, Trinken und Rauchen reinigen. Beim Hochdruckspülen Aerosole vermeiden.",
           "ref": { "source": "r103003", "where": "Abschn. 4.5.4 und 4.5.5" }
         },
         {
@@ -1552,7 +1552,7 @@
         {
           "topic": "after",
           "level": "required",
-          "text": "Verschmutzte Arbeits- und Schutzkleidung getrennt von der Straßenkleidung aufbewahren; Waschgelegenheit mit warmem Wasser, auch mobil, bereitstellen.",
+          "text": "Verschmutzte Arbeits- und Schutzkleidung getrennt von der Straßenkleidung aufbewahren. Waschgelegenheit mit warmem Wasser, auch mobil, bereitstellen.",
           "ref": { "source": "r103003", "where": "Abschn. 4.5.1 und 4.5.3" }
         },
         {
@@ -1576,7 +1576,7 @@
       "label": "Kältekreis von Wärmepumpen und Klimageräten",
       "note": "auch brennbare Kältemittel wie R290",
       "aliases": ["Kältemittel", "Kältekreis", "Wärmepumpe", "Klimaanlage", "Split", "R290", "Propan-Wärmepumpe", "R32", "Sachkunde", "Kältemittelschein", "Ex-Bereich"],
-      "todo": "TODO: Inhalt fehlt – DGUV Regel 100-500 Kap. 2.35, TRBS 1112 Teil 1 und ChemKlimaschutzV im Original auswerten (Schutzausrüstung gegen Kälte und Spritzer, Erstickungsgefahr, Löten am Kältekreis).",
+      "todo": "TODO: Inhalt fehlt. DGUV Regel 100-500 Kap. 2.35, TRBS 1112 Teil 1 und ChemKlimaschutzV im Original auswerten (Schutzausrüstung gegen Kälte und Spritzer, Erstickungsgefahr, Löten am Kältekreis).",
       "rules": [
         {
           "topic": "info",
@@ -1593,7 +1593,7 @@
         {
           "topic": "permit",
           "level": "required",
-          "text": "Bei brennbaren Kältemitteln die Gefährdungsbeurteilung anpassen, Betriebsanweisungen erstellen und aushändigen; nur geeignete Beschäftigte mit ausreichender Sachkunde einsetzen.",
+          "text": "Bei brennbaren Kältemitteln die Gefährdungsbeurteilung anpassen, Betriebsanweisungen erstellen und aushändigen. Nur geeignete Beschäftigte mit ausreichender Sachkunde einsetzen.",
           "ref": { "source": "shkKaelte", "where": "S. 1, Unternehmerpflichten" }
         },
         {
@@ -1605,13 +1605,13 @@
         {
           "topic": "before",
           "level": "recommended",
-          "text": "Bei Arbeiten am Kältekreis mit brennbarem Kältemittel mit explosionsfähiger Atmosphäre rechnen: Ex-Bereich festlegen und mit Schildern oder Absperrung kennzeichnen; Ort, Beginn, Dauer und Maßnahmen in einer Arbeitsanweisung festhalten.",
+          "text": "Bei Arbeiten am Kältekreis mit brennbarem Kältemittel mit explosionsfähiger Atmosphäre rechnen: Ex-Bereich festlegen und mit Schildern oder Absperrung kennzeichnen. Ort, Beginn, Dauer und Maßnahmen in einer Arbeitsanweisung festhalten.",
           "ref": { "source": "shkKaelte", "where": "S. 2, Vorsichtsmaßnahmen gegen Explosionen" }
         },
         {
           "topic": "before",
           "level": "required",
-          "text": "Im Arbeitsbereich keine brennbaren Materialien und keine Zündquellen; funkenbildende Werkzeuge nur außerhalb einsetzen.",
+          "text": "Im Arbeitsbereich keine brennbaren Materialien und keine Zündquellen. Funkenbildende Werkzeuge nur außerhalb einsetzen.",
           "ref": { "source": "shkKaelte", "where": "S. 2, Maßnahmen gegen Brände" }
         },
         {
@@ -1629,7 +1629,7 @@
         {
           "topic": "during",
           "level": "required",
-          "text": "Handwerkzeug und Arbeitskleidung dürfen keine Zündquelle sein; am Kältekreis und in den Schutzbereichen des Herstellers nur geeignetes Werkzeug, z. B. eine passende Absaugstation.",
+          "text": "Handwerkzeug und Arbeitskleidung dürfen keine Zündquelle sein. Am Kältekreis und in den Schutzbereichen des Herstellers nur geeignetes Werkzeug, z. B. eine passende Absaugstation.",
           "ref": { "source": "shkKaelte", "where": "S. 2, Werkzeug" }
         },
         {
@@ -1646,7 +1646,7 @@
       "label": "Druck- und Dichtheitsprüfungen",
       "note": "mit Druckluft, Inertgas oder Wasser",
       "aliases": ["Druckprüfung", "Dichtheitsprüfung", "Belastungsprüfung", "Druckluft", "Stickstoff", "Abdrücken"],
-      "todo": "TODO: Inhalt fehlt – Arbeitsschutz bei Belastungs- und Dichtheitsprüfungen mit Druckluft, Inertgas oder Wasser; bitte Quelle benennen (z. B. Merkblatt des Fachverbands oder DVGW-Regel)."
+      "todo": "TODO: Inhalt fehlt. Arbeitsschutz bei Belastungs- und Dichtheitsprüfungen mit Druckluft, Inertgas oder Wasser. Bitte Quelle benennen (z. B. Merkblatt des Fachverbands oder DVGW-Regel)."
     }
   ],
   "basics": [
@@ -1661,7 +1661,7 @@
         },
         {
           "level": "required",
-          "text": "Bei veränderten betrieblichen Verhältnissen überprüfen; Ergebnis, Maßnahmen und Überprüfung dokumentieren.",
+          "text": "Bei veränderten betrieblichen Verhältnissen überprüfen. Ergebnis, Maßnahmen und Überprüfung dokumentieren.",
           "ref": { "source": "v1", "where": "§ 3 Abs. 2 und 3" }
         }
       ]
@@ -1682,7 +1682,7 @@
         },
         {
           "level": "required",
-          "text": "Jugendliche vor Beginn und bei wesentlichen Änderungen unterweisen, vor der ersten Arbeit an Maschinen oder gefährlichen Arbeitsstellen besonders; Wiederholung mindestens halbjährlich.",
+          "text": "Jugendliche vor Beginn und bei wesentlichen Änderungen unterweisen, vor der ersten Arbeit an Maschinen oder gefährlichen Arbeitsstellen besonders. Wiederholung mindestens halbjährlich.",
           "ref": { "source": "jarbschg", "where": "§ 29 Abs. 1 und 2" }
         }
       ]
@@ -1725,7 +1725,7 @@
       "rules": [
         {
           "level": "required",
-          "text": "Ersthelfer: bei 2 bis 20 anwesenden Versicherten mindestens einer; bei mehr als 20 in Verwaltungs- und Handelsbetrieben 5 %, in sonstigen Betrieben 10 %.",
+          "text": "Ersthelfer: bei 2 bis 20 anwesenden Versicherten mindestens einer. Bei mehr als 20 in Verwaltungs- und Handelsbetrieben 5 %, in sonstigen Betrieben 10 %.",
           "ref": { "source": "v1", "where": "§ 26 Abs. 1" }
         },
         {
@@ -1740,7 +1740,7 @@
         },
         {
           "level": "required",
-          "text": "Jede Erste-Hilfe-Leistung dokumentieren und die Aufzeichnung fünf Jahre verfügbar halten; Notruf und Ersthelfer per Aushang bekannt machen.",
+          "text": "Jede Erste-Hilfe-Leistung dokumentieren und die Aufzeichnung fünf Jahre verfügbar halten. Notruf und Ersthelfer per Aushang bekannt machen.",
           "ref": { "source": "v1", "where": "§ 24 Abs. 5 und 6" }
         }
       ]
@@ -1751,7 +1751,7 @@
       "rules": [
         {
           "level": "required",
-          "text": "Schutzmaßnahmen unterstützen und Anweisungen befolgen; erkennbar gegen die Sicherheit gerichtete Weisungen müssen nicht befolgt werden.",
+          "text": "Schutzmaßnahmen unterstützen und Anweisungen befolgen. Erkennbar gegen die Sicherheit gerichtete Weisungen müssen nicht befolgt werden.",
           "ref": { "source": "v1", "where": "§ 15 Abs. 1" }
         },
         {
@@ -1767,7 +1767,7 @@
       "rules": [
         {
           "level": "required",
-          "text": "Einen Unfall anzeigen, wenn eine versicherte Person getötet wird oder mehr als drei Tage arbeitsunfähig ist; Frist drei Tage ab Kenntnis des Unfalls.",
+          "text": "Einen Unfall anzeigen, wenn eine versicherte Person getötet wird oder mehr als drei Tage arbeitsunfähig ist. Frist drei Tage ab Kenntnis des Unfalls.",
           "ref": { "source": "sgb7", "where": "§ 193 Abs. 1 und 4" }
         }
       ]

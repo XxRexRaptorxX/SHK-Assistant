@@ -90,8 +90,9 @@ const GEOMETRY = 'Geometrie'
 
 /**
  * Verwandte Formeln, ohne die Formel selbst und ohne Doppelte, in dieser Reihenfolge:
- * gleiche Skizze, dann Formeln, die eine Eingabe dieser Formel berechnen (gleiche Gruppe oder
- * Geometrie), dann Formeln derselben Gruppe, die ihr Ergebnis als Eingabe verwenden, zuletzt
+ * gleiche Form (z. B. Kreis und Kugel), gleiche Skizze, dann Formeln, die eine Eingabe dieser Formel berechnen (gleiche Gruppe oder
+ * Geometrie), dann Formeln derselben Gruppe (in der Geometrie: derselben Form), die ihr Ergebnis
+ * als Eingabe verwenden, zuletzt
  * Formeln derselben Gruppe mit mindestens zwei gemeinsamen Eingaben.
  */
 export function relatedFormulas(formula: FormulaEntry, entries: readonly FormulaEntry[], limit = 8): FormulaEntry[] {
@@ -102,14 +103,18 @@ export function relatedFormulas(formula: FormulaEntry, entries: readonly Formula
   const inputs = new Set(formula.variables.map(quantityOf).filter(specific))
   const result = formula.result ? quantityOf(formula.result) : undefined
   const sameGroup = (entry: FormulaEntry) => entry.category === formula.category
+  // In der Geometrie nur dieselbe Form, sonst hinge z. B. „Kreisdurchmesser aus Fläche“ an jeder Flächenformel
+  const usesResult = (entry: FormulaEntry) =>
+    formula.category === GEOMETRY ? formula.shape !== undefined && entry.shape === formula.shape : sameGroup(entry)
   const candidates = [
+    ...(formula.shape ? others.filter((entry) => entry.shape === formula.shape) : []),
     ...(formula.figure ? others.filter((entry) => entry.figure === formula.figure) : []),
     ...others.filter(
       (entry) =>
         (sameGroup(entry) || entry.category === GEOMETRY) && entry.result && inputs.has(quantityOf(entry.result)),
     ),
     ...(result && specific(result)
-      ? others.filter((entry) => sameGroup(entry) && entry.variables.some((v) => quantityOf(v) === result))
+      ? others.filter((entry) => usesResult(entry) && entry.variables.some((v) => quantityOf(v) === result))
       : []),
     // Geschwister: gleiche Gruppe, mindestens zwei gemeinsame Eingaben
     ...others.filter(

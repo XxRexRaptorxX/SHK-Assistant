@@ -164,8 +164,12 @@
   stroke: var(--muted);
   stroke-width: 1.25;
 }
+/* gestrichelt: verdeckte Kanten. Strichpunkt: Symmetrie- und Mittellinien (DIN ISO 128) */
 .figure-art .dash {
   stroke-dasharray: 5 4;
+}
+.figure-art .dash-dot {
+  stroke-dasharray: 10 2.5 1.5 2.5;
 }
 .figure-art .dim-head {
   fill: var(--muted);

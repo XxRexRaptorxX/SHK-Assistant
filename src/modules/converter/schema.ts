@@ -2,16 +2,17 @@ import { z } from 'zod'
 // Wird auch von vite.config.ts geladen: Importe mit Dateiendung .ts.
 import { defineCollection, defineEntrySchema } from '../../content/schema/base.ts'
 import { math } from '../../lib/math.ts'
+import { FORMULA_ID_PREFIX } from '../formulas/constants.ts'
 import { TOOL_ID_PREFIX } from '../tools/constants.ts'
 import { isPendingUnit } from '../units/registry.ts'
-import { CONVERTER_ID_PREFIX, FRACTION_DENOMINATORS, NUMERAL_SYSTEMS, RATIO_FORMS } from './constants.ts'
+import { CONVERTER_ID_PREFIX, FRACTION_DENOMINATORS, NUMERAL_SYSTEMS, RATIO_FORMS, SLOPE_FORMS } from './constants.ts'
 
 /**
  * Arten von Umrechnern:
  * - units: Einheiten derselben Größe über mathjs (Druck, Länge …)
  * - factors: Richtwert-Faktoren aus dem Inhalt (z. B. Holzmaße), bewusst ohne mathjs,
  *   weil es keine festen Einheiten-Verhältnisse sind
- * - slope: Steigung in %, ‰, Grad und 1:x
+ * - slope: Steigung in %, ‰, Grad, 1:x, Dezimalzahl und Bruch
  * - ratio: Prozent, Promille, Dezimalzahl und Bruch
  * - fractions: ein Bruch in verschiedenen Nennern (Halbe bis Hundertstel)
  * - numeral: ganze Zahlen in Dual-, Ternär-, Oktal-, Dezimal-, Duodezimal- und Hexadezimalsystem
@@ -64,7 +65,7 @@ export const converterEntrySchema = defineEntrySchema({
   /** kind "units"/"factors": kleinster erlaubter Eingabewert, z. B. 0 (keine negativen Werte) */
   min: z.number().optional(),
   /**
-   * Unübliche Einheiten (units), Größen (factors), Formen (ratio), Nenner (fractions) bzw. Systeme (numeral), die bei der Einstellung
+   * Unübliche Einheiten (units), Größen (factors), Formen (slope, ratio), Nenner (fractions) bzw. Systeme (numeral), die bei der Einstellung
    * „Unübliche Einheiten ausblenden“ wegfallen
    */
   rare: z.array(z.string().trim().min(1)).default([]),
@@ -73,7 +74,12 @@ export const converterEntrySchema = defineEntrySchema({
   /** kind "table": Spaltenüberschriften und Zeilen (Text je Zelle) */
   columns: z.array(z.string().trim().min(1)).default([]),
   rows: z.array(z.array(z.string())).default([]),
-  /** Verwandte Tools, unten auf der Seite verlinkt, z. B. ["tool.oelduese"] */
+  /**
+   * Verwandte Umrechner, Formeln und Tools, unten auf der Seite verlinkt, z. B. ["tool.oelduese"].
+   * Sie stehen vor denen, die die Seite selbst über das Lexikon findet (siehe relatedLinks.ts).
+   */
+  converters: z.array(z.string().startsWith(`${CONVERTER_ID_PREFIX}.`)).default([]),
+  formulas: z.array(z.string().startsWith(`${FORMULA_ID_PREFIX}.`)).default([]),
   tools: z.array(z.string().startsWith(`${TOOL_ID_PREFIX}.`)).default([]),
 })
 
@@ -146,6 +152,8 @@ function selectableKeys(entry: ConverterEntry): readonly string[] {
       return entry.units
     case 'factors':
       return entry.factors.map((factor) => factor.key)
+    case 'slope':
+      return SLOPE_FORMS
     case 'ratio':
       return RATIO_FORMS
     case 'fractions':
@@ -184,7 +192,15 @@ function checkNames(entry: ConverterEntry): string[] {
 
 /** Prüft je nach Art die passenden Felder; nicht benutzte Felder müssen leer sein. */
 export function checkConverter(entry: ConverterEntry): string[] {
-  return [...checkKind(entry), ...checkRare(entry), ...checkNames(entry)]
+  return [...checkKind(entry), ...checkRare(entry), ...checkNames(entry), ...checkLinks(entry)]
+}
+
+/** Verweise ohne Dubletten und nicht auf sich selbst */
+function checkLinks(entry: ConverterEntry): string[] {
+  return (['converters', 'formulas', 'tools'] as const).flatMap((field) => [
+    ...(new Set(entry[field]).size !== entry[field].length ? [`${field}: id doppelt aufgeführt`] : []),
+    ...(entry[field].includes(entry.id) ? [`${field}: verweist auf sich selbst`] : []),
+  ])
 }
 
 function checkKind(entry: ConverterEntry): string[] {
@@ -218,6 +234,6 @@ export const converterCollection = defineCollection({
   idPrefix: CONVERTER_ID_PREFIX,
   schema: converterEntrySchema,
   check: checkConverter,
-  // Der Build prüft, dass die verlinkten Tools existieren
-  references: (entry) => entry.tools,
+  // Der Build prüft, dass die verlinkten Umrechner, Formeln und Tools existieren
+  references: (entry) => [...entry.converters, ...entry.formulas, ...entry.tools],
 })

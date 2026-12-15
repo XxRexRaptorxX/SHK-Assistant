@@ -1,0 +1,24 @@
+{
+  "id": "lexicon.centipoise",
+  "visibility": "public",
+  "status": "verified",
+  "source": "Eigene Kurzbeschreibung; Umrechnung aus dem Umrechner „Dynamische Viskosität“; Wikipedia „Poise“, https://de.wikipedia.org/wiki/Poise",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-10",
+  "term": "Centipoise",
+  "synonyms": [
+    "cP"
+  ],
+  "categories": [
+    "einheiten"
+  ],
+  "tags": ["allgemein"],
+  "definition": "**Centipoise** (cP) ist der hundertste Teil eines Poise und eine Einheit für die dynamische Viskosität. 1 cP = 1 mPa·s.",
+  "related": [
+    "lexicon.poise",
+    "lexicon.viskositaet"
+  ],
+  "converters": [
+    "converter.viskositaet-dynamisch"
+  ]
+}

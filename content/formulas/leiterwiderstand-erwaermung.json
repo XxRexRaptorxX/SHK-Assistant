@@ -6,10 +6,10 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Leiterwiderstand nach Erwärmung",
-  "description": "Berechnet den Widerstand eines Leiters nach Erwärmung aus dem Widerstand bei 20 °C, dem Temperaturbeiwert und der Temperaturdifferenz gegenüber 20 °C.\n\nBei Metallen steigt der Widerstand mit der Temperatur.\n\n**Wichtig:** Der Temperaturbeiwert hängt vom Leiterwerkstoff ab.\n\n**Praxis:** Widerstand warmer Leitungen und Wicklungen, z. B. von Motorwicklungen oder Heizleitern; Grundlagenrechnung in der Elektrotechnik.",
+  "description": "Berechnet den Widerstand eines Leiters nach Erwärmung aus dem Widerstand bei 20 °C, dem Temperaturbeiwert und der Temperaturdifferenz gegenüber 20 °C.\n\nBei Metallen steigt der Widerstand mit der Temperatur.\n\n**Wichtig:** Der Temperaturbeiwert hängt vom Leiterwerkstoff ab.\n\n**Praxis:** Widerstand warmer Leitungen und Wicklungen, z. B. von Motorwicklungen oder Heizleitern. Grundlagenrechnung in der Elektrotechnik.",
   "explanation": {
-    "working": "In Metallen behindern die Schwingungen der Atome den Elektronenfluss umso mehr, je wärmer der Leiter ist. Der Temperaturbeiwert α gibt an, um welchen Bruchteil des Werts bei 20 °C der Widerstand je Kelvin zunimmt:\n\n1. Relative Zunahme: α · ΔT (z. B. 0,2 bedeutet 20 % mehr).\n2. Zum Ausgangswert 1 addieren: 1 + α · ΔT.\n3. Mit dem Widerstand bei 20 °C multiplizieren: R_θ = R_20 · (1 + α · ΔT).\n\nDie Formel ist eine lineare Näherung; der tatsächliche Verlauf ist nicht ganz gerade.",
-    "meaning": "R_θ ist der Widerstand des erwärmten Leiters. Er zeigt, dass Wicklungen und Heizleiter im Betrieb einen höheren Widerstand haben als kalt gemessen; das ist beim Vergleich von Messwerten zu berücksichtigen. Temperaturfühler mit Metallwiderständen nutzen genau diesen Effekt zur Messung."
+    "working": "In Metallen behindern die Schwingungen der Atome den Elektronenfluss umso mehr, je wärmer der Leiter ist. Der Temperaturbeiwert α gibt an, um welchen Bruchteil des Werts bei 20 °C der Widerstand je Kelvin zunimmt:\n\n1. Relative Zunahme: α · ΔT (z. B. 0,2 bedeutet 20 % mehr).\n2. Zum Ausgangswert 1 addieren: 1 + α · ΔT.\n3. Mit dem Widerstand bei 20 °C multiplizieren: R_θ = R_20 · (1 + α · ΔT).\n\nDie Formel ist eine lineare Näherung. Der tatsächliche Verlauf ist nicht ganz gerade.",
+    "meaning": "R_θ ist der Widerstand des erwärmten Leiters. Er zeigt, dass Wicklungen und Heizleiter im Betrieb einen höheren Widerstand haben als kalt gemessen. Das ist beim Vergleich von Messwerten zu berücksichtigen. Temperaturfühler mit Metallwiderständen nutzen genau diesen Effekt zur Messung."
   },
   "category": "Elektrotechnik",
   "subcategory": "Ohmsches Gesetz und Widerstand",

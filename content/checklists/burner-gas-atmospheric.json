@@ -6,7 +6,7 @@
   "verifiedBy": "",
   "verifiedAt": "",
   "title": "Gasbrenner (atmosphärisch)",
-  "description": "Raumluftabhängiges Gasgerät ohne Gebläse, mit Strömungssicherung und Abgasüberwachung. Arbeitsschritte nach dem Beispiel Viessmann Vitopend 100 Typ WH1; für andere Geräte gelten die Angaben des jeweiligen Herstellers.",
+  "description": "Raumluftabhängiges Gasgerät ohne Gebläse, mit Strömungssicherung und Abgasüberwachung. Arbeitsschritte nach dem Beispiel Viessmann Vitopend 100 Typ WH1. Für andere Geräte gelten die Angaben des jeweiligen Herstellers.",
   "category": "Wartung Brenner",
   "tools": ["tool.abgaswerte", "tool.feuerungsautomat-startablauf", "tool.kalk-leistungsminderung", "tool.heizraum", "tool.wartungsintervalle"],
   "sections": [
@@ -16,22 +16,22 @@
         {
           "id": "gas-rest-pressure-measured",
           "text": "Gasruhedruck gemessen",
-          "note": "Manometer am Messstutzen des Gaskombireglers; laut Viessmann max. 25 mbar"
+          "note": "Manometer am Messstutzen des Gaskombireglers. Laut Viessmann max. 25 mbar"
         },
         {
           "id": "gas-connection-pressure-measured",
           "text": "Gasanschlussdruck gemessen",
-          "note": "Fließdruck im Betrieb; laut Viessmann 17,4 bis 25 mbar, darunter nicht in Betrieb nehmen, darüber Gasdruckregler vorschalten, jeweils Gasversorger informieren"
+          "note": "Fließdruck im Betrieb. Laut Viessmann 17,4 bis 25 mbar, darunter nicht in Betrieb nehmen, darüber Gasdruckregler vorschalten, jeweils Gasversorger informieren"
         },
         {
           "id": "nozzle-pressure-measured",
           "text": "Düsendruck gemessen",
-          "note": "bei oberer und unterer Nennwärmeleistung; Sollwerte laut Herstellertabelle"
+          "note": "bei oberer und unterer Nennwärmeleistung. Sollwerte laut Herstellertabelle"
         },
         {
           "id": "exhaust-measured-before",
           "text": "Abgasmessung durchgeführt",
-          "note": "mindestens CO; laut Viessmann vor und nach Arbeiten am Gasgerät vorgeschrieben"
+          "note": "mindestens CO. Laut Viessmann vor und nach Arbeiten am Gasgerät vorgeschrieben"
         },
         {
           "id": "power-off",
@@ -75,27 +75,27 @@
         {
           "id": "ignition-electrode-checked",
           "text": "Zündelektrode geprüft und eingestellt, ggf. gereinigt oder getauscht",
-          "note": "mit kleiner Bürste oder Schleifpapier reinigen; Abstände laut Herstellerangabe"
+          "note": "mit kleiner Bürste oder Schleifpapier reinigen. Abstände laut Herstellerangabe"
         },
         {
           "id": "ionisation-electrode-checked",
           "text": "Ionisationselektrode geprüft und eingestellt, ggf. gereinigt oder getauscht",
-          "note": "mit kleiner Bürste oder Schleifpapier reinigen; Abstände laut Herstellerangabe"
+          "note": "mit kleiner Bürste oder Schleifpapier reinigen. Abstände laut Herstellerangabe"
         },
         {
           "id": "plate-heat-exchanger-checked",
           "text": "Plattenwärmetauscher geprüft, ggf. getauscht",
-          "note": "nur bei Kombiwasserheizer; Anschlüsse auf Verkalkung prüfen, neue Dichtungen einfetten"
+          "note": "nur bei Kombiwasserheizer. Anschlüsse auf Verkalkung prüfen, neue Dichtungen einfetten"
         },
         {
           "id": "flow-limiter-checked",
           "text": "Durchflussmengenbegrenzer geprüft, ggf. getauscht",
-          "note": "nur bei Kombiwasserheizer; bei Verkalkung oder Beschädigung Anschlussnippel tauschen"
+          "note": "nur bei Kombiwasserheizer. Bei Verkalkung oder Beschädigung Anschlussnippel tauschen"
         },
         {
           "id": "water-switch-strainer-cleaned",
           "text": "Wassersieb des Wasserschalters gereinigt",
-          "note": "nur bei Kombiwasserheizer; Dichtung mit Armaturenfett einfetten"
+          "note": "nur bei Kombiwasserheizer. Dichtung mit Armaturenfett einfetten"
         },
         {
           "id": "expansion-vessel-checked",
@@ -146,12 +146,12 @@
         {
           "id": "ionisation-current-measured",
           "text": "Ionisationsstrom gemessen",
-          "note": "bei oberer Nennwärmeleistung; laut Viessmann mind. 4 µA, sonst Elektrodenabstand und Netzanschluss prüfen"
+          "note": "bei oberer Nennwärmeleistung. Laut Viessmann mind. 4 µA, sonst Elektrodenabstand und Netzanschluss prüfen"
         },
         {
           "id": "exhaust-measured",
           "text": "Abgasmessung durchgeführt",
-          "note": "mindestens CO; laut Viessmann vor und nach Arbeiten am Gasgerät vorgeschrieben"
+          "note": "mindestens CO. Laut Viessmann vor und nach Arbeiten am Gasgerät vorgeschrieben"
         },
         {
           "id": "casing-refitted",
@@ -160,7 +160,7 @@
         {
           "id": "flue-gas-monitor-tested",
           "text": "Abgasüberwachung geprüft",
-          "note": "bei max. Heizleistung mit montierter Verkleidung und abgedecktem Abgasanschluss der Strömungssicherung; laut Viessmann Abschaltung nach spätestens ca. 2 Minuten"
+          "note": "bei max. Heizleistung mit montierter Verkleidung und abgedecktem Abgasanschluss der Strömungssicherung. Laut Viessmann Abschaltung nach spätestens ca. 2 Minuten"
         }
       ]
     }

@@ -24,5 +24,9 @@
   "formulas": [
     "formula.hydraulik.pumpe-foerderhoehe",
     "formula.hydraulik.pumpe-affinitaet-foerderhoehe"
+  ],
+  "converters": [
+    "converter.laenge",
+    "converter.druck"
   ]
 }

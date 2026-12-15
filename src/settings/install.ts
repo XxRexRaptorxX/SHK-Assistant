@@ -76,3 +76,48 @@ export function detectPlatform(userAgent: string, maxTouchPoints = 0): Platform 
   if (/Android/.test(userAgent)) return 'android'
   return 'desktop'
 }
+
+export type Browser = 'safari' | 'chrome' | 'edge' | 'firefox' | 'samsung' | 'other'
+
+/**
+ * Browser aus der Kennung. Reihenfolge wichtig: Edge, Samsung Internet und Opera nennen auch „Chrome“,
+ * fast alle nennen „Safari“. Browser, die sich als Chrome ausgeben (z. B. Brave), gelten als Chrome.
+ */
+export function detectBrowser(userAgent: string): Browser {
+  if (/SamsungBrowser/.test(userAgent)) return 'samsung'
+  if (/Edg(e|A|iOS)?\//.test(userAgent)) return 'edge'
+  if (/OPR\/|OPiOS|Opera|YaBrowser|Vivaldi/.test(userAgent)) return 'other'
+  if (/Firefox|FxiOS/.test(userAgent)) return 'firefox'
+  if (/Chrome|CriOS/.test(userAgent)) return 'chrome'
+  if (/Safari/.test(userAgent)) return 'safari'
+  return 'other'
+}
+
+/** Anleitung je Gerät und Browser */
+export type GuideId =
+  | 'ios-safari'
+  | 'ios-chrome'
+  | 'ios-other'
+  | 'android-chrome'
+  | 'android-samsung'
+  | 'android-firefox'
+  | 'android-other'
+  | 'desktop-chrome'
+  | 'desktop-edge'
+  | 'desktop-safari'
+  | 'desktop-other'
+
+/** Passende Anleitung für Gerät und Browser; Unbekanntes bekommt die allgemeine Anleitung des Geräts */
+export function detectGuide(userAgent: string, maxTouchPoints = 0): GuideId {
+  const platform = detectPlatform(userAgent, maxTouchPoints)
+  const browser = detectBrowser(userAgent)
+  if (platform === 'ios') return browser === 'safari' ? 'ios-safari' : browser === 'chrome' ? 'ios-chrome' : 'ios-other'
+  if (platform === 'android') {
+    if (browser === 'chrome' || browser === 'samsung' || browser === 'firefox') return `android-${browser}`
+    return 'android-other'
+  }
+  if (browser === 'chrome' || browser === 'edge') return `desktop-${browser}`
+  // Safari auf dem Mac; Safari unter Windows gibt es nicht mehr
+  if (browser === 'safari' && /Macintosh/.test(userAgent)) return 'desktop-safari'
+  return 'desktop-other'
+}

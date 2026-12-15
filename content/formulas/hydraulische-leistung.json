@@ -6,10 +6,10 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Hydraulische Leistung",
-  "description": "Berechnet die hydraulische Leistung, die eine Pumpe an das Wasser abgibt, aus Druckerhöhung und Volumenstrom.\n\n**Wichtig:** Das ist die Nutzleistung ohne Verluste; die aufgenommene Leistung ist wegen des Wirkungsgrads höher (siehe „Antriebsleistung einer Pumpe“).\n\n**Praxis:** Pumpenauslegung in Heizungs-, Trinkwasser- und Kühlanlagen und Bewertung von Pumpen im Betriebspunkt.",
+  "description": "Berechnet die hydraulische Leistung, die eine Pumpe an das Wasser abgibt, aus Druckerhöhung und Volumenstrom.\n\n**Wichtig:** Das ist die Nutzleistung ohne Verluste. Die aufgenommene Leistung ist wegen des Wirkungsgrads höher (siehe „Antriebsleistung einer Pumpe“).\n\n**Praxis:** Pumpenauslegung in Heizungs-, Trinkwasser- und Kühlanlagen und Bewertung von Pumpen im Betriebspunkt.",
   "explanation": {
-    "working": "Leistung ist Arbeit pro Zeit. Eine Pumpe schiebt ein Volumen gegen den Druckunterschied Δp; die Arbeit dafür ist Druck mal Volumen (Pa · m³ = N/m² · m³ = N · m = J). Pro Zeit gerechnet wird aus dem Volumen der Volumenstrom:\n\n1. Einheiten angleichen: Δp in Pa (1 bar = 100 000 Pa), V̇ in m³/s (m³/h durch 3600). Die App rechnet das selbst um.\n2. Multiplizieren: P_hyd = Δp · V̇ (Pa · m³/s = J/s = W).",
-    "meaning": "P_hyd ist die Leistung, die tatsächlich als Druckerhöhung im Wasser ankommt (Nutzleistung). Die vom Motor aufgenommene Leistung ist wegen der Verluste in Pumpe und Motor größer; das Verhältnis beider ist der Wirkungsgrad (siehe „Antriebsleistung einer Pumpe“)."
+    "working": "Leistung ist Arbeit pro Zeit. Eine Pumpe schiebt ein Volumen gegen den Druckunterschied Δp. Die Arbeit dafür ist Druck mal Volumen (Pa · m³ = N/m² · m³ = N · m = J). Pro Zeit gerechnet wird aus dem Volumen der Volumenstrom:\n\n1. Einheiten angleichen: Δp in Pa (1 bar = 100 000 Pa), V̇ in m³/s (m³/h durch 3600). Die App rechnet das selbst um.\n2. Multiplizieren: P_hyd = Δp · V̇ (Pa · m³/s = J/s = W).",
+    "meaning": "P_hyd ist die Leistung, die tatsächlich als Druckerhöhung im Wasser ankommt (Nutzleistung). Die vom Motor aufgenommene Leistung ist wegen der Verluste in Pumpe und Motor größer. Das Verhältnis beider ist der Wirkungsgrad (siehe „Antriebsleistung einer Pumpe“)."
   },
   "category": "Hydraulik",
   "subcategory": "Pumpen",

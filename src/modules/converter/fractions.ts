@@ -1,5 +1,5 @@
 import { FRACTION_DENOMINATORS } from './constants'
-import { formatFractionParts } from './ratio'
+import { formatFractionParts, type Fraction } from './ratio'
 
 // Brüche – ein Wert in verschiedenen Nennern (erweitert bzw. als nächster Bruch genähert).
 
@@ -21,9 +21,15 @@ export const DENOMINATOR_LABELS: Record<FractionDenominator, string> = {
   '100': 'Hundertstel',
 }
 
-/** Wert mit festem Nenner: genau, wenn er sich glatt erweitern lässt, sonst der nächste Bruch mit "≈" */
-export function inDenominator(value: number, denominator: number): string {
+/** Zähler mit festem Nenner: genau, wenn sich der Wert glatt erweitern lässt, sonst der nächste Bruch */
+export function toDenominator(value: number, denominator: number): Fraction {
   const numerator = Math.round(value * denominator)
   const exact = Math.abs(numerator / denominator - value) < 1e-9 * Math.max(1, Math.abs(value))
+  return { numerator, denominator, exact }
+}
+
+/** Wert mit festem Nenner als Text, Näherung mit "≈" */
+export function inDenominator(value: number, denominator: number): string {
+  const { numerator, exact } = toDenominator(value, denominator)
   return formatFractionParts(numerator, denominator, exact)
 }

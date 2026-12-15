@@ -16,11 +16,15 @@ function wordBefore(text: string, index: number): string {
   return text.slice(start, index).replace(/^[(„"'[]+/, '')
 }
 
-/** Satzende: Punkt, Leerzeichen, Großbuchstabe – nicht nach Abkürzung oder Aufzählungszahl („1. BImSchV“) */
+/**
+ * Satzende: Punkt, Leerzeichen, Großbuchstabe – nicht nach Abkürzung, abgekürztem Vornamen
+ * („K. Kulterer“) oder Aufzählungszahl („1. BImSchV“)
+ */
 function isSentenceEnd(text: string, index: number): boolean {
   if (text[index + 1] !== ' ' || !/[A-ZÄÖÜ]/.test(text[index + 2] ?? '')) return false
   const word = wordBefore(text, index)
   if (word === '' || ABBREVIATIONS.has(word.toLowerCase())) return false
+  if (/^\p{L}$/u.test(word)) return false
   if (/^\d{1,2}$/.test(word)) return false
   return true
 }

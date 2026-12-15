@@ -1,4 +1,5 @@
 import { useId, useState, type FormEvent } from 'react'
+import { OptionalTag } from '../../components/OptionalTag'
 import { primaryButton, secondaryButton } from '../../components/buttons'
 import { PencilIcon } from '../../components/icons'
 import { card, fieldBase } from '../../components/surfaces'
@@ -64,7 +65,7 @@ function DimensionInput({ field, value, onChange }: { field: DimensionField; val
     <>
       {field.label}
       {field.unit && <span className="font-normal"> in {field.unit}</span>}
-      {!field.required && <span className="font-normal text-muted"> (optional)</span>}
+      {!field.required && <OptionalTag />}
     </>
   )
   const textInput = (
@@ -237,8 +238,9 @@ function RadiatorForm({
         />
       ))}
 
-      <label htmlFor={`${id}-thermostat`} className="mt-3 block font-semibold">
-        Thermostat <span className="font-normal text-muted">(optional)</span>
+      <label htmlFor={`${id}-thermostat`} className="mt-3 flex items-baseline font-semibold">
+        Thermostat
+        <OptionalTag />
       </label>
       <select
         id={`${id}-thermostat`}
@@ -261,8 +263,9 @@ function RadiatorForm({
         <Counter id={`${id}-count`} label="Heizkörper" value={draft.count} min={1} max={MAX_RADIATORS} onChange={(count) => change({ count })} />
       </div>
 
-      <label htmlFor={`${id}-note`} className="mt-3 block font-semibold">
-        Notiz <span className="font-normal text-muted">(optional)</span>
+      <label htmlFor={`${id}-note`} className="mt-3 flex items-baseline font-semibold">
+        Notiz
+        <OptionalTag />
       </label>
       <input
         id={`${id}-note`}

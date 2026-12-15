@@ -9,7 +9,7 @@
   "description": "Berechnet die elektrische Leistung aus Spannung und Widerstand.\n\n**Wichtig:** Gilt für ohmsche Last (Gleichstrom oder Wechselstrom mit cos φ = 1).\n\n**Praxis:** Leistung eines Heizelements aus gemessenem Widerstand und Netzspannung abschätzen.",
   "explanation": {
     "working": "Die Formel verbindet P = U · I mit dem ohmschen Gesetz I = U / R. Setzt man den Strom ein:\n\nP = U · (U / R) = U² / R\n\n1. Spannung quadrieren: U².\n2. Durch den Widerstand teilen (V² / Ω = V · A = W).\n\nDie Spannung geht im Quadrat ein: Ein Heizelement an halber Spannung bringt nur ein Viertel der Leistung.",
-    "meaning": "P ist die Leistung, die ein ohmscher Widerstand an dieser Spannung aufnimmt und in Wärme umsetzt. Der Widerstand metallischer Heizleiter steigt mit der Temperatur; mit dem kalt gemessenen Widerstand gerechnet ist die Leistung im Betrieb deshalb kleiner als berechnet."
+    "meaning": "P ist die Leistung, die ein ohmscher Widerstand an dieser Spannung aufnimmt und in Wärme umsetzt. Der Widerstand metallischer Heizleiter steigt mit der Temperatur. Mit dem kalt gemessenen Widerstand gerechnet ist die Leistung im Betrieb deshalb kleiner als berechnet."
   },
   "category": "Elektrotechnik",
   "subcategory": "Leistung und Arbeit",
@@ -55,7 +55,7 @@
       "description": "Berechnet den Widerstand eines ohmschen Verbrauchers aus Nennleistung und Spannung.\n\n**Wichtig:** Gilt für ohmsche Last.\n\n**Praxis:** Heizstab oder Heizpatrone mit dem Messgerät prüfen: Sollwiderstand berechnen und mit dem gemessenen Wert vergleichen.",
       "explanation": {
         "working": "Ausgangspunkt ist P = U² / R. Beide Seiten mal R und durch P ergibt R = U² / P.\n\n1. Spannung quadrieren.\n2. Durch die Leistung teilen (V² / W = Ω).",
-        "meaning": "R ist der Widerstand, den ein Heizelement im Betrieb haben muss, um an dieser Spannung die angegebene Leistung abzugeben. Ein Vergleich mit einem gemessenen Wert zeigt, ob das Element in Ordnung ist; kalt gemessen ist der Widerstand metallischer Heizleiter kleiner."
+        "meaning": "R ist der Widerstand, den ein Heizelement im Betrieb haben muss, um an dieser Spannung die angegebene Leistung abzugeben. Ein Vergleich mit einem gemessenen Wert zeigt, ob das Element in Ordnung ist. Kalt gemessen ist der Widerstand metallischer Heizleiter kleiner."
       }
     }
   ]

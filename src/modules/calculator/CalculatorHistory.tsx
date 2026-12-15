@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { secondaryButton } from '../../components/buttons'
-import { TrashIcon } from '../../components/icons'
+import { CalculatorIcon, TrashIcon } from '../../components/icons'
 import { formatResult } from './engine'
 import { expressionText, groupByDay, usesAngle, type HistoryEntry } from './history'
 
@@ -43,14 +43,20 @@ export function CalculatorHistory({ entries, onExpression, onResult, onClear, on
               type="button"
               onClick={() => setConfirming(true)}
               aria-label="Verlauf löschen"
-              className="inline-flex min-h-12 items-center gap-2 rounded-xl px-3 font-bold text-muted"
+              title="Verlauf löschen"
+              className="flex size-12 items-center justify-center rounded-xl text-[var(--fig-hot)]"
             >
-              <TrashIcon className="size-5" />
-              Löschen
+              <TrashIcon className="size-6" />
             </button>
           ))}
-        <button type="button" onClick={onClose} className={secondaryButton}>
-          Tasten
+        <button
+          type="button"
+          onClick={onClose}
+          aria-label="Zurück zum Tastenfeld"
+          title="Zurück zum Tastenfeld"
+          className={`${secondaryButton} px-3`}
+        >
+          <CalculatorIcon className="size-6" />
         </button>
       </header>
 

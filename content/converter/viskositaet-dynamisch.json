@@ -1,0 +1,32 @@
+{
+  "id": "converter.viskositaet-dynamisch",
+  "visibility": "public",
+  "status": "verified",
+  "source": "Einheiten und Umrechnung aus mathjs und content/units (Poise, Centipoise); Wikipedia „Viskosität“, https://de.wikipedia.org/wiki/Viskosit%C3%A4t",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-10",
+  "title": "Dynamische Viskosität",
+  "symbol": "η",
+  "category": "Hydraulik",
+  "description": "Die **dynamische Viskosität** ist der Widerstand eines Fluids gegen das Fließen. 1 cP entspricht genau 1 mPa·s.\n\nIn die kinematische Viskosität lässt sie sich nur mit der Dichte des Fluids bei derselben Temperatur umrechnen.",
+  "units": [
+    "mPa s",
+    "Pa s",
+    "centipoise",
+    "poise",
+    "lbf s/ft^2"
+  ],
+  "rare": [
+    "lbf s/ft^2"
+  ],
+  "names": {
+    "mPa s": "Millipascalsekunde",
+    "Pa s": "Pascalsekunde",
+    "centipoise": "Centipoise",
+    "poise": "Poise",
+    "lbf s/ft^2": "Pound-force-Sekunde pro Quadratfuß"
+  },
+  "from": "mPa s",
+  "to": "centipoise",
+  "min": 0
+}

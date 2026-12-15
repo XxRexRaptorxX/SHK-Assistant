@@ -11,7 +11,7 @@
     "HACK 20 – 90 kW (Anleitung 93526-001)"
   ],
   "controller": "ETAtouch",
-  "validity": "Die Regelung ETAtouch zeigt Klartextmeldungen ohne Codenummern. Die Bedienungsanleitung enthält keine Meldungsliste, nur einzelne Störungskapitel; „code“ ist hier eine Umschreibung, nicht der genaue Displaytext.",
+  "validity": "Die Regelung ETAtouch zeigt Klartextmeldungen ohne Codenummern. Die Bedienungsanleitung enthält keine Meldungsliste, nur einzelne Störungskapitel. „code“ ist hier eine Umschreibung, nicht der genaue Displaytext.",
   "documents": [
     {
       "title": "Bedienung Hackgutkessel 20 - 90 kW",
@@ -25,7 +25,7 @@
     {
       "code": "Brennstofftransport: zu hohe Stromaufnahme",
       "meaning": "Austrag- oder Stokerschnecke blockiert",
-      "behavior": "Regelung versucht 3-mal, die Blockierung durch Umkehren der Drehrichtung zu lösen; danach Glutabbrand und Betriebszustand „Störung“",
+      "behavior": "Regelung versucht 3-mal, die Blockierung durch Umkehren der Drehrichtung zu lösen. Danach Glutabbrand und Betriebszustand „Störung“",
       "causes": [
         {
           "text": "Einzelnes großes Holzstück oder Fremdkörper behindert die Austragschnecke"
@@ -41,7 +41,7 @@
     {
       "code": "Brennstofftransport: Überlast / Motorschutz",
       "meaning": "Antrieb der Austragschnecke überlastet, Motorschutz hat abgeschaltet",
-      "behavior": "Regelung versucht 3-mal, die Blockierung durch Umkehren der Drehrichtung zu lösen; danach Glutabbrand und Betriebszustand „Störung“",
+      "behavior": "Regelung versucht 3-mal, die Blockierung durch Umkehren der Drehrichtung zu lösen. Danach Glutabbrand und Betriebszustand „Störung“",
       "causes": [
         {
           "text": "Hackgut zu fein"

@@ -92,7 +92,7 @@
       "decimals": 2,
       "description": "Berechnet, wie warm der warme Stoff sein muss, damit sich beim Mischen mit dem kalten Stoff die gewünschte Mischtemperatur einstellt.\n\n**Wichtig:** Gilt für gleiche Stoffe ohne Wärmeverluste.\n\n**Praxis:** Nötige Speicher- oder Vorlauftemperatur für eine gewünschte Mischtemperatur abschätzen.",
       "explanation": {
-        "working": "Ausgangspunkt ist T_m = (m_k · T_k + m_w · T_w) / (m_k + m_w):\n\n1. Beide Seiten mal Gesamtmasse: T_m · (m_k + m_w) = m_k · T_k + m_w · T_w.\n2. Den kalten Anteil abziehen: m_w · T_w = T_m · (m_k + m_w) − m_k · T_k.\n3. Durch m_w teilen: T_w = (T_m · (m_k + m_w) − m_k · T_k) / m_w.\n\nAnschaulich: T_m · (m_k + m_w) steht für die Wärme der fertigen Mischung (bei gleichem Stoff ist Masse mal Temperatur ein Maß dafür); m_k · T_k bringt der kalte Anteil mit, den Rest muss der warme liefern.",
+        "working": "Ausgangspunkt ist T_m = (m_k · T_k + m_w · T_w) / (m_k + m_w):\n\n1. Beide Seiten mal Gesamtmasse: T_m · (m_k + m_w) = m_k · T_k + m_w · T_w.\n2. Den kalten Anteil abziehen: m_w · T_w = T_m · (m_k + m_w) − m_k · T_k.\n3. Durch m_w teilen: T_w = (T_m · (m_k + m_w) − m_k · T_k) / m_w.\n\nAnschaulich: T_m · (m_k + m_w) steht für die Wärme der fertigen Mischung (bei gleichem Stoff ist Masse mal Temperatur ein Maß dafür). M_k · T_k bringt der kalte Anteil mit, den Rest muss der warme liefern.",
         "meaning": "T_w ist die Temperatur, die der warme Anteil haben muss, damit nach dem Mischen die gewünschte Temperatur entsteht, z. B. die nötige Speichertemperatur für eine bestimmte Menge Mischwasser."
       }
     }

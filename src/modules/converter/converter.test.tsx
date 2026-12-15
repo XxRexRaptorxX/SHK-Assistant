@@ -15,6 +15,7 @@ import { parseFraction, toDecimal, toFraction } from './ratio'
 import { convertByFactors, FactorConverter } from './FactorConverter'
 import { checkConverter, type ConverterEntry, type ConverterFactor } from './schema'
 import { ratioToSlope, slopeToRatio } from './slope'
+import { SlopeConverter } from './SlopeConverter'
 import { normalizeForSearch } from '../../lib/text'
 import { TableView } from './TableView'
 import { convert, UnitConverter } from './UnitConverter'
@@ -48,6 +49,8 @@ const pressure: ConverterEntry = {
   names: { bar: 'Bar', mbar: 'Millibar', Pa: 'Pascal' },
   columns: [],
   rows: [],
+  converters: [],
+  formulas: [],
   tools: [],
 }
 
@@ -58,7 +61,7 @@ function shownResult(html: string): string {
   return `${value} ${unit}`
 }
 
-const blank = { units: [], factors: [], from: '', to: '', names: {}, columns: [], rows: [], tools: [] }
+const blank = { units: [], factors: [], from: '', to: '', names: {}, columns: [], rows: [], converters: [], formulas: [], tools: [] }
 
 /** Prüfung ohne die Namens-Vollständigkeit (für Tests, die andere Felder variieren) */
 const checkWithoutNames = (entry: ConverterEntry) => checkConverter(entry).filter((issue) => !issue.startsWith('names:'))
@@ -126,9 +129,42 @@ describe('Zusatzeinheiten', () => {
     expect(math.unit(491.67, 'degR').toNumber('degC')).toBeCloseTo(0)
     expect(math.unit(100, 'degC').toNumber('degR')).toBeCloseTo(671.67)
     expect(math.unit(1, 'Fussballfeld').toNumber('m^2')).toBeCloseTo(7140)
+    // BTU nach mathjs: International Table BTU = 1055,05585262 J
+    expect(convert(1, 'BTU/h', 'W')).toBeCloseTo(0.29307, 5)
+    expect(convert(12000, 'BTU/h', 'kW')).toBeCloseTo(3.5169, 4)
+    expect(convert(1, 'BTU', 'J')).toBeCloseTo(1055.05585262, 6)
     expect(math.unit(1, 'Olympiabecken').toNumber('l')).toBeCloseTo(2_500_000)
     expect(formatAnyUnit('degR')).toBe('°Ra')
     expect(formatAnyUnit('gradRe')).toBe('°Ré')
+  })
+
+  it('rechnet die Viskositäts-Einheiten um', () => {
+    ensureCustomUnits()
+    // dynamisch: 1 P = 0,1 Pa·s, 1 cP = 1 mPa·s
+    expect(math.unit(1, 'poise').toNumber('Pa s')).toBeCloseTo(0.1)
+    expect(math.unit(1, 'centipoise').toNumber('mPa s')).toBeCloseTo(1)
+    expect(math.unit(1, 'Pa s').toNumber('centipoise')).toBeCloseTo(1000)
+    expect(convert(250, 'centipoise', 'poise')).toBeCloseTo(2.5)
+    // kinematisch: 1 St = 1 cm²/s, 1 cSt = 1 mm²/s
+    expect(math.unit(1, 'stokes').toNumber('m^2/s')).toBeCloseTo(1e-4, 10)
+    expect(math.unit(1, 'centistokes').toNumber('mm^2/s')).toBeCloseTo(1)
+    expect(convert(1, 'm^2/s', 'centistokes')).toBeCloseTo(1_000_000)
+    expect(convert(1, 'ft^2/s', 'stokes')).toBeCloseTo(929.0304)
+    expect(['poise', 'centipoise', 'stokes', 'centistokes', 'mPa s'].map(formatAnyUnit)).toEqual(['P', 'cP', 'St', 'cSt', 'mPa·s'])
+  })
+
+  it('rechnet die Geschwindigkeits-Einheiten um', () => {
+    ensureCustomUnits()
+    // 1 kn = 1852 m/h, 1 fur/ftn = 201,168 m / 14 d
+    expect(convert(1, 'Knoten', 'km/h')).toBeCloseTo(1.852)
+    expect(convert(10, 'm/s', 'Knoten')).toBeCloseTo(19.4384, 3)
+    expect(convert(1, 'm/s', 'FurlongProFortnight')).toBeCloseTo(6012.8848, 3)
+    expect(convert(1, 'dm/s', 'cm/min')).toBeCloseTo(600)
+    expect(convert(1, 'm/h', 'mm/min')).toBeCloseTo(16.6667, 3)
+    expect(convert(6, 'dm/min', 'dm/h')).toBeCloseTo(360)
+    expect(convert(60, 'mi/h', 'km/h')).toBeCloseTo(96.56064)
+    expect(convert(1, 'm/s', 'ft/min')).toBeCloseTo(196.8504, 3)
+    expect(['Knoten', 'FurlongProFortnight'].map(formatAnyUnit)).toEqual(['kn', 'fur/ftn'])
   })
 
   it('überspringt Entwürfe ohne Definition', () => {
@@ -401,6 +437,36 @@ describe('Steigung', () => {
     expect(slopeToRatio(90, 'degree')).toBeUndefined()
     expect(slopeToRatio(0, 'oneTo')).toBeUndefined()
     expect(ratioToSlope(0, 'oneTo')).toBeUndefined()
+  })
+
+  it('rechnet Dezimalzahl und Bruch als Verhältnis Höhe/Länge', () => {
+    expect(ratioToSlope(slopeToRatio(0.02, 'decimal')!, 'percent')).toBeCloseTo(2)
+    expect(ratioToSlope(slopeToRatio(0.75, 'fraction')!, 'oneTo')).toBeCloseTo(4 / 3)
+  })
+
+  it('zeigt Dezimalzahl zuerst, Bruch zuletzt und blendet unübliche Formen aus', () => {
+    const rare = ['permille', 'fraction', 'decimal']
+    const all = renderToStaticMarkup(<SlopeConverter initialValue="2" rare={rare} hideRareUnits={false} />)
+    expect(all).toContain('Promille')
+    expect(all).toContain('Grad (°)')
+    expect(all).toContain('Verhältnis (1 : x)')
+    const results = all.slice(all.indexOf('<table'))
+    expect(results.indexOf('0,02')).toBeGreaterThan(-1)
+    expect(results.indexOf('0,02')).toBeLessThan(results.indexOf('Prozent'))
+    expect(results.indexOf('1/50')).toBeGreaterThan(results.indexOf('Verhältnis'))
+    const common = renderToStaticMarkup(<SlopeConverter initialValue="2" rare={rare} hideRareUnits />)
+    expect(common).not.toContain('Promille')
+    expect(common).not.toContain('Bruch')
+    expect(common).not.toContain('Dezimalzahl')
+  })
+
+  it('liest einen Bruch als Eingabe', () => {
+    const html = renderToStaticMarkup(<SlopeConverter initialValue="1/50" initialForm="fraction" />)
+    expect(html).toContain('1 : 50')
+  })
+
+  it('führt Promille, Bruch und Dezimalzahl im Inhalt als unüblich', () => {
+    expect(converterEntries.find((e) => e.id === 'converter.steigung')?.rare).toEqual(['permille', 'fraction', 'decimal'])
   })
 })
 
@@ -678,7 +744,8 @@ describe('Datenmenge, Leitfähigkeit und angloamerikanische Einheiten', () => {
 
   it('hat Formelzeichen für Rohrdimensionen, Steigung und Stückmaß', () => {
     const symbol = (slug: string) => converterEntries.find((e) => e.id === `converter.${slug}`)?.symbol
-    expect([symbol('rohrdimensionen'), symbol('steigung'), symbol('stueckmass')]).toEqual(['⌀', '∠', 'n'])
+    expect([symbol('rohrdimensionen'), symbol('steigung'), symbol('stueckmass')]).toEqual(['⌀', '𝑚', 'n'])
+    expect([symbol('prozent-dezimal-bruch'), symbol('brueche')]).toEqual(['x⁄y', 'a⁄b'])
   })
 })
 
@@ -732,6 +799,17 @@ describe('Brüche', () => {
     expect(html).toContain('Vierundsechzigstel')
     const hidden = renderToStaticMarkup(<FractionsConverter rare={['5', '100']} hideRareUnits />)
     expect(hidden).not.toContain('Fünftel')
+  })
+
+  it('zeigt jeden Bruch dahinter in Klammern mit Zähler über Nenner, unabhängig von der Bruch-Einstellung', () => {
+    const html = renderToStaticMarkup(<FractionsConverter initialValue="3/2" hideRareUnits={false} />)
+    expect(html).toContain('data-keep-fractions')
+    // 6/4 = 1 2/4 → in Klammern 1 und 2 über 4
+    expect(html).toMatch(/6\/4 = 1 2\/4<span aria-hidden="true" class="[^"]*ml-4[^"]*"><span[^>]*>\(<.*>1<.*>2<.*>4<.*>\)<\/span>/)
+    // Geht der Bruch glatt auf, stehen Zähler und Nenner ungekürzt da
+    expect(renderToStaticMarkup(<FractionsConverter initialValue="2" hideRareUnits={false} />)).toMatch(
+      /16\/8 = 2<span aria-hidden="true" class="[^"]*ml-4[^"]*"><span[^>]*>\(<.*>16<.*>8<.*>\)<\/span>/,
+    )
   })
 
   it('prüft die Felder beim Build', () => {

@@ -4,6 +4,7 @@ import type { BaseEntry } from '../content/schema/base'
 import { formatIsoDate } from '../lib/format'
 import { ContentPage } from './ContentPage'
 import { DraftBadge } from './DraftBadge'
+import { OptionalTag } from './OptionalTag'
 import { RichText } from './RichText'
 import { SourceInfo } from './SourceInfo'
 import { splitLinks } from '../lib/links'
@@ -123,6 +124,11 @@ describe('splitSources', () => {
       'Abgerufen am 28.10.2026.',
     ])
     expect(splitSources('z. B. Lüftung nach DIN 1946-6')).toEqual(['z. B. Lüftung nach DIN 1946-6'])
+    // Abgekürzte Vornamen trennen nicht
+    expect(splitSources('K. Kulterer, M. Penz: Leitfaden, 2022. Wikipedia „X“')).toEqual([
+      'K. Kulterer, M. Penz: Leitfaden, 2022.',
+      'Wikipedia „X“',
+    ])
     expect(splitSources('  ')).toEqual([])
   })
 })
@@ -176,5 +182,13 @@ describe('ContentPage', () => {
     )
     expect(html).not.toContain('Ungeprüft')
     expect(html).toContain('15.01.2026 (TS)')
+  })
+})
+
+describe('OptionalTag', () => {
+  it('zeigt nur das Wort „optional“, grau, kursiv, fett und rechtsbündig', () => {
+    expect(renderToStaticMarkup(<OptionalTag />)).toBe(
+      '<span class="ml-auto shrink-0 pl-2 text-sm font-bold italic text-muted">optional</span>',
+    )
   })
 })

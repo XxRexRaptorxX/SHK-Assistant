@@ -31,7 +31,7 @@
       "causes": [
         {
           "text": "Heißes Wasser wird ständig vom Zylinder abgezapft, sodass das System nicht mithalten kann",
-          "remedy": "Kein Handlungsbedarf; Weitere Nutzung einstellen und den täglichen Aufheizvorgang durchlaufen lassen"
+          "remedy": "Kein Handlungsbedarf. Weitere Nutzung einstellen und den täglichen Aufheizvorgang durchlaufen lassen"
         },
         {
           "text": "Luft in der Heizspirale",
@@ -39,7 +39,7 @@
         },
         {
           "text": "Der Sensor TW1 liest die falsche Temperatur aus",
-          "remedy": "Den Temperatursensor von der XCU- THH-Platine trennen und den gemessenen Wert auslesen; Sensor wenn nötig ersetzen"
+          "remedy": "Den Temperatursensor von der XCU- THH-Platine trennen und den gemessenen Wert auslesen. Sensor wenn nötig ersetzen"
         },
         {
           "text": "Warmwassersensor ist falsch platziert oder hat sich vom Zylinder gelöst",
@@ -64,7 +64,7 @@
         },
         {
           "text": "Defekte EMS-Bus-Verkabelung",
-          "remedy": "Erweiterungsmodule vom EMS-Bus trennen und das System neu starten; Überprüfen, ob die Fehlerursache im Modul oder im Kabel zu finden ist"
+          "remedy": "Erweiterungsmodule vom EMS-Bus trennen und das System neu starten. Überprüfen, ob die Fehlerursache im Modul oder im Kabel zu finden ist"
         }
       ],
       "remedies": [],
@@ -82,11 +82,11 @@
         },
         {
           "text": "Im Ausdehnungsgefäß herrscht kein Vorfülldruck mehr",
-          "remedy": "Ein Ausdehnungsgefäß ist nicht vollständig diffusionsdicht und kann über einen gewissen Zeitraum kleinere Mengen an Druck verlieren; Eine geringe Menge Wasser aus dem Heizsystem ablassen und den Vorfülldruck am Ausdehnungsgefäß messen; Ein Druckverlust kleiner als 2% im Monat wird nicht von der Garantie abgedeckt; Definierten Vorfülldruck im Expansionsgefäß herstellen; Das System dann wiederauffüllen und entlüften"
+          "remedy": "Ein Ausdehnungsgefäß ist nicht vollständig diffusionsdicht und kann über einen gewissen Zeitraum kleinere Mengen an Druck verlieren. Eine geringe Menge Wasser aus dem Heizsystem ablassen und den Vorfülldruck am Ausdehnungsgefäß messen. Ein Druckverlust kleiner als 2% im Monat wird nicht von der Garantie abgedeckt. Definierten Vorfülldruck im Expansionsgefäß herstellen. Das System dann wiederauffüllen und entlüften"
         },
         {
           "text": "Ausdehnungsgefäß ist für das System zu klein gewählt",
-          "remedy": "Das Ausdehnungsgefäß muss dazu in der Lage sein, die Ausdehnung des gesamtem Heizsystems aufzunehmen; Wenn das integrierte Ausdehnungsgefäß für das Heizszstem zu klein ist, muss ein zusätzliches externes Ausdehnungsgefäß montiert werden"
+          "remedy": "Das Ausdehnungsgefäß muss dazu in der Lage sein, die Ausdehnung des gesamtem Heizsystems aufzunehmen. Wenn das integrierte Ausdehnungsgefäß für das Heizszstem zu klein ist, muss ein zusätzliches externes Ausdehnungsgefäß montiert werden"
         },
         {
           "text": "Heizungsüberdruckventil nicht dicht",
@@ -115,11 +115,11 @@
         },
         {
           "text": "Im Expansionsgefäß herrscht kein Vorfülldruck mehr",
-          "remedy": "Ein Ausdehnungsgefäß ist nicht vollständig diffusionsdicht und kann über einen gewissen Zeitraum kleinere Mengen an Druck verlieren; Eine geringe Menge Wasser aus dem Heizsystem ablassen und den Vorfülldruck am Expansionsgefäß messen; Ein Druckverlust kleiner als 2% im Monat wird nicht von der Garantie abgedeckt; Definierten Vorfülldruck im Ausdehnungsgefäß herstellen; Das System dann wiederauffüllen und entlüften"
+          "remedy": "Ein Ausdehnungsgefäß ist nicht vollständig diffusionsdicht und kann über einen gewissen Zeitraum kleinere Mengen an Druck verlieren. Eine geringe Menge Wasser aus dem Heizsystem ablassen und den Vorfülldruck am Expansionsgefäß messen. Ein Druckverlust kleiner als 2% im Monat wird nicht von der Garantie abgedeckt. Definierten Vorfülldruck im Ausdehnungsgefäß herstellen. Das System dann wiederauffüllen und entlüften"
         },
         {
           "text": "Expansionsgefäß ist für das System zu klein gewählt",
-          "remedy": "Das Ausdehnungsgefäß muss dazu in der Lage sein, die Ausdehnung des gesamtem Heizsystems aufzunehmen; Wenn das integrierte Ausdehnungsgefäß für das Heizszstem zu klein ist, muss ein zusätzliches externes Ausdehnungsgefäß montiert werden"
+          "remedy": "Das Ausdehnungsgefäß muss dazu in der Lage sein, die Ausdehnung des gesamtem Heizsystems aufzunehmen. Wenn das integrierte Ausdehnungsgefäß für das Heizszstem zu klein ist, muss ein zusätzliches externes Ausdehnungsgefäß montiert werden"
         },
         {
           "text": "Heizungsüberdruckventil nicht dicht",
@@ -145,15 +145,15 @@
       "causes": [
         {
           "text": "Fehlerhafte Messung oder fehlerhafte Positionierung des Temperatursensors",
-          "remedy": "Position des Temperatursensors überprüfen; Die Temperaturmessungen jedes sensors mit denen eines externen Sensors vergleichen; Sollte die Messung falsch sein, den entsprechenden Sensor ersetzen"
+          "remedy": "Position des Temperatursensors überprüfen. Die Temperaturmessungen jedes sensors mit denen eines externen Sensors vergleichen. Sollte die Messung falsch sein, den entsprechenden Sensor ersetzen"
         },
         {
           "text": "Defekte Magnetspule am 4-Wege-Ventil oder fehlerhafte Kabelverbindung",
-          "remedy": "Den Widerstand der Magnetenspule messen; Es ist ein Widerstand von 1,3-1,5 kOhm zu erwarten; Weicht er stark von diesem empfohlenen Wert ab, ersetzen Sie die Magnetspule"
+          "remedy": "Den Widerstand der Magnetenspule messen. Es ist ein Widerstand von 1,3-1,5 kOhm zu erwarten. Weicht er stark von diesem empfohlenen Wert ab, ersetzen Sie die Magnetspule"
         },
         {
           "text": "Die Verbindung zwischen XCU-SRH- Platine und dem 4-Wege-Ventil hat Unterbrechungen oder es wird kein Signal von der XCU-SRH-Platine gesendet",
-          "remedy": "Funktionstest der Wärmepume aktivieren; Überprüfen, ob das Steuersignal an der Anschlussklemme VR4 während des Prüfzyklus zwischen 0 und 230 VAC wechselt"
+          "remedy": "Funktionstest der Wärmepume aktivieren. Überprüfen, ob das Steuersignal an der Anschlussklemme VR4 während des Prüfzyklus zwischen 0 und 230 VAC wechselt"
         },
         {
           "text": "Festsitzendes oder defektes Ventil",
@@ -161,7 +161,7 @@
         },
         {
           "text": "Der Verdichter kann keinen ausreichenden Kühlmittelmassenstrom liefern um das korrekte Schalten des 4- Wege-Ventils zu ermöglichen",
-          "remedy": "Druckdifferenz im Kältemittelkreislauf bei laufendem Verdichter prüfen; Bei einem Defekt den Verdichter austauschen"
+          "remedy": "Druckdifferenz im Kältemittelkreislauf bei laufendem Verdichter prüfen. Bei einem Defekt den Verdichter austauschen"
         }
       ],
       "remedies": [],
@@ -175,15 +175,15 @@
       "causes": [
         {
           "text": "Fehlerhafte Messung oder fehlerhafte Positionierung des Temperatursensors",
-          "remedy": "Position des Temperatursensors überprüfen; Die Temperaturmessungen jedes Sensors mit denen eines externen sensors vergleichen; Sollte die Messung falsch sein, den entsprechenden Sensor ersetzen"
+          "remedy": "Position des Temperatursensors überprüfen. Die Temperaturmessungen jedes Sensors mit denen eines externen sensors vergleichen. Sollte die Messung falsch sein, den entsprechenden Sensor ersetzen"
         },
         {
           "text": "Defekte Magnetspule am 4-Wege-Ventil",
-          "remedy": "Den Widerstand der Magnetenspule messen; Es ist ein Widerstand von 1,3-1,5 kOhm zu erwarten; Weicht er stark von diesem empfohlenen Wert ab, ersetzen Sie die Magnetspule"
+          "remedy": "Den Widerstand der Magnetenspule messen. Es ist ein Widerstand von 1,3-1,5 kOhm zu erwarten. Weicht er stark von diesem empfohlenen Wert ab, ersetzen Sie die Magnetspule"
         },
         {
           "text": "Die Verbindung zwischen XCU-SRH- Platine und dem 4-Wege-Ventil hat Unterbrechungen oder es wird kein Signal von der XCU-SRH-Platine gesendet",
-          "remedy": "Funktionstest der Wärmepume aktivieren; Überprüfen, ob das Steuersignal an der Anschlussklemme VR4 während des Prüfzyklus zwischen 0 und 230 VAC wechselt"
+          "remedy": "Funktionstest der Wärmepume aktivieren. Überprüfen, ob das Steuersignal an der Anschlussklemme VR4 während des Prüfzyklus zwischen 0 und 230 VAC wechselt"
         },
         {
           "text": "Festsitzendes oder defektes Ventil",
@@ -191,7 +191,7 @@
         },
         {
           "text": "Der Verdichter kann keinen ausreichenden Kühlmittelmassenstrom liefern um das korrekte Schalten des 4- Wege-Ventils zu ermöglichen",
-          "remedy": "Druckdifferenz im Kältemittelkreislauf bei laufendem Verdichter prüfen; Bei einem Defekt den Verdichter austauschen"
+          "remedy": "Druckdifferenz im Kältemittelkreislauf bei laufendem Verdichter prüfen. Bei einem Defekt den Verdichter austauschen"
         }
       ],
       "remedies": [],
@@ -213,7 +213,7 @@
         },
         {
           "text": "Luft im Heiz-/Kühlsystem",
-          "remedy": "Heiz-/Kühlsystem entlüften; Wasserstand wenn nötig berichtigen"
+          "remedy": "Heiz-/Kühlsystem entlüften. Wasserstand wenn nötig berichtigen"
         }
       ],
       "remedies": [],
@@ -235,11 +235,11 @@
         },
         {
           "text": "Luft im Heiz-/Kühlsystem",
-          "remedy": "Heiz-/Kühlsystem entlüften; Wasserstand wenn nötig berichtigen"
+          "remedy": "Heiz-/Kühlsystem entlüften. Wasserstand wenn nötig berichtigen"
         },
         {
           "text": "Fehlerhafte Messung an den Temperatursensoren TC3, TC0, T0 oder TR6",
-          "remedy": "Die Messung jedes Temperatursensors in der HMI mit der Messung eines externen sensors vergleichen; Den Sensor wenn nötig austauschen"
+          "remedy": "Die Messung jedes Temperatursensors in der HMI mit der Messung eines externen sensors vergleichen. Den Sensor wenn nötig austauschen"
         },
         {
           "text": "Das Umschaltventil VW1 schaltet nicht von der Warmwasserbereitung auf das Heiz-/Kühlsystem um",
@@ -247,7 +247,7 @@
         },
         {
           "text": "VW1 erhält kein Signal von der XCU- SRH-Platine",
-          "remedy": "Das Ventil VW1 manuell über das HMI ansteuern und überprüfen, ob das VW1- Signal zwischen 0 VAC (im Heiz- /Kühlmodus) und 230 VAC (im DHW- Modus) wechselt. Fehlt das Signal ist die XCU-SRH-Platine zu ersetzen; Ist ein Signal vorhanden, aber das Ventil bewegt sich nicht, ist das Ventil zu ersetzen"
+          "remedy": "Das Ventil VW1 manuell über das HMI ansteuern und überprüfen, ob das VW1- Signal zwischen 0 VAC (im Heiz- /Kühlmodus) und 230 VAC (im DHW- Modus) wechselt. Fehlt das Signal ist die XCU-SRH-Platine zu ersetzen. Ist ein Signal vorhanden, aber das Ventil bewegt sich nicht, ist das Ventil zu ersetzen"
         },
         {
           "text": "Umwälzpumpe PC0 ist defekt",
@@ -277,7 +277,7 @@
         },
         {
           "text": "Sollten weder JR0 noch TR5 fehlerhaft sein, könnte ein nicht richtig regulierendes EEV VR1 die Ursache sein",
-          "remedy": "Einen Magnet verwenden, um die Position des EEV während des Betriebs manuell zu verändern; So kann sichergestellt werden, dass das Ventil nicht festsitzt"
+          "remedy": "Einen Magnet verwenden, um die Position des EEV während des Betriebs manuell zu verändern. So kann sichergestellt werden, dass das Ventil nicht festsitzt"
         }
       ],
       "remedies": [],
@@ -291,11 +291,11 @@
       "causes": [
         {
           "text": "Fehlerhafte Messung vom Temperatursensor TR6",
-          "remedy": "Ein Thermometer verwenden, um die korrekte Funktion des Temperatursensors sicherzustellen; Sensor wenn nötig ersetzen"
+          "remedy": "Ein Thermometer verwenden, um die korrekte Funktion des Temperatursensors sicherzustellen. Sensor wenn nötig ersetzen"
         },
         {
           "text": "Die Überhitzung des Ansauggases ist zu hoch",
-          "remedy": "Ein Thermometer und ein Manometer verwenden, um die korrekte Funktion des Sensors sicherzustellen; Sensor wenn nötig ersetzen"
+          "remedy": "Ein Thermometer und ein Manometer verwenden, um die korrekte Funktion des Sensors sicherzustellen. Sensor wenn nötig ersetzen"
         },
         {
           "text": "Schlechtes Kontrollsignals zwischen XCU- SRH und EEV VR1 aufgrund unzureichender Verbindung",
@@ -303,11 +303,11 @@
         },
         {
           "text": "Sollten weder JR0 noch TR5 fehlerhaft sein, könnte ein nicht richtig regulierendes EEV VR1 die Ursache sein",
-          "remedy": "Einen Magnet verwenden, um die Position des EEV während des Betriebs manuell zu verändern; So kann sichergestellt werden, dass das Ventil nicht festsitzt; VR1 wenn nötig ersetzen"
+          "remedy": "Einen Magnet verwenden, um die Position des EEV während des Betriebs manuell zu verändern. So kann sichergestellt werden, dass das Ventil nicht festsitzt. VR1 wenn nötig ersetzen"
         },
         {
           "text": "Fehlendes Kältemittel, entweder aufgrund eines ungenügenden Füllstandes oder eines Lecks",
-          "remedy": "Falls nötg undichte Stelle lokalisieren und abdichten; Kältemittel wiederauffüllen"
+          "remedy": "Falls nötg undichte Stelle lokalisieren und abdichten. Kältemittel wiederauffüllen"
         }
       ],
       "remedies": [],
@@ -321,7 +321,7 @@
       "causes": [
         {
           "text": "Defekter Sensor, gebrochenes/kurzgeschlossenes Sensorkabel oder schlechte Verbindung zur XCU-SRH-Platine",
-          "remedy": "Korrekte Verbindung herstellen; Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen; Sensor wenn nötig ersetzen"
+          "remedy": "Korrekte Verbindung herstellen. Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen. Sensor wenn nötig ersetzen"
         },
         {
           "text": "Fehlerhafte Signalauswertung in der XCU- SRH-Platine",
@@ -339,7 +339,7 @@
       "causes": [
         {
           "text": "Defekter Sensor, gebrochenes/kurzgeschlossenes Sensorkabel oder schlechte Verbindung zur XCU-SRH-Platine",
-          "remedy": "Korrekte Verbindung herstellen; Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen; Sensor wenn nötig ersetzen"
+          "remedy": "Korrekte Verbindung herstellen. Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen. Sensor wenn nötig ersetzen"
         },
         {
           "text": "Fehlerhafte Signalauswertung in der XCU- SRH-Platine",
@@ -357,7 +357,7 @@
       "causes": [
         {
           "text": "Defekter Sensor, gebrochenes/kurzgeschlossenes Sensorkabel oder schlechte Verbindung zur XCU-SRH-Platine",
-          "remedy": "Korrekte Verbindung herstellen; Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen"
+          "remedy": "Korrekte Verbindung herstellen. Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen"
         }
       ],
       "remedies": [],
@@ -371,7 +371,7 @@
       "causes": [
         {
           "text": "Defekter Sensor, gebrochenes/kurzgeschlossenes Sensorkabel oder schlechte Verbindung zur XCU-SRH-Platine",
-          "remedy": "Korrekte Verbindung herstellen; Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen; Sensor wenn nötig ersetzen"
+          "remedy": "Korrekte Verbindung herstellen. Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen. Sensor wenn nötig ersetzen"
         },
         {
           "text": "Fehlerhafte Signalauswertung in der XCU- SRH-Platine",
@@ -389,7 +389,7 @@
       "causes": [
         {
           "text": "Defekter Sensor TR3, gebrochenes/kurzgeschlossenes Sensorkabel oder schlechte Verbindung zur XCU-SRH-Platine",
-          "remedy": "Korrekte Verbindung herstellen; Falls der Versuch nicht erfolgreich sein sollte, den Sensor TR3 von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen; Sensor TR3 wenn nötig ersetzen"
+          "remedy": "Korrekte Verbindung herstellen. Falls der Versuch nicht erfolgreich sein sollte, den Sensor TR3 von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen. Sensor TR3 wenn nötig ersetzen"
         },
         {
           "text": "Fehlerhafte Signalauswertung in der XCU- SRH-Platine",
@@ -407,7 +407,7 @@
       "causes": [
         {
           "text": "Defekter Sensor, gebrochenes/kurzgeschlossenes Sensorkabel oder schlechte Verbindung zur XCU-SRH-Platine",
-          "remedy": "Korrekte Verbindung herstellen; Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen"
+          "remedy": "Korrekte Verbindung herstellen. Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen"
         }
       ],
       "remedies": [],
@@ -421,7 +421,7 @@
       "causes": [
         {
           "text": "Defekter Sensor TR4, gebrochenes/kurzgeschlossenes Sensorkabel oder schlechte Verbindung zur XCU-SRH-Platine",
-          "remedy": "Korrekte Verbindung herstellen; Falls der Versuch nicht erfolgreich sein sollte, den Sensor TR4 von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen; Sensor TR4 wenn nötig ersetzen"
+          "remedy": "Korrekte Verbindung herstellen. Falls der Versuch nicht erfolgreich sein sollte, den Sensor TR4 von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen. Sensor TR4 wenn nötig ersetzen"
         },
         {
           "text": "Fehlerhafte Signalauswertung in der XCU- SRH-Platine",
@@ -439,7 +439,7 @@
       "causes": [
         {
           "text": "Defekter Sensor, gebrochenes/kurzgeschlossenes Sensorkabel oder schlechte Verbindung zur XCU-SRH-Platine",
-          "remedy": "Korrekte Verbindung herstellen; Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen; Sensor wenn nötig ersetzen"
+          "remedy": "Korrekte Verbindung herstellen. Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen. Sensor wenn nötig ersetzen"
         },
         {
           "text": "Fehlerhafte Signalauswertung in der XCU- SRH-Platine",
@@ -457,7 +457,7 @@
       "causes": [
         {
           "text": "Defekter Sensor, gebrochenes/kurzgeschlossenes Sensorkabel oder schlechte Verbindung zur XCU-SRH-Platine",
-          "remedy": "Korrekte Verbindung herstellen; Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen; Sensor wenn nötig ersetzen"
+          "remedy": "Korrekte Verbindung herstellen. Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen. Sensor wenn nötig ersetzen"
         },
         {
           "text": "Fehlerhafte Signalauswertung in der XCU- SRH-Platine",
@@ -497,7 +497,7 @@
         },
         {
           "text": "Defekte XCU-SRH-Platine",
-          "remedy": "XCU-THH sendet 5 VDC an JR0 und empfängt eine niedrigere Spannung zurück; Dieses Signal darf nie unter 0,5 VDC fallen; Wenn die Spannung von XCU-THH 5 VDC beträgt und JR0 im zulässigen Bereich {0,5 ... 4,5} VDC liegt und der Alarm weiterhin besteht, ist die XCU-SRH-Platine auszutauschen"
+          "remedy": "XCU-THH sendet 5 VDC an JR0 und empfängt eine niedrigere Spannung zurück. Dieses Signal darf nie unter 0,5 VDC fallen. Wenn die Spannung von XCU-THH 5 VDC beträgt und JR0 im zulässigen Bereich {0,5 ... 4,5} VDC liegt und der Alarm weiterhin besteht, ist die XCU-SRH-Platine auszutauschen"
         },
         {
           "text": "Defekter Niederdrucksensor JR0",
@@ -515,7 +515,7 @@
       "causes": [
         {
           "text": "Vorübergehender Fehler im Hochdrucksensor JR1 oder in der XCU- SRH-Platine",
-          "remedy": "Kein Handlungsbedarf; Sollte der Fehler weiterhin bestehen, wird dies den Fehlercode 5118 zur Folge haben, welcher das Ersetzen eines Bauteils nötig machen könnte"
+          "remedy": "Kein Handlungsbedarf. Sollte der Fehler weiterhin bestehen, wird dies den Fehlercode 5118 zur Folge haben, welcher das Ersetzen eines Bauteils nötig machen könnte"
         }
       ],
       "remedies": [],
@@ -529,7 +529,7 @@
       "causes": [
         {
           "text": "Defekte XCU-SRH-Platine",
-          "remedy": "XCU-THH sendet 5 VDC an JR1 und empfängt eine niedrigere Spannung zurück; Dieses Signal darf nie 4,5 VDC übersteigen; Wenn die Spannung von XCU-THH 5 VDC beträgt und JR1 im zulässigen Bereich {0,5 ... 4,5} VDC liegt und der Alarm weiterhin besteht, ist die XCU-SRH-Platine auszutauschen"
+          "remedy": "XCU-THH sendet 5 VDC an JR1 und empfängt eine niedrigere Spannung zurück. Dieses Signal darf nie 4,5 VDC übersteigen. Wenn die Spannung von XCU-THH 5 VDC beträgt und JR1 im zulässigen Bereich {0,5 ... 4,5} VDC liegt und der Alarm weiterhin besteht, ist die XCU-SRH-Platine auszutauschen"
         },
         {
           "text": "Defekter Niederdrucksensor JR1",
@@ -573,11 +573,11 @@
         },
         {
           "text": "Erdungsfehler im Verdichter",
-          "remedy": "Den Wiederstand zwischen Verdichterwindungen und Erde messen; Der Wert sollte größer als 10 kOhm sein"
+          "remedy": "Den Wiederstand zwischen Verdichterwindungen und Erde messen. Der Wert sollte größer als 10 kOhm sein"
         },
         {
           "text": "Kurzgeschlossene Motorwindung im Verdichter",
-          "remedy": "Den Widerstand zwischen den Wicklungen messen; Es ist zu erwarten, dass die Widerstandswerte sehr klein sind; Der Widerstand zwischen den Leitungen beträgt 0,502 Ohm bei 20°C (der Widerstand variiert mit der Temperatur); Bei der Messung auf gute Anschlussflächen und auf eine ausreichende Genauigkeit der Prüfgeräte achten"
+          "remedy": "Den Widerstand zwischen den Wicklungen messen. Es ist zu erwarten, dass die Widerstandswerte sehr klein sind. Der Widerstand zwischen den Leitungen beträgt 0,502 Ohm bei 20°C (der Widerstand variiert mit der Temperatur). Bei der Messung auf gute Anschlussflächen und auf eine ausreichende Genauigkeit der Prüfgeräte achten"
         },
         {
           "text": "Verdichter ist blockiert",
@@ -599,7 +599,7 @@
       "causes": [
         {
           "text": "Hohes Drehmoment am Verdichter",
-          "remedy": "Bei sporadischem Auftreten der Meldung starten Sie das Gerät neu; Weitere Maßnahmen sind nur erforderlich, wenn das Problem immer wieder auftritt. (s. Fehlercode 5122 für weitere Informationen)"
+          "remedy": "Bei sporadischem Auftreten der Meldung starten Sie das Gerät neu. Weitere Maßnahmen sind nur erforderlich, wenn das Problem immer wieder auftritt. (s. Fehlercode 5122 für weitere Informationen)"
         }
       ],
       "remedies": [],
@@ -617,7 +617,7 @@
         },
         {
           "text": "Gebrochene oder kurzgeschlossene Windung im Verdichter",
-          "remedy": "Den Widerstand zwischen den Wicklungen des Verdichters und der Erde messen; Wenn der Widerstand < 10 kOhm ist, den Verdichter ersetzen"
+          "remedy": "Den Widerstand zwischen den Wicklungen des Verdichters und der Erde messen. Wenn der Widerstand < 10 kOhm ist, den Verdichter ersetzen"
         },
         {
           "text": "Festsitzender Rotor im Verdichter",
@@ -639,7 +639,7 @@
       "causes": [
         {
           "text": "Hohes Drehmoment am Verdichter",
-          "remedy": "Bei sporadischem Auftreten der Meldung starten Sie das Gerät neu; Weitere Maßnahmen sind nur erforderlich, wenn das Problem immer wieder auftritt. (s. Fehlercode 5124 für weitere Informationen)"
+          "remedy": "Bei sporadischem Auftreten der Meldung starten Sie das Gerät neu. Weitere Maßnahmen sind nur erforderlich, wenn das Problem immer wieder auftritt. (s. Fehlercode 5124 für weitere Informationen)"
         }
       ],
       "remedies": [],
@@ -653,7 +653,7 @@
       "causes": [
         {
           "text": "Gebrochene oder kurzgeschlossene Windung im Verdichter",
-          "remedy": "Den Widerstand zwischen den Wicklungen des Verdichters und der Erde messen; Wenn der Widerstand < 10 kOhm ist, den Verdichter ersetzen"
+          "remedy": "Den Widerstand zwischen den Wicklungen des Verdichters und der Erde messen. Wenn der Widerstand < 10 kOhm ist, den Verdichter ersetzen"
         },
         {
           "text": "Festsitzender Rotor im Verdichter",
@@ -703,7 +703,7 @@
       "causes": [
         {
           "text": "Die Kühlung des Wechselrichters kann eingeschränkt sein, weil der Luftkanal des ODU blockiert oder durch Ablagerungen verschmutzt ist",
-          "remedy": "Sicherstellen, dass genug Luft durch den Luftkanal strömen kann; Kühlkörper an der Unterseite des Wechselrichters reinigen, falls erforderlich"
+          "remedy": "Sicherstellen, dass genug Luft durch den Luftkanal strömen kann. Kühlkörper an der Unterseite des Wechselrichters reinigen, falls erforderlich"
         }
       ],
       "remedies": [],
@@ -717,11 +717,11 @@
       "causes": [
         {
           "text": "Die Kühlung des Wechselrichters kann eingeschränkt sein, weil der Luftkanal des ODU blockiert oder durch Ablagerungen verschmutzt ist",
-          "remedy": "Sicherstellen, dass genug Luft durch den Luftkanal strömen kann; Kühlkörper an der Unterseite des Wechselrichters reinigen, falls erforderlich"
+          "remedy": "Sicherstellen, dass genug Luft durch den Luftkanal strömen kann. Kühlkörper an der Unterseite des Wechselrichters reinigen, falls erforderlich"
         },
         {
           "text": "Der Lüfter läuft nicht",
-          "remedy": "Überprüfen, ob Verunreinigungen die Drehung der Lüfterflügel blockieren könnten; Spannungsversorgung und Signalverkabelung prüfen; Den Lüfter durch manuelles Starten überprüfen"
+          "remedy": "Überprüfen, ob Verunreinigungen die Drehung der Lüfterflügel blockieren könnten. Spannungsversorgung und Signalverkabelung prüfen. Den Lüfter durch manuelles Starten überprüfen"
         },
         {
           "text": "Defekter Wechselrichter, d.h. die interne Temperaturüberwachung überschätzt die Temperatur",
@@ -773,7 +773,7 @@
         },
         {
           "text": "Falscher Messwert des Heißgastemperatursensor TR6 am Verdichterausgang",
-          "remedy": "Die tatsächliche Heißgastemperatur mit einem externen Thermometer messen und den Wert mit dem vom HMI angezeigten Wert vergleichen; TR6 falls erforderlich ersetzen"
+          "remedy": "Die tatsächliche Heißgastemperatur mit einem externen Thermometer messen und den Wert mit dem vom HMI angezeigten Wert vergleichen. TR6 falls erforderlich ersetzen"
         },
         {
           "text": "Das Kabel zum Expansionsventil VR1 hat eine schlechte Verbindung",
@@ -811,7 +811,7 @@
         },
         {
           "text": "Falscher Messwert des Heißgastemperatursensors TR6 am Verdichterausgang",
-          "remedy": "Die tatsächliche Heißgastemperatur mit einem externen Thermometer messen und den Wert mit dem vom HMI angezeigten Wert vergleichen; TR6 falls erforderlich ersetzen"
+          "remedy": "Die tatsächliche Heißgastemperatur mit einem externen Thermometer messen und den Wert mit dem vom HMI angezeigten Wert vergleichen. TR6 falls erforderlich ersetzen"
         },
         {
           "text": "Das Kabel zum Expansionsventil VR1 hat eine schlechte Verbindung",
@@ -831,7 +831,7 @@
         },
         {
           "text": "Festsitzender Rotor im Verdichter",
-          "remedy": "Den Druck im Kältemittelkreislauf ausgleichen lassen und einen neuen Startversuch unternehmen; Wenn der Rotor immer noch blockiert ist, den Verdichter ersetzen"
+          "remedy": "Den Druck im Kältemittelkreislauf ausgleichen lassen und einen neuen Startversuch unternehmen. Wenn der Rotor immer noch blockiert ist, den Verdichter ersetzen"
         },
         {
           "text": "Das 4-Wege-Ventil VR4 im Kältemittelkreislauf ist defekt",
@@ -867,7 +867,7 @@
       "causes": [
         {
           "text": "Fehlerhafte Modbus-Kabelverbindung zwischen XCU-SRH und Wechselrichter",
-          "remedy": "Anschlussstecker an XCU-SRH-Platine und Wechselrichter prüfen und wieder einstecken; Wenn der Fehler weiterhin besteht, das Modbus-Kabel ersetzen"
+          "remedy": "Anschlussstecker an XCU-SRH-Platine und Wechselrichter prüfen und wieder einstecken. Wenn der Fehler weiterhin besteht, das Modbus-Kabel ersetzen"
         },
         {
           "text": "Internal Fehler in der XCU-SRH-Platine, im Bezug auf die Modbus-Kommunikation",
@@ -875,7 +875,7 @@
         },
         {
           "text": "Fehlerhafte Modbus-Kabelverbindung zwischen XCU-SRH und Lüfter",
-          "remedy": "Anschlussstecker an XCU-SRH-Platine und Lüfter prüfen und wieder einstecken; Wenn der Fehler weiterhin besteht, das Modbus-Kabel ersetzen"
+          "remedy": "Anschlussstecker an XCU-SRH-Platine und Lüfter prüfen und wieder einstecken. Wenn der Fehler weiterhin besteht, das Modbus-Kabel ersetzen"
         }
       ],
       "remedies": [],
@@ -893,7 +893,7 @@
         },
         {
           "text": "Bleibt der Alarm bestehen, kann die Ursache eine gelegentlich zu geringe Spannung des Stromnetzes sein",
-          "remedy": "An den Energieversorger wenden und eine protokollierte Messung der Spannung durchführen; Das Abtastintervall muss kürzer sein als die für diesen Alarm festgelegte Verzögerung"
+          "remedy": "An den Energieversorger wenden und eine protokollierte Messung der Spannung durchführen. Das Abtastintervall muss kürzer sein als die für diesen Alarm festgelegte Verzögerung"
         }
       ],
       "remedies": [],
@@ -907,7 +907,7 @@
       "causes": [
         {
           "text": "Vorübergehender Spannungsstoß von mehr als 30 s in der Elektroinstallation",
-          "remedy": "An den Energieversorger wenden und eine protokollierte Messung der Spannung durchführen; Das Abtastintervall muss kürzer sein als die für diesen Alarm festgelegte Verzögerung"
+          "remedy": "An den Energieversorger wenden und eine protokollierte Messung der Spannung durchführen. Das Abtastintervall muss kürzer sein als die für diesen Alarm festgelegte Verzögerung"
         }
       ],
       "remedies": [],
@@ -921,7 +921,7 @@
       "causes": [
         {
           "text": "Eine Phase fehlt",
-          "remedy": "Die Spannung zwischen jeder Phase und dem Nullleiter messen; Sicherstellen, dass die Verbindungen zum Wechselrichter in Ordnung sind"
+          "remedy": "Die Spannung zwischen jeder Phase und dem Nullleiter messen. Sicherstellen, dass die Verbindungen zum Wechselrichter in Ordnung sind"
         },
         {
           "text": "Phasenfolge ist vertauscht",
@@ -995,11 +995,11 @@
         },
         {
           "text": "Luft im Wärmeübertragungs- /Heizungssystem",
-          "remedy": "Das Heizsystem entlüften; Wasser wiederauffüllen"
+          "remedy": "Das Heizsystem entlüften. Wasser wiederauffüllen"
         },
         {
           "text": "Die im Heizträger verfügbar gebundene Energiemenge reicht für eine Abtauung nicht aus",
-          "remedy": "Das Volumen des Wärmeträgers erweitern, indem ein oder mehrere geschlossene Kreisläufe geöffnet werden oder durch den Einbau eines Pufferspeichers in das System; Manchmal besteht eine alternative Lösung darin, die maximale Leistung für die Zusatzheizung zu erhöhen"
+          "remedy": "Das Volumen des Wärmeträgers erweitern, indem ein oder mehrere geschlossene Kreisläufe geöffnet werden oder durch den Einbau eines Pufferspeichers in das System. Manchmal besteht eine alternative Lösung darin, die maximale Leistung für die Zusatzheizung zu erhöhen"
         }
       ],
       "remedies": [],
@@ -1021,15 +1021,15 @@
         },
         {
           "text": "Luft im Wärmeübertragungs- /Heizungssystem",
-          "remedy": "Das Heizsystem entlüften; Wasser wiederauffüllen"
+          "remedy": "Das Heizsystem entlüften. Wasser wiederauffüllen"
         },
         {
           "text": "Die im Heizträger verfügbar gebundene Energiemenge reicht für eine Abtauung nicht aus",
-          "remedy": "Das Volumen des Wärmeträgers erweitern, indem ein oder mehrere geschlossene Kreisläufe geöffnet werden oder durch den Einbau eines Pufferspeichers in das System; Manchmal besteht eine alternative Lösung darin, die maximale Leistung für die Zusatzheizung zu erhöhen"
+          "remedy": "Das Volumen des Wärmeträgers erweitern, indem ein oder mehrere geschlossene Kreisläufe geöffnet werden oder durch den Einbau eines Pufferspeichers in das System. Manchmal besteht eine alternative Lösung darin, die maximale Leistung für die Zusatzheizung zu erhöhen"
         },
         {
           "text": "Fehlerhafte Druckmessung vom Sensor JR0",
-          "remedy": "Zur Bestätigung ein Manometer an den Kältemittelkreislauf anschließen; Den Sensor JR0 wenn nötig ersetzen"
+          "remedy": "Zur Bestätigung ein Manometer an den Kältemittelkreislauf anschließen. Den Sensor JR0 wenn nötig ersetzen"
         }
       ],
       "remedies": [],
@@ -1043,7 +1043,7 @@
       "causes": [
         {
           "text": "Unzureichende oder fehlende Zirkulation im Hydrauliksystem",
-          "remedy": "Ausreichenden Durchfluss sicherstellen; Partikelfilter und Ventile überprüfen"
+          "remedy": "Ausreichenden Durchfluss sicherstellen. Partikelfilter und Ventile überprüfen"
         }
       ],
       "remedies": [],
@@ -1061,7 +1061,7 @@
         },
         {
           "text": "Defekter Sensor TC3 oder TC0",
-          "remedy": "Platzierung der Sensoren überprüfen; Angezeigte Temperaturen für TC3 und TC0 mit einem externen Thermometer an diesen Positionen vergleichen; Den/die Fühler ersetzen, wenn Abweichungen festgestellt werden"
+          "remedy": "Platzierung der Sensoren überprüfen. Angezeigte Temperaturen für TC3 und TC0 mit einem externen Thermometer an diesen Positionen vergleichen. Den/die Fühler ersetzen, wenn Abweichungen festgestellt werden"
         }
       ],
       "remedies": [],
@@ -1075,7 +1075,7 @@
       "causes": [
         {
           "text": "Möglicherweise ein zu geringer Kältemittelfüllstand oder ein Leck im Kältemittelkreislauf",
-          "remedy": "Einen Lecksucher verwenden, um das Leck zu lokalisieren; Evakuieren, reparieren und/oder neu befüllen"
+          "remedy": "Einen Lecksucher verwenden, um das Leck zu lokalisieren. Evakuieren, reparieren und/oder neu befüllen"
         }
       ],
       "remedies": [],
@@ -1111,7 +1111,7 @@
         },
         {
           "text": "Möglicherweise ein zu geringer Kältemittelfüllstand oder ein Leck im Kältemittelkreislauf",
-          "remedy": "Einen Lecksucher verwenden, um das Leck zu lokalisieren; Evakuieren, reparieren und/oder neu befüllen"
+          "remedy": "Einen Lecksucher verwenden, um das Leck zu lokalisieren. Evakuieren, reparieren und/oder neu befüllen"
         }
       ],
       "remedies": [],
@@ -1146,7 +1146,7 @@
     {
       "code": "--",
       "subCode": "5149",
-      "meaning": "Kondensationstemperatur zu hoch (Kühlbetrieb; Text im Handbuch englisch)",
+      "meaning": "Kondensationstemperatur zu hoch (Kühlbetrieb, Text im Handbuch englisch)",
       "behavior": "Alarm",
       "causes": [
         {
@@ -1187,7 +1187,7 @@
       "causes": [
         {
           "text": "Kalter Hydraulikkreislauf, z",
-          "remedy": "Die elektrische Heizung die Temperatur des Hydrauliksystems anheben lassen; Die Wärmepumpe wird einen neuen Startversuch unternehmen"
+          "remedy": "Die elektrische Heizung die Temperatur des Hydrauliksystems anheben lassen. Die Wärmepumpe wird einen neuen Startversuch unternehmen"
         }
       ],
       "remedies": [],
@@ -1209,7 +1209,7 @@
         },
         {
           "text": "Luft im Heiz-/Kühlsystem",
-          "remedy": "Heiz-/Kühlsystem entlüften; Wasserstand wenn nötig berichtigen"
+          "remedy": "Heiz-/Kühlsystem entlüften. Wasserstand wenn nötig berichtigen"
         }
       ],
       "remedies": [],
@@ -1249,7 +1249,7 @@
       "causes": [
         {
           "text": "Zirkulation durch den Plattenwärmetauscher zu gering",
-          "remedy": "Ausreichenden Durchfluss sicherstellen; Filter und Ventile überprüfen"
+          "remedy": "Ausreichenden Durchfluss sicherstellen. Filter und Ventile überprüfen"
         },
         {
           "text": "Der Servomotor des elektronischen Expansionsventils VR1 ist nicht richtig am unteren Teil des Ventils montiert",
@@ -1315,11 +1315,11 @@
         },
         {
           "text": "Der Servomotor des Expansionsventils VR1 ist defekt",
-          "remedy": "Für weitere Informationen über die Fehlerbehebung am Expansionsventil den separaten Bereich im Servicehandbuch zu Rate ziehen; Motor des Expansionsventils wenn nötig ersetzen"
+          "remedy": "Für weitere Informationen über die Fehlerbehebung am Expansionsventil den separaten Bereich im Servicehandbuch zu Rate ziehen. Motor des Expansionsventils wenn nötig ersetzen"
         },
         {
           "text": "Expansionsventil VR1 sitzt fest",
-          "remedy": "Für weitere Informationen über die Fehlerbehebung am Expansionsventil den separaten Bereich im Servicehandbuch zu Rate ziehen; Expansionsventil wenn nötig ersetzen"
+          "remedy": "Für weitere Informationen über die Fehlerbehebung am Expansionsventil den separaten Bereich im Servicehandbuch zu Rate ziehen. Expansionsventil wenn nötig ersetzen"
         }
       ],
       "remedies": [],
@@ -1347,15 +1347,15 @@
       "causes": [
         {
           "text": "Auffangwannenheizung hat eine schlechte Verbindung",
-          "remedy": "Anschluss prüfen; Ausgang im manuellen Modus messen, um den ordnungsgemäßen Betrieb sicherzustellen"
+          "remedy": "Anschluss prüfen. Ausgang im manuellen Modus messen, um den ordnungsgemäßen Betrieb sicherzustellen"
         },
         {
           "text": "Die Sicherung F1 für die Spannungsversorgung der Auffangwannenheizung und des Heizkabels im Klemmkasten ist defekt",
-          "remedy": "Sicherung überprüfen; Vor dem Ersetzen ggf. erst nach einem möglichen Kurzschluss suchen"
+          "remedy": "Sicherung überprüfen. Vor dem Ersetzen ggf. erst nach einem möglichen Kurzschluss suchen"
         },
         {
           "text": "Fehlerhaftes Ausgangsrelais für die Auffangwannenheizung, in der XCU-SRH- Platine",
-          "remedy": "Prüfen, ob der Servomotor richtig am Ventil befestigt ist; S. separater Abschnitt im Wartungshandbuch zum Testen des Expansionsventils"
+          "remedy": "Prüfen, ob der Servomotor richtig am Ventil befestigt ist. S. separater Abschnitt im Wartungshandbuch zum Testen des Expansionsventils"
         }
       ],
       "remedies": [],
@@ -1369,11 +1369,11 @@
       "causes": [
         {
           "text": "Das elektronische Expansionventil VR1 sitzt in geöffneter Position fest",
-          "remedy": "Sicherstellen dass der Motor richtig am Ventil montiert ist; S. separater Abschnitt im Wartungshandbuch zum Testen des Expansionsventils"
+          "remedy": "Sicherstellen dass der Motor richtig am Ventil montiert ist. S. separater Abschnitt im Wartungshandbuch zum Testen des Expansionsventils"
         },
         {
           "text": "Das 4-Wege-Ventil VR4 im Kältemittelkreislauf hat sich in einer mittleren Position verklemmt, was zu einem ungewollten Druckausgleich führt",
-          "remedy": "Elektrische Verbindung und Signal zum Magneten am Ventil prüfen; Versuchen Sie, es im Handbetrieb hin und her zu schalten"
+          "remedy": "Elektrische Verbindung und Signal zum Magneten am Ventil prüfen. Versuchen Sie, es im Handbetrieb hin und her zu schalten"
         },
         {
           "text": "Die Messung vom Niederdrucksensor JR0 ist fehlerhaft",
@@ -1399,7 +1399,7 @@
         },
         {
           "text": "Das 4-Wege-Ventil VR4 im Kältemittelkreislauf hat sich in einer mittleren Position verklemmt, was zu einem ungewollten Druckausgleich führt",
-          "remedy": "Elektrische Verbindung und Signal zum Magneten am Ventil prüfen; Versuchen Sie, es im Handbetrieb hin und her zu schalten"
+          "remedy": "Elektrische Verbindung und Signal zum Magneten am Ventil prüfen. Versuchen Sie, es im Handbetrieb hin und her zu schalten"
         }
       ],
       "remedies": [],
@@ -1417,15 +1417,15 @@
         },
         {
           "text": "Das 4-Wege-Ventil VR4 im Kältemittelkreislauf hat sich in einer mittleren Position verklemmt, was zu einem ungewollten Druckausgleich führt",
-          "remedy": "Elektrische Verbindung und Signal zum Magneten am Ventil prüfen; Versuchen Sie, es im Handbetrieb hin und her zu schalten"
+          "remedy": "Elektrische Verbindung und Signal zum Magneten am Ventil prüfen. Versuchen Sie, es im Handbetrieb hin und her zu schalten"
         },
         {
           "text": "Die Messung vom Niederdrucksensor JR0 ist fehlerhaft",
-          "remedy": "Den tatsächlichen Druck mit einem Manometer messen; JR0 wenn nötig ersetzen"
+          "remedy": "Den tatsächlichen Druck mit einem Manometer messen. JR0 wenn nötig ersetzen"
         },
         {
           "text": "Die Messung vom Hochdrucksensor JR1 ist fehlerhaft",
-          "remedy": "Den tatsächlichen Druck mit einem Manometer messen; Jr1 wenn nötig ersetzen"
+          "remedy": "Den tatsächlichen Druck mit einem Manometer messen. Jr1 wenn nötig ersetzen"
         },
         {
           "text": "Defektes Expansionsventil VR1 (Ventil klemmt oder Motor ist defekt)",
@@ -1465,7 +1465,7 @@
       "causes": [
         {
           "text": "Defekter Sensor, gebrochenes/kurzgeschlossenes Sensorkabel oder schlechte Verbindung zur XCU-SRH-Platine",
-          "remedy": "Korrekte Verbindung herstellen; Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen; Sensor wenn nötig ersetzen"
+          "remedy": "Korrekte Verbindung herstellen. Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen. Sensor wenn nötig ersetzen"
         },
         {
           "text": "Fehlerhafte Signalauswertung in der XCU- SRH-Platine",
@@ -1483,7 +1483,7 @@
       "causes": [
         {
           "text": "Defekter Sensor, gebrochenes/kurzgeschlossenes Sensorkabel oder schlechte Verbindung zur XCU-SRH-Platine",
-          "remedy": "Korrekte Verbindung herstellen; Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen; Sensor wenn nötig ersetzen"
+          "remedy": "Korrekte Verbindung herstellen. Falls der Versuch nicht erfolgreich sein sollte, den Sensor von der XCU-SRH-Platine trennen und den Widerstand messen, um die Integrität des Kabels und des Sensors zu überprüfen. Sensor wenn nötig ersetzen"
         },
         {
           "text": "Fehlerhafte Signalauswertung in der XCU- SRH-Platine",
@@ -1501,7 +1501,7 @@
       "causes": [
         {
           "text": "Defekte Sensoren, gebrochenes/kurzgeschlossenes Sensorkabel oder schlechte Verbindung zur XCU-SRH-Platine",
-          "remedy": "Korrekte Verbindung herstellen; Falls der Versuch nicht erfolgreich sein sollte, die Sensoren von der XCU-SRH-Platine trennen und die Widerstand messen, um die Integrität des Kabels und der Sensoren zu überprüfen; Sensoren wenn nötig ersetzen"
+          "remedy": "Korrekte Verbindung herstellen. Falls der Versuch nicht erfolgreich sein sollte, die Sensoren von der XCU-SRH-Platine trennen und die Widerstand messen, um die Integrität des Kabels und der Sensoren zu überprüfen. Sensoren wenn nötig ersetzen"
         },
         {
           "text": "Fehlerhafte Signalauswertung in der XCU- SRH-Platine",
@@ -1519,15 +1519,15 @@
       "causes": [
         {
           "text": "Kalter Hydraulikkreislauf, z",
-          "remedy": "Es kann nötig sein, die Temperatur temporär durch einen Zusatzheizer zu erhöhen, um den aktiven Betrieb zu ermöglichen; Danach den Alarm zurücksetzen und einen neuen Versuch starten"
+          "remedy": "Es kann nötig sein, die Temperatur temporär durch einen Zusatzheizer zu erhöhen, um den aktiven Betrieb zu ermöglichen. Danach den Alarm zurücksetzen und einen neuen Versuch starten"
         },
         {
           "text": "Außentemperatur ist zu niedrig",
-          "remedy": "Kein Handlungsbedarf; Die Wärmepumpe kann wieder in Betrieb genommen werden, sobald die Außentemperatur gestiegen ist"
+          "remedy": "Kein Handlungsbedarf. Die Wärmepumpe kann wieder in Betrieb genommen werden, sobald die Außentemperatur gestiegen ist"
         },
         {
           "text": "Kältemittelfüllstand ist zu gering",
-          "remedy": "Nach einem möglichen Leck suchen; Das Leck abdichten und Kältemittelstand berichtigen"
+          "remedy": "Nach einem möglichen Leck suchen. Das Leck abdichten und Kältemittelstand berichtigen"
         }
       ],
       "remedies": [],
@@ -1545,7 +1545,7 @@
         },
         {
           "text": "Der Kühlkörper für den Wechselrichter im Luftkasten des Außengeräts ist durch Ablagerungen verstopft, oder die Wärmeleitung zwischen Wechselrichter und Kühlkörper ist schlecht",
-          "remedy": "Korrekte montage von Wechselrichter und Kühlkörper überprüfen; Den Kühlkörper reinigen"
+          "remedy": "Korrekte montage von Wechselrichter und Kühlkörper überprüfen. Den Kühlkörper reinigen"
         }
       ],
       "remedies": [],
@@ -1573,7 +1573,7 @@
       "causes": [
         {
           "text": "Defekte XCU-SRH-Platine",
-          "remedy": "Ein Unterbrechen und Wiedereinschalten der Stromversorgung versuchen; Sollte der Fehlercode weiterhin vorhanden sein, die XCU-SRH-Platine ersetzen"
+          "remedy": "Ein Unterbrechen und Wiedereinschalten der Stromversorgung versuchen. Sollte der Fehlercode weiterhin vorhanden sein, die XCU-SRH-Platine ersetzen"
         }
       ],
       "remedies": [],
@@ -1587,7 +1587,7 @@
       "causes": [
         {
           "text": "Die Umgebungstemperatur ist mit großer Wahrscheinlichkeit zu hoch",
-          "remedy": "Kein Handlungsbedarf; Die Wärmepumpe kann wieder in Betrieb genommen werden, wenn die Verdampfungstemperatur sinkt"
+          "remedy": "Kein Handlungsbedarf. Die Wärmepumpe kann wieder in Betrieb genommen werden, wenn die Verdampfungstemperatur sinkt"
         }
       ],
       "remedies": [],
@@ -1601,7 +1601,7 @@
       "causes": [
         {
           "text": "Zu niedrige Umgebungstemperatur",
-          "remedy": "Kein Handlungsbedarf; Die Wärmepumpe kann wieder in Betrieb genommen werden, wenn die Verdampfungstemperatur steigt"
+          "remedy": "Kein Handlungsbedarf. Die Wärmepumpe kann wieder in Betrieb genommen werden, wenn die Verdampfungstemperatur steigt"
         },
         {
           "text": "Blockierter oder geringer Luftstrom durch den Luftwärmetauscher der Wärmepumpe",
@@ -1609,7 +1609,7 @@
         },
         {
           "text": "Die Luft kann vom Luftauslass zum Lufteinlass zurück gelangen, wenn die Wärmepumpe in einem kleinen Raum untergebracht ist, was zu einem vorzeitigen Stopp führen kann",
-          "remedy": "Die Lufteintrittstemperatur TL2 mit der Außentemperatur T1 vergleichen; Wenn TL2 deutlich niedriger ist, z. B. 2 oder mehr Grad niedriger als T1, kann dies ein Zeichen für eine schlechte Platzierung der Wärmepumpe sein"
+          "remedy": "Die Lufteintrittstemperatur TL2 mit der Außentemperatur T1 vergleichen. Wenn TL2 deutlich niedriger ist, z. B. 2 oder mehr Grad niedriger als T1, kann dies ein Zeichen für eine schlechte Platzierung der Wärmepumpe sein"
         }
       ],
       "remedies": [],
@@ -1623,11 +1623,11 @@
       "causes": [
         {
           "text": "Temperatur des Heizsystems zu niedrig",
-          "remedy": "Kein Handlungsbedarf; Die Wärmepumpe kann wieder in Betrieb genommen werden, sobald die Zusatzheizung die Wärmeträgertemperatur auf ein geeignetes Niveau angehoben hat"
+          "remedy": "Kein Handlungsbedarf. Die Wärmepumpe kann wieder in Betrieb genommen werden, sobald die Zusatzheizung die Wärmeträgertemperatur auf ein geeignetes Niveau angehoben hat"
         },
         {
           "text": "Außentemperatur zu niedrig",
-          "remedy": "Kein Handlungsbedarf; Die Wärmepumpe kann wieder in Betrieb genommen werden, sobald die Außentemperatur steigt"
+          "remedy": "Kein Handlungsbedarf. Die Wärmepumpe kann wieder in Betrieb genommen werden, sobald die Außentemperatur steigt"
         }
       ],
       "remedies": [],
@@ -1641,11 +1641,11 @@
       "causes": [
         {
           "text": "Das elektronische Expansionventil VR1 sitzt in geöffneter Position fest",
-          "remedy": "Sicherstellen dass der Motor richtig am Ventil montiert ist; S. separater Abschnitt im Wartungshandbuch zum Testen des Expansionsventils"
+          "remedy": "Sicherstellen dass der Motor richtig am Ventil montiert ist. S. separater Abschnitt im Wartungshandbuch zum Testen des Expansionsventils"
         },
         {
           "text": "Das 4-Wege-Ventil VR4 im Kältemittelkreislauf hat sich in einer mittleren Position verklemmt, was zu einem ungewollten Druckausgleich führt",
-          "remedy": "Elektrische Verbindung und Signal zum Magneten am Ventil prüfen; Versuchen Sie, es im Handbetrieb hin und her zu schalten"
+          "remedy": "Elektrische Verbindung und Signal zum Magneten am Ventil prüfen. Versuchen Sie, es im Handbetrieb hin und her zu schalten"
         },
         {
           "text": "Die Messung vom Niederdrucksensor JR0 ist fehlerhaft",
@@ -1667,7 +1667,7 @@
       "causes": [
         {
           "text": "Der Ausgang für die Auffangwannenheizung ist ständig eingeschaltet",
-          "remedy": "Das System in den manuellen Betrieb umschalten und den Ausgang der Auffangwannenheizung auf aus stellen; Die Ausgangsspannung messen; Wenn der Ausgang immer noch aktiv ist, die XCU-SRH-Platine ersetzen"
+          "remedy": "Das System in den manuellen Betrieb umschalten und den Ausgang der Auffangwannenheizung auf aus stellen. Die Ausgangsspannung messen. Wenn der Ausgang immer noch aktiv ist, die XCU-SRH-Platine ersetzen"
         }
       ],
       "remedies": [],
@@ -1697,7 +1697,7 @@
         },
         {
           "text": "Umschaltventil VW1 schaltet nicht von Heizen auf DHW",
-          "remedy": "Umschaltventil im Handbetrieb testen; Sicherstellen, dass die Signalverkabelung für den Schrittmotor ordnungsgemäß angeschlossen ist"
+          "remedy": "Umschaltventil im Handbetrieb testen. Sicherstellen, dass die Signalverkabelung für den Schrittmotor ordnungsgemäß angeschlossen ist"
         },
         {
           "text": "Elektrische Heizung ist defekt",
@@ -1723,7 +1723,7 @@
         },
         {
           "text": "Defekter Sensor",
-          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen; Den gemessenen Wert mit einem Tabellenwert vergleichen; Sensor wenn nötig ersetzen"
+          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen. Den gemessenen Wert mit einem Tabellenwert vergleichen. Sensor wenn nötig ersetzen"
         }
       ],
       "remedies": [],
@@ -1741,7 +1741,7 @@
         },
         {
           "text": "Defekter Sensor",
-          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen; Den gemessenen Wert mit einem Tabellenwert vergleichen; Sensor wenn nötig ersetzen"
+          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen. Den gemessenen Wert mit einem Tabellenwert vergleichen. Sensor wenn nötig ersetzen"
         },
         {
           "text": "Defekte XCU-THH-Platine",
@@ -1763,7 +1763,7 @@
         },
         {
           "text": "Defekter Sensor",
-          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen; Den gemessenen Wert mit einem Tabellenwert vergleichen; Sensor wenn nötig ersetzen"
+          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen. Den gemessenen Wert mit einem Tabellenwert vergleichen. Sensor wenn nötig ersetzen"
         }
       ],
       "remedies": [],
@@ -1781,7 +1781,7 @@
         },
         {
           "text": "Defekter Sensor",
-          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen; Den gemessenen Wert mit einem Tabellenwert vergleichen; Sensor wenn nötig ersetzen"
+          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen. Den gemessenen Wert mit einem Tabellenwert vergleichen. Sensor wenn nötig ersetzen"
         },
         {
           "text": "Defekte XCU-THH-Platine",
@@ -1803,7 +1803,7 @@
         },
         {
           "text": "Defekter Sensor",
-          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen; Den gemessenen Wert mit einem Tabellenwert vergleichen; Sensor wenn nötig ersetzen"
+          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen. Den gemessenen Wert mit einem Tabellenwert vergleichen. Sensor wenn nötig ersetzen"
         }
       ],
       "remedies": [],
@@ -1821,7 +1821,7 @@
         },
         {
           "text": "Defekter Sensor",
-          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen; Den gemessenen Wert mit einem Tabellenwert vergleichen; Sensor wenn nötig ersetzen"
+          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen. Den gemessenen Wert mit einem Tabellenwert vergleichen. Sensor wenn nötig ersetzen"
         },
         {
           "text": "Defekte XCU-THH-Platine",
@@ -1843,7 +1843,7 @@
         },
         {
           "text": "Defekter Sensor",
-          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen; Den gemessenen Wert mit einem Tabellenwert vergleichen; Sensor wenn nötig ersetzen"
+          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen. Den gemessenen Wert mit einem Tabellenwert vergleichen. Sensor wenn nötig ersetzen"
         }
       ],
       "remedies": [],
@@ -1861,7 +1861,7 @@
         },
         {
           "text": "Defekter Sensor",
-          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen; Den gemessenen Wert mit einem Tabellenwert vergleichen; Sensor wenn nötig ersetzen"
+          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen. Den gemessenen Wert mit einem Tabellenwert vergleichen. Sensor wenn nötig ersetzen"
         },
         {
           "text": "Defekte XCU-THH-Platine",
@@ -1883,7 +1883,7 @@
         },
         {
           "text": "Defekter Sensor",
-          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen; Den gemessenen Wert mit einem Tabellenwert vergleichen; Sensor wenn nötig ersetzen"
+          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen. Den gemessenen Wert mit einem Tabellenwert vergleichen. Sensor wenn nötig ersetzen"
         }
       ],
       "remedies": [],
@@ -1901,7 +1901,7 @@
         },
         {
           "text": "Defekter Sensor",
-          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen; Den gemessenen Wert mit einem Tabellenwert vergleichen; Sensor wenn nötig ersetzen"
+          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen. Den gemessenen Wert mit einem Tabellenwert vergleichen. Sensor wenn nötig ersetzen"
         },
         {
           "text": "Defekte XCU-THH-Platine",
@@ -1923,7 +1923,7 @@
         },
         {
           "text": "Defekter Sensor",
-          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen; Den gemessenen Wert mit einem Tabellenwert vergleichen; Sensor wenn nötig ersetzen"
+          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen. Den gemessenen Wert mit einem Tabellenwert vergleichen. Sensor wenn nötig ersetzen"
         }
       ],
       "remedies": [],
@@ -1941,7 +1941,7 @@
         },
         {
           "text": "Defekter Sensor",
-          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen; Den gemessenen Wert mit einem Tabellenwert vergleichen; Sensor wenn nötig ersetzen"
+          "remedy": "Den Sensor von der XCU-THH-Platine trennen und den Widerstand mit einem Multimeter testen. Den gemessenen Wert mit einem Tabellenwert vergleichen. Sensor wenn nötig ersetzen"
         },
         {
           "text": "Defekte XCU-THH-Platine",
@@ -1959,11 +1959,11 @@
       "causes": [
         {
           "text": "Überhitzungsschutz wurde ausgelöst",
-          "remedy": "Den Überhitzungsschutz zurücksetzen; Bitte bachten, dass der Knopf stark gedrückt werden muss; Beim Reset ist ein Klicken zu hören"
+          "remedy": "Den Überhitzungsschutz zurücksetzen. Bitte bachten, dass der Knopf stark gedrückt werden muss. Beim Reset ist ein Klicken zu hören"
         },
         {
           "text": "Niedriger Systemdruck",
-          "remedy": "Heizsystem nach Anleitung im Installationshandbuch entlüften; Heizsystem neu befüllen"
+          "remedy": "Heizsystem nach Anleitung im Installationshandbuch entlüften. Heizsystem neu befüllen"
         },
         {
           "text": "Zugesetzter Filterkugelhahn an der Wärmeträger-Rücklaufleitung",
@@ -1975,11 +1975,11 @@
         },
         {
           "text": "Defekter Überhitzungsschutz",
-          "remedy": "Grenztemperatur von 96°C für den Überhitzungsschutz überprüfen; Überhitzungsschutz, wenn er zu früh auslöst ersetzen"
+          "remedy": "Grenztemperatur von 96°C für den Überhitzungsschutz überprüfen. Überhitzungsschutz, wenn er zu früh auslöst ersetzen"
         },
         {
           "text": "Umwälzpumpe PC0 läuft nicht",
-          "remedy": "Das Alarmprotokoll überprüfen, um festzustellen, ob PC0 in Verbindung mit diesem Fehler einen Alarm ausgelöst hat, und die Hinweise zur Fehlerbehebung für diesen Code befolgen; Da PC0 keinen Alarm auslösen kann, wenn seine Versorgungsspannung fehlt, muss auch die Versorgungsspannung überprüft werden"
+          "remedy": "Das Alarmprotokoll überprüfen, um festzustellen, ob PC0 in Verbindung mit diesem Fehler einen Alarm ausgelöst hat, und die Hinweise zur Fehlerbehebung für diesen Code befolgen. Da PC0 keinen Alarm auslösen kann, wenn seine Versorgungsspannung fehlt, muss auch die Versorgungsspannung überprüft werden"
         },
         {
           "text": "Defekte Umwälzpumpe",
@@ -1987,7 +1987,7 @@
         },
         {
           "text": "Defekte XCU-SEH-Platine",
-          "remedy": "Jeden elektrischen Heizungsausgang einzeln über die HMI im manuellen Modus aus- und wieder einschalten; Das entsprechende Steuersignal an der XCU- SEH-Platine messen; Wenn ein Ausgang unabhängig von der Einstellung ständig aktiv ist, die XCU-SEH-Platine ersetzen"
+          "remedy": "Jeden elektrischen Heizungsausgang einzeln über die HMI im manuellen Modus aus- und wieder einschalten. Das entsprechende Steuersignal an der XCU- SEH-Platine messen. Wenn ein Ausgang unabhängig von der Einstellung ständig aktiv ist, die XCU-SEH-Platine ersetzen"
         }
       ],
       "remedies": [],
@@ -2059,7 +2059,7 @@
       "causes": [
         {
           "text": "Defekter Sensor",
-          "remedy": "Sicherstellen, dass die Temperaturmesswerte sinnvoll sind; Die verschiedenen Sensoren überprüfen und ihre Messwerte mit denen eines externen Thermometers vergleichen"
+          "remedy": "Sicherstellen, dass die Temperaturmesswerte sinnvoll sind. Die verschiedenen Sensoren überprüfen und ihre Messwerte mit denen eines externen Thermometers vergleichen"
         }
       ],
       "remedies": [],
@@ -2073,7 +2073,7 @@
       "causes": [
         {
           "text": "Schaltpunkt des externen Übertemperaturschalters am Fußbodenheizkreis ist zu niedrig eingestellt",
-          "remedy": "Schaltpunkt überprüfen und wenn nötig korrigieren; Sicherstellen, dass die Maximaltemperatur für den entsprechenden Fußbodentyp nicht überschritten wird"
+          "remedy": "Schaltpunkt überprüfen und wenn nötig korrigieren. Sicherstellen, dass die Maximaltemperatur für den entsprechenden Fußbodentyp nicht überschritten wird"
         },
         {
           "text": "Falsche Konfiguration oder externer Eingang für den Übertemperaturschalter verwendet",
@@ -2089,7 +2089,7 @@
         },
         {
           "text": "Zu geringer Volumenstrom Wärmeträger",
-          "remedy": "Das Wärmeträgerdelta überprüfen; Sollten weitere Fehlercodes mit Bezug auf die Umwälzpumpe PC0 im Protokoll vorhanden sein, die Hinweise zur Fehlerbehebung dieser Alarmcodes befolgen"
+          "remedy": "Das Wärmeträgerdelta überprüfen. Sollten weitere Fehlercodes mit Bezug auf die Umwälzpumpe PC0 im Protokoll vorhanden sein, die Hinweise zur Fehlerbehebung dieser Alarmcodes befolgen"
         }
       ],
       "remedies": [],
@@ -2103,11 +2103,11 @@
       "causes": [
         {
           "text": "Es gibt Aussetzer in der CAN-Bus Verbindung zwischen den Platinen XCU- THH (IDU) und XCU-SRH (ODU)",
-          "remedy": "Integrität des Kabels überprüfen; Lösen und neues Verbinden des Kabels versuchen"
+          "remedy": "Integrität des Kabels überprüfen. Lösen und neues Verbinden des Kabels versuchen"
         },
         {
           "text": "Mögliche Störung des CAN-Busses durch unzureichenden Abstand zwischen CAN- Bus-Kabel und Stromkabeln",
-          "remedy": "Ein Abstand von 10 cm zwischen CAN- Bus Kabel und Stromkabel ist anzuraten; Für weitere Informationen das Installationshandbuch zu Rate ziehen"
+          "remedy": "Ein Abstand von 10 cm zwischen CAN- Bus Kabel und Stromkabel ist anzuraten. Für weitere Informationen das Installationshandbuch zu Rate ziehen"
         }
       ],
       "remedies": [],
@@ -2121,11 +2121,11 @@
       "causes": [
         {
           "text": "CAN-Bus Verbindung zwischen den Platinen XCU-THH (IDU) und XCU-SRH (ODU) hat Aussetzer oder wurde unterbrochen",
-          "remedy": "Integrität des Kabels überprüfen; Lösen und neues Verbinden des Kabels versuchen"
+          "remedy": "Integrität des Kabels überprüfen. Lösen und neues Verbinden des Kabels versuchen"
         },
         {
           "text": "Mögliche Störung des CAN-Busses durch unzureichenden Abstand zwischen CAN- Bus-Kabel und Stromkabeln",
-          "remedy": "Ein Abstand von 10 cm zwischen CAN- Bus Kabel und Stromkabel ist anzuraten; Für weitere Informationen das Installationshandbuch zu Rate ziehen"
+          "remedy": "Ein Abstand von 10 cm zwischen CAN- Bus Kabel und Stromkabel ist anzuraten. Für weitere Informationen das Installationshandbuch zu Rate ziehen"
         }
       ],
       "remedies": [],
@@ -2171,7 +2171,7 @@
         },
         {
           "text": "Schütz/Relais der elektrischen Heizung hängt in einer aktiven Stellung fest",
-          "remedy": "Die elektrische Heizung manuell über die HMI bedienen; Jede Stufe einzeln ein- /ausschalten und die Leistung an jedem Schalter messen; Wenn ein Schütz unabhängig vom Aktivierungssignal aktiv ist, das Schütz ersetzen; Wenn Relais auf der XCU-SEH-Platine anstelle von Schützen verwendet werden, XCU-SEH austauschen"
+          "remedy": "Die elektrische Heizung manuell über die HMI bedienen. Jede Stufe einzeln ein- /ausschalten und die Leistung an jedem Schalter messen. Wenn ein Schütz unabhängig vom Aktivierungssignal aktiv ist, das Schütz ersetzen. Wenn Relais auf der XCU-SEH-Platine anstelle von Schützen verwendet werden, XCU-SEH austauschen"
         }
       ],
       "remedies": [],
@@ -2189,7 +2189,7 @@
         },
         {
           "text": "Kurzschluss des Taupunktwächters, entweder aufgrund von Kondensat auf dem Sensor (beabsichtigte Funktion) oder aufgrund eines beschädigten Kabels/Schutzes",
-          "remedy": "Integrität des Kabels überprüfen; Taupunktsensor wenn nötig ersetzten"
+          "remedy": "Integrität des Kabels überprüfen. Taupunktsensor wenn nötig ersetzten"
         }
       ],
       "remedies": [],
@@ -2207,7 +2207,7 @@
         },
         {
           "text": "Kurzschluss des Taupunktwächters, entweder aufgrund von Kondensat auf dem Sensor (beabsichtigte Funktion) oder aufgrund eines beschädigten Kabels/Schutzes",
-          "remedy": "Integrität des Kabels überprüfen; Taupunktsensor wenn nötig ersetzten"
+          "remedy": "Integrität des Kabels überprüfen. Taupunktsensor wenn nötig ersetzten"
         }
       ],
       "remedies": [],
@@ -2225,15 +2225,15 @@
         },
         {
           "text": "Falscher Messwert vom Sensor TC3/TC1/T0",
-          "remedy": "Temperaturanzeige im Display mit separater Messung durch einen externen Sensor/Thermometer vergleichen; Den Sensor falls nötig ersetzen"
+          "remedy": "Temperaturanzeige im Display mit separater Messung durch einen externen Sensor/Thermometer vergleichen. Den Sensor falls nötig ersetzen"
         },
         {
           "text": "Das System befindet sich im Heizmodus, aber das Umschaltventil hat nicht wie vorgesehen von der DHW-Position umgeschalten",
-          "remedy": "Umschaltventil VW1 im manuellen Modus über das HMI testen; Sicherstellen, dass der Schrittmotor ordnungsgemäß auf dem Ventil angebracht ist und dass die Kabel richtig angeschlossen sind; Den Schrittmotor oder die Verkabelung falls nötig ersetzen"
+          "remedy": "Umschaltventil VW1 im manuellen Modus über das HMI testen. Sicherstellen, dass der Schrittmotor ordnungsgemäß auf dem Ventil angebracht ist und dass die Kabel richtig angeschlossen sind. Den Schrittmotor oder die Verkabelung falls nötig ersetzen"
         },
         {
           "text": "Das Schütz der elektischen Heizung hängt in der aktiven Position fest",
-          "remedy": "Elektrischen Zuheizer manuell über das HMI bedienen und jede Stufe einzeln ein-/ausschalten; Leistung an jedem Schalter messen; Wenn ein Schütz unabhängig vom Aktivierungssignal aktiv ist, das Schütz ersetzen"
+          "remedy": "Elektrischen Zuheizer manuell über das HMI bedienen und jede Stufe einzeln ein-/ausschalten. Leistung an jedem Schalter messen. Wenn ein Schütz unabhängig vom Aktivierungssignal aktiv ist, das Schütz ersetzen"
         }
       ],
       "remedies": [],
@@ -2259,7 +2259,7 @@
         },
         {
           "text": "Rückschlagventil in den Verbindungsleitungen zwischen IDU und ODU ist blockiert",
-          "remedy": "Rückschlagventil überprüfen.Möglicherweise ist der Öffnungswiderstand des Rückschlagventils zu hoch; Falls nötig Ventil ersetzen"
+          "remedy": "Rückschlagventil überprüfen.Möglicherweise ist der Öffnungswiderstand des Rückschlagventils zu hoch. Falls nötig Ventil ersetzen"
         }
       ],
       "remedies": [],
@@ -2329,7 +2329,7 @@
       "causes": [
         {
           "text": "Umwälzpumpe ist durch Verschmutzungen zugesetzt",
-          "remedy": "Umwälzpumpe ersetzen; Zustand des Partikelfilters überprüfen; Sicherstellen, dass die im Installationshandbuch beschrieben Anforderungen an die Wasserqualität erfüllt sind"
+          "remedy": "Umwälzpumpe ersetzen. Zustand des Partikelfilters überprüfen. Sicherstellen, dass die im Installationshandbuch beschrieben Anforderungen an die Wasserqualität erfüllt sind"
         }
       ],
       "remedies": [],
@@ -2343,7 +2343,7 @@
       "causes": [
         {
           "text": "Spannungsversorgung ist zu niedrig",
-          "remedy": "Spannung messen; Wenn die Spannungsversorgung im Allgemeinen niedrig ist, den Energieversorger kontaktieren"
+          "remedy": "Spannung messen. Wenn die Spannungsversorgung im Allgemeinen niedrig ist, den Energieversorger kontaktieren"
         }
       ],
       "remedies": [],
@@ -2357,7 +2357,7 @@
       "causes": [
         {
           "text": "Defekte Umwälzpumpe",
-          "remedy": "Stromzufuhr aus- und wiedereinschalten; Sollte der Alarm weiterhin auftreten, die Umwälzpumpe PC0 ersetzen"
+          "remedy": "Stromzufuhr aus- und wiedereinschalten. Sollte der Alarm weiterhin auftreten, die Umwälzpumpe PC0 ersetzen"
         }
       ],
       "remedies": [],
@@ -2441,7 +2441,7 @@
       "causes": [
         {
           "text": "Umwälzpumpe ist durch Verschmutzungen zugesetzt",
-          "remedy": "Umwälzpumpe ersetzen; Zustand des Partikelfilters überprüfen; Sicherstellen, dass die im Installationshandbuch beschrieben Anforderungen an die Wasserqualität erfüllt sind"
+          "remedy": "Umwälzpumpe ersetzen. Zustand des Partikelfilters überprüfen. Sicherstellen, dass die im Installationshandbuch beschrieben Anforderungen an die Wasserqualität erfüllt sind"
         }
       ],
       "remedies": [],
@@ -2455,7 +2455,7 @@
       "causes": [
         {
           "text": "Spannungsversorgung ist zu niedrig",
-          "remedy": "Spannung messen; Wenn die Spannungsversorgung im Allgemeinen niedrig ist, den Energieversorger kontaktieren"
+          "remedy": "Spannung messen. Wenn die Spannungsversorgung im Allgemeinen niedrig ist, den Energieversorger kontaktieren"
         }
       ],
       "remedies": [],
@@ -2469,7 +2469,7 @@
       "causes": [
         {
           "text": "Defekte Umwälzpumpe",
-          "remedy": "Stromzufuhr aus- und wiedereinschalten; Sollte der Alarm weiterhin auftreten, die Umwälzpumpe PC1 ersetzen"
+          "remedy": "Stromzufuhr aus- und wiedereinschalten. Sollte der Alarm weiterhin auftreten, die Umwälzpumpe PC1 ersetzen"
         }
       ],
       "remedies": [],
@@ -2525,7 +2525,7 @@
       "causes": [
         {
           "text": "Defekte XCU-THH-Platine",
-          "remedy": "Versuchen, SW neu zu laden; Besteht der Fehler weiterhin, die XCU-THH-Platine ersetzen"
+          "remedy": "Versuchen, SW neu zu laden. Besteht der Fehler weiterhin, die XCU-THH-Platine ersetzen"
         }
       ],
       "remedies": [],
@@ -2539,7 +2539,7 @@
       "causes": [
         {
           "text": "Vorübergehend hohe Arbeitsbelastung für den Controller",
-          "remedy": "Das Problem sollte innerhalb von 5 Minuten von selbst verschwinden; Wenn eine neuere Software verfügbar ist, sollte diese aktualisiert werden"
+          "remedy": "Das Problem sollte innerhalb von 5 Minuten von selbst verschwinden. Wenn eine neuere Software verfügbar ist, sollte diese aktualisiert werden"
         }
       ],
       "remedies": [],

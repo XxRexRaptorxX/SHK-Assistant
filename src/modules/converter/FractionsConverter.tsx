@@ -3,9 +3,10 @@ import { useSessionState } from '../../lib/sessionState'
 import { formatSignificant } from '../../lib/number'
 import { useSettings } from '../../settings/settings'
 import { ResultsTable, ValueInput } from './converterUi'
-import { DENOMINATOR_LABELS, FRACTION_DENOMINATORS, inDenominator } from './fractions'
-import { parseFraction } from './ratio'
+import { DENOMINATOR_LABELS, FRACTION_DENOMINATORS, inDenominator, toDenominator } from './fractions'
+import { parseFraction, toFraction } from './ratio'
 import { formatFraction } from './RatioConverter'
+import { aligned, withStacked } from './StackedFraction'
 
 interface FractionsConverterProps {
   initialValue?: string
@@ -25,7 +26,8 @@ export function FractionsConverter({ initialValue = '3/4', rare = [], hideRareUn
   const invalid = raw.trim() !== '' && value === undefined
 
   return (
-    <section className="mt-2" aria-label="Brüche umrechnen">
+    // Unabhängig von der Einstellung „Bruch-Schreibweise“: hier geht es um die Brüche selbst
+    <section className="mt-2" aria-label="Brüche umrechnen" data-keep-fractions>
       <label htmlFor={`${id}-value`} className="block font-semibold">
         Bruch oder Zahl
       </label>
@@ -45,11 +47,16 @@ export function FractionsConverter({ initialValue = '3/4', rare = [], hideRareUn
           value === undefined
             ? []
             : [
-                { key: 'reduced', value: formatFraction(value), label: 'Gekürzt', highlight: true },
-                { key: 'decimal', value: formatSignificant(value), label: 'Dezimalzahl' },
+                {
+                  key: 'reduced',
+                  value: withStacked(formatFraction(value), toFraction(value)),
+                  label: 'Gekürzt',
+                  highlight: true,
+                },
+                { key: 'decimal', value: aligned(formatSignificant(value)), label: 'Dezimalzahl' },
                 ...denominators.map((d) => ({
                   key: d,
-                  value: inDenominator(value, Number(d)),
+                  value: withStacked(inDenominator(value, Number(d)), toDenominator(value, Number(d))),
                   label: DENOMINATOR_LABELS[d],
                 })),
               ]

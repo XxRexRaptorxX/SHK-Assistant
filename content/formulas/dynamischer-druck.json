@@ -6,7 +6,7 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Dynamischer Druck",
-  "description": "Berechnet den dynamischen Druck (Staudruck) eines strömenden Mediums aus Dichte und Strömungsgeschwindigkeit.\n\nDer dynamische Druck steigt mit dem Quadrat der Geschwindigkeit.\n\n**Praxis:** Grundlage für Druckverlustberechnungen in Rohr- und Luftleitungen; in der Lüftung z. B. beim Messen von Luftgeschwindigkeiten mit dem Staurohr.",
+  "description": "Berechnet den dynamischen Druck (Staudruck) eines strömenden Mediums aus Dichte und Strömungsgeschwindigkeit.\n\nDer dynamische Druck steigt mit dem Quadrat der Geschwindigkeit.\n\n**Praxis:** Grundlage für Druckverlustberechnungen in Rohr- und Luftleitungen. In der Lüftung z. B. beim Messen von Luftgeschwindigkeiten mit dem Staurohr.",
   "explanation": {
     "working": "Ein strömendes Medium hat Bewegungsenergie. Für eine Masse m ist sie ½ · m · v². Bezieht man sie auf das Volumen (m / V = ρ), wird daraus ½ · ρ · v². Eine Energie je Volumen hat die Einheit J/m³ = N/m² = Pa, also die eines Drucks.\n\n1. Geschwindigkeit quadrieren: v².\n2. Mit der Dichte multiplizieren: ρ · v².\n3. Halbieren: p_dy = ρ · v² / 2.\n\nEinheit: kg/m³ · m²/s² = kg/(m · s²) = Pa.",
     "meaning": "p_dy ist der Druck, der entsteht, wenn die Strömung an einer Stelle vollständig abgebremst wird (Staudruck), z. B. an der Öffnung eines Staurohrs. Er ist ein Anteil des Gesamtdrucks und die Bezugsgröße, mit der Reibungs- und Einzelwiderstände berechnet werden."

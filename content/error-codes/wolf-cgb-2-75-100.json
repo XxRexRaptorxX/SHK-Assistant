@@ -1,0 +1,739 @@
+{
+  "id": "error-codes.wolf-cgb-2-75-100",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Operating instructions for contractors CGB-2-75/100 (8616724_202108), 08/2021, S. 60–64",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Wolf",
+  "deviceType": "Gas-Brennwerttherme",
+  "series": [
+    "CGB-2-75, CGB-2-100"
+  ],
+  "controller": "Störungen · Regelungsplatine HCM-2, Feuerungsautomat GBC-p",
+  "validity": "Störungen aus der englischen Betriebsanleitung für die Fachkraft 8616724_202108 (Ausgabe CN/EN, 08/2021), eigene Übersetzung. Verriegelnde Störungen zeigt das Display mit Schlosssymbol. Achtung laut Anleitung: Störungen nicht ohne Beheben der Ursache quittieren. Bei zu hoher Abgastemperatur erst die Abgasanlage abkühlen lassen. Die Datei stammt vermutlich von wolf.eu, der genaue Link ist nicht festgehalten (verlinkt ist die Startseite).",
+  "documents": [
+    {
+      "title": "Operating instructions for contractors CGB-2-75/100",
+      "number": "8616724_202108",
+      "edition": "08/2021",
+      "url": "https://www.wolf.eu/",
+      "pages": "60–64"
+    }
+  ],
+  "codes": [
+    {
+      "code": "1",
+      "meaning": "Übertemperatur Wärmetauscher (HLSC)",
+      "causes": [
+        {
+          "text": "Sicherheitstemperaturbegrenzer hat ausgelöst"
+        },
+        {
+          "text": "Temperatur am Brennkammerdeckel über 170 °C"
+        }
+      ],
+      "remedies": [
+        "Fühler und Leitung prüfen",
+        "Heizkreispumpe prüfen",
+        "Anlage entlüften",
+        "Entriegelungstaste drücken",
+        "Wärmetauscher reinigen"
+      ],
+      "page": "60"
+    },
+    {
+      "code": "2",
+      "meaning": "Übertemperatur TB",
+      "causes": [
+        {
+          "text": "EHLSC1 über 105 °C"
+        },
+        {
+          "text": "EHLSC2 über 105 °C"
+        }
+      ],
+      "remedies": [
+        "Fühler und Leitung prüfen",
+        "Heizkreispumpe prüfen",
+        "Anlage entlüften",
+        "Entriegelungstaste drücken",
+        "Wärmetauscher reinigen"
+      ],
+      "page": "61"
+    },
+    {
+      "code": "3",
+      "meaning": "Drift der eHLSC-Fühler",
+      "causes": [
+        {
+          "text": "Temperaturunterschied zwischen eHLSC1 und eHLSC2 über 6 °C"
+        }
+      ],
+      "remedies": [
+        "Fühler und Leitung prüfen",
+        "Schmutzfänger reinigen",
+        "Heizkreispumpe prüfen",
+        "Anlage entlüften",
+        "Entriegelungstaste drücken",
+        "Wärmetauscher reinigen"
+      ],
+      "page": "61"
+    },
+    {
+      "code": "4",
+      "meaning": "Keine Flamme",
+      "causes": [
+        {
+          "text": "Beim Brennerstart keine Flamme bis zum Ende der Sicherheitszeit"
+        },
+        {
+          "text": "Brenner verschmutzt"
+        },
+        {
+          "text": "CO2 falsch eingestellt"
+        },
+        {
+          "text": "Überwachungselektrode defekt"
+        },
+        {
+          "text": "Zündelektrode defekt"
+        },
+        {
+          "text": "Zündtrafo defekt"
+        },
+        {
+          "text": "Zündelektroden verschmutzt"
+        },
+        {
+          "text": "Wärmeerzeuger verschmutzt"
+        }
+      ],
+      "remedies": [
+        "Überwachungselektrode prüfen",
+        "Brenner reinigen",
+        "CO2-Einstellung prüfen",
+        "Zündelektrode und Zündtrafo prüfen",
+        "Entriegelungstaste drücken",
+        "Gasdruck prüfen"
+      ],
+      "page": "61"
+    },
+    {
+      "code": "5",
+      "meaning": "Flammenausfall im Betrieb",
+      "causes": [
+        {
+          "text": "Flammenausfall während des Betriebs"
+        },
+        {
+          "text": "CO2 falsch eingestellt"
+        },
+        {
+          "text": "Überwachungselektrode defekt"
+        },
+        {
+          "text": "Abgasweg verstopft"
+        },
+        {
+          "text": "Kondensatablauf verstopft"
+        }
+      ],
+      "remedies": [
+        "Überwachungselektrode prüfen",
+        "Brenner reinigen",
+        "CO2-Einstellung prüfen",
+        "Entriegelungstaste drücken",
+        "Abgassystem prüfen",
+        "Freien Kondensatablauf prüfen"
+      ],
+      "page": "61"
+    },
+    {
+      "code": "6",
+      "meaning": "Übertemperatur TW",
+      "causes": [
+        {
+          "text": "EHLSC1 oder eHLSC2 hat die Grenze des Temperaturwächters (97 °C) überschritten"
+        }
+      ],
+      "remedies": [
+        "Heizkreispumpe prüfen",
+        "Anlage entlüften",
+        "Fühler prüfen",
+        "Wärmetauscher reinigen"
+      ],
+      "page": "61"
+    },
+    {
+      "code": "7",
+      "meaning": "Übertemperatur Abgasfühler",
+      "causes": [
+        {
+          "text": "Abgastemperatur über 105 °C"
+        }
+      ],
+      "remedies": [
+        "Wärmetauscher reinigen",
+        "Fühler prüfen",
+        "Abgassystem prüfen",
+        "Entriegelungstaste drücken"
+      ],
+      "page": "61"
+    },
+    {
+      "code": "8",
+      "meaning": "Abgas-/Zuluftklappe reagiert nicht",
+      "causes": [
+        {
+          "text": "Kontakt der Abgas-/Zuluftklappe (E1) schließt oder öffnet bei Anforderung nicht"
+        }
+      ],
+      "remedies": [
+        "Verdrahtung der Abgas-/Zuluftklappe prüfen",
+        "Entriegelungstaste drücken"
+      ],
+      "page": "61"
+    },
+    {
+      "code": "10",
+      "meaning": "eHLSC-Fühler defekt",
+      "causes": [
+        {
+          "text": "Temperaturfühler eHLSC1/eHLSC2 oder Leitung defekt"
+        },
+        {
+          "text": "EHLSC-Temperatur unter -10 °C oder über 126 °C"
+        }
+      ],
+      "remedies": [
+        "Entriegelungstaste drücken",
+        "Fühler prüfen",
+        "Leitung prüfen"
+      ],
+      "page": "61"
+    },
+    {
+      "code": "11",
+      "meaning": "Flammenvortäuschung",
+      "causes": [
+        {
+          "text": "Flamme schon vor dem Brennerstart erkannt"
+        }
+      ],
+      "remedies": [
+        "Entriegelungstaste drücken",
+        "Überwachungselektrode prüfen"
+      ],
+      "page": "61"
+    },
+    {
+      "code": "12",
+      "meaning": "Kesselfühler defekt",
+      "causes": [
+        {
+          "text": "Kesselfühler oder Leitung defekt"
+        },
+        {
+          "text": "Kesseltemperatur unter 0 °C oder über 98 °C"
+        }
+      ],
+      "remedies": [
+        "Fühler prüfen",
+        "Leitung prüfen"
+      ],
+      "page": "61"
+    },
+    {
+      "code": "13",
+      "meaning": "Abgasfühler defekt",
+      "causes": [
+        {
+          "text": "Abgasfühler oder Leitung defekt"
+        },
+        {
+          "text": "Abgastemperatur unter -10 °C oder über 126 °C"
+        }
+      ],
+      "remedies": [
+        "Entriegelungstaste drücken",
+        "Fühler prüfen",
+        "Leitung prüfen"
+      ],
+      "page": "62"
+    },
+    {
+      "code": "14",
+      "meaning": "Speicherfühler SF defekt",
+      "causes": [
+        {
+          "text": "Speicherfühler oder Leitung defekt"
+        },
+        {
+          "text": "Speichertemperatur unter 1 °C oder über 95 °C"
+        }
+      ],
+      "remedies": [
+        "Fühler prüfen",
+        "Leitung prüfen"
+      ],
+      "page": "62"
+    },
+    {
+      "code": "15",
+      "meaning": "Außenfühler defekt",
+      "causes": [
+        {
+          "text": "Außentemperaturfühler oder Leitung defekt"
+        }
+      ],
+      "remedies": [
+        "Fühler prüfen",
+        "Leitung prüfen"
+      ],
+      "page": "62"
+    },
+    {
+      "code": "16",
+      "meaning": "Rücklauffühler defekt",
+      "causes": [
+        {
+          "text": "Rücklauffühler oder Leitung defekt"
+        },
+        {
+          "text": "Rücklauftemperatur unter 0 °C oder über 95 °C"
+        }
+      ],
+      "remedies": [
+        "Fühler prüfen",
+        "Leitung prüfen"
+      ],
+      "page": "62"
+    },
+    {
+      "code": "20",
+      "meaning": "Relaistest der Gaskombiventile fehlgeschlagen",
+      "causes": [
+        {
+          "text": "Interner Relaistest fehlgeschlagen"
+        },
+        {
+          "text": "Zündtrafo nicht am Feuerungsautomaten angeschlossen"
+        },
+        {
+          "text": "Netz zu schnell aus- und eingeschaltet"
+        }
+      ],
+      "remedies": [
+        "Entriegelungstaste drücken",
+        "Zündtrafo prüfen",
+        "Fachhandwerker rufen",
+        "Leitung zum Zündtrafo prüfen"
+      ],
+      "page": "62"
+    },
+    {
+      "code": "24",
+      "meaning": "Gebläsedrehzahl zu niedrig",
+      "causes": [
+        {
+          "text": "Soll-Gebläsedrehzahl wird nicht erreicht"
+        },
+        {
+          "text": "Netz- oder PWM-Stecker am Gehäuse lose"
+        },
+        {
+          "text": "Verbindung zwischen HCM-2 und GBC-p lose"
+        }
+      ],
+      "remedies": [
+        "Entriegelungstaste drücken",
+        "Netz aus- und wieder einschalten",
+        "Netzleitung zum Gebläse prüfen",
+        "Verbindung zwischen HCM-2 und GBC-p prüfen",
+        "Gebläse prüfen"
+      ],
+      "page": "62"
+    },
+    {
+      "code": "26",
+      "meaning": "Gebläsedrehzahl zu hoch",
+      "causes": [
+        {
+          "text": "Gebläse kommt nicht zum Stillstand"
+        },
+        {
+          "text": "Starker Zug im Abgassystem"
+        },
+        {
+          "text": "Netz- oder PWM-Stecker am Gehäuse lose"
+        },
+        {
+          "text": "Verbindung zwischen HCM-2 und GBC-p lose"
+        }
+      ],
+      "remedies": [
+        "Entriegelungstaste drücken",
+        "Netz aus- und wieder einschalten",
+        "Netzleitung zum Gebläse prüfen",
+        "Verbindung zwischen HCM-2 und GBC-p prüfen",
+        "Gebläse prüfen",
+        "Abgassystem prüfen"
+      ],
+      "page": "62"
+    },
+    {
+      "code": "28",
+      "meaning": "Gasdruckwächter",
+      "causes": [
+        {
+          "text": "Länger als 15 Minuten kein Gasdruck"
+        }
+      ],
+      "remedies": [
+        "Gasversorgung prüfen",
+        "Gasdruckwächter prüfen"
+      ],
+      "page": "62"
+    },
+    {
+      "code": "30",
+      "meaning": "CRC Feuerungsautomat",
+      "causes": [
+        {
+          "text": "EEPROM-Datensatz ungültig"
+        }
+      ],
+      "remedies": [
+        "Entriegelungstaste drücken",
+        "Netz aus- und wieder einschalten",
+        "Kesselcodierstecker tauschen"
+      ],
+      "page": "62"
+    },
+    {
+      "code": "32",
+      "meaning": "Fehler der 23-V-AC-Versorgung",
+      "causes": [
+        {
+          "text": "23-V-AC-Versorgung außerhalb des zulässigen Bereichs"
+        }
+      ],
+      "remedies": [
+        "Netz aus- und wieder einschalten",
+        "Spannung prüfen",
+        "Bauseitige Verdrahtung prüfen",
+        "Bleibt die Störung: Regelungsplatine tauschen"
+      ],
+      "page": "62"
+    },
+    {
+      "code": "35",
+      "meaning": "Kesselcodierstecker (BCC) fehlt",
+      "causes": [
+        {
+          "text": "Codierstecker entfernt oder falsch gesteckt"
+        }
+      ],
+      "remedies": [
+        "Netz aus- und wieder einschalten",
+        "Richtigen Codierstecker wieder einstecken"
+      ],
+      "page": "62"
+    },
+    {
+      "code": "36",
+      "meaning": "CRC des Codiersteckers (BCC-ID) fehlerhaft",
+      "causes": [
+        {
+          "text": "Codierstecker gestört"
+        }
+      ],
+      "remedies": [
+        "Netz aus- und wieder einschalten",
+        "Richtigen Codierstecker wieder einstecken",
+        "Entriegelungstaste drücken",
+        "Fachmann-Code „1111“ eingeben",
+        "Richtigen BCC-Code eingeben"
+      ],
+      "page": "62"
+    },
+    {
+      "code": "37",
+      "meaning": "Falscher Codierstecker (BCC)",
+      "causes": [
+        {
+          "text": "Codierstecker passt nicht zur Platine"
+        },
+        {
+          "text": "Regelungsbauteile vertauscht"
+        }
+      ],
+      "remedies": [
+        "Betriebsschalter betätigen",
+        "Richtigen Codierstecker einsetzen",
+        "Entriegelungstaste drücken",
+        "Fachmann-Code „1111“ eingeben",
+        "Richtigen BCC-Code eingeben"
+      ],
+      "page": "63"
+    },
+    {
+      "code": "38",
+      "meaning": "Codierstecker (BCC) muss aktualisiert werden",
+      "causes": [
+        {
+          "text": "Codierstecker gestört, Platine benötigt einen neuen Codierstecker (bei Ersatzteil)"
+        }
+      ],
+      "remedies": [
+        "Netz aus- und wieder einschalten",
+        "Codierstecker neu einstecken",
+        "Richtigen BCC-Code eingeben",
+        "Codierstecker tauschen"
+      ],
+      "page": "63"
+    },
+    {
+      "code": "39",
+      "meaning": "Systemfehler Codierstecker (BCC)",
+      "causes": [
+        {
+          "text": "Codierstecker gestört"
+        }
+      ],
+      "remedies": [
+        "Betriebsschalter betätigen",
+        "Entriegelungstaste drücken",
+        "Fachmann-Code „1111“ eingeben",
+        "BCC-Code laut Typenschild richtig eingeben",
+        "Codierstecker tauschen"
+      ],
+      "page": "63"
+    },
+    {
+      "code": "41",
+      "meaning": "Strömungsüberwachung",
+      "causes": [
+        {
+          "text": "Rücklauftemperatur höher als Vorlauftemperatur"
+        }
+      ],
+      "remedies": [
+        "Anlage entlüften",
+        "Abgassystem prüfen",
+        "Abgasklappe prüfen"
+      ],
+      "page": "63"
+    },
+    {
+      "code": "52",
+      "meaning": "Max. Speicherladezeit überschritten",
+      "causes": [
+        {
+          "text": "Speicherladung dauert länger als zulässig"
+        }
+      ],
+      "remedies": [
+        "Speicherfühler und Fühlerleitung prüfen",
+        "Lage des Fühlers prüfen",
+        "Speicher entlüften",
+        "Speicherladezeit verlängern"
+      ],
+      "page": "63"
+    },
+    {
+      "code": "53",
+      "meaning": "IO-Regelabweichung",
+      "causes": [
+        {
+          "text": "Winderkennung, starker Sturm"
+        },
+        {
+          "text": "Ionisationssignal unzureichend"
+        },
+        {
+          "text": "Brenner verschmutzt"
+        },
+        {
+          "text": "CO2 falsch eingestellt"
+        }
+      ],
+      "remedies": [
+        "Überwachungselektrode prüfen",
+        "Abgassystem prüfen",
+        "Entriegelungstaste drücken",
+        "Brenner reinigen",
+        "CO2-Einstellung prüfen"
+      ],
+      "page": "63"
+    },
+    {
+      "code": "60",
+      "meaning": "Rückstau im Siphon",
+      "causes": [
+        {
+          "text": "Siphon oder Abgassystem verstopft"
+        }
+      ],
+      "remedies": [
+        "Siphon reinigen",
+        "Abgassystem prüfen",
+        "Gas- und Fließdruck prüfen",
+        "Überwachungselektrode prüfen",
+        "Min. Gebläsedrehzahl erhöhen",
+        "Entriegelungstaste drücken"
+      ],
+      "page": "63"
+    },
+    {
+      "code": "78",
+      "meaning": "Sammlerfühler defekt",
+      "causes": [
+        {
+          "text": "Sammlerfühler oder Leitung defekt"
+        }
+      ],
+      "remedies": [
+        "Fühler prüfen",
+        "Leitung prüfen"
+      ],
+      "page": "63"
+    },
+    {
+      "code": "90",
+      "meaning": "Kommunikation mit dem Feuerungsautomaten gestört",
+      "causes": [
+        {
+          "text": "Notaus über ChipCom"
+        },
+        {
+          "text": "Kommunikation zwischen Regelungsplatine und Feuerungsautomat unterbrochen"
+        }
+      ],
+      "remedies": [
+        "Verbindung zwischen Feuerungsautomat und Platine HCM-2 prüfen"
+      ],
+      "page": "63"
+    },
+    {
+      "code": "95",
+      "meaning": "Programmiermodus",
+      "causes": [
+        {
+          "text": "Feuerungsautomat wird vom PC gesteuert"
+        }
+      ],
+      "remedies": [
+        "Keine Maßnahme"
+      ],
+      "page": "63"
+    },
+    {
+      "code": "96",
+      "meaning": "Reset",
+      "causes": [
+        {
+          "text": "Entstörtaste zu oft gedrückt"
+        }
+      ],
+      "remedies": [
+        "Netz aus- und wieder einschalten",
+        "Entriegelungstaste drücken"
+      ],
+      "page": "63"
+    },
+    {
+      "code": "98",
+      "meaning": "Flammenverstärker",
+      "causes": [
+        {
+          "text": "Interner Fehler des Feuerungsautomaten"
+        },
+        {
+          "text": "Kurzschluss an der Überwachungselektrode"
+        },
+        {
+          "text": "Verdrahtungsfehler an HCM-2 (Kleinspannungsseite)"
+        }
+      ],
+      "remedies": [
+        "Entriegelungstaste drücken",
+        "Netz aus- und wieder einschalten",
+        "Bleibt die Störung: Überwachungselektrode und Anschluss HCM-2 prüfen"
+      ],
+      "page": "64"
+    },
+    {
+      "code": "99",
+      "meaning": "Systemfehler Feuerungsautomat",
+      "causes": [
+        {
+          "text": "Interner Fehler des Feuerungsautomaten"
+        },
+        {
+          "text": "Wackelkontakt am PWM-Stecker"
+        },
+        {
+          "text": "Wackelkontakt am Netzanschluss des Gebläses"
+        }
+      ],
+      "remedies": [
+        "Netz aus- und wieder einschalten",
+        "Entriegelungstaste drücken",
+        "Elektrische Anschlüsse des Gebläses prüfen"
+      ],
+      "page": "64"
+    },
+    {
+      "code": "107",
+      "meaning": "Druck Heizkreis",
+      "causes": [
+        {
+          "text": "Anlagendruck unter 0,8 bar"
+        },
+        {
+          "text": "Leitung zum Drucksensor defekt"
+        },
+        {
+          "text": "Drucksensor defekt"
+        }
+      ],
+      "remedies": [
+        "Anlagendruck prüfen",
+        "Leitungen und Steckverbindungen des Drucksensors prüfen",
+        "In Ordnung, aber keine Funktion: Drucksensor tauschen"
+      ],
+      "page": "64"
+    },
+    {
+      "code": "116",
+      "meaning": "Externe Störung Eingang E1",
+      "causes": [
+        {
+          "text": "Kontakt E1 geöffnet"
+        }
+      ],
+      "remedies": [
+        "Störung am externen Zubehör beseitigen",
+        "Entriegelungstaste drücken"
+      ],
+      "page": "64"
+    },
+    {
+      "code": "225",
+      "meaning": "Unbekannter Störcode",
+      "causes": [
+        {
+          "text": "Störung nicht bekannt"
+        }
+      ],
+      "remedies": [
+        "Softwarestand prüfen",
+        "Fachhandwerker rufen",
+        "Wolf-Service kontaktieren"
+      ],
+      "page": "64"
+    }
+  ]
+}

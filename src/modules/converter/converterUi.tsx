@@ -150,7 +150,8 @@ export function ValueInput({ id, value, onChange, invalid, hint = DEFAULT_HINT, 
 
 export interface ResultRow {
   key: string
-  value: string
+  /** Meist Text, z. B. ein Bruch mit Zähler über Nenner auch als Element */
+  value: ReactNode
   label: string
   /** Ausgeschriebener Name, grau hinter der Einheit */
   name?: string

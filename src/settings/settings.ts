@@ -1,3 +1,4 @@
+import { FRACTION_STYLES, type FractionStyle } from '../lib/fractions'
 import { createStoredState } from '../lib/storedState'
 
 // Persönliche Einstellungen. Reine Anzeige-Vorlieben, daher localStorage statt IndexedDB.
@@ -19,6 +20,8 @@ export interface Settings {
   collapseFormulaCategories: boolean
   /** Tools: Kategorien beim Öffnen eingeklappt (Standard: aus) */
   collapseToolCategories: boolean
+  /** Brüche in Maßen und Anteilen als Bruchzeichen „½″“ oder mit Schrägstrich „1/2″“ (Standard: Bruchzeichen) */
+  fractionStyle: FractionStyle
   /** Gewählte Modi (ids aus content/modes); leer = „Alles“ (Standard) */
   modes: string[]
 }
@@ -31,6 +34,7 @@ export const DEFAULT_SETTINGS: Settings = {
   showWorking: false,
   collapseFormulaCategories: false,
   collapseToolCategories: false,
+  fractionStyle: 'unicode',
   modes: [],
 }
 
@@ -53,6 +57,7 @@ export function parseSettings(raw: string | null): Settings {
       showWorking: flag('showWorking'),
       collapseFormulaCategories: flag('collapseFormulaCategories'),
       collapseToolCategories: flag('collapseToolCategories'),
+      fractionStyle: FRACTION_STYLES.find((style) => style === record.fractionStyle) ?? DEFAULT_SETTINGS.fractionStyle,
       modes,
     }
   } catch {

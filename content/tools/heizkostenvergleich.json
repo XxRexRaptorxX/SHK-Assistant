@@ -8,7 +8,7 @@
   "kind": "heatingCost",
   "title": "Heizkosten-Vergleich",
   "summary": "Rechnet den Jahresverbrauch der vorhandenen Heizung in Nutzwärme um und zeigt für andere Heizsysteme Brennstoffmenge, Kosten pro Jahr und den Unterschied, mit aktuellen Marktpreisen.",
-  "description": "Die vorhandene Heizung als Referenz wählen und ihren Jahresverbrauch eintragen, z. B. Liter Heizöl oder kWh laut Gasrechnung. Das Tool rechnet daraus die Nutzwärme und zeigt für jedes andere Heizsystem, wie viel Brennstoff es für dieselbe Wärme braucht und was das im Jahr kostet. Gerechnet wird mit dem Heizwert; Erdgas wird nach Brennwert abgerechnet und deshalb umgerechnet. Preise und Nutzungsgrade lassen sich unter „Annahmen“ anpassen.",
+  "description": "Die vorhandene Heizung als Referenz wählen und ihren Jahresverbrauch eintragen, z. B. Liter Heizöl oder kWh laut Gasrechnung. Das Tool rechnet daraus die Nutzwärme und zeigt für jedes andere Heizsystem, wie viel Brennstoff es für dieselbe Wärme braucht und was das im Jahr kostet. Gerechnet wird mit dem Heizwert. Erdgas wird nach Brennwert abgerechnet und deshalb umgerechnet. Preise und Nutzungsgrade lassen sich unter „Annahmen“ anpassen.",
   "category": "Planung",
   "tags": ["heizung", "planung"],
   "keywords": [
@@ -29,7 +29,7 @@
     "Strompreis",
     "Pelletpreis"
   ],
-  "closingNote": "Verglichen werden nur die Brennstoffkosten. Grundpreise, Zählermiete, Hilfsstrom, Schornsteinfeger, Investition und Förderung sind nicht enthalten. Marktpreise sind Durchschnittswerte; maßgeblich sind die Preise des eigenen Versorgers oder Lieferanten.",
+  "closingNote": "Verglichen werden nur die Brennstoffkosten. Grundpreise, Zählermiete, Hilfsstrom, Schornsteinfeger, Investition und Förderung sind nicht enthalten. Marktpreise sind Durchschnittswerte. Maßgeblich sind die Preise des eigenen Versorgers oder Lieferanten.",
   "heatingValues": "converter.energietraeger",
   "fuels": [
     {

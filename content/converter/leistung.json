@@ -15,7 +15,8 @@
     "kJ/s",
     "MW",
     "Pferdestaerke",
-    "kcal/h"
+    "kcal/h",
+    "BTU/h"
   ],
   "rare": [
     "MW",
@@ -27,7 +28,8 @@
     "kJ/s": "Kilojoule pro Sekunde",
     "MW": "Megawatt",
     "Pferdestaerke": "Pferdestärke",
-    "kcal/h": "Kilokalorie pro Stunde"
+    "kcal/h": "Kilokalorie pro Stunde",
+    "BTU/h": "British Thermal Unit pro Stunde"
   },
   "from": "kW",
   "to": "W"

@@ -214,10 +214,10 @@ function symbolLabels(formula: FormulaEntry, plain = false): Map<string, string>
 }
 
 /**
- * Inoffizielle Zusatzzeichen (geometrische Formen wie ▮ ○ △ ⏢), die gleichnamige Formelzeichen
+ * Inoffizielle Zusatzzeichen (geometrische Formen wie ▮ ○ △ ⏢ ⬡), die gleichnamige Formelzeichen
  * in der App unterscheiden, entfernen: „V▮“ → „V“, „A○“ → „A“.
  */
-const SHAPE_MARKERS = /[■-◿⏢]/gu
+const SHAPE_MARKERS = /[■-◿⏢⬡⬢]/gu
 
 export function plainSymbol(label: string): string {
   const plain = label.replace(SHAPE_MARKERS, '').trim()

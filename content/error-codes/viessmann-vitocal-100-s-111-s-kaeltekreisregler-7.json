@@ -11,7 +11,7 @@
     "Vitocal 100-S, 111-S (Innen-/Außeneinheit, Split)"
   ],
   "controller": "Kältekreisregler [7] und [7-1] (Vitotronic 200, Typ WO1C)",
-  "validity": "Serviceanleitung 5841005 DE, Ausgabe 9/2020. Die Datei stammt aus der Viessmann-Community (Anhang eines Forenbeitrags). Codes aus der Meldungshistorie des Kältekreisreglers („Diagnose“ → „Kältekreis“ → „Meldungshistorie“), nicht die Meldungen der Wärmepumpenregelung. Meldungsart am Anfang des Verhaltens: „Störung“ (S) erscheint an der Wärmepumpenregelung als „05 Kältekreis“, „Hinweis“ (H) als „07 Kältekreis“; ohne Angabe = im Original „―“. „Experte“ in der Anleitung: von Viessmann zertifizierter Heizungsfachbetrieb für Wärmepumpen; einige Störungen darf nur er beheben.",
+  "validity": "Serviceanleitung 5841005 DE, Ausgabe 9/2020. Die Datei stammt aus der Viessmann-Community (Anhang eines Forenbeitrags). Codes aus der Meldungshistorie des Kältekreisreglers („Diagnose“ → „Kältekreis“ → „Meldungshistorie“), nicht die Meldungen der Wärmepumpenregelung. Meldungsart am Anfang des Verhaltens: „Störung“ (S) erscheint an der Wärmepumpenregelung als „05 Kältekreis“, „Hinweis“ (H) als „07 Kältekreis“. Ohne Angabe = im Original „―“. „Experte“ in der Anleitung: von Viessmann zertifizierter Heizungsfachbetrieb für Wärmepumpen. Einige Störungen darf nur er beheben.",
   "documents": [
     {
       "title": "Serviceanleitung Vitotronic 200, Typ WO1C, Wärmepumpenregelung",
@@ -386,7 +386,7 @@
       "behavior": "Hinweis: Verdichter aus",
       "causes": [],
       "remedies": [
-        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)",
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen. Alle Wicklungen müssen ähnliche Werte haben (±10 %)",
         "Bei Bedarf Inverter tauschen"
       ],
       "page": "191"
@@ -397,7 +397,7 @@
       "behavior": "Hinweis: Verdichter aus",
       "causes": [],
       "remedies": [
-        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)",
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen. Alle Wicklungen müssen ähnliche Werte haben (±10 %)",
         "Bei Bedarf Inverter tauschen"
       ],
       "page": "191"

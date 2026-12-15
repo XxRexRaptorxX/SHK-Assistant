@@ -1,7 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200">
+  <defs>
+    <marker id="dreieck-umfang-dim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path class="dim-head" d="M0 0L10 5L0 10z"/>
+    </marker>
+  </defs>
   <!-- Dreieck mit den Seiten l1, l2, l3; der Umfang ist die Summe der drei Seiten -->
+  <path class="area" d="M40 160L260 160L170 35Z"/>
   <path class="line" d="M40 160L260 160L170 35Z"/>
   <text x="140" y="184"><tspan class="sym">l</tspan><tspan class="sub" dy="4">1</tspan></text>
   <text x="226" y="90"><tspan class="sym">l</tspan><tspan class="sub" dy="4">2</tspan></text>
   <text x="80" y="88"><tspan class="sym">l</tspan><tspan class="sub" dy="4">3</tspan></text>
+  <!-- Umfang U: Pfeil um die Spitze entlang der Kontur -->
+  <path class="dim" d="M110 73L157.5 27.6Q171.9 13.7 183.6 29.9L207 62.4" marker-end="url(#dreieck-umfang-dim)"/>
+  <text class="sym" x="118" y="40">U</text>
 </svg>

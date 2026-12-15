@@ -1,0 +1,139 @@
+{
+  "id": "error-codes.wolf-cgb-2-75-100-warnungen",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Operating instructions for contractors CGB-2-75/100 (8616724_202108), 08/2021, S. 64–65",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Wolf",
+  "deviceType": "Gas-Brennwerttherme",
+  "series": [
+    "CGB-2-75, CGB-2-100"
+  ],
+  "controller": "Warnungen · Regelungsplatine HCM-2, Feuerungsautomat GBC-p",
+  "validity": "Warnungen aus der englischen Betriebsanleitung für die Fachkraft 8616724_202108 (Ausgabe CN/EN, 08/2021), eigene Übersetzung. Warnungen schalten das Gerät nicht sofort ab, die Ursache trotzdem beheben. Gleiche Nummern wie bei den Störungen haben hier eine eigene Bedeutung. Die Datei stammt vermutlich von wolf.eu, der genaue Link ist nicht festgehalten (verlinkt ist die Startseite).",
+  "documents": [
+    {
+      "title": "Operating instructions for contractors CGB-2-75/100",
+      "number": "8616724_202108",
+      "edition": "08/2021",
+      "url": "https://www.wolf.eu/",
+      "pages": "64–65"
+    }
+  ],
+  "codes": [
+    {
+      "code": "1",
+      "meaning": "Feuerungsautomat wurde gewechselt",
+      "causes": [
+        {
+          "text": "Platine hat einen Wechsel des Feuerungsautomaten erkannt"
+        }
+      ],
+      "remedies": [
+        "Richtigen Codierstecker einsetzen",
+        "Parametereinstellungen prüfen",
+        "Warnmeldungen quittieren"
+      ],
+      "page": "64"
+    },
+    {
+      "code": "2",
+      "meaning": "Druck Heizkreis zu niedrig",
+      "causes": [
+        {
+          "text": "Anlagendruck unter 1,2 bar"
+        }
+      ],
+      "remedies": [
+        "Anlagendruck prüfen",
+        "Sensor prüfen"
+      ],
+      "page": "64"
+    },
+    {
+      "code": "3",
+      "meaning": "Parameter geändert",
+      "causes": [
+        {
+          "text": "Anderer Codierstecker eingesetzt"
+        },
+        {
+          "text": "Parameter auf Werkseinstellung zurückgesetzt"
+        },
+        {
+          "text": "HCM-2 oder GBC-p getauscht"
+        }
+      ],
+      "remedies": [
+        "Codierstecker einsetzen",
+        "Codierstecker neu einstecken",
+        "Parametereinstellungen prüfen"
+      ],
+      "page": "64"
+    },
+    {
+      "code": "4",
+      "meaning": "Keine Flamme",
+      "causes": [
+        {
+          "text": "Beim letzten Startversuch keine Flamme erkannt"
+        }
+      ],
+      "remedies": [
+        "Weitere Startversuche abwarten",
+        "Codierstecker neu einstecken",
+        "Zündelektrode und Zündtrafo prüfen",
+        "Überwachungselektrode prüfen",
+        "Gas-Anschlussdruck prüfen"
+      ],
+      "page": "64"
+    },
+    {
+      "code": "5",
+      "meaning": "Flammenausfall",
+      "causes": [
+        {
+          "text": "Flammenausfall während des Betriebs"
+        }
+      ],
+      "remedies": [
+        "Überwachungselektrode auf Defekt prüfen",
+        "Abgasweg auf Verstopfung prüfen",
+        "Entriegelungstaste drücken",
+        "Kondensatablauf auf Verstopfung prüfen",
+        "Gas-Anschlussdruck prüfen"
+      ],
+      "page": "65"
+    },
+    {
+      "code": "24",
+      "meaning": "Gebläsedrehzahl fehlerhaft",
+      "causes": [
+        {
+          "text": "Soll-Gebläsedrehzahl wird nicht erreicht"
+        }
+      ],
+      "remedies": [
+        "Netzleitung zum Gebläse prüfen",
+        "Gebläse prüfen"
+      ],
+      "page": "65"
+    },
+    {
+      "code": "43",
+      "meaning": "Viele Brennerstarts",
+      "causes": [
+        {
+          "text": "Anzahl der Brennerstarts sehr hoch"
+        }
+      ],
+      "remedies": [
+        "Wärmeabnahme prüfen",
+        "Durchfluss prüfen",
+        "Anforderung prüfen"
+      ],
+      "page": "65"
+    }
+  ]
+}

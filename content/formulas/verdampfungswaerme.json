@@ -6,10 +6,10 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Verdampfungswärme",
-  "description": "Berechnet die Wärme, die zum Verdampfen eines Stoffes nötig ist, aus Masse und spezifischer Verdampfungswärme.\n\nWährend des Verdampfens bleibt die Temperatur gleich; die Wärme wird nur für den Phasenwechsel gebraucht.\n\n**Praxis:** Grundlage für Brennwerttechnik (Kondensationswärme im Abgas), Kältetechnik (Verdampfer) und Dampfanlagen.",
+  "description": "Berechnet die Wärme, die zum Verdampfen eines Stoffes nötig ist, aus Masse und spezifischer Verdampfungswärme.\n\nWährend des Verdampfens bleibt die Temperatur gleich. Die Wärme wird nur für den Phasenwechsel gebraucht.\n\n**Praxis:** Grundlage für Brennwerttechnik (Kondensationswärme im Abgas), Kältetechnik (Verdampfer) und Dampfanlagen.",
   "explanation": {
-    "working": "Hat eine Flüssigkeit ihre Siedetemperatur erreicht, braucht sie zusätzlich Wärme, um vom flüssigen in den gasförmigen Zustand überzugehen; ihre Temperatur steigt dabei nicht. Diese Wärme je Kilogramm ist die spezifische Verdampfungswärme r, ein Stoffwert, der auch vom Druck abhängt.\n\n1. Spezifische Verdampfungswärme des Stoffes nachschlagen.\n2. Mit der Masse multiplizieren: Q_v = m · r (kg · kJ/kg = kJ).\n\nDie Wärme zum Erwärmen bis zur Siedetemperatur ist nicht enthalten; sie wird mit „Wärmemenge“ getrennt berechnet und addiert.",
-    "meaning": "Q_v ist die Wärme, die nur für das Verdampfen nötig ist. Beim Kondensieren wird dieselbe Wärme wieder frei; das nutzt die Brennwerttechnik, die den Wasserdampf im Abgas kondensieren lässt, ebenso der Verflüssiger einer Wärmepumpe. 1 kWh = 3600 kJ."
+    "working": "Hat eine Flüssigkeit ihre Siedetemperatur erreicht, braucht sie zusätzlich Wärme, um vom flüssigen in den gasförmigen Zustand überzugehen. Ihre Temperatur steigt dabei nicht. Diese Wärme je Kilogramm ist die spezifische Verdampfungswärme r, ein Stoffwert, der auch vom Druck abhängt.\n\n1. Spezifische Verdampfungswärme des Stoffes nachschlagen.\n2. Mit der Masse multiplizieren: Q_v = m · r (kg · kJ/kg = kJ).\n\nDie Wärme zum Erwärmen bis zur Siedetemperatur ist nicht enthalten. Sie wird mit „Wärmemenge“ getrennt berechnet und addiert.",
+    "meaning": "Q_v ist die Wärme, die nur für das Verdampfen nötig ist. Beim Kondensieren wird dieselbe Wärme wieder frei. Das nutzt die Brennwerttechnik, die den Wasserdampf im Abgas kondensieren lässt, ebenso der Verflüssiger einer Wärmepumpe. 1 kWh = 3600 kJ."
   },
   "category": "Thermodynamik",
   "subcategory": "Schmelzen und Verdampfen",

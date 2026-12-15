@@ -1,0 +1,23 @@
+{
+  "id": "lexicon.nanosiemens",
+  "visibility": "public",
+  "status": "verified",
+  "source": "Eigene Kurzbeschreibung; Umrechnung berechnet aus dem Umrechner „Elektr. Leitwert“; Wikipedia „Siemens (Einheit)“, https://de.wikipedia.org/wiki/Siemens_(Einheit)",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-11",
+  "term": "Nanosiemens",
+  "synonyms": [
+    "nS"
+  ],
+  "categories": [
+    "einheiten"
+  ],
+  "tags": ["strom"],
+  "definition": "**Nanosiemens** (nS) ist eine Einheit für den elektrischen Leitwert. 1 nS = 0,000000001 S.",
+  "related": [
+    "lexicon.siemens"
+  ],
+  "converters": [
+    "converter.leitwert"
+  ]
+}

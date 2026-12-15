@@ -8,7 +8,7 @@
   "kind": "factor",
   "title": "Solaranlage: Kollektorfläche und Speichergröße",
   "summary": "Faustwerte aus der Personenzahl, dazu die beste Neigung.",
-  "description": "Schätzt Kollektorfläche und Größe des Warmwasserspeichers einer Solaranlage aus der Zahl der Personen, getrennt nach solarer Warmwasserbereitung und solarer Heizungsunterstützung sowie nach Kollektorart. Bei Heizungsunterstützung richtet sich der Speicher nach der Kollektorfläche. Die Werte sind Faustwerte. Zu Dachausrichtung und Standort zeigt das Tool die Neigung mit der meisten Sonneneinstrahlung und wie viel Sonne dort ankommt: für Warmwasser übers ganze Jahr, für Heizungsunterstützung von Oktober bis März, berechnet aus Strahlungsdaten der EU-Kommission (PVGIS) für die Landeshauptstadt des gewählten Bundeslands. Ist das Optimum 0°, wäre eine flache Fläche am besten; die Mindestneigung des Kollektorherstellers gilt trotzdem.",
+  "description": "Schätzt Kollektorfläche und Größe des Warmwasserspeichers einer Solaranlage aus der Zahl der Personen, getrennt nach solarer Warmwasserbereitung und solarer Heizungsunterstützung sowie nach Kollektorart. Bei Heizungsunterstützung richtet sich der Speicher nach der Kollektorfläche. Die Werte sind Faustwerte. Zu Dachausrichtung und Standort zeigt das Tool die Neigung mit der meisten Sonneneinstrahlung und wie viel Sonne dort ankommt: für Warmwasser übers ganze Jahr, für Heizungsunterstützung von Oktober bis März, berechnet aus Strahlungsdaten der EU-Kommission (PVGIS) für die Landeshauptstadt des gewählten Bundeslands. Ist das Optimum 0°, wäre eine flache Fläche am besten. Die Mindestneigung des Kollektorherstellers gilt trotzdem.",
   "category": "Auslegung",
   "subcategory": "Solar",
   "tags": ["solar"],
@@ -235,7 +235,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 30°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 30°"
         },
         {
           "when": {
@@ -244,7 +244,7 @@
             "ausrichtung": "suedost"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 10° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 10° und 55°"
         },
         {
           "when": {
@@ -253,7 +253,7 @@
             "ausrichtung": "sued"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 20° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 20° und 55°"
         },
         {
           "when": {
@@ -262,7 +262,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 10° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 10° und 55°"
         },
         {
           "when": {
@@ -271,7 +271,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 30°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 30°"
         },
         {
           "when": {
@@ -280,7 +280,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 40°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 40°"
         },
         {
           "when": {
@@ -289,7 +289,7 @@
             "ausrichtung": "suedost"
           },
           "value": 50,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 30° und 70°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 30° und 70°"
         },
         {
           "when": {
@@ -298,7 +298,7 @@
             "ausrichtung": "sued"
           },
           "value": 60,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 40° und 75°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 40° und 75°"
         },
         {
           "when": {
@@ -307,7 +307,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 55,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 70°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 70°"
         },
         {
           "when": {
@@ -316,7 +316,7 @@
             "ausrichtung": "west"
           },
           "value": 10,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 45°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 45°"
         },
         {
           "when": {
@@ -325,7 +325,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 30°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 30°"
         },
         {
           "when": {
@@ -334,7 +334,7 @@
             "ausrichtung": "suedost"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 15° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 15° und 55°"
         },
         {
           "when": {
@@ -343,7 +343,7 @@
             "ausrichtung": "sued"
           },
           "value": 40,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 20° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 20° und 55°"
         },
         {
           "when": {
@@ -352,7 +352,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 10° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 10° und 55°"
         },
         {
           "when": {
@@ -361,7 +361,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 25°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 25°"
         },
         {
           "when": {
@@ -370,7 +370,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 40°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 40°"
         },
         {
           "when": {
@@ -379,7 +379,7 @@
             "ausrichtung": "suedost"
           },
           "value": 50,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 70°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 70°"
         },
         {
           "when": {
@@ -388,7 +388,7 @@
             "ausrichtung": "sued"
           },
           "value": 60,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 40° und 75°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 40° und 75°"
         },
         {
           "when": {
@@ -397,7 +397,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 50,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 70°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 70°"
         },
         {
           "when": {
@@ -406,7 +406,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 40°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 40°"
         },
         {
           "when": {
@@ -415,7 +415,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 30°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 30°"
         },
         {
           "when": {
@@ -424,7 +424,7 @@
             "ausrichtung": "suedost"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 15° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 15° und 55°"
         },
         {
           "when": {
@@ -433,7 +433,7 @@
             "ausrichtung": "sued"
           },
           "value": 40,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 20° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 20° und 55°"
         },
         {
           "when": {
@@ -442,7 +442,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 15° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 15° und 55°"
         },
         {
           "when": {
@@ -451,7 +451,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 30°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 30°"
         },
         {
           "when": {
@@ -460,7 +460,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 35°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 35°"
         },
         {
           "when": {
@@ -469,7 +469,7 @@
             "ausrichtung": "suedost"
           },
           "value": 50,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 70°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 70°"
         },
         {
           "when": {
@@ -478,7 +478,7 @@
             "ausrichtung": "sued"
           },
           "value": 60,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 40° und 75°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 40° und 75°"
         },
         {
           "when": {
@@ -487,7 +487,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 55,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 70°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 70°"
         },
         {
           "when": {
@@ -496,7 +496,7 @@
             "ausrichtung": "west"
           },
           "value": 5,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 45°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 45°"
         },
         {
           "when": {
@@ -505,7 +505,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 35°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 35°"
         },
         {
           "when": {
@@ -514,7 +514,7 @@
             "ausrichtung": "suedost"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 15° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 15° und 55°"
         },
         {
           "when": {
@@ -523,7 +523,7 @@
             "ausrichtung": "sued"
           },
           "value": 40,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 20° und 60°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 20° und 60°"
         },
         {
           "when": {
@@ -532,7 +532,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 15° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 15° und 55°"
         },
         {
           "when": {
@@ -541,7 +541,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 25°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 25°"
         },
         {
           "when": {
@@ -550,7 +550,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 45°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 45°"
         },
         {
           "when": {
@@ -559,7 +559,7 @@
             "ausrichtung": "suedost"
           },
           "value": 55,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 75°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 75°"
         },
         {
           "when": {
@@ -568,7 +568,7 @@
             "ausrichtung": "sued"
           },
           "value": 60,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 45° und 80°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 45° und 80°"
         },
         {
           "when": {
@@ -577,7 +577,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 55,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 70°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 70°"
         },
         {
           "when": {
@@ -586,7 +586,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 40°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 40°"
         },
         {
           "when": {
@@ -595,7 +595,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 35°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 35°"
         },
         {
           "when": {
@@ -604,7 +604,7 @@
             "ausrichtung": "suedost"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 15° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 15° und 55°"
         },
         {
           "when": {
@@ -613,7 +613,7 @@
             "ausrichtung": "sued"
           },
           "value": 40,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 20° und 60°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 20° und 60°"
         },
         {
           "when": {
@@ -622,7 +622,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 10° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 10° und 55°"
         },
         {
           "when": {
@@ -631,7 +631,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 30°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 30°"
         },
         {
           "when": {
@@ -640,7 +640,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 45°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 45°"
         },
         {
           "when": {
@@ -649,7 +649,7 @@
             "ausrichtung": "suedost"
           },
           "value": 55,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 75°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 75°"
         },
         {
           "when": {
@@ -658,7 +658,7 @@
             "ausrichtung": "sued"
           },
           "value": 60,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 45° und 80°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 45° und 80°"
         },
         {
           "when": {
@@ -667,7 +667,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 55,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 70°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 70°"
         },
         {
           "when": {
@@ -676,7 +676,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 40°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 40°"
         },
         {
           "when": {
@@ -685,7 +685,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 35°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 35°"
         },
         {
           "when": {
@@ -694,7 +694,7 @@
             "ausrichtung": "suedost"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 15° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 15° und 55°"
         },
         {
           "when": {
@@ -703,7 +703,7 @@
             "ausrichtung": "sued"
           },
           "value": 40,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 20° und 60°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 20° und 60°"
         },
         {
           "when": {
@@ -712,7 +712,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 10° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 10° und 55°"
         },
         {
           "when": {
@@ -721,7 +721,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 30°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 30°"
         },
         {
           "when": {
@@ -730,7 +730,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 45°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 45°"
         },
         {
           "when": {
@@ -739,7 +739,7 @@
             "ausrichtung": "suedost"
           },
           "value": 55,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 75°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 75°"
         },
         {
           "when": {
@@ -748,7 +748,7 @@
             "ausrichtung": "sued"
           },
           "value": 60,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 45° und 80°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 45° und 80°"
         },
         {
           "when": {
@@ -757,7 +757,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 55,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 70°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 70°"
         },
         {
           "when": {
@@ -766,7 +766,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 45°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 45°"
         },
         {
           "when": {
@@ -775,7 +775,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 35°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 35°"
         },
         {
           "when": {
@@ -784,7 +784,7 @@
             "ausrichtung": "suedost"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 15° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 15° und 55°"
         },
         {
           "when": {
@@ -793,7 +793,7 @@
             "ausrichtung": "sued"
           },
           "value": 40,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 20° und 60°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 20° und 60°"
         },
         {
           "when": {
@@ -802,7 +802,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 15° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 15° und 55°"
         },
         {
           "when": {
@@ -811,7 +811,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 30°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 30°"
         },
         {
           "when": {
@@ -820,7 +820,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 45°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 45°"
         },
         {
           "when": {
@@ -829,7 +829,7 @@
             "ausrichtung": "suedost"
           },
           "value": 55,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 75°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 75°"
         },
         {
           "when": {
@@ -838,7 +838,7 @@
             "ausrichtung": "sued"
           },
           "value": 60,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 45° und 80°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 45° und 80°"
         },
         {
           "when": {
@@ -847,7 +847,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 55,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 70°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 70°"
         },
         {
           "when": {
@@ -856,7 +856,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 45°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 45°"
         },
         {
           "when": {
@@ -865,7 +865,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 30°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 30°"
         },
         {
           "when": {
@@ -874,7 +874,7 @@
             "ausrichtung": "suedost"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 10° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 10° und 55°"
         },
         {
           "when": {
@@ -883,7 +883,7 @@
             "ausrichtung": "sued"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 20° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 20° und 55°"
         },
         {
           "when": {
@@ -892,7 +892,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 30,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 10° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 10° und 55°"
         },
         {
           "when": {
@@ -901,7 +901,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 25°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 25°"
         },
         {
           "when": {
@@ -910,7 +910,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 40°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 40°"
         },
         {
           "when": {
@@ -919,7 +919,7 @@
             "ausrichtung": "suedost"
           },
           "value": 50,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 30° und 70°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 30° und 70°"
         },
         {
           "when": {
@@ -928,7 +928,7 @@
             "ausrichtung": "sued"
           },
           "value": 60,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 40° und 75°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 40° und 75°"
         },
         {
           "when": {
@@ -937,7 +937,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 50,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 30° und 70°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 30° und 70°"
         },
         {
           "when": {
@@ -946,7 +946,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 45°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 45°"
         },
         {
           "when": {
@@ -955,7 +955,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 35°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 35°"
         },
         {
           "when": {
@@ -964,7 +964,7 @@
             "ausrichtung": "suedost"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 15° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 15° und 55°"
         },
         {
           "when": {
@@ -973,7 +973,7 @@
             "ausrichtung": "sued"
           },
           "value": 40,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 20° und 60°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 20° und 60°"
         },
         {
           "when": {
@@ -982,7 +982,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 10° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 10° und 55°"
         },
         {
           "when": {
@@ -991,7 +991,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 30°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 30°"
         },
         {
           "when": {
@@ -1000,7 +1000,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 45°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 45°"
         },
         {
           "when": {
@@ -1009,7 +1009,7 @@
             "ausrichtung": "suedost"
           },
           "value": 55,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 75°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 75°"
         },
         {
           "when": {
@@ -1018,7 +1018,7 @@
             "ausrichtung": "sued"
           },
           "value": 60,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 45° und 80°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 45° und 80°"
         },
         {
           "when": {
@@ -1027,7 +1027,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 55,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 70°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 70°"
         },
         {
           "when": {
@@ -1036,7 +1036,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 45°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 45°"
         },
         {
           "when": {
@@ -1045,7 +1045,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 30°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 30°"
         },
         {
           "when": {
@@ -1054,7 +1054,7 @@
             "ausrichtung": "suedost"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 15° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 15° und 55°"
         },
         {
           "when": {
@@ -1063,7 +1063,7 @@
             "ausrichtung": "sued"
           },
           "value": 40,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 20° und 60°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 20° und 60°"
         },
         {
           "when": {
@@ -1072,7 +1072,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 10° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 10° und 55°"
         },
         {
           "when": {
@@ -1081,7 +1081,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 30°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 30°"
         },
         {
           "when": {
@@ -1090,7 +1090,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 45°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 45°"
         },
         {
           "when": {
@@ -1099,7 +1099,7 @@
             "ausrichtung": "suedost"
           },
           "value": 55,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 75°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 75°"
         },
         {
           "when": {
@@ -1108,7 +1108,7 @@
             "ausrichtung": "sued"
           },
           "value": 60,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 45° und 80°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 45° und 80°"
         },
         {
           "when": {
@@ -1117,7 +1117,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 55,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 70°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 70°"
         },
         {
           "when": {
@@ -1126,7 +1126,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 45°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 45°"
         },
         {
           "when": {
@@ -1135,7 +1135,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 30°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 30°"
         },
         {
           "when": {
@@ -1144,7 +1144,7 @@
             "ausrichtung": "suedost"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 15° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 15° und 55°"
         },
         {
           "when": {
@@ -1153,7 +1153,7 @@
             "ausrichtung": "sued"
           },
           "value": 40,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 20° und 60°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 20° und 60°"
         },
         {
           "when": {
@@ -1162,7 +1162,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 10° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 10° und 55°"
         },
         {
           "when": {
@@ -1171,7 +1171,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 30°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 30°"
         },
         {
           "when": {
@@ -1180,7 +1180,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 45°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 45°"
         },
         {
           "when": {
@@ -1189,7 +1189,7 @@
             "ausrichtung": "suedost"
           },
           "value": 55,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 70°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 70°"
         },
         {
           "when": {
@@ -1198,7 +1198,7 @@
             "ausrichtung": "sued"
           },
           "value": 60,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 40° und 80°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 40° und 80°"
         },
         {
           "when": {
@@ -1207,7 +1207,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 55,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 70°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 70°"
         },
         {
           "when": {
@@ -1216,7 +1216,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 45°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 45°"
         },
         {
           "when": {
@@ -1225,7 +1225,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 30°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 30°"
         },
         {
           "when": {
@@ -1234,7 +1234,7 @@
             "ausrichtung": "suedost"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 15° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 15° und 55°"
         },
         {
           "when": {
@@ -1243,7 +1243,7 @@
             "ausrichtung": "sued"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 20° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 20° und 55°"
         },
         {
           "when": {
@@ -1252,7 +1252,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 30,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 10° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 10° und 55°"
         },
         {
           "when": {
@@ -1261,7 +1261,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 25°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 25°"
         },
         {
           "when": {
@@ -1270,7 +1270,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 40°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 40°"
         },
         {
           "when": {
@@ -1279,7 +1279,7 @@
             "ausrichtung": "suedost"
           },
           "value": 50,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 70°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 70°"
         },
         {
           "when": {
@@ -1288,7 +1288,7 @@
             "ausrichtung": "sued"
           },
           "value": 60,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 40° und 75°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 40° und 75°"
         },
         {
           "when": {
@@ -1297,7 +1297,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 50,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 70°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 70°"
         },
         {
           "when": {
@@ -1306,7 +1306,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 40°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 40°"
         },
         {
           "when": {
@@ -1315,7 +1315,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 30°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 30°"
         },
         {
           "when": {
@@ -1324,7 +1324,7 @@
             "ausrichtung": "suedost"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 10° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 10° und 55°"
         },
         {
           "when": {
@@ -1333,7 +1333,7 @@
             "ausrichtung": "sued"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 15° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 15° und 55°"
         },
         {
           "when": {
@@ -1342,7 +1342,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 30,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 10° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 10° und 55°"
         },
         {
           "when": {
@@ -1351,7 +1351,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 30°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 30°"
         },
         {
           "when": {
@@ -1360,7 +1360,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 40°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 40°"
         },
         {
           "when": {
@@ -1369,7 +1369,7 @@
             "ausrichtung": "suedost"
           },
           "value": 50,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 30° und 70°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 30° und 70°"
         },
         {
           "when": {
@@ -1378,7 +1378,7 @@
             "ausrichtung": "sued"
           },
           "value": 60,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 40° und 75°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 40° und 75°"
         },
         {
           "when": {
@@ -1387,7 +1387,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 50,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 30° und 70°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 30° und 70°"
         },
         {
           "when": {
@@ -1396,7 +1396,7 @@
             "ausrichtung": "west"
           },
           "value": 5,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 45°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 45°"
         },
         {
           "when": {
@@ -1405,7 +1405,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 30°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 30°"
         },
         {
           "when": {
@@ -1414,7 +1414,7 @@
             "ausrichtung": "suedost"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 15° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 15° und 55°"
         },
         {
           "when": {
@@ -1423,7 +1423,7 @@
             "ausrichtung": "sued"
           },
           "value": 40,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 20° und 60°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 20° und 60°"
         },
         {
           "when": {
@@ -1432,7 +1432,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 15° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 15° und 55°"
         },
         {
           "when": {
@@ -1441,7 +1441,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 30°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 30°"
         },
         {
           "when": {
@@ -1450,7 +1450,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 45°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 45°"
         },
         {
           "when": {
@@ -1459,7 +1459,7 @@
             "ausrichtung": "suedost"
           },
           "value": 55,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 70°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 70°"
         },
         {
           "when": {
@@ -1468,7 +1468,7 @@
             "ausrichtung": "sued"
           },
           "value": 60,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 45° und 80°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 45° und 80°"
         },
         {
           "when": {
@@ -1477,7 +1477,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 55,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 70°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 70°"
         },
         {
           "when": {
@@ -1486,7 +1486,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 40°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 40°"
         },
         {
           "when": {
@@ -1495,7 +1495,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 30°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 30°"
         },
         {
           "when": {
@@ -1504,7 +1504,7 @@
             "ausrichtung": "suedost"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 15° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 15° und 55°"
         },
         {
           "when": {
@@ -1513,7 +1513,7 @@
             "ausrichtung": "sued"
           },
           "value": 40,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 20° und 60°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 20° und 60°"
         },
         {
           "when": {
@@ -1522,7 +1522,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 15° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 15° und 55°"
         },
         {
           "when": {
@@ -1531,7 +1531,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 30°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 30°"
         },
         {
           "when": {
@@ -1540,7 +1540,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 45°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 45°"
         },
         {
           "when": {
@@ -1549,7 +1549,7 @@
             "ausrichtung": "suedost"
           },
           "value": 55,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 75°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 75°"
         },
         {
           "when": {
@@ -1558,7 +1558,7 @@
             "ausrichtung": "sued"
           },
           "value": 60,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 45° und 80°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 45° und 80°"
         },
         {
           "when": {
@@ -1567,7 +1567,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 55,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 70°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 70°"
         },
         {
           "when": {
@@ -1576,7 +1576,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 40°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 40°"
         },
         {
           "when": {
@@ -1585,7 +1585,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 30°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 30°"
         },
         {
           "when": {
@@ -1594,7 +1594,7 @@
             "ausrichtung": "suedost"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 15° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 15° und 55°"
         },
         {
           "when": {
@@ -1603,7 +1603,7 @@
             "ausrichtung": "sued"
           },
           "value": 40,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 20° und 60°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 20° und 60°"
         },
         {
           "when": {
@@ -1612,7 +1612,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 15° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 15° und 55°"
         },
         {
           "when": {
@@ -1621,7 +1621,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 35°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 35°"
         },
         {
           "when": {
@@ -1630,7 +1630,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 45°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 45°"
         },
         {
           "when": {
@@ -1639,7 +1639,7 @@
             "ausrichtung": "suedost"
           },
           "value": 55,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 75°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 75°"
         },
         {
           "when": {
@@ -1648,7 +1648,7 @@
             "ausrichtung": "sued"
           },
           "value": 60,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 45° und 80°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 45° und 80°"
         },
         {
           "when": {
@@ -1657,7 +1657,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 55,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 75°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 75°"
         },
         {
           "when": {
@@ -1666,7 +1666,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 45°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 45°"
         },
         {
           "when": {
@@ -1675,7 +1675,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 30°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 30°"
         },
         {
           "when": {
@@ -1684,7 +1684,7 @@
             "ausrichtung": "suedost"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 15° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 15° und 55°"
         },
         {
           "when": {
@@ -1693,7 +1693,7 @@
             "ausrichtung": "sued"
           },
           "value": 40,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 20° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 20° und 55°"
         },
         {
           "when": {
@@ -1702,7 +1702,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 35,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 10° und 55°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 10° und 55°"
         },
         {
           "when": {
@@ -1711,7 +1711,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung übers Jahr; höchstens 5 % weniger zwischen 0° und 30°"
+          "rule": "meiste Einstrahlung übers Jahr. Höchstens 5 % weniger zwischen 0° und 30°"
         },
         {
           "when": {
@@ -1720,7 +1720,7 @@
             "ausrichtung": "ost"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 45°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 45°"
         },
         {
           "when": {
@@ -1729,7 +1729,7 @@
             "ausrichtung": "suedost"
           },
           "value": 55,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 70°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 70°"
         },
         {
           "when": {
@@ -1738,7 +1738,7 @@
             "ausrichtung": "sued"
           },
           "value": 60,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 40° und 80°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 40° und 80°"
         },
         {
           "when": {
@@ -1747,7 +1747,7 @@
             "ausrichtung": "suedwest"
           },
           "value": 55,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 35° und 70°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 35° und 70°"
         },
         {
           "when": {
@@ -1756,7 +1756,7 @@
             "ausrichtung": "west"
           },
           "value": 0,
-          "rule": "meiste Einstrahlung von Oktober bis März; höchstens 5 % weniger zwischen 0° und 40°"
+          "rule": "meiste Einstrahlung von Oktober bis März. Höchstens 5 % weniger zwischen 0° und 40°"
         }
       ]
     },

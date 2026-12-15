@@ -157,7 +157,7 @@ describe('Startablauf Feuerungsautomat', () => {
     const none = render(<SequenceLookup tool={tool} initialVariant="brennwert" />)
     expect(none).not.toContain('Wieder­holung')
     expect(tool.variants.flatMap((candidate) => candidate.phases).filter((phase) => phase.repeat?.count).map((phase) => phase.repeat!.count)).toEqual([2, 3])
-    expect(html).toContain('beim 4. Flammenabriss verriegelt er')
+    expect(html).toContain('Beim 4. Flammenabriss verriegelt er')
   })
 
   it('sagt bei der Stoppuhr deutlich, wann die Phase vorbei ist', () => {

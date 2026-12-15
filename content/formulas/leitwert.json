@@ -1,0 +1,50 @@
+{
+  "id": "formula.elektrotechnik.leitwert",
+  "visibility": "public",
+  "status": "verified",
+  "source": "Wikipedia „Elektrischer Leitwert“ (G = 1/R = I/U), https://de.wikipedia.org/wiki/Elektrischer_Leitwert",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-11",
+  "title": "Elektrischer Leitwert",
+  "description": "Berechnet den elektrischen Leitwert aus Stromstärke und Spannung.\n\nFließt bei gleicher Spannung mehr Strom, ist der Leitwert größer: doppelter Strom, doppelter Leitwert.\n\n**Praxis:** Leitwert von Fühlern, Elektroden oder Heizelementen aus Messwerten bestimmen und mit Angaben in Siemens vergleichen, z. B. im Kundendienst.",
+  "explanation": {
+    "working": "Der Leitwert ist der Kehrwert des Widerstands: G = 1 / R. Mit dem ohmschen Gesetz R = U / I ergibt sich G = I / U.\n\n1. Strom durch das Bauteil bestimmen.\n2. Spannung am Bauteil bestimmen.\n3. Teilen: G = I / U (A / V = S).",
+    "meaning": "G ist der Leitwert, also wie gut das Bauteil den Strom leitet. Er sagt dasselbe aus wie der Widerstand, nur umgekehrt: Ein großer Leitwert bedeutet einen kleinen Widerstand."
+  },
+  "category": "Elektrotechnik",
+  "subcategory": "Ohmsches Gesetz und Widerstand",
+  "tags": [
+    "strom"
+  ],
+  "variables": [
+    {
+      "symbol": "I",
+      "name": "Elektrische Stromstärke",
+      "unit": "A"
+    },
+    {
+      "symbol": "U",
+      "name": "Elektrische Spannung",
+      "unit": "V"
+    }
+  ],
+  "constants": [],
+  "result": {
+    "symbol": "G",
+    "name": "Elektrischer Leitwert",
+    "unit": "S",
+    "decimals": 4,
+    "label": "G"
+  },
+  "expression": "I / U",
+  "examples": [
+    {
+      "inputs": {
+        "I": 2,
+        "U": 12
+      },
+      "expected": 0.166667
+    }
+  ],
+  "figure": "figure.stromkreis-leitwert"
+}

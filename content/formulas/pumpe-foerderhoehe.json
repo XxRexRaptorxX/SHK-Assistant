@@ -6,9 +6,9 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-18",
   "title": "Förderhöhe einer Pumpe",
-  "description": "Rechnet die Druckdifferenz, die eine Pumpe aufbringen muss, mit der Dichte der Flüssigkeit in die Förderhöhe um.\n\n**Wichtig:** Die Dichte ist für Wasser vorbelegt; bei Frostschutzgemischen anpassen.\n\n**Praxis:** Pumpenauswahl: den Druckverlust des ungünstigsten Strangs in die Förderhöhe umrechnen, wie sie in Pumpenkennlinien angegeben ist.",
+  "description": "Rechnet die Druckdifferenz, die eine Pumpe aufbringen muss, mit der Dichte der Flüssigkeit in die Förderhöhe um.\n\n**Wichtig:** Die Dichte ist für Wasser vorbelegt. Bei Frostschutzgemischen anpassen.\n\n**Praxis:** Pumpenauswahl: den Druckverlust des ungünstigsten Strangs in die Förderhöhe umrechnen, wie sie in Pumpenkennlinien angegeben ist.",
   "explanation": {
-    "working": "Die Förderhöhe drückt eine Druckdifferenz als Höhe einer Flüssigkeitssäule aus: Sie ist die Höhe, auf die die Pumpe die Flüssigkeit heben könnte. Grundlage ist der hydrostatische Druck p = ρ · g · h, nach der Höhe umgestellt:\n\n1. Druckdifferenz in Pa umrechnen (1 bar = 100 000 Pa; macht die App).\n2. Durch Dichte mal Normfallbeschleunigung teilen: H = Δp / (ρ · g).\n\nEinheit: Pa / (kg/m³ · m/s²) = m. Bei Wasser entspricht 1 bar rund 10 m Förderhöhe.",
+    "working": "Die Förderhöhe drückt eine Druckdifferenz als Höhe einer Flüssigkeitssäule aus: Sie ist die Höhe, auf die die Pumpe die Flüssigkeit heben könnte. Grundlage ist der hydrostatische Druck p = ρ · g · h, nach der Höhe umgestellt:\n\n1. Druckdifferenz in Pa umrechnen (1 bar = 100 000 Pa, macht die App).\n2. Durch Dichte mal Normfallbeschleunigung teilen: H = Δp / (ρ · g).\n\nEinheit: Pa / (kg/m³ · m/s²) = m. Bei Wasser entspricht 1 bar rund 10 m Förderhöhe.",
     "meaning": "H ist die Förderhöhe in Metern, wie sie in Pumpenkennlinien angegeben ist. Bei gleicher Druckdifferenz hängt sie von der Dichte ab: Ein dichteres Medium braucht für dieselbe Druckdifferenz weniger Förderhöhe. In geschlossenen Heizkreisen muss die Pumpe nur die Druckverluste überwinden, nicht die Gebäudehöhe."
   },
   "category": "Hydraulik",
@@ -69,7 +69,7 @@
       "expression": "H * rho * g",
       "title": "Druckdifferenz aus der Förderhöhe",
       "decimals": 3,
-      "description": "Rechnet die Förderhöhe einer Pumpe mit der Dichte der Flüssigkeit in die Druckdifferenz um.\n\n**Wichtig:** Die Dichte ist für Wasser vorbelegt; bei Frostschutzgemischen anpassen.\n\n**Praxis:** Förderhöhe aus der Pumpenkennlinie mit berechneten Druckverlusten oder gemessenen Differenzdrücken vergleichen.",
+      "description": "Rechnet die Förderhöhe einer Pumpe mit der Dichte der Flüssigkeit in die Druckdifferenz um.\n\n**Wichtig:** Die Dichte ist für Wasser vorbelegt. Bei Frostschutzgemischen anpassen.\n\n**Praxis:** Förderhöhe aus der Pumpenkennlinie mit berechneten Druckverlusten oder gemessenen Differenzdrücken vergleichen.",
       "explanation": {
         "working": "Ausgangspunkt ist H = Δp / (ρ · g). Beide Seiten mal ρ · g ergibt Δp = H · ρ · g, den hydrostatischen Druck einer Flüssigkeitssäule der Höhe H.\n\n1. Förderhöhe mal Dichte mal Normfallbeschleunigung (m · kg/m³ · m/s² = Pa).\n2. In bar umrechnen (macht die App).",
         "meaning": "Δp ist die Druckdifferenz, die eine Pumpe mit dieser Förderhöhe erzeugt, z. B. um eine Förderhöhe aus der Pumpenkennlinie mit Druckverlusten in bar oder mbar zu vergleichen."

@@ -461,7 +461,7 @@
     {
       "code": "F.741",
       "meaning": "Gebäudekreis: Rücklauftemperatur zu niedrig",
-      "behavior": "Kompressor gesperrt; Meldung bleibt, bis die Rücklauftemperatur über 20 °C steigt",
+      "behavior": "Kompressor gesperrt. Meldung bleibt, bis die Rücklauftemperatur über 20 °C steigt",
       "causes": [
         {
           "text": "Rücklauftemperatur sinkt während der Enteisung unter 13 °C"
@@ -661,7 +661,7 @@
     {
       "code": "F.823",
       "meaning": "Heißgasthermostat hat geöffnet (Kältemittelkreis zu heiß)",
-      "behavior": "Abschaltung bei über 130 °C im Kältemittelkreis; neuer Start nach 5 min (erstes Auftreten) bzw. 30 min (jedes weitere); Fehlermeldung nach drei erfolglosen Starts in Folge; Zähler wird nach Wärmeanforderung ohne vorzeitiges Abschalten und 60 min störungsfreiem Betrieb zurückgesetzt",
+      "behavior": "Abschaltung bei über 130 °C im Kältemittelkreis. Neuer Start nach 5 min (erstes Auftreten) bzw. 30 min (jedes weitere). Fehlermeldung nach drei erfolglosen Starts in Folge. Zähler wird nach Wärmeanforderung ohne vorzeitiges Abschalten und 60 min störungsfreiem Betrieb zurückgesetzt",
       "causes": [
         {
           "text": "Temperatur im Kältemittelkreis zu hoch"

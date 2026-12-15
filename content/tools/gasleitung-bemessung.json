@@ -83,7 +83,7 @@
         "label": "GS-M",
         "closingFactor": 1.8,
         "metalOnly": true,
-        "text": "Schließt spätestens bei 80 % über dem Nenndurchfluss. Nur für metallene Leitungen; dort ist der direkte Abgleich Pflicht."
+        "text": "Schließt spätestens bei 80 % über dem Nenndurchfluss. Nur für metallene Leitungen. Dort ist der direkte Abgleich Pflicht."
       }
     ],
     "rules": [
@@ -110,7 +110,7 @@
       { "key": "g40", "label": "G40", "nominal": 40, "b": 237 },
       { "key": "g65", "label": "G65", "nominal": 65, "b": 237 }
     ],
-    "note": "Balgengaszähler. Zur Zählergruppe gehören je nach Bauart die Zählerabsperreinrichtung und ein bis drei Bögen; sie sind im Wert enthalten. Den Zähler legt der Netz- bzw. Messstellenbetreiber fest.",
+    "note": "Balgengaszähler. Zur Zählergruppe gehören je nach Bauart die Zählerabsperreinrichtung und ein bis drei Bögen. Sie sind im Wert enthalten. Den Zähler legt der Netz- bzw. Messstellenbetreiber fest.",
     "source": "DBI-Bericht S. 13–14: ΔpZG = 30 + b · (V / (1,5 · GN))² nach DVGW G 617, Gleichung (16); b aus Tabelle 10 (Kenngrößen Balgengaszähler G2,5 bis G65)."
   },
   "valves": {
@@ -215,8 +215,8 @@
     "rules": [
       "Die Wirksamkeit des GS ist mit einem Abgleich nachzuweisen: Bricht die Leitung am Ende des Fließwegs, muss so viel Gas nachströmen können, dass der GS schließt.",
       "Vereinfachtes Verfahren (nur GS-K): erster GS-K und Gaszähler in einer Teilstrecke, nur ein Gaszähler im Fließweg, Gesamtdruckverlust unter 300 Pa. Dabei die Mindestnennweiten nach TRGI-Tabelle L.0 prüfen.",
-      "Direkter Abgleich ist Pflicht bei GS-K in metallenen Leitungen mit zwei Zählern in Reihe, mit Berechnungslänge in Mindestnennweite über 10 m oder mit Gesamtdruckverlust über 300 Pa; außerdem bei metallenen Leitungen mit GS-M und bei Mehrschichtverbundrohr mit GS-T K.",
-      "Beim direkten Abgleich wird der Druckverlust der ganzen Leitungsanlage samt GS, Zählergruppe, Armaturen und Höhenunterschied beim Schließvolumenstrom VS = fS · VN gerechnet. Er darf den Ausgangsdruck des Gas-Druckregelgeräts nicht überschreiten; zulässig laut DVGW-Formular: metallene Leitungen 2.300 Pa, Kunststoffleitungen 1.400 Pa.",
+      "Direkter Abgleich ist Pflicht bei GS-K in metallenen Leitungen mit zwei Zählern in Reihe, mit Berechnungslänge in Mindestnennweite über 10 m oder mit Gesamtdruckverlust über 300 Pa. Außerdem bei metallenen Leitungen mit GS-M und bei Mehrschichtverbundrohr mit GS-T K.",
+      "Beim direkten Abgleich wird der Druckverlust der ganzen Leitungsanlage samt GS, Zählergruppe, Armaturen und Höhenunterschied beim Schließvolumenstrom VS = fS · VN gerechnet. Er darf den Ausgangsdruck des Gas-Druckregelgeräts nicht überschreiten. Zulässig laut DVGW-Formular: metallene Leitungen 2.300 Pa, Kunststoffleitungen 1.400 Pa.",
       "Jeden Fließweg prüfen, an dem ein Bruch auftreten kann, also bis zu jedem Gerät. Im Tool dafür die Teilstrecken des jeweiligen Fließwegs eintragen."
     ],
     "limits": {
@@ -244,5 +244,5 @@
       { "label": "89,9 × 2,5 bei 1290 kW", "series": "kupfer", "size": "cu899x25", "load": 1290, "r": 5, "tolerance": 0.1, "source": "DVGW TRGI-Ergänzung Juli 2014, Tab. 15.1.1, Zeile R = 5 Pa/m" }
     ]
   },
-  "closingNote": "Nur Niederdruck-Erdgas auf Basis der L-Gas-Stoffwerte der TRGI-Tabellen, nur Kupferrohr. Das Rohrdruckgefälle ist nach G 617 gerechnet und kann von den Tabellenwerten der TRGI 2018 abweichen; maßgebend sind die TRGI und die Herstellerangaben. Der direkte Abgleich ist ebenso mit G 617 statt mit den TRGI-Tafeln 3 und 4 gerechnet. Nicht enthalten: Mindestnennweiten (TRGI-Tabelle L.0) für das vereinfachte Verfahren, Diagrammverfahren, Flüssiggas (TRF), Kunststoff-, Stahl-, Edelstahl-, Mehrschichtverbund- und Wellrohr, Gassteckdosen und Gasherde mit Sonderregeln."
+  "closingNote": "Nur Niederdruck-Erdgas auf Basis der L-Gas-Stoffwerte der TRGI-Tabellen, nur Kupferrohr. Das Rohrdruckgefälle ist nach G 617 gerechnet und kann von den Tabellenwerten der TRGI 2018 abweichen. Maßgebend sind die TRGI und die Herstellerangaben. Der direkte Abgleich ist ebenso mit G 617 statt mit den TRGI-Tafeln 3 und 4 gerechnet. Nicht enthalten: Mindestnennweiten (TRGI-Tabelle L.0) für das vereinfachte Verfahren, Diagrammverfahren, Flüssiggas (TRF), Kunststoff-, Stahl-, Edelstahl-, Mehrschichtverbund- und Wellrohr, Gassteckdosen und Gasherde mit Sonderregeln."
 }

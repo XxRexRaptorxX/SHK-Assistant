@@ -18,7 +18,7 @@
       "key": "mfeuv",
       "label": "Muster (MFeuV)",
       "edition": "Stand 27.09.2017",
-      "note": "Muster-Feuerungsverordnung, Stand 2007 mit Änderungen von 2016 und 2017. Die Länder übernehmen sie mit Abweichungen; verbindlich ist die Feuerungsverordnung des Bundeslands.",
+      "note": "Muster-Feuerungsverordnung, Stand 2007 mit Änderungen von 2016 und 2017. Die Länder übernehmen sie mit Abweichungen. Verbindlich ist die Feuerungsverordnung des Bundeslands.",
       "limits": [
         { "fuel": "heizoel", "unit": "l", "above": 5000, "aboveLabel": "Brennstofflagerraum erforderlich", "belowLabel": "Noch kein Brennstofflagerraum nötig", "scope": "je Gebäude oder Brandabschnitt", "max": { "value": 100000, "text": "Das ist mehr, als ein Brennstofflagerraum fassen darf." }, "hint": "Behälter zusammen, je Gebäude oder Brandabschnitt.", "source": "MFeuV § 11 Abs. 1 Satz 1 Nr. 3 und Satz 2" },
         { "fuel": "pellets", "unit": "kg", "above": 6500, "aboveLabel": "Brennstofflagerraum erforderlich", "belowLabel": "Noch kein Brennstofflagerraum nötig", "scope": "je Gebäude oder Brandabschnitt", "hint": "Gesamtmenge je Gebäude oder Brandabschnitt.", "source": "MFeuV § 11 Abs. 1 Satz 1 Nr. 1" },
@@ -30,7 +30,7 @@
       "key": "bayern",
       "label": "Bayern (BayFeuV)",
       "edition": "Stand 01.01.2013",
-      "note": "Bayerische Feuerungsverordnung vom 11.11.2007, Text gilt ab 01.01.2013. Sie zählt Holzpellets in Litern und schreibt für Pelletlager weder Lüftung noch Schild vor; die Empfehlungen unten gelten trotzdem.",
+      "note": "Bayerische Feuerungsverordnung vom 11.11.2007, Text gilt ab 01.01.2013. Sie zählt Holzpellets in Litern und schreibt für Pelletlager weder Lüftung noch Schild vor. Die Empfehlungen unten gelten trotzdem.",
       "limits": [
         { "fuel": "heizoel", "unit": "l", "above": 5000, "aboveLabel": "Brennstofflagerraum erforderlich", "belowLabel": "Noch kein Brennstofflagerraum nötig", "scope": "je Gebäude oder Brandabschnitt", "max": { "value": 100000, "text": "Das ist mehr, als ein Brennstofflagerraum fassen darf." }, "hint": "Behälter zusammen, je Gebäude oder Brandabschnitt.", "source": "BayFeuV § 11 Abs. 1 Satz 1 und 2" },
         { "fuel": "pellets", "unit": "l", "above": 10000, "aboveLabel": "Brennstofflagerraum erforderlich", "belowLabel": "Noch kein Brennstofflagerraum nötig", "scope": "je Gebäude oder Brandabschnitt", "hint": "Bayern zählt Holzpellets in Litern (Volumen), nicht in Kilogramm.", "source": "BayFeuV § 11 Abs. 1 Satz 1" },
@@ -114,7 +114,7 @@
       "title": "Heizraum für Feuerstätten über 50 kW",
       "condition": "Bei Feuerstätten für feste Brennstoffe mit zusammen mehr als 50 kW Nennleistung, die gleichzeitig betrieben werden",
       "ask": [{ "question": "kesselUeber50", "is": true }],
-      "text": "Solche Feuerstätten dürfen nur in einem Heizraum stehen. Der Heizraum darf nicht anderweitig genutzt werden; erlaubt sind unter anderem andere Feuerstätten, Wärmepumpen, BHKW und die Lagerung von Brennstoffen.",
+      "text": "Solche Feuerstätten dürfen nur in einem Heizraum stehen. Der Heizraum darf nicht anderweitig genutzt werden. Erlaubt sind unter anderem andere Feuerstätten, Wärmepumpen, BHKW und die Lagerung von Brennstoffen.",
       "source": "MFeuV § 6 Abs. 1",
       "applies": [{ "regulations": ["mfeuv"], "fuels": ["pellets", "festeBrennstoffe"] }]
     },
@@ -215,7 +215,7 @@
       "topic": "lueftung",
       "binding": "empfehlung",
       "title": "Dauerhafte Belüftung nach außen",
-      "text": "Das Lager braucht eine dauerhafte Belüftung nach außen, z. B. über belüftende Deckel, eine Öffnung oder einen Ventilator. Art und Ausführung regeln DIN EN ISO 20023:2019-04 und VDI 3464 Blatt 1 (2023-09, für Lager bis 100 t): je nach Fassungsvermögen, Leitungslänge ins Freie oder in einen anderen Raum und freiem Querschnitt der Öffnung.\n\nTODO: Inhalt fehlt – Auslegungstabelle (Lüftungsart je Tonnage und Leitungslänge) aus Norm oder DEPV-Lagerbroschüre.",
+      "text": "Das Lager braucht eine dauerhafte Belüftung nach außen, z. B. über belüftende Deckel, eine Öffnung oder einen Ventilator. Art und Ausführung regeln DIN EN ISO 20023:2019-04 und VDI 3464 Blatt 1 (2023-09, für Lager bis 100 t): je nach Fassungsvermögen, Leitungslänge ins Freie oder in einen anderen Raum und freiem Querschnitt der Öffnung.\n\nTODO: Inhalt fehlt. Auslegungstabelle (Lüftungsart je Tonnage und Leitungslänge) aus Norm oder DEPV-Lagerbroschüre.",
       "source": "DEPI, Sicherheit im Pelletlager, 15.07.2026, Folien „Normkonforme Belüftung“; IVSS-Infoblatt Nr. 4, 10/2020, Anhang D (Kennzeichnung)",
       "applies": [{ "fuels": ["pellets"] }]
     },
@@ -253,7 +253,7 @@
       "topic": "elektro",
       "binding": "pflicht",
       "title": "Elektrische Anlagen für explosionsgefährdete Räume",
-      "text": "Im Flüssiggas-Lagerraum dürfen nur elektrische Anlagen sein, die den Vorschriften für elektrische Anlagen in explosionsgefährdeten Räumen entsprechen (MFeuV: Vorschriften aufgrund § 34 Produktsicherheitsgesetz; BayFeuV: § 14 GPSG).",
+      "text": "Im Flüssiggas-Lagerraum dürfen nur elektrische Anlagen sein, die den Vorschriften für elektrische Anlagen in explosionsgefährdeten Räumen entsprechen (MFeuV: Vorschriften aufgrund § 34 Produktsicherheitsgesetz, BayFeuV: § 14 GPSG).",
       "source": "MFeuV § 11 Abs. 4 Nr. 6; BayFeuV § 11 Abs. 4 Nr. 6",
       "applies": [{ "fuels": ["fluessiggas"], "overLimit": true }]
     },
@@ -378,7 +378,7 @@
       "topic": "betrieb",
       "binding": "empfehlung",
       "title": "Pelletlager sicher betreten",
-      "text": "• Vorher Pelletheizung und Austragung ausschalten und gegen Wiedereinschalten sichern.\n• Zwischen Zugang und belüftenden Deckeln bzw. Öffnung querlüften; das DEPI nennt 15 Minuten. Laut IVSS reichen 15 Minuten in der Praxis nicht sicher aus: danach freimessen, erst unter 30 ppm CO hineingehen und während des Aufenthalts weiter messen.\n• Zugangstür bzw. -luke bleibt offen.\n• Nur mit eingewiesener Begleitperson außerhalb des Gefahrenbereichs.\n• In den ersten 4 Wochen nach der Befüllung nicht betreten.\n• Staubmaske mit Filter P2 wird empfohlen.",
+      "text": "• Vorher Pelletheizung und Austragung ausschalten und gegen Wiedereinschalten sichern.\n• Zwischen Zugang und belüftenden Deckeln bzw. Öffnung querlüften. Das DEPI nennt 15 Minuten. Laut IVSS reichen 15 Minuten in der Praxis nicht sicher aus: danach freimessen, erst unter 30 ppm CO hineingehen und während des Aufenthalts weiter messen.\n• Zugangstür bzw. -luke bleibt offen.\n• Nur mit eingewiesener Begleitperson außerhalb des Gefahrenbereichs.\n• In den ersten 4 Wochen nach der Befüllung nicht betreten.\n• Staubmaske mit Filter P2 wird empfohlen.",
       "source": "DEPI, Sicherheit im Pelletlager, 15.07.2026, Folie „Sicherheitsvorkehrungen beim Betreten des Lagers“; IVSS-Infoblatt Nr. 4, 10/2020, Abschnitt C.3 und Anhang D",
       "applies": [{ "fuels": ["pellets"] }]
     },
@@ -387,7 +387,7 @@
       "topic": "betrieb",
       "binding": "empfehlung",
       "title": "CO-Warngerät",
-      "text": "Lager über 15 t und Erdlager nur mit einem mobilen CO-Warngerät mit Signalton am Körper betreten (DEPI); das Musterschild des IVSS verlangt das mobile Warngerät für jedes Betreten.\n\nEin fest montierter CO-Warnmelder ist nicht verpflichtend und gehört nicht ins Lager: Terpene aus dem Holz können den Sensor schädigen und falsche Sicherheit vortäuschen.",
+      "text": "Lager über 15 t und Erdlager nur mit einem mobilen CO-Warngerät mit Signalton am Körper betreten (DEPI). Das Musterschild des IVSS verlangt das mobile Warngerät für jedes Betreten.\n\nEin fest montierter CO-Warnmelder ist nicht verpflichtend und gehört nicht ins Lager: Terpene aus dem Holz können den Sensor schädigen und falsche Sicherheit vortäuschen.",
       "source": "DEPI, Sicherheit im Pelletlager, 15.07.2026, Folien „CO-Warner/-Warnmelder“ und „Sicherheitsvorkehrungen beim Betreten des Lagers“; IVSS-Infoblatt Nr. 4, 10/2020, Anhang D",
       "applies": [{ "fuels": ["pellets"] }]
     },
@@ -401,7 +401,7 @@
       "applies": [{ "fuels": ["pellets"] }]
     }
   ],
-  "closingNote": "Das Tool zeigt die Muster-Feuerungsverordnung und als Beispiel die bayerische Fassung. Die Feuerungsverordnungen der anderen Länder weichen teils ab; verbindlich sind die Fassung des Bundeslands, die Landesbauordnung und die Vorgaben der Wasserbehörde vor Ort. Alle Grenzen gelten für die Gesamtmenge je Gebäude oder Brandabschnitt. Anforderungen an Aufstell- und Heizräume der Feuerstätte stehen nur teilweise im Tool. Das Tool ersetzt keine Abstimmung mit Bezirksschornsteinfeger, Sachverständigen oder Behörde.",
+  "closingNote": "Das Tool zeigt die Muster-Feuerungsverordnung und als Beispiel die bayerische Fassung. Die Feuerungsverordnungen der anderen Länder weichen teils ab. Verbindlich sind die Fassung des Bundeslands, die Landesbauordnung und die Vorgaben der Wasserbehörde vor Ort. Alle Grenzen gelten für die Gesamtmenge je Gebäude oder Brandabschnitt. Anforderungen an Aufstell- und Heizräume der Feuerstätte stehen nur teilweise im Tool. Das Tool ersetzt keine Abstimmung mit Bezirksschornsteinfeger, Sachverständigen oder Behörde.",
   "examples": [
     {
       "label": "MFeuV: 6.500 kg Pellets, noch kein Brennstofflagerraum",

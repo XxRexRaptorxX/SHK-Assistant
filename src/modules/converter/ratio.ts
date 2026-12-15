@@ -10,8 +10,8 @@ export const RATIO_LABELS: Record<RatioForm, string> = {
   percent: 'Prozent (%)',
   permille: 'Promille (‰)',
   permyriad: 'Pro Zehntausend (‱)',
-  ppm: 'ppm (Millionstel)',
-  ppb: 'ppb (Milliardstel)',
+  ppm: 'Millionstel (parts per million)',
+  ppb: 'Milliardstel (parts per billion)',
   decimal: 'Dezimalzahl / pu',
   fraction: 'Bruch',
 }

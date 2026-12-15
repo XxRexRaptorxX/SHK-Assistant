@@ -1,0 +1,26 @@
+{
+  "id": "unit.furlong-pro-fortnight",
+  "visibility": "public",
+  "status": "verified",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-10",
+  "source": "Wikipedia „Furlong“, https://de.wikipedia.org/wiki/Furlong – 1 Furlong = 220 Yards = 201,168 m. Abgerufen am 10.12.2026. 1 Fortnight = 14 Tage = 1 209 600 s.",
+  "symbol": "FurlongProFortnight",
+  "name": "Furlong pro Fortnight",
+  "label": "fur/ftn",
+  "definition": "0.00016630952380952381 m/s",
+  "aliases": [],
+  "offerInFormulas": false,
+  "examples": [
+    {
+      "value": "1 FurlongProFortnight",
+      "expected": "0.016630952 cm/s",
+      "tolerance": 0.001
+    },
+    {
+      "value": "1 m/s",
+      "expected": "6012.88 FurlongProFortnight",
+      "tolerance": 0.001
+    }
+  ]
+}

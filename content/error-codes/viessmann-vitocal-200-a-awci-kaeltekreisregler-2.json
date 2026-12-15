@@ -11,7 +11,7 @@
     "Vitocal 200-A Typ AWCI-AC 201.A (Innenaufstellung, Monoblock)"
   ],
   "controller": "Kältekreisregler [2] (Vitotronic 200, Typ WO1C)",
-  "validity": "Serviceanleitung 5841005 DE, Ausgabe 9/2020. Die Datei stammt aus der Viessmann-Community (Anhang eines Forenbeitrags). Codes aus der Meldungshistorie des Kältekreisreglers („Diagnose“ → „Kältekreis“ → „Meldungshistorie“), nicht die Meldungen der Wärmepumpenregelung. Meldungsart am Anfang des Verhaltens: „Störung“ (S) erscheint an der Wärmepumpenregelung als „05 Kältekreis“, „Hinweis“ (H) als „07 Kältekreis“; ohne Angabe = im Original „―“. „Experte“ in der Anleitung: von Viessmann zertifizierter Heizungsfachbetrieb für Wärmepumpen; einige Störungen darf nur er beheben. Code 12 verweist im Original auf „80“ bis „93“, die Tabelle geht aber bis „98“.",
+  "validity": "Serviceanleitung 5841005 DE, Ausgabe 9/2020. Die Datei stammt aus der Viessmann-Community (Anhang eines Forenbeitrags). Codes aus der Meldungshistorie des Kältekreisreglers („Diagnose“ → „Kältekreis“ → „Meldungshistorie“), nicht die Meldungen der Wärmepumpenregelung. Meldungsart am Anfang des Verhaltens: „Störung“ (S) erscheint an der Wärmepumpenregelung als „05 Kältekreis“, „Hinweis“ (H) als „07 Kältekreis“. Ohne Angabe = im Original „―“. „Experte“ in der Anleitung: von Viessmann zertifizierter Heizungsfachbetrieb für Wärmepumpen. Einige Störungen darf nur er beheben. Code 12 verweist im Original auf „80“ bis „93“, die Tabelle geht aber bis „98“.",
   "documents": [
     {
       "title": "Serviceanleitung Vitotronic 200, Typ WO1C, Wärmepumpenregelung",
@@ -241,7 +241,7 @@
       "behavior": "Hinweis: Verdichter aus",
       "causes": [],
       "remedies": [
-        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)"
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen. Alle Wicklungen müssen ähnliche Werte haben (±10 %)"
       ],
       "page": "162"
     },
@@ -364,7 +364,7 @@
       "behavior": "Hinweis: Verdichter aus",
       "causes": [],
       "remedies": [
-        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)"
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen. Alle Wicklungen müssen ähnliche Werte haben (±10 %)"
       ],
       "page": "163"
     },
@@ -374,7 +374,7 @@
       "behavior": "Hinweis: Verdichter aus",
       "causes": [],
       "remedies": [
-        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)"
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen. Alle Wicklungen müssen ähnliche Werte haben (±10 %)"
       ],
       "page": "163"
     },
@@ -384,7 +384,7 @@
       "behavior": "Hinweis: Verdichter aus",
       "causes": [],
       "remedies": [
-        "Netzspannung an den Netzanschlussklemmen messen; zu hoch (+10 %): Ursache mit dem Energieversorger klären"
+        "Netzspannung an den Netzanschlussklemmen messen. Zu hoch (+10 %): Ursache mit dem Energieversorger klären"
       ],
       "page": "163"
     },
@@ -394,7 +394,7 @@
       "behavior": "Hinweis: Verdichter aus",
       "causes": [],
       "remedies": [
-        "Netzspannung an den Netzanschlussklemmen messen; zu niedrig (–10 %): Ursache mit dem Energieversorger klären"
+        "Netzspannung an den Netzanschlussklemmen messen. Zu niedrig (–10 %): Ursache mit dem Energieversorger klären"
       ],
       "page": "163"
     },
@@ -425,7 +425,7 @@
       "behavior": "Hinweis: Verdichter aus",
       "causes": [],
       "remedies": [
-        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)"
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen. Alle Wicklungen müssen ähnliche Werte haben (±10 %)"
       ],
       "page": "164"
     },
@@ -446,7 +446,7 @@
       "behavior": "Störung: Verdichter aus",
       "causes": [],
       "remedies": [
-        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)",
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen. Alle Wicklungen müssen ähnliche Werte haben (±10 %)",
         "Bei Bedarf Verdichter und/oder Inverter tauschen"
       ],
       "page": "164"
@@ -509,7 +509,7 @@
       "behavior": "Hinweis: Verdichter bleibt in Betrieb",
       "causes": [],
       "remedies": [
-        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)",
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen. Alle Wicklungen müssen ähnliche Werte haben (±10 %)",
         "Bei Bedarf Verdichter und/oder Inverter tauschen"
       ],
       "page": "164"
@@ -520,7 +520,7 @@
       "behavior": "Störung: Verdichter aus",
       "causes": [],
       "remedies": [
-        "Brücken am Inverter prüfen, Klemmen 4 bis 10; Anschluss- und Verdrahtungsplan der Wärmepumpe beachten (Plan „EEV-Leiterplatte [2]“)",
+        "Brücken am Inverter prüfen, Klemmen 4 bis 10. Anschluss- und Verdrahtungsplan der Wärmepumpe beachten (Plan „EEV-Leiterplatte [2]“)",
         "Bei Bedarf Inverter tauschen"
       ],
       "page": "164"
@@ -563,7 +563,7 @@
       "behavior": "Störung: Verdichter aus",
       "causes": [],
       "remedies": [
-        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen; alle Wicklungen müssen ähnliche Werte haben (±10 %)",
+        "Wicklungswiderstände am Verdichter mit einem für mΩ geeigneten Messgerät messen. Alle Wicklungen müssen ähnliche Werte haben (±10 %)",
         "Bei Bedarf Verdichter und/oder Inverter tauschen"
       ],
       "page": "165"

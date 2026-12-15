@@ -15,7 +15,7 @@
     "msr"
   ],
   "tags": ["heizung", "strom"],
-  "definition": "Die **Wartezeit** ist beim Feuerungsautomaten die erste Phase des Brennerstarts nach der Wärmeanforderung. Der Automat prüft dabei sich selbst und die angeschlossenen Wächter; der Flammenfühler muss dunkel sein. Beim Ölfeuerungsautomaten Siemens LMO14 dauert sie etwa 3 s, mit Ölvorwärmer bis zu dessen Freigabe; beim Weishaupt-Gasbrenner WG5 heißt sie Initialisierungszeit (1 s).",
+  "definition": "Die **Wartezeit** ist beim Feuerungsautomaten die erste Phase des Brennerstarts nach der Wärmeanforderung. Der Automat prüft dabei sich selbst und die angeschlossenen Wächter. Der Flammenfühler muss dunkel sein. Beim Ölfeuerungsautomaten Siemens LMO14 dauert sie etwa 3 s, mit Ölvorwärmer bis zu dessen Freigabe. Beim Weishaupt-Gasbrenner WG5 heißt sie Initialisierungszeit (1 s).",
   "related": [
     "lexicon.feuerungsautomat",
     "lexicon.vorspuelzeit",

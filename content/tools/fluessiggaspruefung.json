@@ -8,7 +8,7 @@
   "kind": "lpgInspection",
   "title": "Flüssiggasprüfung an Fahrzeugen (G 607 / DGUV)",
   "summary": "Führt durch die Gasprüfung an Wohnmobil, Wohnwagen oder Imbisswagen: eingebaute Bauteile antippen, Prüfschritte abhaken, Vorgaben und Bestandsschutz für Altanlagen sehen.",
-  "description": "Wähle das Regelwerk – DVGW G 607 für privat genutzte Freizeitfahrzeuge oder DGUV Regel 110-010 mit BetrSichV für gewerblich genutzte Fahrzeuge –, den Prüfanlass und die eingebauten Bauteile. Das Tool stellt den Prüfablauf zum Abhaken zusammen, zeigt je Bauteil die Vorgaben mit Fundstelle und sammelt die abweichenden Bestimmungen für Altanlagen unter „Bestandsschutz“. Manche Angaben hängen von der Ausführung ab, z. B. vom Betriebsdruck; dafür gibt es die Fragen unter „Angaben zur Anlage“.",
+  "description": "Wähle das Regelwerk (DVGW G 607 für privat genutzte Freizeitfahrzeuge oder DGUV Regel 110-010 mit BetrSichV für gewerblich genutzte Fahrzeuge), den Prüfanlass und die eingebauten Bauteile. Das Tool stellt den Prüfablauf zum Abhaken zusammen, zeigt je Bauteil die Vorgaben mit Fundstelle und sammelt die abweichenden Bestimmungen für Altanlagen unter „Bestandsschutz“. Manche Angaben hängen von der Ausführung ab, z. B. vom Betriebsdruck. Dafür gibt es die Fragen unter „Angaben zur Anlage“.",
   "category": "Wartung",
   "subcategory": "Prüfungen und Intervalle",
   "tags": ["sanitaer", "kundendienst"],
@@ -35,7 +35,7 @@
     "Propan",
     "Camping"
   ],
-  "closingNote": "„Pflicht“, „Verboten“, „Ausnahme“ und „Hinweis“ geben die Wortwahl der jeweiligen Quelle wieder, nicht ihren Rechtsrang. Der G-607-Teil beruht auf dem Auszug im DVFG-Muster der Prüfbescheinigung; § 60 StVZO verweist auf die G 607 vom August 2022, und die Ausgabe 2026-06 ist hier noch nicht ausgewertet. Die Prüfung selbst ist Sachkundigen bzw. zur Prüfung befähigten Personen vorbehalten; maßgeblich sind die Originaltexte in der aktuellen Fassung und die Anleitungen der Hersteller. Bauteile mit dem Hinweis „unvollständig“ sind noch nicht ausgewertet.",
+  "closingNote": "„Pflicht“, „Verboten“, „Ausnahme“ und „Hinweis“ geben die Wortwahl der jeweiligen Quelle wieder, nicht ihren Rechtsrang. Der G-607-Teil beruht auf dem Auszug im DVFG-Muster der Prüfbescheinigung. § 60 StVZO verweist auf die G 607 vom August 2022, und die Ausgabe 2026-06 ist hier noch nicht ausgewertet. Die Prüfung selbst ist Sachkundigen bzw. zur Prüfung befähigten Personen vorbehalten. Maßgeblich sind die Originaltexte in der aktuellen Fassung und die Anleitungen der Hersteller. Bauteile mit dem Hinweis „unvollständig“ sind noch nicht ausgewertet.",
   "sources": [
     {
       "key": "g607",
@@ -91,7 +91,7 @@
           "ref": { "source": "g607", "where": "Abschn. 5.1 und 5.2" }
         }
       ],
-      "legacyNote": "Die G 607 nennt für einige Bauteile „abweichende Betriebsbestimmungen für Altanlagen“. Was genau als Altanlage gilt, steht im Auszug nicht; der Anwendungsbereich nennt Anlagen, die nach DIN EN 1949 oder nach DVGW G 607:1996-03 und früher installiert sind."
+      "legacyNote": "Die G 607 nennt für einige Bauteile „abweichende Betriebsbestimmungen für Altanlagen“. Was genau als Altanlage gilt, steht im Auszug nicht. Der Anwendungsbereich nennt Anlagen, die nach DIN EN 1949 oder nach DVGW G 607:1996-03 und früher installiert sind."
     },
     {
       "key": "dguv",
@@ -164,14 +164,14 @@
         },
         {
           "topic": "task",
-          "text": "Geänderte, instand gesetzte oder getauschte Teile auf ordnungsgemäßen Zustand prüfen; danach Dichtheitsprüfung der Anlage. Erst dann wieder in Betrieb nehmen.",
+          "text": "Geänderte, instand gesetzte oder getauschte Teile auf ordnungsgemäßen Zustand prüfen. Danach Dichtheitsprüfung der Anlage. Erst dann wieder in Betrieb nehmen.",
           "ref": { "source": "g607", "where": "Abschn. 5.3" },
           "regimes": ["g607"],
           "occasions": ["change"]
         },
         {
           "topic": "task",
-          "text": "Vor jedem Gerät eine Absperreinrichtung (Schnellschlussventil); Anschluss mit Schlauch- oder Rohrleitung, Zustand und Funktion einwandfrei.",
+          "text": "Vor jedem Gerät eine Absperreinrichtung (Schnellschlussventil). Anschluss mit Schlauch- oder Rohrleitung, Zustand und Funktion einwandfrei.",
           "ref": { "source": "dvfg", "where": "Teil B, Nr. 6" },
           "regimes": ["g607"]
         },
@@ -195,7 +195,7 @@
         },
         {
           "topic": "task",
-          "text": "Brennprobe an allen Geräten; Funktion der Zündsicherung prüfen.",
+          "text": "Brennprobe an allen Geräten. Funktion der Zündsicherung prüfen.",
           "ref": { "source": "g607", "where": "Abschn. 5.2; Prüfliste Teil B, Nr. 10" },
           "regimes": ["g607"]
         },
@@ -242,7 +242,7 @@
         },
         {
           "topic": "task",
-          "text": "Dichtheit: Rohrleitungen von den Anschlussstellen der Druckregeleinrichtung bzw. den Prüfanschlüssen bis zu den geschlossenen Mehrfachstellgeräten mit Luft beaufschlagen (bei wiederkehrender Prüfung auch Flüssiggas) – mit dem 1,1-fachen Betriebsdruck, bei Betriebsdrücken bis 50 mbar mit 150 mbar. Nach 5 Minuten Temperaturausgleich darf der Druck während 5 Minuten Prüfdauer nicht abfallen.",
+          "text": "Dichtheit: Rohrleitungen von den Anschlussstellen der Druckregeleinrichtung bzw. den Prüfanschlüssen bis zu den geschlossenen Mehrfachstellgeräten mit Luft beaufschlagen (bei wiederkehrender Prüfung auch Flüssiggas), und zwar mit dem 1,1-fachen Betriebsdruck, bei Betriebsdrücken bis 50 mbar mit 150 mbar. Nach 5 Minuten Temperaturausgleich darf der Druck während 5 Minuten Prüfdauer nicht abfallen.",
           "ref": { "source": "r110010", "where": "Abschn. 6.5, Nr. 3" },
           "regimes": ["dguv"]
         },
@@ -278,7 +278,7 @@
         },
         {
           "topic": "task",
-          "text": "Prüfbefund (Blatt II) ausfüllen: Anlass, Abgleich mit dem Stammblatt, Befund und Maßnahmen, Ergebnis und spätester Termin der nächsten wiederkehrenden Prüfung; Datum, Stempel, Unterschrift der befähigten Person.",
+          "text": "Prüfbefund (Blatt II) ausfüllen: Anlass, Abgleich mit dem Stammblatt, Befund und Maßnahmen, Ergebnis und spätester Termin der nächsten wiederkehrenden Prüfung. Datum, Stempel, Unterschrift der befähigten Person.",
           "ref": { "source": "g310003", "where": "Anhang, Blatt II" },
           "regimes": ["dguv"]
         },
@@ -303,13 +303,13 @@
         },
         {
           "topic": "rule",
-          "text": "Vor dem Verfahren die Absperreinrichtungen der Flaschen und Geräte schließen – außer bei Geräten, die während der Fahrt versorgt werden müssen. Behälter mit heißem Fett, z. B. Fritteusen, brauchen einen dicht schließenden Deckel.",
+          "text": "Vor dem Verfahren die Absperreinrichtungen der Flaschen und Geräte schließen, außer bei Geräten, die während der Fahrt versorgt werden müssen. Behälter mit heißem Fett, z. B. Fritteusen, brauchen einen dicht schließenden Deckel.",
           "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 25" },
           "regimes": ["dguv"]
         },
         {
           "topic": "rule",
-          "text": "Sicher abstellen: ausreichend belüftet, über Erdgleiche, Entnahmeventil geschlossen; im Gefahrenbereich keine Kelleröffnungen, Gruben, Kanaleinläufe ohne Flüssigkeitsverschluss, Luft- und Lichtschächte und kein brennbares Material.",
+          "text": "Sicher abstellen: ausreichend belüftet, über Erdgleiche, Entnahmeventil geschlossen. Im Gefahrenbereich keine Kelleröffnungen, Gruben, Kanaleinläufe ohne Flüssigkeitsverschluss, Luft- und Lichtschächte und kein brennbares Material.",
           "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 24" },
           "regimes": ["dguv"]
         },
@@ -416,7 +416,7 @@
         },
         {
           "topic": "task",
-          "text": "Lüftungsöffnung in der Unterseite oder direkt über dem Boden, direkt ins Freie: mindestens 1 % der Bodenfläche, nicht kleiner als 100 cm²; innen und außen frei (Flasche steht nicht auf dem Lüftungsgitter).",
+          "text": "Lüftungsöffnung in der Unterseite oder direkt über dem Boden, direkt ins Freie: mindestens 1 % der Bodenfläche, nicht kleiner als 100 cm². Innen und außen frei (Flasche steht nicht auf dem Lüftungsgitter).",
           "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 4" },
           "regimes": ["dguv"]
         },
@@ -448,7 +448,7 @@
         {
           "level": "exception",
           "topic": "rule",
-          "text": "Kasten vom Innenraum aus zugänglich: nur eine angeschlossene und eine Reserveflasche bis 16 kg. Feuerwiderstand, Zündquellenfreiheit, Lüftung und Dichtheit zum Innenraum gelten weiter; dicht ist der Kasten, wenn nur der obere Deckel beweglich ist, z. B. mit Scharnier.",
+          "text": "Kasten vom Innenraum aus zugänglich: nur eine angeschlossene und eine Reserveflasche bis 16 kg. Feuerwiderstand, Zündquellenfreiheit, Lüftung und Dichtheit zum Innenraum gelten weiter. Dicht ist der Kasten, wenn nur der obere Deckel beweglich ist, z. B. mit Scharnier.",
           "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 5" },
           "regimes": ["dguv"],
           "when": [{ "question": "access", "is": ["inside"] }]
@@ -491,7 +491,7 @@
       "rules": [
         {
           "topic": "task",
-          "text": "Im Abstand von 0,5 m um das Flaschenventil keine Zündquellen; im Radius von 0,5 m um die Flasche keine Fahrzeugöffnungen, Kanaleinläufe, Luft-, Licht- oder Kellerschächte.",
+          "text": "Im Abstand von 0,5 m um das Flaschenventil keine Zündquellen. Im Radius von 0,5 m um die Flasche keine Fahrzeugöffnungen, Kanaleinläufe, Luft-, Licht- oder Kellerschächte.",
           "ref": { "source": "g607", "where": "Abschn. 4.2.2.3" },
           "regimes": ["g607"]
         },
@@ -573,19 +573,19 @@
         },
         {
           "topic": "task",
-          "text": "Prüfaufzeichnung bzw. Bescheinigung für den Brenngastank nach § 17 und Anhang 2 BetrSichV liegt vor; die Prüfung des Tanks selbst gehört nicht zu dieser Prüfung.",
+          "text": "Prüfaufzeichnung bzw. Bescheinigung für den Brenngastank nach § 17 und Anhang 2 BetrSichV liegt vor. Die Prüfung des Tanks selbst gehört nicht zu dieser Prüfung.",
           "ref": { "source": "g310003", "where": "Abschn. 1 und Anhang, Blatt II" },
           "regimes": ["dguv"]
         },
         {
           "topic": "task",
-          "text": "Tank korrosionsfrei; spätesten Termin der Auswechslung im Prüfbefund eintragen.",
+          "text": "Tank korrosionsfrei. Spätesten Termin der Auswechslung im Prüfbefund eintragen.",
           "ref": { "source": "g310003", "where": "Anhang, Blatt II" },
           "regimes": ["dguv"]
         },
         {
           "topic": "rule",
-          "text": "Nur Tanks mit Entnahme aus der Gasphase; je Tank bis 200 l. Einbaulage nach Herstellerkennzeichnung für gasförmige Entnahme (UN/ECE R 67-01; Beschleunigungskräfte z. B. nach EN 12979 Anhang B). Nicht überfüllen.",
+          "text": "Nur Tanks mit Entnahme aus der Gasphase. Je Tank bis 200 l. Einbaulage nach Herstellerkennzeichnung für gasförmige Entnahme (UN/ECE R 67-01, Beschleunigungskräfte z. B. nach EN 12979 Anhang B). Nicht überfüllen.",
           "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 1, 9, 11 und 12" },
           "regimes": ["dguv"]
         },
@@ -597,7 +597,7 @@
         },
         {
           "topic": "rule",
-          "text": "Betanken: genug Platz um den Füllanschluss; Gas darf beim Betanken oder aus Sicherheitsventilen nicht in den Innenraum gelangen; Lüftungsöffnungen zum Innenraum mindestens 0,5 m vom Füllanschluss entfernt.",
+          "text": "Betanken: genug Platz um den Füllanschluss. Gas darf beim Betanken oder aus Sicherheitsventilen nicht in den Innenraum gelangen. Lüftungsöffnungen zum Innenraum mindestens 0,5 m vom Füllanschluss entfernt.",
           "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 10" },
           "regimes": ["dguv"]
         },
@@ -629,7 +629,7 @@
       "note": "Fest eingebaute, an der Tankstelle befüllbare Flasche",
       "aliases": ["Gastankflasche", "Tankflasche Wohnmobil"],
       "regimes": ["g607"],
-      "todo": "TODO: Inhalt fehlt – Anforderungen an Einbau und Prüfung von Tankflaschen aus der G 607, Ausgabe 2026-06 (z. B. Versiegelung im Flaschenkasten, Entnahme ohne Werkzeug); der Volltext lag nicht vor."
+      "todo": "TODO: Inhalt fehlt. Anforderungen an Einbau und Prüfung von Tankflaschen aus der G 607, Ausgabe 2026-06 (z. B. Versiegelung im Flaschenkasten, Entnahme ohne Werkzeug). Der Volltext lag nicht vor."
     },
     {
       "key": "changeover",
@@ -680,7 +680,7 @@
         },
         {
           "topic": "task",
-          "text": "Sicherheitseinrichtung gegen unzulässigen Druckanstieg vorhanden; Zustand und Funktion einwandfrei.",
+          "text": "Sicherheitseinrichtung gegen unzulässigen Druckanstieg vorhanden. Zustand und Funktion einwandfrei.",
           "ref": { "source": "dvfg", "where": "Teil B, Nr. 3" },
           "regimes": ["g607"]
         },
@@ -692,7 +692,7 @@
         },
         {
           "topic": "rule",
-          "text": "Betriebsdruck für Fahrzeuge 30 mbar. Geeignet sind Druckregelgeräte nach DIN EN 16129, Anhang D oder M, bzw. DIN EN 12864, Anhang D; montiert direkt an der Flasche oder an der Wand.",
+          "text": "Betriebsdruck für Fahrzeuge 30 mbar. Geeignet sind Druckregelgeräte nach DIN EN 16129, Anhang D oder M, bzw. DIN EN 12864, Anhang D. Montiert direkt an der Flasche oder an der Wand.",
           "ref": { "source": "g607", "where": "Abschn. 4.3" },
           "regimes": ["g607"]
         },
@@ -718,7 +718,7 @@
         },
         {
           "topic": "rule",
-          "text": "Druckregeleinrichtungen nach Gefährdungsbeurteilung, spätestens aber nach 10 Jahren austauschen; Herstellerangaben zur Nutzungsdauer beachten.",
+          "text": "Druckregeleinrichtungen nach Gefährdungsbeurteilung, spätestens aber nach 10 Jahren austauschen. Herstellerangaben zur Nutzungsdauer beachten.",
           "ref": { "source": "r110010", "where": "Abschn. 5.1.16" },
           "regimes": ["dguv"]
         },
@@ -828,7 +828,7 @@
         },
         {
           "topic": "rule",
-          "text": "Schlauchleitungen nach Gefährdungsbeurteilung, spätestens aber nach 10 Jahren austauschen; Herstellerangaben zur Nutzungsdauer beachten.",
+          "text": "Schlauchleitungen nach Gefährdungsbeurteilung, spätestens aber nach 10 Jahren austauschen. Herstellerangaben zur Nutzungsdauer beachten.",
           "ref": { "source": "r110010", "where": "Abschn. 5.1.16" },
           "regimes": ["dguv"]
         },
@@ -897,7 +897,7 @@
         },
         {
           "topic": "rule",
-          "text": "Werkstoffe und Verbindungen müssen für Fahrzeuge geeignet sein, z. B. die in DIN EN 1949 bzw. G 607 gelisteten. Die Fahrbeanspruchung darf Leitungen nicht beschädigen oder undicht machen; in Radkästen ist mit Beschädigungen zu rechnen.",
+          "text": "Werkstoffe und Verbindungen müssen für Fahrzeuge geeignet sein, z. B. die in DIN EN 1949 bzw. G 607 gelisteten. Die Fahrbeanspruchung darf Leitungen nicht beschädigen oder undicht machen. In Radkästen ist mit Beschädigungen zu rechnen.",
           "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 15 und 16" },
           "regimes": ["dguv"]
         }
@@ -986,13 +986,13 @@
         },
         {
           "topic": "legacy",
-          "text": "Altanlagen: Mit einer zusätzlichen Lüftungsöffnung von 150 cm² ins Freie gilt die Belüftung als ausreichend; Warnhinweis B.1 oder B.3 (G 607, Anhang B) anbringen.",
+          "text": "Altanlagen: Mit einer zusätzlichen Lüftungsöffnung von 150 cm² ins Freie gilt die Belüftung als ausreichend. Warnhinweis B.1 oder B.3 (G 607, Anhang B) anbringen.",
           "ref": { "source": "g607", "where": "Abschn. 4.6.1, Altanlagen" },
           "regimes": ["g607"]
         },
         {
           "topic": "rule",
-          "text": "Geräte unverrückbar anbringen und spannungsfrei an die Rohrleitung anschließen; Einbauvorschriften des Herstellers beachten.",
+          "text": "Geräte unverrückbar anbringen und spannungsfrei an die Rohrleitung anschließen. Einbauvorschriften des Herstellers beachten.",
           "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 18" },
           "regimes": ["dguv"]
         },
@@ -1060,7 +1060,7 @@
         },
         {
           "topic": "rule",
-          "text": "Über 50 g/h Anschlusswert nur mit Verbrennungsluft ausschließlich aus dem Freien und Abgas unmittelbar ins Freie; bis 50 g/h nur mit einer unverschließbaren Lüftungsöffnung von mindestens 100 cm² in der Nähe.",
+          "text": "Über 50 g/h Anschlusswert nur mit Verbrennungsluft ausschließlich aus dem Freien und Abgas unmittelbar ins Freie. Bis 50 g/h nur mit einer unverschließbaren Lüftungsöffnung von mindestens 100 cm² in der Nähe.",
           "ref": { "source": "r110010", "where": "Abschn. 5.2.8, Abs. 20" },
           "regimes": ["dguv"]
         }
@@ -1088,7 +1088,7 @@
         },
         {
           "topic": "task",
-          "text": "Zulassung prüfen: in Reisemobilen nach StVZO zugelassen (DVGW-Prüfzeichen oder CE-Ident-Nr., Prüfzeichen oder e-Zeichen nach EG-Heizanlagen-Richtlinie und EMV-Richtlinie); in Caravans DVGW-Prüfzeichen oder CE-Ident-Nr., e-Zeichen nach EG-Heizanlagen-Richtlinie.",
+          "text": "Zulassung prüfen: in Reisemobilen nach StVZO zugelassen (DVGW-Prüfzeichen oder CE-Ident-Nr., Prüfzeichen oder e-Zeichen nach EG-Heizanlagen-Richtlinie und EMV-Richtlinie). In Caravans DVGW-Prüfzeichen oder CE-Ident-Nr., e-Zeichen nach EG-Heizanlagen-Richtlinie.",
           "ref": { "source": "dvfg", "where": "Teil B, Nr. 7.3" },
           "regimes": ["g607"]
         },

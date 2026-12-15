@@ -1,0 +1,23 @@
+{
+  "id": "lexicon.millisiemens",
+  "visibility": "public",
+  "status": "verified",
+  "source": "Eigene Kurzbeschreibung; Umrechnung berechnet aus dem Umrechner „Elektr. Leitwert“; Wikipedia „Siemens (Einheit)“, https://de.wikipedia.org/wiki/Siemens_(Einheit)",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-11",
+  "term": "Millisiemens",
+  "synonyms": [
+    "mS"
+  ],
+  "categories": [
+    "einheiten"
+  ],
+  "tags": ["strom"],
+  "definition": "**Millisiemens** (mS) ist eine Einheit für den elektrischen Leitwert. 1 mS = 0,001 S.",
+  "related": [
+    "lexicon.siemens"
+  ],
+  "converters": [
+    "converter.leitwert"
+  ]
+}

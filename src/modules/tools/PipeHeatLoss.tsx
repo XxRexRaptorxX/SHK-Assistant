@@ -1,4 +1,5 @@
 import { useId, useMemo } from 'react'
+import { OptionalTag } from '../../components/OptionalTag'
 import { useScopedState } from '../../lib/sessionState'
 import { Link } from 'react-router'
 import { secondaryButton } from '../../components/buttons'
@@ -390,8 +391,9 @@ export function PipeHeatLossComparison({ tool }: { tool: PipeHeatLossTool }) {
       </section>
 
       <section className="mt-6" aria-labelledby={`${idPrefix}-extra`}>
-        <h2 id={`${idPrefix}-extra`} className="text-xl font-bold">
-          Hochrechnen (optional)
+        <h2 id={`${idPrefix}-extra`} className="flex items-baseline text-xl font-bold">
+          Hochrechnen
+          <OptionalTag />
         </h2>
         <div className="mt-3 grid gap-4 sm:grid-cols-2">
           <NumberField

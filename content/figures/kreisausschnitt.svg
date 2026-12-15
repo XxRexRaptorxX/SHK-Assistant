@@ -9,7 +9,7 @@
   <!-- Kreisausschnitt mit Mittelpunktswinkel α (hier 70°) -->
   <path class="area" d="M120 105L200 105A80 80 0 0 0 147.4 29.8Z"/>
   <path class="line" d="M120 105L200 105A80 80 0 0 0 147.4 29.8Z"/>
-  <text class="sym" x="160" y="82">A</text>
+  <text class="sym" x="161" y="81" text-anchor="middle">A</text>
   <path class="thin" d="M145 105A25 25 0 0 0 128.6 81.5"/>
   <text class="sym" x="146" y="100">α</text>
   <!-- Bogenlänge b -->

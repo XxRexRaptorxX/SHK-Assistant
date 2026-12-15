@@ -6,7 +6,7 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Elektrische Arbeit in Joule",
-  "description": "Berechnet die elektrische Arbeit (Energie) aus Spannung, Stromstärke und Zeit.\n\n1 Joule entspricht einer Wattsekunde; 3,6 Millionen Joule sind 1 kWh.\n\n**Praxis:** Grundlagenrechnung zum Energieumsatz elektrischer Verbraucher; für Verbrauch und Kosten meist in kWh, siehe „Elektrische Arbeit aus Leistung und Stunden“.",
+  "description": "Berechnet die elektrische Arbeit (Energie) aus Spannung, Stromstärke und Zeit.\n\n1 Joule entspricht einer Wattsekunde. 3,6 Millionen Joule sind 1 kWh.\n\n**Praxis:** Grundlagenrechnung zum Energieumsatz elektrischer Verbraucher. Für Verbrauch und Kosten meist in kWh, siehe „Elektrische Arbeit aus Leistung und Stunden“.",
   "explanation": {
     "working": "Elektrische Leistung ist Spannung mal Strom (P = U · I). Arbeit ist Leistung mal Zeit:\n\n1. Leistung berechnen: U · I (V · A = W).\n2. Mit der Zeit in Sekunden multiplizieren: W = U · I · t (W · s = J).\n\n1 J = 1 Ws. Für Verbrauchswerte ist das eine sehr kleine Einheit: 1 kWh = 1000 W · 3600 s = 3 600 000 J.",
     "meaning": "W ist die elektrische Energie, die der Verbraucher in der Zeit umgesetzt hat. In kWh umgerechnet (1 kWh = 3,6 MJ) lässt sie sich mit dem Stromzähler und der Stromrechnung vergleichen."

@@ -1,0 +1,25 @@
+{
+  "id": "unit.centipoise",
+  "visibility": "public",
+  "status": "verified",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-10",
+  "source": "Wikipedia „Poise“, https://de.wikipedia.org/wiki/Poise – 1 P = 0,1 Pa·s, 1 cP = 1 mPa·s. Abgerufen am 10.12.2026.",
+  "symbol": "centipoise",
+  "name": "Centipoise",
+  "label": "cP",
+  "definition": "1 mPa s",
+  "aliases": [],
+  "examples": [
+    {
+      "value": "1 centipoise",
+      "expected": "0.001 Pa s",
+      "tolerance": 0.001
+    },
+    {
+      "value": "100 centipoise",
+      "expected": "1 poise",
+      "tolerance": 0.001
+    }
+  ]
+}

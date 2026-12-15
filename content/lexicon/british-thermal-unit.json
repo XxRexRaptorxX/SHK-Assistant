@@ -1,0 +1,27 @@
+{
+  "id": "lexicon.british-thermal-unit",
+  "visibility": "public",
+  "status": "draft",
+  "source": "Eigene Kurzbeschreibung; Umrechnung berechnet aus dem Umrechner „Energie“; Wikipedia „British thermal unit“, https://de.wikipedia.org/wiki/British_thermal_unit",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "term": "British Thermal Unit",
+  "synonyms": [
+    "BTU",
+    "Btu",
+    "British thermal unit"
+  ],
+  "categories": [
+    "einheiten"
+  ],
+  "tags": ["allgemein"],
+  "definition": "**British Thermal Unit** (BTU) ist eine angloamerikanische Einheit für die Energie. 1 BTU = 1.055,06 J.",
+  "related": [
+    "lexicon.joule",
+    "lexicon.kilokalorie",
+    "lexicon.british-thermal-unit-pro-stunde"
+  ],
+  "converters": [
+    "converter.energie"
+  ]
+}

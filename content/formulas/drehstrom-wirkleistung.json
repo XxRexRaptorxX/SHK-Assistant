@@ -8,8 +8,8 @@
   "title": "Wirkleistung bei Drehstrom",
   "description": "Berechnet die Wirkleistung eines symmetrischen Drehstromverbrauchers aus verketteter Spannung, Leiterstrom und Leistungsfaktor cos φ.\n\nDer Faktor √3 (Verkettungsfaktor) ergibt sich aus der Phasenverschiebung der drei Außenleiter.\n\n**Wichtig:** Bei ohmscher Last (z. B. Heizstab) ist cos φ = 1. Gilt nur bei gleichmäßig belasteten Außenleitern.\n\n**Praxis:** Leistung von Drehstromverbrauchern wie Heizstäben, Durchlauferhitzern, Wärmepumpen oder Pumpenmotoren aus gemessenen Strömen bestimmen.",
   "explanation": {
-    "working": "Ein Drehstromverbraucher hat drei Stränge. Jeder nimmt die Wirkleistung Strangspannung · Strangstrom · cos φ auf; zusammen also das Dreifache. Gemessen werden aber meist die Spannung zwischen zwei Außenleitern (verkettete Spannung U) und der Strom in einem Außenleiter (I):\n– Sternschaltung: An jedem Strang liegt U / √3, der Strangstrom ist I; 3 · U / √3 · I = √3 · U · I.\n– Dreieckschaltung: An jedem Strang liegt U, der Strangstrom ist I / √3; 3 · U · I / √3 = √3 · U · I.\n\nIn beiden Fällen ergibt sich der Verkettungsfaktor √3 ≈ 1,732.\n\n1. Verkettete Spannung mal Leiterstrom: U · I.\n2. Mal √3.\n3. Mal Leistungsfaktor: P = √3 · U · I · cos φ (V · A = W).",
-    "meaning": "P ist die Wirkleistung, die der Verbraucher tatsächlich in Wärme oder mechanische Arbeit umsetzt und die der Stromzähler erfasst. Bei ohmscher Last (cos φ = 1) ist sie gleich der Scheinleistung; bei Motoren ist sie kleiner, weil ein Teil des Stroms als Blindstrom nur hin- und herpendelt."
+    "working": "Ein Drehstromverbraucher hat drei Stränge. Jeder nimmt die Wirkleistung Strangspannung · Strangstrom · cos φ auf. Zusammen also das Dreifache. Gemessen werden aber meist die Spannung zwischen zwei Außenleitern (verkettete Spannung U) und der Strom in einem Außenleiter (I):\n– Sternschaltung: An jedem Strang liegt U / √3, der Strangstrom ist I. 3 · U / √3 · I = √3 · U · I.\n– Dreieckschaltung: An jedem Strang liegt U, der Strangstrom ist I / √3. 3 · U · I / √3 = √3 · U · I.\n\nIn beiden Fällen ergibt sich der Verkettungsfaktor √3 ≈ 1,732.\n\n1. Verkettete Spannung mal Leiterstrom: U · I.\n2. Mal √3.\n3. Mal Leistungsfaktor: P = √3 · U · I · cos φ (V · A = W).",
+    "meaning": "P ist die Wirkleistung, die der Verbraucher tatsächlich in Wärme oder mechanische Arbeit umsetzt und die der Stromzähler erfasst. Bei ohmscher Last (cos φ = 1) ist sie gleich der Scheinleistung. Bei Motoren ist sie kleiner, weil ein Teil des Stroms als Blindstrom nur hin- und herpendelt."
   },
   "category": "Elektrotechnik",
   "subcategory": "Drehstrom",
@@ -78,7 +78,7 @@
       "description": "Berechnet den Leiterstrom eines symmetrischen Drehstromverbrauchers aus Wirkleistung, verketteter Spannung und Leistungsfaktor cos φ.\n\n**Wichtig:** Bei ohmscher Last (z. B. Heizstab) ist cos φ = 1.\n\n**Praxis:** Stromaufnahme von Durchlauferhitzern, Heizstäben oder Wärmepumpen abschätzen, z. B. für die Abstimmung mit dem Elektrofachbetrieb.",
       "explanation": {
         "working": "Ausgangspunkt ist P = √3 · U · I · cos φ. Beide Seiten durch √3 · U · cos φ geteilt ergibt I = P / (√3 · U · cos φ).\n\n1. Nenner berechnen: √3 · U · cos φ.\n2. Wirkleistung durch diesen Wert teilen (W / V = A).",
-        "meaning": "I ist der Strom in jedem Außenleiter, den ein gleichmäßig belasteter Drehstromverbraucher mit dieser Wirkleistung zieht. Er ist Grundlage für die Auswahl von Leitungsquerschnitt und Absicherung; ein kleinerer cos φ ergibt bei gleicher Wirkleistung einen größeren Strom."
+        "meaning": "I ist der Strom in jedem Außenleiter, den ein gleichmäßig belasteter Drehstromverbraucher mit dieser Wirkleistung zieht. Er ist Grundlage für die Auswahl von Leitungsquerschnitt und Absicherung. Ein kleinerer cos φ ergibt bei gleicher Wirkleistung einen größeren Strom."
       }
     }
   ]

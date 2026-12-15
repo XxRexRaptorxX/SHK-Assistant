@@ -1,4 +1,5 @@
 import { useId } from 'react'
+import { OptionalTag } from '../../components/OptionalTag'
 import { useScopedState } from '../../lib/sessionState'
 import { fieldBase } from '../../components/surfaces'
 import { SelectionBar } from './ChoiceLookup'
@@ -253,7 +254,10 @@ function SituationFinder({ tool }: { tool: FlueTypeTool }) {
       )}
       {available.length > 0 && (
         <div className="mt-6">
-          <p className="font-semibold">Zusätze laut Typenschild (optional)</p>
+          <p className="flex items-baseline font-semibold">
+            Zusätze laut Typenschild
+            <OptionalTag />
+          </p>
           <div role="group" aria-label="Zusätze" className="mt-1 grid gap-2">
             {available.map((suffix) => {
               const active = chosen.includes(suffix.key)

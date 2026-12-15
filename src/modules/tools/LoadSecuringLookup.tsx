@@ -111,7 +111,7 @@ function SpecList({ tool, specs }: { tool: LoadSecuringTool; specs: readonly Loa
 }
 
 /** Die Kennung „TODO: Inhalt fehlt“ bleibt im Inhalt (Build-Prüfung), angezeigt wird nur der Text dahinter */
-export const todoDisplayText = (todo: string): string => todo.replace(/^TODO: Inhalt fehlt\s*(?:[–-]\s*)?/, '')
+export const todoDisplayText = (todo: string): string => todo.replace(/^TODO: Inhalt fehlt\s*(?:[.–-]\s*)?/, '')
 
 function TodoNote({ todo }: { todo: string }) {
   const text = todoDisplayText(todo)

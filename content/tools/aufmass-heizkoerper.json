@@ -8,9 +8,9 @@
   "kind": "radiatorSurvey",
   "title": "Aufmaß Heizkörper",
   "summary": "Erfasst die Heizkörper je Raum mit Modell, passenden Maßen und Thermostat und gibt die Liste als Datei, Ausdruck oder E-Mail weiter.",
-  "description": "Bauvorhaben eintragen, Raum wählen und je Heizkörper das Modell wählen: Es bestimmt, welche Maße abgefragt werden; Pflichtmaße sind markiert. Gleiche Heizkörper im selben Raum über die Anzahl zusammenfassen. Die Übersicht unten fasst gleiche Heizkörper zusammen.",
+  "description": "Bauvorhaben eintragen, Raum wählen und je Heizkörper das Modell wählen: Es bestimmt, welche Maße abgefragt werden. Pflichtmaße sind markiert. Gleiche Heizkörper im selben Raum über die Anzahl zusammenfassen. Die Übersicht unten fasst gleiche Heizkörper zusammen.",
   "closingNote": "Die Aufmaße bleiben nur auf diesem Gerät gespeichert. Die E-Mail wird im eigenen Mailprogramm geöffnet und erst von dort gesendet.",
-  "todo": "TODO: Inhalt fehlt – Auswahlwerte für Bad-, Rippen-, Röhren- und Sonstige Heizkörper sowie Konvektoren (keine herstellerübergreifenden Angaben gefunden); bis dahin werden diese Maße eingetippt.",
+  "todo": "TODO: Inhalt fehlt. Auswahlwerte für Bad-, Rippen-, Röhren- und Sonstige Heizkörper sowie Konvektoren (keine herstellerübergreifenden Angaben gefunden). Bis dahin werden diese Maße eingetippt.",
   "category": "Aufmaß",
   "tags": ["heizung"],
   "dimensions": [

@@ -59,14 +59,14 @@
           "duration": "1 s",
           "seconds": 1,
           "repeat": {
-            "text": "Bei Gasmangel startet der Brenner nicht; nach 10 Minuten Wartezeit versucht er es automatisch erneut."
+            "text": "Bei Gasmangel startet der Brenner nicht. Nach 10 Minuten Wartezeit versucht er es automatisch erneut."
           },
           "event": "Regler fordert Wärme an",
           "signals": [
             "regler",
             "gasdruck"
           ],
-          "description": "Der Feuerungsmanager prüft nach der Wärmeanforderung seine Eingänge (bei Weishaupt Initialisierungszeit TI). Der Gasdruckwächter muss ausreichenden Gasanschlussdruck melden; sonst läuft ein Gasmangelprogramm.",
+          "description": "Der Feuerungsmanager prüft nach der Wärmeanforderung seine Eingänge (bei Weishaupt Initialisierungszeit TI). Der Gasdruckwächter muss ausreichenden Gasanschlussdruck melden. Sonst läuft ein Gasmangelprogramm.",
           "check": "Kommt keine Wärmeanforderung an, Regler und Temperatur- oder Druckbegrenzer prüfen. Läuft der Brenner gar nicht an, Gasanschlussdruck messen."
         },
         {
@@ -83,7 +83,7 @@
             "motor",
             "luftdruck"
           ],
-          "description": "Das Gebläse spült Feuerraum und Abgasweg mit Luft (bei Weishaupt Vorbelüftung TV). Dabei muss der Luftdruckwächter schalten. Insgesamt dauert die Vorspülung rund 22 s; in den letzten 2 s ist bereits die Zündung an.",
+          "description": "Das Gebläse spült Feuerraum und Abgasweg mit Luft (bei Weishaupt Vorbelüftung TV). Dabei muss der Luftdruckwächter schalten. Insgesamt dauert die Vorspülung rund 22 s. In den letzten 2 s ist bereits die Zündung an.",
           "check": "Gebläse hörbar? Schaltet der Luftdruckwächter nicht, geht der Brenner nach etwa 2 Minuten auf Störung: Schläuche, Einstellung und Leitung des Luftdruckwächters prüfen."
         },
         {
@@ -126,7 +126,7 @@
             "ventil",
             "flamme"
           ],
-          "description": "Das Gasdoppelventil gibt den Brennstoff frei; gleichzeitig beginnen Sicherheitszeit (3 s) und Nachzündzeit (rund 3 s). Innerhalb der Sicherheitszeit muss die Ionisationselektrode die Flamme melden, sonst schließt das Ventil und der Brenner verriegelt.",
+          "description": "Das Gasdoppelventil gibt den Brennstoff frei. Gleichzeitig beginnen Sicherheitszeit (3 s) und Nachzündzeit (rund 3 s). Innerhalb der Sicherheitszeit muss die Ionisationselektrode die Flamme melden, sonst schließt das Ventil und der Brenner verriegelt.",
           "check": "Ionisationsstrom messen (Messgerät in Reihe): mindestens 1,5 µA, empfohlen 5 bis 20 µA. Ein Flammensignal ab 0,8 µA vor dem Start gilt als Fremdlicht."
         },
         {
@@ -155,7 +155,7 @@
             "Keine Wärmeanforderung: Regler sowie Temperatur- oder Druckbegrenzer prüfen",
             "Gasmangel: Gasanschlussdruck prüfen, Gasdruckwächter einstellen bzw. prüfen (nach 10 Minuten startet der Brenner selbst neu)",
             "Spannungsversorgung prüfen: Über- oder Unterspannung, interne Gerätesicherung",
-            "Feuerungsmanager: Parameter geändert oder defekt; entriegeln, bei erneutem Auftreten tauschen"
+            "Feuerungsmanager: Parameter geändert oder defekt. Entriegeln, bei erneutem Auftreten tauschen"
           ]
         },
         {
@@ -207,7 +207,7 @@
             "Zündelektrode falsch eingestellt",
             "Mischeinrichtung oder Zündlast falsch eingestellt"
           ],
-          "note": "Nicht mehr als 2 Entriegelungen hintereinander; danach muss die Ursache von Fachpersonal behoben werden."
+          "note": "Nicht mehr als 2 Entriegelungen hintereinander. Danach muss die Ursache von Fachpersonal behoben werden."
         },
         {
           "symptom": "Flamme brennt kurz, Störung am Ende der Sicherheitszeit",
@@ -221,7 +221,7 @@
             "Ionisationselektrode abgenutzt",
             "Ionisationsleitung defekt"
           ],
-          "note": "Nicht mehr als 2 Entriegelungen hintereinander; danach muss die Ursache von Fachpersonal behoben werden."
+          "note": "Nicht mehr als 2 Entriegelungen hintereinander. Danach muss die Ursache von Fachpersonal behoben werden."
         },
         {
           "symptom": "Flamme geht im Betrieb aus",
@@ -280,7 +280,7 @@
             "regler",
             "vorwaermer"
           ],
-          "description": "Der Automat prüft sich selbst und den Flammenfühler; dieser muss dunkel sein. Mit Ölvorwärmer wartet er, bis dessen Freigabekontakt schließt.",
+          "description": "Der Automat prüft sich selbst und den Flammenfühler. Dieser muss dunkel sein. Mit Ölvorwärmer wartet er, bis dessen Freigabekontakt schließt.",
           "check": "Schließt der Freigabekontakt des Ölvorwärmers nicht innerhalb von 10 Minuten, folgt Störabschaltung. Fremdlicht in der Wartezeit verhindert den Start, nach höchstens 40 s folgt Störabschaltung."
         },
         {
@@ -331,7 +331,7 @@
           "term": "Brennerbetrieb",
           "repeat": {
             "count": 3,
-            "text": "Reißt die Flamme im Betrieb ab, startet der Automat höchstens 3-mal neu; beim 4. Flammenabriss verriegelt er. Der Zähler beginnt bei jeder neuen Wärmeanforderung von vorn."
+            "text": "Reißt die Flamme im Betrieb ab, startet der Automat höchstens 3-mal neu. Beim 4. Flammenabriss verriegelt er. Der Zähler beginnt bei jeder neuen Wärmeanforderung von vorn."
           },
           "event": "Flamme brennt, Zündung aus",
           "signals": [
@@ -396,7 +396,7 @@
             "Schlechte Brennereinstellung (Düse, Pumpendruck, Luft)",
             "Zündeinrichtung defekt"
           ],
-          "note": "Der Automat verriegelt am Ende der Sicherheitszeit; Entriegelung ist sofort möglich."
+          "note": "Der Automat verriegelt am Ende der Sicherheitszeit. Entriegelung ist sofort möglich."
         },
         {
           "symptom": "Flamme reißt im Betrieb ab",
@@ -415,7 +415,7 @@
       "label": "Brennwert",
       "note": "Wandgerät",
       "title": "Gas-Brennwertgerät",
-      "description": "Zeiten am Beispiel des Viessmann Vitodens 300 (Typ WB3) mit Brennersteuergerät LGM29. Viele neuere Geräte überwachen nur noch die Gebläsedrehzahl und haben keinen Luftdruckwächter; ihre Zeiten stehen in der jeweiligen Serviceanleitung.",
+      "description": "Zeiten am Beispiel des Viessmann Vitodens 300 (Typ WB3) mit Brennersteuergerät LGM29. Viele neuere Geräte überwachen nur noch die Gebläsedrehzahl und haben keinen Luftdruckwächter. Ihre Zeiten stehen in der jeweiligen Serviceanleitung.",
       "signals": [
         {
           "key": "regler",
@@ -532,7 +532,7 @@
             "flamme"
           ],
           "description": "Die Magnetventile erhalten Spannung, die Flammenüberwachung wird aktiv. Nach etwa 4 s schaltet die Zündung ab. Erkennt das Steuergerät keine Flamme, folgt Störabschaltung.",
-          "check": "Ionisationsstrom gleich bei der Flammenbildung messen; Mindestwert laut Serviceanleitung des Geräts."
+          "check": "Ionisationsstrom gleich bei der Flammenbildung messen. Mindestwert laut Serviceanleitung des Geräts."
         },
         {
           "key": "uebernahme",
@@ -617,11 +617,11 @@
           "phase": "sicherheitszeit",
           "causes": [
             "Hauptabsperreinrichtung und Geräteabsperrhahn öffnen",
-            "Gasleitung prüfen; bei der Erstinbetriebnahme kann Luft in der Leitung sein",
+            "Gasleitung prüfen. Bei der Erstinbetriebnahme kann Luft in der Leitung sein",
             "Gasanschlussdruck prüfen",
             "Brennerfunktion und CO₂-Gehalt prüfen, ggf. einstellen",
             "Schutzleiteranschluss (PE) im Schaltkasten prüfen",
-            "Funktionstest für Zündung und Ionisation; Stecker der Zünd- und Ionisationsstrecke prüfen",
+            "Funktionstest für Zündung und Ionisation. Stecker der Zünd- und Ionisationsstrecke prüfen",
             "Stecker an der Gasarmatur prüfen",
             "Kondensatablauf prüfen",
             "Abgasseite des Wärmetauschers auf Verschmutzung prüfen",
@@ -651,7 +651,7 @@
       "label": "Atmosph.",
       "note": "Zündflamme",
       "title": "Atmosphärisches Gasgerät mit thermoelektrischer Zündsicherung",
-      "description": "Zum Beispiel ältere Gas-Durchlauferhitzer, Gasherde oder Heizstrahler: Die Zündflamme heizt ein Thermoelement, dessen Spannung den Magneteinsatz offen hält. Feste Zeiten gibt es nicht; die Haltezeit des Zündtasters steht in der Bedienungsanleitung.",
+      "description": "Zum Beispiel ältere Gas-Durchlauferhitzer, Gasherde oder Heizstrahler: Die Zündflamme heizt ein Thermoelement, dessen Spannung den Magneteinsatz offen hält. Feste Zeiten gibt es nicht. Die Haltezeit des Zündtasters steht in der Bedienungsanleitung.",
       "signals": [
         {
           "key": "taster",
@@ -689,7 +689,7 @@
             "taster",
             "magnet"
           ],
-          "description": "Der gedrückte Zündtaster hält den Magneteinsatz von Hand offen; Gas strömt zum Zündbrenner.",
+          "description": "Der gedrückte Zündtaster hält den Magneteinsatz von Hand offen. Gas strömt zum Zündbrenner.",
           "check": ""
         },
         {

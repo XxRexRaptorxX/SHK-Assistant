@@ -1,0 +1,264 @@
+{
+  "id": "error-codes.wolf-cgw-2-cgs-2-warnungen",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Montageanleitungen Wolf CGW-2 (3063627_201512) und CGS-2 (3063612_201512), 12/2015, Warnungen, S. 87–88 (CGW-2)",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Wolf",
+  "deviceType": "Gas-Brennwertzentrale",
+  "series": [
+    "CGW-2-14/100L, CGW-2-20/120L, CGW-2-24/140L (Gasbrennwertzentrale wandhängend)",
+    "CGS-2-14/120L, CGS-2-20/160L, CGS-2-24/200L, CGS-2-14/150R, CGS-2-20/150R, CGS-2-24/150R (Gasbrennwertzentrale)"
+  ],
+  "controller": "Warnungen · Regelungsplatine HCM-2, Platine GBC-e. Anzeige im Anzeigemodul AM oder Bedienmodul BM-2",
+  "validity": "Montageanleitungen CGW-2 (3063627_201512) und CGS-2 (3063612_201512), beide 12/2015. Die Störungs- und Warnungstabellen sind in beiden Anleitungen wortgleich. Seitenangaben nach der CGW-2-Anleitung, in der CGS-2-Anleitung jeweils 4 Seiten weiter. Meldungen mit Schlosssymbol im Display haben das Gerät verriegelnd abgeschaltet. Die CGB-2 hat eine eigene, neuere Anleitung mit abweichenden Maßnahmen. Die Dateien stammen von einem Händler-Server, nicht direkt von Wolf.",
+  "documents": [
+    {
+      "title": "Montageanleitung für den Fachhandwerker Gasbrennwertzentrale CGW-2",
+      "number": "3063627_201512",
+      "edition": "12/2015",
+      "url": "https://www.heizungsdiscount24.de/pdf/Wolf-CGW-2-20-120-8615020_10_Montageanleitung-Gasbrennwerttherme-Wolf-CGW-2.pdf",
+      "pages": "87–88"
+    },
+    {
+      "title": "Montageanleitung für den Fachhandwerker Gasbrennwertzentrale CGS-2",
+      "number": "3063612_201512",
+      "edition": "12/2015",
+      "url": "https://www.heizungsdiscount24.de/pdf/Wolf-CGS-2-20-160-8615015_10_Montageanleitung-Gasbrennwerttherme-Wolf-CGS-2.pdf",
+      "pages": "91–92"
+    }
+  ],
+  "codes": [
+    {
+      "code": "1",
+      "meaning": "Feuerungsautomat gewechselt",
+      "causes": [
+        {
+          "text": "Die Regelungsplatine hat erkannt, dass der Feuerungsautomat gewechselt wurde"
+        }
+      ],
+      "remedies": [
+        "Sicherstellen, dass der passende Parameterstecker aufgesteckt",
+        "Geräte-Parametereinstellung prüfen"
+      ],
+      "page": "87"
+    },
+    {
+      "code": "2",
+      "meaning": "Druck Heizkreis",
+      "causes": [
+        {
+          "text": "Der Wasserdruck ist unter die Warnungsgrenze gefallen"
+        }
+      ],
+      "remedies": [
+        "Anlagendruck prüfen, Sensor prüfen"
+      ],
+      "page": "87"
+    },
+    {
+      "code": "3",
+      "meaning": "Parameter ausgelesen",
+      "causes": [
+        {
+          "text": "Es wurde ein anderer Parameterstecker aufgesteckt. Alle Parameter wurden auf Werkseinstellung zurückgesetzt, Platine HCM-2 oder GBCe wurde gewechselt"
+        }
+      ],
+      "remedies": [
+        "Sicherstellen, dass der passende Parameterstecker aufgesteckt ist, Geräte-Parametereinstellung prüfen"
+      ],
+      "page": "87"
+    },
+    {
+      "code": "4",
+      "meaning": "Keine Flammenbildung",
+      "causes": [
+        {
+          "text": "Beim letzten Startversuch des Brenners wurde keine Flamme erkannt"
+        }
+      ],
+      "remedies": [
+        "Weitere Startversuche abwarten, Zündelektrode und Zündtrafo prüfen, Überwachungselektrode prüfen, Gasanschlußdruck prüfen"
+      ],
+      "page": "87"
+    },
+    {
+      "code": "5",
+      "meaning": "Flammenausfall während der Stabilisierungszeit oder nach der Sicherheitszeit",
+      "causes": [
+        {
+          "text": "Flammenausfall im Betrieb"
+        }
+      ],
+      "remedies": [
+        "Überwachungselektrode prüfen/tauschen, Abgasweg verstopft, Kondensatablauf verstopft, Gasanschlußdruck prüfen"
+      ],
+      "page": "87"
+    },
+    {
+      "code": "24",
+      "meaning": "Drehzahl unter bzw. über Grenze",
+      "causes": [
+        {
+          "text": "Drehzahl des Gebläses erreicht nicht die Solldrehzahl, oder den Stillstand"
+        }
+      ],
+      "remedies": [
+        "Abgassystem prüfen, PWM- und Netzzuleitung zum Gebläse prüfen",
+        "Verbindung zwischen CGBe und HCM-2 prüfen"
+      ],
+      "page": "87"
+    },
+    {
+      "code": "43",
+      "meaning": "Viele Brennerstarts",
+      "causes": [
+        {
+          "text": "Anzahl der Brennerstarts sehr hoch"
+        }
+      ],
+      "remedies": [
+        "Wärmeabnahme zu gering: Für ausreichend Wärmeabnahme sorgen (Heizkörper öffnen)",
+        "Brennertaktsperre höherstellen HG09"
+      ],
+      "page": "87"
+    },
+    {
+      "code": "53",
+      "meaning": "IO-Regelabweichung",
+      "causes": [
+        {
+          "text": "Gasarmatur defekt"
+        },
+        {
+          "text": "Gasanschlussdruck außerhalb Sollbereichs"
+        },
+        {
+          "text": "Ionisationselektrode korrodiert/verbogen"
+        },
+        {
+          "text": "Stromregler auf GBC-e defekt"
+        },
+        {
+          "text": "Spannungsversorgung Gasarmatur defekt"
+        },
+        {
+          "text": "Erdung des Brenners defekt"
+        }
+      ],
+      "remedies": [
+        "Gasarmatur: Kabel, Stecker, Spannungsversorgung und Ansteuerung prüfen",
+        "Gasdruck: Gasanschlussdruck prüfen (Fließdruck), falls i.O.",
+        "Ionisationselektrode: Zustand der Elektrode prüfen, bei Bedarf reinigen oder austauschen. Abstand und Position einstellen oder bei Bedarf austauschen",
+        "Entstörtaste drücken"
+      ],
+      "page": "87"
+    },
+    {
+      "code": "54",
+      "meaning": "GLV Aktoren",
+      "causes": [
+        {
+          "text": "Abgasrezirkulation"
+        },
+        {
+          "text": "Falsche Einstellung Gasart"
+        },
+        {
+          "text": "Falsche Gasdrosselblende"
+        },
+        {
+          "text": "Gasarmatur defekt"
+        },
+        {
+          "text": "Gebläse defekt"
+        }
+      ],
+      "remedies": [
+        "Abgasrezirkulation: Abgasweg im Gerät und außerhalb prüfen (undicht, blockiert, verstopft). Windeinfluss prüfen",
+        "Einstellung Gasart: Gasarten Einstellung an der Gasarmatur und am AM/BM prüfen",
+        "Gasdrosselblende: Gasventilhalter demontieren. Prüfen ob die richtige Gasdrosselblende montiert ist (CGB-2-20/24: blau, CGB-2-14: schwarz)",
+        "Gasarmatur: Kabel, Stecker, Spannungsversorgung und Ansteuerung prüfen, bei Armaturen defekt bei Bedarf tauschen",
+        "Gebläse: Auf Lagerschaden prüfen. Kabel, Steckerverbindungen, Spannungsversorgung und Ansteuerung prüfen. Falls Gebläse defekt, tauschen"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "55",
+      "meaning": "GLV Systemfehler",
+      "causes": [
+        {
+          "text": "Interne Plausibilitätsprüfung der GBC-e fehlgeschlagen"
+        }
+      ],
+      "remedies": [
+        "Systemfehler: Prüfen ob starkes elektromagnetisches Störfeld in der Umgebung. Netz Ein/Aus und bei Bedarf entstören",
+        "Entstörtaste drücken"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "58",
+      "meaning": "Kalibration Timeout",
+      "causes": [
+        {
+          "text": "Das Heizgerät kann die Kalibrierung nicht durchführen"
+        },
+        {
+          "text": "Abgasrezirkulation"
+        },
+        {
+          "text": "Gebläse defekt"
+        },
+        {
+          "text": "Wärmeabnahme zu gering"
+        }
+      ],
+      "remedies": [
+        "Abgasrezirkulation: Abgasweg im Gerät und außerhalb prüfen (undicht, blockiert, verstopft)",
+        "Gebläse: Prüfen ob Gebläse und dessen elektrische Verbindungen intakt sind",
+        "Wärmeabnahme zu gering: Für ausreichend Wärmeabnahme sorgen, Heizkreise öffnen",
+        "Kontrolle IO-Elektrode",
+        "Entstörtaste drücken"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "68",
+      "meaning": "GPV Offset",
+      "causes": [
+        {
+          "text": "Unzulässige GPV-Kennlinien (Offset)"
+        },
+        {
+          "text": "Korrupter/falscher EEPROM-Wert"
+        },
+        {
+          "text": "Gasarmatur defekt"
+        }
+      ],
+      "remedies": [
+        "Korrupter EEPROMwert: Parameterstecker austauschen. Kabel und Steckverbindung prüfen. Falls i.O. und keine Funktion, Gasarmatur austauschen"
+      ],
+      "page": "88"
+    },
+    {
+      "code": "69",
+      "meaning": "Adaption nicht durchführbar",
+      "causes": [
+        {
+          "text": "Gebläse defekt (Kein stabiler Zustand bei Minimalleistung)"
+        },
+        {
+          "text": "Starker Windeinfluss"
+        }
+      ],
+      "remedies": [
+        "Wind: Warnung kann bei starkem Wind auftreten",
+        "Gebläse: Falls Warnung häufig auftritt Gebläse prüfen"
+      ],
+      "page": "88"
+    }
+  ]
+}

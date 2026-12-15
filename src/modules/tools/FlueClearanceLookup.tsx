@@ -1,4 +1,5 @@
 import { useId } from 'react'
+import { OptionalTag } from '../../components/OptionalTag'
 import { useScopedState } from '../../lib/sessionState'
 import { fieldBase } from '../../components/surfaces'
 import { math } from '../../lib/math'
@@ -101,9 +102,12 @@ export function FlueClearanceLookup({
       />
 
       <div className="mt-6">
-        <label htmlFor={id} className="block font-semibold">
-          {tool.temperature.label}
-          <span className="sr-only"> in {formatAnyUnit(unit)}</span>
+        <label htmlFor={id} className="flex items-baseline font-semibold">
+          <span>
+            {tool.temperature.label}
+            <span className="sr-only"> in {formatAnyUnit(unit)}</span>
+          </span>
+          <OptionalTag />
         </label>
         <p className="text-sm text-muted">{tool.temperature.text}</p>
         <div className="mt-1 flex items-center gap-2">
@@ -112,7 +116,6 @@ export function FlueClearanceLookup({
             type="text"
             inputMode="decimal"
             autoComplete="off"
-            placeholder="optional"
             value={temperature}
             aria-invalid={error}
             onChange={(event) => setTemperature(event.target.value)}

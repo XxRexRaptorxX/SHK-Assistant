@@ -499,7 +499,7 @@
     {
       "code": "F.741",
       "meaning": "Gebäudekreis: Rücklauftemperatur zu niedrig",
-      "behavior": "Kompressor gesperrt; Meldung bleibt, bis die Rücklauftemperatur über 20 °C steigt",
+      "behavior": "Kompressor gesperrt. Meldung bleibt, bis die Rücklauftemperatur über 20 °C steigt",
       "causes": [
         {
           "text": "Rücklauftemperatur sinkt während der Enteisung unter 13 °C"

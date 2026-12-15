@@ -129,12 +129,13 @@ describe('Ladungssicherung', () => {
     expect(html).toContain('Vorgaben speziell für Acetylen, Sauerstoff und andere Druckgase')
     expect(html).not.toContain('TODO: Inhalt fehlt')
     expect(todoDisplayText('TODO: Inhalt fehlt – Herstellerangaben')).toBe('Herstellerangaben')
+    expect(todoDisplayText('TODO: Inhalt fehlt. Herstellerangaben')).toBe('Herstellerangaben')
     expect(todoDisplayText('TODO: Inhalt fehlt')).toBe('')
   })
 
   it('zeigt beim Langgut die zulässigen Überstände', () => {
     const html = render({ cargo: 'longGoods' })
-    expect(html).toContain('max. 1,50 m; bei bis zu 100 km Fahrstrecke max. 3,0 m')
+    expect(html).toContain('max. 1,50 m. Bei bis zu 100 km Fahrstrecke max. 3,0 m')
   })
 
   it('zeigt die Kräfte für 2000 kg auf einem Fahrzeug bis 3,5 t', () => {

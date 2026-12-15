@@ -57,7 +57,7 @@
     },
     {
       "level": "required",
-      "text": "Ladefläche vor dem Beladen besenrein machen. Die Reibwerte gelten nur für saubere Flächen ohne Frost, Eis und Schnee; sonst darf nur mit höchstens μ = 0,2 gerechnet werden.",
+      "text": "Ladefläche vor dem Beladen besenrein machen. Die Reibwerte gelten nur für saubere Flächen ohne Frost, Eis und Schnee. Sonst darf nur mit höchstens μ = 0,2 gerechnet werden.",
       "ref": { "source": "bgbau", "where": "Abschn. 4.2, S. 16; Abschn. 9.3, S. 46" }
     },
     {
@@ -91,7 +91,7 @@
       "ref": { "source": "bgbau", "where": "Anhang 2, S. 161" }
     }
   ],
-  "forcesText": "Gerechnet wird mit 1 kg Ladung ≙ 1 daN Gewichtskraft. Die Werte sind die Kräfte, die bei Bremsen, Anfahren und in Kurven auf die Ladung wirken. Die Sicherung muss sie aufnehmen; abziehen darf man nur die Reibung zwischen Ladung und Ladefläche.",
+  "forcesText": "Gerechnet wird mit 1 kg Ladung ≙ 1 daN Gewichtskraft. Die Werte sind die Kräfte, die bei Bremsen, Anfahren und in Kurven auf die Ladung wirken. Die Sicherung muss sie aufnehmen. Abziehen darf man nur die Reibung zwischen Ladung und Ladefläche.",
   "forcesRef": { "source": "bgbau", "where": "Abschn. 4.1, S. 13; Tabelle 1, S. 14; Abschn. 4.4, S. 18" },
   "vehicleClasses": [
     {
@@ -166,18 +166,18 @@
       "specs": [
         {
           "label": "Belastbarkeit Stirnwand (Aufbau DIN EN 12642, über 3,5 t)",
-          "value": "Code L: 40 % der Nutzlast, max. 5000 daN; Code XL: 50 % der Nutzlast",
+          "value": "Code L: 40 % der Nutzlast, max. 5000 daN. Code XL: 50 % der Nutzlast",
           "note": "Nur bei gleichmäßiger Belastung der ganzen Fläche bis 1,60 m Höhe.",
           "ref": { "source": "bgbau", "where": "Tabelle 3, S. 22" }
         },
         {
           "label": "Belastbarkeit Rückwand (Aufbau DIN EN 12642, über 3,5 t)",
-          "value": "Code L: 25 % der Nutzlast, max. 3100 daN; Code XL: 30 % der Nutzlast",
+          "value": "Code L: 25 % der Nutzlast, max. 3100 daN. Code XL: 30 % der Nutzlast",
           "ref": { "source": "bgbau", "where": "Tabelle 3, S. 22" }
         },
         {
           "label": "Belastbarkeit Seitenwände (Aufbau DIN EN 12642, über 3,5 t)",
-          "value": "Code L: 30 % der Nutzlast; Code XL: 40 % der Nutzlast",
+          "value": "Code L: 30 % der Nutzlast. Code XL: 40 % der Nutzlast",
           "ref": { "source": "bgbau", "where": "Tabelle 3, S. 22" }
         },
         {
@@ -247,7 +247,7 @@
         },
         {
           "level": "note",
-          "text": "Kanten mindern die Vorspannkraft auf der anderen Seite. Darum Kantengleiter einsetzen; mit Antirutschmatten braucht man deutlich weniger Zurrmittel.",
+          "text": "Kanten mindern die Vorspannkraft auf der anderen Seite. Darum Kantengleiter einsetzen. Mit Antirutschmatten braucht man deutlich weniger Zurrmittel.",
           "ref": { "source": "bgbau", "where": "Abschn. 9.1, S. 42; Abschn. 9.3, S. 45–46" }
         },
         {
@@ -429,7 +429,7 @@
         },
         {
           "level": "note",
-          "text": "Zurrgurte für die Ladungssicherung dürfen keine CE-Kennzeichnung haben; sie fallen nicht unter die Maschinenrichtlinie.",
+          "text": "Zurrgurte für die Ladungssicherung dürfen keine CE-Kennzeichnung haben. Sie fallen nicht unter die Maschinenrichtlinie.",
           "ref": { "source": "bgbau", "where": "Abschn. 8.1, S. 36" }
         },
         {
@@ -500,7 +500,7 @@
         },
         {
           "level": "forbidden",
-          "text": "C-Schläuche, Förderbandgurte, Antirutschmatten oder Ähnliches beim Niederzurren als Kantenschoner verwenden; sie mindern die Vorspannkraft noch stärker.",
+          "text": "C-Schläuche, Förderbandgurte, Antirutschmatten oder Ähnliches beim Niederzurren als Kantenschoner verwenden. Sie mindern die Vorspannkraft noch stärker.",
           "ref": { "source": "bgbau", "where": "Abschn. 9.1, S. 42" }
         },
         {
@@ -562,7 +562,7 @@
       "key": "net",
       "group": "gear",
       "label": "Ladungssicherungsnetz",
-      "summary": "Netz, das die Kräfte über Ratschen oder Klemmschlösser in die Zurrpunkte leitet; vertikale Netze halten Ladung beim Bremsen und Anfahren.",
+      "summary": "Netz, das die Kräfte über Ratschen oder Klemmschlösser in die Zurrpunkte leitet. Vertikale Netze halten Ladung beim Bremsen und Anfahren.",
       "aliases": ["Netz", "Haltenetz", "Trennnetz", "Gepäcknetz"],
       "rules": [
         {
@@ -638,7 +638,7 @@
         },
         {
           "level": "note",
-          "text": "Bei Fahrzeugen bis 05/2020 und bei Lkw gelten andere Normen und Werte; die Tabelle der Quelle beachten. Bei Kippern werden Zurrpunkte oft erst nachgerüstet.",
+          "text": "Bei Fahrzeugen bis 05/2020 und bei Lkw gelten andere Normen und Werte. Die Tabelle der Quelle beachten. Bei Kippern werden Zurrpunkte oft erst nachgerüstet.",
           "ref": { "source": "bgbau", "where": "Tabelle 4, S. 25; Abschn. 3.1, S. 9" }
         }
       ]
@@ -672,7 +672,7 @@
       "rules": [
         {
           "level": "required",
-          "text": "Das Ladegut muss Stapelung, Transport und dem Druck der Zurrgurte standhalten. Kartons oder Kunststofffässer halten das selten; dann eine stabile Umverpackung verwenden.",
+          "text": "Das Ladegut muss Stapelung, Transport und dem Druck der Zurrgurte standhalten. Kartons oder Kunststofffässer halten das selten. Dann eine stabile Umverpackung verwenden.",
           "ref": { "source": "bgbau", "where": "Abschn. 7.3, S. 31" }
         },
         {
@@ -760,12 +760,12 @@
         },
         {
           "level": "note",
-          "text": "Kurze Flaschen mit großem Durchmesser (über 30 cm, z. B. 11 kg Füllgewicht) dürfen längs liegen; die Ventile zeigen dann zur Fahrzeugmitte.",
+          "text": "Kurze Flaschen mit großem Durchmesser (über 30 cm, z. B. 11 kg Füllgewicht) dürfen längs liegen. Die Ventile zeigen dann zur Fahrzeugmitte.",
           "ref": { "source": "i210001", "where": "Abschn. 7.2.2, S. 39" }
         },
         {
           "level": "required",
-          "text": "Vorzugsweise offene Fahrzeuge (Pritsche) nehmen. In geschlossenen Fahrzeugen (Kastenwagen, Pkw) nur mit mindestens zwei Lüftungsöffnungen von je mindestens 100 cm², eine in Bodennähe, eine in Deckennähe; Öffnungen frei halten.",
+          "text": "Vorzugsweise offene Fahrzeuge (Pritsche) nehmen. In geschlossenen Fahrzeugen (Kastenwagen, Pkw) nur mit mindestens zwei Lüftungsöffnungen von je mindestens 100 cm², eine in Bodennähe, eine in Deckennähe. Öffnungen frei halten.",
           "ref": { "source": "i210001", "where": "Abschn. 7.3.1, S. 41–42" }
         },
         {
@@ -805,14 +805,14 @@
         },
         {
           "level": "note",
-          "text": "Feuerlöscher: bei einem berechneten Wert bis 1000 mindestens ein tragbarer Feuerlöscher mit 2 kg ABC-Pulver; bei Beförderung im Rahmen der Haupttätigkeit nicht erforderlich.",
+          "text": "Feuerlöscher: bei einem berechneten Wert bis 1000 mindestens ein tragbarer Feuerlöscher mit 2 kg ABC-Pulver. Bei Beförderung im Rahmen der Haupttätigkeit nicht erforderlich.",
           "ref": { "source": "i210001", "where": "Abschn. 7.3.2, S. 43" }
         }
       ],
       "steps": [
         { "text": "Flasche prüfen: dicht, unbeschädigt, Gefahrzettel vorhanden.", "ref": { "source": "i210001", "where": "Abschn. 7.2.1–7.2.2, S. 34–37" } },
         { "text": "Ventil schließen, Ventilschutzkappe aufsetzen.", "ref": { "source": "i210001", "where": "Abschn. 7.2.2, S. 37" } },
-        { "text": "Möglichst Pritsche nehmen; im Kastenwagen nur mit freien Lüftungsöffnungen oben und unten.", "ref": { "source": "i210001", "where": "Abschn. 7.3.1, S. 41–42" } },
+        { "text": "Möglichst Pritsche nehmen. Im Kastenwagen nur mit freien Lüftungsöffnungen oben und unten.", "ref": { "source": "i210001", "where": "Abschn. 7.3.1, S. 41–42" } },
         { "text": "Stehend in eine Halterung stellen oder liegend quer (11-kg-Flaschen auch längs, Ventil zur Mitte) gegen Verrutschen festlegen.", "ref": { "source": "i210001", "where": "Abschn. 7.2.2, S. 38–39" } },
         { "text": "Mit Umreifungsgurt an Bordwand oder Halterung sichern, ohne die Flasche zu verformen.", "ref": { "source": "bgbau", "where": "Bild 189 und 190, S. 134" } },
         { "text": "Erst kurz vor der Abfahrt einladen, nach der Fahrt sofort ausladen.", "ref": { "source": "i210001", "where": "Abschn. 7.3.1, S. 42" } }
@@ -827,7 +827,7 @@
       "rules": [
         {
           "level": "required",
-          "text": "Gefahrgutvorschriften (GGVSEB, ADR) beachten; bei Verstößen drohen Bußgelder.",
+          "text": "Gefahrgutvorschriften (GGVSEB, ADR) beachten. Bei Verstößen drohen Bußgelder.",
           "ref": { "source": "bgbau", "where": "Abschn. 10.5, S. 133" }
         },
         {
@@ -851,7 +851,7 @@
         { "text": "Flaschen in eine feste Halterung stellen und mit Gurt sichern.", "ref": { "source": "bgbau", "where": "Bild 191 und 192, S. 134" } }
       ],
       "measures": ["formLock", "strap", "partition", "lashingPoints"],
-      "todo": "TODO: Inhalt fehlt – Vorgaben speziell für Acetylen, Sauerstoff und andere Druckgase (Lage, Lüftung, Mengengrenzen, Kennzeichnung), z. B. aus DGUV Information 213-012 oder dem IGV-Merkblatt „Ladungssicherung bei Kleintransportern“."
+      "todo": "TODO: Inhalt fehlt. Vorgaben speziell für Acetylen, Sauerstoff und andere Druckgase (Lage, Lüftung, Mengengrenzen, Kennzeichnung), z. B. aus DGUV Information 213-012 oder dem IGV-Merkblatt „Ladungssicherung bei Kleintransportern“."
     },
     {
       "key": "canisters",
@@ -876,7 +876,7 @@
         },
         {
           "level": "note",
-          "text": "Kleine Flaschen in einem Flaschenträger gegen Umkippen oder in einer Außenverpackung transportieren; Hohlräume darin auffüllen.",
+          "text": "Kleine Flaschen in einem Flaschenträger gegen Umkippen oder in einer Außenverpackung transportieren. Hohlräume darin auffüllen.",
           "ref": { "source": "bgbau", "where": "Bild 183 und 184, S. 132" }
         },
         {
@@ -940,7 +940,7 @@
         },
         {
           "level": "note",
-          "text": "Auffahrrampen auf Spurweite einstellen und sicher arretieren; nach dem Verladen die abnehmbaren Rampen ebenfalls sichern.",
+          "text": "Auffahrrampen auf Spurweite einstellen und sicher arretieren. Nach dem Verladen die abnehmbaren Rampen ebenfalls sichern.",
           "ref": { "source": "bgbau", "where": "Abschn. 10.5, S. 136, 147" }
         },
         {
@@ -952,8 +952,8 @@
       "steps": [
         { "text": "Betriebsanleitung der Maschine: Gewicht, Zurrpunkte und Vorgaben zum Transport nachlesen.", "ref": { "source": "bgbau", "where": "Abschn. 7.2, S. 29; Abschn. 10.1, S. 63" } },
         { "text": "Ladefläche und Ketten säubern, Gummi-Antirutschmatten auslegen.", "ref": { "source": "bgbau", "where": "Abschn. 10.1, S. 57, 79" } },
-        { "text": "Maschine so abstellen, dass Stützlast und Achslasten eingehalten werden; Fahrwerk ggf. verbreitern, Schaufel und Schild ablegen.", "ref": { "source": "bgbau", "where": "Abschn. 10.1, S. 57, 59" } },
-        { "text": "Mit vier Zurrmitteln diagonal von den Zurrpunkten der Maschine zu denen des Anhängers zurren; LC und FLP mit der Tabelle Diagonalzurren prüfen.", "ref": { "source": "bgbau", "where": "Abschn. 10.1, S. 67–69; Anhang 4, S. 163" } },
+        { "text": "Maschine so abstellen, dass Stützlast und Achslasten eingehalten werden. Fahrwerk ggf. verbreitern, Schaufel und Schild ablegen.", "ref": { "source": "bgbau", "where": "Abschn. 10.1, S. 57, 59" } },
+        { "text": "Mit vier Zurrmitteln diagonal von den Zurrpunkten der Maschine zu denen des Anhängers zurren. LC und FLP mit der Tabelle Diagonalzurren prüfen.", "ref": { "source": "bgbau", "where": "Abschn. 10.1, S. 67–69; Anhang 4, S. 163" } },
         { "text": "Zurrwinkel messen und mit dem Mindestwinkel der Zurrpunkte vergleichen.", "ref": { "source": "bgbau", "where": "Abschn. 10.1, S. 56, 68" } },
         { "text": "Auffahrrampen arretieren bzw. verstauen und sichern.", "ref": { "source": "bgbau", "where": "Abschn. 10.5, S. 136, 147" } }
       ],
@@ -997,7 +997,7 @@
         },
         {
           "level": "note",
-          "text": "Beispiel der Quelle: Aufsitzmäher 230 kg auf Tandemanhänger, Zurrpunkte 400 daN, Diagonalzurren: bei μ = 0,2 vier Gurte mit LC ≥ 500 daN im geraden Zug bzw. zwei Gurte mit LC ≥ 1000 daN in der Umreifung; bei μ = 0,6 vier Gurte mit LC ≥ 250 daN bzw. zwei mit LC ≥ 500 daN in der Umreifung.",
+          "text": "Beispiel der Quelle: Aufsitzmäher 230 kg auf Tandemanhänger, Zurrpunkte 400 daN, Diagonalzurren: bei μ = 0,2 vier Gurte mit LC ≥ 500 daN im geraden Zug bzw. zwei Gurte mit LC ≥ 1000 daN in der Umreifung. Bei μ = 0,6 vier Gurte mit LC ≥ 250 daN bzw. zwei mit LC ≥ 500 daN in der Umreifung.",
           "ref": { "source": "bgbau", "where": "Abschn. 10.5, S. 144" }
         },
         {
@@ -1008,7 +1008,7 @@
       ],
       "steps": [
         { "text": "Gewicht der Maschine aus Bedienungsanleitung oder Typschild entnehmen.", "ref": { "source": "bgbau", "where": "Abschn. 10.5, S. 140" } },
-        { "text": "Ladefläche besenrein machen; Maschine mit angezogener Bremse abstellen.", "ref": { "source": "bgbau", "where": "Abschn. 10.5, S. 138" } },
+        { "text": "Ladefläche besenrein machen. Maschine mit angezogener Bremse abstellen.", "ref": { "source": "bgbau", "where": "Abschn. 10.5, S. 138" } },
         { "text": "Mit zwei oder vier Gurten diagonal bzw. in der Umreifung zurren, Kantenschoner an scharfen Kanten.", "ref": { "source": "bgbau", "where": "Abschn. 10.5, S. 142–144" } },
         { "text": "Anbauteile und Auffahrrampen sichern.", "ref": { "source": "bgbau", "where": "Abschn. 10.5, S. 141, 147" } }
       ],
@@ -1039,12 +1039,12 @@
       "specs": [
         {
           "label": "Überstand nach vorne",
-          "value": "nicht zulässig; ab 2,50 m Höhe max. 0,50 m über das ziehende Fahrzeug",
+          "value": "nicht zulässig. Ab 2,50 m Höhe max. 0,50 m über das ziehende Fahrzeug",
           "ref": { "source": "bgbau", "where": "Abschn. 9.7, S. 51 (StVO § 22 Abs. 3 und 4)" }
         },
         {
           "label": "Überstand nach hinten",
-          "value": "max. 1,50 m; bei bis zu 100 km Fahrstrecke max. 3,0 m",
+          "value": "max. 1,50 m. Bei bis zu 100 km Fahrstrecke max. 3,0 m",
           "note": "Gesamtlänge des Fahrzeugs max. 20,75 m.",
           "ref": { "source": "bgbau", "where": "Abschn. 9.7, S. 51 (StVO § 22 Abs. 3 und 4)" }
         },
@@ -1058,7 +1058,7 @@
         { "text": "Rohre zu Bündeln zusammenfassen, z. B. mit einteiligen Zurrgurten.", "ref": { "source": "bgbau", "where": "Abschn. 7.4, S. 32" } },
         { "text": "Bündel formschlüssig an die Stirnwand legen oder auf erhöhter Stirnwand und Rückwand auflegen.", "ref": { "source": "bgbau", "where": "Abschn. 9.7, S. 50" } },
         { "text": "Mit Zurrgurten an den Zurrpunkten bzw. am Aufbau verzurren, Kantenschutz an Kanten.", "ref": { "source": "bgbau", "where": "Abschn. 9.7, S. 50; Abschn. 9.1, S. 42" } },
-        { "text": "Überstand messen; ab 1,0 m hinter den Rückstrahlern kennzeichnen.", "ref": { "source": "bgbau", "where": "Abschn. 9.7, S. 51" } }
+        { "text": "Überstand messen. Ab 1,0 m hinter den Rückstrahlern kennzeichnen.", "ref": { "source": "bgbau", "where": "Abschn. 9.7, S. 51" } }
       ],
       "measures": ["loadUnit", "formLock", "tieDown", "strap", "edgeProtection", "lashingPoints"]
     },
@@ -1080,12 +1080,12 @@
         },
         {
           "level": "required",
-          "text": "Arbeitsplätze auf Fahrzeugen, die 2 m oder höher über dem Boden liegen und betriebsmäßig begangen werden, brauchen feste Geländer von mindestens 1 m Höhe; geht das nicht, klapp- oder versenkbare Geländer, die nicht nach außen klappen (DGUV Vorschrift 70, § 24).",
+          "text": "Arbeitsplätze auf Fahrzeugen, die 2 m oder höher über dem Boden liegen und betriebsmäßig begangen werden, brauchen feste Geländer von mindestens 1 m Höhe. Geht das nicht, klapp- oder versenkbare Geländer, die nicht nach außen klappen (DGUV Vorschrift 70, § 24).",
           "ref": { "source": "bgbau", "where": "Abschn. 10.5, S. 153" }
         },
         {
           "level": "required",
-          "text": "Aufstiege mit ausreichend breiten und tiefen, rutschhemmenden Trittflächen und Haltegriffen; am oberen Leiterende eine Haltemöglichkeit, die 1 m über die Austrittsstelle reicht.",
+          "text": "Aufstiege mit ausreichend breiten und tiefen, rutschhemmenden Trittflächen und Haltegriffen. Am oberen Leiterende eine Haltemöglichkeit, die 1 m über die Austrittsstelle reicht.",
           "ref": { "source": "bgbau", "where": "Abschn. 10.5, S. 154" }
         }
       ],
@@ -1128,7 +1128,7 @@
       "rules": [
         {
           "level": "required",
-          "text": "Standsicherheit prüfen (Kippprüfung unten). Ist der Abstand vom Schwerpunkt zur Kippkante kleiner als 0,6 × Schwerpunkthöhe, sind zusätzliche Maßnahmen gegen Kippen nötig; sonst reicht die Sicherung gegen Rutschen.",
+          "text": "Standsicherheit prüfen (Kippprüfung unten). Ist der Abstand vom Schwerpunkt zur Kippkante kleiner als 0,6 × Schwerpunkthöhe, sind zusätzliche Maßnahmen gegen Kippen nötig. Sonst reicht die Sicherung gegen Rutschen.",
           "ref": { "source": "bgbau", "where": "Abschn. 4.3, Bild 11, S. 17" }
         },
         {
@@ -1146,10 +1146,10 @@
         { "text": "Schwerpunkthöhe und Abstand zur Kippkante schätzen und unten prüfen.", "ref": { "source": "bgbau", "where": "Abschn. 4.3, S. 17" } },
         { "text": "Stück an Stirn- oder Trennwand stellen, auf Antirutschmatte.", "ref": { "source": "bgbau", "where": "Abschn. 5.1, S. 19; Abschn. 9.3, S. 45" } },
         { "text": "Kippgefährdet: zusätzlich mit Kopfschlinge oder Umreifung zur Wand hin verzurren.", "ref": { "source": "bgbau", "where": "Abschn. 9.4, S. 47; Bild 15, S. 19" } },
-        { "text": "Gegen Rutschen nach vorne, hinten und zur Seite sichern; Kantenschutz an Kanten.", "ref": { "source": "bgbau", "where": "Abschn. 4.3, S. 17; Abschn. 9.1, S. 42" } }
+        { "text": "Gegen Rutschen nach vorne, hinten und zur Seite sichern. Kantenschutz an Kanten.", "ref": { "source": "bgbau", "where": "Abschn. 4.3, S. 17; Abschn. 9.1, S. 42" } }
       ],
       "measures": ["formLock", "loop", "tieDown", "antiSlip", "strap", "edgeProtection", "partition", "lashingPoints"],
-      "todo": "TODO: Inhalt fehlt – Herstellerangaben zum Transport von Speichern, Kesseln und Wärmepumpen (z. B. ob liegender Transport erlaubt ist, zulässige Neigung, Anschlagpunkte)."
+      "todo": "TODO: Inhalt fehlt. Herstellerangaben zum Transport von Speichern, Kesseln und Wärmepumpen (z. B. ob liegender Transport erlaubt ist, zulässige Neigung, Anschlagpunkte)."
     }
   ],
   "checklist": [

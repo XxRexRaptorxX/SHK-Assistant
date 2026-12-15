@@ -11,7 +11,7 @@
     "Vitodens 222 Typ WS2, 6,6 bis 26,3 / 6 bis 24 kW"
   ],
   "controller": "Eingebaute Regelung für angehobenen oder witterungsgeführten Betrieb (Standard-Bedieneinheit oder Comfortrol)",
-  "validity": "Serviceanleitung 5681 516, Ausgabe 10/2003; laut Gültigkeitshinweis ab Herstell-Nr. 7173428 300001. „code“ ist die Anzeige der witterungsgeführten Regelung ohne Störungssymbol und Doppelpunkte; die Comfortrol zeigt Fühlerstörungen als Klartext. Die abweichende Anzeige der Regelung für angehobenen Betrieb steht in Klammern („≡“ = drei Querstriche, „=“ = Querstriche oben und unten, „↯“ = Störungssymbol). Mehrere Seitenverweise sind im Original unausgefüllt („LEERER MERKER“) und hier weggelassen. Die Datei stammt aus der Viessmann-Community (Anhang eines Forenbeitrags).",
+  "validity": "Serviceanleitung 5681 516, Ausgabe 10/2003. Laut Gültigkeitshinweis ab Herstell-Nr. 7173428 300001. „code“ ist die Anzeige der witterungsgeführten Regelung ohne Störungssymbol und Doppelpunkte. Die Comfortrol zeigt Fühlerstörungen als Klartext. Die abweichende Anzeige der Regelung für angehobenen Betrieb steht in Klammern („≡“ = drei Querstriche, „=“ = Querstriche oben und unten, „↯“ = Störungssymbol). Mehrere Seitenverweise sind im Original unausgefüllt („LEERER MERKER“) und hier weggelassen. Die Datei stammt aus der Viessmann-Community (Anhang eines Forenbeitrags).",
   "documents": [
     {
       "title": "Serviceanleitung für die Fachkraft Vitodens 222 Typ WS2",
@@ -268,7 +268,7 @@
     },
     {
       "code": "CC",
-      "meaning": "Störung durch vorübergehende Unterbrechung der bauseitigen Spannungsversorgung (angehobener Betrieb: „↯ CC“; im Störstellenspeicher der Comfortrol: 204)",
+      "meaning": "Störung durch vorübergehende Unterbrechung der bauseitigen Spannungsversorgung (angehobener Betrieb: „↯ CC“, im Störstellenspeicher der Comfortrol: 204)",
       "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
       "causes": [],
       "remedies": [
@@ -318,7 +318,7 @@
     },
     {
       "code": "F9",
-      "meaning": "Fehlbedienung in Verbindung mit Vitosoft (angehobener Betrieb: „↯ F9“; im Störstellenspeicher der Comfortrol: 249)",
+      "meaning": "Fehlbedienung in Verbindung mit Vitosoft (angehobener Betrieb: „↯ F9“, im Störstellenspeicher der Comfortrol: 249)",
       "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Aus/Ein",
       "causes": [],
       "remedies": [
@@ -328,7 +328,7 @@
     },
     {
       "code": "Fd",
-      "meaning": "Fehlbedienung in Verbindung mit Vitosoft (angehobener Betrieb: „↯ Fd“; im Störstellenspeicher der Comfortrol: 253)",
+      "meaning": "Fehlbedienung in Verbindung mit Vitosoft (angehobener Betrieb: „↯ Fd“, im Störstellenspeicher der Comfortrol: 253)",
       "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
       "causes": [],
       "remedies": [
@@ -338,7 +338,7 @@
     },
     {
       "code": "FE",
-      "meaning": "Störung am Brennersteuergerät, im Original ohne Angabe einer Ursache (angehobener Betrieb: „↯ FE“; im Störstellenspeicher der Comfortrol: 254)",
+      "meaning": "Störung am Brennersteuergerät, im Original ohne Angabe einer Ursache (angehobener Betrieb: „↯ FE“, im Störstellenspeicher der Comfortrol: 254)",
       "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
       "causes": [],
       "remedies": [
@@ -352,7 +352,7 @@
     },
     {
       "code": "02",
-      "meaning": "Sicherheitskette (Temperaturbegrenzer) hat ausgelöst oder Wärmeabnahme zu gering (angehobener Betrieb: „↯ 02“; im Störstellenspeicher der Comfortrol: 002)",
+      "meaning": "Sicherheitskette (Temperaturbegrenzer) hat ausgelöst oder Wärmeabnahme zu gering (angehobener Betrieb: „↯ 02“, im Störstellenspeicher der Comfortrol: 002)",
       "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
       "causes": [],
       "remedies": [
@@ -363,7 +363,7 @@
     },
     {
       "code": "04",
-      "meaning": "Gebläsedrehzahl fehlerhaft (im Original nur „Gebläsedrehzahl“) (angehobener Betrieb: „↯ 04“; im Störstellenspeicher der Comfortrol: 004)",
+      "meaning": "Gebläsedrehzahl fehlerhaft (im Original nur „Gebläsedrehzahl“) (angehobener Betrieb: „↯ 04“, im Störstellenspeicher der Comfortrol: 004)",
       "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
       "causes": [],
       "remedies": [
@@ -375,7 +375,7 @@
     },
     {
       "code": "05",
-      "meaning": "Gebläsedrehzahl fehlerhaft (im Original nur „Gebläsedrehzahl“) (angehobener Betrieb: „↯ 05“; im Störstellenspeicher der Comfortrol: 005)",
+      "meaning": "Gebläsedrehzahl fehlerhaft (im Original nur „Gebläsedrehzahl“) (angehobener Betrieb: „↯ 05“, im Störstellenspeicher der Comfortrol: 005)",
       "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
       "causes": [],
       "remedies": [
@@ -387,7 +387,7 @@
     },
     {
       "code": "06",
-      "meaning": "Luftdruckschwelle für das Zündniveau nicht erreicht (angehobener Betrieb: „↯ 06“; im Störstellenspeicher der Comfortrol: 006)",
+      "meaning": "Luftdruckschwelle für das Zündniveau nicht erreicht (angehobener Betrieb: „↯ 06“, im Störstellenspeicher der Comfortrol: 006)",
       "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
       "causes": [],
       "remedies": [
@@ -401,7 +401,7 @@
     },
     {
       "code": "07",
-      "meaning": "Gebläsedrehzahl fehlerhaft (im Original nur „Gebläsedrehzahl“) (angehobener Betrieb: „↯ 07“; im Störstellenspeicher der Comfortrol: 007)",
+      "meaning": "Gebläsedrehzahl fehlerhaft (im Original nur „Gebläsedrehzahl“) (angehobener Betrieb: „↯ 07“, im Störstellenspeicher der Comfortrol: 007)",
       "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
       "causes": [],
       "remedies": [
@@ -413,7 +413,7 @@
     },
     {
       "code": "08",
-      "meaning": "Gebläsedrehzahl fehlerhaft (im Original nur „Gebläsedrehzahl“) (angehobener Betrieb: „↯ 08“; im Störstellenspeicher der Comfortrol: 008)",
+      "meaning": "Gebläsedrehzahl fehlerhaft (im Original nur „Gebläsedrehzahl“) (angehobener Betrieb: „↯ 08“, im Störstellenspeicher der Comfortrol: 008)",
       "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
       "causes": [],
       "remedies": [
@@ -425,7 +425,7 @@
     },
     {
       "code": "0A",
-      "meaning": "Grundniveau der Luftdruckschwelle in Warteposition nicht in Ordnung (angehobener Betrieb: „↯ 0A“; im Störstellenspeicher der Comfortrol: 010)",
+      "meaning": "Grundniveau der Luftdruckschwelle in Warteposition nicht in Ordnung (angehobener Betrieb: „↯ 0A“, im Störstellenspeicher der Comfortrol: 010)",
       "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
       "causes": [],
       "remedies": [
@@ -438,7 +438,7 @@
     },
     {
       "code": "14",
-      "meaning": "Kein Flammensignal (angehobener Betrieb: „↯ 14“; im Störstellenspeicher der Comfortrol: 021 (so im Original; als Hex-Wert wäre es 020))",
+      "meaning": "Kein Flammensignal (angehobener Betrieb: „↯ 14“, im Störstellenspeicher der Comfortrol: 021 (so im Original, als Hex-Wert wäre es 020))",
       "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
       "causes": [],
       "remedies": [
@@ -455,7 +455,7 @@
     },
     {
       "code": "0C",
-      "meaning": "Flammensignal nach dem Abschalten noch vorhanden (angehobener Betrieb: „↯ 0C“; im Störstellenspeicher der Comfortrol: 012)",
+      "meaning": "Flammensignal nach dem Abschalten noch vorhanden (angehobener Betrieb: „↯ 0C“, im Störstellenspeicher der Comfortrol: 012)",
       "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
       "causes": [],
       "remedies": [
@@ -466,7 +466,7 @@
     },
     {
       "code": "0d",
-      "meaning": "Gerät ist noch verriegelt (angehobener Betrieb: „↯ 0d“; im Störstellenspeicher der Comfortrol: 013)",
+      "meaning": "Gerät ist noch verriegelt (angehobener Betrieb: „↯ 0d“, im Störstellenspeicher der Comfortrol: 013)",
       "behavior": "Brennersteuergerät auf Störung. Anzeige Brennerstörung: Ein",
       "causes": [],
       "remedies": [

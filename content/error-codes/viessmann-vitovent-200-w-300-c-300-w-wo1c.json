@@ -13,7 +13,7 @@
     "Vitovent 300-W"
   ],
   "controller": "Anzeige an Vitotronic 200, Typ WO1C",
-  "validity": "Serviceanleitung 5841005 DE, Ausgabe 9/2020. Die Datei stammt aus der Viessmann-Community (Anhang eines Forenbeitrags). Codes aus der Meldungshistorie des Lüftungsgeräts („Diagnose“ → „Lüftung“ → „Meldungshistorie“). Meldungsart am Anfang des Verhaltens: „Störung“ (S) erscheint an der Wärmepumpenregelung als „0E“, „Hinweis“ (H) als „0F“, „Warnung“ (W) als „A0“; ohne Angabe = im Original „―“. Geräte laut Überschrift der Tabelle; die Übersicht auf S. 85 nennt stattdessen 200-W/300-C/300-F.",
+  "validity": "Serviceanleitung 5841005 DE, Ausgabe 9/2020. Die Datei stammt aus der Viessmann-Community (Anhang eines Forenbeitrags). Codes aus der Meldungshistorie des Lüftungsgeräts („Diagnose“ → „Lüftung“ → „Meldungshistorie“). Meldungsart am Anfang des Verhaltens: „Störung“ (S) erscheint an der Wärmepumpenregelung als „0E“, „Hinweis“ (H) als „0F“, „Warnung“ (W) als „A0“. Ohne Angabe = im Original „―“. Geräte laut Überschrift der Tabelle. Die Übersicht auf S. 85 nennt stattdessen 200-W/300-C/300-F.",
   "documents": [
     {
       "title": "Serviceanleitung Vitotronic 200, Typ WO1C, Wärmepumpenregelung",
@@ -30,7 +30,7 @@
       "behavior": "Warnung: Lüftungsgerät läuft weiter, erhöhte elektrische Leistungsaufnahme",
       "causes": [],
       "remedies": [
-        "Außenluft- und Abluftfilter reinigen; bei starker Verschmutzung beide tauschen, mindestens 1-mal jährlich",
+        "Außenluft- und Abluftfilter reinigen. Bei starker Verschmutzung beide tauschen, mindestens 1-mal jährlich",
         "Wartungsanzeige zurücksetzen"
       ],
       "page": "148"

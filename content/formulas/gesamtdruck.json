@@ -6,10 +6,10 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Gesamtdruck",
-  "description": "Berechnet den Gesamtdruck aus statischem und dynamischem Druck.\n\nBernoulli: Bei verlustfreier Strömung bleibt der Gesamtdruck gleich; was an Geschwindigkeit gewonnen wird, geht am statischen Druck verloren.\n\n**Praxis:** Druckmessungen in Rohr- und Luftleitungen auswerten, z. B. in der Lüftungstechnik bei Messungen mit dem Staurohr.",
+  "description": "Berechnet den Gesamtdruck aus statischem und dynamischem Druck.\n\nBernoulli: Bei verlustfreier Strömung bleibt der Gesamtdruck gleich. Was an Geschwindigkeit gewonnen wird, geht am statischen Druck verloren.\n\n**Praxis:** Druckmessungen in Rohr- und Luftleitungen auswerten, z. B. in der Lüftungstechnik bei Messungen mit dem Staurohr.",
   "explanation": {
-    "working": "In einer Strömung wirken zwei Druckanteile:\n– Der statische Druck p_st wirkt in alle Richtungen auf die Wand, auch wenn das Medium steht; man misst ihn über eine Bohrung in der Rohr- oder Kanalwand.\n– Der dynamische Druck p_dy = ρ · v² / 2 steckt in der Bewegung des Mediums.\n\nDer Gesamtdruck ist ihre Summe: p_ges = p_st + p_dy. Nach Bernoulli bleibt er entlang einer verlustfreien Strömung gleich: Wird die Strömung schneller (z. B. in einer Verengung), steigt p_dy und p_st sinkt um denselben Betrag.\n\nBeide Werte in derselben Einheit eingeben oder die passenden Einheiten wählen.",
-    "meaning": "p_ges ist der Druck, der an einer Stelle insgesamt in der Strömung steckt; die nach vorn gerichtete Öffnung eines Staurohrs misst ihn direkt. Der Unterschied im Gesamtdruck zwischen zwei Stellen einer Leitung ist der Druckverlust durch Reibung und Einbauten dazwischen."
+    "working": "In einer Strömung wirken zwei Druckanteile:\n– Der statische Druck p_st wirkt in alle Richtungen auf die Wand, auch wenn das Medium steht. Man misst ihn über eine Bohrung in der Rohr- oder Kanalwand.\n– Der dynamische Druck p_dy = ρ · v² / 2 steckt in der Bewegung des Mediums.\n\nDer Gesamtdruck ist ihre Summe: p_ges = p_st + p_dy. Nach Bernoulli bleibt er entlang einer verlustfreien Strömung gleich: Wird die Strömung schneller (z. B. in einer Verengung), steigt p_dy und p_st sinkt um denselben Betrag.\n\nBeide Werte in derselben Einheit eingeben oder die passenden Einheiten wählen.",
+    "meaning": "p_ges ist der Druck, der an einer Stelle insgesamt in der Strömung steckt. Die nach vorn gerichtete Öffnung eines Staurohrs misst ihn direkt. Der Unterschied im Gesamtdruck zwischen zwei Stellen einer Leitung ist der Druckverlust durch Reibung und Einbauten dazwischen."
   },
   "category": "Hydraulik",
   "subcategory": "Druck",

@@ -41,7 +41,7 @@
         "banned": "Eingeschränkt",
         "banDetail": "Treibhauspotenzial 2.500 oder mehr: Nachfüllverbote nach VO (EU) 2024/573, Art. 13. Für neue Geräte gelten je nach Geräteart Verbote nach Anhang IV.",
         "refill": "Nur aufgearbeitet oder recycelt",
-        "refillDetail": "Kälteanlagen: Neuware seit 01.01.2025 verboten, aufgearbeitete oder selbst rückgewonnene recycelte Ware bis 01.01.2030 erlaubt (Art. 13 Abs. 3; nicht für Militär und Kühlung unter −50 °C). Klimaanlagen und Wärmepumpen: ab 01.01.2026 verboten, aufgearbeitete oder recycelte Ware bis 01.01.2032 erlaubt (Art. 13 Abs. 4)."
+        "refillDetail": "Kälteanlagen: Neuware seit 01.01.2025 verboten, aufgearbeitete oder selbst rückgewonnene recycelte Ware bis 01.01.2030 erlaubt (Art. 13 Abs. 3, nicht für Militär und Kühlung unter −50 °C). Klimaanlagen und Wärmepumpen: ab 01.01.2026 verboten, aufgearbeitete oder recycelte Ware bis 01.01.2032 erlaubt (Art. 13 Abs. 4)."
       },
       "fgas750": {
         "summary": "Nachfüllen ab 2032 eingeschränkt",
@@ -60,7 +60,7 @@
       "natural": {
         "summary": "Erlaubt, auch das Nachfüllen",
         "banned": "Nein",
-        "banDetail": "Nicht fluoriert (VO (EU) 2024/573, Anhang VI); die Verwendungsverbote der F-Gase-Verordnung gelten nicht.",
+        "banDetail": "Nicht fluoriert (VO (EU) 2024/573, Anhang VI). Die Verwendungsverbote der F-Gase-Verordnung gelten nicht.",
         "refill": "Ja",
         "refillDetail": "Art. 13 der VO (EU) 2024/573 betrifft nur fluorierte Treibhausgase."
       }

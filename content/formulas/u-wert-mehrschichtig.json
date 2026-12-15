@@ -67,7 +67,7 @@
       "decimals": 3,
       "description": "Berechnet, welchen Wärmedurchlasswiderstand die Schichten eines Bauteils zusammen haben müssen, um einen gewünschten U-Wert zu erreichen.\n\n**Wichtig:** Die Übergangswiderstände sind einzusetzen, wie sie für das Bauteil und die Richtung des Wärmestroms gelten.\n\n**Praxis:** Nötige Dämmung bei einer Sanierung abschätzen.",
       "explanation": {
-        "working": "Ausgangspunkt ist U = 1 / (R_si + ΣR + R_se):\n\n1. Kehrwert auf beiden Seiten: 1 / U = R_si + ΣR + R_se; das ist der nötige Gesamtwiderstand.\n2. Übergangswiderstände abziehen: ΣR = 1 / U − R_si − R_se.",
+        "working": "Ausgangspunkt ist U = 1 / (R_si + ΣR + R_se):\n\n1. Kehrwert auf beiden Seiten: 1 / U = R_si + ΣR + R_se. Das ist der nötige Gesamtwiderstand.\n2. Übergangswiderstände abziehen: ΣR = 1 / U − R_si − R_se.",
         "meaning": "ΣR ist der Wärmedurchlasswiderstand, den alle Schichten zusammen mindestens haben müssen, damit das Bauteil den gewünschten U-Wert erreicht. Zieht man die Widerstände der vorhandenen Schichten ab, bleibt der Widerstand, den eine zusätzliche Dämmung liefern muss (Dicke = Widerstand · λ)."
       }
     }

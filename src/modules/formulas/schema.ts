@@ -98,6 +98,8 @@ export const formulaShape = {
   category: z.string().trim().default(''),
   /** Unterkategorie innerhalb der Kategorie (nur Formelsammlung), z. B. "Pumpen" */
   subcategory: z.string().trim().min(1).optional(),
+  /** Geometrische Form, z. B. "Kreis"; Formeln derselben Form (auch des zugehörigen Körpers) sind verwandt */
+  shape: z.string().trim().min(1).optional(),
   variables: z.array(variableSchema).default([]),
   constants: z.array(constantSchema).default([]),
   result: resultSchema.optional(),

@@ -11,7 +11,7 @@
     "CGB-2-14 (Heiztherme)",
     "CGB-2K-20, CGB-2K-24 (Kombitherme)"
   ],
-  "controller": "Störungen · Regelungsplatine HCM-2, Platine GBC-e; Anzeige im Anzeigemodul AM oder Bedienmodul BM-2",
+  "controller": "Störungen · Regelungsplatine HCM-2, Platine GBC-e. Anzeige im Anzeigemodul AM oder Bedienmodul BM-2",
   "validity": "Betriebsanleitung für die Fachkraft 3063421_202405 (05/2024). Meldungen mit Schlosssymbol im Display haben das Gerät verriegelnd abgeschaltet. Andere Wolf-Geräte sind nicht geprüft. Die Datei stammt von einem Händler-Server, nicht direkt von Wolf.",
   "documents": [
     {
@@ -38,7 +38,7 @@
         }
       ],
       "remedies": [
-        "Sicherheitstemperaturbegrenzer: Kabel und Stecker prüfen; Falls elektrische Verbindung i.O. und keine Funktion; STB austauschen",
+        "Sicherheitstemperaturbegrenzer: Kabel und Stecker prüfen. Falls elektrische Verbindung i.O. und keine Funktion. STB austauschen",
         "Brennkammer: Falls Brennkammer verschmutzt, Reinigung durchführen oder Brennkammer tauschen",
         "Heizkreispumpe prüfen",
         "Anlage entlüften",
@@ -66,8 +66,8 @@
       "remedies": [
         "Anlagendruck prüfen",
         "Heizkreis entlüften",
-        "Temperaturbegrenzer (eSTB): Kabel und Stecker prüfen; Falls i.O. und keine Funktion, eSTB austauschen",
-        "Pumpe: Prüfen ob Pumpe in Betrieb; Falls nicht, Kabel und Stecker prüfen; Falls elektrische Verbindung i.O. und keine Funktion; Pumpe austauschen",
+        "Temperaturbegrenzer (eSTB): Kabel und Stecker prüfen. Falls i.O. und keine Funktion, eSTB austauschen",
+        "Pumpe: Prüfen ob Pumpe in Betrieb. Falls nicht, Kabel und Stecker prüfen. Falls elektrische Verbindung i.O. und keine Funktion. Pumpe austauschen",
         "Entstörtaste drücken"
       ],
       "page": "96"
@@ -118,9 +118,9 @@
       "remedies": [
         "Gasversorgung: Gasstrecke prüfen (Gashahn geöffnet?)",
         "Ionisationselektrode: Lage und Zustand der Elektrode prüfen, ggf. einstellen oder austauschen",
-        "Zündelektrode: Lage der Zündelektrode prüfen und ggf. einstellen; Zündtrafo und Verkabelung prüfen",
+        "Zündelektrode: Lage der Zündelektrode prüfen und ggf. einstellen. Zündtrafo und Verkabelung prüfen",
         "HG44 Kennlinien Offset: HG44 auf Standardwert einstellen",
-        "Gasarmatur: Prüfen ob sich das Gasventil öffnet, falls nicht Kabel und Stecker prüfen und Test wiederholen; Bei defekt, Gasarmatur austauschen; Entstörtaste drücken; Nach Gasarmaturentausch HG44 auf Standardwert einstellen; Erdung Brenner prüfen"
+        "Gasarmatur: Prüfen ob sich das Gasventil öffnet, falls nicht Kabel und Stecker prüfen und Test wiederholen. Bei defekt, Gasarmatur austauschen. Entstörtaste drücken. Nach Gasarmaturentausch HG44 auf Standardwert einstellen. Erdung Brenner prüfen"
       ],
       "page": "96"
     },
@@ -158,8 +158,8 @@
       ],
       "remedies": [
         "Einstellung der Gasart: Gasarten Einstellung an der Gasarmatur und am AM/BM prüfen",
-        "Gasdruck: Gasanschlussdruck (Fließdruck) prüfen; Ionisationselektrode:; Zustand der Elektrode prüfen, ggf. reinigen oder austauschen; Abstand und Position einstellen oder ggf. austauschen",
-        "Abgasrezirkulation: Abgasweg im Gerät und außerhalb prüfen (undicht, blockiert, verstopft); Erdung Brenner prüfen",
+        "Gasdruck: Gasanschlussdruck (Fließdruck) prüfen. Ionisationselektrode: Zustand der Elektrode prüfen, ggf. reinigen oder austauschen. Abstand und Position einstellen oder ggf. austauschen",
+        "Abgasrezirkulation: Abgasweg im Gerät und außerhalb prüfen (undicht, blockiert, verstopft). Erdung Brenner prüfen",
         "Entstörtaste drücken"
       ],
       "page": "97"
@@ -187,8 +187,8 @@
       "remedies": [
         "Anlagendruck prüfen",
         "Heizkreis entlüften",
-        "Temperaturwächter im VL: Kabel und Steckverbindungen prüfen; Falls elektrische Verbindung i.O. und keine Funktion, Temperaturwächter austauschen",
-        "Pumpe: Prüfen ob Pumpe in Betrieb; Falls nicht, Kabel und Stecker prüfen; Falls elektrische Verbindung i.O. und keine Funktion; Pumpe austauschen"
+        "Temperaturwächter im VL: Kabel und Steckverbindungen prüfen. Falls elektrische Verbindung i.O. und keine Funktion, Temperaturwächter austauschen",
+        "Pumpe: Prüfen ob Pumpe in Betrieb. Falls nicht, Kabel und Stecker prüfen. Falls elektrische Verbindung i.O. und keine Funktion. Pumpe austauschen"
       ],
       "page": "97"
     },
@@ -212,7 +212,7 @@
       "remedies": [
         "Brennkammertopf: Einbaulage prüfen",
         "Brennkammer: Falls Brennkammer stark verschmutzt, Wartung durchführen oder austauschen",
-        "Abgastemperaturwächter: Kabel und Steckverbindungen prüfen; Falls elektrische Verbindung i.O. und keine Funktion; TW austauschen",
+        "Abgastemperaturwächter: Kabel und Steckverbindungen prüfen. Falls elektrische Verbindung i.O. und keine Funktion. TW austauschen",
         "Entstörtaste drücken"
       ],
       "page": "97"
@@ -262,7 +262,7 @@
         }
       ],
       "remedies": [
-        "eSTB an der Brennkammer: Kabel und Steckverbindungen prüfen; Falls elektrische Verbindung i.O. und keine Funktion. eSTB austauschen",
+        "eSTB an der Brennkammer: Kabel und Steckverbindungen prüfen. Falls elektrische Verbindung i.O. und keine Funktion. eSTB austauschen",
         "Entstörtaste drücken"
       ],
       "page": "97"
@@ -296,9 +296,9 @@
         }
       ],
       "remedies": [
-        "Pumpe: prüfen, ob sie läuft; falls nicht, Kabel und Stecker prüfen; Verbindung i. O. und keine Funktion: Pumpe tauschen",
+        "Pumpe: prüfen, ob sie läuft. Falls nicht, Kabel und Stecker prüfen. Verbindung i. O. und keine Funktion: Pumpe tauschen",
         "Übertemperatur im Vorlauf: Minimaldrehzahl der Pumpe erhöhen",
-        "Kesselfühler: Kabel und Steckverbindungen prüfen; i. O. und keine Funktion: Kesselfühler tauschen"
+        "Kesselfühler: Kabel und Steckverbindungen prüfen. I. O. und keine Funktion: Kesselfühler tauschen"
       ],
       "page": "98"
     },
@@ -311,7 +311,7 @@
         }
       ],
       "remedies": [
-        "Abgastemperaturfühler: Kabel und Steckverbindungen prüfen; Falls elektrische Verbindung i.O. und keine Funktion; Fühler austauschen",
+        "Abgastemperaturfühler: Kabel und Steckverbindungen prüfen. Falls elektrische Verbindung i.O. und keine Funktion. Fühler austauschen",
         "Entstörtaste drücken"
       ],
       "page": "98"
@@ -328,7 +328,7 @@
         }
       ],
       "remedies": [
-        "Warmwassertemperaturfühler: Kabel und Steckverbindungen prüfen; Falls i.O., Fühler austauschen"
+        "Warmwassertemperaturfühler: Kabel und Steckverbindungen prüfen. Falls i.O., Fühler austauschen"
       ],
       "page": "98"
     },
@@ -413,7 +413,7 @@
         }
       ],
       "remedies": [
-        "Gebläse: Kabel, Steckverbindungen, Spannungsversorgung und Ansteuerung prüfen; Falls i.O. und keine Funktion; Gebläse austauschen",
+        "Gebläse: Kabel, Steckverbindungen, Spannungsversorgung und Ansteuerung prüfen. Falls i.O. und keine Funktion. Gebläse austauschen",
         "Verrastung Regelungskästen: Prüfen ob Regelungskasten Oberteil und Unterteil verrastet sind",
         "Sicherung F2 auf der Regelungsplatine HCM-2 prüfen",
         "Entstörtaste drücken"
@@ -429,7 +429,7 @@
         }
       ],
       "remedies": [
-        "Gebläse: Kabel, Steckerverbindungen, Spannungsversorgung und Ansteuerung prüfen; Falls Fehler wiederholt auftritt Gebläse tauschen",
+        "Gebläse: Kabel, Steckerverbindungen, Spannungsversorgung und Ansteuerung prüfen. Falls Fehler wiederholt auftritt Gebläse tauschen",
         "Entstörtaste drücken"
       ],
       "page": "98"
@@ -458,7 +458,7 @@
         }
       ],
       "remedies": [
-        "EEProm Datensatz ungültig: Netz aus-/einschalten; Falls kein Erfolg Fachhandwerker anfordern"
+        "EEProm Datensatz ungültig: Netz aus-/einschalten. Falls kein Erfolg Fachhandwerker anfordern"
       ],
       "page": "99"
     },
@@ -471,7 +471,7 @@
         }
       ],
       "remedies": [
-        "Netzteil: Netz aus-/einschalten; Spannung prüfen; Bauseitige Verdrahtug prüfen",
+        "Netzteil: Netz aus-/einschalten. Spannung prüfen. Bauseitige Verdrahtug prüfen",
         "Wenn kein Erfolg: Regelungsplatine wechseln",
         "Entstörtaste drücken",
         "Falls der Fehler nicht quittiert werden kann, Fachhandwerker anfordern"
@@ -595,7 +595,7 @@
         "Anlagendruck prüfen",
         "Anlage entlüften",
         "Strömungsüberwachung: Minimale Pumpendrehzahl anheben",
-        "Pumpe: Prüfen ob Pumpe in Betrieb; Falls nicht, Kabel und Stecker prüfen; Falls elektrische Verbindung i.O. und keine Funktion; Pumpe austauschen"
+        "Pumpe: Prüfen ob Pumpe in Betrieb. Falls nicht, Kabel und Stecker prüfen. Falls elektrische Verbindung i.O. und keine Funktion. Pumpe austauschen"
       ],
       "page": "100"
     },
@@ -640,7 +640,7 @@
       "remedies": [
         "Gasarmatur: Kabel, Stecker, Spannungsversorgung und Ansteuerung prüfen",
         "Gasdruck: Gasanschlussdruck prüfen (Fließdruck), falls i.O",
-        "Ionisationselektrode: Zustand der Elektrode prüfen, ggf. reinigen oder austauschen; Abstand und Position einstellen oder ggf. austauschen",
+        "Ionisationselektrode: Zustand der Elektrode prüfen, ggf. reinigen oder austauschen. Abstand und Position einstellen oder ggf. austauschen",
         "Entstörtaste drücken",
         "HG43 IO Basiswert und HG44 KL Offset durch Fachmann auf Werkseinstellung setzen"
       ],
@@ -667,13 +667,13 @@
         }
       ],
       "remedies": [
-        "Abgasrezirkulation: Abgasweg im Gerät und außerhalb prüfen (undicht, blockiert, verstopft); Windeinfluss prüfen",
+        "Abgasrezirkulation: Abgasweg im Gerät und außerhalb prüfen (undicht, blockiert, verstopft). Windeinfluss prüfen",
         "Einstellung Gasart",
         "Gasarten Einstellung an der Gasarmatur und am AM/BM-2 prüfen",
-        "Gasdrosselblende: Gasventilhalter demontieren; Prüfen ob die richtige Gasdrosselblende montiert ist; CGB-2-20/24: blau CGB-2-14: schwarz",
+        "Gasdrosselblende: Gasventilhalter demontieren. Prüfen ob die richtige Gasdrosselblende montiert ist. CGB-2-20/24: blau CGB-2-14: schwarz",
         "Entstörtaste drücken",
         "Gasarmatur: Kabel, Stecker, Spannungsversorgung und Ansteuerung prüfen, bei Armaturen defekt ggf. tauschen",
-        "Gebläse: auf Lagerschaden prüfen; Kabel, Steckerverbindungen, Spannungsversorgung und Ansteuerung prüfen; Falls Gebläse defekt, austauschen"
+        "Gebläse: auf Lagerschaden prüfen. Kabel, Steckerverbindungen, Spannungsversorgung und Ansteuerung prüfen. Falls Gebläse defekt, austauschen"
       ],
       "page": "100"
     },
@@ -686,7 +686,7 @@
         }
       ],
       "remedies": [
-        "Systemfehler: Prüfen ob starkes elektromagnetisches Störfeld in der Umgebung; Netz Ein/Aus und ggf. entstören",
+        "Systemfehler: Prüfen ob starkes elektromagnetisches Störfeld in der Umgebung. Netz Ein/Aus und ggf. entstören",
         "Entstörtaste drücken"
       ],
       "page": "100"
@@ -711,7 +711,7 @@
       "remedies": [
         "Abgasrezirkulation: Abgasweg im Gerät und außerhalb prüfen (undicht, blockiert, verstopft)",
         "IO Basiswert durch (Service) auf Werkseinstellung setzen",
-        "Ionisationselektrode: elektrische Verbindung und Anschlüsse; Zustand der Elektrode prüfen, ggf. reinigen oder austauschen; Abstand und Position einstellen oder ggf. austauschen",
+        "Ionisationselektrode: elektrische Verbindung und Anschlüsse. Zustand der Elektrode prüfen, ggf. reinigen oder austauschen. Abstand und Position einstellen oder ggf. austauschen",
         "Erdung Brenner prüfen",
         "Entstörtaste drücken",
         "Elektr. Anschluss der HCM-2 Kleinspannungsseite überprüfen"
@@ -737,7 +737,7 @@
       ],
       "remedies": [
         "Ansaugluft: Ruß- oder Schmutzpartikel in der Ansaugluft führen zu einer Kalibrationsabweichung (Bei raumluftunabhängigen Betrieb beachten)",
-        "Ionisationselektrode: elektrische Verbindung und Anschlüsse prüfen; Zustand der Elektrode prüfen, ggf. reinigen oder austauschen; Abstand und Position einstellen oder ggf. austauschen. 100% Kalibration durchführen",
+        "Ionisationselektrode: elektrische Verbindung und Anschlüsse prüfen. Zustand der Elektrode prüfen, ggf. reinigen oder austauschen. Abstand und Position einstellen oder ggf. austauschen. 100% Kalibration durchführen",
         "Entstörtaste drücken",
         "Parameterstecker austauschen",
         "Elektr. Anschluss der HCM-2 Kleinspannungsseite überprüfen"
@@ -809,7 +809,7 @@
         }
       ],
       "remedies": [
-        "Sammlerfühler: Kabel und Steckverbindungen prüfen; Falls i.O. und keine Funktion, Fühler austauschen"
+        "Sammlerfühler: Kabel und Steckverbindungen prüfen. Falls i.O. und keine Funktion, Fühler austauschen"
       ],
       "page": "101"
     },
@@ -822,7 +822,7 @@
         }
       ],
       "remedies": [
-        "Verbindung zwischen GBC-e und HCM‑2: Verrastung der beiden Platinengehäuse prüfen; Falls i.O. und Fehler weiter vorhanden",
+        "Verbindung zwischen GBC-e und HCM‑2: Verrastung der beiden Platinengehäuse prüfen. Falls i.O. und Fehler weiter vorhanden",
         "Platinenstecker auf HCM-2 prüfen",
         "Falls Fehler weiterhin vorhanden Fachhandwerker anfordern"
       ],
@@ -858,7 +858,7 @@
       ],
       "remedies": [
         "Entstörtaste drücken",
-        "Ionisationselektrode: elektrische Verbindung und Anschlüsse prüfen; Zustand der Elektrode prüfen, ggf. reinigen oder austauschen; Abstand und Position einstellen oder ggf. austauschen",
+        "Ionisationselektrode: elektrische Verbindung und Anschlüsse prüfen. Zustand der Elektrode prüfen, ggf. reinigen oder austauschen. Abstand und Position einstellen oder ggf. austauschen",
         "Elektr. Anschluss der HCM-2 Kleinspannungsseite überprüfen"
       ],
       "page": "102"
@@ -907,7 +907,7 @@
       "remedies": [
         "Anlagendruck prüfen",
         "Prüfen ob Zuleitung defekt",
-        "Drucksensor: Kabel und Steckverbindungen prüfen; Falls i.O. und keine Funktion Drucksensor tauschen"
+        "Drucksensor: Kabel und Steckverbindungen prüfen. Falls i.O. und keine Funktion Drucksensor tauschen"
       ],
       "page": "102"
     },
@@ -945,8 +945,8 @@
       "remedies": [
         "Anlagendruck prüfen",
         "Heizkreis entlüften",
-        "Drucksensor: Kabel und Steckverbindungen prüfen; falls i. O., Drucksensor tauschen",
-        "Pumpe: prüfen, ob sie läuft; falls nicht, Kabel und Stecker prüfen; Verbindung i. O. und keine Funktion: Pumpe tauschen",
+        "Drucksensor: Kabel und Steckverbindungen prüfen. Falls i. O., Drucksensor tauschen",
+        "Pumpe: prüfen, ob sie läuft. Falls nicht, Kabel und Stecker prüfen. Verbindung i. O. und keine Funktion: Pumpe tauschen",
         "Entstörtaste drücken"
       ],
       "page": "99"

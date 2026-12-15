@@ -65,12 +65,12 @@
     },
     "surfaceTemperature": {
       "expression": "tL + q / (pi * da * alpha)",
-      "text": "Oberflächentemperatur aus dem Wärmeverlust; mit ihr werden Konvektion und Strahlung neu berechnet, bis sich nichts mehr ändert.",
+      "text": "Oberflächentemperatur aus dem Wärmeverlust. Mit ihr werden Konvektion und Strahlung neu berechnet, bis sich nichts mehr ändert.",
       "ref": { "source": "klimaaktiv", "where": "Formel 24, S. 50" }
     },
     "radiation": {
       "expression": "4 * eps * sigma * (0.5 * (tO + tL) + 273.15)^3",
-      "text": "Strahlungsanteil des Wärmeübergangs (αᵣ in W/(m²·K)); hängt vom Emissionsgrad der Oberfläche ab.",
+      "text": "Strahlungsanteil des Wärmeübergangs (αᵣ in W/(m²·K)). Hängt vom Emissionsgrad der Oberfläche ab.",
       "ref": { "source": "klimaaktiv", "where": "Formel 13, S. 46" }
     },
     "convection": {
@@ -146,9 +146,9 @@
   ],
   "insulationMaterials": [
     { "key": "bezugGeg", "label": "Bezugswert GEG (0,035)", "lambda": 0.035, "note": "Die Mindestdicken in GEG Anlage 8 gelten für diese Wärmeleitfähigkeit.", "ref": { "source": "geg", "where": "Anlage 8" } },
-    { "key": "peSchaum", "label": "PE-Schaum", "lambda": 0.04, "note": "Spanne 0,034 … 0,040 W/(m·K) bei 0 °C; gerechnet mit dem oberen Wert.", "ref": { "source": "wikiLambda", "where": "Tabelle Dämmstoffe, Polyethylen-Schaumstoffe" } },
-    { "key": "mineralwolle", "label": "Mineralwolle", "lambda": 0.05, "note": "Spanne 0,032 … 0,050 W/(m·K) bei 0 °C; gerechnet mit dem oberen Wert.", "ref": { "source": "wikiLambda", "where": "Tabelle Dämmstoffe, Mineralwolle" } },
-    { "key": "pur", "label": "PUR-Schaum", "lambda": 0.035, "note": "Spanne 0,021 … 0,035 W/(m·K) bei 0 °C; gerechnet mit dem oberen Wert.", "ref": { "source": "wikiLambda", "where": "Tabelle Dämmstoffe, Polyurethanschaum (PUR)" } },
+    { "key": "peSchaum", "label": "PE-Schaum", "lambda": 0.04, "note": "Spanne 0,034 … 0,040 W/(m·K) bei 0 °C. Gerechnet mit dem oberen Wert.", "ref": { "source": "wikiLambda", "where": "Tabelle Dämmstoffe, Polyethylen-Schaumstoffe" } },
+    { "key": "mineralwolle", "label": "Mineralwolle", "lambda": 0.05, "note": "Spanne 0,032 … 0,050 W/(m·K) bei 0 °C. Gerechnet mit dem oberen Wert.", "ref": { "source": "wikiLambda", "where": "Tabelle Dämmstoffe, Mineralwolle" } },
+    { "key": "pur", "label": "PUR-Schaum", "lambda": 0.035, "note": "Spanne 0,021 … 0,035 W/(m·K) bei 0 °C. Gerechnet mit dem oberen Wert.", "ref": { "source": "wikiLambda", "where": "Tabelle Dämmstoffe, Polyurethanschaum (PUR)" } },
     { "key": "schaumglas", "label": "Schaumglas", "lambda": 0.04, "note": "Wert bei 0 °C.", "ref": { "source": "wikiLambda", "where": "Tabelle Dämmstoffe, Schaumglas" } }
   ],
   "defaultInsulation": "peSchaum",
@@ -177,7 +177,7 @@
   "infos": [
     {
       "title": "Was das Tool vereinfacht",
-      "text": "Die Wärmeleitfähigkeit der Dämmung wird als fester Wert genommen; in Wirklichkeit steigt sie mit der Temperatur und durch Fugen, Halterungen und Feuchte. Rohrwand und Wärmeübergang im Wasser bleiben unberücksichtigt, ebenso Armaturen, Flansche und Luftbewegung. Echte Verluste liegen daher eher höher.",
+      "text": "Die Wärmeleitfähigkeit der Dämmung wird als fester Wert genommen. In Wirklichkeit steigt sie mit der Temperatur und durch Fugen, Halterungen und Feuchte. Rohrwand und Wärmeübergang im Wasser bleiben unberücksichtigt, ebenso Armaturen, Flansche und Luftbewegung. Echte Verluste liegen daher eher höher.",
       "ref": { "source": "klimaaktiv", "where": "Kapitel 5.3.6 und 5.3.8, S. 51 und 53–54" }
     },
     {
@@ -186,5 +186,5 @@
       "ref": { "source": "klimaaktiv", "where": "Kapitel 5.3.7, S. 52" }
     }
   ],
-  "closingNote": "Anhaltswerte zur Demonstration. Für die vorgeschriebene Mindestdämmdicke siehe das Tool „Mindestdämmdicke von Rohrleitungen“; für die genaue Berechnung gilt VDI 2055 Blatt 1 bzw. DIN EN ISO 12241."
+  "closingNote": "Anhaltswerte zur Demonstration. Für die vorgeschriebene Mindestdämmdicke siehe das Tool „Mindestdämmdicke von Rohrleitungen“. Für die genaue Berechnung gilt VDI 2055 Blatt 1 bzw. DIN EN ISO 12241."
 }

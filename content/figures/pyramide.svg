@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230">
+  <defs>
+    <marker id="pyramide-dim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path class="dim-head" d="M0 0L10 5L0 10z"/>
+    </marker>
+  </defs>
+  <!-- Pyramide in Schrägansicht: rechteckige Grundfläche l × b, Spitze über der Mitte -->
+  <path class="area" d="M40 190H200L260 145L150 30Z"/>
+  <path class="line" d="M40 190H200L260 145M150 30L40 190M150 30L200 190M150 30L260 145"/>
+  <!-- verdeckte Kanten -->
+  <path class="thin dash" d="M40 190L100 145H260M100 145L150 30"/>
+  <!-- Mittellinie: Spitze über der Mitte der Grundfläche -->
+  <line class="dim dash-dot" x1="150" y1="22" x2="150" y2="176"/>
+  <text class="sym" x="138" y="138" text-anchor="middle">V</text>
+  <!-- Höhe h: außen bemaßt -->
+  <line class="dim" x1="155" y1="30" x2="296" y2="30"/>
+  <line class="dim" x1="156" y1="167.5" x2="296" y2="167.5"/>
+  <line class="dim" x1="290" y1="31" x2="290" y2="166.5" marker-start="url(#pyramide-dim)" marker-end="url(#pyramide-dim)"/>
+  <text class="sym" x="274" y="104">h</text>
+  <!-- Länge l -->
+  <line class="dim" x1="40" y1="195" x2="40" y2="222"/>
+  <line class="dim" x1="200" y1="195" x2="200" y2="222"/>
+  <line class="dim" x1="41" y1="216" x2="199" y2="216" marker-start="url(#pyramide-dim)" marker-end="url(#pyramide-dim)"/>
+  <text class="sym" x="116" y="210">l</text>
+  <!-- Breite b entlang der schrägen Kante -->
+  <line class="dim" x1="208" y1="196" x2="268" y2="151" marker-start="url(#pyramide-dim)" marker-end="url(#pyramide-dim)"/>
+  <text class="sym" x="244" y="190">b</text>
+</svg>

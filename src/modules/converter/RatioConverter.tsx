@@ -1,4 +1,5 @@
-import { useId } from 'react'
+import { useId, type ReactNode } from 'react'
+import { aligned, withStacked } from './StackedFraction'
 import { useSessionState } from '../../lib/sessionState'
 import { formatSignificant } from '../../lib/number'
 import { useSettings } from '../../settings/settings'
@@ -20,11 +21,11 @@ export function formatFraction(value: number): string {
   return formatFractionParts(numerator, denominator, exact)
 }
 
-function formatAs(value: number, form: RatioForm): string {
-  if (form === 'fraction') return formatFraction(value)
+function formatAs(value: number, form: RatioForm): ReactNode {
+  if (form === 'fraction') return withStacked(formatFraction(value), toFraction(value))
   const symbol = RATIO_SYMBOLS[form]
   const number = formatSignificant(value * RATIO_SCALE[form])
-  return symbol ? `${number} ${symbol}` : number
+  return aligned(symbol ? `${number} ${symbol}` : number)
 }
 
 interface RatioConverterProps {

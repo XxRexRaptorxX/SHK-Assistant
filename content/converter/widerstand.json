@@ -11,20 +11,24 @@
   "description": "",
   "kind": "units",
   "units": [
+    "uohm",
     "mohm",
     "ohm",
     "kohm",
     "Mohm"
   ],
   "rare": [
+    "uohm",
     "Mohm"
   ],
   "names": {
+    "uohm": "Mikroohm",
     "mohm": "Milliohm",
     "ohm": "Ohm",
     "kohm": "Kiloohm",
     "Mohm": "Megaohm"
   },
   "from": "ohm",
-  "to": "kohm"
+  "to": "kohm",
+  "converters": ["converter.leitwert"]
 }

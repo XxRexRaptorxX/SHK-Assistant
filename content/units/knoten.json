@@ -1,0 +1,26 @@
+{
+  "id": "unit.knoten",
+  "visibility": "public",
+  "status": "verified",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-10",
+  "source": "Wikipedia „Knoten (Einheit)“, https://de.wikipedia.org/wiki/Knoten_(Einheit) – 1 kn = 1 Seemeile pro Stunde = 1,852 km/h, 1 Seemeile = exakt 1852 m. Abgerufen am 10.12.2026.",
+  "symbol": "Knoten",
+  "name": "Knoten",
+  "label": "kn",
+  "definition": "1.852 km/h",
+  "aliases": [],
+  "offerInFormulas": false,
+  "examples": [
+    {
+      "value": "1 Knoten",
+      "expected": "1852 m/h",
+      "tolerance": 0.001
+    },
+    {
+      "value": "10 Knoten",
+      "expected": "5.1444 m/s",
+      "tolerance": 0.001
+    }
+  ]
+}

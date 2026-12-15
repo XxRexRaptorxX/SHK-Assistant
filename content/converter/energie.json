@@ -13,6 +13,7 @@
     "J",
     "kJ",
     "kcal",
+    "BTU",
     "MJ",
     "Wh",
     "kWh",
@@ -20,12 +21,14 @@
   ],
   "rare": [
     "MJ",
-    "MWh"
+    "MWh",
+    "BTU"
   ],
   "names": {
     "J": "Joule",
     "kJ": "Kilojoule",
     "kcal": "Kilokalorie",
+    "BTU": "British Thermal Unit",
     "MJ": "Megajoule",
     "Wh": "Wattstunde",
     "kWh": "Kilowattstunde",

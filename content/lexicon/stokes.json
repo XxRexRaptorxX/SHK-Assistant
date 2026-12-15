@@ -1,0 +1,24 @@
+{
+  "id": "lexicon.stokes",
+  "visibility": "public",
+  "status": "verified",
+  "source": "Eigene Kurzbeschreibung; Umrechnung aus dem Umrechner „Kinematische Viskosität“; Wikipedia „Stokes (Einheit)“, https://de.wikipedia.org/wiki/Stokes_(Einheit)",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-10",
+  "term": "Stokes",
+  "synonyms": [
+    "St"
+  ],
+  "categories": [
+    "einheiten"
+  ],
+  "tags": ["allgemein"],
+  "definition": "**Stokes** (St) ist eine ältere Einheit für die kinematische Viskosität aus dem CGS-System. 1 St = 1 cm²/s = 0,0001 m²/s.",
+  "related": [
+    "lexicon.centistokes",
+    "lexicon.viskositaet"
+  ],
+  "converters": [
+    "converter.viskositaet-kinematisch"
+  ]
+}

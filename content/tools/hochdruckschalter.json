@@ -32,7 +32,7 @@
     "Kälteanlage"
   ],
   "related": ["tool.kaeltemittel-dampfdruck", "tool.waermepumpe-bivalenzpunkt"],
-  "closingNote": "Die Faktoren stammen aus den Beispielen eines Herstellermerkblatts, das sich auf die EN 378 beruft, nicht aus dem Normtext. Maßgeblich sind die EN 378-2 und die Vorgaben des Geräte- bzw. Anlagenherstellers; weichen dessen Einstellwerte ab, gelten sie.",
+  "closingNote": "Die Faktoren stammen aus den Beispielen eines Herstellermerkblatts, das sich auf die EN 378 beruft, nicht aus dem Normtext. Maßgeblich sind die EN 378-2 und die Vorgaben des Geräte- bzw. Anlagenherstellers. Weichen dessen Einstellwerte ab, gelten sie.",
   "sources": [
     {
       "key": "copeland",
@@ -65,7 +65,7 @@
         },
         {
           "title": "Wo gilt PS?",
-          "text": "Der Hersteller legt PS für eine bestimmte Stelle fest: den Anschluss der Sicherheitseinrichtung oder die höchste Stelle des Geräts; passt beides nicht, eine andere angegebene Stelle.",
+          "text": "Der Hersteller legt PS für eine bestimmte Stelle fest: den Anschluss der Sicherheitseinrichtung oder die höchste Stelle des Geräts. Passt beides nicht, eine andere angegebene Stelle.",
           "ref": { "source": "prodsv", "where": "§ 2 Nr. 8" }
         },
         {
@@ -110,7 +110,7 @@
   "defaultSetup": "switchOnly",
   "tripWindow": {
     "lowerFactor": 0.92,
-    "text": "Der Schalter darf innerhalb eines Fensters abschalten, das am Einstellwert endet (+0 %). In den Beispielen der Quelle beginnt es bei 92 % des Einstellwerts (41,4 bar bei 45 bar, 37,3 bar bei 40,5 bar); der Faktor ist daraus abgeleitet. Engere Toleranzen erlauben einen Betrieb näher an PS.",
+    "text": "Der Schalter darf innerhalb eines Fensters abschalten, das am Einstellwert endet (+0 %). In den Beispielen der Quelle beginnt es bei 92 % des Einstellwerts (41,4 bar bei 45 bar, 37,3 bar bei 40,5 bar). Der Faktor ist daraus abgeleitet. Engere Toleranzen erlauben einen Betrieb näher an PS.",
     "ref": { "source": "copeland", "where": "Seite 1 und 2, Tabellen der Beispiele 1 bis 3" }
   },
   "factoryTest": {

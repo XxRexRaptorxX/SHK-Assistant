@@ -1,0 +1,27 @@
+{
+  "id": "lexicon.british-thermal-unit-pro-stunde",
+  "visibility": "public",
+  "status": "draft",
+  "source": "Eigene Kurzbeschreibung; Umrechnung berechnet aus dem Umrechner „Leistung“; Wikipedia „British thermal unit“, Abschnitt Wärmepumpen, https://de.wikipedia.org/wiki/British_thermal_unit",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "term": "British Thermal Unit pro Stunde",
+  "synonyms": [
+    "BTU/h",
+    "Btu/h",
+    "BTU per hour"
+  ],
+  "categories": [
+    "einheiten"
+  ],
+  "tags": ["klima", "kaelte"],
+  "definition": "**British Thermal Unit pro Stunde** (BTU/h) ist eine angloamerikanische Einheit für die Leistung. 1.000 BTU/h sind rund 293 W.\n\nImportierte Klimaanlagen und Wärmepumpen geben die Kühlleistung oft in BTU/h an.",
+  "related": [
+    "lexicon.watt",
+    "lexicon.kilokalorie-pro-stunde",
+    "lexicon.british-thermal-unit"
+  ],
+  "converters": [
+    "converter.leistung"
+  ]
+}

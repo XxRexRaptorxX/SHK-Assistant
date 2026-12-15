@@ -11,7 +11,7 @@
     "Vitoladens 300-W Typ VP3C, 12,9/19,3 kW und 16,1/23,5 kW"
   ],
   "controller": "Eingebaute Regelung des Geräts (2-stellige Störungscodes)",
-  "validity": "Serviceanleitung 5681 852, Ausgabe 7/2012; gültig für Herstell-Nr. 7438372 und 7438373. Die Datei stammt aus der Viessmann-Community.",
+  "validity": "Serviceanleitung 5681 852, Ausgabe 7/2012. Gültig für Herstell-Nr. 7438372 und 7438373. Die Datei stammt aus der Viessmann-Community.",
   "documents": [
     {
       "title": "Serviceanleitung für die Fachkraft Vitoladens 300-W Typ VP3C",
@@ -765,11 +765,11 @@
       "causes": [
         {
           "text": "Kesselcodierstecker fehlt (zusätzlich wird b7 angezeigt)",
-          "remedy": "Kesselcodierstecker einstecken, Entriegelungstaste R betätigen; bleibt die Störung: Regelung tauschen"
+          "remedy": "Kesselcodierstecker einstecken, Entriegelungstaste R betätigen. Bleibt die Störung: Regelung tauschen"
         },
         {
           "text": "Fehler im Feuerungsautomaten",
-          "remedy": "Entriegelungstaste R betätigen; bleibt die Störung: Regelung tauschen"
+          "remedy": "Entriegelungstaste R betätigen. Bleibt die Störung: Regelung tauschen"
         }
       ],
       "remedies": [],

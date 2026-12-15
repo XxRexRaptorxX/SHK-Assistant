@@ -8,7 +8,7 @@
   "kind": "cables",
   "title": "Kabelarten",
   "summary": "Zeigt passende Kabelarten je Komponente oder Einbausituation.",
-  "description": "Oben umschalten und wählen: eine Komponente, z. B. Fühler, Außengerät, Steckdose, Pumpe oder PV, oder eine Einbausituation, z. B. Aufputz, Unterputz, innen oder außen. Das Tool zeigt die Kabelarten, die in den Quellen dafür genannt sind, mit ihren Eigenschaften. „Vorgeschrieben“ steht nur, wo eine Quelle es konkret verlangt, und gilt dann für das dort genannte Gerät. Maßgeblich sind immer die Anleitung des Geräts, die gültigen Normen und die Elektrofachkraft; Querschnitt und Absicherung ermittelt das Tool nicht.",
+  "description": "Oben umschalten und wählen: eine Komponente, z. B. Fühler, Außengerät, Steckdose, Pumpe oder PV, oder eine Einbausituation, z. B. Aufputz, Unterputz, innen oder außen. Das Tool zeigt die Kabelarten, die in den Quellen dafür genannt sind, mit ihren Eigenschaften. „Vorgeschrieben“ steht nur, wo eine Quelle es konkret verlangt, und gilt dann für das dort genannte Gerät. Maßgeblich sind immer die Anleitung des Geräts, die gültigen Normen und die Elektrofachkraft. Querschnitt und Absicherung ermittelt das Tool nicht.",
   "category": "Montage",
   "subcategory": "Elektro",
   "tags": ["strom"],
@@ -87,7 +87,7 @@
       "standard": "EN 50525-2-21, IEC 60245-4",
       "voltage": "300/500 V",
       "temperature": "−25 bis +60 °C",
-      "use": "Geräte in Haushalt, Küche und Büro, leichte Werkzeuge; trockene und feuchte Innenräume.",
+      "use": "Geräte in Haushalt, Küche und Büro, leichte Werkzeuge. Trockene und feuchte Innenräume.",
       "properties": {
         "outdoor": { "value": "conditional", "note": "nur eingeschränkt" },
         "flexible": { "value": "yes" },
@@ -104,7 +104,7 @@
       "standard": "VDE 0285-525-2-11",
       "voltage": "300/500 V",
       "temperature": "maximal 60 °C Leitertemperatur, fest verlegt bis 50 °C außen",
-      "use": "Mittlere Beanspruchung in Haushalt, Küche und Büro; Hausgeräte auch in feuchten Räumen.",
+      "use": "Mittlere Beanspruchung in Haushalt, Küche und Büro. Hausgeräte auch in feuchten Räumen.",
       "limits": "Nicht dauerhaft im Freien. Kein Kontakt mit heißen Teilen, keine Wärmestrahlung.",
       "properties": {
         "outdoor": { "value": "no" },
@@ -156,7 +156,7 @@
       "standard": "",
       "voltage": "300 V Betriebsspannung",
       "temperature": "−30 bis +80 °C, ruhend",
-      "use": "Daten und Signale, auch als Anschluss an Schaltschränke und Sensoren; laut Lapp (Bauart JE-LiYCY) fest auf und unter Putz in trockenen und feuchten Räumen.",
+      "use": "Daten und Signale, auch als Anschluss an Schaltschränke und Sensoren. Laut Lapp (Bauart JE-LiYCY) fest auf und unter Putz in trockenen und feuchten Räumen.",
       "limits": "",
       "properties": {
         "flexible": { "value": "yes" },
@@ -172,7 +172,7 @@
       "standard": "",
       "voltage": "300 V",
       "temperature": "verlegt −30 bis +70 °C, beim Verlegen −5 bis +50 °C",
-      "use": "Telefon-, Mess- und Signalübertragung; trockene und feuchte Räume, in und unter Putz, fest verlegt auch an Außenwänden.",
+      "use": "Telefon-, Mess- und Signalübertragung. Trockene und feuchte Räume, in und unter Putz, fest verlegt auch an Außenwänden.",
       "limits": "Nicht für Starkstromanwendungen. Im Freien nur fest verlegt und vor Sonne geschützt.",
       "properties": {
         "uv": { "value": "no" },
@@ -210,7 +210,7 @@
         {
           "cable": "liycy",
           "level": "suitable",
-          "note": "Für trockene und feuchte Räume; zum Freien nennen die Quellen nichts.",
+          "note": "Für trockene und feuchte Räume. Zum Freien nennen die Quellen nichts.",
           "source": "Lynxeo, Datenblatt LiYCY (Anschluss von Sensoren)"
         },
         {
@@ -266,7 +266,7 @@
         {
           "cable": "sihf",
           "level": "suitable",
-          "note": "Für die heiße Anschlussstelle; Lapp nennt Heizelemente als Einsatzgebiet.",
+          "note": "Für die heiße Anschlussstelle. Lapp nennt Heizelemente als Einsatzgebiet.",
           "source": "Lapp, ÖLFLEX HEAT 180 SiHF"
         },
         {
@@ -355,7 +355,7 @@
         {
           "cable": "nymJ",
           "level": "suitable",
-          "note": "Im Gebäude; im Freien nur vor direkter Sonne geschützt.",
+          "note": "Im Gebäude. Im Freien nur vor direkter Sonne geschützt.",
           "source": "eigene Zuordnung aus den Verwendungsangaben, HELUKABEL NYM-J/-O"
         },
         {
@@ -534,7 +534,7 @@
         {
           "cable": "nymJ",
           "level": "avoid",
-          "note": "Nicht für die Verlegung in Erde; Beleg bisher nur eine Händlerangabe.",
+          "note": "Nicht für die Verlegung in Erde. Beleg bisher nur eine Händlerangabe.",
           "source": "elektrikshop.de, NYM-J 3x2,5"
         },
         {
@@ -572,7 +572,7 @@
         {
           "cable": "h05vvF",
           "level": "suitable",
-          "note": "Für Geräteanschlüsse in Haushalt, Küche und Büro; heiße Teile nicht berühren.",
+          "note": "Für Geräteanschlüsse in Haushalt, Küche und Büro. Heiße Teile nicht berühren.",
           "source": "Faber Kabel, Datenblatt H05VV-F"
         },
         {

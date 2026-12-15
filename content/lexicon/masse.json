@@ -21,5 +21,9 @@
   ],
   "converters": [
     "converter.gewicht"
+  ],
+  "formulas": [
+    "formula.thermodynamik.mischtemperatur-masse-kalt",
+    "formula.thermodynamik.mischtemperatur-masse-warm"
   ]
 }

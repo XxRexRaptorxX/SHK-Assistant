@@ -6,10 +6,10 @@
   "verifiedBy": "AI",
   "verifiedAt": "2026-11-03",
   "title": "Wärmeleitung durch eine ebene Wand",
-  "description": "Berechnet den Wärmestrom durch eine ebene Schicht aus Wärmeleitfähigkeit, Fläche, Temperaturdifferenz der beiden Oberflächen und Dicke.\n\n**Wichtig:** Die Wärmeübergänge an den Oberflächen sind nicht enthalten; für innen und außen gegebene Lufttemperaturen den U-Wert verwenden.\n\n**Praxis:** Wärmestrom durch Dämmschichten, Wände oder Wärmetauscherwände bei bekannten Oberflächentemperaturen.",
+  "description": "Berechnet den Wärmestrom durch eine ebene Schicht aus Wärmeleitfähigkeit, Fläche, Temperaturdifferenz der beiden Oberflächen und Dicke.\n\n**Wichtig:** Die Wärmeübergänge an den Oberflächen sind nicht enthalten. Für innen und außen gegebene Lufttemperaturen den U-Wert verwenden.\n\n**Praxis:** Wärmestrom durch Dämmschichten, Wände oder Wärmetauscherwände bei bekannten Oberflächentemperaturen.",
   "explanation": {
     "working": "Wärme fließt durch einen festen Stoff vom warmen zum kalten Ende (Wärmeleitung nach Fourier). Wie viel fließt, hängt ab von:\n– dem Werkstoff (Wärmeleitfähigkeit λ),\n– der Fläche A: mehr Fläche, mehr Wärme,\n– dem Temperaturunterschied der beiden Oberflächen ΔT: er treibt den Wärmestrom an,\n– der Dicke d: längerer Weg, weniger Wärme.\n\n1. λ · A · ΔT berechnen.\n2. Durch die Dicke teilen: Φ = λ · A · ΔT / d (W/(m·K) · m² · K / m = W).\n\nDoppelte Dicke halbiert den Wärmestrom.",
-    "meaning": "Φ ist der Wärmestrom (die Leistung), der dauerhaft durch die Schicht fließt, solange die Oberflächentemperaturen gleich bleiben. Weil Oberflächentemperaturen eingesetzt werden, sind die Übergänge an die Luft nicht enthalten; für Lufttemperaturen den U-Wert verwenden."
+    "meaning": "Φ ist der Wärmestrom (die Leistung), der dauerhaft durch die Schicht fließt, solange die Oberflächentemperaturen gleich bleiben. Weil Oberflächentemperaturen eingesetzt werden, sind die Übergänge an die Luft nicht enthalten. Für Lufttemperaturen den U-Wert verwenden."
   },
   "category": "Thermodynamik",
   "subcategory": "Wärmedurchgang durch Bauteile",

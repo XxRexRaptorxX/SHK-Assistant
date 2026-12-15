@@ -17,6 +17,9 @@ const NOT_USEFUL_IN_FORMULAS: ReadonlySet<string> = new Set([
   'mg', 'dt', 'oz', 'lbm',
   'ms',
   'uV', 'MV', 'uA', 'kA',
+  'lbf s/ft^2', 'ft^2/s',
+  // BTU und BTU/h sind wie kcal nur Wärme, nicht automatisch bei elektrischer Energie und Leistung
+  'BTU', 'BTU/h',
 ])
 
 function usesRestrictedUnit(unit: string): boolean {

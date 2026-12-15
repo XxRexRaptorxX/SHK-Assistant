@@ -7,7 +7,7 @@
   "verifiedAt": "",
   "title": "Energieträger",
   "category": "Thermodynamik",
-  "description": "Rechnet Mengen verschiedener Energieträger über ihren Energieinhalt (Heizwert Hi) ineinander um, z. B. Liter Heizöl in Kubikmeter Erdgas, kWh Strom oder kWh. Erdgas wird nach Brennwert abgerechnet; die kWh auf der Gasrechnung sind deshalb eine eigene Größe.\n\nVerglichen wird nur der Energieinhalt. Wie viel davon als Wärme im Raum ankommt, hängt vom Nutzungsgrad der Heizung ab; eine Wärmepumpe macht aus 1 kWh Strom ein Mehrfaches an Wärme. Für Nutzwärme und Kosten den Heizkosten-Vergleich nutzen.",
+  "description": "Rechnet Mengen verschiedener Energieträger über ihren Energieinhalt (Heizwert Hi) ineinander um, z. B. Liter Heizöl in Kubikmeter Erdgas, kWh Strom oder kWh. Erdgas wird nach Brennwert abgerechnet. Die kWh auf der Gasrechnung sind deshalb eine eigene Größe.\n\nVerglichen wird nur der Energieinhalt. Wie viel davon als Wärme im Raum ankommt, hängt vom Nutzungsgrad der Heizung ab. Eine Wärmepumpe macht aus 1 kWh Strom ein Mehrfaches an Wärme. Für Nutzwärme und Kosten den Heizkosten-Vergleich nutzen.",
   "kind": "factors",
   "approximate": true,
   "base": "kwh",

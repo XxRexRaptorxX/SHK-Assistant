@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef, useState, type FormEvent, type ReactNode } from 'react'
+import { OptionalTag } from '../../components/OptionalTag'
 import { dangerButton, primaryButton, secondaryButton } from '../../components/buttons'
 import { ClockIcon, LocationIcon, PencilIcon, TrashIcon, WarningIcon } from '../../components/icons'
 import { SuggestInput } from '../../components/SuggestInput'
@@ -312,8 +313,9 @@ function SettingsPanel() {
 function NoteField({ id, value, onChange }: { id: string; value: string; onChange: (value: string) => void }) {
   return (
     <>
-      <label htmlFor={id} className="mt-3 block font-semibold">
-        Notiz <span className="font-normal text-muted">(optional)</span>
+      <label htmlFor={id} className="mt-3 flex items-baseline font-semibold">
+        Notiz
+        <OptionalTag />
       </label>
       <textarea
         id={id}

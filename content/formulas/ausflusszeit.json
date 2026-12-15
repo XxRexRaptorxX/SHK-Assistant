@@ -8,7 +8,7 @@
   "title": "Ausflusszeit",
   "description": "Berechnet die Zeit, die ein Volumen bei gleichbleibendem Volumenstrom zum Durchfließen braucht, aus Volumen und Volumenstrom.\n\n**Praxis:** Füll- und Entleerzeiten von Speichern, Pufferspeichern oder Anlagen abschätzen, z. B. beim Befüllen über einen Schlauch.",
   "explanation": {
-    "working": "Der Volumenstrom gibt an, wie viel Volumen pro Zeiteinheit fließt. Wie oft dieser Anteil in das Gesamtvolumen passt, ist die benötigte Zeit:\n\n1. Volumen und Volumenstrom in zueinander passenden Einheiten nehmen (z. B. m³ und m³/s; die App rechnet gewählte Einheiten selbst um).\n2. Teilen: t = V / V̇ (m³ / (m³/s) = s).\n\nZur Vorstellung: 200 Liter bei 20 Litern pro Minute dauern 10 Minuten.",
+    "working": "Der Volumenstrom gibt an, wie viel Volumen pro Zeiteinheit fließt. Wie oft dieser Anteil in das Gesamtvolumen passt, ist die benötigte Zeit:\n\n1. Volumen und Volumenstrom in zueinander passenden Einheiten nehmen (z. B. m³ und m³/s, die App rechnet gewählte Einheiten selbst um).\n2. Teilen: t = V / V̇ (m³ / (m³/s) = s).\n\nZur Vorstellung: 200 Liter bei 20 Litern pro Minute dauern 10 Minuten.",
     "meaning": "t ist die Zeit, die das Befüllen, Entleeren oder Durchströmen bei gleichbleibendem Volumenstrom dauert. Sinkt der Volumenstrom dabei (z. B. beim Entleeren über die Schwerkraft), dauert es länger."
   },
   "category": "Hydraulik",

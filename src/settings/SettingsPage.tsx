@@ -2,17 +2,32 @@ import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { primaryButton, secondaryButton } from '../components/buttons'
 import { VisibilitySettings } from '../hidden/VisibilitySettings'
-import { KofiIcon, MailIcon, MoonIcon, SunIcon, SystemThemeIcon } from '../components/icons'
+import {
+  EyeOffIcon,
+  FormulaIcon,
+  FractionIcon,
+  KofiIcon,
+  LabelIcon,
+  LinearIcon,
+  MailIcon,
+  MoonIcon,
+  SunIcon,
+  SystemThemeIcon,
+  ToolsIcon,
+  WorkingIcon,
+  type IconProps,
+} from '../components/icons'
 import { content } from '../content'
 import { currentBugReportUrl } from '../feedback/bugReport'
 import { requestMotionPermission } from '../feedback/shake'
 import { isInternalEdition } from '../config/edition'
 import { CONTACT_EMAIL, KOFI_URL } from '../config/links'
+import { FRACTION_STYLES, type FractionStyle } from '../lib/fractions'
 import { usePageTitle } from '../lib/usePageTitle'
 import { THEME_LABELS, THEME_PREFERENCES, type ThemePreference } from '../theme/theme'
 import { useTheme } from '../theme/useTheme'
-import { promptInstall, useInstallState, type Platform } from './install'
-import { currentPlatform, INSTALL_GUIDES, InstallGuide } from './InstallGuide'
+import { promptInstall, useInstallState, type GuideId } from './install'
+import { currentGuide, INSTALL_GUIDES, InstallGuide, InstallGuideTitle } from './InstallGuide'
 import { updateSettings, useSettings } from './settings'
 import { CompanyLogoLink } from '../components/CompanyLogo'
 import { pageTitle } from '../components/headings'
@@ -30,10 +45,42 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
   )
 }
 
-/** Großer Schalter (an/aus), mit Handschuhen bedienbar */
-export function Switch({ label, description, checked, onChange }: {
+/** Gruppe zusammengehöriger Einstellungen: kleine Überschrift, darunter eine Karte mit Trennlinien */
+function SettingsGroup({ title, children }: { title: string; children: ReactNode }) {
+  return (
+    <div className="mt-6 first:mt-0">
+      <h3 className="mb-2 px-1 text-sm font-bold tracking-wider text-ink uppercase drop-shadow-md">{title}</h3>
+      <div className={listCard}>{children}</div>
+    </div>
+  )
+}
+
+/** Icon in einer runden Kachel vor einer Einstellung */
+function SettingIcon({ icon: Icon }: { icon: (props: IconProps) => ReactNode }) {
+  return (
+    <span aria-hidden="true" className="flex size-11 shrink-0 items-center justify-center self-start rounded-xl bg-accent/15 text-accent">
+      <Icon className="size-6" />
+    </span>
+  )
+}
+
+/** Kleine Marke mit dem Standardwert, damit er nicht im Erklärtext untergeht */
+function DefaultHint({ children }: { children: ReactNode }) {
+  return (
+    <span className="mt-2 inline-block rounded-full bg-raised px-2.5 py-0.5 text-sm font-semibold text-muted">
+      Standard: {children}
+    </span>
+  )
+}
+
+/** Großer Schalter (an/aus), mit Handschuhen bedienbar. Mit `icon` als Zeile in einer SettingsGroup. */
+export function Switch({ label, description, defaultValue, icon, checked, onChange }: {
   label: string
   description?: string
+  /** Standardwert, klein unter der Beschreibung */
+  defaultValue?: string
+  /** Zeile in einer SettingsGroup statt eigener Karte */
+  icon?: (props: IconProps) => ReactNode
   checked: boolean
   onChange: (checked: boolean) => void
 }) {
@@ -44,11 +91,15 @@ export function Switch({ label, description, checked, onChange }: {
       aria-checked={checked}
       aria-label={label}
       onClick={() => onChange(!checked)}
-      className="flex w-full items-center justify-between gap-4 rounded-2xl border border-edge bg-surface p-4 text-left"
+      className={`flex w-full items-center gap-4 text-left ${
+        icon ? 'min-h-20 px-4 py-4 transition-colors active:bg-raised' : 'justify-between rounded-2xl border border-edge bg-surface p-4'
+      }`}
     >
-      <span>
+      {icon && <SettingIcon icon={icon} />}
+      <span className="min-w-0 flex-1">
         <span className="block font-semibold">{label}</span>
         {description && <span className="mt-1 block text-base text-muted">{description}</span>}
+        {defaultValue && <DefaultHint>{defaultValue}</DefaultHint>}
       </span>
       <span
         aria-hidden="true"
@@ -94,10 +145,117 @@ function ThemeChoice({ value, onChange }: { value: ThemePreference; onChange: (v
   )
 }
 
+interface ChoiceOption<T extends string> {
+  value: T
+  /** Großes Beispiel über der Beschriftung */
+  example: ReactNode
+  label: string
+}
+
+/** Einstellung mit zwei oder mehr Schreibweisen: Icon, Titel und Erklärung, darunter große Auswahlfelder */
+function ChoiceSetting<T extends string>({ icon, title, description, defaultValue, options, value, onChange, keepFractions }: {
+  icon: (props: IconProps) => ReactNode
+  title: string
+  description: string
+  defaultValue: string
+  options: ChoiceOption<T>[]
+  value: T
+  onChange: (value: T) => void
+  /** Bereich nicht umschreiben, damit alle Beispiele sichtbar bleiben */
+  keepFractions?: boolean
+}) {
+  return (
+    <div data-keep-fractions={keepFractions || undefined} className="px-4 py-4">
+      <div className="flex items-center gap-4">
+        <SettingIcon icon={icon} />
+        <span className="min-w-0 flex-1">
+          <span className="block font-semibold">{title}</span>
+          <span className="mt-1 block text-base text-muted">{description}</span>
+        </span>
+      </div>
+      <div
+        role="radiogroup"
+        aria-label={title}
+        className="mt-3 grid grid-cols-2 gap-1 rounded-2xl border border-edge bg-page/80 p-1"
+      >
+        {options.map((option) => {
+          const selected = option.value === value
+          return (
+            <button
+              key={option.value}
+              type="button"
+              role="radio"
+              aria-checked={selected}
+              onClick={() => onChange(option.value)}
+              className={`flex min-h-16 flex-col items-center justify-center rounded-xl font-semibold transition-colors ${
+                selected ? 'bg-accent text-accent-ink shadow-md' : 'text-muted'
+              }`}
+            >
+              <span className="flex h-9 items-center text-2xl leading-tight">{option.example}</span>
+              {option.label}
+            </button>
+          )
+        })}
+      </div>
+      <DefaultHint>{defaultValue}</DefaultHint>
+    </div>
+  )
+}
+
+const FRACTION_OPTIONS: Record<FractionStyle, { example: string; label: string }> = {
+  unicode: { example: '1 ½″', label: 'Bruchzeichen' },
+  ascii: { example: '1 1/2″', label: 'Schrägstrich' },
+}
+
+/** Schreibweise von Brüchen in Maßen und Anteilen */
+function FractionChoice({ value, onChange }: { value: FractionStyle; onChange: (value: FractionStyle) => void }) {
+  return (
+    <ChoiceSetting
+      keepFractions
+      icon={FractionIcon}
+      title="Bruchdarstellung"
+      description="Gilt in der ganzen App für Maße und Anteile."
+      defaultValue="Bruchzeichen"
+      options={FRACTION_STYLES.map((option) => ({ value: option, ...FRACTION_OPTIONS[option] }))}
+      value={value}
+      onChange={onChange}
+    />
+  )
+}
+
+/** Kleiner gestapelter Bruch a über b als Beispiel */
+function StackedExample() {
+  return (
+    <span aria-hidden="true" className="inline-flex flex-col items-center text-base leading-none">
+      <span>a</span>
+      <span className="my-0.5 h-0.5 w-5 rounded-full bg-current" />
+      <span>b</span>
+    </span>
+  )
+}
+
+/** Schreibweise von Formeln: als Bruch oder in einer Zeile */
+function FormulaStyleChoice({ linear, onChange }: { linear: boolean; onChange: (linear: boolean) => void }) {
+  return (
+    <ChoiceSetting
+      icon={LinearIcon}
+      title="Formeldarstellung"
+      description="Gilt für alle Formeln. Umschalten geht auch direkt in der Formelzeile."
+      defaultValue="Bruch"
+      options={[
+        { value: 'fraction', example: <StackedExample />, label: 'Bruch' },
+        { value: 'linear', example: 'a / b', label: 'Einzeilig' },
+      ]}
+      value={linear ? 'linear' : 'fraction'}
+      onChange={(style) => onChange(style === 'linear')}
+    />
+  )
+}
+
 function InstallSection() {
   const { installed, canPrompt } = useInstallState()
-  const platform = currentPlatform()
-  const others = (Object.keys(INSTALL_GUIDES) as Platform[]).filter((p) => p !== platform)
+  const guide = currentGuide()
+  const others = (Object.keys(INSTALL_GUIDES) as GuideId[]).filter((other) => other !== guide)
 
   if (installed) {
     return <p className="font-semibold">✓ Die App ist auf diesem Gerät installiert und funktioniert auch ohne Internet.</p>
@@ -113,14 +271,14 @@ function InstallSection() {
           App installieren
         </button>
       )}
-      <h3 className="mt-4 font-semibold">{INSTALL_GUIDES[platform].title}</h3>
-      <InstallGuide platform={platform} />
+      <InstallGuideTitle guide={guide} className="mt-4" />
+      <InstallGuide guide={guide} />
       <details className="mt-4">
-        <summary className="min-h-12 cursor-pointer py-3 font-semibold">Anleitung für andere Geräte</summary>
-        {others.map((p) => (
-          <div key={p} className="mt-2">
-            <h3 className="font-semibold">{INSTALL_GUIDES[p].title}</h3>
-            <InstallGuide platform={p} />
+        <summary className="min-h-12 cursor-pointer py-3 font-semibold">Anleitung für andere Geräte und Browser</summary>
+        {others.map((other) => (
+          <div key={other} className="mt-2">
+            <InstallGuideTitle guide={other} className="mt-3" />
+            <InstallGuide guide={other} />
           </div>
         ))}
       </details>
@@ -195,7 +353,7 @@ function AboutSection() {
         <dt className="font-semibold">Version</dt>
         <dd>{__APP_VERSION__}</dd>
         <dt className="font-semibold">Ausgabe</dt>
-        <dd>{isInternalEdition ? 'Intern' : 'Öffentlich'}</dd>
+        <dd>{isInternalEdition ? 'Beta' : 'Öffentlich'}</dd>
         {counts.map(([label, count]) => (
           <div key={label} className="contents">
             <dt className="font-semibold">{label}</dt>
@@ -241,58 +399,68 @@ export function SettingsPage() {
           <InstallSection />
         </Section>
         <Section title="Grundeinstellungen">
-          <Switch
-            label="Unübliche Einheiten ausblenden"
-            description="Zeigt im Umrechner nur die gebräuchlichen Einheiten, z. B. ohne ft, psi oder µV. Standard: aus."
-            checked={settings.hideRareUnits}
-            onChange={(hideRareUnits) => updateSettings({ hideRareUnits })}
-          />
-          <div className="mt-3">
+          <SettingsGroup title="Schreibweise">
+            <FractionChoice
+              value={settings.fractionStyle}
+              onChange={(fractionStyle) => updateSettings({ fractionStyle })}
+            />
+            <FormulaStyleChoice
+              linear={settings.linearFormulas}
+              onChange={(linearFormulas) => updateSettings({ linearFormulas })}
+            />
+          </SettingsGroup>
+          <SettingsGroup title="Umrechner">
             <Switch
-              label="Einheiten ausgeschrieben anzeigen"
-              description="Zeigt im Umrechner hinter jeder Einheit grau den vollen Namen, z. B. „hl Hektoliter“. Standard: an."
+              icon={EyeOffIcon}
+              label="Unübliche Einheiten ausblenden"
+              description="Nur die gebräuchlichen Einheiten, z. B. ohne ft, psi oder µV."
+              defaultValue="aus"
+              checked={settings.hideRareUnits}
+              onChange={(hideRareUnits) => updateSettings({ hideRareUnits })}
+            />
+            <Switch
+              icon={LabelIcon}
+              label="Einheitennamen anzeigen"
+              description="Hinter jeder Einheit grau der volle Name, z. B. „hl Hektoliter“."
+              defaultValue="an"
               checked={settings.showUnitNames}
               onChange={(showUnitNames) => updateSettings({ showUnitNames })}
             />
-          </div>
-          <div className="mt-3">
+          </SettingsGroup>
+          <SettingsGroup title="Rechner">
             <Switch
-              label="Formeln linear schreiben"
-              description="Zeigt Formeln in einer Zeile mit „/“ statt als Bruch. Umschalten geht auch direkt in der Formelzeile. Standard: aus."
-              checked={settings.linearFormulas}
-              onChange={(linearFormulas) => updateSettings({ linearFormulas })}
-            />
-          </div>
-          <div className="mt-3">
-            <Switch
-              label="Rechenweg im Ergebnis zeigen"
-              description="Zeigt im Ergebnis eines Rechners die Formel mit den eingesetzten Zahlen. Umschalten geht auch direkt im Ergebnis. Standard: aus."
+              icon={WorkingIcon}
+              label="Rechenweg anzeigen"
+              description="Zeigt im Ergebnis die Formel mit den eingesetzten Zahlen."
+              defaultValue="aus"
               checked={settings.showWorking}
               onChange={(showWorking) => updateSettings({ showWorking })}
             />
-          </div>
-          <div className="mt-3">
+          </SettingsGroup>
+          <SettingsGroup title="Übersichten">
             <Switch
-              label="Kategorien der Formeln eingeklappt"
-              description="Zeigt in der Formelsammlung nur die Kategorien; antippen klappt eine auf, das Gerät merkt es sich. Umschalten gilt wieder für alle Kategorien. Beim Suchen und Filtern sind alle Treffer aufgeklappt. Standard: aus."
+              icon={FormulaIcon}
+              label="Formelkategorien einklappen"
+              description="Nur die Kategorien zeigen, antippen klappt eine auf und das Gerät merkt es sich. Umschalten gilt wieder für alle. Beim Suchen und Filtern ist alles aufgeklappt."
+              defaultValue="aus"
               checked={settings.collapseFormulaCategories}
               onChange={(collapseFormulaCategories) => {
                 updateSettings({ collapseFormulaCategories })
                 formulaGroups.resetCategories()
               }}
             />
-          </div>
-          <div className="mt-3">
             <Switch
-              label="Kategorien der Tools eingeklappt"
-              description="Wie bei den Formeln, für die Übersicht der Tools. Standard: aus."
+              icon={ToolsIcon}
+              label="Toolkategorien einklappen"
+              description="Wie bei den Formeln, für die Übersicht der Tools."
+              defaultValue="aus"
               checked={settings.collapseToolCategories}
               onChange={(collapseToolCategories) => {
                 updateSettings({ collapseToolCategories })
                 toolGroups.resetCategories()
               }}
             />
-          </div>
+          </SettingsGroup>
         </Section>
         <Section title="Modus und Ausblenden">
           <VisibilitySettings />

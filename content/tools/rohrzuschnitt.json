@@ -8,7 +8,7 @@
   "kind": "pipeCut",
   "title": "Rohrzuschnitt mit Z-Maßen",
   "summary": "Rechnet aus dem Mittenmaß zwischen zwei Fittings (Bogen, T-Stück) und den Z-Maßen des Herstellers die Länge, auf die das Rohr abgelängt wird.",
-  "description": "**Maße nachschlagen** zeigt zu Rohrsystem und Abmessung Z-Maß und Einschubtiefe (Baulänge − Z-Maß) der Bögen und T-Stücke, je nach Hersteller auch T-Stücke mit Gewindeabgang, Übergänge, Muffen, Reduzierungen, Verschraubungen, Wandscheiben und Überbögen. Ganz unten stehen alle Maße des gewählten Fittings mit Skizze. **Rohrlänge berechnen**: Anfangselement wählen (z. B. Mitte Bogen, Anschlag oder Vorderkante T-Stück), die gemessene Länge eingeben und das Endelement wählen. Wurde bis zur Wand gemessen, wird der Wandabstand abgezogen. Die Skizze passt sich an, die Legende darunter nennt die Werte.\n\nDas Z-Maß ist der Abstand von der Fittingmitte (Achse des anderen Anschlusses) bis zum Rohranschlag im Fitting. Rohrlänge = Maß − Wandabstand − Z-Maße; ab Fitting-Vorderkante kommt die Einschubtiefe (L − Z) dazu.",
+  "description": "**Maße nachschlagen** zeigt zu Rohrsystem und Abmessung Z-Maß und Einschubtiefe (Baulänge − Z-Maß) der Bögen und T-Stücke, je nach Hersteller auch T-Stücke mit Gewindeabgang, Übergänge, Muffen, Reduzierungen, Verschraubungen, Wandscheiben und Überbögen. Ganz unten stehen alle Maße des gewählten Fittings mit Skizze. **Rohrlänge berechnen**: Anfangselement wählen (z. B. Mitte Bogen, Anschlag oder Vorderkante T-Stück), die gemessene Länge eingeben und das Endelement wählen. Wurde bis zur Wand gemessen, wird der Wandabstand abgezogen. Die Skizze passt sich an, die Legende darunter nennt die Werte.\n\nDas Z-Maß ist der Abstand von der Fittingmitte (Achse des anderen Anschlusses) bis zum Rohranschlag im Fitting. Rohrlänge = Maß − Wandabstand − Z-Maße. Ab Fitting-Vorderkante kommt die Einschubtiefe (L − Z) dazu.",
   "category": "Montage",
   "subcategory": "Rohre und Dämmung",
   "tags": [
@@ -2312,7 +2312,7 @@
       "key": "viegaProfipress",
       "manufacturer": "Viega",
       "label": "Profipress",
-      "description": "Pressverbinder aus Kupfer, Rotguss oder Siliziumbronze für Kupferrohre. Die zylindrische Rohrführung schützt das Dichtelement, gepresst wird vor und hinter dem Dichtelement; ab d64,0 zusätzlich mit Edelstahl-Schneidring. Für Auf- und Unterputz, Steigleitungen und Etageninstallationen.",
+      "description": "Pressverbinder aus Kupfer, Rotguss oder Siliziumbronze für Kupferrohre. Die zylindrische Rohrführung schützt das Dichtelement, gepresst wird vor und hinter dem Dichtelement. Ab d64,0 zusätzlich mit Edelstahl-Schneidring. Für Auf- und Unterputz, Steigleitungen und Etageninstallationen.",
       "descriptionRef": {
         "source": "viegaSysProfipress",
         "where": "Systembeschreibung"
@@ -7947,7 +7947,7 @@
       "key": "viegaProfipressG",
       "manufacturer": "Viega",
       "label": "Profipress G",
-      "description": "Gasausführung von Profipress: Pressverbinder aus Kupfer, Rotguss oder Siliziumbronze für Kupferrohre, gelb gekennzeichnet (»Gas MOP 5 / GT1«). Zylindrische Rohrführung, Pressung vor und hinter dem Dichtelement; ab d64,0 mit Edelstahl-Schneidring.",
+      "description": "Gasausführung von Profipress: Pressverbinder aus Kupfer, Rotguss oder Siliziumbronze für Kupferrohre, gelb gekennzeichnet (»Gas MOP 5 / GT1«). Zylindrische Rohrführung, Pressung vor und hinter dem Dichtelement. Ab d64,0 mit Edelstahl-Schneidring.",
       "descriptionRef": {
         "source": "viegaSysProfipressG",
         "where": "Systembeschreibung"
@@ -11158,7 +11158,7 @@
       "key": "viegaSanpress",
       "manufacturer": "Viega",
       "label": "Sanpress",
-      "description": "Pressverbinder aus Rotguss bzw. Siliziumbronze für Edelstahlrohre 1.4401 und 1.4521, mit zylindrischer Rohrführung; ab d76,1 mit Edelstahl-Schneidring. Unverpresste Verbindungen werden beim Befüllen sichtbar undicht.",
+      "description": "Pressverbinder aus Rotguss bzw. Siliziumbronze für Edelstahlrohre 1.4401 und 1.4521, mit zylindrischer Rohrführung. Ab d76,1 mit Edelstahl-Schneidring. Unverpresste Verbindungen werden beim Befüllen sichtbar undicht.",
       "descriptionRef": {
         "source": "viegaSysSanpress",
         "where": "Systembeschreibung"
@@ -13623,7 +13623,7 @@
       "key": "viegaSanpressInox",
       "manufacturer": "Viega",
       "label": "Sanpress Inox",
-      "description": "Pressverbinder aus Edelstahl 1.4401 für Edelstahlrohre 1.4401 und 1.4521, mit zylindrischer Rohrführung; ab d64,0 mit Edelstahl-Schneidring. Für Auf- und Unterputz, Steigleitungen und Etageninstallationen.",
+      "description": "Pressverbinder aus Edelstahl 1.4401 für Edelstahlrohre 1.4401 und 1.4521, mit zylindrischer Rohrführung. Ab d64,0 mit Edelstahl-Schneidring. Für Auf- und Unterputz, Steigleitungen und Etageninstallationen.",
       "descriptionRef": {
         "source": "viegaSysSanpressInox",
         "where": "Systembeschreibung"
@@ -17835,7 +17835,7 @@
       "key": "viegaSanpressInoxG",
       "manufacturer": "Viega",
       "label": "Sanpress Inox G",
-      "description": "Gasausführung von Sanpress Inox: Edelstahl-Pressverbinder, gelb gekennzeichnet (»Gas MOP 5 / GT1«); ab d64,0 mit Edelstahl-Schneidring.",
+      "description": "Gasausführung von Sanpress Inox: Edelstahl-Pressverbinder, gelb gekennzeichnet (»Gas MOP 5 / GT1«). Ab d64,0 mit Edelstahl-Schneidring.",
       "descriptionRef": {
         "source": "viegaSysSanpressInoxG",
         "where": "Systembeschreibung"
@@ -18843,7 +18843,7 @@
       "key": "viegaTemponox",
       "manufacturer": "Viega",
       "label": "Temponox",
-      "description": "Pressverbinder aus Edelstahl 1.4301 mit Rohren aus Edelstahl 1.4520, braun gekennzeichnet und nicht für Trinkwasser zugelassen; ab d76,1 mit Edelstahl-Schneidring.",
+      "description": "Pressverbinder aus Edelstahl 1.4301 mit Rohren aus Edelstahl 1.4520, braun gekennzeichnet und nicht für Trinkwasser zugelassen. Ab d76,1 mit Edelstahl-Schneidring.",
       "descriptionRef": {
         "source": "viegaSysTemponox",
         "where": "Systembeschreibung"
@@ -20843,7 +20843,7 @@
       "key": "viegaPrestabo",
       "manufacturer": "Viega",
       "label": "Prestabo",
-      "description": "Pressverbinder und Systemrohre aus unlegiertem Stahl 1.0308, außen galvanisch verzinkt. Für Heizungs-, Solar- und Kühlanlagen; ab d64,0 mit Edelstahl-Schneidring.",
+      "description": "Pressverbinder und Systemrohre aus unlegiertem Stahl 1.0308, außen galvanisch verzinkt. Für Heizungs-, Solar- und Kühlanlagen. Ab d64,0 mit Edelstahl-Schneidring.",
       "descriptionRef": {
         "source": "viegaSysPrestabo",
         "where": "Systembeschreibung"
@@ -24207,7 +24207,7 @@
       "key": "viegaMegapress",
       "manufacturer": "Viega",
       "label": "Megapress",
-      "description": "Pressverbinder aus Stahl 1.0308 mit Zink-Nickel-Beschichtung für dickwandige Stahlrohre (schwarz, verzinkt, lackiert oder pulverbeschichtet), mit Edelstahl-Schneidring; nicht für Trinkwasser.",
+      "description": "Pressverbinder aus Stahl 1.0308 mit Zink-Nickel-Beschichtung für dickwandige Stahlrohre (schwarz, verzinkt, lackiert oder pulverbeschichtet), mit Edelstahl-Schneidring. Nicht für Trinkwasser.",
       "descriptionRef": {
         "source": "viegaSysMegapress",
         "where": "Systembeschreibung"
@@ -26200,7 +26200,7 @@
       "key": "viegaMegapressS",
       "manufacturer": "Viega",
       "label": "Megapress S",
-      "description": "Megapress-Ausführung mit weißer Kennzeichnung: Pressverbinder aus Stahl 1.0308 mit Zink-Nickel-Beschichtung für dickwandige Stahlrohre, mit Edelstahl-Schneidring; nicht für Trinkwasser.",
+      "description": "Megapress-Ausführung mit weißer Kennzeichnung: Pressverbinder aus Stahl 1.0308 mit Zink-Nickel-Beschichtung für dickwandige Stahlrohre, mit Edelstahl-Schneidring. Nicht für Trinkwasser.",
       "descriptionRef": {
         "source": "viegaSysMegapressS",
         "where": "Systembeschreibung"
@@ -29822,7 +29822,7 @@
       "key": "viegaSanpressLF",
       "manufacturer": "Viega",
       "label": "Sanpress LF",
-      "description": "Pressverbinder aus Rotguss bzw. Siliziumbronze für Edelstahlrohre (1.4401, 1.4521) in LABS-freier Ausführung, also ohne lackbenetzungsstörende Stoffe wie Silikon, Fett oder Öl, z. B. für Lackierereien; auch für Trinkwasser. d12–108.",
+      "description": "Pressverbinder aus Rotguss bzw. Siliziumbronze für Edelstahlrohre (1.4401, 1.4521) in LABS-freier Ausführung, also ohne lackbenetzungsstörende Stoffe wie Silikon, Fett oder Öl, z. B. für Lackierereien. Auch für Trinkwasser. d12–108.",
       "descriptionRef": {
         "source": "viegaSPSanpressLF",
         "where": "Produktgruppenbeschreibung"
@@ -34017,7 +34017,7 @@
       "key": "viegaSeapress",
       "manufacturer": "Viega",
       "label": "Seapress",
-      "description": "Pressverbinder aus Kupfer-Nickel-Eisen (CuNiFe) für CuNiFe-Rohre, vor allem für Seewasser, z. B. im Schiffbau; für Verteil- und Steigleitungen. d15–54 und 76,1–108.",
+      "description": "Pressverbinder aus Kupfer-Nickel-Eisen (CuNiFe) für CuNiFe-Rohre, vor allem für Seewasser, z. B. im Schiffbau. Für Verteil- und Steigleitungen. d15–54 und 76,1–108.",
       "descriptionRef": {
         "source": "viegaSPSeapress",
         "where": "Produktgruppenbeschreibung"
@@ -46849,7 +46849,7 @@
           ]
         }
       ],
-      "notice": "Geberit hat von April 2023 bis April 2024 die Maße einiger Edelstahl-Bögen 90° (d12 bis d22) geändert; Artikel mit den neuen Maßen tragen ein zusätzliches X auf dem Etikett. Das Tool rechnet mit den Werten des aktuellen Katalogs.",
+      "notice": "Geberit hat von April 2023 bis April 2024 die Maße einiger Edelstahl-Bögen 90° (d12 bis d22) geändert. Artikel mit den neuen Maßen tragen ein zusätzliches X auf dem Etikett. Das Tool rechnet mit den Werten des aktuellen Katalogs.",
       "noticeRef": {
         "source": "geberitDas1540062",
         "where": "Tabelle und Fußnote"
@@ -48342,7 +48342,7 @@
       "key": "geberitMapressCStahl",
       "manufacturer": "Geberit",
       "label": "Mapress C-Stahl",
-      "description": "Pressfittings aus unlegiertem Stahl 1.0034, außen verzinkt, für geschlossene Heizungsanlagen, d12–d108; Systemrohre bis d54 auch kunststoffummantelt.",
+      "description": "Pressfittings aus unlegiertem Stahl 1.0034, außen verzinkt, für geschlossene Heizungsanlagen, d12–d108. Systemrohre bis d54 auch kunststoffummantelt.",
       "descriptionRef": {
         "source": "geberitPRO103184",
         "where": "Ausschreibungstext"
@@ -50105,7 +50105,7 @@
       "key": "geberitMapressKupfer",
       "manufacturer": "Geberit",
       "label": "Mapress Kupfer",
-      "description": "Pressfittings aus Kupfer bzw. Rotguss für Kupferrohre nach DIN EN 1057, d12–d108, mit Pressindikator; für Trinkwasser.",
+      "description": "Pressfittings aus Kupfer bzw. Rotguss für Kupferrohre nach DIN EN 1057, d12–d108, mit Pressindikator. Für Trinkwasser.",
       "descriptionRef": {
         "source": "geberitPRO103258",
         "where": "Ausschreibungstext"
@@ -52043,7 +52043,7 @@
       "key": "geberitMapressKupferGas",
       "manufacturer": "Geberit",
       "label": "Mapress Kupfer Gas",
-      "description": "Gasausführung für Kupferrohre, d15–d54, mit gelben HNBR-Dichtringen und Pressindikator; für Erd- und Flüssiggas.",
+      "description": "Gasausführung für Kupferrohre, d15–d54, mit gelben HNBR-Dichtringen und Pressindikator. Für Erd- und Flüssiggas.",
       "descriptionRef": {
         "source": "geberitPRO103323",
         "where": "Ausschreibungstext"
@@ -57129,7 +57129,7 @@
       "key": "geberitPushFit",
       "manufacturer": "Geberit",
       "label": "PushFit",
-      "description": "Steckfittings für Geberit Systemrohr ML (PE-RT/Aluminium): Das Rohr wird ohne Werkzeug in das Fitting gesteckt; Gewindeanschlüsse aus Rotguss oder Messing.",
+      "description": "Steckfittings für Geberit Systemrohr ML (PE-RT/Aluminium): Das Rohr wird ohne Werkzeug in das Fitting gesteckt. Gewindeanschlüsse aus Rotguss oder Messing.",
       "descriptionRef": {
         "source": "geberitPRO102710",
         "where": "Ausschreibungstext"
@@ -57777,7 +57777,7 @@
       "key": "uponorSPressPlus",
       "manufacturer": "Uponor",
       "label": "S-Press PLUS Messing",
-      "description": "Durchflussoptimierte Pressfittings aus entzinkungsbeständigem, bleifreiem Messing, verzinnt, für Uni Pipe PLUS Mehrschichtverbundrohr. Verpresstkennzeichnung und Farbcode; Pressen ohne Kalibrieren und Entgraten.",
+      "description": "Durchflussoptimierte Pressfittings aus entzinkungsbeständigem, bleifreiem Messing, verzinnt, für Uni Pipe PLUS Mehrschichtverbundrohr. Verpresstkennzeichnung und Farbcode. Pressen ohne Kalibrieren und Entgraten.",
       "descriptionRef": {
         "source": "uponorPlusWinkel",
         "where": "Produktbeschreibung"
@@ -58943,7 +58943,7 @@
       "key": "uponorSPressPlusPpsu",
       "manufacturer": "Uponor",
       "label": "S-Press PLUS PPSU",
-      "description": "Durchflussoptimierte Pressfittings aus Kunststoff (PPSU) für Uni Pipe PLUS Mehrschichtverbundrohr; Pressen ohne Kalibrieren und Entgraten.",
+      "description": "Durchflussoptimierte Pressfittings aus Kunststoff (PPSU) für Uni Pipe PLUS Mehrschichtverbundrohr. Pressen ohne Kalibrieren und Entgraten.",
       "descriptionRef": {
         "source": "uponorPlusWinkelPpsu",
         "where": "Produktbeschreibung"
@@ -60680,7 +60680,7 @@
       "key": "vshEdelstahl",
       "manufacturer": "VSH",
       "label": "XPress Edelstahl",
-      "description": "M-Profil-Pressfittings aus Edelstahl; laut Hersteller für Trinkwasser, Heizung, Kühlung, Dampf, Druckluft, Solar, Sprinkler und Vakuum. Unverpresste Fittings sind bei der Druckprobe undicht (»Leak Before Pressed«).",
+      "description": "M-Profil-Pressfittings aus Edelstahl. Laut Hersteller für Trinkwasser, Heizung, Kühlung, Dampf, Druckluft, Solar, Sprinkler und Vakuum. Unverpresste Fittings sind bei der Druckprobe undicht (»Leak Before Pressed«).",
       "descriptionRef": {
         "source": "vshR2708",
         "where": "Anwendungen"
@@ -66276,7 +66276,7 @@
       "key": "vshEdelstahl304",
       "manufacturer": "VSH",
       "label": "XPress Edelstahl 304",
-      "description": "Pressfittings aus Edelstahl 304 für Heizung, Kühlung, Druckluft und Solar; laut Hersteller nicht für Trinkwasser und Gas.",
+      "description": "Pressfittings aus Edelstahl 304 für Heizung, Kühlung, Druckluft und Solar. Laut Hersteller nicht für Trinkwasser und Gas.",
       "descriptionRef": {
         "source": "vsh304Prospekt",
         "where": "S. 10–12"
@@ -70731,7 +70731,7 @@
       "key": "vshKupfer",
       "manufacturer": "VSH",
       "label": "XPress Kupfer",
-      "description": "M-Profil-Pressfittings für Kupferrohr; laut Hersteller für Trinkwasser, Heizung, Kühlung, Druckluft und Vakuum.",
+      "description": "M-Profil-Pressfittings für Kupferrohr. Laut Hersteller für Trinkwasser, Heizung, Kühlung, Druckluft und Vakuum.",
       "descriptionRef": {
         "source": "vsh7002A",
         "where": "Anwendungen"
@@ -75496,12 +75496,12 @@
       "key": "sanhaPress",
       "manufacturer": "SANHA",
       "label": "SANHA-Press / PURAPRESS",
-      "description": "Kupfer-Pressfittings mit EPDM-Dichtring für Kupferrohre nach EN 1057, für Trinkwasser und Heizung; bis 54 mm mit den Konturen SA, V und M verpressbar. Das Datenblatt nennt für PURAPRESS (bleifreie Siliziumbronze) dieselben Maße.",
+      "description": "Kupfer-Pressfittings mit EPDM-Dichtring für Kupferrohre nach EN 1057, für Trinkwasser und Heizung. Bis 54 mm mit den Konturen SA, V und M verpressbar. Das Datenblatt nennt für PURAPRESS (bleifreie Siliziumbronze) dieselben Maße.",
       "descriptionRef": {
         "source": "sanhaKatSANHAPressKupfer",
         "where": "Systembeschreibung"
       },
-      "note": "SANHA-Press (Kupfer) bzw. PURAPRESS (Siliziumbronze); das Datenblatt nennt für beide dieselben Maße",
+      "note": "SANHA-Press (Kupfer) bzw. PURAPRESS (Siliziumbronze). Das Datenblatt nennt für beide dieselben Maße",
       "material": {
         "fitting": [
           "Kupfer",
@@ -85444,7 +85444,7 @@
       "key": "sanhaTherm",
       "manufacturer": "SANHA",
       "label": "SANHA-Therm",
-      "description": "C-Stahl-Pressfittings mit EPDM-Formteildichtung für Rohre nach DIN EN 10305-3, außen galvanisch verzinkt; für geschlossene Heizungs- und Kühlkreisläufe, auch Druckluft- und Sprinkleranlagen.",
+      "description": "C-Stahl-Pressfittings mit EPDM-Formteildichtung für Rohre nach DIN EN 10305-3, außen galvanisch verzinkt. Für geschlossene Heizungs- und Kühlkreisläufe, auch Druckluft- und Sprinkleranlagen.",
       "descriptionRef": {
         "source": "sanhaKatSANHAThermCStahl",
         "where": "Systembeschreibung"
@@ -89006,7 +89006,7 @@
         "where": "PDF-S. 32"
       },
       "previousLabel": "Ausführung vor Sommer 2024",
-      "previousNote": "SANHA hat NiroTherm ab Sommer 2024 mit neuen Baugrößen und etwas geringerer Einstecktiefe umgestellt; neue Artikel tragen ein zusätzliches X auf dem Etikett. Das Tool rechnet mit den neuen Maßen und zeigt die alten zusätzlich, wo sie abweichen.",
+      "previousNote": "SANHA hat NiroTherm ab Sommer 2024 mit neuen Baugrößen und etwas geringerer Einstecktiefe umgestellt. Neue Artikel tragen ein zusätzliches X auf dem Etikett. Das Tool rechnet mit den neuen Maßen und zeigt die alten zusätzlich, wo sie abweichen.",
       "fittings": [
         {
           "key": "elbow90E90",
@@ -92251,7 +92251,7 @@
       "key": "sanha3fitCuSi",
       "manufacturer": "SANHA",
       "label": "3fit-Press CuSi",
-      "description": "Bleifreie Pressfittings aus Siliziumbronze (CuSi) für MultiFit-PEX-Mehrschichtverbundrohre und kunststoffummantelte Kupferrohre; für Trinkwasser, Heizung und Kühlung.",
+      "description": "Bleifreie Pressfittings aus Siliziumbronze (CuSi) für MultiFit-PEX-Mehrschichtverbundrohre und kunststoffummantelte Kupferrohre. Für Trinkwasser, Heizung und Kühlung.",
       "descriptionRef": {
         "source": "sanhaKat3fitpresspbfreebleifreipressfi",
         "where": "Systembeschreibung"
@@ -96130,7 +96130,7 @@
       "key": "conexBPress",
       "manufacturer": "Conex Bänninger",
       "label": ">B< Press",
-      "description": "Pressfittings aus Kupfer und Kupferlegierung (12–54 mm), XL-Größen (64–108 mm) mit Edelstahl-Haltering. Für Trink-, Warm- und Kühlwasser, Druckluft und Vakuum, mit harten, halbharten und weichen Kupferrohren nach EN 1057; Leckindikator vor dem Verpressen.",
+      "description": "Pressfittings aus Kupfer und Kupferlegierung (12–54 mm), XL-Größen (64–108 mm) mit Edelstahl-Haltering. Für Trink-, Warm- und Kühlwasser, Druckluft und Vakuum, mit harten, halbharten und weichen Kupferrohren nach EN 1057. Leckindikator vor dem Verpressen.",
       "descriptionRef": {
         "source": "conexBPress",
         "where": "PDF-S. 3"
@@ -101956,7 +101956,7 @@
       "key": "rehauRautitan",
       "manufacturer": "Rehau",
       "label": "RAUTITAN PX / RX",
-      "description": "Schiebehülsensystem für RAUTITAN stabil und flex: PX-Fittings aus PPSU, RX-Fittings aus Rotguss; für Trinkwasser- und Heizkörperanbindungen. Keine Presskontur, die Verbindung entsteht durch die aufgeschobene Hülse.",
+      "description": "Schiebehülsensystem für RAUTITAN stabil und flex: PX-Fittings aus PPSU, RX-Fittings aus Rotguss. Für Trinkwasser- und Heizkörperanbindungen. Keine Presskontur, die Verbindung entsteht durch die aufgeschobene Hülse.",
       "descriptionRef": {
         "source": "rehauParts2017",
         "where": "Abschnitt 1.2"

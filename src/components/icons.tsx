@@ -366,3 +366,83 @@ export function ResetViewIcon(props: IconProps) {
     </Icon>
   )
 }
+
+/** Isometrisches Raster: Raute mit Linien in den drei Rasterrichtungen */
+export function IsoGridIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="M12 3 20 7.5v9L12 21l-8-4.5v-9Z" />
+      <path d="M12 3v18M4 7.5l16 9M20 7.5l-16 9" strokeWidth={1.25} />
+    </Icon>
+  )
+}
+
+/** Versatzdreieck: rechtwinkliges Dreieck mit Schraffur */
+export function OffsetTriangleIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="M4 20h16L4 6Z" />
+      <path d="M8 20V9.5M12 20v-7M16 20v-3.5" strokeWidth={1.25} />
+    </Icon>
+  )
+}
+
+/** Teilen auf iPhone und iPad: offenes Quadrat mit Pfeil nach oben */
+export function IosShareIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="M8.5 9H6.5a1.5 1.5 0 0 0-1.5 1.5v9A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-9A1.5 1.5 0 0 0 17.5 9h-2" />
+      <path d="M12 14V3M8.5 6.5 12 3l3.5 3.5" />
+    </Icon>
+  )
+}
+
+/** App installieren im Browser: Bildschirm mit Pfeil nach unten */
+export function InstallAppIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="M10 4H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-3" />
+      <path d="M8 20h8M12 16v4M17 3v7M14 7l3 3 3-3" />
+    </Icon>
+  )
+}
+
+/** Apfel: iPhone und iPad (gefüllt) */
+export function AppleIcon(props: IconProps) {
+  return (
+    <Icon fill="currentColor" stroke="none" {...props}>
+      <path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.2 0 2-1.1 2.8-2.3.9-1.3 1.2-2.5 1.3-2.6-.1 0-2.5-1-2.5-3.8Z" />
+      <path d="M14.1 5.9c.6-.8 1.1-1.8 1-2.9-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.7-1 2.8 1 .1 2.1-.5 2.7-1.3Z" />
+    </Icon>
+  )
+}
+
+/** Roboterkopf mit Antennen: Android */
+export function AndroidIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="M3.5 18.5a8.5 8.5 0 0 1 17 0Z" />
+      <path d="M7.2 11.2 5.5 8.3M16.8 11.2l1.7-2.9M8.5 15h.01M15.5 15h.01" strokeWidth={2.5} />
+    </Icon>
+  )
+}
+
+/** Bildschirm auf Fuß: Computer */
+export function ComputerIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <rect x="3" y="4" width="18" height="12" rx="2" />
+      <path d="M8 20h8M12 16v4" />
+    </Icon>
+  )
+}
+
+/** Bezeichnungen: Etikett mit Loch */
+export function LabelIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="M3 12V4h8l10 10-7 7Z" />
+      <circle cx="7.5" cy="8.5" r="1.5" />
+    </Icon>
+  )
+}

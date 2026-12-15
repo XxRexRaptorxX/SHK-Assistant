@@ -9,7 +9,7 @@
   "description": "Berechnet die mittlere Fließgeschwindigkeit in einem Rohr aus Volumenstrom und Innendurchmesser.\n\nDie Geschwindigkeit sinkt mit dem Quadrat des Durchmessers: Doppelter Innendurchmesser ergibt ein Viertel der Geschwindigkeit.\n\n**Wichtig:** Maßgeblich ist der Innendurchmesser, nicht die Nennweite oder der Außendurchmesser.\n\n**Praxis:** Rohrdimensionierung in Heizung und Trinkwasser: prüfen, ob die Geschwindigkeit in einer Leitung zu Strömungsgeräuschen oder hohem Druckverlust führt.",
   "explanation": {
     "working": "Die Formel verbindet zwei Grundbeziehungen:\n– Volumenstrom = Querschnitt mal Geschwindigkeit: V̇ = A · v, also v = V̇ / A.\n– Kreisquerschnitt aus dem Innendurchmesser: A = π · d² / 4.\n\nEingesetzt: v = V̇ / (π · d² / 4) = 4 · V̇ / (π · d²).\n\n1. Einheiten angleichen: V̇ in m³/s (m³/h durch 3600), d in m (mm durch 1000). Die App rechnet das selbst um.\n2. Querschnitt berechnen: π · d² / 4.\n3. Volumenstrom durch den Querschnitt teilen.\n\nWeil d im Quadrat im Nenner steht, sinkt die Geschwindigkeit bei doppeltem Durchmesser auf ein Viertel.",
-    "meaning": "v ist die mittlere Fließgeschwindigkeit über den Rohrquerschnitt; in der Rohrmitte strömt es schneller, an der Wand langsamer. Sie bestimmt Druckverlust und Strömungsgeräusche: Höhere Geschwindigkeit bedeutet mehr Druckverlust, dafür genügen kleinere Rohre."
+    "meaning": "v ist die mittlere Fließgeschwindigkeit über den Rohrquerschnitt. In der Rohrmitte strömt es schneller, an der Wand langsamer. Sie bestimmt Druckverlust und Strömungsgeräusche: Höhere Geschwindigkeit bedeutet mehr Druckverlust, dafür genügen kleinere Rohre."
   },
   "category": "Hydraulik",
   "subcategory": "Volumenstrom und Strömung",
@@ -57,7 +57,7 @@
       "decimals": 1,
       "description": "Berechnet den nötigen Innendurchmesser eines Rohrs aus Volumenstrom und gewählter Fließgeschwindigkeit.\n\n**Wichtig:** Danach die nächstgrößere Nennweite mit mindestens diesem Innendurchmesser wählen.\n\n**Praxis:** Rohrdimensionierung beim Planen von Heizkreisen, Anbindeleitungen und Trinkwasserleitungen.",
       "explanation": {
-        "working": "Ausgangspunkt ist v = 4 · V̇ / (π · d²):\n\n1. Beide Seiten mal d² und durch v: d² = 4 · V̇ / (π · v).\n2. Wurzel ziehen: d = √(4 · V̇ / (π · v)).\n\nV̇ / v ist der nötige Querschnitt A; der Rest rechnet den Kreisquerschnitt in den Durchmesser um (siehe „Kreisdurchmesser aus Fläche“). Die App rechnet m³/h, m/s und mm selbst um.",
+        "working": "Ausgangspunkt ist v = 4 · V̇ / (π · d²):\n\n1. Beide Seiten mal d² und durch v: d² = 4 · V̇ / (π · v).\n2. Wurzel ziehen: d = √(4 · V̇ / (π · v)).\n\nV̇ / v ist der nötige Querschnitt A. Der Rest rechnet den Kreisquerschnitt in den Durchmesser um (siehe „Kreisdurchmesser aus Fläche“). Die App rechnet m³/h, m/s und mm selbst um.",
         "meaning": "d ist der Innendurchmesser, den ein Rohr mindestens braucht, damit der Volumenstrom mit der gewählten Geschwindigkeit fließt. In der Praxis die nächstgrößere Rohrdimension wählen und deren tatsächlichen Innendurchmesser prüfen."
       }
     },
@@ -66,7 +66,7 @@
       "expression": "v * pi * d^2 / 4",
       "title": "Volumenstrom im Rohr aus der Fließgeschwindigkeit",
       "explanation": {
-        "working": "Ausgangspunkt ist v = 4 · V̇ / (π · d²). Beide Seiten mal π · d² / 4 ergibt V̇ = v · π · d² / 4, also Geschwindigkeit mal Kreisquerschnitt.\n\n1. Querschnitt aus dem Innendurchmesser: π · d² / 4.\n2. Mit der Geschwindigkeit multiplizieren (m² · m/s = m³/s; die App rechnet in m³/h um).",
+        "working": "Ausgangspunkt ist v = 4 · V̇ / (π · d²). Beide Seiten mal π · d² / 4 ergibt V̇ = v · π · d² / 4, also Geschwindigkeit mal Kreisquerschnitt.\n\n1. Querschnitt aus dem Innendurchmesser: π · d² / 4.\n2. Mit der Geschwindigkeit multiplizieren (m² · m/s = m³/s, die App rechnet in m³/h um).",
         "meaning": "V̇ ist der Volumenstrom, der bei der angegebenen mittleren Geschwindigkeit durch das Rohr fließt, z. B. wie viel eine Leitung bei einer bestimmten Geschwindigkeit transportieren kann."
       },
       "decimals": 3

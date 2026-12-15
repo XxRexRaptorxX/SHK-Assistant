@@ -8,7 +8,7 @@
   "kind": "metals",
   "title": "Edle und unedle Metalle",
   "summary": "Listet Metalle nach edel und unedel und zeigt, wie gewählte Metalle miteinander reagieren, mit Fließrichtung.",
-  "description": "Metalle antippen, um sie auszuwählen. Das Tool zeigt zu jedem Paar der Auswahl, wie die Metalle miteinander reagieren (z. B. Kontaktkorrosion), welches Metall angegriffen wird, ob eine Fließrichtung einzuhalten ist und was dabei an Ionen gelöst wird, jeweils mit Quelle. Fehlt eine Quelle zum Paar, leitet das Tool Anode und Fließrichtung aus der Spannungsreihe ab und markiert das als „Abgeleitet“; eine Bewertung wird nie abgeleitet. Darunter stehen alle Metalle, eingeteilt in edel und unedel, mit Stellung in der Spannungsreihe.",
+  "description": "Metalle antippen, um sie auszuwählen. Das Tool zeigt zu jedem Paar der Auswahl, wie die Metalle miteinander reagieren (z. B. Kontaktkorrosion), welches Metall angegriffen wird, ob eine Fließrichtung einzuhalten ist und was dabei an Ionen gelöst wird, jeweils mit Quelle. Fehlt eine Quelle zum Paar, leitet das Tool Anode und Fließrichtung aus der Spannungsreihe ab und markiert das als „Abgeleitet“. Eine Bewertung wird nie abgeleitet. Darunter stehen alle Metalle, eingeteilt in edel und unedel, mit Stellung in der Spannungsreihe.",
   "category": "Planung",
   "tags": [
     "heizung",
@@ -51,7 +51,7 @@
       "practical": {
         "min": -0.1,
         "max": -0.1,
-        "note": "in Trinkwasser, gegen Kupfer-Kupfersulfat-Elektrode (CSE ≈ +0,316 V gegen Wasserstoffelektrode); sehr edel",
+        "note": "in Trinkwasser, gegen Kupfer-Kupfersulfat-Elektrode (CSE ≈ +0,316 V gegen Wasserstoffelektrode). Sehr edel",
         "source": "SVGW W10018, Tab. 1"
       }
     },
@@ -69,7 +69,7 @@
       "practical": {
         "min": -0.1,
         "max": -0.1,
-        "note": "in Trinkwasser, gegen Kupfer-Kupfersulfat-Elektrode (CSE ≈ +0,316 V gegen Wasserstoffelektrode); passiv, sehr edel",
+        "note": "in Trinkwasser, gegen Kupfer-Kupfersulfat-Elektrode (CSE ≈ +0,316 V gegen Wasserstoffelektrode). Passiv, sehr edel",
         "source": "SVGW W10018, Tab. 1"
       }
     },
@@ -85,7 +85,7 @@
       "practical": {
         "min": -0.35,
         "max": -0.35,
-        "note": "in Trinkwasser, gegen Kupfer-Kupfersulfat-Elektrode (CSE ≈ +0,316 V gegen Wasserstoffelektrode); etwas unedler, Gefahr von Entzinkung",
+        "note": "in Trinkwasser, gegen Kupfer-Kupfersulfat-Elektrode (CSE ≈ +0,316 V gegen Wasserstoffelektrode). Etwas unedler, Gefahr von Entzinkung",
         "source": "SVGW W10018, Tab. 1"
       }
     },
@@ -101,7 +101,7 @@
       "practical": {
         "min": -0.2,
         "max": -0.2,
-        "note": "in Trinkwasser, gegen Kupfer-Kupfersulfat-Elektrode (CSE ≈ +0,316 V gegen Wasserstoffelektrode); edel, sehr korrosionsbeständig",
+        "note": "in Trinkwasser, gegen Kupfer-Kupfersulfat-Elektrode (CSE ≈ +0,316 V gegen Wasserstoffelektrode). Edel, sehr korrosionsbeständig",
         "source": "SVGW W10018, Tab. 1"
       },
       "note": "Freies Korrosionspotential in belüftetem Trinkwasser etwa +0,10 bis +0,12 V gegen Wasserstoffelektrode (Angabe des Inhabers (25.11.2026))."
@@ -138,7 +138,7 @@
       "practical": {
         "min": -0.75,
         "max": -0.55,
-        "note": "in Trinkwasser, gegen Kupfersulfatelektrode (CSE); −0,55 V in belüftetem, −0,75 V in stagnierendem Wasser",
+        "note": "in Trinkwasser, gegen Kupfersulfatelektrode (CSE). −0,55 V in belüftetem, −0,75 V in stagnierendem Wasser",
         "source": "SVGW W10018, Tab. 1"
       }
     },
@@ -155,7 +155,7 @@
       "practical": {
         "min": -0.75,
         "max": -0.55,
-        "note": "in Trinkwasser, gegen Kupfer-Kupfersulfat-Elektrode (CSE ≈ +0,316 V gegen Wasserstoffelektrode); unedel; Eisen: −0,55 V belüftet, −0,75 V stagnierend",
+        "note": "in Trinkwasser, gegen Kupfer-Kupfersulfat-Elektrode (CSE ≈ +0,316 V gegen Wasserstoffelektrode). Unedel. Eisen: −0,55 V belüftet, −0,75 V stagnierend",
         "source": "SVGW W10018, Tab. 1"
       }
     },
@@ -181,7 +181,7 @@
       "practical": {
         "min": -1,
         "max": -1,
-        "note": "in Trinkwasser, gegen Kupfer-Kupfersulfat-Elektrode (CSE ≈ +0,316 V gegen Wasserstoffelektrode); sehr unedel",
+        "note": "in Trinkwasser, gegen Kupfer-Kupfersulfat-Elektrode (CSE ≈ +0,316 V gegen Wasserstoffelektrode). Sehr unedel",
         "source": "SVGW W10018, Tab. 1"
       }
     },
@@ -195,7 +195,7 @@
       "potentialNote": "Standardpotential gegen Normalwasserstoffelektrode, 25 °C, Al/Al³⁺",
       "source": "Wikipedia Spannungsreihe (positives Vorzeichen = edel)",
       "noDerivation": {
-        "text": "Aluminium ist ein passiver Werkstoff; wie es sich im Kontakt verhält, hängt stark von den Umgebungsbedingungen ab.",
+        "text": "Aluminium ist ein passiver Werkstoff. Wie es sich im Kontakt verhält, hängt stark von den Umgebungsbedingungen ab.",
         "source": "ISER MB 829, Abschnitt 2"
       }
     },
@@ -247,7 +247,7 @@
       "practical": {
         "min": -0.2,
         "max": -0.2,
-        "note": "in Trinkwasser, gegen Kupfer-Kupfersulfat-Elektrode (CSE); wie Rotguss",
+        "note": "in Trinkwasser, gegen Kupfer-Kupfersulfat-Elektrode (CSE). Wie Rotguss",
         "source": "SVGW W10018, Tab. 1"
       },
       "group": "noble",
@@ -262,15 +262,15 @@
       ],
       "rating": "avoid",
       "corrodes": "verzinkterStahl",
-      "text": "Direkten Kontakt vermeiden, z. B. Isolierband zwischen Kupferrohr und verzinkter Schelle. Sind Rückströmungen durch Druckschwankungen möglich, nicht direkt verbinden, sondern Zwischenstück aus Rotguss oder Messing oder besser Trennverschraubung. Im Trinkwasser Kupfer vor verzinktem Stahl nicht zulässig (Matrix Mischinstallation Trinkwasser); verzinktes Stahlrohr nicht für Warmwasser verwenden. Rückfluss aus Kupferleitungen in verzinkte Leitungen mit Rückflussverhinderer vermeiden.",
+      "text": "Direkten Kontakt vermeiden, z. B. Isolierband zwischen Kupferrohr und verzinkter Schelle. Sind Rückströmungen durch Druckschwankungen möglich, nicht direkt verbinden, sondern Zwischenstück aus Rotguss oder Messing oder besser Trennverschraubung. Im Trinkwasser Kupfer vor verzinktem Stahl nicht zulässig (Matrix Mischinstallation Trinkwasser). Verzinktes Stahlrohr nicht für Warmwasser verwenden. Rückfluss aus Kupferleitungen in verzinkte Leitungen mit Rückflussverhinderer vermeiden.",
       "source": "Institut Feuerverzinken E5; Wikipedia Bimetallkorrosion, 4.2.1; heima24 Wiki, Fließregel",
       "flow": {
         "first": "verzinkterStahl",
-        "text": "Fließregel: In Fließrichtung kein Kupferrohr unmittelbar vor verzinktem Stahlrohr. Auch Wasser, das Kupfer berührt hat, soll nicht auf verzinkten Stahl treffen. Kupfer hinter verzinktem Stahl gilt im Allgemeinen als unproblematisch. Ausnahme laut SVGW: Gilt nicht für einzelne Armaturen aus Rotguss, Messing oder Siliziumbronze; dort ist Lochkorrosion am verzinkten Stahl meist vernachlässigbar.",
+        "text": "Fließregel: In Fließrichtung kein Kupferrohr unmittelbar vor verzinktem Stahlrohr. Auch Wasser, das Kupfer berührt hat, soll nicht auf verzinkten Stahl treffen. Kupfer hinter verzinktem Stahl gilt im Allgemeinen als unproblematisch. Ausnahme laut SVGW: Gilt nicht für einzelne Armaturen aus Rotguss, Messing oder Siliziumbronze. Dort ist Lochkorrosion am verzinkten Stahl meist vernachlässigbar.",
         "source": "Viega Profipress; Institut Feuerverzinken E5; Wikipedia Bimetallkorrosion, 4.2.1; SVGW W10018, 5.1"
       },
       "ions": {
-        "text": "In sauerstoffreichem Wasser lösen sich Kupferionen aus dem Kupferrohr, werden mitgeführt und lagern sich weiter hinten auf dem verzinkten Stahl ab; dort entsteht Lochfraß, auch ohne leitenden Kontakt zwischen den Metallen. Folge: kupferinduzierter Lochfraß; Anzeichen sind trübes oder bräunliches Wasser.",
+        "text": "In sauerstoffreichem Wasser lösen sich Kupferionen aus dem Kupferrohr, werden mitgeführt und lagern sich weiter hinten auf dem verzinkten Stahl ab. Dort entsteht Lochfraß, auch ohne leitenden Kontakt zwischen den Metallen. Folge: kupferinduzierter Lochfraß. Anzeichen sind trübes oder bräunliches Wasser.",
         "source": "Institut Feuerverzinken E5; Wikipedia Bimetallkorrosion, 4.2.1; heima24 Wiki, Fließregel"
       }
     },
@@ -280,7 +280,7 @@
         "verzinkterStahl"
       ],
       "rating": "avoid",
-      "text": "Nicht unmittelbar verbinden; dafür Übergänge aus Rotguss oder Siliziumbronze. Im Trinkwasser besteht bei dieser Paarung generell Gefahr von Bimetallkorrosion. An der Atmosphäre (z. B. Edelstahlschrauben an verzinkten Bauteilen) meist unproblematisch, wenn die verzinkte Fläche deutlich größer ist als die Edelstahlfläche. Laut SVGW ist ein Rotguss-Übergang kein zuverlässiger Schutz. Wirksam: Isolierstrecke aus Kunststoffrohr, mindestens 5-facher Rohrdurchmesser, oder innen beschichtetes Edelstahlrohr; Isolierflansche nur, solange der Schutz-Potenzial-Ausgleich sie nicht überbrückt. Eine Innenbeschichtung des verzinkten Stahls verstärkt den Angriff.",
+      "text": "Nicht unmittelbar verbinden. Dafür Übergänge aus Rotguss oder Siliziumbronze. Im Trinkwasser besteht bei dieser Paarung generell Gefahr von Bimetallkorrosion. An der Atmosphäre (z. B. Edelstahlschrauben an verzinkten Bauteilen) meist unproblematisch, wenn die verzinkte Fläche deutlich größer ist als die Edelstahlfläche. Laut SVGW ist ein Rotguss-Übergang kein zuverlässiger Schutz. Wirksam: Isolierstrecke aus Kunststoffrohr, mindestens 5-facher Rohrdurchmesser, oder innen beschichtetes Edelstahlrohr. Isolierflansche nur, solange der Schutz-Potenzial-Ausgleich sie nicht überbrückt. Eine Innenbeschichtung des verzinkten Stahls verstärkt den Angriff.",
       "source": "Viega Sanpress Inox; ISER MB 829; Institut Feuerverzinken E5; SVGW W10018, 3, 4.2, 4.3, 5.3",
       "corrodes": "verzinkterStahl"
     },
@@ -290,7 +290,7 @@
         "edelstahl"
       ],
       "rating": "ok",
-      "text": "Rotguss ist als Übergangsstück zwischen Edelstahl und verzinktem Stahl vorgesehen. Edelstahl zusammen mit Rotguss ist im Trinkwasser bewährt, ohne Kontaktkorrosion. Wegen der sehr geringen Potentialdifferenz direkt verbindbar, ohne Gefahr von Kontaktkorrosion. Laut SVGW kein zuverlässiger Korrosionsschutz: Ein Rotguss-Element zwischen Edelstahl und verzinktem Stahl verringert die Spannungsdifferenz nur; wo sich auf dem Rotguss keine Deckschicht bildete, traten trotzdem Schäden auf. Hinweis: Das SVGW-Merkblatt belegt nur die kleine Potentialdifferenz (Tab. 1), nicht ausdrücklich die direkte Verbindung; Angabe des Inhabers.",
+      "text": "Rotguss ist als Übergangsstück zwischen Edelstahl und verzinktem Stahl vorgesehen. Edelstahl zusammen mit Rotguss ist im Trinkwasser bewährt, ohne Kontaktkorrosion. Wegen der sehr geringen Potentialdifferenz direkt verbindbar, ohne Gefahr von Kontaktkorrosion. Laut SVGW kein zuverlässiger Korrosionsschutz: Ein Rotguss-Element zwischen Edelstahl und verzinktem Stahl verringert die Spannungsdifferenz nur. Wo sich auf dem Rotguss keine Deckschicht bildete, traten trotzdem Schäden auf. Hinweis: Das SVGW-Merkblatt belegt nur die kleine Potentialdifferenz (Tab. 1), nicht ausdrücklich die direkte Verbindung. Angabe des Inhabers.",
       "source": "Viega Sanpress Inox; ISER MB 829, 4.1; Angabe des Inhabers (25.11.2026); SVGW W10018, 5.3"
     },
     {
@@ -299,11 +299,11 @@
         "verzinkterStahl"
       ],
       "rating": "limited",
-      "text": "Rotguss ist als Übergangsstück zwischen Edelstahl und verzinktem Stahl vorgesehen. Großer Potentialunterschied: im Trinkwasser Fließregel einhalten, sonst Lochfraß an den verzinkten Leitungen. Laut SVGW kein zuverlässiger Korrosionsschutz: Ein Rotguss-Element zwischen Edelstahl und verzinktem Stahl verringert die Spannungsdifferenz nur; wo sich auf dem Rotguss keine Deckschicht bildete, traten trotzdem Schäden auf.",
+      "text": "Rotguss ist als Übergangsstück zwischen Edelstahl und verzinktem Stahl vorgesehen. Großer Potentialunterschied: im Trinkwasser Fließregel einhalten, sonst Lochfraß an den verzinkten Leitungen. Laut SVGW kein zuverlässiger Korrosionsschutz: Ein Rotguss-Element zwischen Edelstahl und verzinktem Stahl verringert die Spannungsdifferenz nur. Wo sich auf dem Rotguss keine Deckschicht bildete, traten trotzdem Schäden auf.",
       "source": "Viega Sanpress Inox; Angabe des Inhabers (25.11.2026); SVGW W10018, 5.3",
       "flow": {
         "first": "verzinkterStahl",
-        "text": "Erst verzinkte Bauteile, danach Armaturen aus Kupferlegierungen wie Messing oder Rotguss. Ausnahme laut SVGW: Gilt nicht für einzelne Armaturen aus Rotguss, Messing oder Siliziumbronze; dort ist Lochkorrosion am verzinkten Stahl meist vernachlässigbar.",
+        "text": "Erst verzinkte Bauteile, danach Armaturen aus Kupferlegierungen wie Messing oder Rotguss. Ausnahme laut SVGW: Gilt nicht für einzelne Armaturen aus Rotguss, Messing oder Siliziumbronze. Dort ist Lochkorrosion am verzinkten Stahl meist vernachlässigbar.",
         "source": "heima24 Wiki, Fließregel; SVGW W10018, 5.1"
       }
     },
@@ -322,11 +322,11 @@
         "verzinkterStahl"
       ],
       "rating": "limited",
-      "text": "Siliziumbronze ist als Übergangsstück zwischen Edelstahl und verzinktem Stahl vorgesehen. Laut SVGW kein zuverlässiger Korrosionsschutz: Ein Rotguss-Element zwischen Edelstahl und verzinktem Stahl verringert die Spannungsdifferenz nur; wo sich auf dem Rotguss keine Deckschicht bildete, traten trotzdem Schäden auf.",
+      "text": "Siliziumbronze ist als Übergangsstück zwischen Edelstahl und verzinktem Stahl vorgesehen. Laut SVGW kein zuverlässiger Korrosionsschutz: Ein Rotguss-Element zwischen Edelstahl und verzinktem Stahl verringert die Spannungsdifferenz nur. Wo sich auf dem Rotguss keine Deckschicht bildete, traten trotzdem Schäden auf.",
       "source": "Viega Sanpress Inox; SVGW W10018, 5.3",
       "flow": {
         "first": "verzinkterStahl",
-        "text": "Wie bei Kupferlegierungen: erst verzinkter Stahl, dann Siliziumbronze. Ausnahme laut SVGW: Gilt nicht für einzelne Armaturen aus Rotguss, Messing oder Siliziumbronze; dort ist Lochkorrosion am verzinkten Stahl meist vernachlässigbar.",
+        "text": "Wie bei Kupferlegierungen: erst verzinkter Stahl, dann Siliziumbronze. Ausnahme laut SVGW: Gilt nicht für einzelne Armaturen aus Rotguss, Messing oder Siliziumbronze. Dort ist Lochkorrosion am verzinkten Stahl meist vernachlässigbar.",
         "source": "SVGW W10018, 5.1"
       }
     },
@@ -339,7 +339,7 @@
       "text": "In Trinkwasser-Installationen seit vielen Jahren gemeinsam bewährt, ohne Kontaktkorrosion. Kombinierbar in beliebiger Reihenfolge (z. B. Kupfer → Edelstahl → Kupfer). Direktes Verpressen von Kupfer und Edelstahl entspricht nicht der DVGW-Zulassung: Systemübergang mit Gewindeübergang oder systemzugelassenem Buntmetall (Kupfer, Messing, Rotguss).",
       "source": "ISER MB 829, 4.1; heima24 Wiki, Fließregel",
       "flow": {
-        "text": "Keine Fließrichtung vorgeschrieben; beide Reihenfolgen zulässig.",
+        "text": "Keine Fließrichtung vorgeschrieben. Beide Reihenfolgen zulässig.",
         "source": "heima24 Wiki, Fließregel"
       }
     },
@@ -408,7 +408,7 @@
       ],
       "rating": "limited",
       "corrodes": "verzinkterStahl",
-      "text": "Gefahr gering; nur in feuchter, besonders salzhaltiger Umgebung kritisch.",
+      "text": "Gefahr gering. Nur in feuchter, besonders salzhaltiger Umgebung kritisch.",
       "source": "Institut Feuerverzinken E5"
     },
     {
@@ -418,7 +418,7 @@
       ],
       "rating": "limited",
       "corrodes": "stahl",
-      "text": "Im geschlossenen Heizkreislauf ohne Einschränkung kombinierbar, in jeder Reihenfolge (Kupfer, Schwarzrohr, C-Stahl; laut heima24 nach VDI 2035). Im Trinkwasser (z. B. emaillierter Warmwasserspeicher aus Stahl) Fließregel beachten.",
+      "text": "Im geschlossenen Heizkreislauf ohne Einschränkung kombinierbar, in jeder Reihenfolge (Kupfer, Schwarzrohr, C-Stahl, laut heima24 nach VDI 2035). Im Trinkwasser (z. B. emaillierter Warmwasserspeicher aus Stahl) Fließregel beachten.",
       "source": "Wikipedia Bimetallkorrosion, 4.2.1; heima24 Wiki, Fließregel",
       "flow": {
         "first": "stahl",
@@ -426,7 +426,7 @@
         "source": "Wikipedia Bimetallkorrosion, 4.2.1"
       },
       "ions": {
-        "text": "Gelöste Kupferionen aus dem Kupferrohr werden mitgeführt und fördern auf nachgeschaltetem Stahl Lochfraß; Voraussetzung ist genug Sauerstoff im Wasser.",
+        "text": "Gelöste Kupferionen aus dem Kupferrohr werden mitgeführt und fördern auf nachgeschaltetem Stahl Lochfraß. Voraussetzung ist genug Sauerstoff im Wasser.",
         "source": "Wikipedia Bimetallkorrosion, 4.2.1"
       }
     },
@@ -441,7 +441,7 @@
       "source": "heima24 Wiki, Fließregel",
       "flow": {
         "first": "verzinkterStahl",
-        "text": "Erst verzinkte Bauteile, danach Armaturen aus Kupferlegierungen wie Messing oder Rotguss. Ausnahme laut SVGW: Gilt nicht für einzelne Armaturen aus Rotguss, Messing oder Siliziumbronze; dort ist Lochkorrosion am verzinkten Stahl meist vernachlässigbar.",
+        "text": "Erst verzinkte Bauteile, danach Armaturen aus Kupferlegierungen wie Messing oder Rotguss. Ausnahme laut SVGW: Gilt nicht für einzelne Armaturen aus Rotguss, Messing oder Siliziumbronze. Dort ist Lochkorrosion am verzinkten Stahl meist vernachlässigbar.",
         "source": "heima24 Wiki, Fließregel; SVGW W10018, 5.1"
       }
     },
@@ -451,7 +451,7 @@
         "kupfer"
       ],
       "rating": "ok",
-      "text": "Wegen der sehr geringen Potentialdifferenz problemlos direkt verbindbar, ohne Gefahr von Kontaktkorrosion. Hinweis: Das SVGW-Merkblatt belegt nur die kleine Potentialdifferenz (Tab. 1), nicht ausdrücklich die direkte Verbindung; Angabe des Inhabers.",
+      "text": "Wegen der sehr geringen Potentialdifferenz problemlos direkt verbindbar, ohne Gefahr von Kontaktkorrosion. Hinweis: Das SVGW-Merkblatt belegt nur die kleine Potentialdifferenz (Tab. 1), nicht ausdrücklich die direkte Verbindung. Angabe des Inhabers.",
       "source": "Angabe des Inhabers (25.11.2026)"
     }
   ],
@@ -465,11 +465,11 @@
       "source": "ISER MB 829, Abschnitt 2"
     },
     "flow": {
-      "text": "Fließregel: In Fließrichtung sollen immer edlere Metalle folgen, das unedlere also vor dem edleren liegen. Gilt vor allem für sauerstoffreiches Wasser wie Trinkwasser; in geschlossenen Heizkreisen tritt nach Verbrauch des Sauerstoffs kaum noch Korrosion auf.",
+      "text": "Fließregel: In Fließrichtung sollen immer edlere Metalle folgen, das unedlere also vor dem edleren liegen. Gilt vor allem für sauerstoffreiches Wasser wie Trinkwasser. In geschlossenen Heizkreisen tritt nach Verbrauch des Sauerstoffs kaum noch Korrosion auf.",
       "source": "Wikipedia Bimetallkorrosion, 4.2.1 (nach DIN 1988-7)"
     },
     "caveat": {
-      "text": "Das Standardpotential ist nur ein erster Anhaltspunkt; entscheidend ist die Potentialdifferenz unter den Einsatzbedingungen. Schon 100 mV können Probleme machen, größere Differenzen können unproblematisch sein. Ob eine Paarung zulässig ist, lässt sich daraus nicht ableiten.",
+      "text": "Das Standardpotential ist nur ein erster Anhaltspunkt. Entscheidend ist die Potentialdifferenz unter den Einsatzbedingungen. Schon 100 mV können Probleme machen, größere Differenzen können unproblematisch sein. Ob eine Paarung zulässig ist, lässt sich daraus nicht ableiten.",
       "source": "ISER MB 829, 2 und 3.3"
     }
   }

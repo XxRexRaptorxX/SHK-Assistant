@@ -8,7 +8,7 @@
   "kind": "factor",
   "title": "Solaranlage: Anlagendruck und MAG",
   "summary": "Vordruck und Anlagendruck aus der statischen Höhe, dazu die MAG-Größe (Rechenweg Buderus oder Vaillant).",
-  "description": "Zeigt aus der statischen Höhe den Vordruck des Membran-Ausdehnungsgefäßes (MAG) und den Anlagendruck einer Solaranlage. Für die Höhe zählt der Abstand vom MAG bis zum höchsten Anlagenpunkt, nicht die Gebäudehöhe. Mit den Angaben zur Anlage kommt die nötige MAG-Größe dazu; ohne sie bleiben nur die beiden Drücke. Die Rohrlänge zählt einfach; Vor- und Rücklauf rechnet das Tool selbst doppelt. Oben lässt sich der Rechenweg umschalten, beide gelten für ein 6-bar-Sicherheitsventil; das i im Schaltfeld erklärt den jeweiligen Rechenweg. Bei anderen Fabrikaten gilt deren Anleitung.",
+  "description": "Zeigt aus der statischen Höhe den Vordruck des Membran-Ausdehnungsgefäßes (MAG) und den Anlagendruck einer Solaranlage. Für die Höhe zählt der Abstand vom MAG bis zum höchsten Anlagenpunkt, nicht die Gebäudehöhe. Mit den Angaben zur Anlage kommt die nötige MAG-Größe dazu. Ohne sie bleiben nur die beiden Drücke. Die Rohrlänge zählt einfach. Vor- und Rücklauf rechnet das Tool selbst doppelt. Oben lässt sich der Rechenweg umschalten, beide gelten für ein 6-bar-Sicherheitsventil. Das i im Schaltfeld erklärt den jeweiligen Rechenweg. Bei anderen Fabrikaten gilt deren Anleitung.",
   "category": "Auslegung",
   "subcategory": "Solar",
   "tags": ["solar"],
@@ -93,7 +93,7 @@
         {
           "key": "vaillant",
           "label": "Vaillant",
-          "info": "**Vaillant (auroTHERM):** Die Unterlage ist ein älterer Auszug. Die Schnellauswahl liest die Gefäßgröße aus der Vaillant-Tabelle, nur für VFK 145 und 150 sowie VTK 570/2 (1 m² Nettofläche) und VTK 1140/2 (2 m²). Sie setzt die dort genannten Rohre und Wärmetauscher voraus: Flachkollektoren bis 4 Stück Rohr 18, bis 8 Stück Rohr 22, bis 14 Stück Rohr 28; Röhren bis 11 m² Rohr 18, bis 19 m² Rohr 22, bei 20 m² Rohr 28. Die Tabelle rechnet den Anlagendruck ohne das Minimum von 2 bar.\n\nDie Berechnung gilt für andere Rohre und Speicher und folgt der vereinfachten Vorgabe für kleine Anlagen: Die gesamte Rohrleitung zählt als mitverdampfend, der Anlagendruck beträgt im Ein- und Zweifamilienhaus mindestens 2 bar. Sie ergibt deshalb oft ein größeres Gefäß als die Schnellauswahl. Kollektorinhalte: VFK 145 und 150 2,16 l (H) oder 1,85 l (V), VTK 570/2 0,90 l, VTK 1140/2 1,80 l. Ein Vorschaltgefäß empfiehlt Vaillant für jedes System."
+          "info": "**Vaillant (auroTHERM):** Die Unterlage ist ein älterer Auszug. Die Schnellauswahl liest die Gefäßgröße aus der Vaillant-Tabelle, nur für VFK 145 und 150 sowie VTK 570/2 (1 m² Nettofläche) und VTK 1140/2 (2 m²). Sie setzt die dort genannten Rohre und Wärmetauscher voraus: Flachkollektoren bis 4 Stück Rohr 18, bis 8 Stück Rohr 22, bis 14 Stück Rohr 28. Röhren bis 11 m² Rohr 18, bis 19 m² Rohr 22, bei 20 m² Rohr 28. Die Tabelle rechnet den Anlagendruck ohne das Minimum von 2 bar.\n\nDie Berechnung gilt für andere Rohre und Speicher und folgt der vereinfachten Vorgabe für kleine Anlagen: Die gesamte Rohrleitung zählt als mitverdampfend, der Anlagendruck beträgt im Ein- und Zweifamilienhaus mindestens 2 bar. Sie ergibt deshalb oft ein größeres Gefäß als die Schnellauswahl. Kollektorinhalte: VFK 145 und 150 2,16 l (H) oder 1,85 l (V), VTK 570/2 0,90 l, VTK 1140/2 1,80 l. Ein Vorschaltgefäß empfiehlt Vaillant für jedes System."
         }
       ]
     },
@@ -1131,7 +1131,7 @@
         "p0": 2,
         "Vmin": 57.45
       },
-      "note": "Beispielrechnung der Vaillant-Unterlage, S. 129: 6 VFK 150 H, 15 m Flexrohr 2 in 1 DN 20, VPS SC 700, 14 m. Vaillant rechnet dort gerundet und mit 5,5 bar Enddruck und kommt auf 57 l; gewählt wird in beiden Fällen 80 l. Hier gilt der Enddruck 5,4 bar aus Schritt 4.1."
+      "note": "Beispielrechnung der Vaillant-Unterlage, S. 129: 6 VFK 150 H, 15 m Flexrohr 2 in 1 DN 20, VPS SC 700, 14 m. Vaillant rechnet dort gerundet und mit 5,5 bar Enddruck und kommt auf 57 l. Gewählt wird in beiden Fällen 80 l. Hier gilt der Enddruck 5,4 bar aus Schritt 4.1."
     },
     {
       "inputs": {

@@ -8,7 +8,7 @@
   "kind": "factor",
   "title": "Rohrschellenabstand",
   "summary": "Größter empfohlener Abstand nach Rohrart und Größe.",
-  "description": "Zeigt den größten empfohlenen Abstand zwischen zwei Rohrschellen nach Rohrart und Größe. Für Kupfer- und Edelstahlrohre empfehlen die technischen Regeln (DIN 1988) die Abstände; für Kunststoff-, Verbund- und Abwasserrohre gibt der Rohrhersteller die zulässigen Abstände verbindlich vor. Bei Abwasserrohren gelten getrennte Werte für waagerechte und senkrechte Leitungen. Fest- und Gleitpunkte für die Längenausdehnung sowie Gewicht von Dämmung und Medium sind zusätzlich zu beachten.",
+  "description": "Zeigt den größten empfohlenen Abstand zwischen zwei Rohrschellen nach Rohrart und Größe. Für Kupfer- und Edelstahlrohre empfehlen die technischen Regeln (DIN 1988) die Abstände. Für Kunststoff-, Verbund- und Abwasserrohre gibt der Rohrhersteller die zulässigen Abstände verbindlich vor. Bei Abwasserrohren gelten getrennte Werte für waagerechte und senkrechte Leitungen. Fest- und Gleitpunkte für die Längenausdehnung sowie Gewicht von Dämmung und Medium sind zusätzlich zu beachten.",
   "category": "Montage",
   "subcategory": "Rohre und Dämmung",
   "tags": ["heizung", "trinkwasser", "abwasser"],
@@ -653,7 +653,7 @@
             "groesse": "cu12"
           },
           "value": 1.25,
-          "rule": "Empfehlung nach DIN 1988 Teil 2 (Deutsches Kupferinstitut); die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Empfehlung nach DIN 1988 Teil 2 (Deutsches Kupferinstitut). Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -661,7 +661,7 @@
             "groesse": "cu15"
           },
           "value": 1.25,
-          "rule": "Empfehlung nach DIN 1988 Teil 2 (Deutsches Kupferinstitut); die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Empfehlung nach DIN 1988 Teil 2 (Deutsches Kupferinstitut). Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -669,7 +669,7 @@
             "groesse": "cu18"
           },
           "value": 1.5,
-          "rule": "Empfehlung nach DIN 1988 Teil 2 (Deutsches Kupferinstitut); die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Empfehlung nach DIN 1988 Teil 2 (Deutsches Kupferinstitut). Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -677,7 +677,7 @@
             "groesse": "cu22"
           },
           "value": 2.0,
-          "rule": "Empfehlung nach DIN 1988 Teil 2 (Deutsches Kupferinstitut); die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Empfehlung nach DIN 1988 Teil 2 (Deutsches Kupferinstitut). Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -685,7 +685,7 @@
             "groesse": "cu28"
           },
           "value": 2.25,
-          "rule": "Empfehlung nach DIN 1988 Teil 2 (Deutsches Kupferinstitut); die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Empfehlung nach DIN 1988 Teil 2 (Deutsches Kupferinstitut). Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -693,7 +693,7 @@
             "groesse": "cu35"
           },
           "value": 2.75,
-          "rule": "Empfehlung nach DIN 1988 Teil 2 (Auszug Edelstahl-Service-Center); die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Empfehlung nach DIN 1988 Teil 2 (Auszug Edelstahl-Service-Center). Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -701,7 +701,7 @@
             "groesse": "cu42"
           },
           "value": 3.0,
-          "rule": "Empfehlung nach DIN 1988 Teil 2 (Auszug Edelstahl-Service-Center); die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Empfehlung nach DIN 1988 Teil 2 (Auszug Edelstahl-Service-Center). Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -709,7 +709,7 @@
             "groesse": "cu54"
           },
           "value": 3.5,
-          "rule": "Empfehlung nach DIN 1988 Teil 2 (Auszug Edelstahl-Service-Center); die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Empfehlung nach DIN 1988 Teil 2 (Auszug Edelstahl-Service-Center). Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -717,7 +717,7 @@
             "groesse": "cu76p1"
           },
           "value": 4.25,
-          "rule": "Empfehlung nach DIN 1988 Teil 2 (Auszug Edelstahl-Service-Center); die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Empfehlung nach DIN 1988 Teil 2 (Auszug Edelstahl-Service-Center). Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -725,7 +725,7 @@
             "groesse": "cu88p9"
           },
           "value": 4.75,
-          "rule": "Empfehlung nach DIN 1988 Teil 2 (Auszug Edelstahl-Service-Center); die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Empfehlung nach DIN 1988 Teil 2 (Auszug Edelstahl-Service-Center). Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -733,7 +733,7 @@
             "groesse": "cu108"
           },
           "value": 5.0,
-          "rule": "Empfehlung nach DIN 1988 Teil 2 (Auszug Edelstahl-Service-Center); die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Empfehlung nach DIN 1988 Teil 2 (Auszug Edelstahl-Service-Center). Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -741,7 +741,7 @@
             "groesse": "es15"
           },
           "value": 1.25,
-          "rule": "Empfehlung nach DIN 1988 Teil 2; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Empfehlung nach DIN 1988 Teil 2. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -749,7 +749,7 @@
             "groesse": "es18"
           },
           "value": 1.5,
-          "rule": "Empfehlung nach DIN 1988 Teil 2; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Empfehlung nach DIN 1988 Teil 2. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -757,7 +757,7 @@
             "groesse": "es22"
           },
           "value": 2.0,
-          "rule": "Empfehlung nach DIN 1988 Teil 2; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Empfehlung nach DIN 1988 Teil 2. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -765,7 +765,7 @@
             "groesse": "es28"
           },
           "value": 2.25,
-          "rule": "Empfehlung nach DIN 1988 Teil 2; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Empfehlung nach DIN 1988 Teil 2. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -773,7 +773,7 @@
             "groesse": "es35"
           },
           "value": 2.75,
-          "rule": "Empfehlung nach DIN 1988 Teil 2; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Empfehlung nach DIN 1988 Teil 2. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -781,7 +781,7 @@
             "groesse": "es42"
           },
           "value": 3.0,
-          "rule": "Empfehlung nach DIN 1988 Teil 2; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Empfehlung nach DIN 1988 Teil 2. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -789,7 +789,7 @@
             "groesse": "es54"
           },
           "value": 3.5,
-          "rule": "Empfehlung nach DIN 1988 Teil 2; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Empfehlung nach DIN 1988 Teil 2. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -797,7 +797,7 @@
             "groesse": "es76p1"
           },
           "value": 4.25,
-          "rule": "Empfehlung nach DIN 1988 Teil 2; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Empfehlung nach DIN 1988 Teil 2. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -805,7 +805,7 @@
             "groesse": "es88p9"
           },
           "value": 4.75,
-          "rule": "Empfehlung nach DIN 1988 Teil 2; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Empfehlung nach DIN 1988 Teil 2. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -813,7 +813,7 @@
             "groesse": "es108"
           },
           "value": 5.0,
-          "rule": "Empfehlung nach DIN 1988 Teil 2; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Empfehlung nach DIN 1988 Teil 2. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -821,7 +821,7 @@
             "groesse": "es114p3"
           },
           "value": 5.0,
-          "rule": "Herstellerangabe (heco); die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Herstellerangabe (heco). Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -829,7 +829,7 @@
             "groesse": "es139p7"
           },
           "value": 5.0,
-          "rule": "Herstellerangabe (heco); die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Herstellerangabe (heco). Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -837,7 +837,7 @@
             "groesse": "es168p3"
           },
           "value": 5.0,
-          "rule": "Herstellerangabe (heco); die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Herstellerangabe (heco). Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -845,7 +845,7 @@
             "groesse": "vb14"
           },
           "value": 1.2,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -853,7 +853,7 @@
             "groesse": "vb16"
           },
           "value": 1.2,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -861,7 +861,7 @@
             "groesse": "vb18"
           },
           "value": 1.5,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -869,7 +869,7 @@
             "groesse": "vb20"
           },
           "value": 1.5,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -877,7 +877,7 @@
             "groesse": "vb25"
           },
           "value": 1.5,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -885,7 +885,7 @@
             "groesse": "vb26"
           },
           "value": 1.5,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -893,7 +893,7 @@
             "groesse": "vb32"
           },
           "value": 1.5,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -901,7 +901,7 @@
             "groesse": "vb40"
           },
           "value": 1.5,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -909,7 +909,7 @@
             "groesse": "vb50"
           },
           "value": 1.5,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -917,7 +917,7 @@
             "groesse": "vb63"
           },
           "value": 1.5,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -925,7 +925,7 @@
             "groesse": "px16"
           },
           "value": 0.8,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -933,7 +933,7 @@
             "groesse": "px20"
           },
           "value": 0.9,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -941,7 +941,7 @@
             "groesse": "px25"
           },
           "value": 1.0,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -949,7 +949,7 @@
             "groesse": "px32"
           },
           "value": 1.0,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -957,7 +957,7 @@
             "groesse": "px40"
           },
           "value": 1.2,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -965,7 +965,7 @@
             "groesse": "px50"
           },
           "value": 1.2,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -973,7 +973,7 @@
             "groesse": "px63"
           },
           "value": 1.2,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -981,7 +981,7 @@
             "groesse": "pb16"
           },
           "value": 0.5,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -989,7 +989,7 @@
             "groesse": "pb20"
           },
           "value": 0.6,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -997,7 +997,7 @@
             "groesse": "pb25"
           },
           "value": 0.7,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -1005,7 +1005,7 @@
             "groesse": "pb32"
           },
           "value": 0.8,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -1013,7 +1013,7 @@
             "groesse": "pb40"
           },
           "value": 1.0,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -1021,7 +1021,7 @@
             "groesse": "pb50"
           },
           "value": 1.2,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -1029,7 +1029,7 @@
             "groesse": "pb63"
           },
           "value": 1.4,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -1037,7 +1037,7 @@
             "groesse": "pc16"
           },
           "value": 0.8,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -1045,7 +1045,7 @@
             "groesse": "pc20"
           },
           "value": 0.95,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -1053,7 +1053,7 @@
             "groesse": "pc25"
           },
           "value": 1.05,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -1061,7 +1061,7 @@
             "groesse": "pc32"
           },
           "value": 1.2,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -1069,7 +1069,7 @@
             "groesse": "pc40"
           },
           "value": 1.3,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -1077,7 +1077,7 @@
             "groesse": "pc50"
           },
           "value": 1.5,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -1085,7 +1085,7 @@
             "groesse": "pc63"
           },
           "value": 1.7,
-          "rule": "Anhaltswert (MÜPRO); verbindlich sind die Angaben des Rohrherstellers; die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
+          "rule": "Anhaltswert (MÜPRO). Verbindlich sind die Angaben des Rohrherstellers. Die Quelle nennt einen Abstand ohne Unterscheidung nach Verlegerichtung"
         },
         {
           "when": {
@@ -1261,7 +1261,7 @@
             "groesse": "rp75"
           },
           "value": 1.12,
-          "rule": "höchstens 15 × Außendurchmesser (REHAU, Technische Information RAUPIANO PLUS (2025), Tab. 03-3 (Richtwerte)); Hersteller: 1125 mm, auf 1,12 m abgerundet"
+          "rule": "höchstens 15 × Außendurchmesser (REHAU, Technische Information RAUPIANO PLUS (2025), Tab. 03-3 (Richtwerte)). Hersteller: 1125 mm, auf 1,12 m abgerundet"
         },
         {
           "when": {
@@ -1285,7 +1285,7 @@
             "groesse": "rp125"
           },
           "value": 1.87,
-          "rule": "höchstens 15 × Außendurchmesser (REHAU, Technische Information RAUPIANO PLUS (2025), Tab. 03-3 (Richtwerte)); Hersteller: 1875 mm, auf 1,87 m abgerundet"
+          "rule": "höchstens 15 × Außendurchmesser (REHAU, Technische Information RAUPIANO PLUS (2025), Tab. 03-3 (Richtwerte)). Hersteller: 1875 mm, auf 1,87 m abgerundet"
         },
         {
           "when": {
@@ -1424,7 +1424,7 @@
             "groesse": "pk32"
           },
           "value": 1.5,
-          "rule": "Fallleitung; zwei Schellen je Geschoss (POLOPLAST, Technisches Handbuch POLO-KAL (2024), maximaler Schellenabstand)"
+          "rule": "Fallleitung. Zwei Schellen je Geschoss (POLOPLAST, Technisches Handbuch POLO-KAL (2024), maximaler Schellenabstand)"
         },
         {
           "when": {
@@ -1432,7 +1432,7 @@
             "groesse": "pk40"
           },
           "value": 1.5,
-          "rule": "Fallleitung; zwei Schellen je Geschoss (POLOPLAST, Technisches Handbuch POLO-KAL (2024), maximaler Schellenabstand)"
+          "rule": "Fallleitung. Zwei Schellen je Geschoss (POLOPLAST, Technisches Handbuch POLO-KAL (2024), maximaler Schellenabstand)"
         },
         {
           "when": {
@@ -1440,7 +1440,7 @@
             "groesse": "pk50"
           },
           "value": 1.5,
-          "rule": "Fallleitung; zwei Schellen je Geschoss (POLOPLAST, Technisches Handbuch POLO-KAL (2024), maximaler Schellenabstand)"
+          "rule": "Fallleitung. Zwei Schellen je Geschoss (POLOPLAST, Technisches Handbuch POLO-KAL (2024), maximaler Schellenabstand)"
         },
         {
           "when": {
@@ -1448,7 +1448,7 @@
             "groesse": "pk75"
           },
           "value": 2.0,
-          "rule": "Fallleitung; zwei Schellen je Geschoss (POLOPLAST, Technisches Handbuch POLO-KAL (2024), maximaler Schellenabstand)"
+          "rule": "Fallleitung. Zwei Schellen je Geschoss (POLOPLAST, Technisches Handbuch POLO-KAL (2024), maximaler Schellenabstand)"
         },
         {
           "when": {
@@ -1456,7 +1456,7 @@
             "groesse": "pk90"
           },
           "value": 2.0,
-          "rule": "Fallleitung; zwei Schellen je Geschoss (POLOPLAST, Technisches Handbuch POLO-KAL (2024), maximaler Schellenabstand)"
+          "rule": "Fallleitung. Zwei Schellen je Geschoss (POLOPLAST, Technisches Handbuch POLO-KAL (2024), maximaler Schellenabstand)"
         },
         {
           "when": {
@@ -1464,7 +1464,7 @@
             "groesse": "pk110"
           },
           "value": 2.0,
-          "rule": "Fallleitung; zwei Schellen je Geschoss (POLOPLAST, Technisches Handbuch POLO-KAL (2024), maximaler Schellenabstand)"
+          "rule": "Fallleitung. Zwei Schellen je Geschoss (POLOPLAST, Technisches Handbuch POLO-KAL (2024), maximaler Schellenabstand)"
         },
         {
           "when": {
@@ -1472,7 +1472,7 @@
             "groesse": "pk125"
           },
           "value": 2.0,
-          "rule": "Fallleitung; zwei Schellen je Geschoss (POLOPLAST, Technisches Handbuch POLO-KAL (2024), maximaler Schellenabstand)"
+          "rule": "Fallleitung. Zwei Schellen je Geschoss (POLOPLAST, Technisches Handbuch POLO-KAL (2024), maximaler Schellenabstand)"
         },
         {
           "when": {
@@ -1480,7 +1480,7 @@
             "groesse": "pk160"
           },
           "value": 2.0,
-          "rule": "Fallleitung; zwei Schellen je Geschoss (POLOPLAST, Technisches Handbuch POLO-KAL (2024), maximaler Schellenabstand)"
+          "rule": "Fallleitung. Zwei Schellen je Geschoss (POLOPLAST, Technisches Handbuch POLO-KAL (2024), maximaler Schellenabstand)"
         },
         {
           "when": {
@@ -1488,7 +1488,7 @@
             "groesse": "pk200"
           },
           "value": 2.0,
-          "rule": "Fallleitung; zwei Schellen je Geschoss (POLOPLAST, Technisches Handbuch POLO-KAL (2024), maximaler Schellenabstand)"
+          "rule": "Fallleitung. Zwei Schellen je Geschoss (POLOPLAST, Technisches Handbuch POLO-KAL (2024), maximaler Schellenabstand)"
         },
         {
           "when": {
@@ -1496,7 +1496,7 @@
             "groesse": "pk250"
           },
           "value": 2.0,
-          "rule": "Fallleitung; zwei Schellen je Geschoss (POLOPLAST, Technisches Handbuch POLO-KAL (2024), maximaler Schellenabstand)"
+          "rule": "Fallleitung. Zwei Schellen je Geschoss (POLOPLAST, Technisches Handbuch POLO-KAL (2024), maximaler Schellenabstand)"
         },
         {
           "when": {

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200">
+  <defs>
+    <marker id="vieleck-dim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path class="dim-head" d="M0 0L10 5L0 10z"/>
+    </marker>
+  </defs>
+  <!-- Regelmäßiges n-Eck, gezeichnet als Sechseck: Fläche A -->
+  <path class="area" d="M205 100L167.5 165H92.5L55 100L92.5 35H167.5Z"/>
+  <path class="line" d="M205 100L167.5 165H92.5L55 100L92.5 35H167.5Z"/>
+  <text class="sym" x="130" y="105" text-anchor="middle">A</text>
+  <!-- Ecken n: eine Ecke markiert -->
+  <circle class="dim-head" cx="55" cy="100" r="2.5"/>
+  <text class="sym" x="40" y="106">n</text>
+  <!-- Umfang U: Bogen außen entlang der Kontur -->
+  <path class="dim" d="M114.4 11.4A90 90 0 0 1 198.9 42.1" marker-end="url(#vieleck-dim)"/>
+  <text class="sym" x="206" y="32">U</text>
+  <!-- Seitenlänge a -->
+  <line class="dim" x1="92.5" y1="170" x2="92.5" y2="196"/>
+  <line class="dim" x1="167.5" y1="170" x2="167.5" y2="196"/>
+  <line class="dim" x1="93.5" y1="190" x2="166.5" y2="190" marker-start="url(#vieleck-dim)" marker-end="url(#vieleck-dim)"/>
+  <text class="sym" x="126" y="184">a</text>
+</svg>

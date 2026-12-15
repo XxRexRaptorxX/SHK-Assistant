@@ -19,20 +19,20 @@
     { "key": "land", "label": "Landesrecht Bayern", "binding": true, "description": "Gilt nur in Bayern und ist dort bindend. Bundesrecht geht ihm vor (Art. 31 GG). Andere Bundesländer haben eigene Vorschriften, die hier nicht aufgeführt sind." },
     { "key": "uvv", "label": "Unfallverhütungsvorschrift", "binding": true, "description": "Eigenes Recht der Unfallversicherungsträger (§ 15 SGB VII), bindend für Unternehmer und Versicherte. Gilt nur, soweit staatliche Arbeitsschutzvorschriften das Thema nicht regeln." },
     { "key": "muster", "label": "Muster (Landesrecht)", "binding": false, "description": "Das Muster selbst bindet nicht. Bindend ist die daraus entstandene Verordnung des Bundeslands, die dem Bundesrecht nachgeht." },
-    { "key": "technik", "label": "Technisches Regelwerk", "binding": false, "description": "Normen, Technische Regeln und DGUV Regeln sind keine Gesetze und untereinander nicht gestuft. Verbindlich werden sie, wenn Gesetz, Verordnung oder Vertrag darauf verweisen; vor Gericht dienen sie oft als Maßstab für die anerkannten Regeln der Technik." },
+    { "key": "technik", "label": "Technisches Regelwerk", "binding": false, "description": "Normen, Technische Regeln und DGUV Regeln sind keine Gesetze und untereinander nicht gestuft. Verbindlich werden sie, wenn Gesetz, Verordnung oder Vertrag darauf verweisen. Vor Gericht dienen sie oft als Maßstab für die anerkannten Regeln der Technik." },
     { "key": "hilfe", "label": "Arbeitshilfe", "binding": false, "description": "Fachbuch oder Praxishilfe ohne eigene Rechtswirkung." }
   ],
   "levelNote": "Grobe Einordnung, keine Rechtsberatung. Ein niedriger Rang heißt nicht, dass man ein Regelwerk übergehen darf: Wer davon abweicht, muss im Streitfall oft belegen, dass die Arbeit trotzdem fachgerecht ist.",
   "topics": [
     { "key": "heizoel", "label": "Heizöl", "aliases": ["Ölheizung", "Öltank", "Ölfeuerung"], "practical": { "norm": "troel", "reason": "Als Nachschlagewerk für alle gedacht, die mit Ölheizungen arbeiten: von der Tankaufstellung über Leitungen bis zur Abgasanlage, die TRwS 791 steht im Anhang." } },
     { "key": "erdgas", "label": "Erdgas", "aliases": ["Gasheizung", "Gasinstallation", "Gasleitung"], "practical": { "norm": "g600", "reason": "Bündelt die Gasinstallation im Gebäude in einem Werk: Leitungen, Bemessung, Aufstellung der Geräte, Verbrennungsluft und Abgas." } },
-    { "key": "fluessiggas", "label": "Flüssiggas", "aliases": ["LPG", "Propan", "Gastank"], "practical": { "norm": "trf", "reason": "Das technische Regelwerk zur Flüssiggasanlage selbst; die DGUV-Schriften daneben zielen vor allem auf den Arbeitsschutz." } },
-    { "key": "fluessigFreizeit", "label": "Flüssiggas in Freizeitfahrzeugen", "aliases": ["Wohnmobil", "Wohnwagen", "Caravan", "Camping", "Mobilheim", "Gasprüfung"], "practical": { "norm": "g607", "reason": "Regelt Betrieb und Prüfung genau dieser Anlagen; die Gasprüfung nach § 60 StVZO läuft danach." } },
+    { "key": "fluessiggas", "label": "Flüssiggas", "aliases": ["LPG", "Propan", "Gastank"], "practical": { "norm": "trf", "reason": "Das technische Regelwerk zur Flüssiggasanlage selbst. Die DGUV-Schriften daneben zielen vor allem auf den Arbeitsschutz." } },
+    { "key": "fluessigFreizeit", "label": "Flüssiggas in Freizeitfahrzeugen", "aliases": ["Wohnmobil", "Wohnwagen", "Caravan", "Camping", "Mobilheim", "Gasprüfung"], "practical": { "norm": "g607", "reason": "Regelt Betrieb und Prüfung genau dieser Anlagen. Die Gasprüfung nach § 60 StVZO läuft danach." } },
     { "key": "fluessigGewerbe", "label": "Flüssiggas gewerblich", "note": "auch in Fahrzeugen", "aliases": ["Food Truck", "Foodtruck", "Imbisswagen", "Verkaufswagen", "Hähnchengrill", "Flüssiggasflasche", "Flaschenanlage"], "practical": { "norm": "dguvR110010", "reason": "Die für den gewerblichen Bereich zentrale Regel: Aufstellung, Dichtheitskontrolle, Betrieb und Prüfung, auch für Anlagen in oder an Fahrzeugen." } },
-    { "key": "holz", "label": "Holz und Pellets", "aliases": ["Pelletheizung", "Pelletlager", "Scheitholz", "Festbrennstoff"], "practical": { "norm": "vdi3464", "reason": "Konkrete Vorgaben zu Ausführung und Ausstattung des Pelletlagers; die übrigen Einträge betreffen vor allem Kessel, Brennstoff und Emissionen." } },
+    { "key": "holz", "label": "Holz und Pellets", "aliases": ["Pelletheizung", "Pelletlager", "Scheitholz", "Festbrennstoff"], "practical": { "norm": "vdi3464", "reason": "Konkrete Vorgaben zu Ausführung und Ausstattung des Pelletlagers. Die übrigen Einträge betreffen vor allem Kessel, Brennstoff und Emissionen." } },
     { "key": "heizung", "label": "Heizung", "aliases": ["Warmwasserheizung", "Fußbodenheizung", "Heizlast", "Heizungswasser"], "practical": { "norm": "din12828", "reason": "Deckt die ganze Warmwasser-Heizung ab, von der Wärmeerzeugung über die Verteilung bis zu Abgabe und Regelung." } },
     { "key": "waermepumpe", "label": "Wärmepumpe", "aliases": ["Kältemittel", "Erdwärme", "Erdsonde"], "practical": { "norm": "vdi4645", "reason": "Führt von der Voruntersuchung bis zur Inbetriebnahme und gibt Hinweise zu hydraulischen Schaltungen, Dimensionierung und Dokumentation." } },
-    { "key": "solar", "label": "Solarthermie", "aliases": ["Sonnenkollektor", "Solaranlage"], "practical": { "norm": "vdi6002", "reason": "Behandelt die Anlage als Ganzes; die übrigen Einträge zielen vor allem auf Kollektoren und fertige Produkte." } },
+    { "key": "solar", "label": "Solarthermie", "aliases": ["Sonnenkollektor", "Solaranlage"], "practical": { "norm": "vdi6002", "reason": "Behandelt die Anlage als Ganzes. Die übrigen Einträge zielen vor allem auf Kollektoren und fertige Produkte." } },
     { "key": "abgas", "label": "Abgas und Schornstein", "aliases": ["Abgasanlage", "Kamin", "Schornsteinfeger", "Feuerstätte"], "practical": { "norm": "din18160", "reason": "Die nationale Norm für Planung und Ausführung, auch für Montage, Sanierung und Abnahme." } },
     { "key": "trinkwasser", "label": "Trinkwasser", "aliases": ["Trinkwasserinstallation", "Legionellen", "Zirkulation", "Warmwasser"], "practical": { "norm": "din1988200", "reason": "Die deutsche Ergänzung zur DIN EN 806 für die übliche Installation: Planung, Bauteile, Apparate und Werkstoffe." } },
     { "key": "abwasser", "label": "Abwasser", "aliases": ["Entwässerung", "Grundleitung", "Dichtheitsprüfung", "Rückstau"], "practical": { "norm": "din1986100", "reason": "Sagt, was für Gebäude und Grundstücke in Deutschland zusätzlich zu den europäischen Normen gilt." } },
@@ -185,7 +185,7 @@
       "type": "accident",
       "level": "technik",
       "aliases": ["Flüssiggas Arbeitsschutz"],
-      "description": "Hilft Arbeitgebern, den Arbeitsschutz bei Flüssiggas umzusetzen; behandelt Aufstellung, Dichtheitskontrolle, Betrieb und Prüfung der Anlagen.",
+      "description": "Hilft Arbeitgebern, den Arbeitsschutz bei Flüssiggas umzusetzen. Behandelt Aufstellung, Dichtheitskontrolle, Betrieb und Prüfung der Anlagen.",
       "edition": "Stand 11/2024",
       "url": "https://publikationen.dguv.de/regelwerk/dguv-regeln/3406/verwendung-von-fluessiggas",
       "topics": ["fluessiggas", "gewerblich", "fluessigGewerbe"]
@@ -645,7 +645,7 @@
       "level": "eu",
       "aliases": ["BauPVO", "CPR", "Leistungserklärung", "305/2011"],
       "description": "Regeln für die Vermarktung von Bauprodukten, u. a. Leistungserklärung und CE-Kennzeichnung.",
-      "note": "Löst die Verordnung (EU) 305/2011 schrittweise ab; ihre letzten Teile gelten laut EUR-Lex bis 2040.",
+      "note": "Löst die Verordnung (EU) 305/2011 schrittweise ab. Ihre letzten Teile gelten laut EUR-Lex bis 2040.",
       "lowPractice": "Richtet sich vor allem an Hersteller, Importeure und Händler von Bauprodukten.",
       "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R3110",
       "topics": ["abgas", "abwasser", "lueftung"]
@@ -826,7 +826,7 @@
       "aliases": ["W 551", "Legionellen", "Trinkwassererwärmung"],
       "description": "Technische Maßnahmen gegen Legionellenwachstum in Trinkwassererwärmungs- und Leitungsanlagen: Planung, Betrieb und Sanierung.",
       "edition": "2004-04",
-      "note": "Wird zu einer mehrteiligen Reihe umgebaut; beim DVGW den aktuellen Stand prüfen.",
+      "note": "Wird zu einer mehrteiligen Reihe umgebaut. Beim DVGW den aktuellen Stand prüfen.",
       "url": "https://www.dinmedia.de/de/technische-regel/dvgw-w-551/74193855",
       "topics": ["trinkwasser"]
     },
@@ -889,7 +889,7 @@
       "aliases": ["DIN 1986", "Grundstücksentwässerung", "Regenentwässerung"],
       "description": "Nationale Bestimmungen für Entwässerungsanlagen in Gebäuden und auf Grundstücken, in Verbindung mit DIN EN 752 und DIN EN 12056.",
       "edition": "2026-11",
-      "note": "Neue Ausgabe; ersetzt die Ausgabe 2016-12.",
+      "note": "Neue Ausgabe. Ersetzt die Ausgabe 2016-12.",
       "url": "https://www.dinmedia.de/de/norm/din-1986-100/406370783",
       "topics": ["abwasser"]
     },
@@ -962,7 +962,7 @@
       "aliases": ["DIN EN 16798", "Klimaanlage", "Nichtwohngebäude"],
       "description": "Leistungsanforderungen an Lüftungs- und Klimaanlagen sowie Raumkühlsysteme in Nichtwohngebäuden.",
       "edition": "2026-10",
-      "note": "Neue Ausgabe; ersetzt die Ausgabe 2017-11.",
+      "note": "Neue Ausgabe. Ersetzt die Ausgabe 2017-11.",
       "url": "https://www.dinmedia.de/de/norm/din-en-16798-3/390958579",
       "topics": ["lueftung", "gewerblich"]
     },
@@ -973,7 +973,7 @@
       "type": "rule",
       "level": "technik",
       "aliases": ["VDI 2052", "Küchenabluft", "Gewerbeküche"],
-      "description": "Luftbehandlung, Bemessung und Aufbau von Lüftungsanlagen in gewerblichen Küchen und zugehörigen Räumen; nicht für gewerbliche Kleinstküchen.",
+      "description": "Luftbehandlung, Bemessung und Aufbau von Lüftungsanlagen in gewerblichen Küchen und zugehörigen Räumen. Nicht für gewerbliche Kleinstküchen.",
       "edition": "2017-04",
       "url": "https://www.dinmedia.de/de/technische-regel/vdi-2052-blatt-1/270653080",
       "topics": ["lueftung", "gewerblich"]
@@ -987,7 +987,7 @@
       "aliases": ["DIN EN 16282", "Küchenlüftung", "Gewerbeküche"],
       "description": "Allgemeine technische, hygienische und ergonomische Anforderungen an die Be- und Entlüftung gewerblicher Küchen.",
       "edition": "2026-09",
-      "note": "Neue Ausgabe; ersetzt die Ausgabe 2017-12.",
+      "note": "Neue Ausgabe. Ersetzt die Ausgabe 2017-12.",
       "url": "https://www.dinmedia.de/de/norm/din-en-16282-1/403754436",
       "topics": ["lueftung", "gewerblich"]
     },
@@ -1079,7 +1079,7 @@
       "type": "law",
       "level": "verordnung",
       "aliases": ["MCP-Verordnung", "Feuerungsanlagen ab 1 MW"],
-      "description": "Mittelgroße Feuerungsanlagen; dazu zählen gas- und ölbefeuerte Anlagen ab 1 MW Feuerungswärmeleistung.",
+      "description": "Mittelgroße Feuerungsanlagen. Dazu zählen gas- und ölbefeuerte Anlagen ab 1 MW Feuerungswärmeleistung.",
       "url": "https://www.gesetze-im-internet.de/bimschv_44/",
       "topics": ["abgas", "gewerblich"]
     },

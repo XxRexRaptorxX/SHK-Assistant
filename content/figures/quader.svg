@@ -9,7 +9,7 @@
   <path class="line" d="M40 70H200V190H40ZM40 70L100 25H260L200 70M200 190L260 145V25"/>
   <!-- verdeckte Kanten -->
   <path class="thin dash" d="M40 190L100 145H260M100 145V25"/>
-  <text class="sym" x="112" y="136">V</text>
+  <text class="sym" x="120" y="135" text-anchor="middle">V</text>
   <!-- Länge l -->
   <line class="dim" x1="40" y1="195" x2="40" y2="222"/>
   <line class="dim" x1="200" y1="195" x2="200" y2="222"/>

@@ -1,0 +1,23 @@
+{
+  "id": "lexicon.kilosiemens",
+  "visibility": "public",
+  "status": "verified",
+  "source": "Eigene Kurzbeschreibung; Umrechnung berechnet aus dem Umrechner „Elektr. Leitwert“; Wikipedia „Siemens (Einheit)“, https://de.wikipedia.org/wiki/Siemens_(Einheit)",
+  "verifiedBy": "AI",
+  "verifiedAt": "2026-12-11",
+  "term": "Kilosiemens",
+  "synonyms": [
+    "kS"
+  ],
+  "categories": [
+    "einheiten"
+  ],
+  "tags": ["strom"],
+  "definition": "**Kilosiemens** (kS) ist eine Einheit für den elektrischen Leitwert. 1 kS = 1.000 S.",
+  "related": [
+    "lexicon.siemens"
+  ],
+  "converters": [
+    "converter.leitwert"
+  ]
+}

@@ -65,6 +65,14 @@ describe('Konstanten in Formel und Legende', () => {
     expect(legend).toContain('≈ 3,14159')
   })
 
+  it('erklärt cot als Kotangens mit Lexikon-Link', () => {
+    const legend = legendAt('geometrie.vieleck-flaeche')
+    expect(legend).toContain('>cot</dt>')
+    expect(legend).toMatch(/href="\/lexikon\/kotangens"[^>]*>Kotangens</)
+    expect(legend).toContain('= 1 / tan')
+    expect(legendAt('geometrie.kreisflaeche')).not.toContain('Kotangens')
+  })
+
   it('zeigt √3 als Verkettungsfaktor statt sqrt(3)', () => {
     const page = pageAt('elektrotechnik.drehstromleistung')
     expect(formatExpression(formula('formula.elektrotechnik.drehstromleistung'))).toBe('√3 · U · I')

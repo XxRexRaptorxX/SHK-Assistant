@@ -8,7 +8,7 @@
   "title": "Volumenstrom aus Wärmeleistung",
   "description": "Berechnet den nötigen Volumenstrom eines Heizkreises aus Wärmeleistung, Dichte, spezifischer Wärmekapazität und Spreizung.\n\n**Wichtig:** Bei Frostschutzgemischen Dichte und spezifische Wärmekapazität anpassen.\n\n**Praxis:** Pumpenauslegung, Rohrdimensionierung und hydraulischer Abgleich in Heizungs-, Solar- und Kühlanlagen.",
   "explanation": {
-    "working": "Jedes Kilogramm Wasser, das um die Spreizung ΔT abkühlt, gibt die Wärme c · ΔT ab. Ein Kubikmeter enthält ρ Kilogramm und gibt deshalb ρ · c · ΔT ab. Um die Leistung Q̇ zu übertragen, muss pro Zeit so viel Volumen fließen, dass V̇ · ρ · c · ΔT = Q̇ ist:\n\n1. Wärme je Kubikmeter berechnen: ρ · c · ΔT (kg/m³ · Wh/(kg·K) · K = Wh/m³).\n2. Wärmeleistung durch diesen Wert teilen: V̇ = Q̇ / (ρ · c · ΔT).\n3. Einheit: kW / (Wh/m³) = 1000 m³/h; die App rechnet das selbst um.\n\nHalbe Spreizung bedeutet doppelten Volumenstrom.",
+    "working": "Jedes Kilogramm Wasser, das um die Spreizung ΔT abkühlt, gibt die Wärme c · ΔT ab. Ein Kubikmeter enthält ρ Kilogramm und gibt deshalb ρ · c · ΔT ab. Um die Leistung Q̇ zu übertragen, muss pro Zeit so viel Volumen fließen, dass V̇ · ρ · c · ΔT = Q̇ ist:\n\n1. Wärme je Kubikmeter berechnen: ρ · c · ΔT (kg/m³ · Wh/(kg·K) · K = Wh/m³).\n2. Wärmeleistung durch diesen Wert teilen: V̇ = Q̇ / (ρ · c · ΔT).\n3. Einheit: kW / (Wh/m³) = 1000 m³/h. Die App rechnet das selbst um.\n\nHalbe Spreizung bedeutet doppelten Volumenstrom.",
     "meaning": "V̇ ist der Volumenstrom, den die Pumpe durch den Kreis fördern muss, damit er bei der gewählten Spreizung die Leistung überträgt. Mit ihm werden Pumpe, Rohrdurchmesser und Voreinstellungen ausgelegt."
   },
   "category": "Heizungstechnik",
@@ -73,7 +73,7 @@
       "decimals": 2,
       "description": "Berechnet die übertragene Wärmeleistung aus Volumenstrom, Dichte, spezifischer Wärmekapazität und Spreizung.\n\n**Praxis:** Leistung eines Heizkreises abschätzen, z. B. mit Volumenstrom und Temperaturen von Pumpe oder Wärmemengenzähler.",
       "explanation": {
-        "working": "Ausgangspunkt ist V̇ = Q̇ / (ρ · c · ΔT). Beide Seiten mal ρ · c · ΔT ergibt Q̇ = V̇ · ρ · c · ΔT: Volumenstrom mal Wärme je Kubikmeter.\n\n1. Wärme je Kubikmeter: ρ · c · ΔT (Wh/m³).\n2. Mit dem Volumenstrom multiplizieren (m³/h · Wh/m³ = W; die App rechnet in kW um).",
+        "working": "Ausgangspunkt ist V̇ = Q̇ / (ρ · c · ΔT). Beide Seiten mal ρ · c · ΔT ergibt Q̇ = V̇ · ρ · c · ΔT: Volumenstrom mal Wärme je Kubikmeter.\n\n1. Wärme je Kubikmeter: ρ · c · ΔT (Wh/m³).\n2. Mit dem Volumenstrom multiplizieren (m³/h · Wh/m³ = W, die App rechnet in kW um).",
         "meaning": "Q̇ ist die Wärmeleistung, die der Volumenstrom bei dieser Spreizung überträgt, z. B. die tatsächliche Leistung eines Heizkreises aus gemessenem Durchfluss sowie Vor- und Rücklauftemperatur."
       }
     },

@@ -63,7 +63,7 @@ export function ContentReportDialog({
     title,
     url: typeof window === 'undefined' ? '' : window.location.href,
     version: __APP_VERSION__,
-    edition: isInternalEdition ? 'intern' : 'öffentlich',
+    edition: isInternalEdition ? 'Beta' : 'öffentlich',
     state: entry.status === 'verified' ? `geprüft am ${formatIsoDate(entry.verifiedAt)} (${entry.verifiedBy})` : 'ungeprüft',
     message,
   })

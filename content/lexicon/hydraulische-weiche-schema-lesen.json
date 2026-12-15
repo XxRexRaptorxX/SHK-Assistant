@@ -11,7 +11,7 @@
     "hydraulik"
   ],
   "tags": ["heizung"],
-  "definition": "Um eine **hydraulische Weiche im Schema zu lesen**, sucht man die Anschlüsse für Erzeugervorlauf, Erzeugerrücklauf, Verbrauchervorlauf und Verbraucherrücklauf. Meist liegen die Erzeugeranschlüsse auf der einen Seite und die Verbraucheranschlüsse auf der anderen; die Vorläufe sind oben, die Rückläufe unten.",
+  "definition": "Um eine **hydraulische Weiche im Schema zu lesen**, sucht man die Anschlüsse für Erzeugervorlauf, Erzeugerrücklauf, Verbrauchervorlauf und Verbraucherrücklauf. Meist liegen die Erzeugeranschlüsse auf der einen Seite und die Verbraucheranschlüsse auf der anderen. Die Vorläufe sind oben, die Rückläufe unten.",
   "related": [
     "lexicon.hydraulische-weiche",
     "lexicon.hydraulische-weiche-schema",
