@@ -1,0 +1,1338 @@
+{
+  "id": "error-codes.buderus-logamax-plus-gb162-v3",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Installations- und Wartungsanleitung Logamax plus GB162-15/25/35 V3 (6720806997), 2015/04, Tab. 20 Display-Codes, S. 34–39",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Buderus",
+  "deviceType": "Gas-Brennwertgerät (wandhängend)",
+  "series": [
+    "Logamax plus GB162-15 V3, GB162-25 V3, GB162-35 V3"
+  ],
+  "controller": "Brennerautomat mit Kesselidentifikationsmodul (KIM), Bedienfeld Logamatic BC10. „code“ = Display-Code, „subCode“ = dreistelliger Zusatzcode",
+  "validity": "Installations- und Wartungsanleitung 6720806997 (2015/04), Ausgabe mit Länderkennung CH, Tab. 20 Display-Codes. Code-Typ 2 = blockierend, 3 = verriegelnd (blinkend), Codes ohne Code-Typ sind in der Tabelle ohne Angabe. Zeilen mit verbundenen Tabellenzellen teilen sich Erklärung und Maßnahmen. Die Vorlage lässt an mehreren Stellen offenbar ein Wort weg (z. B. „Betriebs prüfen“, „misst keinen anstieg“), die Texte sind unverändert übernommen. Die Datei stammt von einem Händler-Server, nicht direkt von Buderus.",
+  "documents": [
+    {
+      "title": "Installations- und Wartungsanleitung Gas-Brennwertgeräte Logamax plus GB162-15/25/35 V3",
+      "number": "6720806997",
+      "edition": "2015/04",
+      "url": "https://www.intec-heizung.de/media/pdf/89/6d/e2/Buderus-Logamax-plus-GB162-15_25_35-V3-Installations-u-Wartungsanleitung.pdf",
+      "pages": "34–39"
+    }
+  ],
+  "codes": [
+    {
+      "code": "-A",
+      "subCode": "208",
+      "meaning": "Das Gas-Brennwertgerät befindet sich im Schornsteinfegerbetrieb oder Servicebetrieb",
+      "causes": [],
+      "remedies": [],
+      "page": "34"
+    },
+    {
+      "code": "-H",
+      "subCode": "200",
+      "meaning": "Das Gas-Brennwertgerät befindet sich im Heizbetrieb",
+      "causes": [],
+      "remedies": [],
+      "page": "34"
+    },
+    {
+      "code": "=H",
+      "subCode": "201",
+      "meaning": "Das Gas-Brennwertgerät befindet sich im Warmwasserbetrieb",
+      "causes": [],
+      "remedies": [],
+      "page": "34"
+    },
+    {
+      "code": "0A",
+      "subCode": "202",
+      "meaning": "Wartephase des Gas-Brennwertgerätes. Wärmeanforderung durch Logamatic RC-Regelgerät oder einen ON/OFF- Thermostat erfolgt in Intervallen von weniger als 10 Minuten",
+      "causes": [],
+      "remedies": [],
+      "page": "34"
+    },
+    {
+      "code": "0A",
+      "subCode": "305",
+      "meaning": "Wartephase des Gas-Brennwertgerätes nach Abschluss der Warmwasserbereitung",
+      "causes": [],
+      "remedies": [],
+      "page": "34"
+    },
+    {
+      "code": "0A",
+      "subCode": "353",
+      "meaning": "Wartephase des Gas-Brennwertgerätes. In den letzten 24 Stunden war das Gas-Brennwertgerät max. Minuten abgeschaltet",
+      "causes": [],
+      "remedies": [],
+      "page": "34"
+    },
+    {
+      "code": "0C",
+      "subCode": "283",
+      "meaning": "Das Gas-Brennwertgerät bereitet sich auf einen Brennerstart vor. Gebläse und Pumpe starten",
+      "causes": [],
+      "remedies": [],
+      "page": "34"
+    },
+    {
+      "code": "0E",
+      "subCode": "265",
+      "meaning": "Wartephase des Gas-Brennwertgerätes. Das Gas-Brennwertgerät schaltet als Reaktion auf die Wärmeanforderung regelmäßig auf Niedriglast ein",
+      "causes": [],
+      "remedies": [],
+      "page": "35"
+    },
+    {
+      "code": "0H",
+      "subCode": "203",
+      "meaning": "Das Gas-Brennwertgerät steht in Betriebsbereitschaft",
+      "causes": [],
+      "remedies": [],
+      "page": "35"
+    },
+    {
+      "code": "0L",
+      "subCode": "284",
+      "meaning": "Die Gasarmatur wird angesteuert",
+      "causes": [],
+      "remedies": [],
+      "page": "35"
+    },
+    {
+      "code": "0U",
+      "subCode": "270",
+      "meaning": "Das Gas-Brennwertgerät wird hochgefahren",
+      "causes": [],
+      "remedies": [],
+      "page": "35"
+    },
+    {
+      "code": "0Y",
+      "subCode": "204",
+      "meaning": "Wartephase des Gas-Brennwertgerätes. Die gemessene Vorlauftemperatur ist höher als die berechnete oder eingestellte Heizwassertemperatur",
+      "causes": [],
+      "remedies": [
+        "Eingestellte Heizwassertemperatur am Gas-Brennwertgerät prüfen. Heizwassertemperatur bei Bedarf erhöhen",
+        "Bei einer außentemperaturgeführte Regelung die eingestellte Heizkurve am Raumthermostat prüfen. Heizkurve bei Bedarf ändern",
+        "Verkabelung und Funktion des Speichertemperaturfühlers prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "0Y",
+      "subCode": "276",
+      "meaning": "Vom Vorlauftemperaturfühler gemessene Temperatur ist höher als 95 °C",
+      "behavior": "Blockierender Störungs-Code: Gerät bleibt eingeschaltet und versucht, die Störung selbst zu beheben",
+      "causes": [],
+      "remedies": [
+        "Betriebs prüfen. Heizungsanlage und Gas-Brennwertgerät entlüften",
+        "Heizungsanlage auf ausreichenden Wasserdurchfluss prüfen",
+        "Verkabelung und Funktion der Pumpe und des Vorlauftemperaturfühlers prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "0Y",
+      "subCode": "277",
+      "meaning": "Vom Sicherheitstemperaturfühler gemessene Temperatur ist höher als 95 °C",
+      "behavior": "Blockierender Störungs-Code: Gerät bleibt eingeschaltet und versucht, die Störung selbst zu beheben",
+      "causes": [],
+      "remedies": [
+        "Betriebs prüfen. Heizungsanlage und Gas-Brennwertgerät entlüften",
+        "Heizungsanlage auf ausreichenden Wasserdurchfluss prüfen",
+        "Verkabelung und Funktion der Pumpe und des Sicherheitstemperaturfühlers prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "0Y",
+      "subCode": "285",
+      "meaning": "Vom Rücklauftemperaturfühler gemessene Temperatur ist höher als 95 °C",
+      "behavior": "Blockierender Störungs-Code: Gerät bleibt eingeschaltet und versucht, die Störung selbst zu beheben",
+      "causes": [],
+      "remedies": [
+        "Betriebs prüfen. Heizungsanlage und Gas-Brennwertgerät entlüften",
+        "Heizungsanlage auf ausreichenden Wasserdurchfluss prüfen",
+        "Verkabelung und Funktion der Pumpe und des Rücklauftemperaturfühlers prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "1A",
+      "subCode": "316",
+      "meaning": "Vom Abgastemperaturfühler gemessene Temperatur ist zu hoch",
+      "behavior": "Blockierender oder verriegelnder Störungs-Code (Code-Typ 2 und 3)",
+      "causes": [],
+      "remedies": [
+        "Betriebs prüfen. Heizungsanlage und Gas-Brennwertgerät entlüften",
+        "Heizungsanlage auf ausreichenden Wasserdurchfluss prüfen",
+        "Verkabelung und Funktion der Pumpe und des Abgastemperaturfühlers prüfen",
+        "Gas-Brennwertgerät auf Verschmutzungen prüfen. Gas-Brennwertgerät bei Bedarf warten"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "1C",
+      "subCode": "210",
+      "meaning": "Vom Abgastemperaturfühler gemessene Temperatur ist zu hoch und ist dadurch geöffnet",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Funktion des Abgastemperaturfühlers prüfen Bauteil bei Bedarf austauschen",
+        "Gas-Brennwertgerät auf Verschmutzung prüfen. Gas-Brennwertgerät bei Bedarf warten"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "1P",
+      "subCode": "346",
+      "meaning": "Die vom Abgastemperaturfühler gemessene Temperatur steigt sehr schnell an",
+      "behavior": "Blockierender Störungs-Code: Gerät bleibt eingeschaltet und versucht, die Störung selbst zu beheben",
+      "causes": [],
+      "remedies": [
+        "Betriebs prüfen. Heizungsanlage und Gas-Brennwertgerät entlüften",
+        "Heizungsanlage auf ausreichenden Wasserdurchfluss prüfen",
+        "Verkabelung und Funktion der Pumpe und des Abgastemperaturfühlers prüfen",
+        "Gas-Brennwertgerät auf Verschmutzungen prüfen. Gas-Brennwertgerät bei Bedarf warten"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "1U",
+      "subCode": "317",
+      "meaning": "Kurzschluss des Abgastemperaturfühlers",
+      "behavior": "Blockierender oder verriegelnder Störungs-Code (Code-Typ 2 und 3)",
+      "causes": [],
+      "remedies": [
+        "Funktion des Abgastemperaturfühlers prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "1Y",
+      "subCode": "318",
+      "meaning": "Störung des Abgastemperaturfühlers",
+      "behavior": "Blockierender oder verriegelnder Störungs-Code (Code-Typ 2 und 3)",
+      "causes": [],
+      "remedies": [],
+      "page": "35"
+    },
+    {
+      "code": "2A",
+      "subCode": "343",
+      "meaning": "Während Warmwasserbetrieb: Der Abgastemperaturfühler misst einen Temperaturanstieg, aber der Vorlauftemperaturfühler nicht",
+      "behavior": "Blockierender Störungs-Code: Gerät bleibt eingeschaltet und versucht, die Störung selbst zu beheben",
+      "causes": [],
+      "remedies": [
+        "Betriebs prüfen. Heizungsanlage und Gas-Brennwertgerät entlüften",
+        "Heizungsanlage auf ausreichenden Wasserdurchfluss prüfen",
+        "Verkabelung und Funktion der Pumpe und des Vorlauftemperaturfühlers prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "2A",
+      "subCode": "344",
+      "meaning": "Während Warmwasserbetrieb: Der Abgastemperaturfühler misst einen Temperaturanstieg, aber der Vorlauftemperaturfühler nicht",
+      "behavior": "Blockierender Störungs-Code: Gerät bleibt eingeschaltet und versucht, die Störung selbst zu beheben",
+      "causes": [],
+      "remedies": [
+        "Betriebs prüfen. Heizungsanlage und Gas-Brennwertgerät entlüften",
+        "Verkabelung und Funktion der Pumpe und des Vorlauftemperaturfühlers prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "2C",
+      "subCode": "348",
+      "meaning": "Während Warmwasserbetrieb: Die Vorlauftemperatur ist höher als 85 °C",
+      "behavior": "Blockierender Störungs-Code: Gerät bleibt eingeschaltet und versucht, die Störung selbst zu beheben",
+      "causes": [],
+      "remedies": [],
+      "page": "35"
+    },
+    {
+      "code": "2E",
+      "subCode": "207",
+      "meaning": "Der Betriebs ist zu niedrig, weniger als 0,2 bar",
+      "behavior": "Blockierender Störungs-Code: Gerät bleibt eingeschaltet und versucht, die Störung selbst zu beheben",
+      "causes": [],
+      "remedies": [
+        "Heizungsanlage bis zu 2 bar füllen",
+        "Ausdehnungsgefäß prüfen",
+        "Heizungsanlage auf undichte Stellen prüfen",
+        "Verkabelung und Funktion des Druckfühlers prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "2F",
+      "subCode": "260",
+      "meaning": "Der Vorlauftemperaturfühler misst keinen Temperaturanstieg nach einem Brennerstart",
+      "behavior": "Blockierender Störungs-Code: Gerät bleibt eingeschaltet und versucht, die Störung selbst zu beheben",
+      "causes": [],
+      "remedies": [
+        "Betriebs prüfen. Heizungsanlage und Gas-Brennwertgerät entlüften",
+        "Heizungsanlage auf ausreichenden Wasserdurchfluss prüfen",
+        "Verkabelung und Funktion der Pumpe und des Vorlauftemperaturfühlers prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "2F",
+      "subCode": "271",
+      "meaning": "Die Differenz zwischen der vom Vorlauf- und Sicherheitstemperaturfühler gemessenen Heizwassertemperatur ist zu hoch",
+      "behavior": "Blockierender Störungs-Code: Gerät bleibt eingeschaltet und versucht, die Störung selbst zu beheben",
+      "causes": [],
+      "remedies": [
+        "Betriebs prüfen. Heizungsanlage und Gas-Brennwertgerät entlüften",
+        "Heizungsanlage auf ausreichenden Wasserdurchfluss prüfen",
+        "Verkabelung und Funktion der Pumpe und die betreffenden Temperaturfühler prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "2F",
+      "subCode": "338",
+      "meaning": "Starttest zu oft abgebrochen",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "2F",
+      "subCode": "345",
+      "meaning": "Der Vorlauftemperaturfühler misst keinen Temperaturanstieg nach dem Brennerstart",
+      "behavior": "Blockierender oder verriegelnder Störungs-Code (Code-Typ 2 und 3)",
+      "causes": [],
+      "remedies": [
+        "Betriebs prüfen. Heizungsanlage und Gas-Brennwertgerät entlüften",
+        "Heizungsanlage auf ausreichenden Wasserdurchfluss prüfen",
+        "Verkabelung und Funktion der Pumpe und des Vorlauftemperaturfühlers prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "2L",
+      "subCode": "266",
+      "meaning": "Der Druckfühler misst keinen Wasserdurchfluss",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Betriebs prüfen. Heizungsanlage und Gas-Brennwertgerät entlüften",
+        "Heizungsanlage auf ausreichenden Wasserdurchfluss prüfen",
+        "Funktion der Pumpe prüfen",
+        "Verkabelung und Funktion des Druckfühlers prüfen",
+        "Betriebsverhalten des Gas-Brennwertgerätes durch Austauschen des Bauteils prüfen"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "2L",
+      "subCode": "329",
+      "meaning": "Der Druckfühler misst keinen anstieg",
+      "behavior": "Blockierender Störungs-Code: Gerät bleibt eingeschaltet und versucht, die Störung selbst zu beheben",
+      "causes": [],
+      "remedies": [
+        "Betriebs prüfen. Heizungsanlage und Gas-Brennwertgerät entlüften",
+        "Heizungsanlage auf ausreichenden Wasserdurchfluss prüfen",
+        "Verkabelung zur Pumpe oder Druckfühler prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "2P",
+      "subCode": "212",
+      "meaning": "Der Vorlauf- oder Sicherheitstemperaturfühler misst einen zu schnellen Temperaturanstieg",
+      "behavior": "Blockierender Störungs-Code: Gerät bleibt eingeschaltet und versucht, die Störung selbst zu beheben",
+      "causes": [],
+      "remedies": [
+        "Betriebs prüfen. Heizungsanlage und Gas-Brennwertgerät entlüften",
+        "Heizungsanlage auf ausreichenden Wasserdurchfluss prüfen"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "2P",
+      "subCode": "341",
+      "meaning": "Der Vorlauf- oder Rücklauftemperaturfühler hat einen zu schnellen Temperaturanstieg gemessen",
+      "behavior": "Blockierender Störungs-Code: Gerät bleibt eingeschaltet und versucht, die Störung selbst zu beheben",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Funktion der Pumpe und des jeweiligen Temperaturfühlers prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "2P",
+      "subCode": "342",
+      "meaning": "Der Vorlauftemperaturfühler misst einen zu schnellen Temperaturanstieg",
+      "behavior": "Blockierender Störungs-Code: Gerät bleibt eingeschaltet und versucht, die Störung selbst zu beheben",
+      "causes": [],
+      "remedies": [
+        "Betriebs prüfen. Heizungsanlage und Gas-Brennwertgerät entlüften",
+        "Heizungsanlage auf ausreichenden Wasserdurchfluss prüfen",
+        "Verkabelung zur Pumpe und Vorlauftemperaturfühler prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "2U",
+      "subCode": "213",
+      "meaning": "Der Vorlauf- oder Rücklauftemperaturfühler misst einen zu schnellen Temperaturanstieg",
+      "behavior": "Blockierender Störungs-Code: Gerät bleibt eingeschaltet und versucht, die Störung selbst zu beheben",
+      "causes": [],
+      "remedies": [
+        "Betriebs prüfen. Heizungsanlage und Gas-Brennwertgerät entlüften",
+        "Heizungsanlage auf ausreichenden Wasserdurchfluss prüfen"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "2U",
+      "subCode": "349",
+      "meaning": "Die bei Niedriglast gemessene Temperaturdifferenz zwischen dem Vorlauftemperaturfühler und dem Rücklauftemperaturfühler ist zu groß",
+      "behavior": "Blockierender Störungs-Code: Gerät bleibt eingeschaltet und versucht, die Störung selbst zu beheben",
+      "causes": [],
+      "remedies": [
+        "Wärmeleistung nach der Größe der Heizungsanlage einstellen",
+        "Verkabelung zur Pumpe oder zur jeweiligen Temperaturfühler prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "2Y",
+      "subCode": "281",
+      "meaning": "Die Pumpe sitzt fest oder dreht in Luft",
+      "causes": [],
+      "remedies": [
+        "Betriebs prüfen. Heizungsanlage und Gas-Brennwertgerät entlüften",
+        "Heizungsanlage auf ausreichenden Wasserdurchfluss prüfen",
+        "Funktion der Pumpe und des Druckfühlers prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "2Y",
+      "subCode": "282",
+      "meaning": "Kein Steuersignal der Pumpe vorhanden",
+      "behavior": "Blockierender oder verriegelnder Störungs-Code (Code-Typ 2 und 3)",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Funktion der Pumpe prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "3A",
+      "subCode": "264",
+      "meaning": "Fehlendes Steuersignal oder Unterbrechung der Spannungsversorgung des Gebläses während des Betriebs",
+      "behavior": "Blockierender Störungs-Code: Gerät bleibt eingeschaltet und versucht, die Störung selbst zu beheben",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Gebläses prüfen",
+        "Betriebsverhalten des Gebläses prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "3C",
+      "subCode": "217",
+      "meaning": "Das Gebläse läuft unregelmäßig während der Hochfahrphase",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Gebläses prüfen",
+        "Betriebsverhalten des Gas-Brennwertgerätes durch Austauschen des Gebläses prüfen",
+        "Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "3F",
+      "subCode": "273",
+      "meaning": "Das Gas-Brennwertgerät war 24 Stunden lang maximal 2 Minuten ausgeschaltet. Sicherheitskontrolle durchführen",
+      "behavior": "Blockierender Störungs-Code: Gerät bleibt eingeschaltet und versucht, die Störung selbst zu beheben",
+      "causes": [],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "3L",
+      "subCode": "214",
+      "meaning": "Das Gebläse läuft nicht während der Vorbereitungsphase (Anzeige 0C)",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Gebläses prüfen",
+        "Betriebsverhalten des Gas-Brennwertgerätes durch Austauschen des Gebläses prüfen",
+        "Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "3P",
+      "subCode": "216",
+      "meaning": "Das Gebläse läuft zu langsam",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Gebläses prüfen",
+        "Betriebsverhalten des Gas-Brennwertgerätes durch Austauschen des Gebläses prüfen",
+        "Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "3Y",
+      "subCode": "215",
+      "meaning": "Das Gebläse läuft zu schnell",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Gebläses prüfen",
+        "Betriebsverhalten des Gas-Brennwertgerätes durch Austauschen des Gebläses prüfen",
+        "Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "4A",
+      "subCode": "218",
+      "meaning": "Die vom Vorlauftemperaturfühler gemessene Temperatur ist höher als 105 °C",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Betriebs prüfen. Heizungsanlage und Gas-Brennwertgerät entlüften",
+        "Heizungsanlage auf ausreichenden Wasserdurchfluss prüfen",
+        "Funktion der Pumpe und des Vorlauftemperaturfühlers prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "4A",
+      "subCode": "332",
+      "meaning": "Die vom Vorlauftemperaturfühler gemessene Temperatur ist höher als 110 °C",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Betriebs prüfen. Heizungsanlage und Gas-Brennwertgerät entlüften",
+        "Heizungsanlage auf ausreichenden Wasserdurchfluss prüfen",
+        "Funktion der Pumpe und des Vorlauftemperaturfühlers prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "4C",
+      "subCode": "224",
+      "meaning": "Die vom Sicherheitstemperaturfühler gemessene Temperatur ist zu hoch und steht geöffnet",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Betriebs prüfen. Heizungsanlage und Gas-Brennwertgerät entlüften",
+        "Heizungsanlage auf ausreichenden Wasserdurchfluss prüfen",
+        "Funktion der Pumpe und des Sicherheitstemperaturfühlers prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "4E",
+      "subCode": "278",
+      "meaning": "Der Fühlertest ist fehlgeschlagen",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des jeweiligen Fühlers prüfen",
+        "Funktion des Fühlers prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "4E",
+      "subCode": "347",
+      "meaning": "Die vom Rücklauftemperaturfühler gemessene Temperatur ist höher als die vom Vorlauftemperaturfühler gemessene Temperatur. Nach 10 Minuten erfolgt ein Neustart",
+      "behavior": "Blockierender Störungs-Code: Gerät bleibt eingeschaltet und versucht, die Störung selbst zu beheben",
+      "causes": [],
+      "remedies": [
+        "Prüfen, ob die Verkabelung des Vorlauf- und Rücklauftemperaturfühlers nicht verwechselt sind",
+        "Verkabelung und Steckverbindungen des jeweiligen Temperaturfühlers prüfen",
+        "Funktion des jeweiligen Temperaturfühlers prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "4F",
+      "subCode": "219",
+      "meaning": "Der Sicherheitstemperaturfühler misst eine Temperatur über 105 °C",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Betriebs prüfen. Heizungsanlage und Gas-Brennwertgerät entlüften",
+        "Heizungsanlage auf ausreichenden Wasserdurchfluss prüfen"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "4L",
+      "subCode": "220",
+      "meaning": "Kurzschluss des Sicherheitstemperaturfühlers oder gemessene Wassertemperatur ist höher als 130 °C",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Funktion der Pumpe und des Sicherheitstemperaturfühlers prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "4P",
+      "subCode": "221",
+      "meaning": "Die Kontakte des Sicherheitstemperaturfühlers sind unterbrochen",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Stecker des Sicherheitstemperaturfühlers prüfen",
+        "Sicherheitstemperaturfühler austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "4U",
+      "subCode": "222",
+      "meaning": "Die Kontakte des Vorlauftemperaturfühlers sind kurzgeschlossen",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Steckverbindungen des Vorlauftemperaturfühlers prüfen",
+        "Sicherheitstemperaturfühler austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "4U",
+      "subCode": "350",
+      "meaning": "Die Kontakte des Vorlauftemperaturfühlers sind kurzgeschlossen",
+      "behavior": "Blockierender Störungs-Code: Gerät bleibt eingeschaltet und versucht, die Störung selbst zu beheben",
+      "causes": [],
+      "remedies": [
+        "Steckverbindungen des Vorlauftemperaturfühlers prüfen",
+        "Sicherheitstemperaturfühler austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "4Y",
+      "subCode": "223",
+      "meaning": "Die Kontakte des Vorlauftemperaturfühlers sind unterbrochen",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "4Y",
+      "subCode": "351",
+      "meaning": "Die Kontakte des Vorlauftemperaturfühlers sind unterbrochen",
+      "behavior": "Blockierender Störungs-Code: Gerät bleibt eingeschaltet und versucht, die Störung selbst zu beheben",
+      "causes": [],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "5C",
+      "subCode": "226",
+      "meaning": "Diagnosestecker (Service-Tool) ist angeschlossen",
+      "causes": [],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "5F",
+      "meaning": "Diagnosestecker (Service-Tool): Servicetest dauert zu lang",
+      "causes": [],
+      "remedies": [
+        "Gas-Brennwertgerät erneut starten (Reset)"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "5H",
+      "subCode": "268",
+      "meaning": "Diagnosestecker (Service-Tool): Komponententestphase",
+      "causes": [],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "5Y",
+      "meaning": "Diagnosestecker (Service-Tool): Servicetest dauert zu lange oder ein Parameter des Gas-Brennwertgerätes hat sich geändert",
+      "causes": [],
+      "remedies": [
+        "Gas-Brennwertgerät erneut starten (Reset)"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "6A",
+      "subCode": "227",
+      "meaning": "Unzureichende Flammenbildung (Ionisationsstrom) während des Zündungsversuchs des Brenners",
+      "behavior": "Blockierender oder verriegelnder Störungs-Code (Code-Typ 2 und 3)",
+      "causes": [],
+      "remedies": [
+        "Gas-Brennwertgerät auf Verschmutzung prüfen",
+        "Dynamischen Gasvor prüfen",
+        "Gas-Luft-Verhältnis prüfen",
+        "Steckverbindungen der Zündeinrichtung prüfen",
+        "Zündung und Ionisationsstrom prüfen",
+        "Zündeinrichtung auf Beschädigung prüfen. Bauteil bei Bedarf austauschen",
+        "Abgasableitungs- und Zuluftsystem prüfen",
+        "Bei Erdgas: Gasströmungswächter prüfen, bei Bedarf tauschen"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "6C",
+      "subCode": "228",
+      "meaning": "Flammenbildung (Ionisationsstrom) vor Brennerstart",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Steckverbindung der Überwachungselektrode prüfen",
+        "Zündeinrichtung auf Beschädigung und Verschleiß prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "6C",
+      "subCode": "306",
+      "meaning": "Flammenbildung (Ionisationsstrom) nach Abschalten des Brenners",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Ionisationsteil der Zündeinrichtung prüfen. Bauteil bei Bedarf austauschen",
+        "Prüfen, ob das Gas-Luft-Verhältnis auch nach Abschalten des Brenners vorhanden ist",
+        "Prüfen, ob die Gasarmatur auch nach Abschalten des Brenners weiterhin geöffnet ist",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "6L",
+      "subCode": "229",
+      "meaning": "Unzureichende Flammenbildung (Ionisationsstrom) während des Brennerbetriebs",
+      "behavior": "Blockierender oder verriegelnder Störungs-Code (Code-Typ 2 und 3)",
+      "causes": [],
+      "remedies": [
+        "Dynamischen Gasvor prüfen",
+        "Verkabelung und Steckverbindung der Überwachungselektrode prüfen",
+        "Zündeinrichtung auf Beschädigung und Verschleiß prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "6P",
+      "subCode": "269",
+      "meaning": "Ansteuerungszeit für Zündeinrichtung zu lang",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "7C",
+      "subCode": "231",
+      "meaning": "Unterbrechung der Netzspannung während einer verriegelnden Störung",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Gas-Brennwertgerät erneut starten (Reset)"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "7H",
+      "subCode": "328",
+      "meaning": "Kurzzeitige Unterbrechung der Netzspannung",
+      "behavior": "Blockierender Störungs-Code: Gerät bleibt eingeschaltet und versucht, die Störung selbst zu beheben",
+      "causes": [],
+      "remedies": [
+        "Ursache der Unterbrechung der Netzspannung herausfinden (Aggregat, Windmühle, etc.)",
+        "Elektrik prüfen"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "7L",
+      "subCode": "261",
+      "meaning": "Der Brennerautomat ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "7L",
+      "subCode": "280",
+      "meaning": "Der Brennerautomat ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "8C",
+      "subCode": "374",
+      "meaning": "Öfters unzureichende Flammenbildung (Ionisationsstrom) während des Brennerbetriebs dann erlaubt ist",
+      "causes": [],
+      "remedies": [
+        "Das Gas-Brennwertgerät kann nicht erneut gestartet werden und muss durch den Lieferanten entriegelt werden. Hierfür Lieferant kontaktieren"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "8Y",
+      "subCode": "232",
+      "meaning": "Der externe Schaltkontakt ist geöffnet",
+      "causes": [],
+      "remedies": [
+        "Brücke am Anschluss des externen Schaltkontaktes prüfen",
+        "Externen Schaltkontakt prüfen"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "8Y",
+      "subCode": "373",
+      "meaning": "Die vom Sicherheitstemperaturfühler gemessene Temperatur ist öfters zu hoch dann erlaubt ist",
+      "causes": [],
+      "remedies": [
+        "Das Gas-Brennwertgerät kann nicht erneut gestartet werden und muss durch den Lieferanten entriegelt werden. Hierfür Lieferant kontaktieren"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "9A",
+      "subCode": "235",
+      "meaning": "Das KIM ist zu neu für den Brennerautomaten",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Brennerautomaten durch einen Brennerautomaten mit der aktuellen Softwareversion austauschen. Die Softwareversion ist auf dem Barcode des Brennerautomaten angegeben"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "9A",
+      "subCode": "360",
+      "meaning": "Falscher KIM für das Gas-Brennwertgerät und den Brennerautomaten",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Kontrollieren, ob die KIM-Nummer übereinstimmt mit dem Gas-Brennwertgerät",
+        "Kontrollieren, ob das Gas-Brennwertgerät mit einem anderen KIM umgebaut worden ist. Nach einem KIM-Umbau darf das vorherige KIM nicht mehr zurück montiert werden"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "9H",
+      "subCode": "237",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "9H",
+      "subCode": "267",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "9H",
+      "subCode": "272",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "9L",
+      "subCode": "234",
+      "meaning": "Die Kontakte der Gasarmatur sind unterbrochen",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindung der Gasarmatur prüfen",
+        "Gasarmatur austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "9L",
+      "subCode": "238",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "9P",
+      "subCode": "239",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "9U",
+      "subCode": "233",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "9Y",
+      "meaning": "Kommunikationsfehler zwischen Bedienfeld Logamatic BC10 und dem Brennerautomaten",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [],
+      "page": "38"
+    },
+    {
+      "code": "C0",
+      "subCode": "289",
+      "meaning": "Die Kontakte des Druckfühlers sind kurzgeschlossen",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Betriebs prüfen (< 3 bar)",
+        "Steckverbindung des Druckfühlers prüfen",
+        "Druckfühler austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "CA",
+      "subCode": "286",
+      "meaning": "Vom Rücklauftemperaturfühler gemessene Rücklauftemperatur ist höher als 105 °C",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Betriebs prüfen. Heizungsanlage und Gas-Brennwertgerät entlüften",
+        "Heizungsanlage auf ausreichenden Wasserdurchfluss prüfen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "CU",
+      "subCode": "240",
+      "meaning": "Die Kontakte des Rücklauftemperaturfühlers sind kurzgeschlossen",
+      "behavior": "Blockierender oder verriegelnder Störungs-Code (Code-Typ 2 und 3)",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindung des Rücklauftemperaturfühlers prüfen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "CY",
+      "subCode": "241",
+      "meaning": "Die Kontakte des Rücklauftemperaturfühlers sind unterbrochen",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Funktion des Rücklauftemperaturfühlers prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "E1",
+      "subCode": "242",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "E1",
+      "subCode": "243",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "E1",
+      "subCode": "244",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "E1",
+      "subCode": "245",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "E1",
+      "subCode": "247",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "E1",
+      "subCode": "248",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "E1",
+      "subCode": "249",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "E1",
+      "subCode": "255",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "E1",
+      "subCode": "257",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "38"
+    },
+    {
+      "code": "EA",
+      "subCode": "246",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "EA",
+      "subCode": "252",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "EA",
+      "subCode": "253",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "EC",
+      "subCode": "251",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "EC",
+      "subCode": "256",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "EF",
+      "subCode": "254",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "EH",
+      "subCode": "250",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "EH",
+      "subCode": "258",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "EH",
+      "subCode": "262",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "EL",
+      "subCode": "259",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "EL",
+      "subCode": "279",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "EL",
+      "subCode": "290",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Blockierender Störungs-Code: Gerät bleibt eingeschaltet und versucht, die Störung selbst zu beheben",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "EP",
+      "subCode": "287",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "EY",
+      "subCode": "263",
+      "meaning": "Der Brennerautomat oder das KIM ist defekt",
+      "behavior": "Verriegelnder Störungs-Code (blinkend): Gerät wird verriegelt und muss manuell zurückgesetzt werden",
+      "causes": [],
+      "remedies": [
+        "Verkabelung und Steckverbindungen des Brennerautomaten prüfen",
+        "Brennerautomaten austauschen und Betriebsverhalten des Gas-Brennwertgerätes prüfen"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "H03",
+      "meaning": "Serviceanzeige: Die Betriebsstundenzahl für die nächste Wartung ist erreicht",
+      "causes": [],
+      "remedies": [
+        "Gas-Brennwertgerät warten"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "H07",
+      "meaning": "Der Betriebs (Wasser der Heizungsanlage) ist im Standby-Modus geringer als 1,0 bar oder im Betrieb geringer als 1,3 bar. Die Leistungsabgabe wird sowohl für den Heizbetrieb als auch für den Warmwasserbetrieb eingeschränkt",
+      "causes": [],
+      "remedies": [
+        "Betriebs prüfen. Heizungsanlage und Gas-Brennwertgerät entlüften",
+        "Wasser in der Heizungsanlage nachfüllen, bis ein von 2 bar erreicht ist"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "H08",
+      "meaning": "Serviceanzeige: Das eingestellte Datum für die Wartung ist abgelaufen",
+      "causes": [],
+      "remedies": [
+        "Gas-Brennwertgerät warten"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "H11",
+      "meaning": "Der Kaltwassertemperaturfühler ist defekt. Die Funktion wird von der Software des Gas-Brennwertgerätes übernommen",
+      "causes": [],
+      "remedies": [
+        "Verkabelung des Temperaturfühlers prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "H12",
+      "meaning": "Der Speichertemperaturfühler ist defekt. Die Funktion wird von der Software des Gas-Brennwertgerätes übernommen",
+      "causes": [],
+      "remedies": [
+        "Verkabelung des Temperaturfühlers prüfen. Bauteil bei Bedarf austauschen"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "HAH",
+      "meaning": "Betriebs-Code: Serviceanzeige H03 und/oder H08 sind aktiviert",
+      "causes": [],
+      "remedies": [
+        "Reset ist nicht möglich, der Code kann möglicherweise am Logamatic Regelgerät zurückgesetzt werden"
+      ],
+      "page": "39"
+    },
+    {
+      "code": "HrE",
+      "meaning": "Das Gas-Brennwertgerät wird zurückgesetzt",
+      "causes": [],
+      "remedies": [],
+      "page": "39"
+    },
+    {
+      "code": "rE",
+      "meaning": "Das Gas-Brennwertgerät wird zurückgesetzt",
+      "causes": [],
+      "remedies": [],
+      "page": "39"
+    }
+  ]
+}

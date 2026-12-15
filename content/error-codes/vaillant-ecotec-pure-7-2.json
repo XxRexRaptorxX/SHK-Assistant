@@ -1,0 +1,959 @@
+{
+  "id": "error-codes.vaillant-ecotec-pure-7-2",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Installations- und Wartungsanleitung ecoTEC pure VC 146/7-2 (E-DE), VCW 206/7-2 (E-DE) (0020290885_03), 18.09.2023, Anhang D und E, S. 40–42",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Vaillant",
+  "deviceType": "Gas-Brennwertgerät",
+  "series": [
+    "ecoTEC pure VC 146/7-2 (E-DE)",
+    "ecoTEC pure VCW 206/7-2 (E-DE)"
+  ],
+  "controller": "Geräteelektronik mit 2-stelligen Codes (S.00 …, F.00 …)",
+  "validity": "Installations- und Wartungsanleitung 0020290885_03 vom 18.09.2023, Anhang D Statuscodes und E Fehlercodes. Laut Anleitung wird die Codetabelle für verschiedene Produkte genutzt, einige Codes sind beim jeweiligen Gerät nicht sichtbar. Einige Fehler lassen sich zurücksetzen, dazu die Taste 3 Sekunden gedrückt halten. Die Datei stammt von einem Händler-Server, nicht direkt von Vaillant.",
+  "documents": [
+    {
+      "title": "Installations- und Wartungsanleitung ecoTEC pure",
+      "number": "0020290885_03",
+      "edition": "18.09.2023",
+      "url": "https://www.heizungsdiscount24.de/pdf/Vaillant-ecoTEC-pure-Installations-und-Wartungsanleitung.pdf",
+      "pages": "40–42"
+    }
+  ],
+  "codes": [
+    {
+      "code": "S.00",
+      "meaning": "Heizbetrieb: keine Anforderung",
+      "causes": [],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "S.01",
+      "meaning": "Heizbetrieb: Gebläsevorlauf",
+      "causes": [],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "S.02",
+      "meaning": "Heizbetrieb: Pumpenvorlauf",
+      "causes": [],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "S.03",
+      "meaning": "Heizbetrieb: Zündung des Brenners",
+      "causes": [],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "S.04",
+      "meaning": "Heizbetrieb: Brenner an",
+      "causes": [],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "S.05",
+      "meaning": "Heizbetrieb: Pumpen-/Gebläsenachlauf",
+      "causes": [],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "S.06",
+      "meaning": "Heizbetrieb: Gebläsenachlauf",
+      "causes": [],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "S.07",
+      "meaning": "Heizbetrieb: Pumpennachlauf",
+      "causes": [],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "S.08",
+      "meaning": "Heizbetrieb: vorübergehende Abschaltung nach Heizvorgang",
+      "causes": [],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "S.10",
+      "meaning": "Warmwasserbetrieb: Anforderung",
+      "causes": [],
+      "remedies": [],
+      "page": "40",
+      "behavior": "Anzeige im Warmwasserbetrieb"
+    },
+    {
+      "code": "S.11",
+      "meaning": "Warmwasserbetrieb: Gebläsevorlauf",
+      "causes": [],
+      "remedies": [],
+      "page": "40",
+      "behavior": "Anzeige im Warmwasserbetrieb"
+    },
+    {
+      "code": "S.13",
+      "meaning": "Warmwasserbetrieb: Zündung des Brenners",
+      "causes": [],
+      "remedies": [],
+      "page": "40",
+      "behavior": "Anzeige im Warmwasserbetrieb"
+    },
+    {
+      "code": "S.14",
+      "meaning": "Warmwasserbetrieb: Brenner an",
+      "causes": [],
+      "remedies": [],
+      "page": "40",
+      "behavior": "Anzeige im Warmwasserbetrieb"
+    },
+    {
+      "code": "S.15",
+      "meaning": "Warmwasserbetrieb: Pumpen-/Gebläsenachlauf",
+      "causes": [],
+      "remedies": [],
+      "page": "40",
+      "behavior": "Anzeige im Warmwasserbetrieb"
+    },
+    {
+      "code": "S.16",
+      "meaning": "Warmwasserbetrieb: Gebläsenachlauf",
+      "causes": [],
+      "remedies": [],
+      "page": "40",
+      "behavior": "Anzeige im Warmwasserbetrieb"
+    },
+    {
+      "code": "S.17",
+      "meaning": "Warmwasserbetrieb: Pumpennachlauf",
+      "causes": [],
+      "remedies": [],
+      "page": "40",
+      "behavior": "Anzeige im Warmwasserbetrieb"
+    },
+    {
+      "code": "S.20",
+      "meaning": "Warmwasserbetrieb: Anforderung",
+      "causes": [],
+      "remedies": [],
+      "page": "40",
+      "behavior": "Anzeige im Komfortbetrieb mit Warmstart oder Warmwasserbetrieb mit Speicher"
+    },
+    {
+      "code": "S.21",
+      "meaning": "Warmwasserbetrieb: Gebläsevorlauf",
+      "causes": [],
+      "remedies": [],
+      "page": "40",
+      "behavior": "Anzeige im Komfortbetrieb mit Warmstart oder Warmwasserbetrieb mit Speicher"
+    },
+    {
+      "code": "S.22",
+      "meaning": "Warmwasserbetrieb: Pumpenvorlauf",
+      "causes": [],
+      "remedies": [],
+      "page": "40",
+      "behavior": "Anzeige im Komfortbetrieb mit Warmstart oder Warmwasserbetrieb mit Speicher"
+    },
+    {
+      "code": "S.23",
+      "meaning": "Warmwasserbetrieb: Zündung des Brenners",
+      "causes": [],
+      "remedies": [],
+      "page": "40",
+      "behavior": "Anzeige im Komfortbetrieb mit Warmstart oder Warmwasserbetrieb mit Speicher"
+    },
+    {
+      "code": "S.24",
+      "meaning": "Warmwasserbetrieb: Brenner an",
+      "causes": [],
+      "remedies": [],
+      "page": "40",
+      "behavior": "Anzeige im Komfortbetrieb mit Warmstart oder Warmwasserbetrieb mit Speicher"
+    },
+    {
+      "code": "S.25",
+      "meaning": "Warmwasserbetrieb: Pumpen-/Gebläsenachlauf",
+      "causes": [],
+      "remedies": [],
+      "page": "40",
+      "behavior": "Anzeige im Komfortbetrieb mit Warmstart oder Warmwasserbetrieb mit Speicher"
+    },
+    {
+      "code": "S.26",
+      "meaning": "Warmwasserbetrieb: Gebläsenachlauf",
+      "causes": [],
+      "remedies": [],
+      "page": "40",
+      "behavior": "Anzeige im Komfortbetrieb mit Warmstart oder Warmwasserbetrieb mit Speicher"
+    },
+    {
+      "code": "S.27",
+      "meaning": "Warmwasserbetrieb: Pumpennachlauf",
+      "causes": [],
+      "remedies": [],
+      "page": "40",
+      "behavior": "Anzeige im Komfortbetrieb mit Warmstart oder Warmwasserbetrieb mit Speicher"
+    },
+    {
+      "code": "S.28",
+      "meaning": "Warmwasserbetrieb: vorübergehende Abschaltung des Brenners",
+      "causes": [],
+      "remedies": [],
+      "page": "40",
+      "behavior": "Anzeige im Komfortbetrieb mit Warmstart oder Warmwasserbetrieb mit Speicher"
+    },
+    {
+      "code": "S.30",
+      "meaning": "Heizbetrieb durch Raumthermostat blockiert",
+      "causes": [],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "S.31",
+      "meaning": "Keine Heizanforderung: Sommerbetrieb, eBUS-Regler, Wartezeit",
+      "causes": [],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "S.32",
+      "meaning": "Gebläsewartezeit: Gebläsedrehzahl außerhalb der Toleranzwerte",
+      "causes": [],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "S.34",
+      "meaning": "Frostschutz aktiv",
+      "causes": [],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "S.39",
+      "meaning": "Fußbodenheizungskontakt geöffnet",
+      "causes": [],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "S.42",
+      "meaning": "Zubehörfehler: Abgasklappe geschlossen oder Störung der Kondensatpumpe",
+      "causes": [],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "S.53",
+      "meaning": "Produkt in Wartezeit / Betriebsblockadefunktion aufgrund von Wassermangel (Spreizung Vor-/Rücklauf zu groß)",
+      "causes": [],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "S.54",
+      "meaning": "Wartezeit: Wassermangel im Kreislauf (Spreizung Vor-/Rücklauf zu groß)",
+      "causes": [],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "S.88",
+      "meaning": "Produktentlüftung aktiv",
+      "causes": [],
+      "remedies": [],
+      "page": "40"
+    },
+    {
+      "code": "S.91",
+      "meaning": "Wartung: Vorführmodus der Betriebsanzeige",
+      "causes": [],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "S.96",
+      "meaning": "Automatisches Testprogramm: Vor- und Rücklauftemperatursensor, Heiz- und Warmwasseranforderung blockiert oder Fehler des Produkts",
+      "causes": [],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "S.97",
+      "meaning": "Der Selbsttest für den Wasserdrucksensor ist aktiviert",
+      "causes": [],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "S.98",
+      "meaning": "Automatisches Testprogramm: Rücklauftemperatursensor, Heiz- und Warmwasseranforderung blockiert",
+      "causes": [],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "S.108",
+      "meaning": "Entlüftung der Brennkammer, Gebläse in Betrieb",
+      "causes": [],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "S.109",
+      "meaning": "Standby-Betrieb des Produkts aktiviert",
+      "causes": [],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "F.00",
+      "meaning": "Störung: Vorlauftemperatursensor",
+      "causes": [
+        {
+          "text": "NTC-Stecker nicht gesteckt oder lose"
+        },
+        {
+          "text": "Vielfachstecker auf der Leiterplatte nicht korrekt gesteckt"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum"
+        },
+        {
+          "text": "NTC-Sensor defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "F.01",
+      "meaning": "Störung: Rücklauftemperatursensor",
+      "causes": [
+        {
+          "text": "NTC-Stecker nicht gesteckt oder lose"
+        },
+        {
+          "text": "Vielfachstecker auf der Leiterplatte nicht korrekt gesteckt"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum"
+        },
+        {
+          "text": "NTC-Sensor defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "F.10",
+      "meaning": "Kurzschluss: Vorlauftemperatursensor",
+      "causes": [
+        {
+          "text": "NTC-Sensor defekt"
+        },
+        {
+          "text": "Kurzschluss im Kabelbaum"
+        },
+        {
+          "text": "Kurzschluss zwischen Kabel und Gehäuse"
+        }
+      ],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "F.11",
+      "meaning": "Kurzschluss: Rücklauftemperatursensor",
+      "causes": [
+        {
+          "text": "NTC-Sensor defekt"
+        },
+        {
+          "text": "Kurzschluss im Kabelbaum"
+        },
+        {
+          "text": "Kurzschluss zwischen Kabel und Gehäuse"
+        }
+      ],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "F.13",
+      "meaning": "Kurzschluss: Temperatursensor des Warmwasserspeichers",
+      "causes": [
+        {
+          "text": "NTC-Sensor defekt"
+        },
+        {
+          "text": "Kurzschluss im Kabelbaum"
+        },
+        {
+          "text": "Kurzschluss zwischen Kabel und Gehäuse"
+        }
+      ],
+      "remedies": [],
+      "behavior": "Gültigkeit: Produkt nur mit Heizbetrieb",
+      "page": "41"
+    },
+    {
+      "code": "F.20",
+      "meaning": "Sicherheitsabschaltung: Überhitzungstemperatur erreicht",
+      "causes": [
+        {
+          "text": "Überhitzungstemperatur erreicht"
+        },
+        {
+          "text": "Masseverbindung Kabelbaum zum Produkt nicht korrekt"
+        },
+        {
+          "text": "Vor- oder Rücklauf-NTC defekt (Wackelkontakt)"
+        },
+        {
+          "text": "Schwarzentladung über Zündkabel, Zündstecker oder Zündelektrode"
+        }
+      ],
+      "remedies": [
+        "Prüfen, ob Wasser vorhanden und die Fördermenge ausreichend ist"
+      ],
+      "page": "41"
+    },
+    {
+      "code": "F.22",
+      "meaning": "Sicherheitsabschaltung: Wassermangel im Heizgerät",
+      "behavior": "Anzeige: F.22 / 0,0 bar",
+      "causes": [
+        {
+          "text": "Kein oder zu wenig Wasser im Produkt"
+        },
+        {
+          "text": "Wasserdrucksensor defekt"
+        },
+        {
+          "text": "Kabel zum Wasserdrucksensor lose/nicht gesteckt/defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "F.23",
+      "meaning": "Sicherheitsabschaltung: Temperaturspreizung zu groß (NTC1/NTC2)",
+      "causes": [
+        {
+          "text": "Pumpe blockiert"
+        },
+        {
+          "text": "Minderleistung der Pumpe"
+        },
+        {
+          "text": "Luft im Produkt"
+        },
+        {
+          "text": "Vor- und Rücklauf-NTC-Sensoren vertauscht"
+        }
+      ],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "F.24",
+      "meaning": "Sicherheitsabschaltung: Temperaturanstieg zu schnell",
+      "causes": [
+        {
+          "text": "Pumpe blockiert"
+        },
+        {
+          "text": "Minderleistung der Pumpe"
+        },
+        {
+          "text": "Luft im Produkt"
+        },
+        {
+          "text": "Anlagendruck zu gering"
+        },
+        {
+          "text": "Schwerkraftbremse blockiert/falsch eingebaut"
+        }
+      ],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "F.27",
+      "meaning": "Sicherheitsabschaltung: Fehler bei Flammenerkennung",
+      "causes": [
+        {
+          "text": "Feuchtigkeit auf der Elektronik"
+        },
+        {
+          "text": "Elektronik (Flammenwächter) defekt"
+        },
+        {
+          "text": "Gasmagnetventil undicht"
+        }
+      ],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "F.28",
+      "meaning": "Zündung beim Start nicht erfolgreich",
+      "causes": [
+        {
+          "text": "Gaszähler defekt oder Gasdruckwächter hat ausgelöst"
+        },
+        {
+          "text": "Luft im Gas"
+        },
+        {
+          "text": "Gasfließdruck zu gering"
+        },
+        {
+          "text": "Thermische Absperreinrichtung (TAE) hat ausgelöst"
+        },
+        {
+          "text": "Falsche Gasdüse"
+        },
+        {
+          "text": "Falsche ET-Gasarmatur"
+        },
+        {
+          "text": "Fehler an der Gasarmatur"
+        },
+        {
+          "text": "Vielfachstecker auf der Leiterplatte nicht korrekt gesteckt"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum"
+        },
+        {
+          "text": "Zündanlage (Zündtransformator, Zündkabel, Zündstecker oder Zündelektrode) defekt"
+        },
+        {
+          "text": "Unterbrechung des Ionisationsstroms (Kabel, Elektrode)"
+        },
+        {
+          "text": "Fehlerhafte Erdung des Produkts"
+        },
+        {
+          "text": "Elektronik defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "F.29",
+      "meaning": "Wiederzündung nach Flammenverlust nicht erfolgreich",
+      "causes": [
+        {
+          "text": "Gaszufuhr zeitweise unterbrochen"
+        },
+        {
+          "text": "Abgasrezirkulation"
+        },
+        {
+          "text": "Fehlerhafte Erdung des Produkts"
+        },
+        {
+          "text": "Zündtransformator hat Zündaussetzer"
+        }
+      ],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "F.32",
+      "meaning": "Gebläsedrehzahl außerhalb der Toleranzwerte",
+      "causes": [
+        {
+          "text": "Stecker am Gebläse nicht korrekt gesteckt"
+        },
+        {
+          "text": "Vielfachstecker auf der Leiterplatte nicht korrekt gesteckt"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum"
+        },
+        {
+          "text": "Gebläse blockiert"
+        },
+        {
+          "text": "Hallsensor defekt"
+        },
+        {
+          "text": "Elektronik defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "F.46",
+      "meaning": "Kurzschluss: Zusätzlicher Temperatursensor am Wassereinlauf",
+      "causes": [
+        {
+          "text": "Sensor defekt"
+        },
+        {
+          "text": "Kurzschluss im Kabelbaum"
+        },
+        {
+          "text": "Kurzschluss zwischen Kabel und Gehäuse"
+        }
+      ],
+      "remedies": [],
+      "behavior": "Gültigkeit: Solarset installiert (optional)",
+      "page": "41"
+    },
+    {
+      "code": "F.49",
+      "meaning": "Fehler eBUS: Spannung zu niedrig",
+      "causes": [
+        {
+          "text": "Kurzschluss am eBUS"
+        },
+        {
+          "text": "eBUS-Überlast oder zwei Spannungsversorgungen mit verschiedenen Polaritäten am eBUS (nur im Fehlerprotokoll sichtbar)"
+        }
+      ],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "F.61",
+      "meaning": "Brennstoffventil Ansteuerung: Gasarmatur kann nicht angesteuert werden",
+      "causes": [],
+      "remedies": [
+        "Prüfen: Kabelbaum, Stecker, Gasarmatur (Spulen), Leiterplatte"
+      ],
+      "page": "41"
+    },
+    {
+      "code": "F.62",
+      "meaning": "Abschaltsteuerung des Gasventils",
+      "causes": [
+        {
+          "text": "Verzögerte Abschaltung der Gasarmatur"
+        },
+        {
+          "text": "Verzögertes Verlöschen des Flammensignals"
+        },
+        {
+          "text": "Gasarmatur undicht"
+        },
+        {
+          "text": "Elektronik defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "F.63",
+      "meaning": "EEPROM",
+      "causes": [
+        {
+          "text": "Elektronik defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "41"
+    },
+    {
+      "code": "F.64",
+      "meaning": "Elektronik/Sensor/Analog-Digital-Wandler",
+      "causes": [
+        {
+          "text": "Kurzschluss Vorlauf- oder Rücklauf-NTC"
+        },
+        {
+          "text": "Elektronik defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "42"
+    },
+    {
+      "code": "F.65",
+      "meaning": "Temperatur der Elektronik zu hoch",
+      "causes": [
+        {
+          "text": "Elektronik durch äußere Einwirkung zu heiß"
+        },
+        {
+          "text": "Elektronik defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "42"
+    },
+    {
+      "code": "F.67",
+      "meaning": "Vom ASIC zurückgesendeter Wert fehlerhaft (Flammensignal)",
+      "causes": [
+        {
+          "text": "Unplausibles Flammensignal"
+        },
+        {
+          "text": "Elektronik defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "42"
+    },
+    {
+      "code": "F.68",
+      "meaning": "Flamme instabil (analoger Eingang)",
+      "causes": [
+        {
+          "text": "Luft im Gas"
+        },
+        {
+          "text": "Gasfließdruck zu gering"
+        },
+        {
+          "text": "Falsche Luftzahl"
+        },
+        {
+          "text": "Falsche Gasdüse"
+        },
+        {
+          "text": "Unterbrechung des Ionisationsstroms (Kabel, Elektrode)"
+        },
+        {
+          "text": "Elektronik defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "42"
+    },
+    {
+      "code": "F.70",
+      "meaning": "Produktcode ungültig (DSN)",
+      "causes": [
+        {
+          "text": "Gleichzeitiger Austausch des Bildschirms und der Leiterplatte, ohne die Gerätekennung des Produktes neu zu konfigurieren"
+        }
+      ],
+      "remedies": [],
+      "page": "42"
+    },
+    {
+      "code": "F.71",
+      "meaning": "Vor-/Rücklauftemperatursensor",
+      "causes": [
+        {
+          "text": "Vorlauftemperatursensor gibt einen konstanten Wert an"
+        },
+        {
+          "text": "Vorlauftemperatursensor nicht richtig auf Vorlaufrohr angebracht"
+        },
+        {
+          "text": "Vorlauftemperatursensor defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "42"
+    },
+    {
+      "code": "F.72",
+      "meaning": "Abweichung des Wasserdrucksensors / Rücklauftemperatursensors",
+      "causes": [
+        {
+          "text": "Temperaturdifferenz Vor-/Rücklauf-NTC zu groß: Vorlauf- und/oder Rücklauftemperatursensor defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "42"
+    },
+    {
+      "code": "F.73",
+      "meaning": "Wasserdrucksensor kurzgeschlossen",
+      "causes": [
+        {
+          "text": "Kurzschluss Wasserdrucksensor"
+        },
+        {
+          "text": "Masseschluss in Versorgungsleitung des Wasserdrucksensors"
+        },
+        {
+          "text": "Wasserdrucksensor defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "42"
+    },
+    {
+      "code": "F.74",
+      "meaning": "Wasserdrucksensor nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Unterbrechung Wasserdrucksensor"
+        },
+        {
+          "text": "Unterbrechung in Versorgungsleitung des Wasserdrucksensors"
+        },
+        {
+          "text": "Wasserdrucksensor defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "42"
+    },
+    {
+      "code": "F.75",
+      "meaning": "Fehler Pumpe/Wassermangel",
+      "causes": [
+        {
+          "text": "Beim Start der Pumpe wird kein ausreichender Drucksprung erkannt"
+        }
+      ],
+      "remedies": [
+        "Prüfen: Wasserdrucksensor, Heizungspumpe (Blockierung), Heizkreis (Luft, ausreichende Wassermenge), einstellbarer Bypass, externes ADG (muss am Rücklauf angeschlossen sein)",
+        "Prüfprogramm P.0 aktivieren"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "F.77",
+      "meaning": "Kondensat oder Rauch",
+      "causes": [],
+      "remedies": [
+        "Defekte Kondensatpumpe bzw. Abgasklappe überprüfen"
+      ],
+      "behavior": "Gültigkeit: Kondensatpumpe oder Abgasklappe installiert (optional)",
+      "page": "42"
+    },
+    {
+      "code": "F.83",
+      "meaning": "Trockenbrand",
+      "causes": [
+        {
+          "text": "Zu wenig Wasser im Produkt"
+        },
+        {
+          "text": "Vorlauf- oder Rücklauftemperatursensor nicht richtig am Rohr angebracht"
+        }
+      ],
+      "remedies": [],
+      "page": "42",
+      "behavior": "Bei Brennerstart wird keine oder eine zu kleine Temperaturänderung durch den Vorlauf- oder Rücklauftemperatursensor erfasst"
+    },
+    {
+      "code": "F.84",
+      "meaning": "Vor-/Rücklauftemperatursensor",
+      "causes": [
+        {
+          "text": "Vorlauf- und Rücklauftemperatursensor sind vertauscht"
+        },
+        {
+          "text": "Vorlauf- und Rücklauftemperatursensor sind nicht korrekt montiert"
+        }
+      ],
+      "remedies": [],
+      "page": "42",
+      "behavior": "Werte nicht stimmig, Differenz zwischen Vor- und Rücklauf < -6 K. Vorlauf- und Rücklauftemperatursensor melden unplausible Werte"
+    },
+    {
+      "code": "F.85",
+      "meaning": "Temperatursensor",
+      "causes": [
+        {
+          "text": "Vorlauf- und/oder Rücklauftemperatursensor sind auf demselben/falschen Rohr montiert"
+        },
+        {
+          "text": "Temperatursensor nicht oder nicht richtig angeschlossen"
+        }
+      ],
+      "remedies": [],
+      "page": "42"
+    },
+    {
+      "code": "F.87",
+      "meaning": "Kabel des Zündtransformators",
+      "causes": [
+        {
+          "text": "Kabelbaum des Zündtransformators nicht oder nicht richtig an der Hauptplatine angeschlossen"
+        },
+        {
+          "text": "Kurzschluss im Kabelbaum oder Zündtransformator beschädigt"
+        }
+      ],
+      "remedies": [],
+      "page": "42"
+    },
+    {
+      "code": "F.88",
+      "meaning": "Gasarmatur",
+      "causes": [
+        {
+          "text": "Gasarmatur nicht oder nicht richtig angeschlossen"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum"
+        }
+      ],
+      "remedies": [],
+      "page": "42"
+    },
+    {
+      "code": "F.89",
+      "meaning": "Pumpe",
+      "causes": [
+        {
+          "text": "Pumpe nicht oder nicht richtig angeschlossen"
+        },
+        {
+          "text": "Falsche Pumpe angeschlossen"
+        },
+        {
+          "text": "Kurzschluss im Kabelbaum"
+        }
+      ],
+      "remedies": [],
+      "page": "42"
+    },
+    {
+      "code": "F.97",
+      "meaning": "Hauptleiterplatte Selbsttest fehlgeschlagen",
+      "causes": [
+        {
+          "text": "Hauptleiterplatte defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "42"
+    },
+    {
+      "code": "Err",
+      "meaning": "Schnittstellenkommunikation",
+      "causes": [
+        {
+          "text": "Schnittstellenplatine nicht oder nicht richtig angeschlossen"
+        },
+        {
+          "text": "Kurzschluss im Kabelbaum"
+        }
+      ],
+      "remedies": [],
+      "page": "42"
+    }
+  ]
+}

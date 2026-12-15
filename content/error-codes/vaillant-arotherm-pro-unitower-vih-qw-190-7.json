@@ -1,0 +1,1471 @@
+{
+  "id": "error-codes.vaillant-arotherm-pro-unitower-vih-qw-190-7",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Installations- und Wartungsanleitung uniTOWER VIH QW 190/7 E C2 12L (8000042010_00), S. 52–60",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Vaillant",
+  "deviceType": "Luft/Wasser-Wärmepumpe (Inneneinheit)",
+  "series": [
+    "uniTOWER VIH QW 190/7 E C2 12L",
+    "mit aroTHERM pro VWL 55/7.1, 75/7.1, 85/7.1, 115/7.1, 125/7.1, 155/7.1 A 230 V"
+  ],
+  "controller": "Regler der Inneneinheit (uniTOWER)",
+  "validity": "Installations- und Wartungsanleitung 8000042010_00 vom 17.12.2025 (Titelseite), Anhang F bis J. Die Datei stammt von einem Händler-Server (heizungsdiscount24.de), nicht direkt von Vaillant. Laut Anleitung wird die Codetabelle für mehrere Produkte genutzt, einige Codes sind beim jeweiligen Gerät nicht sichtbar. S = Status, I = Wartung, L = reversibler Notbetrieb (hebt sich selbst auf), N = irreversibler Notbetrieb (Eingreifen nötig), F = Fehler. Seiten nach dem Aufdruck der Anleitung.",
+  "documents": [
+    {
+      "title": "Installations- und Wartungsanleitung uniTOWER VIH QW 190/7 E C2 12L",
+      "number": "8000042010_00",
+      "edition": "17.12.2025",
+      "url": "https://www.heizungsdiscount24.de/pdf/Vaillant-Hydrauliktower-uniTOWER-VIH-QW-190-7-E-C2-12L-Installations-und-Wartungsanleitung.pdf",
+      "pages": "52–60"
+    }
+  ],
+  "codes": [
+    {
+      "code": "S.34",
+      "meaning": "Heizbetrieb Frostschutz",
+      "behavior": "Statuscode (Betriebszustand): Unterschreitet die gemessene Außentemperatur XX °C, werden die Temperatur von Vor- und Rücklauf des Heizkreises überwacht. Wenn die Temperaturdifferenz den eingestellten Wert überschreitet, dann werden Pumpe und Kompressor ohne Wärmeanforderung gestartet",
+      "causes": [],
+      "remedies": [],
+      "page": "52"
+    },
+    {
+      "code": "S.91",
+      "meaning": "Servicemeldung Demo-Modus",
+      "behavior": "Statuscode (Betriebszustand)",
+      "causes": [],
+      "remedies": [],
+      "page": "52"
+    },
+    {
+      "code": "S.100",
+      "meaning": "Gerät im Standby",
+      "behavior": "Statuscode (Betriebszustand): Es liegt keine Heizanforderung oder Kühlanforderung vor. Standby 0: Außeneinheit. Standby 1: Inneneinheit",
+      "causes": [],
+      "remedies": [],
+      "page": "52"
+    },
+    {
+      "code": "S.101",
+      "meaning": "Heizbetrieb: Kompressor abgeschaltet",
+      "behavior": "Statuscode (Betriebszustand): Die Heizanforderung ist erfüllt, die Anforderung durch den Systemregler ist beendet und das Wärmedefizit ist ausgeglichen. Der Kompressor wird abgeschaltet",
+      "causes": [],
+      "remedies": [],
+      "page": "52"
+    },
+    {
+      "code": "S.102",
+      "meaning": "Heizbetrieb: Kompressor gesperrt",
+      "behavior": "Statuscode (Betriebszustand): Der Kompressor ist für den Heizbetrieb gesperrt, weil sich die Wärmepumpe außerhalb ihrer Einsatzgrenzen befindet",
+      "causes": [],
+      "remedies": [],
+      "page": "52"
+    },
+    {
+      "code": "S.103",
+      "meaning": "Heizbetrieb: Pumpenvorlauf",
+      "behavior": "Statuscode (Betriebszustand): Die Startbedingungen für den Kompressor im Heizbetrieb werden geprüft. Die weiteren Aktoren für den Heizbetrieb starten",
+      "causes": [],
+      "remedies": [],
+      "page": "52"
+    },
+    {
+      "code": "S.104",
+      "meaning": "Heizbetrieb: Kompressor aktiv",
+      "behavior": "Statuscode (Betriebszustand): Der Kompressor arbeitet, um die Heizanforderung zu erfüllen",
+      "causes": [],
+      "remedies": [],
+      "page": "52"
+    },
+    {
+      "code": "S.107",
+      "meaning": "Heizbetrieb: Pumpennachlauf",
+      "behavior": "Statuscode (Betriebszustand): Die Heizanforderung ist erfüllt, der Kompressor wird abgeschaltet. Die Pumpe und der Lüfter laufen nach",
+      "causes": [],
+      "remedies": [],
+      "page": "52"
+    },
+    {
+      "code": "S.111",
+      "meaning": "Kühlbetrieb: Kompressor abgeschaltet",
+      "behavior": "Statuscode (Betriebszustand): Die Kühlanforderung ist erfüllt, die Anforderung durch den Systemregler ist beendet. Der Kompressor wird abgeschaltet",
+      "causes": [],
+      "remedies": [],
+      "page": "52"
+    },
+    {
+      "code": "S.112",
+      "meaning": "Kühlbetrieb: Kompressor gesperrt",
+      "behavior": "Statuscode (Betriebszustand): Der Kompressor ist für den Kühlbetrieb gesperrt, weil sich die Wärmepumpe außerhalb ihrer Einsatzgrenzen befindet",
+      "causes": [],
+      "remedies": [],
+      "page": "52"
+    },
+    {
+      "code": "S.113",
+      "meaning": "Kühlbetrieb: Pumpenvorlauf",
+      "behavior": "Statuscode (Betriebszustand): Die Startbedingungen für den Kompressor im Kühlbetrieb werden geprüft. Die weiteren Aktoren für den Kühlbetrieb starten",
+      "causes": [],
+      "remedies": [],
+      "page": "52"
+    },
+    {
+      "code": "S.114",
+      "meaning": "Kühlbetrieb: Kompressor aktiv",
+      "behavior": "Statuscode (Betriebszustand): Der Kompressor arbeitet, um die Kühlanforderung zu erfüllen",
+      "causes": [],
+      "remedies": [],
+      "page": "52"
+    },
+    {
+      "code": "S.117",
+      "meaning": "Kühlbetrieb: Pumpennachlauf",
+      "behavior": "Statuscode (Betriebszustand): Die Kühlanforderung ist erfüllt, der Kompressor wird abgeschaltet. Die Pumpe und der Lüfter laufen nach",
+      "causes": [],
+      "remedies": [],
+      "page": "52"
+    },
+    {
+      "code": "S.125",
+      "meaning": "Heizbetrieb: Elektrische Zusatzheizung aktiv",
+      "behavior": "Statuscode (Betriebszustand): Der Heizstab wird im Heizbetrieb verwendet",
+      "causes": [],
+      "remedies": [],
+      "page": "52"
+    },
+    {
+      "code": "S.132",
+      "meaning": "Warmwasserbereitung: Kompressor gesperrt",
+      "behavior": "Statuscode (Betriebszustand): Der Kompressor ist für den Warmwasserbetrieb gesperrt, weil sich die Wärmepumpe außerhalb der Einsatzgrenzen befindet",
+      "causes": [],
+      "remedies": [],
+      "page": "52"
+    },
+    {
+      "code": "S.133",
+      "meaning": "Warmwasserbereitung: Pumpenvorlauf",
+      "behavior": "Statuscode (Betriebszustand): Die Startbedingungen für den Kompressor im Warmwasserbetrieb werden geprüft. Die weiteren Aktoren für den Warmwasserbetrieb starten",
+      "causes": [],
+      "remedies": [],
+      "page": "52"
+    },
+    {
+      "code": "S.134",
+      "meaning": "Warmwasserbetrieb: Kompressor aktiv",
+      "behavior": "Statuscode (Betriebszustand): Der Kompressor arbeitet, um die Warmwasseranforderung zu erfüllen",
+      "causes": [],
+      "remedies": [],
+      "page": "52"
+    },
+    {
+      "code": "S.135",
+      "meaning": "Warmwasserbetrieb: Elektr. Zusatzheizung aktiv",
+      "behavior": "Statuscode (Betriebszustand): Der Heizstab wird im Warmwasserbetrieb verwendet",
+      "causes": [],
+      "remedies": [],
+      "page": "52"
+    },
+    {
+      "code": "S.137",
+      "meaning": "Warmwasserbereitung: Pumpennachlauf",
+      "behavior": "Statuscode (Betriebszustand): Die Warmwasseranforderung ist erfüllt, der Kompressor wird abgeschaltet. Die Pumpe und der Lüfter laufen nach",
+      "causes": [],
+      "remedies": [],
+      "page": "52"
+    },
+    {
+      "code": "S.141",
+      "meaning": "Heizbetrieb: Elektrische Zusatzheizung abgeschaltet",
+      "behavior": "Statuscode (Betriebszustand): Die Heizanforderung ist erfüllt, der Heizstab wird abgeschaltet",
+      "causes": [],
+      "remedies": [],
+      "page": "52"
+    },
+    {
+      "code": "S.142",
+      "meaning": "Heizbetrieb: Elektrische Zusatzheizung gesperrt",
+      "behavior": "Statuscode (Betriebszustand): Der Heizstab ist für den Heizbetrieb gesperrt",
+      "causes": [],
+      "remedies": [],
+      "page": "52"
+    },
+    {
+      "code": "S.151",
+      "meaning": "Warmwasserbetrieb: Elektr. Zusatzheizung abgeschaltet",
+      "behavior": "Statuscode (Betriebszustand): Die Warmwasseranforderung ist erfüllt, der Heizstab wird abgeschaltet",
+      "causes": [],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "S.152",
+      "meaning": "Warmwasserbetrieb: Elektr. Zusatzheizung gesperrt",
+      "behavior": "Statuscode (Betriebszustand): Der Heizstab ist für den Warmwasserbetrieb gesperrt",
+      "causes": [],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "S.173",
+      "meaning": "Wartezeit: Keine Betriebsfreigabe durch EVU",
+      "behavior": "Statuscode (Betriebszustand): Die Netzspannungsversorgung ist durch den Energieversorgungsunternehmen unterbrochen. Die maximale Sperrzeit wird in der Konfiguration eingestellt",
+      "causes": [],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "S.176",
+      "meaning": "Externe elektrische Leistungsbegrenzung aktiv",
+      "behavior": "Statuscode (Betriebszustand): Die externe elektrische Leistungsbegrenzung ist aktiv",
+      "causes": [],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "S.202",
+      "meaning": "Entlüftungsprogramm Gebäudekreis aktiv",
+      "behavior": "Statuscode (Betriebszustand): Das Entlüftungsprogramm für den Gebäudekreis ist aktiv",
+      "causes": [],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "S.203",
+      "meaning": "Testprogramm Aktoren aktiv",
+      "behavior": "Statuscode (Betriebszustand): Das Testprogramm zum Ansteuern der Aktoren ist aktiv",
+      "causes": [],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "S.240",
+      "meaning": "Wartezeit: Temperatur Kompressoröl zu niedrig",
+      "behavior": "Statuscode (Betriebszustand): Die Temperatur des Kompressoröls ist zu niedrig. Die Temperatur am Kompressoreinlass oder -auslass ist zu niedrig für den Kompressorstart. Die Ölwannenheizung ist eingeschaltet",
+      "causes": [],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "S.255",
+      "meaning": "Außerhalb Betriebsbereich: Temperatur Lufteinlass zu hoch",
+      "behavior": "Statuscode (Betriebszustand): Die Temperatur im Lufteinlass der Außeneinheit ist zu hoch. Sie liegt außerhalb des Betriebsbereichs der Wärmepumpe",
+      "causes": [],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "S.256",
+      "meaning": "Außerhalb Betriebsbereich: Temperatur Lufteinlass zu niedrig",
+      "behavior": "Statuscode (Betriebszustand): Die Temperatur im Lufteinlass der Außeneinheit ist zu niedrig. Sie liegt außerhalb des Betriebsbereichs der Wärmepumpe",
+      "causes": [],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "S.272",
+      "meaning": "Restförderhöhenbegrenzung aktiv",
+      "behavior": "Statuscode (Betriebszustand): Die unter Konfiguration eingestellte Restförderhöhe ist erreicht",
+      "causes": [],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "S.273",
+      "meaning": "Vorlauftemperatur Gebäudekreis zu niedrig",
+      "behavior": "Statuscode (Betriebszustand): Die im Gebäudekreis gemessene Vorlauftemperatur liegt unterhalb der Einsatzgrenzen",
+      "causes": [],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "S.276",
+      "meaning": "Wartezeit: Fußboden-Anlege- thermostat blockiert Gerät",
+      "behavior": "Statuscode (Betriebszustand): Kontakt S20 an Wärmepumpen-Hauptleiterplatte geöffnet. Falsche Einstellung des Maximalthermostaten. Vorlauftemperaturfühler (Wärmepumpe, Gas-Heizgerät, Systemfühler) misst nach unten abweichende Werte. Maximale Vorlauftemperatur für direkten Heizkreis über den Systemregler anpassen (obere Abschaltgrenze der Heizgeräte beachten). Einstellwert des Maximalthermostaten anpassen. Fühlerwerte prüfen",
+      "causes": [],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "S.278",
+      "meaning": "Außerhalb Betriebsbereich: Vorlauftemperatur Gebäudekreis zu hoch",
+      "behavior": "Statuscode (Betriebszustand): Die Vorlauftemperatur des Gebäudekreises ist für die Wärmepumpe zu hoch",
+      "causes": [],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "S.285",
+      "meaning": "Temperatur Kompressorauslass zu niedrig",
+      "behavior": "Statuscode (Betriebszustand): Die Temperatur am Kompressorauslass ist zu niedrig",
+      "causes": [],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "S.287",
+      "meaning": "Außerhalb Betriebsbereich: Umdrehungsgeschwindigkeit Ventilator 1 zu hoch",
+      "behavior": "Statuscode (Betriebszustand): Ventilator 1 dreht sich zu schnell. Der Grund ist wahrscheinlich Wind auf der Außeneinheit. Der Start und der Betrieb der Wärmepumpe sind nicht möglich",
+      "causes": [],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "S.288",
+      "meaning": "Außerhalb Betriebsbereich: Umdrehungsgeschwindigkeit Ventilator 2 zu hoch",
+      "behavior": "Statuscode (Betriebszustand): Ventilator 2 dreht sich zu schnell. Der Grund ist wahrscheinlich Wind auf der Außeneinheit. Der Start und der Betrieb der Wärmepumpe sind nicht möglich",
+      "causes": [],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "S.289",
+      "meaning": "Strombegrenzung Kompressor aktiv",
+      "behavior": "Statuscode (Betriebszustand): Die eingestellte Strombegrenzung ist aktiv. In der Wärmepumpe kann, entsprechend der Hausinstallation beim Kunden, eine Strombegrenzung aktiviert und eingestellt werden. Die Wärmepumpe begrenzt dann ihren Aufnahmestrom auf den eingestellten Wert",
+      "causes": [],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "S.290",
+      "meaning": "Wartezeit: Einschaltverzögerung aktiv",
+      "behavior": "Statuscode (Betriebszustand): Die Einschaltverzögerung in der Wärmepumpe ist aktiv",
+      "causes": [],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "S.303",
+      "meaning": "Wartezeit: Temperatur Kompressorauslass zu hoch",
+      "behavior": "Statuscode (Betriebszustand): Die Temperatur am Kompressorauslass ist zu hoch",
+      "causes": [],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "S.304",
+      "meaning": "Wartezeit: Temperatur Verdampfung zu niedrig",
+      "behavior": "Statuscode (Betriebszustand): Die Verdampfungstemperatur im Kältemittelkreis ist zu niedrig. Die Temperatur im Umweltkreis (Heizen / Warmwasserbereitung) oder im Gebäudekreis (Kühlen) ist zu niedrig für den Kompressorbetrieb",
+      "causes": [],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "S.305",
+      "meaning": "Wartezeit: Temperatur Kondensation zu niedrig",
+      "behavior": "Statuscode (Betriebszustand): Die Kondensationstemperatur im Kältemittelkreis ist zu niedrig. Die Temperatur im Gebäudekreis (Heizen) oder im Umweltkreis (Kühlen) ist zu niedrig für den Kompressorbetrieb",
+      "causes": [],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "S.306",
+      "meaning": "Wartezeit: Temperatur Verdampfung zu hoch",
+      "behavior": "Statuscode (Betriebszustand): Die Verdampfungstemperatur im Kältemittelkreis ist zu hoch. Die Temperatur im Umweltkreis (Heizen / Warmwasserbereitung) oder im Gebäudekreis (Kühlen) ist zu hoch für den Kompressorbetrieb",
+      "causes": [],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "S.308",
+      "meaning": "Wartezeit: Temperatur Kondensation zu hoch",
+      "behavior": "Statuscode (Betriebszustand): Die Kondensationstemperatur im Kältemittelkreis ist zu hoch. Die Temperatur im Gebäudekreis (Heizen) oder im Umweltkreis (Kühlen) ist zu hoch für den Kompressorbetrieb",
+      "causes": [],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "S.312",
+      "meaning": "Rücklauftemperatur Gebäudekreis zu niedrig",
+      "behavior": "Statuscode (Betriebszustand): Rücklauftemperatur im Gebäudekreis zu niedrig für Kompressorstart. Heizen: Rücklauftemperatur < 5 °C. Kühlen: Rücklauftemperatur < 10 °C. Kühlen: 4-Wege-Umschaltventil auf Funktion prüfen",
+      "causes": [],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "S.314",
+      "meaning": "Rücklauftemperatur Gebäudekreis zu hoch",
+      "behavior": "Statuscode (Betriebszustand): Rücklauftemperatur im Gebäudekreis zu hoch für Kompressorstart. Heizen: Rücklauftemperatur > 56 °C. Kühlen: Rücklauftemperatur > 35 °C. Kühlen: 4-Wege-Umschaltventil auf Funktion prüfen. Sensoren prüfen",
+      "causes": [],
+      "remedies": [],
+      "page": "53"
+    },
+    {
+      "code": "S.351",
+      "meaning": "Außerhalb Betriebsbereich: Vorlauftemperatur elektrische Zusatzheizung zu hoch",
+      "behavior": "Statuscode (Betriebszustand): Die Vorlauftemperatur hinter der elektrischen Zusatzheizung ist zu hoch. Das Gerät befindet sich außerhalb des Betriebsbereichs",
+      "causes": [],
+      "remedies": [],
+      "page": "54"
+    },
+    {
+      "code": "S.516",
+      "meaning": "Enteisung aktiv",
+      "behavior": "Statuscode (Betriebszustand): Die Wärmepumpe enteist den Wärmetauscher der Außeneinheit. Der Heizbetrieb ist unterbrochen. Die maximale Enteisungszeit beträgt 16 Minuten",
+      "causes": [],
+      "remedies": [],
+      "page": "54"
+    },
+    {
+      "code": "I.003",
+      "meaning": "Der Wartungszeitpunkt ist erreicht",
+      "behavior": "Wartungscode",
+      "causes": [
+        {
+          "text": "Wartungsintervall abgelaufen"
+        }
+      ],
+      "remedies": [
+        "Wartung durchführen",
+        "Serviceintervall zurücksetzen"
+      ],
+      "page": "54"
+    },
+    {
+      "code": "I.23",
+      "meaning": "Signal der Fremdstromanode ungültig",
+      "behavior": "Wartungscode",
+      "causes": [
+        {
+          "text": "Eingangsstrom-Anode defekt"
+        }
+      ],
+      "remedies": [
+        "Kabel auf Kabelbruch prüfen",
+        "Fremdstromanode austauschen"
+      ],
+      "page": "54"
+    },
+    {
+      "code": "I.032",
+      "meaning": "Wasserdruck im Gebäudekreis niedrig",
+      "behavior": "Wartungscode",
+      "causes": [
+        {
+          "text": "Druckverlust im Gebäudekreis durch Leckage oder Luftpolster"
+        },
+        {
+          "text": "Drucksensor Gebäudekreis defekt"
+        }
+      ],
+      "remedies": [
+        "Druckverlust im Gebäudekreis durch Leckage oder Luftpolster: Gebäudekreis auf Undichtigkeiten prüfen",
+        "Druckverlust im Gebäudekreis durch Leckage oder Luftpolster: Heizwasser nachfüllen und entlüften",
+        "Drucksensor Gebäudekreis defekt: Steckkontakt auf der Leiterplatte und am Kabelbaum prüfen",
+        "Drucksensor Gebäudekreis defekt: Drucksensor auf korrekte Funktion prüfen",
+        "Drucksensor Gebäudekreis defekt: Drucksensor bei Bedarf austauschen"
+      ],
+      "page": "54"
+    },
+    {
+      "code": "I.200",
+      "meaning": "Druck im entkoppelten Solekreis (Gebäudekreis) niedrig (Gültigkeit: Systeme mit entkoppeltem Solekreis)",
+      "behavior": "Wartungscode",
+      "causes": [
+        {
+          "text": "Druckverlust im Gebäudekreis durch Leckage oder Luftpolster"
+        },
+        {
+          "text": "Drucksensor Gebäudekreis defekt"
+        }
+      ],
+      "remedies": [
+        "Druckverlust im Gebäudekreis durch Leckage oder Luftpolster: Gebäudekreis auf Undichtigkeiten prüfen",
+        "Druckverlust im Gebäudekreis durch Leckage oder Luftpolster: Heizwasser nachfüllen und entlüften",
+        "Drucksensor Gebäudekreis defekt: Steckkontakt auf der Leiterplatte und am Kabelbaum prüfen",
+        "Drucksensor Gebäudekreis defekt: Drucksensor auf korrekte Funktion prüfen",
+        "Drucksensor Gebäudekreis defekt: Drucksensor bei Bedarf austauschen"
+      ],
+      "page": "54"
+    },
+    {
+      "code": "I.201",
+      "meaning": "Signal des Speichertemperatursensors ungültig",
+      "behavior": "Wartungscode",
+      "causes": [
+        {
+          "text": "Speichertemperatursensor defekt"
+        }
+      ],
+      "remedies": [
+        "Steckkontakt auf der Leiterplatte und am Kabelbaum prüfen",
+        "Sensor auf korrekte Funktion prüfen",
+        "Sensor bei Bedarf austauschen"
+      ],
+      "page": "54"
+    },
+    {
+      "code": "I.202",
+      "meaning": "Signal des Systemtemperatursensors ungültig",
+      "behavior": "Wartungscode",
+      "causes": [
+        {
+          "text": "Systemtemperatursensor defekt"
+        }
+      ],
+      "remedies": [
+        "Steckkontakt auf der Leiterplatte und am Kabelbaum prüfen",
+        "Sensor auf korrekte Funktion prüfen",
+        "Sensor bei Bedarf austauschen"
+      ],
+      "page": "54"
+    },
+    {
+      "code": "I.203",
+      "meaning": "Keine Kommunikation zwischen Display und Hauptleiterplatte",
+      "behavior": "Wartungscode",
+      "causes": [
+        {
+          "text": "Display nicht angeschlossen",
+          "remedy": "Steckkontakt auf der Leiterplatte und am Kabelbaum prüfen"
+        },
+        {
+          "text": "Display defekt",
+          "remedy": "Display austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "54"
+    },
+    {
+      "code": "L.250",
+      "meaning": "Der Drehzahlsollwert von Gebläse 1 wird nicht erreicht",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf",
+      "causes": [],
+      "remedies": [],
+      "page": "54"
+    },
+    {
+      "code": "L.251",
+      "meaning": "Der Drehzahlsollwert von Gebläse 2 wird nicht erreicht",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf",
+      "causes": [],
+      "remedies": [],
+      "page": "54"
+    },
+    {
+      "code": "L.271",
+      "meaning": "Außerhalb Normalbetrieb: Volumenstrom Gebäudekreis zu niedrig",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf",
+      "causes": [],
+      "remedies": [],
+      "page": "54"
+    },
+    {
+      "code": "L.275",
+      "meaning": "Der Volumenstrom im Gebäudekreis ist während der Enteisung zu niedrig",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf",
+      "causes": [],
+      "remedies": [],
+      "page": "54"
+    },
+    {
+      "code": "L.283",
+      "meaning": "Die Enteisung ist nicht erfolgreich. Das Gerät versucht einen Neustart",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf",
+      "causes": [],
+      "remedies": [],
+      "page": "54"
+    },
+    {
+      "code": "L.284",
+      "meaning": "Die Vorlauftemperatur im Gebäudekreis ist während der Enteisung zu niedrig. Das Gerät versucht einen Neustart",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf",
+      "causes": [],
+      "remedies": [],
+      "page": "54"
+    },
+    {
+      "code": "L.302",
+      "meaning": "Der Hochdruckschalter im Kältemittelkreis wurde ausgelöst",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf",
+      "causes": [],
+      "remedies": [],
+      "page": "54"
+    },
+    {
+      "code": "L.718",
+      "meaning": "Der Ventilator 1 aus dem Umweltkreis dreht sich nicht. Die Wärmepumpe versucht den Neustart des Ventilators",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf",
+      "causes": [],
+      "remedies": [],
+      "page": "54"
+    },
+    {
+      "code": "L.745",
+      "meaning": "Außerhalb Normalbetrieb: Einstellung Volumenstrom Gebäudekreis zu hoch",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf",
+      "causes": [],
+      "remedies": [],
+      "page": "55"
+    },
+    {
+      "code": "L.752",
+      "meaning": "Der Frequenzumrichter meldet einen internen Fehler oder einen unbekannten Kompressorfehler. Das Gerät versucht einen Neustart",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf",
+      "causes": [],
+      "remedies": [],
+      "page": "55"
+    },
+    {
+      "code": "L.753",
+      "meaning": "Die Kommunikation mit dem Frequenzumrichter ist unterbrochen",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf",
+      "causes": [],
+      "remedies": [],
+      "page": "55"
+    },
+    {
+      "code": "L.755",
+      "meaning": "Das 4-Wege-Umschaltventil ist nicht in der erwarteten Position. Das Gerät versucht einen Neustart",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf",
+      "causes": [],
+      "remedies": [],
+      "page": "55"
+    },
+    {
+      "code": "L.757",
+      "meaning": "Die Wärmepumpe hat die Mindestlaufzeit für den Kompressor unterschritten. Das Gerät führt den Betrieb fort. Bei wiederholtem Unterschreiten der Mindestlaufzeit wird der Betrieb gestoppt, um den Kompressor zu schützen",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf",
+      "causes": [],
+      "remedies": [],
+      "page": "55"
+    },
+    {
+      "code": "L.764",
+      "meaning": "Wechselrichter meldet Kompressorphasenfehler",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf",
+      "causes": [],
+      "remedies": [],
+      "page": "55"
+    },
+    {
+      "code": "L.785",
+      "meaning": "Der Ventilator 2 aus dem Umweltkreis dreht sich nicht. Die Wärmepumpe versucht den Neustart des Ventilators",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf",
+      "causes": [],
+      "remedies": [],
+      "page": "55"
+    },
+    {
+      "code": "L.788",
+      "meaning": "Die Gebäudekreispumpe meldet einen internen Fehler. Das Gerät versucht einen Neustart",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf",
+      "causes": [],
+      "remedies": [],
+      "page": "55"
+    },
+    {
+      "code": "L.817",
+      "meaning": "Der Wechselrichter meldet einen Fehler des Kompressormotors. Das Gerät versucht einen Neustart",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf",
+      "causes": [],
+      "remedies": [],
+      "page": "55"
+    },
+    {
+      "code": "L.818",
+      "meaning": "Die Netzspannung ist nicht vorhanden oder außerhalb der Toleranzen. Das Gerät versucht einen Neustart",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf",
+      "causes": [],
+      "remedies": [],
+      "page": "55"
+    },
+    {
+      "code": "L.819",
+      "meaning": "Der Frequenzumrichter ist überhitzt. Das Gerät versucht einen Neustart",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf",
+      "causes": [],
+      "remedies": [],
+      "page": "55"
+    },
+    {
+      "code": "L.823",
+      "meaning": "Der Temperaturschalter am Kompressorkopf oder Kompressorauslass hat ausgelöst, da die Heißgastemperatur zu hoch ist. Das Gerät versucht einen Neustart",
+      "behavior": "Reversibler Notbetrieb: hebt sich selbst auf",
+      "causes": [],
+      "remedies": [],
+      "page": "55"
+    },
+    {
+      "code": "N.200",
+      "meaning": "Signal Temperatursensor Lufteinlass Außeneinheit ungültig",
+      "behavior": "Irreversibler Notbetrieb: Eingreifen nötig",
+      "causes": [
+        {
+          "text": "Temperatursensor defekt",
+          "remedy": "Prüfen und bei Bedarf Temperatursensor tauschen"
+        },
+        {
+          "text": "Unterbrechung im Kabelbaum",
+          "remedy": "Kabelbaum inkl. aller Steckverbindungen prüfen, bei Bedarf tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "55"
+    },
+    {
+      "code": "N.521",
+      "meaning": "Signal Außentemperatursensor ungültig",
+      "behavior": "Irreversibler Notbetrieb: Eingreifen nötig",
+      "causes": [
+        {
+          "text": "Außentemperatursensor nicht verbunden",
+          "remedy": "Einstellungen am Regler prüfen"
+        },
+        {
+          "text": "Außentemperatursensor defekt",
+          "remedy": "Außentemperatursensor prüfen"
+        },
+        {
+          "text": "Außentemperatursensor nicht installiert",
+          "remedy": "Die witterungsgeführte Regelung über D.162 deaktivieren"
+        }
+      ],
+      "remedies": [],
+      "page": "55"
+    },
+    {
+      "code": "N.685",
+      "meaning": "Kommunikation Systemregler unterbrochen",
+      "behavior": "Irreversibler Notbetrieb: Eingreifen nötig",
+      "causes": [
+        {
+          "text": "Falscher Systemplan im Systemregler hinterlegt",
+          "remedy": "Systemplan im Systemregler prüfen, bei Bedarf korrigieren"
+        },
+        {
+          "text": "EBUS Fehler",
+          "remedy": "EBUS-Verbindung prüfen"
+        },
+        {
+          "text": "Fehler Reglermodul"
+        }
+      ],
+      "remedies": [
+        "Fehler Reglermodul: Kabelverbindung zum Reglermodul prüfen",
+        "Fehler Reglermodul: Bei Bedarf Reglermodul tauschen"
+      ],
+      "page": "55"
+    },
+    {
+      "code": "F.022",
+      "meaning": "Es ist kein oder zu wenig Wasser im Produkt oder der Wasserdruck ist zu niedrig",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Im Produkt ist zu wenig/kein Wasser"
+        },
+        {
+          "text": "Fehler in der elektrischen Anbindung des Wasserdrucksensors",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Sensor inklusive aller Steckverbindungen prüfen, bei Bedarf tauschen"
+        },
+        {
+          "text": "Kabel zur Pumpe/zum Wasserdrucksensor lose/nicht gesteckt/defekt",
+          "remedy": "Prüfen und bei Bedarf Kabel zur Pumpe/zum Wasserdrucksensor tauschen"
+        },
+        {
+          "text": "Wasserdrucksensor defekt",
+          "remedy": "Prüfen und bei Bedarf Wasserdrucksensor tauschen"
+        },
+        {
+          "text": "Pumpenbetrieb gestört",
+          "remedy": "Prüfen und bei Bedarf Kabel zur Pumpe/zum Wasserdrucksensor tauschen"
+        },
+        {
+          "text": "Magnetventil der automatischen Fülleinrichtung defekt",
+          "remedy": "Automatische Fülleinrichtung prüfen, bei Bedarf tauschen"
+        },
+        {
+          "text": "Internes Ausdehnungsgefäß defekt",
+          "remedy": "Prüfen und bei Bedarf interne Ausdehnungsgefäß tauschen"
+        }
+      ],
+      "remedies": [
+        "Im Produkt ist zu wenig/kein Wasser: Heizungsanlage befüllen",
+        "Im Produkt ist zu wenig/kein Wasser: Produkt und das System auf Leckagen prüfen"
+      ],
+      "page": "55–56"
+    },
+    {
+      "code": "F.042",
+      "meaning": "Der Kodierwiderstand (im Kabelbaum) oder der Gasgruppenwiderstand (auf Leiterplatte, wenn vorhanden) ist ungültig",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Unterbrechung im Kabelbaum zum Gebläse",
+          "remedy": "Kabelbaum zwischen Leiterplatte und Gebläse inklusive aller Steckverbindungen (insbesondere auf der Leiterplatte) prüfen"
+        },
+        {
+          "text": "Verwendung eines falschen Kabelbaums zwischen Leiterplatte und Gasarmatur",
+          "remedy": "Artikelnummer des Kabelbaums zwischen Leiterplatte und Gasarmatur bzw. Wärmezelle prüfen, bei Bedarf Kabelbaum tauschen"
+        },
+        {
+          "text": "Kodierwiderstand der Wärmezelle wird nicht erkannt (in Verbindung mit F.070)",
+          "remedy": "Kodierwiderstand (Leiterplatte Stecker X25, Kontakt 11/12) prüfen"
+        },
+        {
+          "text": "Kodierwiderstand des Gebläses defekt",
+          "remedy": "Gebläse prüfen, bei Bedarf tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "56"
+    },
+    {
+      "code": "F.283",
+      "meaning": "Die Enteisung war nicht erfolgreich",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Elektro-Zusatzheizung nicht ausreichend oder gar nicht verfügbar",
+          "remedy": "Einstellung für die Elektro-Zusatzheizung prüfen"
+        },
+        {
+          "text": "Nicht genügend Wärmeenergie in der Hausinstallation",
+          "remedy": "Einstellung des Heizkreises prüfen. Sicherstellen, dass alle Heizkreise während des Enteisens geöffnet sind"
+        },
+        {
+          "text": "Eisbildung am Verdampfer",
+          "remedy": "Außeneinheit auf Eisbildung prüfen. Vorhandene Eisplatten entfernen"
+        }
+      ],
+      "remedies": [],
+      "page": "56"
+    },
+    {
+      "code": "F.514",
+      "meaning": "Signal Temperatursensor Kompressoreinlass ungültig",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Temperaturfühler am Kompressoreinlass defekt oder nicht angeschlossen",
+          "remedy": "Prüfen: Stecker, Temperaturfühler, Kabelbaum, Leiterplatte"
+        }
+      ],
+      "remedies": [],
+      "page": "56"
+    },
+    {
+      "code": "F.517",
+      "meaning": "Signal Temperatursensor Kompressorauslass ungültig",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Temperatursensor am Kompressorauslass defekt oder nicht angeschlossen",
+          "remedy": "Prüfen: Stecker, Kabelbaum, Sensor, Leiterplatte"
+        }
+      ],
+      "remedies": [],
+      "page": "56"
+    },
+    {
+      "code": "F.519",
+      "meaning": "Signal Rücklauftemperatursensor Gebäudekreis ungültig",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Rücklauftemperatursensor an der Wärmepumpe defekt oder nicht angeschlossen",
+          "remedy": "Prüfen: Stecker, Kabelbaum, Sensor, Leiterplatte"
+        }
+      ],
+      "remedies": [],
+      "page": "56"
+    },
+    {
+      "code": "F.520",
+      "meaning": "Signal Vorlauftemperatursensor Gebäudekreis ungültig",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Vorlauftemperatursensor an der Wärmepumpe defekt oder nicht angeschlossen",
+          "remedy": "Prüfen: Stecker, Kabelbaum, Sensor, Leiterplatte"
+        }
+      ],
+      "remedies": [],
+      "page": "56"
+    },
+    {
+      "code": "F.526",
+      "meaning": "Das Signal des Temperatursensors am Verdampfereinlass im Kältemittelkreis ist ungültig",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Temperatursensor nicht angeschlossen oder Sensoreingang kurzgeschlossen",
+          "remedy": "Prüfen: Stecker, Temperatursensor, Kabelbaum"
+        }
+      ],
+      "remedies": [],
+      "page": "56"
+    },
+    {
+      "code": "F.546",
+      "meaning": "Signal Hochdrucksensor Kältemittelkreis ungültig",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Kältekreisdrucksensor defekt oder nicht angeschlossen",
+          "remedy": "Prüfen: Stecker, Kabelbaum, Drucksensor"
+        }
+      ],
+      "remedies": [],
+      "page": "56"
+    },
+    {
+      "code": "F.582",
+      "meaning": "Es wurde ein Fehler in der Verbindung des elektrischen Expansionsventils erkannt",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "EEV nicht richtig angeschlossen oder Kabelbruch zur Spule",
+          "remedy": "Prüfen: Steckverbindungen und bei Bedarf Spule vom EEV austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "56"
+    },
+    {
+      "code": "F.585",
+      "meaning": "Das Signal des Temperatursensors am Verflüssigerauslass im Kältemittelkreis ist ungültig",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Temperatursensor am Kondensatorauslass defekt oder nicht angeschlossen",
+          "remedy": "Prüfen: Stecker, Kabelbaum, Sensor, Leiterplatte"
+        }
+      ],
+      "remedies": [],
+      "page": "56"
+    },
+    {
+      "code": "F.703",
+      "meaning": "Signal Niederdrucksensor Kältemittelkreis ungültig",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Niederdrucksensor nicht angeschlossen oder Sensoreingang kurzgeschlossen",
+          "remedy": "Prüfen: Niederdrucksensor (Widerstandsmessung anhand Fühlerkennwerten), Kabelbaum"
+        }
+      ],
+      "remedies": [],
+      "page": "56"
+    },
+    {
+      "code": "F.718",
+      "meaning": "Lüfter 1 Umweltkreis ist blockiert",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Lüfter rotiert nicht",
+          "remedy": "Prüfen: Luftweg (Blockierung), Sicherung F1 der Leiterplatte in der Lüftereinheit (OMU)"
+        }
+      ],
+      "remedies": [],
+      "page": "56"
+    },
+    {
+      "code": "F.729",
+      "meaning": "Die Temperatur am Kompressorauslass ist niedriger als die Kondensationstemperatur",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Kompressorauslasstemperatur für mehr als 10 Minuten kleiner als 0 °C oder Kompressorauslasstemperatur kleiner als - 10 °C obwohl sich Wärmepumpe im Betriebskennfeld befindet"
+        }
+      ],
+      "remedies": [
+        "Hochdrucksensor prüfen",
+        "EEV auf Funktion prüfen",
+        "Temperatursensor Kondensatoraustritt (Unterkühlung) prüfen",
+        "Prüfen, ob sich 4-Wege-Umschaltventil bei Bedarf in Zwischenstellung befindet"
+      ],
+      "page": "56"
+    },
+    {
+      "code": "F.731",
+      "meaning": "Hochdruckschalter wurde ausgelöst",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Kältemitteldruck zu hoch. Der integrierte Hochdruckschalter in der Außeneinheit hat bei 46 bar (g) bzw. 47 bar (abs) ausgelöst. Nicht ausreichende Energieabgabe über den Verflüssiger"
+        }
+      ],
+      "remedies": [
+        "Gebäudekreis entlüften",
+        "Zu geringer Volumenstrom durch Schließen von Einzelraumreglern bei einer Fußbodenheizung",
+        "Vorhandene Schmutzsiebe auf Durchlässigkeit prüfen",
+        "Kältemitteldurchsatz zu gering (z. B. elektronisches Expansionsventil defekt, 4-Wege-Umschaltventil ist mechanisch blockiert, Filter verstopft). Kundendienst benachrichtigen",
+        "Kühlbetrieb: Lüftereinheit auf Verschmutzung prüfen",
+        "Hochdruckschalter und Hochdrucksensor prüfen",
+        "Hochdruckschalter zurücksetzen und einen manuellen Reset am Produkt durchführen"
+      ],
+      "page": "57"
+    },
+    {
+      "code": "F.732",
+      "meaning": "Temperatur Kompressorauslass zu hoch",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Die Kompressor-Auslasstemperatur liegt über 130 °C: Einsatzgrenzen überschritten, EEV funktioniert nicht oder öffnet nicht korrekt, Kältemittelmenge zu gering (häufige Abtauungen infolge sehr niedriger Verdampfungstemperaturen)"
+        }
+      ],
+      "remedies": [
+        "Kompressoreinlassfühler und -auslassfühler prüfen",
+        "Temperatursensor Kondensatorauslass (TT135) prüfen",
+        "EEV prüfen (fährt das EEV in den Endanschlag? Sensor- /Aktortest nutzen)",
+        "Dichtheitsprüfung durchführen",
+        "Prüfen, ob die Serviceventile an der Außeneinheit geöffnet sind"
+      ],
+      "page": "57"
+    },
+    {
+      "code": "F.733",
+      "meaning": "Temperatur Verdampfung zu niedrig",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Zu geringer Luftvolumenstrom durch den Wärmetauscher der Außeneinheit (Heizbetrieb) führt zu einem zu niedrigen Energieeintrag im Umweltkreis (Heizbetrieb) oder Gebäudekreis (Kühlbetrieb). Kältemittelmenge zu gering"
+        }
+      ],
+      "remedies": [
+        "Sofern Thermostatventile im Gebäudekreis vorhanden sind auf Eignung für Kühlbetrieb prüfen (Volumenstrom im Kühlbetrieb prüfen)",
+        "Lüftereinheit auf Verschmutzung prüfen",
+        "EEV prüfen (fährt das EEV in den Endanschlag? Sensor- /Aktortest nutzen)",
+        "Kompressoreinlasssensor prüfen"
+      ],
+      "page": "57"
+    },
+    {
+      "code": "F.734",
+      "meaning": "Temperatur Kondensation zu niedrig",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Temperatur im Heizkreis zu niedrig, außerhalb des Betriebskennfeldes. Kältemittelmenge zu niedrig"
+        }
+      ],
+      "remedies": [
+        "EEV prüfen (fährt das EEV in den Endanschlag? Sensor- /Aktortest nutzen)",
+        "Kompressoreinlasssensor prüfen",
+        "Kältemittelfüllmenge prüfen (siehe Technische Daten)",
+        "Hochdrucksensor prüfen",
+        "Drucksensor im Heizkreis prüfen"
+      ],
+      "page": "57"
+    },
+    {
+      "code": "F.735",
+      "meaning": "Temperatur Verdampfung zu hoch",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Temperatur im Umweltkreis (Heizbetrieb) bzw. Gebäudekreis (Kühlbetrieb) zu hoch für Kompressorbetrieb. Einspeisung von Fremdwärme in den Umweltkreis zu hoch, aufgrund erhöhter Lüfterdrehzahl"
+        }
+      ],
+      "remedies": [
+        "Systemtemperaturen prüfen",
+        "Kältemittelfüllmenge auf Überfüllung prüfen",
+        "EEV prüfen (fährt das EEV in den Endanschlag? Sensor- /Aktortest nutzen)",
+        "Sensor für die Verdampfungstemperatur prüfen (abhängig von der Stellung des 4-Wege-Umschaltventil)",
+        "Volumenstrom im Kühlbetrieb prüfen",
+        "Luftvolumenstrom im Heizbetrieb prüfen"
+      ],
+      "page": "57"
+    },
+    {
+      "code": "F.737",
+      "meaning": "Die Kondensationstemperatur im Kältemittelkreis ist zu hoch",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Temperatur im Umweltkreis (Kühlbetrieb) bzw. Gebäudekreis (Heizbetrieb) zu hoch für Kompressorbetrieb. Einspeisung von Fremdwärme in den Gebäudekreis. Kältemittelkreis überfüllt. Zu geringer Durchfluss im Gebäudekreis"
+        }
+      ],
+      "remedies": [
+        "Fremdwärmeeintrag verringern oder unterbinden",
+        "Zusatzheizung prüfen (heizt obwohl Aus im Sensor-/Aktortest?)",
+        "EEV prüfen (fährt das EEV in den Endanschlag? Sensor- /Aktortest nutzen)",
+        "Kompressorauslasssensor, Temperatursensor Kondensatorauslass (TT135) und Hochdrucksensor prüfen",
+        "Prüfen, ob die Serviceventile an der Außeneinheit geöffnet sind",
+        "Luftvolumenstrom im Kühlbetrieb auf ausreichenden Durchfluss prüfen",
+        "Heizungspumpe prüfen"
+      ],
+      "page": "57"
+    },
+    {
+      "code": "F.739",
+      "meaning": "Kältemittelmenge zu niedrig",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Leckage im Kältemittelkreis. Befüllung mit falscher Kältemittelmenge (z.B. nach Wartung oder bei Erstbefüllung)"
+        }
+      ],
+      "remedies": [
+        "Einlasstemperatursensor Kompressor prüfen und bei Bedarf austauschen",
+        "Niederdruck-Temperatursensor Kältemittel prüfen und bei Bedarf austauschen",
+        "Kältemittelkreis auf Leckage prüfen und bei Bedarf beheben",
+        "Kältemittelmenge prüfen (zu gering) und bei Bedarf auffüllen",
+        "Hochdruck-Temperatursensor Kältemittel prüfen und bei Bedarf austauschen",
+        "Auslasstemperatursensor Kondensator (Kühlung) prüfen und bei Bedarf austauschen"
+      ],
+      "page": "57"
+    },
+    {
+      "code": "F.752",
+      "meaning": "Der Frequenzumrichter meldet einen internen Fehler oder einen unbekannten Kompressorfehler",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Interner Elektronikfehler auf der Inverterplatine. Netzspannung außerhalb von 70 V, 282 V"
+        }
+      ],
+      "remedies": [
+        "Netzanschlussleitungen und Kompressor-Anschlusskabel auf Unversehrtheit prüfen. Die Stecker müssen hörbar einrasten",
+        "Kabel prüfen",
+        "Netzspannung prüfen. Die Netzspannung muss zwischen 195 V und 253 V liegen",
+        "Phasen prüfen",
+        "Bei Bedarf Umrichter ersetzen"
+      ],
+      "page": "58"
+    },
+    {
+      "code": "F.753",
+      "meaning": "Die Kommunikation mit dem Frequenzumrichter ist unterbrochen",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Fehlende Kommunikation zwischen Umrichter und Reglerleiterplatte der Außeneinheit"
+        }
+      ],
+      "remedies": [
+        "Kabelbaum und Steckverbindungen auf Unversehrtheit und festen Sitz prüfen und bei Bedarf erneuern",
+        "Umrichter über Ansteuerung des Kompressor-Sicherheitsrelais prüfen",
+        "Zugeordnete Parameter des Umrichters auslesen und prüfen, ob Werte angezeigt werden"
+      ],
+      "page": "58"
+    },
+    {
+      "code": "F.755",
+      "meaning": "Das 4-Wege-Umschaltventil ist nicht in der erwarteten Position",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Falsche Position des 4-Wege-Umschaltventils. Wenn im Heizbetrieb die Vorlauftemperatur kleiner ist als die Rücklauftemperatur im Gebäudekreis. Temperatursensor im EEV-Umweltkreis gibt falsche Temperatur aus"
+        }
+      ],
+      "remedies": [
+        "4-Wege-Umschaltventil prüfen (ist ein hörbares Umschalten vorhanden? Sensor-/Aktortest nutzen)",
+        "Korrekten Sitz der Spule auf dem Vier-Wege-Umschaltventil prüfen",
+        "Kabelbaum und Steckverbindungen prüfen",
+        "Temperatursensor im EEV-Umweltkreis prüfen"
+      ],
+      "page": "58"
+    },
+    {
+      "code": "F.757",
+      "meaning": "Während des Wärmepumpenbetriebs wurde die Mindestlaufzeit des Kompressors zu häufig unterschritten",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Der Kompressor hat mehrere Male gestoppt, bevor die Minimallaufzeit erreicht wurde. Das Produkt wurde deshalb blockiert. In Systemen ohne Puffer mit geringem Heizwasservolumen, kann die Temperatur sehr schnell steigen oder fallen, wenn der Kompressor startet. Abhängig von den Startbedingungen besteht dann die Gefahr, dass das Produkt stoppt"
+        }
+      ],
+      "remedies": [
+        "Umlaufheizwasservolumen prüfen",
+        "Bei Bedarf Umlaufheizwasservolumen erhöhen"
+      ],
+      "page": "58"
+    },
+    {
+      "code": "F.764",
+      "meaning": "Die interne Wechselrichterdiagnose meldet einen Kompressorphasenfehler",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Phasenfehler: Es könnte ein Problem mit der Anschlussverkabelung zwischen Wechselrichter und Netz bestehen, z.B. eine falsche Phasenanschluss oder lose Verbindungen. Defekte Komponenten im Wechselrichter: Intern könnten Bauteile wie Kondensatoren, Transistoren oder Sensoren defekt sein (Normalerweise über andere Diagnosen abgefangen). Netzstörungen: Spannungsschwankungen, Frequenzabweichungen oder Netzunterbrechungen können Phasenprobleme verursachen"
+        }
+      ],
+      "remedies": [
+        "Netzanschlussleitungen und Kompressor-Anschlusskabel auf Unversehrtheit prüfen. Die Stecker müssen hörbar einrasten",
+        "Kabel prüfen",
+        "Netzspannung prüfen. Die Netzspannung muss zwischen 195 V und 253 V liegen",
+        "Phasen prüfen"
+      ],
+      "page": "58"
+    },
+    {
+      "code": "F.785",
+      "meaning": "Ventilator 2 Umweltkreis ist blockiert",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Bestätigungssignal fehlt, dass der Lüfter rotiert",
+          "remedy": "Luftweg prüfen, bei Bedarf Blockade entfernen"
+        }
+      ],
+      "remedies": [],
+      "page": "58"
+    },
+    {
+      "code": "F.788",
+      "meaning": "Gebäudekreispumpe meldet internen Fehler",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Die Elektronik der Hocheffizienzpumpe hat einen Fehler (z. B. Trockenlauf, Blockade, Überspannung, Unterspannung) festgestellt und hat verriegelnd abgeschaltet"
+        }
+      ],
+      "remedies": [
+        "Wärmepumpe für mindestens 30 Sek. stromlos schalten",
+        "Steckkontakt auf Leiterplatte prüfen",
+        "Pumpenfunktion prüfen",
+        "Gebäudekreis prüfen (Wassermenge, Entlüftung)"
+      ],
+      "page": "58"
+    },
+    {
+      "code": "F.817",
+      "meaning": "Der Wechselrichter meldet einen Fehler des Kompressormotors",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Defekt im Kompressor (z.B. Kurzschluss). Defekt im Umrichter. Anschlusskabel zum Kompressor defekt oder lose"
+        }
+      ],
+      "remedies": [
+        "Wicklungswiderstand im Kompressor messen",
+        "Umrichterausgang zwischen den 3 Phasen messen, (muss > 1 kΩ sein)",
+        "Kabelbaum und Steckverbindungen prüfen"
+      ],
+      "page": "58"
+    },
+    {
+      "code": "F.818",
+      "meaning": "Die Netzspannung am Frequenzumrichter ist nicht vorhanden oder außerhalb der Toleranzen",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Falsche Netzspannung für den Betrieb des Umrichters. Abschaltung durch EVU",
+          "remedy": "Netzspannung messen und bei Bedarf korrigieren. Die Netzspannung muss zwischen 195 V und 253 V liegen"
+        }
+      ],
+      "remedies": [],
+      "page": "58"
+    },
+    {
+      "code": "F.819",
+      "meaning": "Der Frequenzumrichter ist überhitzt",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Interne Überhitzung des Umrichters"
+        }
+      ],
+      "remedies": [
+        "Umrichter abkühlen lassen und Produkt erneut starten",
+        "Luftweg des Umrichters prüfen",
+        "Lüfter auf Funktion prüfen",
+        "Die maximale Umgebungstemperatur der Außeneinheit von 46 °C ist überschritten"
+      ],
+      "page": "59"
+    },
+    {
+      "code": "F.820",
+      "meaning": "Die Kommunikation mit der Gebäudekreispumpe ist unterbrochen",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Pumpe meldet kein Signal an die Wärmepumpe zurück"
+        }
+      ],
+      "remedies": [
+        "Kabel zur Pumpe auf Defekt prüfen und bei Bedarf erneuern",
+        "Pumpe ersetzen"
+      ],
+      "page": "59"
+    },
+    {
+      "code": "F.821",
+      "meaning": "Signal Vorlauftemperatursensor elektrische Zusatzheizung ungültig",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Sensor nicht angeschlossen oder Sensoreingang kurzgeschlossen. Es sind beide Vorlauftemperatursensoren in der Wärmepumpe defekt"
+        }
+      ],
+      "remedies": [
+        "Sensor prüfen und bei Bedarf austauschen",
+        "Kabelbaum austauschen"
+      ],
+      "page": "59"
+    },
+    {
+      "code": "F.822",
+      "meaning": "Der Drucksensor für die Sole im Gebäudekreis ist unterbrochen oder kurzgeschlossen",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Der Drucksensor für die Sole im Gebäudekreis ist unterbrochen oder kurzgeschlossen"
+        }
+      ],
+      "remedies": [
+        "Sensor prüfen und bei Bedarf austauschen",
+        "Kabelbaum austauschen"
+      ],
+      "page": "59"
+    },
+    {
+      "code": "F.823",
+      "meaning": "Temperaturschalter Kompressor hat ausgelöst",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Der Heißgasthermostat schaltet die Wärmepumpe ab, wenn die Temperatur im Kältemittelkreis zu hoch ist. Nach einer Wartezeit erfolgt ein weiterer Startversuch der Wärmepumpe. Nach drei fehlgeschlagenen Startversuchen in Folge wird eine Fehlermeldung ausgegeben. Kältemittelkreistemperatur max.: 130 °C. Wartezeit: 5 min (nach dem ersten Auftreten). Wartezeit: 30 min (nach dem zweiten und jedem weiteren Auftreten). Rücksetzen des Fehlerzählers bei Eintreten beider Bedingungen: Wärmeanforderung ohne vorzeitiges Abschalten. 60 min ungestörter Betrieb"
+        }
+      ],
+      "remedies": [
+        "EEV prüfen",
+        "Schmutzsiebe im Kältemittelkreis bei Bedarf erneuern"
+      ],
+      "page": "59"
+    },
+    {
+      "code": "F.824",
+      "meaning": "Zum Frostschutz ist eine Systemtrennung vorhanden. Der Druck im Solekreislauf der Systemtrennung ist zu niedrig",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Kein Heizwasser im Gebäudekreis (entkoppelt) oder Druck zu niedrig"
+        }
+      ],
+      "remedies": [
+        "Druck auf über 0,5 bar erhöhen und prüfen",
+        "Sensor prüfen und bei Bedarf austauschen"
+      ],
+      "page": "59"
+    },
+    {
+      "code": "F.825",
+      "meaning": "Das Signal des Temperatursensors am Verflüssigereinlass im Kältemittelkreis ist ungültig",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Kältemittelkreis Temperatursensor (dampfförmig) nicht angeschlossen oder Sensoreingang kurzgeschlossen",
+          "remedy": "Sensor und Kabel prüfen und bei Bedarf austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "59"
+    },
+    {
+      "code": "F.827",
+      "meaning": "Das Signal des Wasserdrucksensors im Gebäudekreis ist ungültig",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Sensor nicht angeschlossen oder Sensoreingang kurzgeschlossen"
+        }
+      ],
+      "remedies": [
+        "Sensor prüfen und bei Bedarf austauschen",
+        "Kabelbaum austauschen",
+        "Reglerleiterplatte austauschen"
+      ],
+      "page": "59"
+    },
+    {
+      "code": "F.905",
+      "meaning": "Kommunikationsschnittstelle abgeschaltet",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Überstrom an der Kommunikationsschnittstelle"
+        }
+      ],
+      "remedies": [
+        "Verbindung zwischen Leiterplatte und den an der Schnittstelle angeschlossenen Modulen prüfen",
+        "Angeschlossenen Module prüfen, bei Bedarf tauschen"
+      ],
+      "page": "59"
+    },
+    {
+      "code": "F.1100",
+      "meaning": "Sicherheitstemperaturbegrenzer elektrische Zusatzheizung ausgelöst",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Der Sicherheitstemperaturbegrenzer der Elektro-Zusatzheizung ist geöffnet aufgrund von: zu geringem Volumenstrom oder Luft im Gebäudekreis, Heizstabbetrieb bei nicht befülltem Gebäudekreis, Heizstabbetrieb bei Vorlauftemperaturen über 95 °C löst die Schmelzsicherung des Sicherheitstemperaturbegrenzers aus und erfordert einen Austausch, Einspeisung von Fremdwärme in den Gebäudekreis"
+        }
+      ],
+      "remedies": [
+        "Gebäudekreispumpe auf Umlauf prüfen",
+        "Bei Bedarf Absperrhähne öffnen",
+        "Sicherheitstemperaturbegrenzer austauschen",
+        "Fremdwärmeeintrag verringern oder unterbinden",
+        "Vorhandene Schmutzsiebe auf Durchlässigkeit prüfen"
+      ],
+      "page": "59"
+    },
+    {
+      "code": "F.1117",
+      "meaning": "Frequenzumrichter Phasenausfall",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Sicherung defekt. Fehlerhafte elektrische Anschlüsse. Zu geringe Netzspannung. Spannungsversorgung Kompressor/ Niedertarif nicht angeschlossen. EVU Sperre länger als drei Stunden"
+        }
+      ],
+      "remedies": [
+        "Sicherung prüfen",
+        "Elektrische Anschlüsse prüfen",
+        "Spannung am elektrischen Anschluss der Wärmepumpe prüfen",
+        "EVU Sperrzeit auf unter drei Stunden verkürzen"
+      ],
+      "page": "60"
+    },
+    {
+      "code": "F.1120",
+      "meaning": "Elektrische Zusatzheizung Phasenausfall",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Defekt der Elektro-Zusatzheizung. Schlecht angezogene Elektro-Anschlüsse. Zu niedrige Netzspannung"
+        }
+      ],
+      "remedies": [
+        "Elektro-Zusatzheizung und deren Stromversorgung prüfen",
+        "Elektro-Anschlüsse prüfen",
+        "Spannung am Elektro-Anschluss der Elektro-Zusatzheizung messen"
+      ],
+      "page": "60"
+    },
+    {
+      "code": "F.9997",
+      "meaning": "Die Kommunikation zwischen Inneneinheit und Außeneinheit ist aufgrund unterschiedlicher Varianten des Bus-Protokolls nicht möglich",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Austausch-/ Ersatzteilfall bei Reglerleiterplatte oder Außeneinheit",
+          "remedy": "Auf korrekte Gerätepaarung achten"
+        }
+      ],
+      "remedies": [],
+      "page": "60"
+    },
+    {
+      "code": "F.9998",
+      "meaning": "Zwischen der Inneneinheit und der Außeneinheit ist keine Kommunikation möglich",
+      "behavior": "Fehler",
+      "causes": [
+        {
+          "text": "Kommunikationskabel nicht oder falsch angeschlossen. Außeneinheit ohne Versorgungsspannung",
+          "remedy": "Kommunikationskabel zwischen Netzanschlussleiterplatte und Reglerleiterplatte bei Innen- und Außeneinheit prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "60"
+    }
+  ]
+}
