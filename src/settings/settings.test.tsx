@@ -25,7 +25,7 @@ describe('Einstellungen', () => {
         <SettingsPage />
       </MemoryRouter>,
     )
-    expect(html).toContain('aria-label="Brüche schreiben als"')
+    expect(html).toContain('aria-label="Bruchdarstellung"')
     expect(html).toContain('data-keep-fractions')
     expect(html).toContain('½″')
     expect(html).toContain('1/2″')
@@ -73,7 +73,7 @@ describe('Einstellungen-Seite', () => {
 
   it('hat die Schalter für unübliche Einheiten (aus) und ausgeschriebene Einheiten (an)', () => {
     expect(html).toContain('role="switch" aria-checked="false" aria-label="Unübliche Einheiten ausblenden"')
-    expect(html).toContain('role="switch" aria-checked="true" aria-label="Einheiten ausgeschrieben anzeigen"')
+    expect(html).toContain('role="switch" aria-checked="true" aria-label="Einheitennamen anzeigen"')
   })
 
   it('bietet System, Hell und Dunkel zur Auswahl', () => {
@@ -83,7 +83,7 @@ describe('Einstellungen-Seite', () => {
   })
 
   it('wählt bei den Brüchen das Bruchzeichen vor', () => {
-    const fractionChoice = html.split('aria-label="Brüche schreiben als"')[1]!.split('</div>')[0]!
+    const fractionChoice = html.split('aria-label="Bruchdarstellung"')[1]!.split('</div>')[0]!
     expect(fractionChoice.match(/role="radio"/g)).toHaveLength(2)
     expect(fractionChoice).toMatch(/role="radio" aria-checked="true"[^>]*>(?:(?!<\/button>).)*Bruchzeichen<\/button>/)
   })
@@ -116,8 +116,10 @@ describe('Einstellungen-Seite', () => {
     expect(html).not.toContain('(Ko-fi)')
   })
 
-  it('bietet die lineare Formelschreibweise als Schalter an (aus)', () => {
-    expect(html).toContain('role="switch" aria-checked="false" aria-label="Formeln linear schreiben"')
+  it('bietet die Formelschreibweise wie die Brüche als Auswahl an (Bruch vorgewählt)', () => {
+    const formulaChoice = html.split('aria-label="Formeldarstellung"')[1]!.split('</div>')[0]!
+    expect(formulaChoice.match(/role="radio"/g)).toHaveLength(2)
+    expect(formulaChoice).toMatch(/role="radio" aria-checked="true"[^>]*>(?:(?!<\/button>).)*Bruch<\/button>/)
   })
 
   it('verlinkt Impressum und Datenschutzerklärung', () => {
