@@ -52,8 +52,12 @@ import {
   isLpgInspectionTool,
   isPipeCutTool,
   isPipeBendTool,
+  isSoundLevelTool,
+  isSealantTool,
   type ToolEntry,
 } from './schema'
+import { SoundLevelLookup } from './SoundLevelLookup'
+import { SealantFinder } from './SealantFinder'
 import { LpgInspection } from './LpgInspection'
 import { PipeCut } from './PipeCut'
 import { PipeBend } from './PipeBend'
@@ -162,6 +166,10 @@ export default function ToolPage({ entries = toolEntries }: { entries?: ToolEntr
         <PipeCut tool={tool} />
       ) : isPipeBendTool(tool) ? (
         <PipeBend tool={tool} />
+      ) : isSoundLevelTool(tool) ? (
+        <SoundLevelLookup tool={tool} />
+      ) : isSealantTool(tool) ? (
+        <SealantFinder tool={tool} />
       ) :isChimneySweepTool(tool) ? (
         <ChimneySweepFinder tool={tool} />
       ) : isPipeHeatLossTool(tool) ? (

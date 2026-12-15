@@ -1,0 +1,566 @@
+{
+  "id": "tool.laermpegel",
+  "visibility": "public",
+  "status": "draft",
+  "source": "Vergleichswerte: Wikipedia, Schalldruckpegel, Tabelle „Schalldruckpegel und Schalldruck diverser Schallquellen“, https://de.wikipedia.org/wiki/Schalldruckpegel (Version vom 09.08.2026); Faustregeln: Umweltbundesamt, Grundlagen der Akustik, zuletzt aktualisiert am 11.06.2018, https://www.umweltbundesamt.de/themen/laerm/verbraucherservice-laerm/grundlagen-der-akustik; TA Lärm vom 26.08.1998, geändert durch Verwaltungsvorschrift vom 01.06.2017, Nr. 6.1 bis 6.4, https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_26081998_IG19980826.htm; BMUKN, Referentenentwurf zur Änderung der TA Lärm (dörfliches Wohngebiet), https://www.bundesumweltministerium.de/gesetz/referentenentwurf-einer-verwaltungsvorschrift-zur-zweiten-verwaltungsvorschrift-zur-aenderung-der-technischen-anleitung-zum-schutz-gegen-laerm; LAI-Leitfaden für die Verbesserung des Schutzes gegen Lärm beim Betrieb von stationären Geräten in Gebieten, die dem Wohnen dienen, Kurzfassung für Luftwärmepumpen, Stand 28.08.2023, https://www.lai-immissionsschutz.de/media/leitfaden-laerm-bei-stationaeren-geraeten-kurzfassung_1698053205.pdf; Verordnung (EU) Nr. 813/2013, Anhang II Nr. 3, konsolidierte Fassung vom 09.01.2017, https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:02013R0813-20170109; Gebäudeforum klimaneutral (dena), Geräuschemissionen von Wärmepumpen, Stand Mai 2026, https://www.gebaeudeforum.de/realisieren/heizungstechnik/waermepumpen/geraeuschemission/; KfW, Technische FAQ BEG EM, Version 8.0 (11/2026), TFAQ 8.38, https://www.kfw.de/PDF/Download-Center/F%C3%B6rderprogramme-%28Inlandsf%C3%B6rderung%29/PDF-Dokumente/6000004864_BEG_TFAQ_EM.pdf; DIN 4109-1:2018-01 Tabelle 9, wiedergegeben von KESSEL, Schallschutzvorgaben, https://www.kessel.de/fileadmin/Dokumente/Marketing/Schallschutz/Dokument_Schallschutzvorgaben.pdf; LärmVibrationsArbSchV §§ 6 und 8, Stand 21.07.2021, https://www.gesetze-im-internet.de/l_rmvibrationsarbschv/; ASR A3.7 Lärm, Ausgabe März 2021 (GMBl 2021, S. 543), https://www.baua.de/DE/Angebote/Regelwerk/ASR/ASR-A3-7.html; ASR A4.2 Pausen- und Bereitschaftsräume, Ausgabe August 2012, zuletzt geändert GMBl 2022, S. 251, https://www.baua.de/DE/Angebote/Regelwerk/ASR/ASR-A4-2.html; Passivhaus Institut, Prüfreglement Lüftungsgeräte zentral, Stand 31.12.2018, Abschnitt 6, https://passivehouse.com/media/filer_public/e9/e3/e9e31904-83bb-4969-9532-4e0f1b1e9a01/03_pruefverfahren_l_kleine_geraete_de.pdf; BMK, klimaaktiv, Ratgeber Komfortlüftung, Wien 2020, S. 18, Tabelle 3, https://www.klimaaktiv.at/fileadmin/Bibliothek/Publikationen/2020_Ratgeber_Komfortlueftung.pdf; DIN 1946-6:2019-12, Inhaltsverzeichnis (Leseprobe), https://www.normsplash.com/Samples/DIN/385834918/DIN-1946-6-2019-de.pdf; alle abgerufen am 15.12.2026. Eigene Kurzfassungen. Noch nicht vom Inhaber geprüft.",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "kind": "soundLevel",
+  "title": "Lautstärke einordnen und Lärm-Höchstwerte",
+  "summary": "Ordnet einen Schallpegel in eine Lärmskala mit Alltagsgeräuschen ein und zeigt Höchstwerte für SHK-Anwendungen, z. B. den Betrieb einer Wärmepumpe.",
+  "description": "Schallpegel eingeben: Das Tool zeigt, mit welchem Alltagsgeräusch er vergleichbar ist, und ordnet ihn in die Lärmskala ein. Unter „Höchstwerte“ stehen Werte aus Regelwerken für typische Anwendungen, z. B. Betrieb einer Wärmepumpe, im Dropdown zu wählen.\n\n**Wichtig:** Die Regelwerke messen verschiedene Größen an verschiedenen Orten (z. B. Beurteilungspegel vor dem Fenster des Nachbarn, Tages-Lärmexpositionspegel am Arbeitsplatz). Ein einzelner Messwert sagt deshalb noch nicht, ob ein Höchstwert eingehalten ist.\n\n**Praxis:** Kundengespräch über eine laute Pumpe oder Wärmepumpe, Beschwerde aus der Nachbarschaft, Gehörschutz bei Kernbohrung und Stemmarbeiten.",
+  "category": "Planung",
+  "tags": [
+    "heizung",
+    "sanitaer",
+    "lueftung",
+    "klima",
+    "kundendienst"
+  ],
+  "related": [
+    "tool.aufstellung-aussengeraet",
+    "tool.uvv-arbeiten"
+  ],
+  "input": {
+    "label": "Schalldruckpegel",
+    "unit": "dB",
+    "text": "Nicht den Schallleistungspegel eingeben."
+  },
+  "referenceUnit": "dB",
+  "references": [
+    {
+      "key": "hoerschwelle",
+      "label": "Hörschwelle bei 2 kHz",
+      "level": 0,
+      "distance": "am Ohr",
+      "source": "Wikipedia, Schalldruckpegel"
+    },
+    {
+      "key": "blaetter",
+      "label": "Blätterrauschen, ruhiges Atmen",
+      "level": 10,
+      "distance": "am Ohr",
+      "source": "Wikipedia, Schalldruckpegel"
+    },
+    {
+      "key": "ruhigesZimmer",
+      "label": "Sehr ruhiges Zimmer",
+      "level": 25,
+      "range": { "min": 20, "max": 30 },
+      "distance": "am Ohr",
+      "source": "Wikipedia, Schalldruckpegel"
+    },
+    {
+      "key": "unterhaltung",
+      "label": "Normale Unterhaltung",
+      "level": 50,
+      "range": { "min": 40, "max": 60 },
+      "distance": "1 m",
+      "source": "Wikipedia, Schalldruckpegel"
+    },
+    {
+      "key": "fernseher",
+      "label": "Fernseher auf Zimmerlautstärke",
+      "level": 60,
+      "distance": "1 m",
+      "source": "Wikipedia, Schalldruckpegel"
+    },
+    {
+      "key": "atemgeraeusch",
+      "label": "Atemgeräusch eines Menschen",
+      "level": 25,
+      "range": { "min": 23, "max": 27 },
+      "distance": "1 m",
+      "unit": "dB(A)",
+      "source": "klimaaktiv, Ratgeber Komfortlüftung, Tabelle 4"
+    },
+    {
+      "key": "notebook",
+      "label": "Notebook",
+      "level": 30,
+      "range": { "min": 25, "max": 35 },
+      "distance": "1 m",
+      "unit": "dB(A)",
+      "source": "klimaaktiv, Ratgeber Komfortlüftung, Tabelle 4"
+    },
+    {
+      "key": "kuehlschrank",
+      "label": "Kühlschrank",
+      "level": 40,
+      "range": { "min": 35, "max": 45 },
+      "distance": "1 m",
+      "unit": "dB(A)",
+      "source": "klimaaktiv, Ratgeber Komfortlüftung, Tabelle 4"
+    },
+    {
+      "key": "geschirrspueler",
+      "label": "Geschirrspüler",
+      "level": 48,
+      "range": { "min": 40, "max": 55 },
+      "distance": "1 m",
+      "unit": "dB(A)",
+      "source": "klimaaktiv, Ratgeber Komfortlüftung, Tabelle 4"
+    },
+    {
+      "key": "pkw",
+      "label": "Pkw",
+      "level": 70,
+      "range": { "min": 60, "max": 80 },
+      "distance": "10 m",
+      "source": "Wikipedia, Schalldruckpegel"
+    },
+    {
+      "key": "hauptverkehrsstrasse",
+      "label": "Hauptverkehrsstraße",
+      "level": 85,
+      "range": { "min": 80, "max": 90 },
+      "distance": "10 m",
+      "source": "Wikipedia, Schalldruckpegel"
+    },
+    {
+      "key": "gehoerschadenLang",
+      "label": "Gehörschäden bei langer Einwirkung",
+      "level": 85,
+      "distance": "am Ohr",
+      "source": "Wikipedia, Schalldruckpegel"
+    },
+    {
+      "key": "drucklufthammer",
+      "label": "Drucklufthammer, Diskothek",
+      "level": 100,
+      "distance": "1 m",
+      "source": "Wikipedia, Schalldruckpegel"
+    },
+    {
+      "key": "gehoerschadenKurz",
+      "label": "Gehörschäden schon bei kurzer Einwirkung",
+      "level": 120,
+      "distance": "am Ohr",
+      "source": "Wikipedia, Schalldruckpegel"
+    },
+    {
+      "key": "kampfflugzeug",
+      "label": "Kampfflugzeug",
+      "level": 125,
+      "range": { "min": 110, "max": 140 },
+      "distance": "100 m",
+      "source": "Wikipedia, Schalldruckpegel"
+    },
+    {
+      "key": "schmerzschwelle",
+      "label": "Schmerzschwelle",
+      "level": 134,
+      "distance": "am Ohr",
+      "source": "Wikipedia, Schalldruckpegel"
+    },
+    {
+      "key": "gewehrschuss",
+      "label": "Gewehrschuss",
+      "level": 140,
+      "distance": "1 m",
+      "source": "Wikipedia, Schalldruckpegel"
+    },
+    {
+      "key": "duesenflugzeug",
+      "label": "Düsenflugzeug",
+      "level": 150,
+      "distance": "30 m",
+      "source": "Wikipedia, Schalldruckpegel"
+    }
+  ],
+  "hints": [
+    {
+      "text": "Etwa 10 dB mehr empfindet man als doppelt so laut (genau: 10 phon Unterschied in der Lautstärke).",
+      "source": "Wikipedia, Schalldruckpegel"
+    },
+    {
+      "text": "3 dB mehr bedeuten die doppelte Schallintensität, z. B. zwei gleich laute Geräte. Pegel addieren sich nicht einfach: 50 dB plus 50 dB ergeben 53 dB.",
+      "source": "Umweltbundesamt, Grundlagen der Akustik"
+    },
+    {
+      "text": "Doppelter Abstand: Bei einer punktförmigen Quelle sinkt der Pegel um etwa 6 dB(A), bei einer linienförmigen um etwa 3 dB(A).",
+      "source": "Umweltbundesamt, Grundlagen der Akustik"
+    },
+    {
+      "text": "Der Schalldruckpegel gilt für einen bestimmten Ort und hängt vom Abstand ab. Der Schallleistungspegel beschreibt die Geräuschemission der Quelle selbst, z. B. auf dem Energielabel einer Wärmepumpe. Beide Werte nicht direkt miteinander vergleichen.",
+      "source": "Umweltbundesamt, Grundlagen der Akustik; LAI-Leitfaden Luftwärmepumpen, Abschnitt 2.3"
+    }
+  ],
+  "categories": [
+    {
+      "key": "waermepumpeNachbar",
+      "title": "Betrieb Wärmepumpe und Klimagerät: Lärm beim Nachbarn",
+      "regulation": "TA Lärm, Nr. 6.1 und 6.2 Immissionsrichtwerte",
+      "edition": "Stand 01.06.2017",
+      "keywords": [
+        "Luftwärmepumpe",
+        "Außengerät",
+        "Klimaanlage",
+        "Nachbar",
+        "Immissionsrichtwert",
+        "Gewerbelärm",
+        "Anlagenlärm",
+        "Nachtbetrieb",
+        "Baugebiet",
+        "Wohngebiet"
+      ],
+      "quantity": "Beurteilungspegel in dB(A) am maßgeblichen Immissionsort: 0,5 m vor dem Fenster des am stärksten betroffenen Wohn-, Schlaf-, Arbeits- oder Kinderzimmers oder einer Küche mit Essplatz.",
+      "columns": [
+        { "label": "tags", "note": "6–22 Uhr", "unit": "dB(A)" },
+        { "label": "nachts", "note": "22–6 Uhr", "unit": "dB(A)" }
+      ],
+      "rows": [
+        { "label": "Industriegebiete", "values": [70, 70] },
+        { "label": "Gewerbegebiete", "values": [65, 50] },
+        { "label": "Urbane Gebiete", "values": [63, 45] },
+        { "label": "Kerngebiete, Dorfgebiete und Mischgebiete", "values": [60, 45] },
+        { "label": "Allgemeine Wohngebiete und Kleinsiedlungsgebiete", "values": [55, 40] },
+        { "label": "Reine Wohngebiete", "values": [50, 35] },
+        { "label": "Kurgebiete, Krankenhäuser und Pflegeanstalten", "values": [45, 35] },
+        {
+          "label": "Innerhalb von Gebäuden (Nr. 6.2)",
+          "values": [35, 25],
+          "note": "Bei Geräuschübertragung innerhalb von Gebäuden oder Körperschall, in betriebsfremden schutzbedürftigen Räumen, unabhängig vom Gebiet."
+        },
+        {
+          "label": "Dörfliche Wohngebiete",
+          "values": [null, null],
+          "note": "In der geltenden Fassung nicht enthalten. Eigene Werte sind im Referentenentwurf einer Änderung der TA Lärm vorgesehen."
+        }
+      ],
+      "notes": [
+        {
+          "text": "Einzelne kurze Geräuschspitzen dürfen den Richtwert außen tags um höchstens 30 dB(A) und nachts um höchstens 20 dB(A) überschreiten, innerhalb von Gebäuden um höchstens 10 dB(A).",
+          "source": "TA Lärm, Nr. 6.1 und 6.2"
+        },
+        {
+          "text": "Nachts zählt die volle Nachtstunde mit dem höchsten Beurteilungspegel, z. B. 1 bis 2 Uhr.",
+          "source": "TA Lärm, Nr. 6.4"
+        },
+        {
+          "text": "Luftwärmepumpen führen vor allem nachts zu Beschwerden. Entscheidend ist deshalb meist der Nachtwert.",
+          "source": "LAI-Leitfaden Luftwärmepumpen, Abschnitt 2"
+        },
+        {
+          "text": "Zum Beurteilungspegel kommen Zuschläge: für hörbare Einzeltöne 3 dB, für deutlich hörbare 6 dB, für reflektierende Flächen näher als 3 m am Gerät 3 oder 6 dB.",
+          "source": "LAI-Leitfaden Luftwärmepumpen, Berechnungshilfe"
+        },
+        {
+          "text": "Welche Gebietsart am Immissionsort gilt, sagt die kommunale Bauordnungsbehörde.",
+          "source": "LAI-Leitfaden Luftwärmepumpen, Abschnitt 2.1"
+        }
+      ],
+      "source": "TA Lärm vom 26.08.1998, geändert durch Verwaltungsvorschrift vom 01.06.2017 (BAnz AT 08.06.2017 B5), Nr. 6.1 bis 6.4, https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_26081998_IG19980826.htm; Referentenentwurf zur Änderung der TA Lärm, https://www.bundesumweltministerium.de/gesetz/referentenentwurf-einer-verwaltungsvorschrift-zur-zweiten-verwaltungsvorschrift-zur-aenderung-der-technischen-anleitung-zum-schutz-gegen-laerm; LAI-Leitfaden Luftwärmepumpen, Kurzfassung, Stand 28.08.2023"
+    },
+    {
+      "key": "waermepumpeGeraet",
+      "title": "Wärmepumpe: Schallleistung nach Ökodesign und BEG-Förderung",
+      "regulation": "Verordnung (EU) Nr. 813/2013, Anhang II Nr. 3",
+      "edition": "Fassung 09.01.2017 (konsolidiert)",
+      "keywords": [
+        "Luftwärmepumpe",
+        "Außengerät",
+        "Energielabel",
+        "Schallleistungspegel",
+        "Ökodesign",
+        "Förderung",
+        "BEG",
+        "Wärmenennleistung",
+        "Schallschutzhaube"
+      ],
+      "quantity": "A-bewerteter Schallleistungspegel LWA von Raumheizgeräten und Kombiheizgeräten mit Wärmepumpe in dB, wie auf dem Energielabel. Er ist eine Geräteeigenschaft und hängt nicht vom Abstand ab.",
+      "columns": [
+        { "label": "Ökodesign", "note": "innen", "unit": "dB" },
+        { "label": "Ökodesign", "note": "außen", "unit": "dB" },
+        { "label": "BEG", "note": "außen ab 2026", "unit": "dB" }
+      ],
+      "rows": [
+        { "label": "Wärmenennleistung bis 6 kW", "values": [60, 65, 55] },
+        { "label": "Wärmenennleistung über 6 bis 12 kW", "values": [65, 70, 60] },
+        { "label": "Wärmenennleistung über 12 bis 30 kW", "values": [70, 78, 68] },
+        { "label": "Wärmenennleistung über 30 bis 70 kW", "values": [80, 88, 78] }
+      ],
+      "notes": [
+        {
+          "text": "Die Ökodesign-Höchstwerte gelten seit dem 26. September 2015.",
+          "source": "Verordnung (EU) Nr. 813/2013, Anhang II Nr. 3"
+        },
+        {
+          "text": "BEG-Förderung: Außenliegende Luftwärmepumpen müssen seit 2024 5 dB und seit dem 01.01.2026 10 dB unter dem Ökodesign-Grenzwert liegen. Die Spalte BEG ist daraus gerechnet (Ökodesign außen minus 10 dB). Maßgeblich ist der nominale Schallleistungspegel aus dem Datenblatt.",
+          "source": "Gebäudeforum klimaneutral (dena), Geräuschemissionen von Wärmepumpen, Stand Mai 2026"
+        },
+        {
+          "text": "Schallschutzhauben oder -matten zählen für die Förderung nur, wenn das Gerät mit Haube bzw. Matte unabhängig geprüft, zertifiziert und im Wärmeerzeuger-Portal gelistet ist.",
+          "source": "KfW, Technische FAQ BEG EM, Version 8.0 (11/2026), TFAQ 8.38"
+        },
+        {
+          "text": "Als geräuschmindernde Maßnahme nennt der LAI-Leitfaden einen Schallleistungspegel der Luftwärmepumpe unter 50 dB(A).",
+          "source": "LAI-Leitfaden Luftwärmepumpen, Abschnitt 3.3"
+        },
+        {
+          "text": "Welcher Mindestabstand zum Nachbarfenster nötig ist, hängt von Schallleistungspegel, Baugebiet, Aufstellort und Sichtverbindung ab. Die Berechnungshilfe im LAI-Leitfaden und der interaktive Assistent (lwpapp.webyte.de) ermitteln ihn.",
+          "source": "LAI-Leitfaden Luftwärmepumpen, Abschnitt 3.1 und Berechnungshilfe"
+        }
+      ],
+      "source": "Verordnung (EU) Nr. 813/2013, Anhang II Nr. 3, konsolidierte Fassung vom 09.01.2017, https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:02013R0813-20170109; Gebäudeforum klimaneutral (dena), Geräuschemissionen von Wärmepumpen, Stand Mai 2026, https://www.gebaeudeforum.de/realisieren/heizungstechnik/waermepumpen/geraeuschemission/"
+    },
+    {
+      "key": "installation",
+      "title": "Installationsgeräusche: Sanitär, Heizung, Lüftung im Gebäude",
+      "regulation": "DIN 4109-1, Tabelle 9",
+      "edition": "Ausgabe 2018-01",
+      "keywords": [
+        "Schallschutz",
+        "Installationsgeräusch",
+        "Wasserinstallation",
+        "Abwasser",
+        "Fallleitung",
+        "WC-Spülung",
+        "Heizungspumpe",
+        "Lüftungsgerät",
+        "Haustechnik",
+        "Nachbarwohnung"
+      ],
+      "quantity": "Maximaler A-bewerteter Schalldruckpegel LAF,max,n in fremden schutzbedürftigen Räumen (z. B. in der Nachbarwohnung).",
+      "columns": [
+        { "label": "Wohn- und Schlafräume", "unit": "dB(A)" },
+        { "label": "Unterrichts- und Arbeitsräume", "unit": "dB(A)" }
+      ],
+      "rows": [
+        {
+          "label": "Sanitärtechnik und Wasserinstallationen (Wasserversorgung und Abwasser gemeinsam)",
+          "values": [30, 35]
+        },
+        {
+          "label": "Sonstige fest installierte Haustechnik, Ver- und Entsorgung, Garagenanlagen",
+          "values": [30, 35]
+        }
+      ],
+      "notes": [
+        {
+          "text": "Kurze Geräuschspitzen beim Betätigen von Armaturen und Geräten (Öffnen, Schließen, Umstellen) werden derzeit nicht berücksichtigt.",
+          "source": "DIN 4109-1:2018-01, Tabelle 9, Fußnote a"
+        },
+        {
+          "text": "Für Sanitär gilt der Wert nur, wenn die Ausführungsunterlagen den Schallschutz berücksichtigen und die Bauleitung vor dem Verschließen der Installation zu einer Teilabnahme hinzugezogen wird.",
+          "source": "DIN 4109-1:2018-01, Tabelle 9, Fußnote b"
+        }
+      ],
+      "source": "DIN 4109-1:2018-01, Tabelle 9, wiedergegeben von KESSEL, Schallschutzvorgaben"
+    },
+    {
+      "key": "gehoerschutz",
+      "title": "Lärm am Arbeitsplatz: Gehörschutz",
+      "regulation": "LärmVibrationsArbSchV §§ 6 und 8",
+      "edition": "Stand 21.07.2021",
+      "keywords": [
+        "Gehörschutz",
+        "Arbeitsschutz",
+        "Baustelle",
+        "Kernbohrung",
+        "Bohrhammer",
+        "Stemmen",
+        "Trennschleifer",
+        "Auslösewert",
+        "Expositionswert"
+      ],
+      "quantity": "Tages-Lärmexpositionspegel LEX,8h in dB(A) und Spitzenschalldruckpegel LpC,peak in dB(C) der Beschäftigten.",
+      "columns": [
+        { "label": "LEX,8h", "unit": "dB(A)" },
+        { "label": "LpC,peak", "unit": "dB(C)" }
+      ],
+      "rows": [
+        { "label": "Unterer Auslösewert (§ 6 Nr. 2)", "values": [80, 135] },
+        { "label": "Oberer Auslösewert (§ 6 Nr. 1)", "values": [85, 137] },
+        {
+          "label": "Maximal zulässiger Expositionswert unter dem Gehörschutz (§ 8 Abs. 2)",
+          "values": [85, 137]
+        }
+      ],
+      "notes": [
+        {
+          "text": "Bei den Auslösewerten zählt die dämmende Wirkung von Gehörschutz nicht mit.",
+          "source": "LärmVibrationsArbSchV § 6"
+        },
+        {
+          "text": "Der Expositionswert gilt dagegen mit der Wirkung des Gehörschutzes und darf nicht überschritten werden.",
+          "source": "LärmVibrationsArbSchV § 8 Abs. 2"
+        }
+      ],
+      "source": "Lärm- und Vibrations-Arbeitsschutzverordnung vom 6. März 2007, zuletzt geändert durch Art. 3 V v. 21.7.2021, §§ 6 und 8, https://www.gesetze-im-internet.de/l_rmvibrationsarbschv/"
+    },
+    {
+      "key": "arbeitsraum",
+      "title": "Lärm in Arbeitsräumen: Büro, Werkstatt, Baustelle",
+      "regulation": "ASR A3.7 Lärm, Abschnitte 5.1 und 9",
+      "edition": "Ausgabe März 2021",
+      "keywords": [
+        "Arbeitsstätte",
+        "Büro",
+        "Werkstatt",
+        "Lager",
+        "Montage",
+        "Baustelle",
+        "Baucontainer",
+        "Beurteilungspegel",
+        "Tätigkeitskategorie"
+      ],
+      "quantity": "Beurteilungspegel in dB(A) während der Tätigkeit.",
+      "columns": [{ "label": "Höchstwert", "unit": "dB(A)" }],
+      "rows": [
+        {
+          "label": "Tätigkeitskategorie I: hohe Konzentration oder Sprachverständlichkeit (z. B. Besprechungen, Entwickeln von Software)",
+          "values": [55]
+        },
+        {
+          "label": "Tätigkeitskategorie II: mittlere Konzentration oder Sprachverständlichkeit (z. B. allgemeine Bürotätigkeit, Disponieren, Verkauf, Publikumsverkehr)",
+          "values": [70]
+        },
+        {
+          "label": "Tätigkeitskategorie III: geringere Konzentration oder Sprachverständlichkeit (z. B. handwerkliche Tätigkeiten wie Fertigung und Installation, Warten und Instandsetzen, Lagerarbeiten)",
+          "values": [null],
+          "note": "Kein Zahlenwert. Der Beurteilungspegel ist so weit wie möglich zu senken."
+        },
+        {
+          "label": "Büroarbeitsplätze auf Baustellen (Abschnitt 9 Abs. 2)",
+          "values": [70],
+          "note": "Äquivalenter Dauerschallpegel LpAeq, soll nicht überschritten werden."
+        }
+      ],
+      "notes": [
+        {
+          "text": "Abschnitt 5 gilt nicht für Arbeitsräume, die für die Dauer der Bauarbeiten eingerichtet sind, z. B. Rohrmontagehallen oder Werkstätten für Baumaschinen. Dort ist der Pegel so weit wie möglich zu senken.",
+          "source": "ASR A3.7, Abschnitt 9 Abs. 1"
+        },
+        {
+          "text": "Für Pausen- und Bereitschaftsräume gilt die ASR A4.2.",
+          "source": "ASR A3.7, Abschnitt 2 Abs. 4"
+        }
+      ],
+      "source": "ASR A3.7 Lärm, Ausgabe März 2021 (GMBl 2021, S. 543), Abschnitte 3.16, 5.1 und 9, https://www.baua.de/DE/Angebote/Regelwerk/ASR/ASR-A3-7.html"
+    },
+    {
+      "key": "pausenraum",
+      "title": "Pausen- und Bereitschaftsräume, Baustellenwagen",
+      "regulation": "ASR A4.2, Punkte 4.1, 5 und 7",
+      "edition": "Ausgabe August 2012, zuletzt geändert März 2022",
+      "keywords": [
+        "Pause",
+        "Pausenraum",
+        "Pausenbereich",
+        "Bereitschaftsraum",
+        "Baustellenwagen",
+        "Container",
+        "Arbeitsstätte"
+      ],
+      "quantity": "Durchschnittlicher Schalldruckpegel während der Pause in dB(A), aus Betriebseinrichtungen und Umgebungslärm von außen zusammen.",
+      "columns": [{ "label": "Höchstwert", "unit": "dB(A)" }],
+      "rows": [
+        { "label": "Pausenräume (Punkt 4.1 Abs. 7)", "values": [55] },
+        { "label": "Pausenbereiche (Punkt 4.1 Abs. 7)", "values": [55], "note": "Soll nicht überschritten werden." },
+        {
+          "label": "Bereitschaftsräume (Punkt 5 Abs. 3)",
+          "values": [55],
+          "note": "Müssen mindestens den Anforderungen an einen Pausenraum entsprechen."
+        },
+        {
+          "label": "Pausenräume und Pausenbereiche auf Baustellen (Punkt 7 Abs. 3)",
+          "values": [55],
+          "note": "Anzustreben."
+        }
+      ],
+      "notes": [
+        {
+          "text": "Pausenräume auf Baustellen können auch Räume in Baustellenwagen oder Containern sein.",
+          "source": "ASR A4.2, Punkt 3.1"
+        }
+      ],
+      "source": "ASR A4.2 Pausen- und Bereitschaftsräume, Ausgabe August 2012 (GMBl 2012, S. 660), zuletzt geändert GMBl 2022, S. 251, https://www.baua.de/DE/Angebote/Regelwerk/ASR/ASR-A4-2.html"
+    },
+    {
+      "key": "wohnungslueftung",
+      "title": "Wohnungslüftung: Kriterien Passivhaus Institut",
+      "regulation": "Passivhaus Institut, Prüfreglement Lüftungsgeräte zentral, Abschnitt 6",
+      "edition": "Stand 31.12.2018",
+      "keywords": [
+        "Lüftungsanlage",
+        "Wohnraumlüftung",
+        "Kontrollierte Wohnraumlüftung",
+        "KWL",
+        "Komfortlüftung",
+        "Lüftungsgerät",
+        "Passivhaus",
+        "Schlafzimmer",
+        "DIN 1946-6"
+      ],
+      "quantity": "Schalldruckpegel in dB(A) durch die Lüftungsanlage, geprüft bei 100 Pa externer Pressung und oberem Volumenstrom des Einsatzbereichs.",
+      "columns": [{ "label": "Höchstwert", "unit": "dB(A)" }],
+      "rows": [
+        { "label": "Wohnräume (Zuluft)", "values": [25] },
+        { "label": "Funktionsräume (Abluft), z. B. Küche, Bad, WC", "values": [30] },
+        {
+          "label": "Aufstellraum des Lüftungsgeräts",
+          "values": [35],
+          "note": "Bei 4 m² äquivalenter Raumabsorptionsfläche. Bis zu diesem Wert kann das Gerät ohne weitere Maßnahmen in einem Nebenraum wie Küche, Bad oder Abstellraum betrieben werden."
+        }
+      ],
+      "notes": [
+        {
+          "text": "Kriterien für die Zertifizierung als passivhausgeeignete Komponente. Für die Werte in Wohn- und Funktionsräumen muss der Hersteller passende Schalldämpfer für Zuluft- und Abluftstrang vorschlagen.",
+          "source": "Passivhaus Institut, Prüfreglement Lüftungsgeräte zentral, Abschnitt 6"
+        },
+        {
+          "text": "Liegt das Gerät im Aufstellraum über 35 dB(A), gibt es das Zertifikat nur mit der Einschränkung auf einen separaten Technikraum.",
+          "source": "Passivhaus Institut, Prüfreglement Lüftungsgeräte zentral, Abschnitt 6"
+        },
+        {
+          "text": "Die DIN 1946-6:2019-12 hat laut Inhaltsverzeichnis keinen eigenen Abschnitt zum Schall. Geräusche in fremden Räumen, z. B. in der Nachbarwohnung, regelt DIN 4109-1 (siehe Installationsgeräusche).",
+          "source": "DIN 1946-6:2019-12, Inhaltsverzeichnis (Leseprobe)"
+        }
+      ],
+      "source": "Passivhaus Institut, Prüfreglement Lüftungsgeräte zentral, Stand 31.12.2018, Abschnitt 6 Schalltechnische Prüfung, https://passivehouse.com/media/filer_public/e9/e3/e9e31904-83bb-4969-9532-4e0f1b1e9a01/03_pruefverfahren_l_kleine_geraete_de.pdf"
+    },
+    {
+      "key": "komfortlueftungAt",
+      "title": "Wohnungslüftung: Empfehlung klimaaktiv (Österreich)",
+      "regulation": "klimaaktiv, Ratgeber Komfortlüftung, Tabelle 3",
+      "edition": "Ausgabe 2020",
+      "keywords": [
+        "Lüftungsanlage",
+        "Wohnraumlüftung",
+        "Komfortlüftung",
+        "KWL",
+        "Einzelraumlüfter",
+        "Schlafzimmer",
+        "Kinderzimmer",
+        "Österreich",
+        "ÖNORM H 6038"
+      ],
+      "quantity": "Maximal empfohlener Schalldruckpegel der Lüftungsanlage im Raum in dB(A).",
+      "columns": [{ "label": "Höchstwert", "unit": "dB(A)" }],
+      "rows": [
+        { "label": "Schlafzimmer, Kinderzimmer", "values": [22] },
+        { "label": "Wohnzimmer", "values": [25] },
+        { "label": "Wohnküche", "values": [25] },
+        { "label": "Reine Arbeitsküche bzw. Kochnische", "values": [27] },
+        { "label": "Bad, WC, Abstellraum", "values": [27] }
+      ],
+      "notes": [
+        {
+          "text": "Damit die Anlage nicht als störend wahrgenommen wird, sind 25 dB(A) nach der österreichischen ÖNORM H 6038:2014 einzuhalten. Für Schlafräume empfehlen Fachleute unter 23 dB(A).",
+          "source": "klimaaktiv, Ratgeber Komfortlüftung, S. 18"
+        },
+        {
+          "text": "Optimierte Anlagen erreichen in Wohn- und Schlafräumen unter 20 dB(A).",
+          "source": "klimaaktiv, Ratgeber Komfortlüftung, S. 18"
+        },
+        {
+          "text": "Bei Einzelraumlüftern und Raumverbundsystemen prüfen, ob die nötigen Luftmengen bei höchstens 25 dB(A) erreicht werden.",
+          "source": "klimaaktiv, Ratgeber Komfortlüftung"
+        }
+      ],
+      "source": "Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie (BMK), klimaaktiv, Ratgeber Komfortlüftung, Wien 2020, S. 18, Tabelle 3, https://www.klimaaktiv.at/fileadmin/Bibliothek/Publikationen/2020_Ratgeber_Komfortlueftung.pdf"
+    }
+  ],
+  "closingNote": "Die Werte ersetzen keine Messung oder Schallprognose. Maßgeblich sind die Regelwerke in der aktuellen Fassung. Bei Streit mit Nachbarn oder Behörden eine Fachperson für Schallschutz hinzuziehen."
+}

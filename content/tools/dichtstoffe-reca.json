@@ -1,0 +1,832 @@
+{
+  "id": "tool.dichtstoffe-reca",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Kellner & Kunz AG (RECA Österreich), Katalog „RECA Chemie. arecale und S-Chemie Produkte die wirken.“, 2022, RECA S-Chemie Übersicht S. 38–39 und Produktseiten S. 40–48, https://www.reca.co.at/de/wp-content/uploads/sites/6/2022/02/RECA_Chemie_2022.pdf, abgerufen am 15.12.2026. Katalog für Österreich, auch die Artikelnummern, Sortiment und Angaben der RECA NORM GmbH in Deutschland nicht abgeglichen (shop.recanorm.de war für den Abruf gesperrt). Laut Katalog sind alle Angaben Laborwerte, die in der Praxis abweichen können. Hautbildung und Durchhärtung bei 23 °C und 55 % r. F. Eigene Kurzfassung. Noch nicht vom Inhaber geprüft.",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "kind": "sealantFinder",
+  "title": "Dichtstoff- und Kleberfinder RECA",
+  "summary": "Findet zu Einsatzort, Untergrund, Eigenschaften und Temperatur den passenden RECA Dichtstoff oder Kleber mit S-Bezeichnung.",
+  "description": "Anforderungen antippen, z. B. Außen, Glas und UV-beständig, und bei Bedarf den Temperaturbereich eingeben. Das Tool zeigt zuerst die RECA S-Produkte, die laut Katalog alle Anforderungen erfüllen. Darunter stehen die, zu denen der Katalog nicht alles sagt, und eingeklappt die ungeeigneten mit Grund.\n\nVor dem Einsatz das aktuelle technische Datenblatt prüfen.",
+  "category": "Montage",
+  "subcategory": "Dichtstoffe und Kleber",
+  "tags": [
+    "sanitaer",
+    "heizung",
+    "lueftung"
+  ],
+  "related": [
+    "tool.rohrwerkstoffe"
+  ],
+  "manufacturer": "RECA",
+  "criteria": [
+    {
+      "key": "abdichten",
+      "label": "Abdichten",
+      "group": "Zweck"
+    },
+    {
+      "key": "kleben",
+      "label": "Kleben",
+      "group": "Zweck"
+    },
+    {
+      "key": "dehnfuge",
+      "label": "Dehnfuge",
+      "group": "Zweck"
+    },
+    {
+      "key": "innen",
+      "label": "Innen",
+      "group": "Einsatzort"
+    },
+    {
+      "key": "aussen",
+      "label": "Außen",
+      "group": "Einsatzort"
+    },
+    {
+      "key": "sanitaer",
+      "label": "Sanitärbereich",
+      "group": "Einsatzort"
+    },
+    {
+      "key": "dach",
+      "label": "Dach",
+      "group": "Einsatzort"
+    },
+    {
+      "key": "lueftungskanal",
+      "label": "Lüftungskanal",
+      "group": "Einsatzort"
+    },
+    {
+      "key": "ueberstreichbar",
+      "label": "Überstreichbar",
+      "group": "Eigenschaften"
+    },
+    {
+      "key": "anstrichvertraeglich",
+      "label": "Anstrichverträglich",
+      "group": "Eigenschaften"
+    },
+    {
+      "key": "uv",
+      "label": "UV-beständig",
+      "group": "Eigenschaften"
+    },
+    {
+      "key": "witterung",
+      "label": "Witterungsbeständig",
+      "group": "Eigenschaften"
+    },
+    {
+      "key": "fungizid",
+      "label": "Fungizid (gegen Schimmel)",
+      "group": "Eigenschaften"
+    },
+    {
+      "key": "silikonfrei",
+      "label": "Silikonfrei",
+      "group": "Eigenschaften"
+    },
+    {
+      "key": "feucht",
+      "label": "Auf feuchtem Untergrund",
+      "group": "Eigenschaften"
+    },
+    {
+      "key": "glas",
+      "label": "Glas",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "glasiert",
+      "label": "Glasierte Flächen",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "keramik",
+      "label": "Keramische Fliesen",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "porzellan",
+      "label": "Porzellan",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "emaille",
+      "label": "Emaille",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "spiegel",
+      "label": "Spiegel",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "naturstein",
+      "label": "Naturstein, Marmor",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "metall",
+      "label": "Metall allgemein",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "edelstahl",
+      "label": "Edelstahl",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "aluminium",
+      "label": "Aluminium",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "kupfer",
+      "label": "Kupfer",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "messing",
+      "label": "Messing",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "zink",
+      "label": "Zink",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "blei",
+      "label": "Blei",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "weissblech",
+      "label": "Weißblech",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "holz",
+      "label": "Holz",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "lackiertesHolz",
+      "label": "Lackiertes Holz",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "hartPvc",
+      "label": "Hart-PVC",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "epoxid",
+      "label": "Epoxid",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "polyester",
+      "label": "Polyester",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "beton",
+      "label": "Beton",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "gasbeton",
+      "label": "Gasbeton",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "mauerwerk",
+      "label": "Mauerwerk, Ziegel",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "putz",
+      "label": "Putz",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "gipskarton",
+      "label": "Gipskarton",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "faserzement",
+      "label": "Faserzement",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "asbestzement",
+      "label": "Asbestzement",
+      "group": "Werkstoff und Untergrund"
+    },
+    {
+      "key": "bitumen",
+      "label": "Bitumen",
+      "group": "Werkstoff und Untergrund"
+    }
+  ],
+  "dropdownGroups": ["Werkstoff und Untergrund"],
+  "temperature": {
+    "label": "Temperatur am Einsatzort",
+    "text": "Optional. Tiefste und höchste Temperatur, die der Dichtstoff im Betrieb aushalten muss."
+  },
+  "products": [
+    {
+      "key": "s10",
+      "designation": "S 10",
+      "name": "Acryl-Dichtstoff für Innen",
+      "basis": "Acrylatdispersion",
+      "yes": [
+        "abdichten",
+        "innen",
+        "ueberstreichbar",
+        "anstrichvertraeglich",
+        "holz",
+        "beton",
+        "gasbeton",
+        "putz",
+        "asbestzement"
+      ],
+      "no": [
+        "fungizid"
+      ],
+      "conditions": {
+        "innen": "Laut Katalog vorwiegend für Innenfugen geeignet.",
+        "ueberstreichbar": "Bei dafür geeigneten Farben.",
+        "anstrichvertraeglich": "Bei dafür geeigneten Farben."
+      },
+      "temperature": {
+        "min": -20,
+        "max": 80
+      },
+      "movement": "ca. 7,5 %",
+      "colors": [
+        "Weiß",
+        "Grau"
+      ],
+      "skinTime": "ca. 5 Minuten",
+      "cureRate": "ca. 1 mm in 24 Stunden",
+      "article": "0898 110",
+      "notes": [
+        "Fugen müssen fett-, staub- und frostfrei sowie trocken sein.",
+        "Bei stark saugendem Untergrund (z. B. Gasbeton) Fugen mit wasserverdünntem Acryl-Dichtstoff vorstreichen und mindestens 30 Minuten trocknen lassen."
+      ],
+      "source": "Katalog S. 38, 40"
+    },
+    {
+      "key": "s11",
+      "designation": "S 11",
+      "name": "Strukturacryl",
+      "basis": "Polyacrylat",
+      "yes": [
+        "abdichten",
+        "innen",
+        "aussen",
+        "witterung",
+        "ueberstreichbar",
+        "anstrichvertraeglich"
+      ],
+      "conditions": {
+        "ueberstreichbar": "Bei dafür geeigneten Farben.",
+        "anstrichvertraeglich": "Bei dafür geeigneten Farben."
+      },
+      "temperature": {
+        "min": -20,
+        "max": 80
+      },
+      "movement": "13 %",
+      "colors": [
+        "Weiß"
+      ],
+      "skinTime": "ca. 10–20 Minuten",
+      "cureRate": "1–2 mm in 24 Stunden",
+      "article": "0898 011",
+      "notes": [
+        "Lichtecht, lösungsmittelfrei und geruchsneutral.",
+        "Strukturierte, raue Oberfläche ähnlich wie Putz."
+      ],
+      "source": "Katalog S. 38, 40"
+    },
+    {
+      "key": "s12",
+      "designation": "S 12",
+      "name": "Luftkanaldichtstoff",
+      "basis": "Polyacrylat",
+      "yes": [
+        "abdichten",
+        "lueftungskanal",
+        "fungizid",
+        "silikonfrei",
+        "feucht",
+        "ueberstreichbar",
+        "metall"
+      ],
+      "no": [
+        "dehnfuge"
+      ],
+      "conditions": {
+        "ueberstreichbar": "Nach vollständiger Aushärtung mit den meisten handelsüblichen Lacksystemen.",
+        "metall": "Für Blechverbindungen, auch zur Schallisolation.",
+        "dehnfuge": "Der Dichtstoff ist plastisch und soll nicht für Dehnfugen verwendet werden."
+      },
+      "colors": [
+        "Grau"
+      ],
+      "article": "0898 012",
+      "notes": [
+        "Für Lüftungs- und Umluftkanäle von Klimaanlagen sowie Heiz- und Kühlsysteme.",
+        "Entspricht laut Katalog der VDI 6022 Blatt 1 vom Juli 1998 (Hygiene in raumlufttechnischen Anlagen).",
+        "Nicht unter +5 °C verarbeiten.",
+        "Das beim Aushärten frei werdende Wasser kann an Eisen- und Kupferblechen zu Korrosion führen.",
+        "Keine Temperaturbeständigkeit im Katalog angegeben."
+      ],
+      "source": "Katalog S. 42"
+    },
+    {
+      "key": "s15",
+      "designation": "S 15",
+      "name": "Folienkleber Dampfbremse",
+      "basis": "Spezialklebstoff",
+      "yes": [
+        "kleben",
+        "mauerwerk",
+        "beton",
+        "holz",
+        "putz",
+        "metall"
+      ],
+      "conditions": {
+        "kleben": "Zum luftdichten Verkleben von Dampfbremsen, Dampfsperren und Dichtfolien."
+      },
+      "temperature": {
+        "min": -40,
+        "max": 80
+      },
+      "colors": [
+        "Blau"
+      ],
+      "article": "0898 715 000",
+      "notes": [
+        "Emissionsarm geprüft nach GEV-EMICODE EC1plus.",
+        "Untergründe müssen tragfähig, trocken, staub- und fettfrei sein.",
+        "Fertige Verklebungen dürfen nicht in stehendem Wasser liegen und nicht dauerhaft mechanisch belastet werden."
+      ],
+      "source": "Katalog S. 39, 46"
+    },
+    {
+      "key": "s16",
+      "designation": "S 16",
+      "name": "Dachdichtstoff",
+      "basis": "Synthesekautschuk",
+      "yes": [
+        "abdichten",
+        "dach",
+        "aussen",
+        "uv",
+        "bitumen",
+        "feucht"
+      ],
+      "no": [
+        "ueberstreichbar",
+        "anstrichvertraeglich",
+        "fungizid"
+      ],
+      "conditions": {
+        "aussen": "Für Arbeiten im Flach- und Steildachbereich.",
+        "bitumen": "Bitumenverträglich.",
+        "feucht": "Nässehaftend auf glatten Oberflächen."
+      },
+      "temperature": {
+        "min": -25,
+        "max": 80
+      },
+      "movement": "max. 25 %",
+      "colors": [
+        "Transparent",
+        "Weiß",
+        "Grau",
+        "Schwarz"
+      ],
+      "skinTime": "ca. 5 Minuten",
+      "cureRate": "1–2 mm in 24 Stunden",
+      "article": "0898 415 000",
+      "notes": [
+        "Für Fugen und Reparaturarbeiten am Dach.",
+        "Bei längerem Kontakt mit Wasser können die Fugen leicht vergilben. Die Materialqualität leidet laut Katalog nicht darunter."
+      ],
+      "source": "Katalog S. 38, 48"
+    },
+    {
+      "key": "s17",
+      "designation": "S 17",
+      "name": "Silikon Acetat",
+      "basis": "Silikon, essigvernetzend",
+      "yes": [
+        "abdichten",
+        "dehnfuge",
+        "innen",
+        "aussen",
+        "sanitaer",
+        "witterung",
+        "uv",
+        "fungizid"
+      ],
+      "no": [
+        "ueberstreichbar",
+        "anstrichvertraeglich"
+      ],
+      "conditions": {
+        "sanitaer": "Für Anschlussfugen bei Sanitärinstallationen, Fenstern und Türen."
+      },
+      "temperature": {
+        "min": -30,
+        "max": 150
+      },
+      "movement": "25 %",
+      "colors": [
+        "Transparent",
+        "Weiß",
+        "Grau",
+        "Schwarz",
+        "Hellgrau"
+      ],
+      "skinTime": "ca. 13 Minuten",
+      "cureRate": "ca. 2 mm in 24 Stunden",
+      "strength": "1,2–1,5 N/mm² (DIN 53504)",
+      "article": "0898 311 5",
+      "notes": [
+        "Dauerelastisch, für Dehn- und Dichtfugen im Handwerk, in der Industrie und im Haushalt."
+      ],
+      "source": "Katalog S. 38, 41"
+    },
+    {
+      "key": "s18",
+      "designation": "S 18",
+      "name": "Silikon neutral, MEKO-frei",
+      "basis": "Polysiloxan, neutralvernetzend",
+      "yes": [
+        "abdichten",
+        "dehnfuge",
+        "innen",
+        "aussen",
+        "sanitaer",
+        "witterung",
+        "uv",
+        "fungizid",
+        "anstrichvertraeglich",
+        "glas",
+        "keramik",
+        "emaille",
+        "edelstahl",
+        "aluminium",
+        "kupfer",
+        "weissblech",
+        "lackiertesHolz"
+      ],
+      "no": [
+        "ueberstreichbar"
+      ],
+      "conditions": {
+        "anstrichvertraeglich": "Bei dafür geeigneten Farben.",
+        "lackiertesHolz": "Lackiertes oder lasiertes Holz, haftet laut Katalog auch ohne Voranstrich."
+      },
+      "temperature": {
+        "min": -50,
+        "max": 150
+      },
+      "movement": "25 %",
+      "colors": [
+        "Transparent",
+        "Weiß",
+        "Braun",
+        "Grau",
+        "Schwarz",
+        "Anthrazit"
+      ],
+      "skinTime": "10–15 Minuten",
+      "cureRate": "1 mm in 24 Stunden",
+      "strength": "1,0–1,4 N/mm² (DIN 53504)",
+      "article": "0898 314 2",
+      "notes": [
+        "Nicht geeignet für Schwimmbad-, Unterwasser- und Aquarienversiegelung.",
+        "Säuren- und laugenfrei, daher auch für alkalische und metallische Untergründe.",
+        "Für Glas- und Metall-Alu-Konstruktionen an Wand und Boden, auch im Glas- und Fensterbau.",
+        "Sehr emissionsarm nach EC 1PLUS, mit leichtem Oximgeruch."
+      ],
+      "source": "Katalog S. 38, 41"
+    },
+    {
+      "key": "s20",
+      "designation": "S 20",
+      "name": "Maleracryl",
+      "basis": "Acrylatdispersion",
+      "yes": [
+        "abdichten",
+        "innen",
+        "aussen",
+        "ueberstreichbar",
+        "anstrichvertraeglich",
+        "beton",
+        "mauerwerk",
+        "putz",
+        "faserzement",
+        "gipskarton",
+        "holz",
+        "hartPvc"
+      ],
+      "no": [
+        "sanitaer",
+        "naturstein",
+        "bitumen",
+        "fungizid"
+      ],
+      "conditions": {
+        "ueberstreichbar": "Bei dafür geeigneten Farben.",
+        "anstrichvertraeglich": "Bei dafür geeigneten Farben."
+      },
+      "temperature": {
+        "min": -25,
+        "max": 80
+      },
+      "movement": "max. 20 %",
+      "colors": [
+        "Weiß",
+        "Grau"
+      ],
+      "skinTime": "ca. 10 Minuten",
+      "cureRate": "1–2 mm in 24 Stunden",
+      "article": "0898 120",
+      "notes": [
+        "Schnell regenfest.",
+        "Für Anschlüsse und Fugen mit mäßiger Dehnung und ohne ständige Feuchtigkeit.",
+        "Nicht für Fugen in dauerndem Kontakt mit Feuchtigkeit."
+      ],
+      "source": "Katalog S. 38, 40"
+    },
+    {
+      "key": "s21",
+      "designation": "S 21",
+      "name": "Montagekleber PU",
+      "basis": "Polyurethan",
+      "yes": [
+        "kleben",
+        "witterung",
+        "ueberstreichbar",
+        "anstrichvertraeglich",
+        "naturstein"
+      ],
+      "conditions": {
+        "ueberstreichbar": "Schleif- und überlackierbar."
+      },
+      "temperature": {
+        "min": -30,
+        "max": 110
+      },
+      "colors": [
+        "Beige"
+      ],
+      "skinTime": "offene Zeit trocken 5 Minuten",
+      "cureRate": "ca. 2,5 mm in 24 Stunden",
+      "strength": "10,5 N/mm² (DIN EN 204-D1), 7,6 N/mm² (WATT 91)",
+      "article": "0898 421",
+      "notes": [
+        "Hohe Anfangshaftung, schnelle Durchhärtung, fugenfüllend.",
+        "Quillt beim Abbinden leicht auf (schäumt)."
+      ],
+      "source": "Katalog S. 39, 47"
+    },
+    {
+      "key": "s77",
+      "designation": "S 77",
+      "name": "Klebt & Dichtet Clearfix",
+      "basis": "Hybrid-Polymer",
+      "yes": [
+        "kleben",
+        "abdichten",
+        "innen",
+        "ueberstreichbar",
+        "anstrichvertraeglich",
+        "fungizid",
+        "holz",
+        "glas",
+        "metall",
+        "aluminium",
+        "messing",
+        "kupfer",
+        "hartPvc"
+      ],
+      "no": [
+        "aussen",
+        "uv"
+      ],
+      "conditions": {
+        "aussen": "Nur für Anwendungen im Innenbereich.",
+        "ueberstreichbar": "Nicht mit Acrylharzlacken.",
+        "anstrichvertraeglich": "Nicht mit Acrylharzlacken.",
+        "aluminium": "Auch eloxiertes Aluminium."
+      },
+      "temperature": {
+        "min": -40,
+        "max": 100
+      },
+      "movement": "max. 20 %",
+      "colors": [
+        "Glasklar"
+      ],
+      "skinTime": "ca. 10 Minuten",
+      "cureRate": "ca. 2 mm in 24 Stunden",
+      "article": "0898 511 9",
+      "notes": [
+        "Glasklar für unauffällige Verklebungen, vibrationsfest, schalldämmend und dauerelastisch."
+      ],
+      "source": "Katalog S. 39, 45"
+    },
+    {
+      "key": "s78",
+      "designation": "S 78",
+      "name": "Klebt & Dichtet MS",
+      "basis": "Hybrid-Polymer (MS)",
+      "yes": [
+        "kleben",
+        "abdichten",
+        "innen",
+        "aussen",
+        "uv",
+        "silikonfrei",
+        "ueberstreichbar",
+        "anstrichvertraeglich",
+        "glas",
+        "glasiert",
+        "emaille",
+        "epoxid",
+        "polyester",
+        "hartPvc",
+        "edelstahl",
+        "lackiertesHolz"
+      ],
+      "no": [
+        "fungizid"
+      ],
+      "conditions": {
+        "ueberstreichbar": "Nicht mit Acrylharzlacken.",
+        "anstrichvertraeglich": "Nicht mit Acrylharzlacken."
+      },
+      "temperature": {
+        "min": -40,
+        "max": 90
+      },
+      "movement": "25 %",
+      "colors": [
+        "Weiß",
+        "Grau",
+        "Schwarz",
+        "Dunkelbraun"
+      ],
+      "skinTime": "ca. 10 Minuten",
+      "cureRate": "ca. 2 mm in 24 Stunden",
+      "strength": "1,7 N/mm² (DIN 53504)",
+      "article": "0898 511 1",
+      "notes": [
+        "Neutral und nahezu geruchslos.",
+        "Für Metall- und Holzbau, Baugewerbe, Innenausbau und Schiffsbau, auch als Spachtelmasse für Risse."
+      ],
+      "source": "Katalog S. 39, 44"
+    },
+    {
+      "key": "s79",
+      "designation": "S 79",
+      "name": "Klebt & Dichtet sealfix",
+      "basis": "Silikon, neutralvernetzend",
+      "yes": [
+        "kleben",
+        "abdichten",
+        "dehnfuge",
+        "aussen",
+        "witterung",
+        "uv",
+        "glas"
+      ],
+      "no": [
+        "ueberstreichbar"
+      ],
+      "conditions": {
+        "aussen": "Wetterbeständiges Abdichten an Glasfassaden, Dachverglasungen und Wintergärten.",
+        "glas": "Ideal für den Glasbau. Haftung teils nur mit Primer."
+      },
+      "temperature": {
+        "min": -40,
+        "max": 180
+      },
+      "movement": "max. 25 %",
+      "colors": [
+        "Transparent"
+      ],
+      "skinTime": "ca. 5 Minuten",
+      "cureRate": "2–3 mm in 24 Stunden",
+      "strength": "1,3 N/mm² (DIN 53504)",
+      "article": "0898 513 1",
+      "notes": [
+        "Für Anschluss- und Dehnungsfugen im Hochbau.",
+        "Nicht korrosiv."
+      ],
+      "source": "Katalog S. 39, 45"
+    },
+    {
+      "key": "s80",
+      "designation": "S 80",
+      "name": "Kraftkleber Fix-it ultra",
+      "basis": "MS-Polymer",
+      "yes": [
+        "kleben",
+        "witterung",
+        "silikonfrei",
+        "glas",
+        "glasiert",
+        "emaille",
+        "porzellan",
+        "epoxid",
+        "polyester",
+        "hartPvc",
+        "edelstahl",
+        "aluminium",
+        "kupfer",
+        "zink",
+        "blei",
+        "lackiertesHolz",
+        "naturstein",
+        "spiegel"
+      ],
+      "no": [
+        "uv"
+      ],
+      "conditions": {
+        "aluminium": "Anodisiertes Aluminium."
+      },
+      "temperature": {
+        "min": -40,
+        "max": 100
+      },
+      "movement": "max. 25 %",
+      "colors": [
+        "Weiß"
+      ],
+      "skinTime": "ca. 10–15 Minuten",
+      "cureRate": "ca. 2 mm in 24 Stunden",
+      "strength": "2,2 N/mm² (DIN 53504)",
+      "article": "0898 480",
+      "notes": [
+        "Sehr hohe Anfangsklebekraft, quillt nicht auf, bleibt dauerelastisch.",
+        "Auch für PU, HPL-Paneele, Holzleisten und Fensterbänke."
+      ],
+      "source": "Katalog S. 39, 46"
+    },
+    {
+      "key": "s300",
+      "designation": "S 300",
+      "name": "Hochtemperatursilikon",
+      "basis": "Silikon, essigvernetzend",
+      "yes": [
+        "abdichten",
+        "witterung",
+        "uv",
+        "glas",
+        "glasiert"
+      ],
+      "no": [
+        "ueberstreichbar",
+        "anstrichvertraeglich",
+        "fungizid"
+      ],
+      "temperature": {
+        "min": -60,
+        "max": 260,
+        "peak": 300
+      },
+      "movement": "25 %",
+      "colors": [
+        "Rot"
+      ],
+      "skinTime": "ca. 6 Minuten",
+      "cureRate": "ca. 2 mm in 24 Stunden",
+      "strength": "1,7 N/mm² (DIN 53504)",
+      "article": "0898 313",
+      "notes": [
+        "Für Fugen und Anschlussfugen in Industrie und Bau, bei denen hohe Temperaturbeständigkeit gefordert ist.",
+        "Im Heizungs- und Sanitärgewerbe zum Abdichten von Rauchrohren, ersetzt Kesselkitt."
+      ],
+      "source": "Katalog S. 39, 43"
+    }
+  ]
+}

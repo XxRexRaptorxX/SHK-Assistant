@@ -41,6 +41,8 @@ import { checkFlueClearanceTool, flueClearanceToolSchema, type FlueClearanceTool
 import { checkLpgInspectionTool, lpgInspectionReferences, lpgInspectionToolSchema, type LpgInspectionTool } from './lpgInspectionTool.ts'
 import { checkPipeCutTool, pipeCutToolSchema, type PipeCutTool } from './pipeCutTool.ts'
 import { checkPipeBendTool, pipeBendToolSchema, type PipeBendTool } from './pipeBendTool.ts'
+import { checkSoundLevelTool, soundLevelToolSchema, type SoundLevelTool } from './soundLevelTool.ts'
+import { checkSealantTool, sealantToolSchema, type SealantTool } from './sealantTool.ts'
 
 // Tools sind Rechenhelfer für die Praxis. Zwei Arten:
 // - Formel-Tools (ohne "kind"): Aufbau und Prüfung wie bei den Formeln.
@@ -100,6 +102,10 @@ import { checkPipeBendTool, pipeBendToolSchema, type PipeBendTool } from './pipe
 //   aus den Z-Maßen der Herstellertabellen (siehe pipeCutTool.ts).
 // - Biege-Tools ("kind": "pipeBend"): Biegegerät, Rohr-Ø, Winkel und Messbezug wählen, Schenkellänge eingeben; Anlegemaß
 //   bzw. Biegepunkt = L1 − Rückmaß und Gesamtlänge aus den Biegetabellen des Herstellers (siehe pipeBendTool.ts).
+// - Lautstärke-Tools ("kind": "soundLevel"): Schallpegel in eine Lärmskala einordnen, Höchstwerte je Anwendung
+//   im Dropdown wählen (siehe soundLevelTool.ts).
+// - Dichtstoff-Tools ("kind": "sealantFinder"): Anforderungen antippen und Temperatur eingeben, passende Dichtstoffe
+//   und Kleber eines Herstellers mit Bezeichnung (z. B. RECA S 18) sehen (siehe sealantTool.ts).
 
 const formulaToolSchema = defineEntrySchema({
   ...formulaShape,
@@ -282,6 +288,8 @@ export const toolEntrySchema = z.discriminatedUnion('kind', [
   lpgInspectionToolSchema,
   pipeCutToolSchema,
   pipeBendToolSchema,
+  soundLevelToolSchema,
+  sealantToolSchema,
 ])
 
 export type FormulaTool = z.output<typeof formulaToolSchema>
@@ -330,7 +338,9 @@ export type ToolEntry =
   | LpgInspectionTool
   | PipeCutTool
   | PipeBendTool
-export type { ExpansionTool, FlueClearanceTool, LpgInspectionTool, PipeBendTool, PipeCutTool, PipeHeatLossTool }
+  | SoundLevelTool
+  | SealantTool
+export type { ExpansionTool, FlueClearanceTool, LpgInspectionTool, PipeBendTool, PipeCutTool, PipeHeatLossTool, SealantTool, SoundLevelTool }
 export type { ChimneySweepTool, CombustionAirTool, FlueTypeTool, GasSizingTool, HeatingCurveTool, HeatPumpTool, MetalTool, PressureSwitchTool, WorkSafetyTool }
 export type { CableTool, DrainageSizingTool, ClassificationTool, FallProtectionTool, FactorTool, LoadSecuringTool, HazmatPointsTool, HeatingCostToolEntry, MaterialListTool, NormFinderTool, PipeMaterialTool, PlacementTool, RadiatorSurveyTool, RefrigerantTool, SensorTool, SequenceTool, SymbolTool, ValveSurveyTool, VariantTool, VentilationRiserTool, WireColorTool, WorkHoursTool }
 
@@ -357,7 +367,9 @@ export const relatedTools = (entry: ToolEntry): string[] =>
   entry.kind === 'flueClearances' ||
   entry.kind === 'lpgInspection' ||
   entry.kind === 'pipeCut' ||
-  entry.kind === 'pipeBend'
+  entry.kind === 'pipeBend' ||
+  entry.kind === 'soundLevel' ||
+  entry.kind === 'sealantFinder'
     ? entry.related
     : []
 export const isFactorTool = (entry: ToolEntry): entry is FactorTool => entry.kind === 'factor'
@@ -396,6 +408,8 @@ export const isFlueClearanceTool = (entry: ToolEntry): entry is FlueClearanceToo
 export const isLpgInspectionTool = (entry: ToolEntry): entry is LpgInspectionTool => entry.kind === 'lpgInspection'
 export const isPipeCutTool = (entry: ToolEntry): entry is PipeCutTool => entry.kind === 'pipeCut'
 export const isPipeBendTool = (entry: ToolEntry): entry is PipeBendTool => entry.kind === 'pipeBend'
+export const isSoundLevelTool = (entry: ToolEntry): entry is SoundLevelTool => entry.kind === 'soundLevel'
+export const isSealantTool = (entry: ToolEntry): entry is SealantTool => entry.kind === 'sealantFinder'
 export const isClassificationTool =(entry: ToolEntry): entry is ClassificationTool => entry.kind === 'classification'
 export const isFormulaTool =(entry: ToolEntry): entry is FormulaTool => entry.kind === undefined
 
@@ -599,6 +613,10 @@ export const toolCollection = defineCollection({
                                                   ? checkPipeCutTool(entry)
                                                 : isPipeBendTool(entry)
                                                   ? checkPipeBendTool(entry)
+                                                : isSoundLevelTool(entry)
+                                                  ? checkSoundLevelTool(entry)
+                                                : isSealantTool(entry)
+                                                  ? checkSealantTool(entry)
                                                 : formulaCollection.check!(entry as FormulaEntry),
   references: (entry) => [
     ...relatedTools(entry),

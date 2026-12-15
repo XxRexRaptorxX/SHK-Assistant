@@ -810,6 +810,61 @@ Felder: `title`, `summary`, `description`, `category`,
 Der Build prüft unbekannte und ungenutzte Quellen, unbekannte Verfahren, doppelte Schlüssel und Durchmesser, Winkel, die
 das Verfahren nicht kennt, Mindermaße ohne Rückmaß, fehlende Abzüge und Abzüge bei Verfahren ohne Abzug.
 
+**Lautstärke-Tools** (`"kind": "soundLevel"`): Ganz oben schaltet „Lautstärke vergleichen“ / „Höchstwerte“ nach Funktion
+um. Beim Vergleich Schallpegel eingeben: Das Tool zeigt das ähnlichste Alltagsgeräusch, das nächst leisere und nächst
+lautere und ordnet die Eingabe in eine Lärmskala ein. Die Farbe läuft gleichmäßig von Grün (leise) nach Rot (lautester
+Vergleichswert), nur zur Orientierung und ohne Grenzen zwischen den Farben. Unter „Höchstwerte“ stehen die Werte je
+Anwendung (z. B. Betrieb einer Wärmepumpe beim Nachbarn), im Dropdown zu wählen. Angezeigt wird immer genau eine
+Anwendung, die Hinweise dazu sind eingeklappt. Beispiel: Lautstärke
+einordnen und Lärm-Höchstwerte. Das Tool bewertet nicht, ob ein eingegebener Wert einen Höchstwert einhält, weil die
+Regelwerke verschiedene Größen an verschiedenen Orten messen. Felder: `title`, `summary`, `description`, `category`,
+`related`, `closingNote` und:
+
+- `input`: `label`, `unit` (feste Anzeige neben dem Feld, z. B. „dB“, keine mathjs-Einheit) und `text`.
+- `referenceUnit`: Einheit der Vergleichswerte. Die Quelle steht im `source` des Eintrags (Quellenübersicht unten).
+- `references`: je Geräusch `key`, `label`, `level`, optional `range` (`{ "min", "max" }`, wenn die Quelle nur einen
+  Bereich nennt: dann ist `level` der gerundete Mittelwert, der Bereich steht grau darunter), `distance` (Messabstand
+  bzw. Messort laut Quelle, z. B. „1 m“, „am Ohr“), optional `unit` (wenn die Quelle eine andere Einheit nennt als
+  `referenceUnit`, z. B. „dB(A)“ bei Haushaltsgeräten, steht dann in Skala und Vergleich) und `source`.
+- `hints`: Faustregeln zum Rechnen mit Pegeln, je `{ "text", "source" }`.
+- `categories`: je Anwendung `key`, `title`, `regulation` (Regelwerk mit Fundstelle), `edition` (Fassung nach
+  `editionSchema`, Pflicht sobald Werte vorliegen, steht klein unter dem Dropdown), `keywords` (Suchbegriffe),
+  `quantity` (was wo gemessen wird), `columns` (je `label`, optional `note` in eigener Zeile ohne Umbruch und `unit`, z. B. „tags“, „6–22 Uhr“ und
+  „dB(A)“), `rows` (je
+  `label`, `values` mit einem Wert je Spalte, `null` für keinen Zahlenwert mit Grund in `note`), `notes` (je
+  `{ "text", "source" }`) und `source`. Ohne belegte Werte bleibt `rows` leer und `todo` beginnt mit
+  `TODO: Inhalt fehlt`.
+
+Der Build prüft doppelte Schlüssel, Mittelwerte zu Bereichen, Anzahl der Werte je Zeile, fehlende Werte ohne Grund,
+fehlende Quelle, Fassung und Messgröße bei Anwendungen mit Werten und offene Anwendungen bei geprüftem Eintrag.
+
+**Dichtstoff-Tools** (`"kind": "sealantFinder"`): Anforderungen antippen (mehrere gleichzeitig, z. B. Außen, Glas,
+überstreichbar) und optional den Temperaturbereich am Einsatzort eingeben (tiefste und höchste Temperatur mit
+Einheitenauswahl). Das Tool zeigt die Dichtstoffe und Kleber eines Herstellers in drei Gruppen: „Passt laut Katalog“
+(alle Anforderungen ausdrücklich erfüllt), „Nicht alles angegeben“ (nichts verfehlt, aber zu mindestens einer
+Anforderung keine Angabe) und eingeklappt „Ungeeignet“ (mindestens eine Anforderung ausdrücklich nicht erfüllt). Fehlt
+eine Angabe in der Quelle, bleibt die Anforderung offen und wird nie aus allgemeinem Wissen ergänzt. Beispiel:
+Dichtstoff- und Kleberfinder RECA. Felder: `title`, `summary`, `description`, `category`, `related` und:
+
+- `manufacturer`: Hersteller, steht vor jeder Bezeichnung, z. B. „RECA“.
+- `criteria`: je Anforderung `key`, `label` und `group` (Überschrift der Schaltflächen, z. B. „Einsatzort“). Gruppen
+  erscheinen in der Reihenfolge ihres ersten Auftretens.
+- `dropdownGroups`: Gruppen mit vielen Anforderungen (z. B. „Werkstoff und Untergrund“). Sie erscheinen als
+  Auswahlliste statt als Schaltflächen, gewählte Einträge stehen als Chips mit ✕ darunter.
+- `temperature`: `label` und `text` des Temperaturfelds.
+- `products`: je Produkt `key`, `designation` (z. B. „S 18“), `name`, `basis` (Rohstoffbasis), `yes` und `no` (keys
+  der Anforderungen, die die Quelle ausdrücklich bejaht bzw. verneint oder ausschließt), `conditions` (key → Einschränkung
+  oder Wortlaut, z. B. „Nicht mit Acrylharzlacken.“), optional `temperature` (`min`, `max` in °C, optional `peak` für
+  kurzzeitige Spitzen, zählt nicht für den Filter), `movement` (Bewegungsaufnahme), `colors` (mit großem
+  Anfangsbuchstaben, fremdsprachige Farbnamen auf Deutsch), `skinTime` (Hautbildezeit), `cureRate` (Durchhärtung),
+  `strength` (Zug- bzw. Klebefestigkeit, Prüfnorm in Klammern dahinter, z. B. „1,7 N/mm² (DIN 53504)“, die Norm
+  erscheint grau und ohne Klammern, fehlt der Wert, zeigt das Tool „keine Angabe“), `article` (eine Artikelnummer ohne Zusatz, steht oben
+  rechts in der Karte), `notes` und `source` (Fundstelle, z. B. Katalogseiten). Die Messbedingungen der
+  Trocknungszeiten gehören in `source` des Eintrags, nicht in jede Ergebnis-Karte.
+
+Der Build prüft doppelte Schlüssel und Bezeichnungen, unbekannte Anforderungen, Anforderungen in `yes` und `no`
+zugleich, `conditions` ohne Wertung, unplausible Temperaturen und Anforderungen, die bei keinem Produkt vorkommen.
+
 **Wärmeverlust-Tools** (`"kind": "pipeHeatLoss"`): Rohr (Reihe und Abmessung oder eigener Außendurchmesser),
 Verlegung, Temperaturen und Oberfläche wählen. Das Tool vergleicht den Wärmeverlust je Meter ohne Dämmung mit
 mehreren Dämmstärken, optional hochgerechnet auf Leitungslänge, Betriebsstunden und Wärmepreis. Beispiel: Wärmeverlust

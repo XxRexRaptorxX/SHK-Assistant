@@ -65,8 +65,12 @@ import {
   isLpgInspectionTool,
   isPipeCutTool,
   isPipeBendTool,
+  isSoundLevelTool,
+  isSealantTool,
   type ToolEntry,
 } from './schema'
+import { soundLevelKeywords } from './soundLevelTool'
+import { sealantKeywords } from './sealantTool'
 import { sequenceKeywords } from './sequenceTool'
 import { symbolKeywords } from './symbolTool'
 import { topicTagLabel } from '../../content/schema/topicTags'
@@ -154,6 +158,8 @@ function toolKeywords(entry: ToolEntry): string[] {
   if (isLpgInspectionTool(entry)) return lpgInspectionKeywords(entry)
   if (isPipeCutTool(entry)) return pipeCutKeywords(entry)
   if (isPipeBendTool(entry)) return pipeBendKeywords(entry)
+  if (isSoundLevelTool(entry)) return soundLevelKeywords(entry)
+  if (isSealantTool(entry)) return sealantKeywords(entry)
   if (isHeatingCurveTool(entry)) return heatingCurveKeywords(entry)
   if (isHeatPumpTool(entry)) return heatPumpKeywords(entry)
   if (isPlacementTool(entry)) return placementKeywords(entry)
