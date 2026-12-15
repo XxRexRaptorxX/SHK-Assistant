@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useLocation } from 'react-router'
 import { primaryButton, secondaryButton } from '../components/buttons'
+import { InstallAppIcon } from '../components/icons'
 import { isLocalTestEnv } from '../lib/localEnv'
 import { useDisclaimerAccepted } from '../modules/legal/DisclaimerDialog'
 import { promptInstall, useInstallState, type GuideId } from './install'
@@ -108,12 +109,17 @@ export function InstallHintDialog({
       aria-labelledby="install-hint-title"
       className="m-auto max-h-[90dvh] w-[min(92vw,28rem)] overflow-y-auto rounded-2xl border border-edge bg-surface p-5 text-ink shadow-2xl backdrop:bg-black/60"
     >
-      <h2 id="install-hint-title" className="text-xl font-bold">
-        App installieren
-      </h2>
-      <p className="mt-2">
+      <div className="flex items-center gap-3">
+        <span aria-hidden="true" className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-accent/15 text-accent">
+          <InstallAppIcon className="size-6" />
+        </span>
+        <h2 id="install-hint-title" className="text-xl font-bold">
+          App installieren
+        </h2>
+      </div>
+      <p className="mt-3 text-base text-muted">
         Installiert startet der SHK-Assistant wie eine normale App vom Startbildschirm, ohne Browserleiste,
-        und funktioniert auch ohne Internet – etwa im Keller ohne Empfang.
+        und funktioniert auch ohne Internet, etwa im Keller ohne Empfang.
       </p>
       {canPrompt ? (
         <button
@@ -124,13 +130,17 @@ export function InstallHintDialog({
           Jetzt installieren
         </button>
       ) : (
-        <>
-          <InstallGuideTitle guide={guide} prefix="So geht’s: " className="mt-4" />
-          <InstallGuide guide={guide} />
-        </>
+        <div className="mt-5">
+          <p className="mb-2 px-1 text-sm font-bold tracking-wider text-muted uppercase">So geht’s</p>
+          <div className="rounded-2xl border border-edge bg-page/60 p-4">
+            <InstallGuideTitle guide={guide} />
+            <InstallGuide guide={guide} />
+          </div>
+        </div>
       )}
-      <p className="mt-4 text-base text-muted">
-        Die Anleitung findest du jederzeit unter Einstellungen → App auf den Startbildschirm.
+      <p className="mt-4 text-sm text-muted">
+        Die Anleitung für andere Geräte und Browser findest du jederzeit unter Einstellungen → App auf den
+        Startbildschirm.
       </p>
       <button type="button" className={`${secondaryButton} mt-4 w-full`} onClick={close}>
         {canPrompt ? 'Später' : 'Verstanden'}
