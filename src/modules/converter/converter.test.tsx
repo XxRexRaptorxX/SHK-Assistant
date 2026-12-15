@@ -129,6 +129,10 @@ describe('Zusatzeinheiten', () => {
     expect(math.unit(491.67, 'degR').toNumber('degC')).toBeCloseTo(0)
     expect(math.unit(100, 'degC').toNumber('degR')).toBeCloseTo(671.67)
     expect(math.unit(1, 'Fussballfeld').toNumber('m^2')).toBeCloseTo(7140)
+    // BTU nach mathjs: International Table BTU = 1055,05585262 J
+    expect(convert(1, 'BTU/h', 'W')).toBeCloseTo(0.29307, 5)
+    expect(convert(12000, 'BTU/h', 'kW')).toBeCloseTo(3.5169, 4)
+    expect(convert(1, 'BTU', 'J')).toBeCloseTo(1055.05585262, 6)
     expect(math.unit(1, 'Olympiabecken').toNumber('l')).toBeCloseTo(2_500_000)
     expect(formatAnyUnit('degR')).toBe('°Ra')
     expect(formatAnyUnit('gradRe')).toBe('°Ré')

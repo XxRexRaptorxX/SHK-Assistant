@@ -236,6 +236,8 @@ describe('Wählbare Einheiten', () => {
     // PS ist mechanische Leistung, kcal Wärme: nicht automatisch bei elektrischer Leistung
     expect(alternativeUnits('W')).not.toContain('Pferdestaerke')
     expect(alternativeUnits('W')).not.toContain('kcal/h')
+    expect(alternativeUnits('W')).not.toContain('BTU/h')
+    expect(alternativeUnits('kJ')).not.toContain('BTU')
     expect(alternativeUnits('kJ')).not.toContain('kcal')
     const units = (id: string) => {
       const f = formulaEntries.find((entry) => entry.id === id)!
