@@ -3,8 +3,8 @@ import { useLocation } from 'react-router'
 import { primaryButton, secondaryButton } from '../components/buttons'
 import { isLocalTestEnv } from '../lib/localEnv'
 import { useDisclaimerAccepted } from '../modules/legal/DisclaimerDialog'
-import { promptInstall, useInstallState, type Platform } from './install'
-import { currentPlatform, InstallGuide, InstallGuideTitle } from './InstallGuide'
+import { promptInstall, useInstallState, type GuideId } from './install'
+import { currentGuide, InstallGuide, InstallGuideTitle } from './InstallGuide'
 
 // Einmaliger Hinweis „App installieren“: nicht gleich beim Start, sondern wenn jemand die App
 // eine Weile nutzt – nach 12 Seitenwechseln (auch über mehrere Besuche) oder nach 5 Minuten
@@ -81,15 +81,15 @@ export function InstallHint() {
     setOpen(true)
   }, [waiting, pages, seconds])
 
-  return open ? <InstallHintDialog platform={currentPlatform()} canPrompt={canPrompt} onClose={() => setOpen(false)} /> : null
+  return open ? <InstallHintDialog guide={currentGuide()} canPrompt={canPrompt} onClose={() => setOpen(false)} /> : null
 }
 
 export function InstallHintDialog({
-  platform,
+  guide,
   canPrompt,
   onClose,
 }: {
-  platform: Platform
+  guide: GuideId
   /** Browser bietet einen eigenen Installations-Dialog an (Chrome, Edge, Android) */
   canPrompt: boolean
   onClose: () => void
@@ -125,8 +125,8 @@ export function InstallHintDialog({
         </button>
       ) : (
         <>
-          <InstallGuideTitle platform={platform} prefix="So geht’s: " className="mt-4" />
-          <InstallGuide platform={platform} />
+          <InstallGuideTitle guide={guide} prefix="So geht’s: " className="mt-4" />
+          <InstallGuide guide={guide} />
         </>
       )}
       <p className="mt-4 text-base text-muted">

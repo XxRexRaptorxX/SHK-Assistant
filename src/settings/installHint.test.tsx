@@ -21,17 +21,19 @@ describe('Installations-Hinweis', () => {
   })
 
   it('zeigt die Anleitung für das erkannte Gerät', () => {
-    const ios = renderToStaticMarkup(<InstallHintDialog platform="ios" canPrompt={false} onClose={() => {}} />)
+    const ios = renderToStaticMarkup(<InstallHintDialog guide="ios-safari" canPrompt={false} onClose={() => {}} />)
     expect(ios).toContain('App installieren</h2>')
     expect(ios).toContain('So geht’s: iPhone und iPad')
     expect(ios).toMatch(/<strong[^>]*>Zum Home-Bildschirm<\/strong> wählen/)
     expect(ios).toContain('Verstanden</button>')
-    const android = renderToStaticMarkup(<InstallHintDialog platform="android" canPrompt={false} onClose={() => {}} />)
+    const android = renderToStaticMarkup(<InstallHintDialog guide="android-samsung" canPrompt={false} onClose={() => {}} />)
     expect(android).toContain('So geht’s: Android')
+    expect(android).toContain('Samsung Internet')
+    expect(android).toMatch(/<strong[^>]*>Seite hinzufügen zu<\/strong>/)
   })
 
   it('bietet den Installations-Dialog des Browsers an, wenn es ihn gibt', () => {
-    const html = renderToStaticMarkup(<InstallHintDialog platform="android" canPrompt onClose={() => {}} />)
+    const html = renderToStaticMarkup(<InstallHintDialog guide="android-chrome" canPrompt onClose={() => {}} />)
     expect(html).toContain('Jetzt installieren</button>')
     expect(html).toContain('Später</button>')
     expect(html).not.toContain('So geht’s')

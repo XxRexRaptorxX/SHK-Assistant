@@ -26,8 +26,8 @@ import { FRACTION_STYLES, type FractionStyle } from '../lib/fractions'
 import { usePageTitle } from '../lib/usePageTitle'
 import { THEME_LABELS, THEME_PREFERENCES, type ThemePreference } from '../theme/theme'
 import { useTheme } from '../theme/useTheme'
-import { promptInstall, useInstallState, type Platform } from './install'
-import { currentPlatform, INSTALL_GUIDES, InstallGuide, InstallGuideTitle } from './InstallGuide'
+import { promptInstall, useInstallState, type GuideId } from './install'
+import { currentGuide, INSTALL_GUIDES, InstallGuide, InstallGuideTitle } from './InstallGuide'
 import { updateSettings, useSettings } from './settings'
 import { CompanyLogoLink } from '../components/CompanyLogo'
 import { pageTitle } from '../components/headings'
@@ -254,8 +254,8 @@ function FormulaStyleChoice({ linear, onChange }: { linear: boolean; onChange: (
 
 function InstallSection() {
   const { installed, canPrompt } = useInstallState()
-  const platform = currentPlatform()
-  const others = (Object.keys(INSTALL_GUIDES) as Platform[]).filter((p) => p !== platform)
+  const guide = currentGuide()
+  const others = (Object.keys(INSTALL_GUIDES) as GuideId[]).filter((other) => other !== guide)
 
   if (installed) {
     return <p className="font-semibold">✓ Die App ist auf diesem Gerät installiert und funktioniert auch ohne Internet.</p>
@@ -271,14 +271,14 @@ function InstallSection() {
           App installieren
         </button>
       )}
-      <InstallGuideTitle platform={platform} className="mt-4" />
-      <InstallGuide platform={platform} />
+      <InstallGuideTitle guide={guide} className="mt-4" />
+      <InstallGuide guide={guide} />
       <details className="mt-4">
-        <summary className="min-h-12 cursor-pointer py-3 font-semibold">Anleitung für andere Geräte</summary>
-        {others.map((p) => (
-          <div key={p} className="mt-2">
-            <InstallGuideTitle platform={p} className="mt-3" />
-            <InstallGuide platform={p} />
+        <summary className="min-h-12 cursor-pointer py-3 font-semibold">Anleitung für andere Geräte und Browser</summary>
+        {others.map((other) => (
+          <div key={other} className="mt-2">
+            <InstallGuideTitle guide={other} className="mt-3" />
+            <InstallGuide guide={other} />
           </div>
         ))}
       </details>
