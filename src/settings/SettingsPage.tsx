@@ -27,7 +27,7 @@ import { usePageTitle } from '../lib/usePageTitle'
 import { THEME_LABELS, THEME_PREFERENCES, type ThemePreference } from '../theme/theme'
 import { useTheme } from '../theme/useTheme'
 import { promptInstall, useInstallState, type Platform } from './install'
-import { currentPlatform, INSTALL_GUIDES, InstallGuide } from './InstallGuide'
+import { currentPlatform, INSTALL_GUIDES, InstallGuide, InstallGuideTitle } from './InstallGuide'
 import { updateSettings, useSettings } from './settings'
 import { CompanyLogoLink } from '../components/CompanyLogo'
 import { pageTitle } from '../components/headings'
@@ -271,13 +271,13 @@ function InstallSection() {
           App installieren
         </button>
       )}
-      <h3 className="mt-4 font-semibold">{INSTALL_GUIDES[platform].title}</h3>
+      <InstallGuideTitle platform={platform} className="mt-4" />
       <InstallGuide platform={platform} />
       <details className="mt-4">
         <summary className="min-h-12 cursor-pointer py-3 font-semibold">Anleitung für andere Geräte</summary>
         {others.map((p) => (
           <div key={p} className="mt-2">
-            <h3 className="font-semibold">{INSTALL_GUIDES[p].title}</h3>
+            <InstallGuideTitle platform={p} className="mt-3" />
             <InstallGuide platform={p} />
           </div>
         ))}
@@ -431,7 +431,7 @@ export function SettingsPage() {
             <Switch
               icon={WorkingIcon}
               label="Rechenweg anzeigen"
-              description="Zeigt im Ergebnis die Formel mit den eingesetzten Zahlen. Geht auch direkt im Ergebnis."
+              description="Zeigt im Ergebnis die Formel mit den eingesetzten Zahlen."
               defaultValue="aus"
               checked={settings.showWorking}
               onChange={(showWorking) => updateSettings({ showWorking })}

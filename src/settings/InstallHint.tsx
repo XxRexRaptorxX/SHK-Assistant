@@ -4,7 +4,7 @@ import { primaryButton, secondaryButton } from '../components/buttons'
 import { isLocalTestEnv } from '../lib/localEnv'
 import { useDisclaimerAccepted } from '../modules/legal/DisclaimerDialog'
 import { promptInstall, useInstallState, type Platform } from './install'
-import { currentPlatform, INSTALL_GUIDES, InstallGuide } from './InstallGuide'
+import { currentPlatform, InstallGuide, InstallGuideTitle } from './InstallGuide'
 
 // Einmaliger Hinweis „App installieren“: nicht gleich beim Start, sondern wenn jemand die App
 // eine Weile nutzt – nach 12 Seitenwechseln (auch über mehrere Besuche) oder nach 5 Minuten
@@ -125,7 +125,7 @@ export function InstallHintDialog({
         </button>
       ) : (
         <>
-          <h3 className="mt-4 font-semibold">So geht’s: {INSTALL_GUIDES[platform].title}</h3>
+          <InstallGuideTitle platform={platform} prefix="So geht’s: " className="mt-4" />
           <InstallGuide platform={platform} />
         </>
       )}

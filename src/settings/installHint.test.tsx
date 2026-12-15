@@ -23,11 +23,11 @@ describe('Installations-Hinweis', () => {
   it('zeigt die Anleitung für das erkannte Gerät', () => {
     const ios = renderToStaticMarkup(<InstallHintDialog platform="ios" canPrompt={false} onClose={() => {}} />)
     expect(ios).toContain('App installieren</h2>')
-    expect(ios).toContain('So geht’s: iPhone und iPad (Safari)')
-    expect(ios).toContain('„Zum Home-Bildschirm“ wählen')
+    expect(ios).toContain('So geht’s: iPhone und iPad')
+    expect(ios).toMatch(/<strong[^>]*>Zum Home-Bildschirm<\/strong> wählen/)
     expect(ios).toContain('Verstanden</button>')
     const android = renderToStaticMarkup(<InstallHintDialog platform="android" canPrompt={false} onClose={() => {}} />)
-    expect(android).toContain('Android (Chrome, Samsung Internet, Firefox)')
+    expect(android).toContain('So geht’s: Android')
   })
 
   it('bietet den Installations-Dialog des Browsers an, wenn es ihn gibt', () => {
