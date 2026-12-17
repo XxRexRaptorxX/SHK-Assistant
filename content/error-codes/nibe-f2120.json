@@ -1,0 +1,695 @@
+{
+  "id": "error-codes.nibe-f2120",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Installateurhandbuch Luft/Wasser-Wärmepumpe NIBE F2120 (IHB DE 2214-1, 631976), Kap. 9 Alarmliste, S. 36–37",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Nibe",
+  "deviceType": "Luft/Wasser-Wärmepumpe",
+  "series": [
+    "NIBE F2120-8, F2120-12, F2120-16, F2120-20"
+  ],
+  "controller": "Anzeige an der Inneneinheit. „code“ = Alarm bei VVM/SMO, „subCode“ = Alarmnummer der F2120, S-Serie-Nummer steht beim Verhalten",
+  "validity": "Installateurhandbuch IHB DE 2214-1, Alarmliste für permanente Alarme. Die Alarmnummer hängt von der Inneneinheit ab: VVM/SMO zeigen die erste Nummer, Inneneinheiten der S-Serie eine eigene Nummer (beim Verhalten genannt). Die ältere Ausgabe IHB DE 1648-3 liegt ebenfalls vor, übernommen ist die neuere. Die Datei stammt aus dem NIBE-Assetstore.",
+  "documents": [
+    {
+      "title": "Installateurhandbuch Luft/Wasser-Wärmepumpe NIBE F2120",
+      "number": "IHB DE 2214-1 (631976)",
+      "edition": "2214-1",
+      "url": "https://assetstore.nibe.se/hcms/v2.3/entity/document/849031/storage/ODQ5MDMxLzAvbWFzdGVy",
+      "pages": "36–37"
+    }
+  ],
+  "codes": [
+    {
+      "code": "156",
+      "subCode": "80",
+      "meaning": "Niedrig LP Kühlbetrieb",
+      "behavior": "5 wiederholter Alarm für niedrigen Niederdruck innerhalb von 4 Stunden. Bei Inneneinheiten der S-Serie Alarm 212",
+      "causes": [
+        {
+          "text": "Unzureichender Volumenstrom"
+        },
+        {
+          "text": "Kräftige Windeinwirkung"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "224",
+      "subCode": "182",
+      "meaning": "Vent.alarm von WP",
+      "behavior": "5 fehlgeschlagene Startversuche. Bei Inneneinheiten der S-Serie Alarm 233",
+      "causes": [
+        {
+          "text": "Ventilator blockiert oder nicht angeschlossen"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "225",
+      "subCode": "8",
+      "meaning": "Verwechsl. Fühler Vor- / Rücklauf",
+      "behavior": "Rücklauf ist wärmer als Vorlauf. Bei Inneneinheiten der S-Serie Alarm 234",
+      "causes": [
+        {
+          "text": "Anschluss für Vor- und Rücklauf umgekehrt"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "227",
+      "subCode": "34",
+      "meaning": "Fühlerfehler von WP",
+      "behavior": "Fühlerfehler BT3. Bei Inneneinheiten der S-Serie Alarm 235",
+      "causes": [
+        {
+          "text": "Unterbrechung oder Kurzschluss am Fühlereingang"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "227",
+      "subCode": "36",
+      "meaning": "Fühlerfehler von WP",
+      "behavior": "Fühlerfehler BT12. Bei Inneneinheiten der S-Serie Alarm 235",
+      "causes": [
+        {
+          "text": "Unterbrechung oder Kurzschluss am Fühlereingang"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "227",
+      "subCode": "38",
+      "meaning": "Fühlerfehler von WP",
+      "behavior": "Fühlerfehler BT14. Bei Inneneinheiten der S-Serie Alarm 235",
+      "causes": [
+        {
+          "text": "Unterbrechung oder Kurzschluss am Fühlereingang"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "227",
+      "subCode": "40",
+      "meaning": "Fühlerfehler von WP",
+      "behavior": "Fühlerfehler BT15. Bei Inneneinheiten der S-Serie Alarm 235",
+      "causes": [
+        {
+          "text": "Unterbrechung oder Kurzschluss am Fühlereingang"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "227",
+      "subCode": "42",
+      "meaning": "Fühlerfehler von WP",
+      "behavior": "Fühlerfehler BT16. Bei Inneneinheiten der S-Serie Alarm 235",
+      "causes": [
+        {
+          "text": "Unterbrechung oder Kurzschluss am Fühlereingang"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "227",
+      "subCode": "44",
+      "meaning": "Fühlerfehler von WP",
+      "behavior": "Fühlerfehler BT17. Bei Inneneinheiten der S-Serie Alarm 235",
+      "causes": [
+        {
+          "text": "Unterbrechung oder Kurzschluss am Fühlereingang"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "227",
+      "subCode": "46",
+      "meaning": "Fühlerfehler von WP",
+      "behavior": "Fühlerfehler BT28. Bei Inneneinheiten der S-Serie Alarm 235",
+      "causes": [
+        {
+          "text": "Unterbrechung oder Kurzschluss am Fühlereingang"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "227",
+      "subCode": "48",
+      "meaning": "Fühlerfehler von WP",
+      "behavior": "Fühlerfehler BT81. Bei Inneneinheiten der S-Serie Alarm 235",
+      "causes": [
+        {
+          "text": "Unterbrechung oder Kurzschluss am Fühlereingang"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "227",
+      "subCode": "50",
+      "meaning": "Fühlerfehler von WP",
+      "behavior": "Fühlerfehler BP8. Bei Inneneinheiten der S-Serie Alarm 235",
+      "causes": [
+        {
+          "text": "Unterbrechung oder Kurzschluss am Fühlereingang"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "227",
+      "subCode": "52",
+      "meaning": "Fühlerfehler von WP",
+      "behavior": "Fühlerfehler BP9. Bei Inneneinheiten der S-Serie Alarm 235",
+      "causes": [
+        {
+          "text": "Unterbrechung oder Kurzschluss am Fühlereingang"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "227",
+      "subCode": "54",
+      "meaning": "Fühlerfehler von WP",
+      "behavior": "Fühlerfehler BP11. Bei Inneneinheiten der S-Serie Alarm 235",
+      "causes": [
+        {
+          "text": "Unterbrechung oder Kurzschluss am Fühlereingang"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "227",
+      "subCode": "56",
+      "meaning": "Fühlerfehler von WP",
+      "behavior": "Fühlerfehler BT84. Bei Inneneinheiten der S-Serie Alarm 235",
+      "causes": [
+        {
+          "text": "Unterbrechung oder Kurzschluss am Fühlereingang"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "228",
+      "subCode": "2",
+      "meaning": "Fehlgeschlagene Enteisung",
+      "behavior": "10 fehlgeschlagene Enteisungsversuche in Folge. Bei Inneneinheiten der S-Serie Alarm 236",
+      "causes": [
+        {
+          "text": "Systemtemperatur und bzw. oder Volumenstrom zu niedrig"
+        },
+        {
+          "text": "Zu geringes verfügbares Systemvolumen"
+        },
+        {
+          "text": "Kräftige Windeinwirkung"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "229",
+      "subCode": "4",
+      "meaning": "Kurze Betr.z. für Verd",
+      "behavior": "Der Betrieb wird nach weniger als 5 min von der Inneneinheit angehalten. Bei Inneneinheiten der S-Serie Alarm 237",
+      "causes": [
+        {
+          "text": "Unzureichender Volumenstrom, unzureichende Wärmeübertragung"
+        },
+        {
+          "text": "Falsche Einstellungen für Heizung und/oder Brauchwasser"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "230",
+      "subCode": "78",
+      "meaning": "Heißgasalarm",
+      "behavior": "3 wiederholter Alarm für hohe Heißgastemperatur innerhalb von 4 Stunden. Bei Inneneinheiten der S-Serie Alarm 238",
+      "causes": [
+        {
+          "text": "Störung im Kältemittelkreis"
+        },
+        {
+          "text": "Zu wenig Kältemittel"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "232",
+      "subCode": "76",
+      "meaning": "Niedrige Verdampf.t",
+      "behavior": "5 wiederholter Alarm für niedrige Verdampfungstemperatur innerhalb von 4 Stunden. Bei Inneneinheiten der S-Serie Alarm 240",
+      "causes": [
+        {
+          "text": "Zu wenig Kältemittel"
+        },
+        {
+          "text": "Blockiertes Expansionsventil"
+        },
+        {
+          "text": "Kräftige Windeinwirkung"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "264",
+      "subCode": "204",
+      "meaning": "Kommunikationsfehler mit Inverter",
+      "behavior": "Alarm 203 von der Luft/Wasser-Wärmepumpe während 20 s. Bei Inneneinheiten der S-Serie Alarm 254",
+      "causes": [
+        {
+          "text": "Fehlerhafter Anschluss zwischen Basisplatine und Inverter"
+        },
+        {
+          "text": "Inverter stromlos oder defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "341",
+      "subCode": "6",
+      "meaning": "Wiederk. Sicherh.enteis",
+      "behavior": "10 wiederholte Enteisungen gemäß Schutzbedingungen. Bei Inneneinheiten der S-Serie Alarm 291",
+      "causes": [
+        {
+          "text": "Unzureichender Luftvolumenstrom, z.B. aufgrund von Laub, Schnee oder Eis"
+        },
+        {
+          "text": "Zu wenig Kältemittel"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "344",
+      "subCode": "72",
+      "meaning": "Wiederkehrender Niederdruck",
+      "behavior": "5 wiederholte Niederdruckalarme innerhalb von 4 h. Bei Inneneinheiten der S-Serie Alarm 294",
+      "causes": [
+        {
+          "text": "Zu wenig Kältemittel"
+        },
+        {
+          "text": "Blockiertes Expansionsventil"
+        },
+        {
+          "text": "Störung im Kältemittelkreis"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "346",
+      "subCode": "74",
+      "meaning": "Wiederkehrender Hochdruck",
+      "behavior": "5 wiederholte Hochdruckalarme innerhalb von 4 h. Bei Inneneinheiten der S-Serie Alarm 295",
+      "causes": [
+        {
+          "text": "Verstopftes Schmutzfilter, Luft oder Stopp im Volumenstrom des Heizungsmediums"
+        },
+        {
+          "text": "Unzureichender Systemdruck"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "400",
+      "subCode": "207",
+      "meaning": "Nicht spezifizierter Fehler",
+      "behavior": "Initialisierungsfehler Inverter. Bei Inneneinheiten der S-Serie Alarm 314",
+      "causes": [
+        {
+          "text": "Inkompatibler Inverter"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "400",
+      "subCode": "209",
+      "meaning": "Nicht spezifizierter Fehler",
+      "behavior": "Inkompatibler Inverter. Bei Inneneinheiten der S-Serie Alarm 314",
+      "causes": [
+        {
+          "text": "Inkompatibler Inverter"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "400",
+      "subCode": "211",
+      "meaning": "Nicht spezifizierter Fehler",
+      "behavior": "Konfigurationsdatei fehlt. Bei Inneneinheiten der S-Serie Alarm 314",
+      "causes": [
+        {
+          "text": "Inkompatibler Inverter"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "400",
+      "subCode": "213",
+      "meaning": "Nicht spezifizierter Fehler",
+      "behavior": "Ladefehler Konfiguration. Bei Inneneinheiten der S-Serie Alarm 314",
+      "causes": [
+        {
+          "text": "Inkompatibler Inverter"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "421",
+      "subCode": "104",
+      "meaning": "Komm.fehler mit Inverter",
+      "behavior": "3 wiederholte Kommunikationsfehler innerhalb von 2 Stunden oder permanent für die Dauer von 1 Stunde. Bei Inneneinheiten der S-Serie Alarm 319",
+      "causes": [
+        {
+          "text": "Kommunikation mit AA2-X20 unterbrochen"
+        },
+        {
+          "text": "Fehlerhafter Anschluss zwischen Basisplatine und Inverter"
+        }
+      ],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "425",
+      "subCode": "108",
+      "meaning": "Permanenter Pressostat- oder Hochtemperaturalarm",
+      "behavior": "2 wiederholte LP/HP/FQ-Alarme innerhalb von 2,5 Stunden. Bei Inneneinheiten der S-Serie Alarm 322",
+      "causes": [
+        {
+          "text": "Unzureichender Volumenstrom des Heizungsmediums"
+        },
+        {
+          "text": "Zu wenig Kältemittel"
+        },
+        {
+          "text": "Für FQ14 gilt: Hohe Temperatur 120 °C Verdichter oben"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "427",
+      "subCode": "110",
+      "meaning": "Schutzstopp Inverter",
+      "behavior": "Vorübergehender Fehler im Inverter, 2-mal innerhalb von 60 min. Bei Inneneinheiten der S-Serie Alarm 323",
+      "causes": [
+        {
+          "text": "Störung in der Spannungsversorgung"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "429",
+      "subCode": "112",
+      "meaning": "Schutzstopp Inverter",
+      "behavior": "Vorübergehender Fehler im Inverter, 3 mal innerhalb von 2 h. Bei Inneneinheiten der S-Serie Alarm 324",
+      "causes": [
+        {
+          "text": "Störung in der Spannungsversorgung"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "431",
+      "subCode": "114",
+      "meaning": "Hohe Netzspannung",
+      "behavior": "Phasenspannung zum Inverter zu hoch, 3 mal innerhalb von 3 h oder permanent für die Dauer von 1 h. Bei Inneneinheiten der S-Serie Alarm 325",
+      "causes": [
+        {
+          "text": "Störung in der Spannungsversorgung"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "433",
+      "subCode": "116",
+      "meaning": "Niedrige Netzspannung",
+      "behavior": "Phasenspannung zum Inverter zu niedrig, 3-mal innerhalb von 3 Stunden oder permanent für die Dauer von 1 Stunde. Bei Inneneinheiten der S-Serie Alarm 326",
+      "causes": [
+        {
+          "text": "Niedrige Spannungsversorgung oder Phasenausfall"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "435",
+      "subCode": "118",
+      "meaning": "Phase fehlt",
+      "behavior": "Phase L2 ist 3-mal innerhalb von 3 Stunden oder permanent für die Dauer von 1 Stunde ausgefallen. Bei Inneneinheiten der S-Serie Alarm 327",
+      "causes": [
+        {
+          "text": "Phasenausfall an Phase L2"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "437",
+      "subCode": "120",
+      "meaning": "Netzstörung",
+      "behavior": "Vorübergehender Fehler im Inverter, 3-mal innerhalb von 2 Stunden oder permanent für die Dauer von 1 Stunde. Bei Inneneinheiten der S-Serie Alarm 328",
+      "causes": [
+        {
+          "text": "Störung in der Spannungsversorgung"
+        },
+        {
+          "text": "Falscher Anschluss an Anschlussklemme X1 des Inverters"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "439",
+      "subCode": "122",
+      "meaning": "Überhitzter Inverter",
+      "behavior": "Der Inverter hat aufgrund unzureichender Kühlung 3-mal innerhalb von 2 Stunden oder permanent für die Dauer von 1 Stunde vorübergehend seine max. Arbeitstemperatur erreicht. Bei Inneneinheiten der S-Serie Alarm 329",
+      "causes": [
+        {
+          "text": "Unzureichende Inverterkühlung"
+        },
+        {
+          "text": "Defekter Inverter"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "441",
+      "subCode": "124",
+      "meaning": "Strom zu hoch",
+      "behavior": "Strom zum Inverter zu hoch, 3-mal innerhalb von 2 Stunden oder permanent für die Dauer von 1 Stunde. Bei Inneneinheiten der S-Serie Alarm 330",
+      "causes": [
+        {
+          "text": "Zu hoher Strom zum Inverter"
+        },
+        {
+          "text": "Niedrige Spannungsversorgung"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "443",
+      "subCode": "126",
+      "meaning": "Überhitzter Inverter",
+      "behavior": "Der Inverter hat aufgrund unzureichender Kühlung 3-mal innerhalb von 2 Stunden oder permanent für die Dauer von 1 Stunde vorübergehend seine max. Arbeitstemperatur erreicht. Bei Inneneinheiten der S-Serie Alarm 331",
+      "causes": [
+        {
+          "text": "Unzureichende Inverterkühlung"
+        },
+        {
+          "text": "Defekter Inverter"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "445",
+      "subCode": "128",
+      "meaning": "Inverterschutz",
+      "behavior": "Der Inverter erkennt einen vorübergehenden Fehler innerhalb von 10 s nach dem Verdichterstart, 5-mal in Folge. Bei Inneneinheiten der S-Serie Alarm 332",
+      "causes": [
+        {
+          "text": "Störung in der Spannungsversorgung"
+        },
+        {
+          "text": "Defekter Verdichter"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "447",
+      "subCode": "130",
+      "meaning": "Phasenausfall",
+      "behavior": "Fehlende Verdichterphase 3-mal innerhalb von 2 Stunden oder permanent für die Dauer von 1 Stunde. Bei Inneneinheiten der S-Serie Alarm 333",
+      "causes": [
+        {
+          "text": "Störung in der Spannungsversorgung"
+        },
+        {
+          "text": "Falsch angeschlossenes Verdichterkabel"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "449",
+      "subCode": "132",
+      "meaning": "Fehlg. Verdichterstarts",
+      "behavior": "Verdichter startet nicht bei Bedarf, 3-mal innerhalb von 2 Stunden. Bei Inneneinheiten der S-Serie Alarm 334",
+      "causes": [
+        {
+          "text": "Defekter Inverter"
+        },
+        {
+          "text": "Defekter Verdichter"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "453",
+      "subCode": "136",
+      "meaning": "Hohe Stromlast Verdichter",
+      "behavior": "Der Ausgangsstrom vom Inverter zum Verdichter war vorübergehend 3-mal innerhalb von 2 Stunden oder permanent für die Dauer von 1 Stunde zu hoch. Bei Inneneinheiten der S-Serie Alarm 336",
+      "causes": [
+        {
+          "text": "Störung in der Spannungsversorgung"
+        },
+        {
+          "text": "Unzureichender Volumenstrom des Heizungsmediums"
+        },
+        {
+          "text": "Defekter Verdichter"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "455",
+      "subCode": "138",
+      "meaning": "Hohe Leistungslast Verdichter",
+      "behavior": "Zu hohe Ausgangsleistung vom Inverter 3-mal innerhalb von 2 Stunden oder permanent für die Dauer von 1 Stunde. Bei Inneneinheiten der S-Serie Alarm 337",
+      "causes": [
+        {
+          "text": "Störung in der Spannungsversorgung"
+        },
+        {
+          "text": "Unzureichender Volumenstrom des Heizungsmediums"
+        },
+        {
+          "text": "Defekter Verdichter"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "501",
+      "subCode": "184",
+      "meaning": "Startfehler, keine Druckdiff",
+      "behavior": "Der Druckunterschied zwischen BP9 und BP8 war beim Verdichterstart 3-mal innerhalb von 30 min zu gering. Bei Inneneinheiten der S-Serie Alarm 353",
+      "causes": [
+        {
+          "text": "Fehler am Druckgeber BP8, BP9"
+        },
+        {
+          "text": "Unzureichende Komprimierung des Kältemittels durch den Verdichter"
+        },
+        {
+          "text": "Verdichterhavarie"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "503",
+      "subCode": "186",
+      "meaning": "Verd.drz. zu niedrig",
+      "behavior": "Verdichterdrehzahl unter dem niedrigsten zulässigen Wert. Bei Inneneinheiten der S-Serie Alarm 354",
+      "causes": [
+        {
+          "text": "Die Schutzfunktion des Inverters senkt die Drehzahl unterhalb des Arbeitsbereichs des Verdichters"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    }
+  ]
+}

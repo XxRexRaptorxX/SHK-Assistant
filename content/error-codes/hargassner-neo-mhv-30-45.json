@@ -1,0 +1,2546 @@
+{
+  "id": "error-codes.hargassner-neo-mhv-30-45",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Servicehandbuch Stückholzanlage Neo-MHV 30-45, Liste der Informations- und Störungsmeldungen, S. 18–25",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Hargassner",
+  "deviceType": "Stückholzkessel",
+  "series": [
+    "Neo-MHV 30, 40, 45"
+  ],
+  "controller": "Kesselsteuerung mit Touch-Display, Meldungsnummer und Meldungstext",
+  "validity": "Servicehandbuch Stückholzanlage Neo-MHV 30-45, Liste der Informations- und Störungsmeldungen. Zeilen mit mehreren Nummern teilen sich in der Anleitung Ursache und Behebung. Die Datei stammt von hargassner.com.",
+  "documents": [
+    {
+      "title": "Servicehandbuch Stückholzanlage Neo-MHV 30-45",
+      "number": "",
+      "edition": "",
+      "url": "https://www.hargassner.com/wp-content/uploads/2022/08/shb-neo-mhv-30-45-de.pdf",
+      "pages": "18–25"
+    }
+  ],
+  "codes": [
+    {
+      "code": "2",
+      "meaning": "Achtung STB gefallen ACHTUNG! Türen nicht öffnen",
+      "causes": [
+        {
+          "text": "Übertemperatur am Heizkessel"
+        },
+        {
+          "text": "STB defekt"
+        },
+        {
+          "text": "Zuleitung STB defekt"
+        }
+      ],
+      "remedies": [
+        "Kessel unter 70°C abkühlen lassen, an der Kesseloberseite die Schutzkappe des STB-Rückstellknopfes abnehmen und den Knopf drücken",
+        "STB-Zuleitung durch Elektriker überprüfen lassen"
+      ],
+      "page": "18"
+    },
+    {
+      "code": "3",
+      "meaning": "Fühler Rauchgastemperatur Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Leitungsunterbrechung"
+        }
+      ],
+      "remedies": [
+        "Fühler anschließen oder Leitung erneuern bzw. Klemmstellen kontrollieren",
+        "Stecker Nr. 55 / 56 auf festen Sitz kontrollieren",
+        "Fühler oder Hauptplatine tauschen"
+      ],
+      "page": "18"
+    },
+    {
+      "code": "4",
+      "meaning": "Fühler Rauchgastemperatur Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler Polarität vertauscht (nur bei Inbetriebnahme möglich) oder Hauptplatine defekt"
+        }
+      ],
+      "remedies": [
+        "Fühler durch Elektriker auf Anschlusspolarität überprüfen",
+        "Fühler oder Hauptplatine tauschen"
+      ],
+      "page": "18"
+    },
+    {
+      "code": "5",
+      "meaning": "Fühler Kesseltemperatur Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Fühler (lt. Widerstandswerte in Montageanleitung) und Kabel durch Elektriker überprüfen",
+        "Fühler (Stecker auf der Hauptplatine) mit einem anderen Fühler (außer Rauchgasfühler) tauschen, kommt eine andere Störung den Fühler erneuern, kommt die selbe Störung ist die Hauptplatine zu tauschen"
+      ],
+      "page": "18"
+    },
+    {
+      "code": "6",
+      "meaning": "Fühler Kesseltemperatur Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Fühler anschließen oder Leitung erneuern bzw. Klemmstellen kontrollieren, Stecker Nr. 53–54 auf festen Sitz prüfen",
+        "Fühler (Stecker auf der Hauptplatine) mit einem anderen Fühler tauschen (außer Rauchgasfühler), kommt eine andere Störung den Fühler erneuern, kommt die selbe Störung ist die Hauptplatine zu tauschen"
+      ],
+      "page": "18"
+    },
+    {
+      "code": "7",
+      "meaning": "Fühler Puffer oben Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen"
+        },
+        {
+          "text": "Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 diese Störung kann durch drücken der ENTER-Taste überbrückt werden, jedoch blinkt die Störungsanzeige um den Kunden an die Reparatur zu erinnern"
+      ],
+      "page": "18"
+    },
+    {
+      "code": "8",
+      "meaning": "Fühler Puffer oben Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 diese Störung kann durch drücken der ENTER-Taste überbrückt werden, jedoch blinkt die Störungsanzeige um den Kunden an die Reparatur zu erinnern"
+      ],
+      "page": "18"
+    },
+    {
+      "code": "9",
+      "meaning": "Fühler Puffer Mitte Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen"
+        },
+        {
+          "text": "Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007"
+      ],
+      "page": "18"
+    },
+    {
+      "code": "10",
+      "meaning": "Fühler Puffer Mitte Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008"
+      ],
+      "page": "18"
+    },
+    {
+      "code": "11",
+      "meaning": "Fühler Puffer unten Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen"
+        },
+        {
+          "text": "Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007"
+      ],
+      "page": "18"
+    },
+    {
+      "code": "12",
+      "meaning": "Fühler Puffer unten Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008"
+      ],
+      "page": "18"
+    },
+    {
+      "code": "13",
+      "meaning": "Primärmotor (A1) arbeitet nicht Primärluftklappe per Hand auf 20% stellen",
+      "causes": [
+        {
+          "text": "Motor nicht angeschlossen"
+        },
+        {
+          "text": "Kabel defekt"
+        },
+        {
+          "text": "Motor defekt"
+        }
+      ],
+      "remedies": [
+        "Motor anschließen",
+        "Verkabelung überprüfen",
+        "Motor im Handbetrieb (Nr.2) testen",
+        "Motor tauschen",
+        "Hauptplatine tauschen"
+      ],
+      "page": "18"
+    },
+    {
+      "code": "14",
+      "meaning": "Sekundärmotor (A2) arbeitet nicht",
+      "causes": [
+        {
+          "text": "Motor nicht angeschlossen"
+        },
+        {
+          "text": "Kabel defekt"
+        },
+        {
+          "text": "Motor defekt"
+        }
+      ],
+      "remedies": [
+        "Motor anschließen",
+        "Verkabelung überprüfen",
+        "Motor im Handbetrieb (Nr.3) testen",
+        "Motor tauschen",
+        "Hauptplatine tauschen"
+      ],
+      "page": "18"
+    },
+    {
+      "code": "15",
+      "meaning": "Fühler Rücklauftemperatur Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen"
+        },
+        {
+          "text": "Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007"
+      ],
+      "page": "18"
+    },
+    {
+      "code": "16",
+      "meaning": "Fühler Rücklauftemperatur Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008"
+      ],
+      "page": "18"
+    },
+    {
+      "code": "19",
+      "meaning": "Lambdasondenwert über den Grenzen! (Sicherung F19 prüfen)",
+      "causes": [
+        {
+          "text": "Kontaktfehler der Lambdasonde"
+        },
+        {
+          "text": "Lambdasonde oder Hauptplatine defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "19"
+    },
+    {
+      "code": "20",
+      "meaning": "Lambdasonde defekt",
+      "causes": [
+        {
+          "text": "Zyklische Überprüfung der Lambdasonde fehlgeschlagen"
+        },
+        {
+          "text": "Lambdasonde defekt oder sehr stark verschmutzt"
+        },
+        {
+          "text": "Nach der zweiten fehlgeschlagenen Überprüfung (Info Nr. 21) wird die Anlage abgeschaltet"
+        }
+      ],
+      "remedies": [
+        "Lambdasonde reinigen, anschließend im Handbetrieb (Nr.5) eine Funktionskontrolle durchführen",
+        "Durch Elektriker Klemmstellen und Stecker kontrollieren lassen",
+        "Lambdasonde tauschen",
+        "Die Anlage kann überbrückungsweise mit Parameter Nr.D4 auf „ohne"
+      ],
+      "page": "19"
+    },
+    {
+      "code": "21",
+      "meaning": "Lambdasonde Info",
+      "causes": [
+        {
+          "text": "Zyklische Überprüfung der Lambdasonde fehlgeschlagen. (Information)"
+        }
+      ],
+      "remedies": [
+        "Lambda“ parametriert werden bis die Lambdasonde getauscht ist",
+        "Service verständigen"
+      ],
+      "page": "19"
+    },
+    {
+      "code": "22",
+      "meaning": "O2 zu niedrig",
+      "causes": [
+        {
+          "text": "O2-Wert während des Abbrands zu niedrig"
+        },
+        {
+          "text": "Lambdasonde nicht angeschlossen oder Lambdasonde defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "19"
+    },
+    {
+      "code": "23",
+      "meaning": "Heizflächen reinigen",
+      "causes": [
+        {
+          "text": "Information"
+        }
+      ],
+      "remedies": [
+        "Erinnert den Benutzer nach 200 Betriebsstunden an die Kesselreinigung",
+        "Deaktivierung mit Serviceparameter Nr. K25"
+      ],
+      "page": "19"
+    },
+    {
+      "code": "24",
+      "meaning": "Rücklaufanhebung Temperatur nicht erreicht",
+      "causes": [
+        {
+          "text": "Mindesttemperatur für die Rücklaufanhebung (50 °C) wurde länger als 60 Min. nicht erreicht"
+        },
+        {
+          "text": "Rücklaufanhebepumpe defekt, zu klein, auf Stufe 1 gestellt"
+        },
+        {
+          "text": "Zwei mal Warnung, beim dritten Mal schaltet die Anlage ab"
+        }
+      ],
+      "remedies": [
+        "Rücklauffühlerposition überprüfen (siehe Heizungsschema)",
+        "Pumpe austauschen oder größere Pumpe verwenden bzw. auf größte Stufe schalten",
+        "Rücklaufmischer-Funktion überprüfen",
+        "Sicherung F5 überprüfen, Installateur verständigen",
+        "ACHTUNG: beeinträchtigt Kessellebensdauer! Fehler muss behoben werden"
+      ],
+      "page": "19"
+    },
+    {
+      "code": "25",
+      "meaning": "Stückholzkessel reinigen",
+      "causes": [
+        {
+          "text": "Information"
+        }
+      ],
+      "remedies": [
+        "Erinnert den Benutzer nach 2000h Volllast oder 4000h Heizen (Voll- und Teillast) an die Kesselreinigung"
+      ],
+      "page": "19"
+    },
+    {
+      "code": "40",
+      "meaning": "Fühler Puffer oben Mitte Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008"
+      ],
+      "page": "19"
+    },
+    {
+      "code": "41",
+      "meaning": "Fühler Puffer oben Mitte Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen"
+        },
+        {
+          "text": "Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007"
+      ],
+      "page": "19"
+    },
+    {
+      "code": "42",
+      "meaning": "Fühler Puffer unten Mitte Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008"
+      ],
+      "page": "19"
+    },
+    {
+      "code": "43",
+      "meaning": "Fühler Puffer unten Mitte Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen"
+        },
+        {
+          "text": "Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007"
+      ],
+      "page": "19"
+    },
+    {
+      "code": "44",
+      "meaning": "Pufferplatine CAN C nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Keine Verbindung zur I/O-36 Platine „C“"
+        }
+      ],
+      "remedies": [
+        "Adresswahlschalter an der Platine auf „C“ stellen, Busverdrahtung und Netzanschluss der Platine prüfen",
+        "Platine tauschen"
+      ],
+      "page": "19"
+    },
+    {
+      "code": "60",
+      "meaning": "Fühler Außentemperatur Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen"
+        },
+        {
+          "text": "Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007"
+      ],
+      "page": "19"
+    },
+    {
+      "code": "61",
+      "meaning": "Fühler Außentemperatur Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008"
+      ],
+      "page": "19"
+    },
+    {
+      "code": "62",
+      "meaning": "Fühler Vorlauftemp. HK1 Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen"
+        },
+        {
+          "text": "Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007"
+      ],
+      "page": "19"
+    },
+    {
+      "code": "63",
+      "meaning": "Fühler Vorlauftemp. HK1 Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008"
+      ],
+      "page": "19"
+    },
+    {
+      "code": "64",
+      "meaning": "Fühler Vorlauftemp. HK2 Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen"
+        },
+        {
+          "text": "Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007"
+      ],
+      "page": "19"
+    },
+    {
+      "code": "66",
+      "meaning": "Fühler Vorlauftemp. HK2 Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008"
+      ],
+      "page": "19"
+    },
+    {
+      "code": "67",
+      "meaning": "Fühler Boiler 1 Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen"
+        },
+        {
+          "text": "Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007"
+      ],
+      "page": "19"
+    },
+    {
+      "code": "68",
+      "meaning": "Fühler Boiler 1 Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008"
+      ],
+      "page": "19"
+    },
+    {
+      "code": "71",
+      "meaning": "Fühler Raumgerät HK1 Unterbrechung",
+      "causes": [
+        {
+          "text": "Unterbrechung in der Fernbedienung FR25 oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Bei Kurzschluss: Klemmstellen überprüfen",
+        "Der Widerstandsbereich der Fernbedienung muss in Stellung „Auto“ zwischen 3340"
+      ],
+      "page": "20"
+    },
+    {
+      "code": "72",
+      "meaning": "Fühler Raumgerät HK1 Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss in der Fernbedienung FR25 oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Ohm und 3626 Ohm liegen (Raumtemperatur zwischen 5°C und 25°C)",
+        "Bei Unterbrechung: Fernbedienung anschließen",
+        "Leitung und"
+      ],
+      "page": "20"
+    },
+    {
+      "code": "73",
+      "meaning": "Fühler Raumgerät HK2 Unterbrechung",
+      "causes": [
+        {
+          "text": "Unterbrechung in der Fernbedienung FR25 oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Klemmstellen kontrollieren",
+        "Die Parametrierung Nr.A6 (bzw. A16, A26, A36, A46, A56) in den Installateur-Einstellungen überprüfen"
+      ],
+      "page": "20"
+    },
+    {
+      "code": "74",
+      "meaning": "Fühler Raumgerät HK2 Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss in der Fernbedienung FR25 oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Sonst die Fernbedienung oder die Hauptplatine (bzw- HK-Modul) austauschen bzw. den Service verständigen",
+        "Diese Störung kann durch drücken der ENTER-Taste überbrückt werden, jedoch blinkt die Störungsanzeige um den Kunden an die Reparatur zu erinnern"
+      ],
+      "page": "20"
+    },
+    {
+      "code": "80",
+      "meaning": "Fühler Boiler 2 Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007"
+      ],
+      "page": "20"
+    },
+    {
+      "code": "81",
+      "meaning": "Fühler Boiler 2 Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008"
+      ],
+      "page": "20"
+    },
+    {
+      "code": "82",
+      "meaning": "Raumgerät FR35 HKA nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Raumgerät A nicht angeschlossen"
+        },
+        {
+          "text": "Unterbrechung der Leitung"
+        }
+      ],
+      "remedies": [],
+      "page": "20"
+    },
+    {
+      "code": "83",
+      "meaning": "Raumgerät FR35 HK1 nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Raumgerät 1 nicht angeschlossen"
+        },
+        {
+          "text": "Unterbrechung der Leitung"
+        }
+      ],
+      "remedies": [
+        "Raumgerät anschließen und die Parametrierung überprüfen",
+        "Leitung und Klemmstellen kontrollieren",
+        "Raumgerät austauschen bzw. Service verständigen"
+      ],
+      "page": "20"
+    },
+    {
+      "code": "84",
+      "meaning": "Raumgerät FR35 HK2 nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Raumgerät 2 nicht angeschlossen"
+        },
+        {
+          "text": "Unterbrechung der Leitung"
+        }
+      ],
+      "remedies": [],
+      "page": "20"
+    },
+    {
+      "code": "85",
+      "meaning": "Kesseltür zu lange geöffnet",
+      "causes": [
+        {
+          "text": "Kesseltür offen"
+        },
+        {
+          "text": "Kabel defekt"
+        }
+      ],
+      "remedies": [
+        "Kesseltür schließen",
+        "Endschalter prüfen, Klemme 88-90 überbrücken, Hauptplatine tauschen"
+      ],
+      "page": "20"
+    },
+    {
+      "code": "86",
+      "meaning": "Max. Platinentemperatur überschritten Türdichtungen überprüfen",
+      "causes": [
+        {
+          "text": "Max. Platinentemperatur überschritten"
+        }
+      ],
+      "remedies": [
+        "Türdichtungen überprüfen",
+        "Umgebungstemperatur (Heizraum) senken"
+      ],
+      "page": "20"
+    },
+    {
+      "code": "87",
+      "meaning": "Saugzuggebläse Störung ACHTUNG! Türen nicht öffnen",
+      "causes": [
+        {
+          "text": "Sicherung F2 defekt"
+        },
+        {
+          "text": "Kabel defekt"
+        },
+        {
+          "text": "Saugzuggebläse defekt"
+        },
+        {
+          "text": "Hallsensor defekt"
+        },
+        {
+          "text": "Drehzahlabweichung"
+        }
+      ],
+      "remedies": [
+        "Im Handbetrieb (Nr.1) Saugzuggebläse einschalten. a) Läuft das Saugzuggebläse nicht: Saugzuggebläse richtig anschließen. Stecker 94/N/PE überprüfen (auf festen Sitz achten). Verdrahtung oder Stecker zwischen Saugzug und Hauptplatine prüfen. Sicherung F2 überprüfen. b) Läuft das Saugzuggebläse: Hallsensor richtig anschließen. Stecker 91-93 überprüfen (auf festen Sitz achten). Verdrahtung oder Stecker zwischen Hallsensor und Hauptplatine prüfen. c) Läuft das Saugzuggebläse und die Drehzahlanzeige ist unter 80%: Motor auf Leichtgängigkeit überprüfen. d) Läuft der Saugzug, am Display wird aber keine Drehzahl angezeigt, ist die Drehzahlmessung defekt. Kurzfristiger Notbetrieb: Umstellen des Parameters T20 auf „Pulspaket“"
+      ],
+      "page": "20"
+    },
+    {
+      "code": "88",
+      "meaning": "Fühler Fremdwärme Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen"
+        },
+        {
+          "text": "Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007"
+      ],
+      "page": "20"
+    },
+    {
+      "code": "89",
+      "meaning": "Fühler Fremdwärme Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008"
+      ],
+      "page": "20"
+    },
+    {
+      "code": "90",
+      "meaning": "Kessel I/O nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Kabel defekt oder nicht angeschlossen"
+        },
+        {
+          "text": "Hauptplatine oder Bedieneinheit defekt"
+        }
+      ],
+      "remedies": [
+        "Steckverbindungen prüfen, Kabel zwischen Bedieneinheit und Hauptplatine tauschen",
+        "Bedieneinheit oder Hauptplatine tauschen"
+      ],
+      "page": "20"
+    },
+    {
+      "code": "94",
+      "meaning": "Achtung Anlage steht auf Betriebsart AUS. Frostschutz nicht gewährleistet!",
+      "causes": [
+        {
+          "text": "Betriebsart „Aus“ aktiviert und die Außentemperatur sinkt unter den eingestellten Wert"
+        }
+      ],
+      "remedies": [
+        "Betriebsart auf „AUTO“ ändern"
+      ],
+      "page": "20"
+    },
+    {
+      "code": "99",
+      "meaning": "Kessel Übertemperatur",
+      "causes": [
+        {
+          "text": "Höhere Leistung als benötigt"
+        },
+        {
+          "text": "Puffer zu klein"
+        },
+        {
+          "text": "Zu viel Holz nachgelegt"
+        }
+      ],
+      "remedies": [
+        "Brennstoff beim Nachlegen reduzieren bzw. der Pufferfüllmenge anpassen",
+        "Siehe „Füllmenge Brennstoff“ in der Bedienungsanleitung"
+      ],
+      "page": "20"
+    },
+    {
+      "code": "100",
+      "meaning": "Heizkreisplatine A nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Keine Verbindung zur Heizkreisplatine A"
+        }
+      ],
+      "remedies": [
+        "Adressschalter an Heizkreisplatine A prüfen",
+        "Busverdrahtung, Netzanschluss und Sicherung F1 auf der HKA-Platine überprüfen",
+        "Heizkreisplatine A austauschen"
+      ],
+      "page": "20"
+    },
+    {
+      "code": "103",
+      "meaning": "Fühler Boiler 3 Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008"
+      ],
+      "page": "20"
+    },
+    {
+      "code": "104",
+      "meaning": "Fühler Boiler 3 Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen / Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007"
+      ],
+      "page": "20"
+    },
+    {
+      "code": "107",
+      "meaning": "Fühler Vorlauftemperatur HK3 Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008"
+      ],
+      "page": "20"
+    },
+    {
+      "code": "108",
+      "meaning": "Fühler Vorlauftemperatur HK3 Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen"
+        },
+        {
+          "text": "Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007"
+      ],
+      "page": "21"
+    },
+    {
+      "code": "109",
+      "meaning": "Fühler Vorlauftemperatur HK4 Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008"
+      ],
+      "page": "21"
+    },
+    {
+      "code": "110",
+      "meaning": "Fühler Vorlauftemperatur HK4 Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen"
+        },
+        {
+          "text": "Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007"
+      ],
+      "page": "21"
+    },
+    {
+      "code": "111",
+      "meaning": "Fühler Raumgerät HK3 Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss in der Fernbedienung oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008"
+      ],
+      "page": "21"
+    },
+    {
+      "code": "112",
+      "meaning": "Fühler Raumgerät HK3 Unterbrechung",
+      "causes": [
+        {
+          "text": "Unterbrechung in der Fernbedienung oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007"
+      ],
+      "page": "21"
+    },
+    {
+      "code": "113",
+      "meaning": "Fühler Raumgerät HK4 Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss in der Fernbedienung oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008"
+      ],
+      "page": "21"
+    },
+    {
+      "code": "114",
+      "meaning": "Fühler Raumgerät HK4 Unterbrechung",
+      "causes": [
+        {
+          "text": "Unterbrechung in der Fernbedienung oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007"
+      ],
+      "page": "21"
+    },
+    {
+      "code": "115",
+      "meaning": "Raumgerät FR35 HK3 nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Raumgerät 3 nicht angeschlossen"
+        },
+        {
+          "text": "Unterbrechung der Leitung"
+        }
+      ],
+      "remedies": [],
+      "page": "21"
+    },
+    {
+      "code": "116",
+      "meaning": "Raumgerät FR35 HK4 nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Raumgerät 3 nicht angeschlossen"
+        },
+        {
+          "text": "Unterbrechung der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Nr. 83–84"
+      ],
+      "page": "21"
+    },
+    {
+      "code": "120",
+      "meaning": "Heizkreismodul CAN 1 nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Keine Verbindung zum Heizkreismodul 1"
+        }
+      ],
+      "remedies": [
+        "Adresswahlschalter am Heizkreismodul auf „1“ stellen und Spannung am HKM kurz aus- und wieder einschalten",
+        "Busverdrahtung, Netzanschluss und Sicherung F1 am HKM prüfen",
+        "Heizkreismodul 1 austauschen"
+      ],
+      "page": "21"
+    },
+    {
+      "code": "127",
+      "meaning": "Fühler Vorlauftemperatur HK5 Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008"
+      ],
+      "page": "21"
+    },
+    {
+      "code": "128",
+      "meaning": "Fühler Vorlauftemperatur HK5 Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen"
+        },
+        {
+          "text": "Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007"
+      ],
+      "page": "21"
+    },
+    {
+      "code": "129",
+      "meaning": "Fühler Vorlauftemperatur HK6 Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008"
+      ],
+      "page": "21"
+    },
+    {
+      "code": "130",
+      "meaning": "Fühler Vorlauftemperatur HK6 Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen"
+        },
+        {
+          "text": "Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007"
+      ],
+      "page": "21"
+    },
+    {
+      "code": "131",
+      "meaning": "Fühler Raumgerät HK5 Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss in der Fernbedienung oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008"
+      ],
+      "page": "21"
+    },
+    {
+      "code": "132",
+      "meaning": "Fühler Raumgerät HK5 Unterbrechung",
+      "causes": [
+        {
+          "text": "Unterbrechung in der Fernbedienung oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007"
+      ],
+      "page": "21"
+    },
+    {
+      "code": "133",
+      "meaning": "Fühler Raumgerät HK6 Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss in der Fernbedienung oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008"
+      ],
+      "page": "21"
+    },
+    {
+      "code": "134",
+      "meaning": "Fühler Raumgerät HK6 Unterbrechung",
+      "causes": [
+        {
+          "text": "Unterbrechung in der Fernbedienung oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007"
+      ],
+      "page": "21"
+    },
+    {
+      "code": "135",
+      "meaning": "Zündung nicht erfolgreich",
+      "causes": [
+        {
+          "text": "Rauchgastemperaturanstieg während Anheizen nicht erreicht (kein Holz, Holz falsch geschlichtet, kein Papier in Anheizöffnung eingelegt)"
+        },
+        {
+          "text": "Automatische elektrische Zündung versucht erfolglos zu zünden"
+        },
+        {
+          "text": "Elektrische Zündung defekt"
+        }
+      ],
+      "remedies": [
+        "Hinweise zum Schlichten des Holzes bzw. zum Vorbereiten zur Zündung beachten",
+        "Bei geöffneter Anheiztür die Zündung im Handbetrieb (Nr. 4) testen. (Zündspirale glüht nach ca. 1 Minute rot)",
+        "Rauchgasfühler in Tauchhülse prüfen"
+      ],
+      "page": "21"
+    },
+    {
+      "code": "136",
+      "meaning": "Raumgerät FR35 HK5 nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Raumgerät 5 nicht angeschlossen"
+        },
+        {
+          "text": "Unterbrechung der Leitung"
+        }
+      ],
+      "remedies": [],
+      "page": "21"
+    },
+    {
+      "code": "137",
+      "meaning": "Raumgerät FR35 HK6 nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Raumgerät 6 nicht angeschlossen"
+        },
+        {
+          "text": "Unterbrechung der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Nr. 83–84"
+      ],
+      "page": "21"
+    },
+    {
+      "code": "138",
+      "meaning": "Raumgerät FR35 HKB nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Raumgerät B nicht angeschlossen"
+        },
+        {
+          "text": "Unterbrechung der Leitung"
+        }
+      ],
+      "remedies": [],
+      "page": "21"
+    },
+    {
+      "code": "145",
+      "meaning": "Fühler Vorlauftemperatur geregelte Fernleitung Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss Fühler oder Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008"
+      ],
+      "page": "21"
+    },
+    {
+      "code": "146",
+      "meaning": "Fühler Vorlauftemperatur geregelte Fernleitung Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007"
+      ],
+      "page": "21"
+    },
+    {
+      "code": "147",
+      "meaning": "Fernleitungsplatine HK F nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Keine Verbindung zur Heizkreisplatine F"
+        }
+      ],
+      "remedies": [
+        "Adressschalter an Heizkreisplatine F prüfen",
+        "Busverdrahtung, Netzanschluss und Sicherung F1 auf der HKF-Platine überprüfen",
+        "Heizkreisplatine F austauschen"
+      ],
+      "page": "21"
+    },
+    {
+      "code": "149",
+      "meaning": "Keine Verbindung zu Loxone-Server",
+      "causes": [
+        {
+          "text": "Eingestellte Timeout-Zeit (Z10) wurde überschritten"
+        },
+        {
+          "text": "Keine Netzwerkverbindung zur Loxone-Steuerung"
+        }
+      ],
+      "remedies": [
+        "Netzwerk überprüfen",
+        "Konfiguration der Netzwerkeinstellungen überprüfen",
+        "Loxone-Konfiguration überprüfen"
+      ],
+      "page": "22"
+    },
+    {
+      "code": "161",
+      "meaning": "Estrich-Ausheizprogramm wurde deaktiviert",
+      "causes": [
+        {
+          "text": "Stromausfall über längeren Zeitraum"
+        }
+      ],
+      "remedies": [
+        "Nach längerem Stromausfall wird das Ausheizprogramm automatisch deaktiviert (Warnung am Display)",
+        "Bei Bedarf das Ausheizprogramm erneut starten (Installateur Nr. A9)"
+      ],
+      "page": "22"
+    },
+    {
+      "code": "180",
+      "meaning": "Position Pufferfühler unten kontrollieren und Schnellladeventil prüfen",
+      "causes": [
+        {
+          "text": "Fühler nicht korrekt montiert (zu tief oder unter Rücklauf zur Anlage)"
+        },
+        {
+          "text": "Hydraulisches Problem"
+        }
+      ],
+      "remedies": [
+        "Pufferfühler unten und Schnellladeventil überprüfen",
+        "Fühlerposition mit dem Hydraulikschema vergleichen und richtig montieren",
+        "Installateur verständigen",
+        "Service verständigen"
+      ],
+      "page": "22"
+    },
+    {
+      "code": "196",
+      "meaning": "Ausbrand wurde mehrmals nicht vollständig ausgeführt, O2 Wert wurde nicht erreicht",
+      "causes": [
+        {
+          "text": "Anzahl der Ausbrände, die die eingestellte Ausbrandzeit benötigen, wurde erreicht. Brennstoff im Brennraum Brennt noch"
+        },
+        {
+          "text": "Roste verschlackt etc"
+        }
+      ],
+      "remedies": [
+        "Roste kontrollieren"
+      ],
+      "page": "22"
+    },
+    {
+      "code": "210",
+      "meaning": "GSM Modul nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Unterbrechung des GSM-Verbindungskabels oder der Netzzuleitung zum GSM-Modul"
+        }
+      ],
+      "remedies": [
+        "Kabelverbindung vom GSM-Modul zur Hauptplatine prüfen und gegebenenfalls tauschen",
+        "Netzzuleitung (230V AC) zum GSM-Modul überprüfen",
+        "GSM-Modul austauschen"
+      ],
+      "page": "22"
+    },
+    {
+      "code": "211",
+      "meaning": "GSM Modul Sendefehler",
+      "causes": [
+        {
+          "text": "GSM-Modul konnte SMS nicht senden weil das Guthaben auf der SIM-Karte aufgebraucht ist oder keine Verbindung zum Netzbetreiber hergestellt werden konnte"
+        }
+      ],
+      "remedies": [
+        "Guthaben der SIM-Karte prüfen und gegebenenfalls aufladen bzw. gesperrte SIM-Karte vom Netzbetreiber freischalten lassen",
+        "GSM-Empfang mit Handy vom gleichen Netzbetreiber prüfen und eventuell Antenne besser positionieren bzw. Antenne nach außen verlegen"
+      ],
+      "page": "22"
+    },
+    {
+      "code": "221–228",
+      "meaning": "Raumgerät FR40 nicht angeschlossen 0221, HK A, 0222, HK 1, 0223, HK 2, 0224, HK 3, 0225, HK 4, 0226, HK 5, 0227, HK 6, 0228, HK B",
+      "causes": [
+        {
+          "text": "Digitale Fernbedienung FR 40 nicht angeschlossen"
+        },
+        {
+          "text": "Unterbrechung der Leitung"
+        }
+      ],
+      "remedies": [
+        "Raumgerät anschließen und die Parametrierung überprüfen",
+        "Leitung und Klemmstellen kontrollieren",
+        "Raumgerät tauschen bzw. Service verständigen"
+      ],
+      "page": "22"
+    },
+    {
+      "code": "240–247",
+      "meaning": "Angeschlossene Fernbedienung stimmt nicht mit Parametrierung überein 0240, HK A, 0241, HK 1, 0242, HK 2, 0243, HK 3, 0244, HK 4, 0245, HK 5, 0246, HK 6, 0247, HK B",
+      "causes": [
+        {
+          "text": "Fernbedienung wurde dem falschen Heizkreis zugewiesen bzw. am Kessel falsch parametriert"
+        }
+      ],
+      "remedies": [
+        "Parametrierung an der Fernbedienung bzw. am Kessel überprüfen"
+      ],
+      "page": "22"
+    },
+    {
+      "code": "248",
+      "meaning": "Kontrolle Beschaltung externe Anforderung",
+      "causes": [
+        {
+          "text": "Das externe Anforderungssignal wechselt sehr häufig"
+        },
+        {
+          "text": "Externe Beschaltung (Schalter, Thermostat) fehlerhaft"
+        }
+      ],
+      "remedies": [
+        "Funktion der externen Beschaltung von Elektriker kontrollieren lassen"
+      ],
+      "page": "22"
+    },
+    {
+      "code": "260",
+      "meaning": "Heizkreismodul CAN 2 nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Keine Verbindung zum Heizkreismodul 2"
+        }
+      ],
+      "remedies": [
+        "Adressschalter am Heizkreismodul auf „2“ stellen und Spannung am HKM kurz aus- und wieder einschalten",
+        "Busverdrahtung, Netzanschluss und Sicherung F1 am HKM prüfen",
+        "Heizkreismodul 2 austauschen"
+      ],
+      "page": "22"
+    },
+    {
+      "code": "262",
+      "meaning": "Fühler Vorlauftemperatur HK A Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007"
+      ],
+      "page": "22"
+    },
+    {
+      "code": "263",
+      "meaning": "Fühler Vorlauftemperatur HK A Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss Fühler oder Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008"
+      ],
+      "page": "22"
+    },
+    {
+      "code": "264",
+      "meaning": "Fühler Raumgerät HK A Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss in der Fernbedienung oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008"
+      ],
+      "page": "22"
+    },
+    {
+      "code": "265",
+      "meaning": "Fühler Raumgerät HK A Unterbrechung",
+      "causes": [
+        {
+          "text": "Unterbrechung in der Fernbedienung oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007"
+      ],
+      "page": "22"
+    },
+    {
+      "code": "267",
+      "meaning": "Fühler Boiler A Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007"
+      ],
+      "page": "22"
+    },
+    {
+      "code": "268",
+      "meaning": "Fühler Boiler A Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss Fühler oder Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008"
+      ],
+      "page": "22"
+    },
+    {
+      "code": "275",
+      "meaning": "ACHTUNG! Zum Fortsetzen des Betriebes, Meldung quittieren. Ursache für Stop: STB",
+      "causes": [
+        {
+          "text": "STB hat ausgelöst"
+        }
+      ],
+      "remedies": [
+        "STB kontrollieren"
+      ],
+      "page": "22"
+    },
+    {
+      "code": "280",
+      "meaning": "Differenzregler CAN D nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Keine Verbindung zur I/O-36 Platine „D“ (S3=D)"
+        }
+      ],
+      "remedies": [
+        "Adresswahlschalter an der Platine auf „D“ stellen, Busverdrahtung und Netzanschluss der Platine prüfen",
+        "Platine tauschen"
+      ],
+      "page": "22"
+    },
+    {
+      "code": "281",
+      "meaning": "Fühler Wärmequelle (S1) Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008 an der Differenzregler-Platine"
+      ],
+      "page": "22"
+    },
+    {
+      "code": "282",
+      "meaning": "Fühler Wärmequelle (S1) nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen / Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007 an der Differenzregler-Platine"
+      ],
+      "page": "23"
+    },
+    {
+      "code": "283",
+      "meaning": "Differenzfühler (S2) Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008 an der Differenzregler-Platine"
+      ],
+      "page": "23"
+    },
+    {
+      "code": "284",
+      "meaning": "Differenzfühler (S2) nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen / Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007 an der Differenzregler-Platine"
+      ],
+      "page": "23"
+    },
+    {
+      "code": "285",
+      "meaning": "Rücklauffühler Fremdwärmekessel Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008 an der Differenzregler-Platine"
+      ],
+      "page": "23"
+    },
+    {
+      "code": "286",
+      "meaning": "Rücklauffühler Fremdwärmekessel nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen / Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007 an der Differenzregler-Platine"
+      ],
+      "page": "23"
+    },
+    {
+      "code": "287",
+      "meaning": "Rücklauftemperatur Fremdwärmekessel nicht erreicht",
+      "causes": [
+        {
+          "text": "Störung am Fremdwärmekessel"
+        },
+        {
+          "text": "Fühler falsch positioniert"
+        }
+      ],
+      "remedies": [
+        "Fremdwärmekessel überprüfen",
+        "Fühlerposition mit Hydraulikschema vergleichen und richtig montieren"
+      ],
+      "page": "23"
+    },
+    {
+      "code": "290",
+      "meaning": "Differenzregler CAN 9 nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Keine Verbindung zur I/O-36 Platine „D“ (S3=9)"
+        }
+      ],
+      "remedies": [
+        "Adresswahlschalter an der Platine auf „9“ stellen, Busverdrahtung und Netzanschluss der Platine prüfen",
+        "Platine tauschen"
+      ],
+      "page": "23"
+    },
+    {
+      "code": "291",
+      "meaning": "Fühler Wärmequelle (S1) Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008 an der Differenzregler-Platine, CAN 9"
+      ],
+      "page": "23"
+    },
+    {
+      "code": "292",
+      "meaning": "Fühler Wärmequelle (S1) nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen / Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007 an der Differenzregler-Platine, CAN 9"
+      ],
+      "page": "23"
+    },
+    {
+      "code": "293",
+      "meaning": "Differenzfühler (S2) Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008 an der Differenzregler-Platine, CAN 9"
+      ],
+      "page": "23"
+    },
+    {
+      "code": "294",
+      "meaning": "Differenzfühler (S2) nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen / Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007 an der Differenzregler-Platine, CAN 9"
+      ],
+      "page": "23"
+    },
+    {
+      "code": "295",
+      "meaning": "Rücklauffühler Fremdwärmekessel 2 Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008 an der Differenzregler-Platine, CAN 9"
+      ],
+      "page": "23"
+    },
+    {
+      "code": "296",
+      "meaning": "Rücklauffühler Fremdwärmekessel 2 nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen / Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007 an der Differenzregler-Platine, CAN 9"
+      ],
+      "page": "23"
+    },
+    {
+      "code": "297",
+      "meaning": "Rücklauftemperatur Fremdwärmekessel 2 nicht erreicht",
+      "causes": [
+        {
+          "text": "Störung am Fremdwärmekessel"
+        },
+        {
+          "text": "Fühler falsch positioniert"
+        }
+      ],
+      "remedies": [
+        "Fremdwärmekessel überprüfen",
+        "Fühlerposition mit Hydraulikschema vergleichen und richtig montieren"
+      ],
+      "page": "23"
+    },
+    {
+      "code": "300",
+      "meaning": "Sicherung F2 defekt",
+      "causes": [
+        {
+          "text": "Sicherung defekt"
+        },
+        {
+          "text": "Kurzschluss, Überlast am Saugzuggebläse"
+        }
+      ],
+      "remedies": [],
+      "page": "23"
+    },
+    {
+      "code": "301",
+      "meaning": "Sicherung F4 defekt",
+      "causes": [
+        {
+          "text": "Sicherung defekt"
+        },
+        {
+          "text": "Kurzschluss, Überlast an Pumpen Mischer HK1,2 Boiler-Rücklaufpumpe"
+        }
+      ],
+      "remedies": [
+        "Geräte (je nach Sicherung) abstecken, Sicherung wechseln, Geräte einzeln wieder anstecken (sobald die Sicherung wieder fällt ist das defekte Gerät erkannt)"
+      ],
+      "page": "23"
+    },
+    {
+      "code": "302",
+      "meaning": "Sicherung F5 defekt",
+      "causes": [
+        {
+          "text": "Sicherung defekt"
+        },
+        {
+          "text": "Kurzschluss, Überlast an Zündung, Störlampe, RL-Mischer, Fremdwärmepumpe"
+        }
+      ],
+      "remedies": [],
+      "page": "23"
+    },
+    {
+      "code": "303",
+      "meaning": "Saugzuggebläse Störung ACHTUNG! Türen nicht öffnen",
+      "causes": [
+        {
+          "text": "Saugzug bereits auf Notbetrieb umgestellt (Parameter T20"
+        },
+        {
+          "text": "Pulspaketsteuerung ohne Hallsensor): Kabel nicht angeschlossen bzw. Leitungsunterbrechung, Hauptplatine bzw. Saugzug defekt"
+        }
+      ],
+      "remedies": [
+        "Kabel prüfen",
+        "Hauptplatine prüfen",
+        "Saugzug prüfen",
+        "Siehe auch Nr"
+      ],
+      "page": "23"
+    },
+    {
+      "code": "304",
+      "meaning": "Falsche Kessel ID-Card",
+      "causes": [
+        {
+          "text": "Falsche Kessel ID-Card eingesetzt oder Kesselparametrierung falsch"
+        }
+      ],
+      "remedies": [
+        "Kessel ID-Card tauschen, Kessel richtig parametrieren",
+        "Anlage läuft 30 Tage im Notbetrieb mit falscher Kessel-ID"
+      ],
+      "page": "23"
+    },
+    {
+      "code": "305",
+      "meaning": "Maximale Rauchgastemperatur überschritten",
+      "causes": [
+        {
+          "text": "Übertemperatur am Heizkessel"
+        }
+      ],
+      "remedies": [
+        "Kessel unter 70 °C abkühlen lassen"
+      ],
+      "page": "23"
+    },
+    {
+      "code": "306",
+      "meaning": "Batterie leer. Bitte tauschen!",
+      "causes": [
+        {
+          "text": "Batterie der Bedieneinheit wird leer"
+        }
+      ],
+      "remedies": [
+        "Batterie unbedingt während des Betriebs tauschen (kein Verlust von Datum/Uhrzeit)",
+        "Erfolgt der Tausch im ausgeschaltetem Zustand muss das Datum und die Uhrzeit eingestellt werden",
+        "Parametrierung geht nicht verloren",
+        "Auf gut Kontakt achten"
+      ],
+      "page": "23"
+    },
+    {
+      "code": "307",
+      "meaning": "Kessel ID-Card nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Kessel ID-Card oder Anschluss defekt"
+        }
+      ],
+      "remedies": [
+        "Kessel ID-Card oder Anschluss prüfen bzw. austauschen, Anlage läuft 30 Tage im Notbetrieb ohne ID-Card"
+      ],
+      "page": "23"
+    },
+    {
+      "code": "308",
+      "meaning": "Lambdasonde nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Kontaktfehler der Lambdasonde"
+        },
+        {
+          "text": "Unterbrechung in der Leitung"
+        },
+        {
+          "text": "Lambdasonde oder Hauptplatine defekt"
+        }
+      ],
+      "remedies": [
+        "Siehe Nr. 0020",
+        "Diese Störung kann NUR nach dem Test oder der Kalibrierung der Lambdasonde auftreten"
+      ],
+      "page": "23"
+    },
+    {
+      "code": "309",
+      "meaning": "Nachlegen",
+      "causes": [
+        {
+          "text": "Steuerung erkennt anhand der Rauchgaszusammensetzung dass das Brennmaterial zu Ende geht"
+        }
+      ],
+      "remedies": [
+        "Nachfüllmenge an Brennstoff anhand des Pufferfüllgrades bestimmen und die geschätzte Menge an Brennmaterial in den Füllraum geben. Wenn notwendig, das Anheizmodul herstellen"
+      ],
+      "page": "24"
+    },
+    {
+      "code": "310",
+      "meaning": "ACHTUNG! Kesseltemperatur bei letztem Abbrand erreichte über 92°C",
+      "causes": [
+        {
+          "text": "Puffer voll"
+        },
+        {
+          "text": "Mischer oder Rücklaufpumpe defekt"
+        }
+      ],
+      "remedies": [
+        "Mischer und Rücklaufpumpe prüfen"
+      ],
+      "page": "24"
+    },
+    {
+      "code": "355–370",
+      "meaning": "Keine Verbindung zu HKR 0–15",
+      "causes": [
+        {
+          "text": "Kommunikation CAN2 (roter BUS) zum HKR unterbrochen"
+        },
+        {
+          "text": "Buskabel defekt"
+        },
+        {
+          "text": "HKR defekt"
+        },
+        {
+          "text": "Versorgungsspannung am HKR fehlt"
+        },
+        {
+          "text": "Kessel-Platine oder Bedieneinheit defekt"
+        },
+        {
+          "text": "Internes Buskabel defekt"
+        },
+        {
+          "text": "Abschlusswiderstände falsch eingestellt"
+        }
+      ],
+      "remedies": [
+        "Anzeige im HKR Prüfen (Sicherungen)",
+        "LED blinken bei Bus-Kommunikation",
+        "Abschlusswiderstände überprüfen",
+        "Überprüfen der Spannung/Polung am CAN-Bus-Stecker (ca. 2 V zwischen L und Minus (-), bzw. H und Minus (-))",
+        "Kurzschluss/Unterbrechung der Bus-Leitung",
+        "Internes Buskabel und Kesselplatine überprüfen",
+        "Bedieneinheit oder HKR tauschen",
+        "HKR-Adressierung überprüfen (nur bei Inbetriebnahme)",
+        "Siehe Bedienungsanleitung HKR"
+      ],
+      "page": "24"
+    },
+    {
+      "code": "380",
+      "meaning": "Wartung fällig! Werkswartung durchführen lassen!",
+      "causes": [
+        {
+          "text": "Die eingestellten Betriebsstunden wurden erreicht"
+        }
+      ],
+      "remedies": [
+        "Wartung der Anlage durchführen",
+        "Service verständigen"
+      ],
+      "page": "24"
+    },
+    {
+      "code": "390",
+      "meaning": "Fühler Wärmequelle (S4) Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008 an der Erweiterungsplatine"
+      ],
+      "page": "24"
+    },
+    {
+      "code": "391",
+      "meaning": "Fühler Wärmequelle (S4) nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen / Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007 an der Erweiterungsplatine"
+      ],
+      "page": "24"
+    },
+    {
+      "code": "392",
+      "meaning": "Differenzfühler (S3) Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008 an der Erweiterungsplatine"
+      ],
+      "page": "24"
+    },
+    {
+      "code": "393",
+      "meaning": "Differenzfühler (S3) nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen / Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007 an der Erweiterungsplatine"
+      ],
+      "page": "24"
+    },
+    {
+      "code": "394",
+      "meaning": "Rücklauffühler Fremdwärmekessel 3 Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0006 und Nr. 0008 an der Erweiterungsplatine"
+      ],
+      "page": "24"
+    },
+    {
+      "code": "395",
+      "meaning": "Rücklauffühler Fremdwärmekessel 3 nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen / Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 0005 und Nr. 0007 an der Erweiterungsplatine"
+      ],
+      "page": "24"
+    },
+    {
+      "code": "396",
+      "meaning": "Rücklauftemperatur Fremdwärmekessel 3 nicht erreicht",
+      "causes": [
+        {
+          "text": "Störung am Fremdwärmekessel"
+        },
+        {
+          "text": "Fühler falsch positioniert"
+        }
+      ],
+      "remedies": [
+        "Fremdwärmekessel überprüfen",
+        "Fühlerposition mit Hydraulikschema vergleichen und richtig montieren"
+      ],
+      "page": "24"
+    },
+    {
+      "code": "440–447",
+      "meaning": "IO-X10-104 Erweiterungsplatine 0-7 nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Kabel oder Erweiterungsplatine nicht oder falsch angeschlossen oder defekt"
+        },
+        {
+          "text": "Adresswahlschalter falsch eingestellt"
+        }
+      ],
+      "remedies": [
+        "Steckverbindungen prüfen",
+        "Adresswahlschalter richtig einstellen, beim Adresswechsel Spannung und CAN-Bus trennen"
+      ],
+      "page": "24"
+    },
+    {
+      "code": "450–455",
+      "meaning": "Smart-PK/Smart-Kombi Fehler",
+      "causes": [],
+      "remedies": [
+        "Siehe Anleitung Kombikessel"
+      ],
+      "page": "24"
+    },
+    {
+      "code": "460",
+      "meaning": "Kessel reinigen",
+      "causes": [
+        {
+          "text": "Zu hohe Rauchgastemperaturen über einen längeren Zeitraum hinweg"
+        }
+      ],
+      "remedies": [
+        "Asche aus dem Füllraum entfernen",
+        "Reinigung der Rostöffnungen"
+      ],
+      "page": "24"
+    },
+    {
+      "code": "465",
+      "meaning": "Nachbrandtemperaturfühler defekt, bitte ersetzen",
+      "causes": [
+        {
+          "text": "Kurzschluss oder Unterbrechung im Fühler oder in der Leitung"
+        }
+      ],
+      "remedies": [
+        "Fühler überprüfen",
+        "Leitung und Klemmstellen überprüfen",
+        "Fühler tauschen"
+      ],
+      "page": "24"
+    },
+    {
+      "code": "470",
+      "meaning": "Heizkreisplatine CAN B nicht angeschlossen",
+      "causes": [
+        {
+          "text": "Keine Verbindung zur Heizkreisplatine B"
+        }
+      ],
+      "remedies": [
+        "Adresswahlschalter an der Heizkreisplatine B prüfen",
+        "Busverdrahtung, Netzanschluss und Sicherung F1 auf der Heizkreisplatine B überprüfen",
+        "Heizkreisplatine B austauschen"
+      ],
+      "page": "24"
+    },
+    {
+      "code": "471",
+      "meaning": "Fühler Vorlauftemperatur HKB Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss Fühler oder Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 006 und Nr. 008"
+      ],
+      "page": "24"
+    },
+    {
+      "code": "472",
+      "meaning": "Fühler Vorlauftemperatur HKB Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 005 und Nr. 007"
+      ],
+      "page": "24"
+    },
+    {
+      "code": "473",
+      "meaning": "Fühler Boiler B Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss Fühler oder Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 006 und Nr. 008"
+      ],
+      "page": "24"
+    },
+    {
+      "code": "474",
+      "meaning": "Fühler Boiler B Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 005 und Nr. 007"
+      ],
+      "page": "24"
+    },
+    {
+      "code": "480",
+      "meaning": "Puffertemperatur für Warmwasser 1 unterschritten",
+      "causes": [
+        {
+          "text": "Puffertemperatur liegt unter der eingestellten Solltemperatur"
+        }
+      ],
+      "remedies": [
+        "Einheizen oder Nachlegen",
+        "Infomeldung kann mit Installateur-Parameter C49 deaktiviert werden"
+      ],
+      "page": "24"
+    },
+    {
+      "code": "481",
+      "meaning": "Puffertemperatur für Warmwasser 2 unterschritten",
+      "causes": [
+        {
+          "text": "Puffertemperatur liegt unter der eingestellten Solltemperatur"
+        }
+      ],
+      "remedies": [
+        "Einheizen oder Nachlegen",
+        "Infomeldung kann mit Installateur-Parameter C49 deaktiviert werden"
+      ],
+      "page": "24"
+    },
+    {
+      "code": "482",
+      "meaning": "Puffertemperatur für Warmwasser 3 unterschritten",
+      "causes": [
+        {
+          "text": "Puffertemperatur liegt unter der eingestellten Solltemperatur"
+        }
+      ],
+      "remedies": [
+        "Einheizen oder Nachlegen",
+        "Infomeldung kann mit Installateur-Parameter C49 deaktiviert werden"
+      ],
+      "page": "24"
+    },
+    {
+      "code": "483",
+      "meaning": "Puffertemperatur für Warmwasser 4 unterschritten",
+      "causes": [
+        {
+          "text": "Puffertemperatur liegt unter der eingestellten Solltemperatur"
+        }
+      ],
+      "remedies": [
+        "Einheizen oder Nachlegen",
+        "Infomeldung kann mit Installateur-Parameter C49 deaktiviert werden"
+      ],
+      "page": "24"
+    },
+    {
+      "code": "488",
+      "meaning": "Fühler Vorlauf FWS Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss Fühler oder Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 006 und Nr. 008"
+      ],
+      "page": "25"
+    },
+    {
+      "code": "489",
+      "meaning": "Fühler Vorlauf FWS Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 005 und Nr. 007"
+      ],
+      "page": "25"
+    },
+    {
+      "code": "490",
+      "meaning": "Frischwasserstation 1 Temperaturfühler Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 005 und Nr. 007"
+      ],
+      "page": "25"
+    },
+    {
+      "code": "492",
+      "meaning": "Frischwasserstation 1 Temperaturfühler Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss Fühler oder Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 006 und Nr. 008"
+      ],
+      "page": "25"
+    },
+    {
+      "code": "493",
+      "meaning": "Frischwasserstation 2 Temperaturfühler Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 005 und Nr. 007"
+      ],
+      "page": "25"
+    },
+    {
+      "code": "494",
+      "meaning": "Frischwasserstation 2 Temperaturfühler Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss Fühler oder Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 006 und Nr. 008"
+      ],
+      "page": "25"
+    },
+    {
+      "code": "495",
+      "meaning": "Frischwasserstation 3 Temperaturfühler Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 005 und Nr. 007"
+      ],
+      "page": "25"
+    },
+    {
+      "code": "496",
+      "meaning": "Frischwasserstation 3 Temperaturfühler Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss Fühler oder Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 006 und Nr. 008"
+      ],
+      "page": "25"
+    },
+    {
+      "code": "497",
+      "meaning": "Frischwasserstation 4 Temperaturfühler Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler nicht angeschlossen oder Fühler-Unterbrechung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 005 und Nr. 007"
+      ],
+      "page": "25"
+    },
+    {
+      "code": "498",
+      "meaning": "Frischwasserstation 4 Temperaturfühler Kurzschluss",
+      "causes": [
+        {
+          "text": "Kurzschluss Fühler oder Leitung"
+        }
+      ],
+      "remedies": [
+        "Siehe Störung Nr. 006 und Nr. 008"
+      ],
+      "page": "25"
+    },
+    {
+      "code": "499",
+      "meaning": "Zweitkessel schließt den Zündvorgang noch ab",
+      "causes": [
+        {
+          "text": "Stückholzkessel wird nachgelegt & RGT im gemeinsamen Kamin wird durch Fremdwärmekessel in Zündung oder Kombikessel in Zustände 4–6 erhitzt"
+        }
+      ],
+      "remedies": [
+        "Tür des Stückholzkessels schließen, warten bis die Temperatur im Kamin abkühlt"
+      ],
+      "page": "25"
+    },
+    {
+      "code": "500–881",
+      "meaning": "Pellets Kombikessel Info und Störungen",
+      "causes": [
+        {
+          "text": "Info oder Störung am Pelletskessel"
+        }
+      ],
+      "remedies": [
+        "Siehe Anleitung des Kombikessels"
+      ],
+      "page": "25"
+    },
+    {
+      "code": "900",
+      "meaning": "Fehler in Parametern Werkseinstellungen wurden geladen",
+      "causes": [
+        {
+          "text": "Es wurden im Arbeits- und Sicherungsparametersatz CRC-Fehler festgestellt"
+        }
+      ],
+      "remedies": [
+        "Keine Maßnahmen erforderlich",
+        "Tritt diese Meldung sehr häufig"
+      ],
+      "page": "25"
+    },
+    {
+      "code": "902",
+      "meaning": "Fehlerspeicher wurde initialisiert",
+      "causes": [
+        {
+          "text": "Meldung wird nach einer Initialisierung des Fehlerspeichers eingetragen"
+        }
+      ],
+      "remedies": [
+        "Auf, den Elektriker verständigen (viele Stromausfälle, schlechte Klemmstelle der Netzzuleitung, Verbindung zwischen Bedieneinheit und Hauptplatine sowie sämtliche Kabelverbindungen"
+      ],
+      "page": "25"
+    },
+    {
+      "code": "903",
+      "meaning": "Neustart (Power ON)",
+      "causes": [
+        {
+          "text": "Meldung wird immer beim Starten der Steuerung eingetragen"
+        }
+      ],
+      "remedies": [
+        "Überprüfen)"
+      ],
+      "page": "25"
+    },
+    {
+      "code": "910",
+      "meaning": "Schreiben auf Dongle fehlgeschlagen",
+      "causes": [
+        {
+          "text": "Dongle defekt"
+        }
+      ],
+      "remedies": [
+        "Kundendienst kontaktieren"
+      ],
+      "page": "25"
+    },
+    {
+      "code": "1000",
+      "meaning": "Parameterupgrade wurde durchgeführt",
+      "causes": [
+        {
+          "text": "Einmalige Meldung wenn die Version"
+        }
+      ],
+      "remedies": [
+        "Aktualisiert wurde"
+      ],
+      "page": "25"
+    },
+    {
+      "code": "6329",
+      "meaning": "Externe Störung",
+      "causes": [
+        {
+          "text": "Externes Gerät meldet eine Störung"
+        }
+      ],
+      "remedies": [
+        "Externes Gerät überprüfen"
+      ],
+      "page": "25"
+    },
+    {
+      "code": "6330",
+      "meaning": "Externe Info",
+      "causes": [
+        {
+          "text": "Externes Gerät meldet eine Information"
+        }
+      ],
+      "remedies": [
+        "Externes Gerät überprüfen"
+      ],
+      "page": "25"
+    },
+    {
+      "code": "7030–7037",
+      "meaning": "HK A/B, 1-6 Mischer und Pumpen auf richtige Funktion überprüfen oder Heizkreis abgesperrt",
+      "causes": [
+        {
+          "text": "Rücklauf-Solltemperatur wird nicht erreicht"
+        },
+        {
+          "text": "Heizkreis abgesperrt"
+        },
+        {
+          "text": "Mischer oder Pumpe defekt"
+        }
+      ],
+      "remedies": [
+        "Mischer und Pumpen auf richtige Funktion überprüfen",
+        "Heizkreis öffnen"
+      ],
+      "page": "25"
+    },
+    {
+      "code": "7040–7047",
+      "meaning": "HK A/B, 1-6 Mischer auf richtige Funktion überprüfen oder Heizkreis abgesperrt",
+      "causes": [
+        {
+          "text": "Rücklauf-Solltemperatur wird nicht erreicht"
+        },
+        {
+          "text": "Heizkreis abgesperrt"
+        },
+        {
+          "text": "Mischer defekt"
+        }
+      ],
+      "remedies": [
+        "Mischer auf richtige Funktion überprüfen",
+        "Heizkreis öffnen"
+      ],
+      "page": "25"
+    },
+    {
+      "code": "7050–7057",
+      "meaning": "Übertemperatur HK A/B, 1-6 Mischer und Fühler überprüfen",
+      "causes": [
+        {
+          "text": "Mischer defekt"
+        },
+        {
+          "text": "Mischer falsch angeschlossen"
+        }
+      ],
+      "remedies": [
+        "Mischeranschluss überprüfen"
+      ],
+      "page": "25"
+    },
+    {
+      "code": "7100–7104",
+      "meaning": "Max. Boilerladezeit überschritten, Boilerladung träge! Fühlerposition prüfen, Durchfluss prüfen, Heizungsbauer kontaktieren",
+      "causes": [
+        {
+          "text": "Pumpenlaufzeit falsch bzw. zu kurz eingestellt"
+        },
+        {
+          "text": "Hydraulikproblem"
+        }
+      ],
+      "remedies": [
+        "Fühlerposition prüfen",
+        "Durchfluss prüfen",
+        "Heizungsbauer kontaktieren",
+        "Pumpenlaufzeit verlängern bzw. deaktivieren (Installateur-Parameter B9b, B19b, B29b, B39b, B49b)"
+      ],
+      "page": "25"
+    },
+    {
+      "code": "7109",
+      "meaning": "Boiler erreicht Puffertemperatur nicht, Fühlerposition überprüfen",
+      "causes": [
+        {
+          "text": "Fühler nicht korrekt montiert"
+        },
+        {
+          "text": "Hydraulisches Problem"
+        }
+      ],
+      "remedies": [
+        "Pufferfühler überprüfen",
+        "Fühlerposition mit dem Hydraulikschema vergleichen und richtig montieren",
+        "Installateur verständigen",
+        "Service verständigen"
+      ],
+      "page": "25"
+    }
+  ]
+}

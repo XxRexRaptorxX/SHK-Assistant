@@ -1,0 +1,538 @@
+{
+  "id": "error-codes.oekofen-greenfox",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "ÖkoFEN Übersicht der Warn- und Störungsmeldungen PELLETRONIC Touch (PE781DE, gültig ab 10/2026), S. 34–37",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "ÖkoFEN",
+  "deviceType": "Wärmepumpe",
+  "series": [
+    "GreenFOX Wärmepumpe mit Pelletronic Touch"
+  ],
+  "controller": "Pelletronic Touch, Codes der Wärmepumpe",
+  "validity": "Übersicht der Warn- und Störungsmeldungen PE781DE, gültig ab 10/2026, auf die die ÖkoFEN-Betriebsanleitungen per QR-Code verweisen. Die Datei stammt von download.oekofen.info.",
+  "documents": [
+    {
+      "title": "Übersicht der Warn- und Störungsmeldungen PELLETRONIC Touch",
+      "number": "PE781DE",
+      "edition": "gültig ab 10/2026",
+      "url": "https://download.oekofen.info/manuals//Energiemanagement/Fachmann/Deutsch/PL_BA_DE_Touch_St%C3%B6rungsmeldungen_aktuell.pdf",
+      "pages": "34–37"
+    }
+  ],
+  "codes": [
+    {
+      "code": "44",
+      "meaning": "Kommunikationsfehler",
+      "behavior": "Auswirkung: Funktionseinheiten, die auf dem Modul betrieben werden, sind nicht funktionsfähig",
+      "causes": [
+        {
+          "text": "Die Kommunikation zu einem IO-Modul ist abgebrochen"
+        }
+      ],
+      "remedies": [
+        "Stromversorgung und Verkabelung des betroffenen IO-Moduls prüfen"
+      ],
+      "page": "34"
+    },
+    {
+      "code": "1000",
+      "meaning": "Wärmepumpe deaktiviert",
+      "behavior": "Auswirkung: Die Wärmepumpe ist nicht aktiv",
+      "causes": [
+        {
+          "text": "Im Hochlauf wurde eine fehlerhafte Parametrierung festgestellt"
+        }
+      ],
+      "remedies": [
+        "Parametrierung überprüfen und Firmwareeinstellungen laden, Anlage neu starten"
+      ],
+      "page": "34"
+    },
+    {
+      "code": "1001",
+      "meaning": "Frostschutz aktiv",
+      "behavior": "Auswirkung: Die Wärmepumpe wird aktiviert",
+      "causes": [
+        {
+          "text": "Die Frostschutzüberwachung hat ein Unterschreiten einer Wassertemperatur unter die Frostschutzgrenze festgestellt"
+        }
+      ],
+      "remedies": [],
+      "page": "34"
+    },
+    {
+      "code": "1002",
+      "meaning": "Frostschutzalarm",
+      "behavior": "Auswirkung: Die Wärmepumpe wird ausgeschaltet, um Frostschäden zu vermeiden",
+      "causes": [
+        {
+          "text": "Die Wassertemperatur im Wärmetauscher ist unter die Frostschutzgrenze gefallen"
+        }
+      ],
+      "remedies": [
+        "Frostschutzgrenze prüfen und Frostschutzüberwachung überprüfen"
+      ],
+      "page": "34"
+    },
+    {
+      "code": "1003",
+      "meaning": "Temperaturfühler Kompressor Eingang",
+      "causes": [
+        {
+          "text": "Der Temperaturfühler"
+        }
+      ],
+      "remedies": [
+        "Verkabelung überprü-"
+      ],
+      "page": "34"
+    },
+    {
+      "code": "1004",
+      "meaning": "Temperaturfühler Kompressor Ausgang",
+      "causes": [
+        {
+          "text": "Ist fehlerhaft"
+        }
+      ],
+      "remedies": [
+        "Fen"
+      ],
+      "page": "34"
+    },
+    {
+      "code": "1005",
+      "meaning": "Maximale Temperatur am Kompressor Ausgang überschritten",
+      "causes": [
+        {
+          "text": "Die Temperatur am Kompressor Ausgang ist zu hoch"
+        }
+      ],
+      "remedies": [
+        "Bei häufigem Auftreten dieser Störung Service kontaktieren"
+      ],
+      "page": "34"
+    },
+    {
+      "code": "1006",
+      "meaning": "Temperaturfühler Quelle Eingang",
+      "behavior": "Auswirkung: Die Wärmepumpe wird ausgeschaltet",
+      "causes": [],
+      "remedies": [],
+      "page": "34"
+    },
+    {
+      "code": "1007",
+      "meaning": "Temperaturfühler Quelle Ausgang",
+      "causes": [
+        {
+          "text": "Der Temperaturfühler"
+        }
+      ],
+      "remedies": [
+        "Verkabelung überprü-"
+      ],
+      "page": "34"
+    },
+    {
+      "code": "1008",
+      "meaning": "Temperaturfühler Vorlauf",
+      "causes": [
+        {
+          "text": "Ist fehlerhaft"
+        }
+      ],
+      "remedies": [
+        "Fen"
+      ],
+      "page": "34"
+    },
+    {
+      "code": "1009",
+      "meaning": "Temperaturfühler Rücklauf",
+      "causes": [],
+      "remedies": [],
+      "page": "34"
+    },
+    {
+      "code": "1010",
+      "meaning": "Hochdruckschalter ausgelöst",
+      "causes": [
+        {
+          "text": "Der Hochdruckschalter hat ausgelöst, weil der Druck im Kältekreislauf zu hoch ist"
+        }
+      ],
+      "remedies": [
+        "Bei häufigem Auftre-"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "1011",
+      "meaning": "Niederdruckschalter ausgelöst",
+      "causes": [
+        {
+          "text": "Der Niederdruckschalter hat ausgelöst, weil der Druck im Kältekreislauf zu niedrig ist"
+        }
+      ],
+      "remedies": [
+        "Ten dieser Störung Service kontaktieren"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "1012",
+      "meaning": "Drucksensor Hochdruck fehlerhaft",
+      "causes": [
+        {
+          "text": "Der Drucksensor Hochdruck liefert falsche Messwerte"
+        }
+      ],
+      "remedies": [
+        "Drucksensor Hochdruck und dessen Verkabelung prüfen"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "1013",
+      "meaning": "Hochdruckstörung",
+      "behavior": "Auswirkung: Die Wärmepumpe wird ausgeschaltet",
+      "causes": [
+        {
+          "text": "Die maximale Druckgrenze wurde überschritten"
+        }
+      ],
+      "remedies": [
+        "Bei häufigem Auftreten dieser Störung Service kontaktieren"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "1014",
+      "meaning": "Drucksensor Niederdruck fehlerhaft",
+      "causes": [
+        {
+          "text": "Der Drucksensor Niederdruck liefert falsche Messwerte"
+        }
+      ],
+      "remedies": [
+        "Drucksensor Niederdruck und dessen Verkabelung prüfen"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "1015",
+      "meaning": "Minimale Druckgrenze unterschritten",
+      "causes": [
+        {
+          "text": "Der Niederdrucksensor hat die minimale Druckgrenze unterschritten"
+        }
+      ],
+      "remedies": [
+        "Bei häufigem Auftreten dieser Störung Service kontaktieren"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "1016",
+      "meaning": "Max. Temperatur Vorlauf",
+      "causes": [
+        {
+          "text": "Maximale Vorlauftemperatur überschritten"
+        }
+      ],
+      "remedies": [
+        "Die Wärmepumpe kann erst wieder aktiviert werden, wenn die Rücklauftemperatur die Wiedereinschalthysterese unterschritten hat"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "1017",
+      "meaning": "Sensorüberwachung",
+      "causes": [
+        {
+          "text": "Mehrere Sensorfehler sind im Überwachungszeitraum aufgetreten"
+        }
+      ],
+      "remedies": [
+        "Alle Sensoren und deren Verkabelungen prüfen",
+        "Bei häufigem"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "1019",
+      "meaning": "Kältekreisüberwachung",
+      "behavior": "Auswirkung: Die Wärmepumpe wird bis zur Fehlerquittierung nicht aktiv",
+      "causes": [
+        {
+          "text": "Mehrere Fehler in der Kältekreisüberwachung sind im Überwachungszeitraum aufgetreten"
+        }
+      ],
+      "remedies": [
+        "Auftreten dieser Störung Service kontaktieren"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "1020",
+      "meaning": "Überwachung Heizungsseite",
+      "causes": [
+        {
+          "text": "Mehrmaliges Auftreten von Fehlern auf der Heizungsseite. Z.B. Durchflussstörungen"
+        }
+      ],
+      "remedies": [
+        "Heizungsseite auf Störungen prüfen/ entlüften",
+        "Pumpe und Umschaltventil mittels Ausgangstest prüfen"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "1023",
+      "meaning": "Min. Rücklauftemp. unterschritten",
+      "causes": [
+        {
+          "text": "Minimale Rücklauftemperatur unterschritten"
+        }
+      ],
+      "remedies": [
+        "Die Wärmepumpe kann erst wieder aktiviert werden, wenn die Temperatur über den parametrierten Wert steigt",
+        "System gegebenenfalls mit E-Heizstab aufwärmen"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "1025",
+      "meaning": "Kompressor nicht freigegeben",
+      "behavior": "Auswirkung: Die Wärmepumpe wird ausgeschaltet",
+      "causes": [
+        {
+          "text": "Der Kompressor ist nicht freigegeben, um zu laufen"
+        }
+      ],
+      "remedies": [
+        "Steuerung des Kompressors prüfen"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "1028",
+      "meaning": "Extern gesperrt",
+      "causes": [
+        {
+          "text": "Die Wärmepumpe ist extern gesperrt, z. B. durch den Netzbetreiber"
+        }
+      ],
+      "remedies": [
+        "Dauer der Unterbrechung durch den Netzbetreiber abwarten"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "1029",
+      "meaning": "Frequenzumrichter fehlerhaft",
+      "causes": [
+        {
+          "text": "Der Frequenzumrichter hat einen Fehler"
+        }
+      ],
+      "remedies": [
+        "Frequenzumrichter und dessen Verkabelung prüfen"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "1030",
+      "meaning": "Abtaustörung",
+      "behavior": "Auswirkung: Der Verdampfer wurde nicht genügend erhitzt um den Abtauvorgang zu beenden",
+      "causes": [
+        {
+          "text": "Die maximale Abtauzeit ist abgelaufen"
+        }
+      ],
+      "remedies": [
+        "Bei häufigem Auftreten dieser Störung Service kontaktieren",
+        "Verdampfer kontrollieren"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "1031",
+      "meaning": "Abtauzeit",
+      "behavior": "Auswirkung: Die Wärmepumpe wird ausgeschaltet",
+      "causes": [
+        {
+          "text": "Die Zeit um das Abtauen zu beenden ist mehrmals abgelaufen"
+        }
+      ],
+      "remedies": [
+        "Die Wärmepumpe muss überprüft werden"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "1032",
+      "meaning": "Überhitzungsreg",
+      "behavior": "Auswirkung: Das Expansionsventil bleibt bis zur Fehlerbehebung geschlossen",
+      "causes": [
+        {
+          "text": "Überhitzungsregelung ist im Fehlerzustand"
+        }
+      ],
+      "remedies": [
+        "Die Sensoren bzw. deren Verkabelungen müssen überprüft werden",
+        "Parametrierung des Überhitzungsreglers prüfen"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "1037",
+      "meaning": "Durchflussüberwachung Heizungsseite",
+      "causes": [
+        {
+          "text": "Der Durchfluss auf der Heizungsseite ist zu gering"
+        }
+      ],
+      "remedies": [
+        "Heizungsseite auf Störungen prüfen/ entlüften"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "1043",
+      "meaning": "Niederdruck",
+      "behavior": "Auswirkung: Die Wärmepumpe wird ausgeschaltet",
+      "causes": [
+        {
+          "text": "Minimale Druckgrenze unterschritten"
+        }
+      ],
+      "remedies": [
+        "Die Wärmepumpe kann erst wieder aktiviert werden, wenn der Druck über den parametrierten Wert steigt"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "1044",
+      "meaning": "Hochdruck",
+      "causes": [
+        {
+          "text": "Maximale Druckgrenze überschritten"
+        }
+      ],
+      "remedies": [
+        "Die Wärmepumpe kann erst wieder aktiviert werden, wenn der Druck unter den parametrierten Wert fällt"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "1047",
+      "meaning": "Min. Heizspreizung",
+      "behavior": "Auswirkung: Die Wärmepumpe liefert keine Energie",
+      "causes": [
+        {
+          "text": "Spreizung auf der Heizungsseite lange Zeit nach Kompressorstart unterhalb der Limitierung"
+        }
+      ],
+      "remedies": [
+        "Sensoren und Aktoren prüfen, Durchfluss auf der Heizungsseite prüfen"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "1048",
+      "meaning": "Min. Druckdifferenz",
+      "causes": [
+        {
+          "text": "Druckdifferenz zwischen Hoch- und Niederdruck lange Zeit nach Kompressorstart unterhalb der Limitierung"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "1049",
+      "meaning": "Min. Heißgasdifferenz",
+      "behavior": "Auswirkung: Kältekreis hat einen Fehler",
+      "causes": [
+        {
+          "text": "Differenz zwischen Heißgas- und Kondensationstemperatur lange Zeit nach Kompressorstart unterhalb der Limitierung"
+        }
+      ],
+      "remedies": [
+        "Sensoren und Kompressor prüfen, Kältekreis prüfen"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "1050",
+      "meaning": "Max. Heißgasdifferenz",
+      "causes": [
+        {
+          "text": "Differenz zwischen Heißgas- und Kondensationstemperatur lange Zeit nach Kompressorstart oberhalb der Limitierung"
+        }
+      ],
+      "remedies": [],
+      "page": "37"
+    },
+    {
+      "code": "1052",
+      "meaning": "Wärmemengenzähler",
+      "behavior": "Auswirkung: Wärmemengenzählung deaktiviert",
+      "causes": [
+        {
+          "text": "Temperaturfühler oder Analogeingang bzw. Zählereingang defekt"
+        }
+      ],
+      "remedies": [
+        "Verkabelung und Sensoren prüfen"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "1097",
+      "meaning": "Kompressor-Timeout",
+      "behavior": "Auswirkung: Die Wärmepumpe wird ausgeschaltet",
+      "causes": [
+        {
+          "text": "Der Kompressor hat nicht gestartet"
+        }
+      ],
+      "remedies": [
+        "Kompressor und den Inverter prüfen"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "1708",
+      "meaning": "Kommunikationsfehler",
+      "behavior": "Auswirkung: Funktionseinheiten, die auf dem Modul",
+      "causes": [
+        {
+          "text": "Die Kommunikation zu einem IO-Modul ist abgebrochen"
+        }
+      ],
+      "remedies": [
+        "Stromversorgung und Verkabelung des betroffenen IO-Moduls prüfen"
+      ],
+      "page": "37"
+    },
+    {
+      "code": "1709",
+      "meaning": "Umrichter fehlerhaft",
+      "behavior": "Auswirkung: Betrieben werden, sind nicht funktionsfähig",
+      "causes": [
+        {
+          "text": "Der Umrichter hat eine Störung"
+        }
+      ],
+      "remedies": [
+        "Verkabelung, Stromversorgung, Busverbindung des betroffenen IO-Moduls prüfen"
+      ],
+      "page": "37"
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "id": "error-codes.guntamatic-biocom",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Bedienungsanleitung Pelletfeuerung BIOCOM (DE-B30-007-V16-1024), Kap. 10 Störmeldungen, S. 44",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Guntamatic",
+  "deviceType": "Pelletskessel",
+  "series": [
+    "BIOCOM"
+  ],
+  "controller": "Kesselregelung mit Display, Störmeldung mit Code (F..) und Meldungstext",
+  "validity": "Bedienungsanleitung DE-B30-007-V16-1024, Kap. 10 Störmeldungen. Die Tabelle nennt Kategorie, Auslöser, Quittierung und Ursachen, Abhilfen stehen im Kap. 11 Störungsbeseitigung (nach Symptom, ohne Codes). Die Störmeldungen der einzelnen Guntamatic-Anlagen unterscheiden sich, deshalb je Anleitung ein eigener Satz. Die Datei stammt von guntamatic.com.",
+  "documents": [
+    {
+      "title": "Bedienungsanleitung Pelletfeuerung BIOCOM",
+      "number": "DE-B30-007-V16-1024",
+      "edition": "1024",
+      "url": "https://guntamatic.com/fileadmin/PDF_Produkte/Bedienungsanleitungen/Biocom/BA_BC_DE-B30-007-V16-1024.pdf",
+      "pages": "44"
+    }
+  ],
+  "codes": [
+    {
+      "code": "F01",
+      "meaning": "Brennertür oder Aschelade offen",
+      "behavior": "Hinweis. Auslöser: Eingang TKS1 offen. Quittieren: Automatisch",
+      "causes": [
+        {
+          "text": "Türkontaktschalter defekt"
+        },
+        {
+          "text": "Brennkammertür offen"
+        },
+        {
+          "text": "Aschelade offen"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F03",
+      "meaning": "Verbrennungsstörung Brennstoff, Rost, Luftschieber Kontrolle",
+      "behavior": "Störung. Auslöser: CO2 Kontrolle in Regelung CO2 ist nach „t nachzünd“ und „t sich min“ kleiner „CO2 sich“. Quittieren: Über Taste Quit",
+      "causes": [
+        {
+          "text": "Kein Brennstoff"
+        },
+        {
+          "text": "Lufteinstellung falsch"
+        },
+        {
+          "text": "Kaminzug falsch"
+        },
+        {
+          "text": "Lambdasonde defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F04",
+      "meaning": "Kesseltemperatur zu hoch! Kaminzug und Kesselfühler prüfen!",
+      "behavior": "Störung. Auslöser: Kesseltemperatur zu hoch. Quittieren: Über Taste Quit",
+      "causes": [
+        {
+          "text": "Kesselfunktionen nicht OK"
+        },
+        {
+          "text": "Pumpenfunktionen nicht OK"
+        },
+        {
+          "text": "Kesselfühler defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F05",
+      "meaning": "Verbrennungsstörung Brennstoff, Rost, Luftschieber Kontrolle",
+      "behavior": "Störung. Auslöser: Rauchgasfühler > in \"Regelung\" > nach Zeit Param. \"X25\" > RGT ist + ½ KT ist kleiner Param. \"RGTk\" zw.30–100%. Quittieren: Über Taste Quit",
+      "causes": [
+        {
+          "text": "Kein Brennstoff"
+        },
+        {
+          "text": "Falsche Lufteinstellung"
+        },
+        {
+          "text": "Kaminzug falsch"
+        },
+        {
+          "text": "Rauchgasfühler defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F06",
+      "meaning": "Brennraum Überfüllung Feuerzunge Kontrolle Aschelade Kontrolle",
+      "behavior": "Störung. Auslöser: Feuerzunge länger als Parameter „T übf“ auf „EIN“. Quittieren: Über Taste Quit",
+      "causes": [
+        {
+          "text": "Aschelade voll"
+        },
+        {
+          "text": "Feuerzunge klemmt"
+        },
+        {
+          "text": "Lambdasonde defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F07",
+      "meaning": "Zündung nicht möglich! Brennstoff kontrollieren",
+      "behavior": "Störung. Auslöser: Im Zeitfenster „t nachzünd“ wenn ab Beginn der Regelung nach 2 Nachzündungen eine weiter Nachzündbedingung vorliegt. Quittieren: Über Taste Quit",
+      "causes": [
+        {
+          "text": "Kein Brennstoff"
+        },
+        {
+          "text": "Zündgebläse defekt"
+        },
+        {
+          "text": "Lufteinstellung falsch"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F08",
+      "meaning": "Füllstandsensor reagiert nicht!",
+      "behavior": "Hinweis. Auslöser: Der Füllstand im Vorratsbehälter wird nach Schneckenlaufzeit „LZ G1 min“ nicht unterschritten. Quittieren: Keine",
+      "causes": [
+        {
+          "text": "Füllstandsensor verstaubt oder defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F09",
+      "meaning": "Brennstofflager kontrollieren!",
+      "behavior": "Hinweis. Auslöser: Füllstand im Lagerraum unterschritten. Quittieren: Automatisch",
+      "causes": [
+        {
+          "text": "Füllstandsensor defekt"
+        },
+        {
+          "text": "Keine Brücke zwischen Anschluss 28 und 30"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F10",
+      "meaning": "BSK öffnet nicht! Fallschachtkontrolle!",
+      "behavior": "Störung. Auslöser: Brandschutzklappe! öffnet nicht in der Zeit „t Klappe“. Quittieren: Über Taste Quit",
+      "causes": [
+        {
+          "text": "Brandschutzklappe defekt"
+        },
+        {
+          "text": "Fallschacht verstopft"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F11",
+      "meaning": "Blockiert!",
+      "behavior": "Störung. Auslöser: Keine Rückmeldung vom Hallsensor A1 in der Zeit „t sich A1“ Reinigungsmotor Hall REI. Quittieren: Über Taste Quit",
+      "causes": [
+        {
+          "text": "WT-Reinigung blockiert"
+        },
+        {
+          "text": "Rost blockiert"
+        },
+        {
+          "text": "Getriebemotor defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F12",
+      "meaning": "Getriebemotor blockiert!",
+      "behavior": "Störung. Auslöser: Keine Rückmeldung vom Hallsensor G1 in der Zeit „t sich“. Quittieren: Über Taste Quit",
+      "causes": [
+        {
+          "text": "Fallschacht überfüllt"
+        },
+        {
+          "text": "Stokerschnecke blockiert"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F13",
+      "meaning": "Austragung überfüllt Fallschacht Kontrolle!",
+      "behavior": "Störung. Auslöser: Überfülldeckel länger als „t sich“ auf „AUS“. Quittieren: Über Taste Quit",
+      "causes": [
+        {
+          "text": "Fallschacht überfüllt"
+        },
+        {
+          "text": "BSK geschlossen"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F15",
+      "meaning": "BSK schließt nicht! Fallschachtkontrolle!",
+      "behavior": "Störung. Auslöser: Brandschutzklappe schließt nicht in der Zeit „t sich“ Öffnungswinkel > 5%. Quittieren: Über Taste Quit",
+      "causes": [
+        {
+          "text": "Fallschacht überfüllt"
+        },
+        {
+          "text": "BSK-Motor defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F16",
+      "meaning": "Achtung Übertemperatur STB gefallen",
+      "behavior": "Störung. Auslöser: STB gefallen. Quittieren: STB drücken über Taste Quit",
+      "causes": [
+        {
+          "text": "Kesselfunktionen nicht OK"
+        },
+        {
+          "text": "Pumpenfunktionen nicht OK"
+        },
+        {
+          "text": "Kesselfühler defekt"
+        },
+        {
+          "text": "Sicherungen überprüfen"
+        },
+        {
+          "text": "STB defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F19",
+      "meaning": "Über den Grenzen! Kontrolle",
+      "behavior": "Hinweis. Auslöser: Param. „O2-Sonde korr.“ bzw. Lambdasondenwert korrigierter Wert über den Grenzen von Param. „mv oben\" bzw. \"mV unten\". Quittieren: Über Taste Quit",
+      "causes": [
+        {
+          "text": "Lambdasonde verschmutzt"
+        },
+        {
+          "text": "Lambdasonde defekt"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F20",
+      "meaning": "Aschetonne offen",
+      "behavior": "Störung. Auslöser: TKS Aschetonne länger als 20 Minuten auf aus. Quittieren: Automatisch",
+      "causes": [
+        {
+          "text": "Aschetonne offen"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F21",
+      "meaning": "Zeitüberschreitung im Lambdastop! Lambdasondentest!",
+      "behavior": "Störung. Auslöser: Dauer Lambdastop größer „t Stopp“. Quittieren: Über Taste Quit",
+      "causes": [
+        {
+          "text": "Lambdasonde defekt"
+        },
+        {
+          "text": "Kaminzug falsch"
+        },
+        {
+          "text": "RGT zu niedrig"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "F22",
+      "meaning": "Füllstand nicht erreicht! kontrollieren",
+      "behavior": "Störung. Auslöser: Der Füllstand wird innerhalb der Zeit „Austrag max“ nicht erreicht Sauganlage. Quittieren: Über Taste Quit",
+      "causes": [
+        {
+          "text": "Kein Brennstoff"
+        },
+        {
+          "text": "Füllstandsensor defekt"
+        },
+        {
+          "text": "Saugleitungen verstopft"
+        },
+        {
+          "text": "Sauganlage undicht"
+        },
+        {
+          "text": "Sauggebläse defekt"
+        },
+        {
+          "text": "Austragmotor blockiert"
+        }
+      ],
+      "remedies": [],
+      "page": "44"
+    }
+  ]
+}

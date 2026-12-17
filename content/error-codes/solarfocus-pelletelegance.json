@@ -1,0 +1,497 @@
+{
+  "id": "error-codes.solarfocus-pelletelegance",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Betriebsanleitung pelletelegance (DR-0030-DE / v9-201610), Kap. Störungsbehebung, S. 35–39",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Solarfocus",
+  "deviceType": "Pelletskessel",
+  "series": [
+    "pelletelegance"
+  ],
+  "controller": "Kesselregelung mit Touch-Display, Meldungsnummer und Meldungstext im Hinweisfenster und Nachrichtenprotokoll",
+  "validity": "Betriebsanleitung pelletelegance, DR-0030-DE v9-201610. Die Liste nennt, ob Anlagenbetreiber (AB) oder Fachpersonal (FP) die Maßnahmen durchführen darf. Erläuterungen stehen in der Anleitung als eigene Abschnitte und sind hier als Maßnahmen übernommen. Die Datei stammt von solarfocus.com bzw. solarfocus.at.",
+  "documents": [
+    {
+      "title": "Betriebsanleitung pelletelegance",
+      "number": "DR-0030-DE",
+      "edition": "v9-201610",
+      "url": "https://www.solarfocus.com/bedienungsanleitungen/pelletelegance_betriebsanleitung.pdf",
+      "pages": "35–39"
+    }
+  ],
+  "codes": [
+    {
+      "code": "1",
+      "meaning": "Fehler im internen Speicher",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Im Speicher der Kesselregelung ist ein Fehler aufgetreten",
+        "Kontrollieren Sie, ob die kunden-/anlagenspezifischen Einstellungen in der Kesselregelung vorhanden sind"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "2",
+      "meaning": "Einschubfühler Kurzschluss",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Der Temperaturfühler der Pellets-Einschubschnecke hat einen Kurzschluss und muss ausgetauscht werden"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "3",
+      "meaning": "Zündung nicht möglich! Kontrollieren Sie den Behälterfüllstandsensor",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Behälterfüllstandsensor Öffnen Sie den Revisionsdeckel am Pellets-Vorratsbehälter",
+        "Kontrolle, ob sich Pellets vor dem Sensor befinden",
+        "Wenn keine Pellets vorhanden sind dann darf die grüne LED nicht leuchten",
+        "Falls doch, den Sensor abwischen",
+        "Wenn keine Änderung, den Sensor tauschen"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "4",
+      "meaning": "Austragungsraum ist möglicherweise leer",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Meldung wird ausgelöst, wenn die Laufzeit der Förderschnecke im Lagerraum überschritten wird und wenn der Füllstandsensor im Pellets-Vorratsbehälter leer meldet",
+        "Kontrollieren Sie den Pellets-Vorrat im Lagerraum"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "5",
+      "meaning": "Abgastemperatur zu gering",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Das Zeitlimit zum Erreichen der errechneten Abgas-Solltemperatur wurde überschritten",
+        "Brennrost, Brennraum und Abgasrohr reinigen"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "6",
+      "meaning": "Abgasfühler Unterbrechung",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Der Abgastemperaturfühler hat einen Defekt und muss ausgetauscht werden"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "7",
+      "meaning": "Abgasfühler zeigt falschen Messwert",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Der Abgastemperaturfühler hat einen Defekt und muss ausgetauscht werden"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "8",
+      "meaning": "Einschubfühler Unterbrechung",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Der Temperaturfühler der Pellets-Einschubschnecke hat eine Unterbrechung und muss ausgetauscht werden"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "9",
+      "meaning": "Abgasfühler Kurzschluss",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Der Abgastemperaturfühler hat einen Defekt und muss ausgetauscht werden"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "10",
+      "meaning": "Werkseinstellungen wurden geladen",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Die kundenspezifischen Einstellungen in der Kesselregelung sind verloren gegangen"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "11",
+      "meaning": "Fehler des Saugzuggebläses",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Meldung wird ausgelöst, wenn der Brenner heizt, aber am Saugzuggebläse (SZG) keine Drehzahl gemessen wird",
+        "Quittieren Sie die Meldung, das SZG wird für eine Minute getestet",
+        "Nach dem Test wird eine OK oder Nicht-OK Meldung ausgegeben"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "12",
+      "meaning": "Saugzuggebläsetest läuft",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Meldung während aktivem SZG Testlauf"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "13",
+      "meaning": "Die Funktionalität des Saugzuggebläses ist nicht gegeben",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "35"
+    },
+    {
+      "code": "14",
+      "meaning": "Maximale Saugzeit erreicht",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Meldung wird ausgelöst, wenn bei der Saugbefüllung des Pellets-Vorratsbehälters eine vorgegebene Zeit überschritten wird",
+        "Ursache / Maßnahme, Der Pellets-Lagerraum wird leer / > Pellets-Vorrat im Lagerraum kontrollieren, Saugturbine, Austragungsmotor oder Füllstandsensor sind defekt / > Meldung quittieren und Kontrolle (Sehen/Hören), ob Saugturbine oder Austragungsmotor in Betrieb gehen., Der Pellets-Schlauch ist verstopft / > Sichtkontrolle des Pellets-Schlauches auf Verstopfung., Revisionsdeckel am Pellets-Vorratsbehälter undicht / > Fachpersonal kontaktieren"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "15",
+      "meaning": "Einschubfühler zeigt falschen Messwert",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Der Temperaturfühler der Pellets-Einschubschnecke hat einen Defekt und muss ausgetauscht werden"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "16",
+      "meaning": "Lambdasonde defekt",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Meldung wird ausgelöst, wenn im Saugzuggebläse-Nachlauf der Restsauerstoffgehalt für die Dauer von 1,5 Stunden über 15,5% gemessen wird"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "17",
+      "meaning": "Kesselfühler defekt",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Meldung wird ausgelöst, wenn am Kesseltemperaturfühler ein Kurzschluss (Anzeige -30,0°C) oder eine Unterbrechung (Anzeige 150,0°C) auftritt",
+        "Der Brenner stoppt, alle Pumpen werden eingeschaltet (um ein Ansteigen der Kesseltemperatur zu verhindern)"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "18",
+      "meaning": "Kesseltemperatur ist zu hoch",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "35"
+    },
+    {
+      "code": "19",
+      "meaning": "Austragungsschnecke ist blockiert",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Der Thermokontakt am Motor der Lagerraum-Förderschnecke hat ausgelöst",
+        "Der Kessel bleibt betriebsbereit",
+        "Ursache:, Der Saugvorgang dauerte zu lange und der Motor überhitzte., Der Motor wurde durch eine Verstopfung blockiert und überhitzte., Elektrischer Kontaktfehler in der Motorzuleitung Maßnahme:, Kessel ausschalten, Motor abkühlen lassen., Sichtkontrolle des Pellets-Schlauches auf Verstopfung, bei Bedarf beheben"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "20",
+      "meaning": "Erster Zündversuch war erfolglos",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Der Kessel bleibt in Betrieb und startet einen zweiten Zündversuch",
+        "Wenn auch der zweite Zündversuch fehlschlägt erscheint die Meldung Nr.40. 21 -Triac-Ausgang Einschub defekt"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "21",
+      "meaning": "Triac-Ausgang Einschub defekt",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "35"
+    },
+    {
+      "code": "22",
+      "meaning": "Triac-Ausgang Raumaustragung defekt",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "35"
+    },
+    {
+      "code": "23",
+      "meaning": "Kommunikation zum Erweiterungsmodul ist unterbrochen",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Die Kommunikation zwischen dem Kessel-Leistungsteil und einem Elektronikmodul ist unterbrochen",
+        "Maßnahme:, Kontrollieren , ob am Elektronikmodul (CAN-Bus) eine Sicherung defekt ist., Kontrollieren, ob Elektronikmodul mit elektrischer Spannung versorgt ist., CAN-Bus-Kabel auf Beschädigungen kontrollieren., Geräteadresse-Drehschalter am Elektronikmodul auf richtige Einstellung kontrollieren"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "24",
+      "meaning": "Sicherheitstemperaturbegrenzer oder Sicherheitskette hat ausgelöst",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Durch eine plötzliche Reduktion der Wärmeabnahme kann die Kesseltemperatur über 90°C ansteigen",
+        "In diesem Fall löst der eingebaute Sicherheitstemperaturbegrenzer (STB) eine Schnellabschaltung des Kessels aus",
+        "Maßnahme:, Warten Sie, bis die Kesseltemperatur unter 70°C gesunken ist., Entfernen Sie die Verschlusskappe am STB und drücken Sie den Knopf bis zum Anschlag., Sollte die Meldung erneut auftreten Fachpersonal verständigen"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "25",
+      "meaning": "Stromausfall wurde festgestellt",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Die Meldung dient zur Information für den Anlagenbetreiber, dass ein Stromausfall vorlag",
+        "Der Kessel ist wieder betriebsbereit"
+      ],
+      "page": "35"
+    },
+    {
+      "code": "26",
+      "meaning": "Netzsicherung defekt",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Die Netzsicherung F3 am elektrischen Leistungsteil des Kessel ist defekt und muss ausgetauscht werden"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "27",
+      "meaning": "Triac-Sicherung defekt",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Die Triac-Sicherung F6 am elektrischen Leistungsteil des Kessel ist defekt und muss ausgetauscht werden"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "30",
+      "meaning": "Einschub ist blockiert",
+      "behavior": "Maßnahmen durch: Anlagenbetreiber",
+      "causes": [],
+      "remedies": [
+        "Blockade an der Pellets-Einschubschnecke",
+        "Mögliche Ursache:, Zu viele Pellets im Füllraum des Kessels, oftmals als Folge von Zündstörungen wegen unsachgemäßer Brennrostauflage > 32 Maßnahme:, Kessel ausschalten, abkühlen lassen",
+        "Brennrost auf Verschmutzung, starke Ablagerungen kontrollieren"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "31",
+      "meaning": "Wärmetauscher sind blockiert",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Die Stromaufnahme der Wärmetauscher-Reinigungsmotoren wird von der Kesselregelung überwacht",
+        "Bei zu hoher Stromaufnahme wird diese Meldung ausgelöst",
+        "Der Kessel bleibt betriebsbereit"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "32",
+      "meaning": "Wärmetauscher sind blockiert",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Die Stromaufnahme der Wärmetauscher-Reinigungsmotoren wird von derer Kesselregelung überwacht",
+        "Bei zu hoher Stromaufnahme wird diese Meldung ausgelöst",
+        "Der Kessel wird ausgeschaltet"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "33",
+      "meaning": "Leitungsunterbrechung zum Einschubmotor",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "35",
+      "meaning": "CAN-Bus Unterbrechung",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Die Kommunikation zwischen dem Bedienteil und dem elektrischen Kessel-Leistungsteil ist unterbrochen",
+        "Ursache:, Bus-Kabel defekt., CAN-Bus Schnittstelle defekt"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "36",
+      "meaning": "Sicherung am Frischwassermodul defekt",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Eine Sicherung im Elektronikmodul des Frischwassermoduls ist defekt und muss ausgetauscht werden. (Meldung nur bei Elektronikmodul mit RS485-Bussystem möglich, nicht bei CAN-Bus)"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "37",
+      "meaning": "Sicherung am Modul defekt",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Eine Sicherung im Elektronikmodul (Solarmodul) ist defekt und muss ausgetauscht werden. (Meldung nur bei Elektronikmodul mit RS485-Bussystem möglich, nicht bei CAN-Bus)"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "38",
+      "meaning": "Inbetriebnahme-Einstellungen wurden geladen",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Bei Inbetriebnahme der Heizungsanlage werden die kundenspezifischen Einstellungen gesichert (durch Fachpersonal)",
+        "Die Meldung wird ausgelöst, wenn dieser gespeicherte Stand in die Regelung rückgeladen wurde"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "39",
+      "meaning": "Solareinstellung Max. Speichertemperatur Unten kann Sicherheitstemperaturbegrenzer auslösen",
+      "behavior": "Maßnahmen durch: Anlagenbetreiber und Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Unten kann Sicherheitstemperaturbegrenzer auslösen Meldung wird ausgelöst, wenn in den Solar-Einstellungen der Regelung der Parameter Maximale Speichertemperatur Unten größer 82°C eingestellt wird",
+        "ACHTUNG: Der Brenner kann bei nächster Anforderung nicht starten. 40, Zündung nicht möglich Diese Meldung wird nach zwei erfolglosen Zündversuchen ausgelöst",
+        "Ursache / Maßnahme:, Pellets-Vorratsbehälter ist leer / > Kontrolle ob Pellets gefördert werden., Der Brennraum oder das Abgasrohr zum Kamin ist voll mit Asche / > Kontrolle, Die Brennraumtür ist nicht vollständig geschlossen / > Kontrolle, Der Brennrost ist mit Asche belegt und sollte gereinigt werden / > Kontrolle., Der Brennrost ist verschlissen, Pellets fallen durch / > Sichtkontrolle in Brennraum/Aschebox., Defekt an der Zündvorrichtung / > Fachpersonal., Eine Förderschnecke ist defekt (Einschub-, Behälterschnecke, Lagerraum-Förderschnecke) / > Fachpersonal kontaktieren"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "40",
+      "meaning": "Zündung nicht möglich",
+      "behavior": "Maßnahmen durch: Anlagenbetreiber und Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "41",
+      "meaning": "SICHERUNG F1 oder F8 defekt",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Sicherungen am elektrischen Leistungsteil des Kessel",
+        "Meldung wird ausgelöst, wenn die 24 Volt Gleichstromversorgung für die Digitalausgänge nicht zur Verfügung steht, mögliche Ursache: Sicherung F1 oder F8 defekt"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "42",
+      "meaning": "Warnung! Pelletsmangel im Lagerraum",
+      "behavior": "Maßnahmen durch: Anlagenbetreiber",
+      "causes": [],
+      "remedies": [
+        "Meldung wird ausgelöst, wenn bei der automatischen Saugsonden-Umschalteinheit nur mehr eine Saugsonde als voll markiert ist"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "43",
+      "meaning": "Fehler Saugsonden-Umschalteinheit",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Die Kommunikation zwischen Kesselregelung und dem Elektronikmodul der Saugsonden-Umschalteinheit (SSUE) funktioniert, aber… Ursache:, Einer der beiden Schalter (Positionsschalter, Nullpunktschalter) in der SSUE ist defekt, bzw. hat Unterbrechung, Kurzschluss., Verkabelungsfehler zwischen SSUE (Motor, Schalter) und Elektronikmodul., Eingang/Ausgang am Elektronikmodul ist defekt., Eine Sicherung am Elektronikmodul ist defekt"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "46",
+      "meaning": "Die Aschenbox ist voll und muss entleert werden",
+      "behavior": "Maßnahmen durch: Anlagenbetreiber",
+      "causes": [],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "47",
+      "meaning": "Hinweis! Wartung, Inspektion",
+      "behavior": "Maßnahmen durch: Anlagenbetreiber",
+      "causes": [],
+      "remedies": [
+        "Kontrollieren Sie die Verkleidungstür und den Deckel der Aschebox auf korrekten Verschluss"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "48",
+      "meaning": "Kesselreinigung empfohlen",
+      "behavior": "Maßnahmen durch: Anlagenbetreiber",
+      "causes": [],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "49",
+      "meaning": "Kesseltür oder Aschenbox ist offen",
+      "behavior": "Maßnahmen durch: Anlagenbetreiber",
+      "causes": [],
+      "remedies": [],
+      "page": "36"
+    },
+    {
+      "code": "50",
+      "meaning": "Die Kesseltür ist offen! Ein Kesselstart Ist nicht möglich!",
+      "behavior": "Maßnahmen durch: Anlagenbetreiber",
+      "causes": [],
+      "remedies": [
+        "Kontrollieren Sie die Verkleidungstür auf korrekten Verschluss"
+      ],
+      "page": "36"
+    },
+    {
+      "code": "51",
+      "meaning": "Batterie im Bedienteil ist leer",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Eine auswechselbare Pufferbatterie (CR2032) sorgt bei ausgeschalteter Versorgungsspannung für Datenerhaltung (Uhrzeit, Einstellungen)"
+      ],
+      "page": "36"
+    }
+  ]
+}
