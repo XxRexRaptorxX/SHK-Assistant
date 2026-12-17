@@ -1,0 +1,355 @@
+{
+  "id": "error-codes.viessmann-vitodens-100-w-b1hc-b1kc",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Montage- und Serviceanleitung für die Fachkraft Vitodens 100-W Typ B1HC, B1KC, 6,5 bis 26,0 kW (5696 491), 11/2015, S. 41–44",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Viessmann",
+  "deviceType": "Gas-Brennwertkessel (Wandgerät)",
+  "series": [
+    "Vitodens 100-W Typ B1HC (Heizgerät), 6,5 bis 26,0 kW",
+    "Vitodens 100-W Typ B1KC (Kombigerät)"
+  ],
+  "controller": "Integrierte Regelung mit Display. Störungscode mit Störungssymbol, blinkt dazu „R“, ist der Brenner verriegelt (Reset: ca. 2 s auf „R“ tippen)",
+  "validity": "Montage- und Serviceanleitung 5696 491, 11/2015. Seitenverweise der Anleitung sind weggelassen. Die Datei stammt von einem Händler-Server (meinhausshop.de), nicht direkt von Viessmann.",
+  "documents": [
+    {
+      "title": "Montage- und Serviceanleitung für die Fachkraft Vitodens 100-W Typ B1HC, B1KC",
+      "number": "5696 491",
+      "edition": "11/2015",
+      "url": "https://www.meinhausshop.de/media/pdf/meinhausshop-vitodens-100-w-mont-de.pdf",
+      "pages": "41–44"
+    }
+  ],
+  "codes": [
+    {
+      "code": "0A",
+      "meaning": "CO-Wächter (falls vorhanden) hat ausgelöst. CO-Konzentration zu hoch bzw. Gasdruckwächter (falls vorhanden) hat ausgelöst. Gasdruck zu niedrig",
+      "behavior": "Brenner blockiert",
+      "causes": [
+        {
+          "text": "CO-Wächter (falls vorhanden) hat ausgelöst. CO-Konzentration zu hoch",
+          "remedy": "Heizungsanlage prüfen. Ursache für CO-Austritt beseitigen"
+        },
+        {
+          "text": "Gasdruckwächter (falls vorhanden) hat ausgelöst. Gasdruck zu niedrig",
+          "remedy": "Gasversorgung prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "42"
+    },
+    {
+      "code": "0C",
+      "meaning": "Netzspannung zu niedrig",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Stromversorgung prüfen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "10",
+      "meaning": "Kurzschluss Außentemperatursensor",
+      "behavior": "Konstantbetrieb",
+      "causes": [],
+      "remedies": [
+        "Außentemperatursensor und Leitung prüfen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "18",
+      "meaning": "Unterbrechung Außentemperatursensor",
+      "behavior": "Konstantbetrieb",
+      "causes": [],
+      "remedies": [
+        "Außentemperatursensor und Leitung prüfen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "30",
+      "meaning": "Kurzschluss Kesseltemperatursensor",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Kesseltemperatursensor prüfen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "38",
+      "meaning": "Unterbrechung Kesseltemperatursensor",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Kesseltemperatursensor prüfen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "50",
+      "meaning": "Kurzschluss Speichertemperatursensor",
+      "behavior": "Keine Warmwasserbereitung",
+      "causes": [],
+      "remedies": [
+        "Sensor prüfen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "51",
+      "meaning": "Kurzschluss Auslauftemperatursensor",
+      "behavior": "Keine Warmwasserbereitung",
+      "causes": [],
+      "remedies": [
+        "Sensor prüfen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "52",
+      "meaning": "Kurzschluss Volumenstromsensor",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse und Leitung prüfen, bei Bedarf Sensor austauschen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "58",
+      "meaning": "Unterbrechung Speichertemperatursensor",
+      "behavior": "Keine Warmwasserbereitung",
+      "causes": [],
+      "remedies": [
+        "Sensor prüfen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "59",
+      "meaning": "Unterbrechung Auslauftemperatursensor",
+      "behavior": "Keine Warmwasserbereitung",
+      "causes": [],
+      "remedies": [
+        "Sensor prüfen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "5A",
+      "meaning": "Unterbrechung Volumenstromsensor",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse und Leitung prüfen, bei Bedarf Sensor austauschen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "A3",
+      "meaning": "Abgastemperatursensor nicht richtig positioniert",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Abgastemperatursensor richtig einbauen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "A9",
+      "meaning": "Kommunikationsfehler Open Therm-Gerät",
+      "behavior": "Regelbetrieb ohne Open Therm-Gerät",
+      "causes": [],
+      "remedies": [
+        "Anschlüsse und Leitung prüfen, bei Bedarf Open Therm-Gerät austauschen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "b0",
+      "meaning": "Kurzschluss Abgastemperatursensor",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Sensor prüfen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "b7",
+      "meaning": "Fehler Feuerungsautomat",
+      "behavior": "Notbetrieb",
+      "causes": [],
+      "remedies": [
+        "Netzschalter ausschalten und wieder einschalten"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "b8",
+      "meaning": "Unterbrechung Abgastemperatursensor",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Sensor prüfen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "E3",
+      "meaning": "Fehler in Sicherheitskette",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Temperaturbegrenzer und Verbindungsleitungen prüfen",
+        "Regelung prüfen, bei Bedarf austauschen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "E5",
+      "meaning": "Interner Fehler",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Ionisationselektrode und Verbindungsleitungen prüfen",
+        "Reset betätigen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "F0",
+      "meaning": "Interner Fehler",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Regelung austauschen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "F1",
+      "meaning": "Max. Abgastemperatur überschritten",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Füllstand der Heizungsanlage prüfen",
+        "Umwälzpumpe prüfen",
+        "Anlage entlüften",
+        "Reset betätigen"
+      ],
+      "page": "42"
+    },
+    {
+      "code": "F2",
+      "meaning": "Temperaturbegrenzer hat ausgelöst",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Füllstand der Heizungsanlage prüfen",
+        "Umwälzpumpe prüfen",
+        "Anlage entlüften",
+        "Temperaturbegrenzer und Verbindungsleitungen prüfen",
+        "Reset betätigen"
+      ],
+      "page": "43"
+    },
+    {
+      "code": "F3",
+      "meaning": "Flammensignal ist beim Brennerstart bereits vorhanden",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Ionisationselektrode und Verbindungsleitung prüfen",
+        "Reset betätigen"
+      ],
+      "page": "43"
+    },
+    {
+      "code": "F4",
+      "meaning": "Flammensignal ist nicht vorhanden",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Zünd-/Ionisationselektrode und Verbindungsleitung prüfen, Gasdruck prüfen, Gaskombiregler prüfen, Zündung, Zündbaustein prüfen, Kondenswasserablauf prüfen",
+        "Reset betätigen"
+      ],
+      "page": "43"
+    },
+    {
+      "code": "F8",
+      "meaning": "Brennstoffventil schließt verspätet",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gaskombiregler prüfen",
+        "Beide Ansteuerwege prüfen",
+        "Reset betätigen"
+      ],
+      "page": "43"
+    },
+    {
+      "code": "F9",
+      "meaning": "Gebläsedrehzahl beim Brennerstart zu niedrig",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gebläse prüfen, Verbindungsleitungen zum Gebläse prüfen, Spannungsversorgung am Gebläse prüfen, Gebläseansteuerung prüfen",
+        "Reset betätigen"
+      ],
+      "page": "43"
+    },
+    {
+      "code": "FA",
+      "meaning": "Gebläsestillstand nicht erreicht",
+      "behavior": "Brenner auf Störung",
+      "causes": [],
+      "remedies": [
+        "Gebläse prüfen, Verbindungsleitungen zum Gebläse prüfen, Gebläseansteuerung prüfen",
+        "Reset betätigen"
+      ],
+      "page": "43"
+    },
+    {
+      "code": "FC",
+      "meaning": "Elektrische Ansteuerung Gebläse (Regelung) defekt",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Verbindungsleitung Gebläse prüfen, falls erforderlich, austauschen oder Regelung austauschen"
+      ],
+      "page": "43"
+    },
+    {
+      "code": "Fd",
+      "meaning": "Fehler Feuerungsautomat",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Zündelektroden und Verbindungsleitungen prüfen",
+        "Prüfen, ob starkes Störfeld (EMV) in der Nähe des Geräts ist",
+        "Reset betätigen",
+        "Falls Störung nicht behoben, Regelung austauschen"
+      ],
+      "page": "43"
+    },
+    {
+      "code": "FF",
+      "meaning": "Fehler Feuerungsautomat",
+      "behavior": "Brenner blockiert",
+      "causes": [],
+      "remedies": [
+        "Zündelektroden und Verbindungsleitungen prüfen",
+        "Prüfen, ob starkes Störfeld (EMV) in der Nähe des Geräts ist",
+        "Reset betätigen",
+        "Falls Störung nicht behoben, Regelung austauschen"
+      ],
+      "page": "43"
+    }
+  ]
+}

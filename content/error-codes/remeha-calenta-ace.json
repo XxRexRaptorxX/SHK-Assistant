@@ -1,0 +1,2276 @@
+{
+  "id": "error-codes.remeha-calenta-ace",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Installations- und Wartungsanleitung Calenta Ace 15DS, 25DS, 28C, 35DS (7688045, v.06, 09.12.2021), Kap. 11.1, Tab. 106 bis 108, S. 133–148",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Remeha",
+  "deviceType": "Gas-Brennwertkessel (wandhängend)",
+  "series": [
+    "Calenta Ace 15DS, 25DS, 35DS",
+    "Calenta Ace 28C"
+  ],
+  "controller": "Regelung CU-GH mit Bedieneinheit. A = Warnung, H = Sperrung, E = Verriegelung",
+  "validity": "Installations- und Wartungsanleitung für Deutschland, 7688045 v.06 vom 09.12.2021, Tab. 106 Warncodes, Tab. 107 Sperrcodes, Tab. 108 Verriegelungscodes. Bei manchen Sperrungen beträgt das Prüfintervall laut Anleitung zehn Minuten, vor dem Zurücksetzen so lange warten. Die Datei stammt von einem Händler-Server (unidomo.de), nicht direkt von Remeha.",
+  "documents": [
+    {
+      "title": "Installations- und Wartungsanleitung Calenta Ace 15DS, 25DS, 28C, 35DS",
+      "number": "7688045 v.06",
+      "edition": "09.12.2021",
+      "url": "https://documents.unidomo.de/de/remeha/ma-calenta-ace-15-35.pdf",
+      "pages": "133–148"
+    }
+  ],
+  "codes": [
+    {
+      "code": "A.00.32",
+      "meaning": "Außentemperaturfühler wurde entfernt oder misst eine Temperatur unter dem zulässigen Bereich",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: TAußen offen. Außentemperaturfühler offen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        },
+        {
+          "text": "Sensor ist nicht vorhanden"
+        }
+      ],
+      "remedies": [],
+      "page": "133"
+    },
+    {
+      "code": "A.00.33",
+      "meaning": "Außentemperaturfühler hat einen Kurzschluss oder misst eine Temperatur über dem zulässigen Bereich",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: TAußen geschlossen. Außentemperaturfühler kurzgeschlossen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "133"
+    },
+    {
+      "code": "A.00.34",
+      "meaning": "Außentemperaturfühler wurde erwartet, aber nicht erkannt",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: TAußen fehlt. Außentemperaturfühler nicht erkannt",
+      "causes": [
+        {
+          "text": "Außentemperaturfühler ist nicht angeschlossen",
+          "remedy": "Den Fühler anschließen"
+        },
+        {
+          "text": "Außentemperaturfühler ist nicht richtig angeschlossen",
+          "remedy": "Den Fühler richtig anschließen"
+        }
+      ],
+      "remedies": [],
+      "page": "133"
+    },
+    {
+      "code": "A.00.42",
+      "meaning": "Wasserdrucksensor wurde erwartet, aber nicht gefunden",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: Wasserdruck fehlt. Wasserdruckfühler nicht erkannt",
+      "causes": [
+        {
+          "text": "Wasserdruckfühler ist nicht angeschlossen",
+          "remedy": "Den Fühler anschließen"
+        },
+        {
+          "text": "Wasserdruckfühler ist nicht richtig angeschlossen",
+          "remedy": "Den Fühler richtig anschließen"
+        }
+      ],
+      "remedies": [],
+      "page": "133"
+    },
+    {
+      "code": "A.01.23",
+      "meaning": "Verbrennung schlecht",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: Schlechte Verbr. Konfigurationsfehler: Erlöschen der Flamme während des Betriebs",
+      "causes": [
+        {
+          "text": "Kein Ionisationsstrom",
+          "remedy": "Gasleitung entlüften. Prüfen, ob der Gasabsperrhahn richtig geöffnet ist. Druck der Gasversorgung überprüfen. Funktion und Einstellung des Gasventileinheits überprüfen. Sicherstellen, dass weder die Luftzuleitung noch die Abgasabfuhrleitung verstopft sind. Sicherstellen, dass die Abgase nicht wieder angesaugt werden"
+        }
+      ],
+      "remedies": [],
+      "page": "133"
+    },
+    {
+      "code": "A.02.06",
+      "meaning": "Wasserdruckwarnung aktiv",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: Wasserdruckwarnung. Wasserdruckwarnung",
+      "causes": [],
+      "remedies": [
+        "Wasserdruck zu niedrig, Wasserdruck prüfen"
+      ],
+      "page": "133"
+    },
+    {
+      "code": "A.02.18",
+      "meaning": "Objektverzeichnis-Fehler",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: OV-Fehler. Konfigurationsfehler",
+      "causes": [],
+      "remedies": [
+        "CN1 und CN2 zurücksetzen Verweis: Das Typschild für die Werte CN1 und CN2"
+      ],
+      "page": "133"
+    },
+    {
+      "code": "A.02.33",
+      "meaning": "Die Kommunikation mit der automatischen Befüllung oben hat die Feedback-Dauer überschritten",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: Komm.-Fehler AB oben. Die maximale Zeit für das automatische Nachfüllen der Anlage wurde überschritten",
+      "causes": [
+        {
+          "text": "Kein oder zu niedriger Wasserdruck in der Versorgungsleitung",
+          "remedy": "Prüfen, ob der Wasserhaupthahn vollständig geöffnet ist"
+        },
+        {
+          "text": "Wasserverlust an Heizkessel oder System",
+          "remedy": "Das System auf Undichtheiten prüfen"
+        },
+        {
+          "text": "Kontrollieren, ob die maximale Zeit für das Nachfüllen für die Anlage geeignet ist",
+          "remedy": "Parameter AP069 prüfen"
+        },
+        {
+          "text": "Prüfen, ob der maximale Wasserdruck für das Nachfüllen dieser Anlage ausreichend ist",
+          "remedy": "Parameter AP070 prüfen. Wichtig: Die Druckdifferenz zwischen dem minimalen (Parameter AP006) und dem maximalen Wasserdruck (Parameter AP070) muss groß genug sein, dass die Zeit zwischen zwei Nachfüllversuchen nicht zu kurz ist"
+        },
+        {
+          "text": "Das Ventil an der automatischen Nachfülleinrichtung ist defekt",
+          "remedy": "Die Einheit ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "134"
+    },
+    {
+      "code": "A.02.34",
+      "meaning": "Mindestintervalldauer für die autom. Abfüllung wurde zwischen zwei Anforderungen nicht erreicht",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: Fehl. Min.Interv. AB. Das System muss von der automatischen Nachfülleinrichtung nach zu kurzer Zeit nachgefüllt werden",
+      "causes": [
+        {
+          "text": "Wasserverlust an Heizkessel oder System",
+          "remedy": "Das System auf Undichtheiten prüfen"
+        }
+      ],
+      "remedies": [
+        "Beim letzten Nachfüllen wurde nur der minimale Wasserdruck erreicht, da der Vorgang vom Benutzer abgebrochen wurde oder der Wasserdruck in der Versorgungsleitung (vorübergehend) zu niedrig war"
+      ],
+      "page": "134"
+    },
+    {
+      "code": "A.02.36",
+      "meaning": "Funktionelles Gerät wurde getrennt",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: Funkt.Gerät getrennt. SCB nicht gefunden",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "SCB defekt",
+          "remedy": "SCB austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "134"
+    },
+    {
+      "code": "A.02.37",
+      "meaning": "Unkritisches Gerät wurde getrennt",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: Unkr. Gerät getrennt. SCB nicht gefunden",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "SCB defekt",
+          "remedy": "SCB austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "134"
+    },
+    {
+      "code": "A.02.45",
+      "meaning": "Volle CAN Verbindungs Matrix",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: Volle CAN Matrix. SCB nicht gefunden",
+      "causes": [],
+      "remedies": [
+        "Automatische Erkennungsfunktion ausführen"
+      ],
+      "page": "134"
+    },
+    {
+      "code": "A.02.46",
+      "meaning": "Volle CAN Geräte Administration",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: Volle CAN Ger. Adm. SCB nicht gefunden",
+      "causes": [],
+      "remedies": [
+        "Automatische Erkennungsfunktion ausführen"
+      ],
+      "page": "134"
+    },
+    {
+      "code": "A.02.48",
+      "meaning": "Funktionsgruppe Konfigurationsfehler",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: Funkt. Gr. Fehler. SCB nicht gefunden",
+      "causes": [],
+      "remedies": [
+        "Automatische Erkennungsfunktion ausführen"
+      ],
+      "page": "134"
+    },
+    {
+      "code": "A.02.49",
+      "meaning": "Int.Fe: Fehlgeschl. Initial. (Knoten)",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: Fehlgeschl. Initial. SCB nicht gefunden",
+      "causes": [],
+      "remedies": [
+        "Automatische Erkennungsfunktion ausführen"
+      ],
+      "page": "134"
+    },
+    {
+      "code": "A.02.55",
+      "meaning": "Ungültige oder fehlende Seriennr",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: Ungült. /fehl. SNR. Wenden Sie sich an Ihren Lieferanten",
+      "causes": [],
+      "remedies": [],
+      "page": "134"
+    },
+    {
+      "code": "A.02.69",
+      "meaning": "Demo-Modus aktiv",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: Demo-Modus aktiv. Wenden Sie sich an Ihren Lieferanten",
+      "causes": [],
+      "remedies": [],
+      "page": "134"
+    },
+    {
+      "code": "A.02.76",
+      "meaning": "Der Speicherplatz für kundenspez. Parameter ist voll. Keine Benutzeränderung mehr möglich",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: Speicher voll. Konfigurationsfehler",
+      "causes": [
+        {
+          "text": "CSU defekt",
+          "remedy": "CSU austauschen"
+        }
+      ],
+      "remedies": [
+        "CN1 und CN2 zurücksetzen",
+        "CU-GH ersetzen"
+      ],
+      "page": "134"
+    },
+    {
+      "code": "A.02.80",
+      "meaning": "Kaskadenregelung fehlt",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: Kaskadenreg. fehlt. Kaskadenregler nicht gefunden",
+      "causes": [],
+      "remedies": [
+        "Kaskadenmaster wiederanschließen",
+        "Automatische Erkennungsfunktion ausführen"
+      ],
+      "page": "135"
+    },
+    {
+      "code": "A.08.02",
+      "meaning": "Die für das Duschen bestimmte Zeit ist abgelaufen",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: Duschzeit abgelaufen. Parameter DP357 auf die gewünschte Duschzeit einstellen",
+      "causes": [],
+      "remedies": [],
+      "page": "135"
+    },
+    {
+      "code": "A.10.33",
+      "meaning": "Oberer Temperaturfühler Trinkwasserspeicher Zone TWW offen",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: ObTWWFühlZoneD offen. Fühler für die Obergrenze der Trinkwarmwassertemperatur offen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        },
+        {
+          "text": "Sensor ist nicht vorhanden"
+        }
+      ],
+      "remedies": [],
+      "page": "135"
+    },
+    {
+      "code": "A.10.34",
+      "meaning": "Oberer Temperaturfühler Trinkwasserspeicher Zone TWW geschlossen",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: ObTWWFühlZoneDgeschl. Fühler für die Obergrenze der Trinkwarmwassertemperatur kurzgeschlossen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "135"
+    },
+    {
+      "code": "A.10.45",
+      "meaning": "Raumtemperaturfühler Zone A fehlt",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: Raumfü. Zone A fehlt. Raumtemperaturfühler nicht erkannt in Zone A",
+      "causes": [
+        {
+          "text": "Der Raumtemperaturfühler ist nicht angeschlossen",
+          "remedy": "Den Fühler anschließen"
+        },
+        {
+          "text": "Der Raumtemperaturfühler ist nicht richtig angeschlossen",
+          "remedy": "Den Fühler richtig anschließen Fühler defekt: Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "135"
+    },
+    {
+      "code": "A.10.46",
+      "meaning": "Raumtemperaturfühler Zone B fehlt",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: Raumfü. Zone B fehlt. Raumtemperaturfühler nicht erkannt in Zone B",
+      "causes": [
+        {
+          "text": "Der Raumtemperaturfühler ist nicht angeschlossen",
+          "remedy": "Den Fühler anschließen"
+        },
+        {
+          "text": "Der Raumtemperaturfühler ist nicht richtig angeschlossen",
+          "remedy": "Den Fühler richtig anschließen Fühler defekt: Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "135"
+    },
+    {
+      "code": "A.10.47",
+      "meaning": "Raumtemperaturfühler Zone C fehlt",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: Raumfü. Zone C fehlt. Raumtemperaturfühler nicht erkannt in Zone C",
+      "causes": [
+        {
+          "text": "Der Raumtemperaturfühler ist nicht angeschlossen",
+          "remedy": "Den Fühler anschließen"
+        },
+        {
+          "text": "Der Raumtemperaturfühler ist nicht richtig angeschlossen",
+          "remedy": "Den Fühler richtig anschließen Fühler defekt: Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "135"
+    },
+    {
+      "code": "A.10.50",
+      "meaning": "Oberer Trinkwasser-Temperaturfühler Zone TWW fehlt",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: T_TWW ob.Zone D fehl. Fühler für die Trinkwarmwassertemperatur in Zone TWW nicht erkannt",
+      "causes": [
+        {
+          "text": "Der Trinkwarmwasser-Temperaturfühler ist nicht angeschlossen",
+          "remedy": "Den Fühler anschließen Der Trinkwarmwasser-Temperaturfühler ist nicht richtig angeschlossen: Den Fühler richtig anschließen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "135"
+    },
+    {
+      "code": "A.10.54",
+      "meaning": "Temperaturfühler Zone TWW fehlt",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: Temp. Zone TWW fehlt. Temperaturfühler nicht erkannt in Zone TWW",
+      "causes": [
+        {
+          "text": "Der Temperaturfühler ist nicht angeschlossen",
+          "remedy": "Den Fühler anschließen"
+        },
+        {
+          "text": "Der Temperaturfühler ist nicht richtig angeschlossen",
+          "remedy": "Den Fühler richtig anschließen Fühler defekt: Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "136"
+    },
+    {
+      "code": "A.10.56",
+      "meaning": "Trinkwasser-Temperaturfühler Zone AUX fehlt",
+      "behavior": "Warnung: Regelung arbeitet weiter, Ursache muss untersucht werden. Anzeigetext: T_TWW Zone AUX fehlt. Fühler für die Trinkwarmwassertemperatur in Zone AUX nicht erkannt",
+      "causes": [
+        {
+          "text": "Der Trinkwarmwasser-Temperaturfühler ist nicht angeschlossen",
+          "remedy": "Den Fühler anschließen Der Trinkwarmwasser-Temperaturfühler ist nicht richtig angeschlossen: Den Fühler richtig anschließen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "136"
+    },
+    {
+      "code": "H.00.70",
+      "meaning": "Kurzschluss Pufferspeicherfühler oder oberhalb des zulässigen Wertebereiches",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: T Puffer. geschloss. Temperaturfühler des Pufferspeichers kurzgeschlossen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "136"
+    },
+    {
+      "code": "H.00.71",
+      "meaning": "Unterbruch oberer Pufferspeicherfühler oder unterhalb des zulässigen Wertebereiches",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: T Puffer. oben offen. Oberer Temperaurfühler Pufferspeicher offen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        },
+        {
+          "text": "Sensor ist nicht vorhanden"
+        }
+      ],
+      "remedies": [],
+      "page": "136"
+    },
+    {
+      "code": "H.00.72",
+      "meaning": "Kurzschluss oberer Pufferspeicherfühler oder oberhalb des zulässigen Wertebereiches",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: T Puffer. ob.geschl. Oberer Temperaturfühler des Pufferspeichers kurzgeschlossen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "136"
+    },
+    {
+      "code": "H.00.74",
+      "meaning": "Pufferspeicherfühler nicht erkannt",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Puffersp.fü. Nv. Temperaturfühler Pufferspeicher nicht erkannt",
+      "causes": [
+        {
+          "text": "Temperaturfühler Pufferspeicher nicht angeschlossen",
+          "remedy": "Den Fühler anschließen"
+        },
+        {
+          "text": "Temperaturfühler Pufferspeicher falsch angeschlossen",
+          "remedy": "Den Fühler richtig anschließen Fühler defekt: Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "136"
+    },
+    {
+      "code": "H.00.75",
+      "meaning": "Oberer Pufferspeicherfühler nicht erkannt",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Ob. Puffersp.fü. nv. Oberer Temperaturfühler Pufferspeicher nicht erkannt",
+      "causes": [
+        {
+          "text": "Oberer Temperaturfühler Pufferspeicher nicht angeschlossen",
+          "remedy": "Den Fühler anschließen"
+        },
+        {
+          "text": "Oberer Temperaturfühler Pufferspeicher falsch angeschlossen",
+          "remedy": "Den Fühler richtig anschließen"
+        }
+      ],
+      "remedies": [],
+      "page": "136"
+    },
+    {
+      "code": "H.00.76",
+      "meaning": "Unterbruch Kaskadenvorlauffühler oder unterhalb des zulässigen Wertebereiches",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: T Kask.vorl. offen. Kaskaden-Vorlauftemperaturfühler offen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        },
+        {
+          "text": "Sensor ist nicht vorhanden"
+        }
+      ],
+      "remedies": [],
+      "page": "137"
+    },
+    {
+      "code": "H.00.77",
+      "meaning": "Kurzschluss Kaskadenvorlauffühler oder oberhalb des zulässigen Wertebereiches",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: T Kask.vorl. geschl. Kaskaden-Vorlauftemperaturfühler kurzgeschlossen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "137"
+    },
+    {
+      "code": "H.00.78",
+      "meaning": "Kaskadenvorlauffühler nicht erkannt",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: T Kask.vorl. fehlt. Kaskaden-Vorlauftemperaturfühler nicht erkannt",
+      "causes": [
+        {
+          "text": "Kaskaden-Vorlauftemperaturfühler nicht angeschlossen",
+          "remedy": "Den Fühler anschließen"
+        },
+        {
+          "text": "Kaskaden-Vorlauftemperaturfühler falsch angeschlossen",
+          "remedy": "Den Fühler richtig anschließen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "137"
+    },
+    {
+      "code": "H.00.79",
+      "meaning": "Schwimmbad-Vorlauftemperaturfühler wurde entfernt o. misst eine Temperatur oberhalb des Messbereichs",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Schw.b. Vorl. offen. Schwimmbad-Vorlauftemperaturfühler offen",
+      "causes": [
+        {
+          "text": "Fühler falsch angebracht",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        },
+        {
+          "text": "Fühler ist nicht vorhanden"
+        }
+      ],
+      "remedies": [],
+      "page": "137"
+    },
+    {
+      "code": "H.01.00",
+      "meaning": "Kommunikationsfehler aufgetreten",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Komm.Fehler. Fehler in der Datenübertragung mit dem Sicherheitskern",
+      "causes": [],
+      "remedies": [
+        "Heizkessel wieder in Betrieb setzen",
+        "CU-GH ersetzen"
+      ],
+      "page": "137"
+    },
+    {
+      "code": "H.01.05",
+      "meaning": "Maximale Differenz zwischen Vorlauftemperatur und Rücklauftemperatur",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Max. Delta TV-TR. Maximaler Temperaturunterschied zwischen Vorlauf und Rücklauf überschritten",
+      "causes": [
+        {
+          "text": "Kein Durchfluss oder unzureichender Durchfluss",
+          "remedy": "Durchfluss überprüfen (Richtung, Pumpe, Ventile) Wasserdruck überprüfen Sauberkeit des Wärmetauschers überprüfen Fühlerfehler: Prüfen, ob die Fühler ordnungsgemäß funktionieren Prüfen, ob der Fühler ordnungsgemäß angebracht wurde"
+        }
+      ],
+      "remedies": [],
+      "page": "137"
+    },
+    {
+      "code": "H.01.06",
+      "meaning": "Maximale Differenz zwischen Wärmetauschertemperatur und Vorlauftemperatur",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Max. Delta. TWT-TV. Maximale Differenz zwischen Wärmetauscher und Vorlauftemperatur überschritten",
+      "causes": [
+        {
+          "text": "Kein Durchfluss oder unzureichender Durchfluss",
+          "remedy": "Zirkulation überprüfen (Richtung, Pumpe, Ventile). Den Wasserdruck überprüfen. Sauberkeitszustand des Wärmetauschers überprüfen. Überprüfen, ob die Anlage entlüftet wurde. Überprüfen, dass die Wasserqualität den Spezifikationen des Anbieters entspricht"
+        },
+        {
+          "text": "Fühlerfehler",
+          "remedy": "Ordnungsgemäße Funktion der Fühler prü fen. Überprüfen, ob der Fühler ordnungsgemäß montiert wurde"
+        }
+      ],
+      "remedies": [],
+      "page": "138"
+    },
+    {
+      "code": "H.01.09",
+      "meaning": "Gasdruckschalter",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Gasdruckschalter. Gasdruck zu gering",
+      "causes": [
+        {
+          "text": "Kein Durchfluss oder unzureichender Durchfluss",
+          "remedy": "Sicherstellen, dass das Gasventil vollständig geöffnet ist Druck der Gasversorgung prüfen Falls ein Gasfilter vorhanden ist: Sicherstellen, dass der Filter sauber ist"
+        },
+        {
+          "text": "Falsche Einstellung des Gasdruckschalters",
+          "remedy": "Sicherstellen, dass der Schalter ordnungsge mäß eingebaut ist Den Schalter ersetzen, falls erforderlich"
+        }
+      ],
+      "remedies": [],
+      "page": "138"
+    },
+    {
+      "code": "H.01.13",
+      "meaning": "Die Wärmetauschertemperatur hat den maximal zulässigen Betriebswert überschritten",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Max. TWärmetauscher. Maximale Temperatur des Wärmetauschers überschritten",
+      "causes": [],
+      "remedies": [
+        "Zirkulation überprüfen (Richtung, Pumpe, Ventile)",
+        "Den Wasserdruck überprüfen",
+        "Ordnungsgemäße Funktion der Fühler prüfen",
+        "Überprüfen, ob der Fühler ordnungsgemäß montiert wurde",
+        "Sauberkeitszustand des Wärmetauschers überprüfen",
+        "Überprüfen, ob die Heizung korrekt entlüftet wurde"
+      ],
+      "page": "138"
+    },
+    {
+      "code": "H.01.15",
+      "meaning": "Die Abgastemperatur hat den maximal zulässigen Betriebswert überschritten",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Max TAbgas. Maximale Abgastemperatur überschritten",
+      "causes": [
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [
+        "Überprüfen Sie die Abgasleitung",
+        "Überprüfen Sie den Wärmetauscher und vergewissern Sie sich, dass die Abgasseite nicht verstopft ist"
+      ],
+      "page": "138"
+    },
+    {
+      "code": "H.01.21",
+      "meaning": "Maximale Steigung des Wärmetauschers während der Trinkwasserladung überschritten (Level 3)",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Max.St.WärmeTa.TWW.L. Die Vorlauftemperatur ist zu schnell angestiegen",
+      "causes": [],
+      "remedies": [
+        "Durchfluss überprüfen (Richtung, Pumpe, Ventile)",
+        "Ordnungsgemäße Funktion der Pumpe prüfen"
+      ],
+      "page": "138"
+    },
+    {
+      "code": "H.02.00",
+      "meaning": "Reset",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Reset. Entstörverfahren aktiv",
+      "causes": [],
+      "remedies": [
+        "Keine Aktion"
+      ],
+      "page": "138"
+    },
+    {
+      "code": "H.02.02",
+      "meaning": "Warten auf Konfigurationsnummer",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Warten auf Konfig-Nr. Konfigurationsfehler oder unbekannte Konfigurationsnummer",
+      "causes": [],
+      "remedies": [
+        "CN1 und CN2 zurücksetzen"
+      ],
+      "page": "138"
+    },
+    {
+      "code": "H.02.03",
+      "meaning": "Fehler in der Konfiguration",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Konf.-Fehler. Konfigurationsfehler oder unbekannte Konfigurationsnummer",
+      "causes": [],
+      "remedies": [
+        "CN1 und CN2 zurücksetzen"
+      ],
+      "page": "138"
+    },
+    {
+      "code": "H.02.04",
+      "meaning": "Parameterfehler",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Parameterfehler. Werkseinstellungen falsch",
+      "causes": [
+        {
+          "text": "Parameter sind nicht korrekt",
+          "remedy": "Heizkessel wieder in Betrieb setzen CN1 und CN2 zurücksetzen Die CU-GH Leiterplatte austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "139"
+    },
+    {
+      "code": "H.02.05",
+      "meaning": "CSU passt nicht zur Regelung",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: CSU Regel Mismatch. Konfigurationsfehler",
+      "causes": [],
+      "remedies": [
+        "CN1 und CN2 zurücksetzen"
+      ],
+      "page": "139"
+    },
+    {
+      "code": "H.02.09",
+      "meaning": "Teilweise Sperre des Gerätes erkannt",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Teilw. Sperre. Sperreingang oder Frostschutz aktiv",
+      "causes": [
+        {
+          "text": "Externe Ursache",
+          "remedy": "Externe Ursache beheben Parametereinstellung falsch: Parameter überprüfen"
+        },
+        {
+          "text": "Mangelhafte Verbindung",
+          "remedy": "Verbindung überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "139"
+    },
+    {
+      "code": "H.02.10",
+      "meaning": "Vollständige Sperre des Gerätes erkannt",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Vollst. Sperre. Sperreingang ist aktiv (ohne Frostschutz)",
+      "causes": [
+        {
+          "text": "Externe Ursache",
+          "remedy": "Externe Ursache beheben Parametereinstellung falsch: Parameter überprüfen"
+        },
+        {
+          "text": "Mangelhafte Verbindung",
+          "remedy": "Verbindung überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "139"
+    },
+    {
+      "code": "H.02.12",
+      "meaning": "Freigabesignaleingang des Steuergeräts von der Geräteumgebung",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Freigabesignal. Wartezeit Freigabesignal abgelaufen",
+      "causes": [
+        {
+          "text": "Externe Ursache",
+          "remedy": "Externe Ursache beheben Parametereinstellung falsch: Parameter überprüfen"
+        },
+        {
+          "text": "Mangelhafte Verbindung",
+          "remedy": "Verbindung überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "139"
+    },
+    {
+      "code": "H.02.15",
+      "meaning": "Externe CSU Unterbrechung",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Ext. CSU Unterbr. Zeitüberschreitung CSU",
+      "causes": [
+        {
+          "text": "Mangelhafte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "CSU defekt",
+          "remedy": "CSU austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "139"
+    },
+    {
+      "code": "H.02.18",
+      "meaning": "Objektverzeichnis-Fehler",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: OV-Fehler",
+      "causes": [],
+      "remedies": [
+        "CN1 und CN2 zurücksetzen Verweis: Das Typschild für die Werte CN1 und CN2"
+      ],
+      "page": "139"
+    },
+    {
+      "code": "H.02.36",
+      "meaning": "Funktionelles Gerät wurde getrennt",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Funkt.Gerät getrennt. Fehler in der Datenübertragung mit der SCB-Leiterplatte",
+      "causes": [
+        {
+          "text": "Mangelhafte Verbindung mit dem DATENBUS",
+          "remedy": "Verkabelung überprüfen"
+        },
+        {
+          "text": "Keine Leiterplatte",
+          "remedy": "Schließen Sie die Leiterplatte erneut an oder rufen Sie sie oder mithilfe der Auto-detect-Funktion aus dem Speicher ab"
+        }
+      ],
+      "remedies": [],
+      "page": "139"
+    },
+    {
+      "code": "H.02.38",
+      "meaning": "Keine Wasserhärte",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Keine Wasserhärte",
+      "causes": [],
+      "remedies": [],
+      "page": "139"
+    },
+    {
+      "code": "H.02.40",
+      "meaning": "Funktion nicht verfügbar",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Funkt. nicht verfügb. Wenden Sie sich an Ihren Lieferanten",
+      "causes": [],
+      "remedies": [],
+      "page": "139"
+    },
+    {
+      "code": "H.02.45",
+      "meaning": "Volle CAN Verbindungs Matrix",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Volle CAN Matrix. SCB nicht gefunden",
+      "causes": [],
+      "remedies": [
+        "Automatische Erkennungsfunktion ausführen"
+      ],
+      "page": "139"
+    },
+    {
+      "code": "H.02.46",
+      "meaning": "Volle CAN Geräte Administration",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Volle CAN Ger. Adm. SCB nicht gefunden",
+      "causes": [],
+      "remedies": [
+        "Automatische Erkennungsfunktion ausführen"
+      ],
+      "page": "139"
+    },
+    {
+      "code": "H.02.62",
+      "meaning": "Die Zone B unterstützt nicht die ausgewählte Funktion",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Zo.A n.unterst.Funkt. Die Funktionseinstellung für die Zone B ist falsch oder in diesem Kreis nicht zulässig",
+      "causes": [],
+      "remedies": [
+        "Die Einstellung des Parameters CP021 überprüfen"
+      ],
+      "page": "139"
+    },
+    {
+      "code": "H.02.63",
+      "meaning": "Die Zone C unterstützt nicht die ausgewählte Funktion",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Zo.A n.unterst.Funkt. Die Funktionseinstellung für die Zone C ist falsch oder in diesem Kreis nicht zulässig",
+      "causes": [],
+      "remedies": [
+        "Die Einstellung des Parameters CP023 überprüfen"
+      ],
+      "page": "139"
+    },
+    {
+      "code": "H.02.64",
+      "meaning": "Die Zone D unterstützt nicht die ausgewählte Funktion",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Zo.A n.unterst.Funkt. Die Funktionseinstellung (DHW) für die Zone C ist falsch oder in diesem Kreis nicht zulässig",
+      "causes": [],
+      "remedies": [
+        "Die Einstellung des Parameters CP022 überprüfen"
+      ],
+      "page": "140"
+    },
+    {
+      "code": "H.02.65",
+      "meaning": "Die Zone E unterstützt nicht die ausgewählte Funktion",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Zo.A n.unterst.Funkt. Die Funktionseinstellung (AUX) für die Zone E ist falsch oder in diesem Kreis nicht zulässig",
+      "causes": [],
+      "remedies": [
+        "Die Einstellung des Parameters CP024 überprüfen"
+      ],
+      "page": "140"
+    },
+    {
+      "code": "H.02.66",
+      "meaning": "Unterbrechung der aktiven Fremdstromanode",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Unterbr. TAS. Korrosionsschutzanode (TAS) nicht erkannt",
+      "causes": [
+        {
+          "text": "Anode ist nicht angeschlossen",
+          "remedy": "Anode anschließen"
+        },
+        {
+          "text": "Anode ist falsch angeschlossen",
+          "remedy": "Anode richtig anschließen"
+        }
+      ],
+      "remedies": [],
+      "page": "140"
+    },
+    {
+      "code": "H.02.67",
+      "meaning": "Kurzschluss der aktiven Fremdstromanode",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Kurzsch. TAS. Korrosionsschutzanode (TAS) fehlt oder ist kurzgeschlossen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "140"
+    },
+    {
+      "code": "H.02.70",
+      "meaning": "Prüfung ext. Wärmerückgewin. gescheitert",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Fehler WRückg-Test. Prüfung des Rückschlagventils der Wärmerückgewinnungsanlage fehlgeschlagen",
+      "causes": [],
+      "remedies": [
+        "Rückschlagventil der externen Wärmerückgewinnungsanlage überprüfen"
+      ],
+      "page": "140"
+    },
+    {
+      "code": "H.02.79",
+      "meaning": "Keine Anlage am Systembus (Kaskade) vorhanden",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Anlag.verliert S-Bus. S-Bus Stecker von Geräten fehlen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachte Stecker",
+          "remedy": "Überprüfen, ob die Steckerkorrekt angebracht sind"
+        },
+        {
+          "text": "Endstecker (mit Widerstand) fehlen oder sind falsch angeschlossen",
+          "remedy": "Verkabelung und Stecker prüfen"
+        }
+      ],
+      "remedies": [
+        "Kontrollieren, ob die angeschlossenen Geräte aktiviert sind"
+      ],
+      "page": "140"
+    },
+    {
+      "code": "H.02.80",
+      "meaning": "Kaskadenregelung fehlt",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Kaskadenreg. fehlt. Kaskadenregler nicht gefunden",
+      "causes": [],
+      "remedies": [
+        "Kaskadenmaster wiederanschließen",
+        "Automatische Erkennungsfunktion ausführen"
+      ],
+      "page": "140"
+    },
+    {
+      "code": "H.03.01",
+      "meaning": "Keine gültigen Daten zwischen Zentraleinheit und Gasventilregelung",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Datenfehler ZE/Gasv. Kommunikationsfehler mit der CU-GH Leiterplatte",
+      "causes": [],
+      "remedies": [
+        "Heizkessel wieder in Betrieb setzen"
+      ],
+      "page": "140"
+    },
+    {
+      "code": "H.03.02",
+      "meaning": "Flammenausfall im Betrieb",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Flammenausf. erkannt. Erlöschen der Flamme während des Betriebs",
+      "causes": [
+        {
+          "text": "Kein Ionisationsstrom",
+          "remedy": "Gasleitung entlüften Überprüfen, dass der Gashahn ganz geöffnet ist Druck der Gasversorgung überprüfen Funktion und Einstellung des Gasventliblocks überprüfen Sicherstellen, dass weder die Luftzuleitung noch der Abgasstutzen verstopft sind Sicherstellen, dass die Abgase nicht wieder angesaugt werden"
+        }
+      ],
+      "remedies": [],
+      "page": "140"
+    },
+    {
+      "code": "H.03.05",
+      "meaning": "Gasventilregelung intern gesperrt",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Gasv.reg. int. gesp. Fehler des Sicherheitskerns",
+      "causes": [],
+      "remedies": [
+        "Heizkessel wieder in Betrieb setzen",
+        "CU-GH ersetzen"
+      ],
+      "page": "140"
+    },
+    {
+      "code": "H.03.17",
+      "meaning": "Sicherheitsüberprüfung Gasventilregelung",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Sicherheitspüfung",
+      "causes": [],
+      "remedies": [
+        "Heizkessel wieder in Betrieb setzen",
+        "CU-GH ersetzen"
+      ],
+      "page": "140"
+    },
+    {
+      "code": "H.03.254",
+      "meaning": "Unbekannter Fehler",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Unbekannt. -",
+      "causes": [],
+      "remedies": [],
+      "page": "140"
+    },
+    {
+      "code": "H.10.00",
+      "meaning": "Unterbrechung Vorlauftemp.fühler Zone A",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: TVorl. Zone A offen. Vorlauftemperaturfühler Zone A offen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        },
+        {
+          "text": "Sensor ist nicht vorhanden"
+        }
+      ],
+      "remedies": [],
+      "page": "141"
+    },
+    {
+      "code": "H.10.01",
+      "meaning": "Kurzschluss Vorlauftemp.fühler Zone A",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: TVorl.Zone A geschl. Vorlauftemperaturfühler Zone A kurzgeschlossen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "141"
+    },
+    {
+      "code": "H.10.02",
+      "meaning": "Unterbruch Trinkwasser-Temperaturfühler Zone A",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: T TWW Zone A offen. Fühler für die Trinkwarmwassertemperatur Zone A offen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        },
+        {
+          "text": "Sensor ist nicht vorhanden"
+        }
+      ],
+      "remedies": [],
+      "page": "141"
+    },
+    {
+      "code": "H.10.03",
+      "meaning": "Kurzschluss Trinkwasser-Temperaturfühler Zone A",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: T TWW Zone A geschl. Trinkwarmwassertemperaturfühler der Zone A kurzgeschlossen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        },
+        {
+          "text": "Bei Verwendung eines Thermostaten anstelle eines Fühlers",
+          "remedy": "Der Parameter CP500 muss auf Aus gesetzt werden (=deaktiviert)"
+        }
+      ],
+      "remedies": [],
+      "page": "141"
+    },
+    {
+      "code": "H.10.04",
+      "meaning": "Unterbruch Schwimmbad-Temperaturfühler Zone A",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: TSchw. Zone A offen. Schwimmbad Temperaturfühler A offen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        },
+        {
+          "text": "Sensor ist nicht vorhanden"
+        }
+      ],
+      "remedies": [],
+      "page": "141"
+    },
+    {
+      "code": "H.10.05",
+      "meaning": "Kurzschluss Schwimmbad-Temperaturfühler Zone A",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: TSchw.Zone A geschl. Schwimmbad-Temperaturfühler Zone A kurzgeschlossen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "141"
+    },
+    {
+      "code": "H.10.09",
+      "meaning": "Vorlauftemperaturfühler Zone B offen",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: TVorl. Zone B offen. Vorlauftemperaturfühler Zone B offen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        },
+        {
+          "text": "Sensor ist nicht vorhanden"
+        }
+      ],
+      "remedies": [],
+      "page": "141"
+    },
+    {
+      "code": "H.10.10",
+      "meaning": "Kurzschluss Vorlauftemp.fühler Zone B",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: TVorl.Zone B geschl. Vorlauftemperaturfühler Zone B kurzgeschlossen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "142"
+    },
+    {
+      "code": "H.10.11",
+      "meaning": "Unterbruch Trinkwasser-Temperaturfühler Zone B",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: T TWW Zone B offen. Fühler für die Trinkwarmwassertemperatur Zone B offen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        },
+        {
+          "text": "Sensor ist nicht vorhanden"
+        }
+      ],
+      "remedies": [],
+      "page": "142"
+    },
+    {
+      "code": "H.10.12",
+      "meaning": "Kurzschluss Trinkwasser-Temperaturfühler Zone B",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: T TWW Zone B geschl. Trinkwarmwassertemperaturfühler der Zone B kurzgeschlossen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        },
+        {
+          "text": "Bei Verwendung eines Thermostaten anstelle eines Fühlers",
+          "remedy": "Der Parameter CP501 muss auf Aus gesetzt werden (=deaktiviert)"
+        }
+      ],
+      "remedies": [],
+      "page": "142"
+    },
+    {
+      "code": "H.10.13",
+      "meaning": "Unterbruch Schwimmbad-Temperaturfühler Zone B",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: TSchw. Zone B offen. Schwimmbad Temperaturfühler B offen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        },
+        {
+          "text": "Sensor ist nicht vorhanden"
+        }
+      ],
+      "remedies": [],
+      "page": "142"
+    },
+    {
+      "code": "H.10.14",
+      "meaning": "Kurzschluss Schwimmbad-Temperaturfühler Zone B",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: TSchw.Zone B geschl. Schwimmbad-Temperaturfühler Zone B kurzgeschlossen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "142"
+    },
+    {
+      "code": "H.10.18",
+      "meaning": "Vorlauftemperaturfühler Zone C offen",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: TVorl. Zone C offen. Vorlauftemperaturfühler Zone C offen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        },
+        {
+          "text": "Sensor ist nicht vorhanden"
+        }
+      ],
+      "remedies": [],
+      "page": "142"
+    },
+    {
+      "code": "H.10.19",
+      "meaning": "Kurzschl. Vorlauftemperaturfühler Zone C",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: TVorl.Zone C geschl. Vorlauftemperaturfühler Zone C kurzgeschlossen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "142"
+    },
+    {
+      "code": "H.10.20",
+      "meaning": "Unterbruch Trinkwasser-Temperaturfühler Zone C",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: T TWW Zone C offen. Fühler für die Trinkwarmwassertemperatur Zone C offen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        },
+        {
+          "text": "Sensor ist nicht vorhanden"
+        }
+      ],
+      "remedies": [],
+      "page": "143"
+    },
+    {
+      "code": "H.10.21",
+      "meaning": "Kurzschluss Trinkwasser-Temperaturfühler Zone C",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: T TWW Zone C geschl. Trinkwarmwassertemperaturfühler der Zone C kurzgeschlossen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        },
+        {
+          "text": "Bei Verwendung eines Thermostaten anstelle eines Fühlers",
+          "remedy": "Der Parameter CP503 muss auf Aus gesetzt werden (=deaktiviert)"
+        }
+      ],
+      "remedies": [],
+      "page": "143"
+    },
+    {
+      "code": "H.10.22",
+      "meaning": "Unterbruch Schwimmbad-Temperaturfühler Zone C",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: TSchw. Zone C offen. Schwimmbad Temperaturfühler C offen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        },
+        {
+          "text": "Sensor ist nicht vorhanden"
+        }
+      ],
+      "remedies": [],
+      "page": "143"
+    },
+    {
+      "code": "H.10.23",
+      "meaning": "Kurzschluss Schwimmbad-Temperaturfühler Zone C",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: TSchw.Zone C geschl. Schwimmbad-Temperaturfühler Zone C kurzgeschlossen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "143"
+    },
+    {
+      "code": "H.10.27",
+      "meaning": "Vorlauftemperaturfühler Zone TWW offen",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: TVorlaufZoneTWWoffen. Vorlauftemperaturfühler Zone DHW offen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        },
+        {
+          "text": "Sensor ist nicht vorhanden"
+        }
+      ],
+      "remedies": [],
+      "page": "143"
+    },
+    {
+      "code": "H.10.28",
+      "meaning": "Vorlauftemperaturfühler Zone TWW geschl",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: FühlerZoneTWW geschl. Vorlauftemperaturfühler Zone DHW kurzgeschlossen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "143"
+    },
+    {
+      "code": "H.10.29",
+      "meaning": "Temperaturfühler Zone TWW offen",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: FühlerZoneTWW offen. Fühler für die Trinkwarmwassertemperatur Zone DHW offen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        },
+        {
+          "text": "Sensor ist nicht vorhanden"
+        }
+      ],
+      "remedies": [],
+      "page": "143"
+    },
+    {
+      "code": "H.10.30",
+      "meaning": "Trinkwasser-Temperaturfühler Zone TWW geschlossen",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: T Zone TWW geschl. Trinkwarmwassertemperaturfühler der Zone DHW kurzgeschlossen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        },
+        {
+          "text": "Bei Verwendung eines Thermostaten anstelle eines Fühlers",
+          "remedy": "Der Parameter CP502 muss auf Aus gesetzt werden (=deaktiviert)"
+        }
+      ],
+      "remedies": [],
+      "page": "144"
+    },
+    {
+      "code": "H.10.36",
+      "meaning": "Vorlauftemperaturfühler Zone AUX offen",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: Fühler ZoneAUX offen. Vorlauftemperaturfühler Zone AUX offen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        },
+        {
+          "text": "Sensor ist nicht vorhanden"
+        }
+      ],
+      "remedies": [],
+      "page": "144"
+    },
+    {
+      "code": "H.10.37",
+      "meaning": "Vorlauftemperaturfühler Zone AUX geschl",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: FühlerZoneAUX geschl. Vorlauftemperaturfühler Zone AUX kurzgeschlossen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "144"
+    },
+    {
+      "code": "H.10.38",
+      "meaning": "Trinkwasser-Temperaturfühler Zone AUX offen",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: TWW Zone AUX offen. Fühler für die Trinkwarmwassertemperatur Zone AUX offen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        },
+        {
+          "text": "Sensor ist nicht vorhanden"
+        }
+      ],
+      "remedies": [],
+      "page": "144"
+    },
+    {
+      "code": "H.10.39",
+      "meaning": "Trinkwasser-Temperaturfühler Zone AUX geschlossen",
+      "behavior": "Sperrung: Normalbetrieb unterbrochen, läuft nach Beheben der Ursache wieder an. Anzeigetext: FühlerZoneAUX geschl. Trinkwarmwassertemperaturfühler der Zone AUX kurzgeschlossen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        },
+        {
+          "text": "Bei Verwendung eines Thermostaten anstelle eines Fühlers",
+          "remedy": "Der Parameter CP504 muss auf Aus gesetzt werden (=deaktiviert)"
+        }
+      ],
+      "remedies": [],
+      "page": "144"
+    },
+    {
+      "code": "E.00.00",
+      "meaning": "Vorlauftemperaturfühler wurde entfernt oder misst eine Temperatur unter dem zulässigen Bereich",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: TVorlauf offen. Vorlauffühler des Kreises offen",
+      "causes": [
+        {
+          "text": "Falsche Einstellung für HK/Verbrauch., Fkt",
+          "remedy": "Die Einstellung des Parameters CP02x überprüfen"
+        },
+        {
+          "text": "Mangelhafte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Fühler",
+          "remedy": "Sicherstellen, dass der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        },
+        {
+          "text": "Fühler ist nicht vorhanden"
+        }
+      ],
+      "remedies": [],
+      "page": "145"
+    },
+    {
+      "code": "E.00.01",
+      "meaning": "Vorlauftemperaturfühler hat einen Kurzschluss oder misst eine Temperatur über dem zulässigen Bereich",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: TVorlauf geschlossen. Vorlauftemperaturfühler des Kreises kurzgeschlossen",
+      "causes": [
+        {
+          "text": "Mangelhafte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Fühler",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        },
+        {
+          "text": "Fühler ist nicht vorhanden"
+        }
+      ],
+      "remedies": [],
+      "page": "145"
+    },
+    {
+      "code": "E.00.04",
+      "meaning": "Rücklauftemperaturfühler wurde entfernt oder misst eine Temperatur unterhalb des Messbereichs",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: TRückl. offen. Rücklauftemperaturfühler Unterbrechung",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "145"
+    },
+    {
+      "code": "E.00.09",
+      "meaning": "Wärmetauscher-Temperaturfühler kurzgeschl. o. misst eine Temperatur oberhalb des Messbereichs",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: TWärmet geschlossen. Kurzschluss am Temperaturfühler des Wärmetauschers",
+      "causes": [
+        {
+          "text": "Mangelhafte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Fühler",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "145"
+    },
+    {
+      "code": "E.00.16",
+      "meaning": "Trinkwasserspeicher-Temperaturfühler entfernt od. misst eine Temperatur unter dem zulässigen Bereich",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: T TWW-Speicher offen. Fühler des Warmwasserbereiters offen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "145"
+    },
+    {
+      "code": "E.00.17",
+      "meaning": "Trinkwasserspeichertemp.fühler Kurzschluss oder misst eine Temperatur über dem zulässigen Bereich",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: T TWW-Sp. geschloss. Fühler des Warmwasserbereiters kurzgeschlossen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "145"
+    },
+    {
+      "code": "E.00.40",
+      "meaning": "Wasserdrucksensor wurde entfernt oder misst einen Druck unter dem zulässigen Bereich",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Wasserdruck offen. Wasserdruckfühler geöffnet",
+      "causes": [
+        {
+          "text": "Mangelhafte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Fühler",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "145"
+    },
+    {
+      "code": "E.00.41",
+      "meaning": "Wasserdrucksensor hat einen Kurzschluss oder misst einen Druck über dem zulässigen Bereich",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Wasserdruck geschl. Kurzschluss am Wasserdruckfühler",
+      "causes": [
+        {
+          "text": "Mangelhafte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Fühler",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "145"
+    },
+    {
+      "code": "E.00.44",
+      "meaning": "Trinkwasserauslauf-Temperaturfühler entfernt / ausserhalb Messbereich",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: TWW Ausl. offen. WW-Temperaturfühler unterbrochen",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "146"
+    },
+    {
+      "code": "E.01.04",
+      "meaning": "Fehler: unbeabsichtigt Flammen- Aus, 5x aufgetreten",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: 5x Fehler Flamme aus. Fünfmaliger Flammabriss",
+      "causes": [],
+      "remedies": [
+        "Gasleitung entlüften",
+        "Überprüfen, dass der Gashahn ganz geöffnet ist",
+        "Druck der Gasversorgung überprüfen",
+        "Funktion und Einstellung des Gasventliblocks überprüfen",
+        "Sicherstellen, dass weder die Luftzuleitung noch der Abgasstutzen verstopft sind",
+        "Sicherstellen, dass die Abgase nicht wieder angesaugt werden"
+      ],
+      "page": "146"
+    },
+    {
+      "code": "E.01.11",
+      "meaning": "Gebläsedrehzahl ausserhalb des gültigen Bereichs",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Gebläse außerh.Ber. Gebläsestörung",
+      "causes": [
+        {
+          "text": "Mangelhafte Verbindung",
+          "remedy": "Verkabelung und Steckverbinder überprüfen"
+        },
+        {
+          "text": "Gebläse defekt",
+          "remedy": "Gebläse ersetzen"
+        },
+        {
+          "text": "Gebläse arbeitet, wenn es nicht arbeiten dürfte",
+          "remedy": "Auf übermäßigen Schornsteinzug prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "146"
+    },
+    {
+      "code": "E.01.12",
+      "meaning": "Rücklauftemperaturwert ist höher als der Vorlauftemperaturwert",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Rückl. höher Vorl. Vorlauf und Rücklauf vertauscht",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Richtung der Wasserzirkulation falsch",
+          "remedy": "Zirkulation überprüfen (Richtung, Pumpe, Ventile) Falsch montierter Fühler: Prüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Funktionsstörung des Fühlers",
+          "remedy": "Widerstandswert des Fehlers prüfen"
+        },
+        {
+          "text": "Defekter Fühler",
+          "remedy": "Den Fühler ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "146"
+    },
+    {
+      "code": "E.01.24",
+      "meaning": "In 24 Stunden sind mehrere Verbrennungsfehler aufgetreten",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Max.Diff.Br.Ist/Soll. Geringer Ionisationsstrom",
+      "causes": [],
+      "remedies": [
+        "Die Gasversorgungsleitung entlüften",
+        "Prüfen Sie, ob der Gashahn vollständig geöffnet ist",
+        "Druck der Gasversorgung prüfen",
+        "Funktion und Einstellung des Gasventileinheits überprüfen",
+        "Sicherstellen, dass weder die Luftzuleitung noch der Abgasstutzen verstopft sind",
+        "Sicherstellen, dass die Abgase nicht wieder angesaugt werden"
+      ],
+      "page": "146"
+    },
+    {
+      "code": "E.02.04",
+      "meaning": "Parameterfehler",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Parameterfehler. Konfigurationsfehler",
+      "causes": [],
+      "remedies": [
+        "CN1 und CN2 zurücksetzen Verweis: Das Typschild für die Werte CN1 und CN2"
+      ],
+      "page": "146"
+    },
+    {
+      "code": "E.02.13",
+      "meaning": "Sperreingang der Steuereinheit von der Geräteumgebung",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Sperrender Eingang. Sperreingang ist aktiv",
+      "causes": [
+        {
+          "text": "Externe Ursache",
+          "remedy": "Externe Ursache beheben Parametereinstellung falsch: Parameter überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "146"
+    },
+    {
+      "code": "E.02.15",
+      "meaning": "Externe CSU Unterbrechung",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Ext. CSU Unterbr. Zeitüberschreitung CSU",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "CSU defekt",
+          "remedy": "CSU austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "146"
+    },
+    {
+      "code": "E.02.16",
+      "meaning": "Interne CSU Unterbrechung",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Int. CSU Unterbr. Zeitüberschreitung interner Speicher",
+      "causes": [],
+      "remedies": [
+        "PCB austauschen"
+      ],
+      "page": "146"
+    },
+    {
+      "code": "E.02.17",
+      "meaning": "Die Kommunikation mit dem Gasventil-Steuergerät hat die Feedbackdauer überschritten",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Komm.-Zeitü. GVS. Fehler in der Datenübertragung mit dem Sicherheitskern",
+      "causes": [],
+      "remedies": [
+        "Heizkessel wieder in Betrieb setzen",
+        "CU-GH ersetzen"
+      ],
+      "page": "147"
+    },
+    {
+      "code": "E.02.32",
+      "meaning": "Die Kommunikation mit der automatischen Befüllung hat die Feedback- Dauer überschritten",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Komm.-Fehler AB. Nachfüllen des Heizungssystems dauert zu lange",
+      "causes": [],
+      "remedies": [
+        "Die Anlage auf Undichtheiten prüfen",
+        "Den Wasserdruck in der Anlage kontrollieren",
+        "Prüfen, ob der Gashahn vollständig geöffnet ist",
+        "Prüfen, ob der Wasserhaupthahn vollständig geöffnet ist",
+        "Funktion des Druckfühlers prüfen",
+        "Funktion des Sicherheitsventils prüfen"
+      ],
+      "page": "147"
+    },
+    {
+      "code": "E.02.35",
+      "meaning": "Sicherheitskritisches Gerät wurde getrennt",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Sich.krit. Ger.getr. Kommunikationsfehler",
+      "causes": [],
+      "remedies": [
+        "Automatische Erkennungsfunktion ausführen"
+      ],
+      "page": "147"
+    },
+    {
+      "code": "E.02.47",
+      "meaning": "Int.Fe: Fehl. Verb. Funktionsgruppen",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Fehl.Verb.Funkt.gr. Funktionsgruppe nicht gefunden",
+      "causes": [],
+      "remedies": [
+        "Automatische Erkennungsfunktion ausführen Heizkessel wieder in Betrieb setzen",
+        "CU-GH ersetzen"
+      ],
+      "page": "147"
+    },
+    {
+      "code": "E.02.48",
+      "meaning": "Funktionsgruppe Konfigurationsfehler",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Funkt. Gr. Fehler. SCB nicht gefunden",
+      "causes": [],
+      "remedies": [
+        "Automatische Erkennungsfunktion ausführen"
+      ],
+      "page": "147"
+    },
+    {
+      "code": "E.02.51",
+      "meaning": "Interner Fehler: Parameterfehler vom GVC",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Param.fe. GVC. -",
+      "causes": [],
+      "remedies": [],
+      "page": "147"
+    },
+    {
+      "code": "E.02.52",
+      "meaning": "Int.Fe: Profil.fe. vom GVC",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Profil.fe. GVC. -",
+      "causes": [],
+      "remedies": [],
+      "page": "147"
+    },
+    {
+      "code": "E.02.70",
+      "meaning": "Prüfung ext. Wärmerückgewin. gescheitert",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Fehler WRückg-Test. Prüfung des Rückschlagventils der Wärmerückgewinnungsanlage fehlgeschlagen",
+      "causes": [],
+      "remedies": [
+        "Rückschlagventil der externen Wärmerückgewinnungsanlage überprüfen"
+      ],
+      "page": "147"
+    },
+    {
+      "code": "E.04.01",
+      "meaning": "Kurzschluss Vorlauftemperaturfühler oder oberhalb des zulässigen Wertebereiches",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: TVorlauf geschlossen. Kurzschluss Vorlauftemperaturfühler",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Falsch angebrachter Sensor",
+          "remedy": "Überprüfen, ob der Fühler korrekt montiert ist"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "147"
+    },
+    {
+      "code": "E.04.07",
+      "meaning": "Maximale Spreizung (Vorlauftemperaturfühler 1+2) überschritten",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: TVorlauf Fühler. Abweichung des Vorlauftemperaturfühlers",
+      "causes": [
+        {
+          "text": "Mangelhafte Verbindung",
+          "remedy": "Verbindung prüfen Defekter Fühler: Den Fühler ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "147"
+    },
+    {
+      "code": "E.04.08",
+      "meaning": "Sicherheitskette offen",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Sicherheitsk. offen. Luftdruckdifferenzschalter aktiviert",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verkabelung und Anschlüsse überprüfen"
+        },
+        {
+          "text": "Druck in Abgaskanal ist oder war zu hoch",
+          "remedy": "Rückschlagklappe öffnet nicht Siphon verstopft oder leer Sicherstellen, dass weder die Luftzuleitung noch der Abgasstutzen verstopft sind Sauberkeitszustand des Kesselkörpers überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "147"
+    },
+    {
+      "code": "E.04.09",
+      "meaning": "Maximale Spreizung (Abgastemperaturfühler 1+2) überschritten",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: TVorlauf Fühler. Abweichung der Werte des Abgastemperaturfühlers",
+      "causes": [
+        {
+          "text": "Schlechte Verbindung",
+          "remedy": "Verbindung prüfen Defekter Fühler: Den Fühler ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "147"
+    },
+    {
+      "code": "E.04.10",
+      "meaning": "Keine Flamme nach Sicherheitszeit",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Fehlstart. Fünf fehlerhafte Brennerstarts",
+      "causes": [
+        {
+          "text": "Kein Zündfunke",
+          "remedy": "Verkabelung zwischen der CU-GH und dem Zündtrafo überprüfen Zünd- und Ionisationselektrode überprüfen Bohrung zur Masse/Erde überprüfen Zustand der Brennerabdeckung überprüfen Erdung überprüfen CU-GH ersetzen"
+        },
+        {
+          "text": "Zündfunke vorhanden, jedoch keine Flammenbildung",
+          "remedy": "Gasleitungen entlüften Sicherstellen, dass weder die Luftzuleitung noch der Abgasstutzen verstopft sind Überprüfen, dass der Gashahn ganz geöffnet ist Druck der Gasversorgung überprüfen Funktion und Einstellung der Gasventileinheit überprüfen Verdrahtung der Gasventileinheit überprüfen CU-GH ersetzen"
+        },
+        {
+          "text": "Ionisation unzureichend",
+          "remedy": "Sicherstellen, dass der Gashahn ganz geöff net ist Druck der Gasversorgung überprüfen Zünd- und Ionisationselektrode überprüfen Erdung überprüfen Verkabelung der Zünd-/Ionisationselektrode überprüfen"
+        }
+      ],
+      "remedies": [
+        "Flamme vorhanden, aber ohne Ionisation bzw"
+      ],
+      "page": "148"
+    },
+    {
+      "code": "E.04.13",
+      "meaning": "Gebläsedrehzahl ausserhalb des gültigen Bereichs",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Gebl.drehz.auß.gül.B. Gebläsestörung",
+      "causes": [
+        {
+          "text": "Mangelhafte Verbindung",
+          "remedy": "Verkabelung und Steckverbinder überprüfen"
+        },
+        {
+          "text": "Gebläse arbeitet, wenn es nicht arbeiten dürfte",
+          "remedy": "Auf übermäßigen Schornsteinzug prüfen"
+        },
+        {
+          "text": "Gebläse defekt",
+          "remedy": "Gebläse ersetzen"
+        }
+      ],
+      "remedies": [],
+      "page": "148"
+    },
+    {
+      "code": "E.04.14",
+      "meaning": "Maximale Differenz Brenner-Istwert / Brenner- Sollwert überschritten",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Max.Diff.Br.Ist/Soll",
+      "causes": [],
+      "remedies": [],
+      "page": "148"
+    },
+    {
+      "code": "E.04.20",
+      "meaning": "Massenflussfühler Abweichung",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Massenflussfühler",
+      "causes": [],
+      "remedies": [],
+      "page": "148"
+    },
+    {
+      "code": "E.04.21",
+      "meaning": "Maximale Spreizung (Brennertemperaturfühler 1+2) überschritten",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Max.Spreiz.Bren.über",
+      "causes": [],
+      "remedies": [],
+      "page": "148"
+    },
+    {
+      "code": "E.04.23",
+      "meaning": "Interner Fehler Gasventilregelung",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Interner Fehler",
+      "causes": [],
+      "remedies": [
+        "Heizkessel wieder in Betrieb setzen",
+        "CU-GH ersetzen"
+      ],
+      "page": "148"
+    },
+    {
+      "code": "E.04.24",
+      "meaning": "Fehler bei der Gasartenerkennung",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Fehler Gasarterk.",
+      "causes": [],
+      "remedies": [],
+      "page": "148"
+    },
+    {
+      "code": "E.04.250",
+      "meaning": "Fehler Relais Gasventil",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Interner Fehler. Interner Fehler",
+      "causes": [],
+      "remedies": [
+        "PCB austauschen"
+      ],
+      "page": "148"
+    },
+    {
+      "code": "E.04.254",
+      "meaning": "Unbekannt",
+      "behavior": "Verriegelung: Normalbetrieb unterbrochen, Ursache beheben und Steuerung manuell zurücksetzen. Anzeigetext: Unbekannt. Unbekannter Fehler",
+      "causes": [],
+      "remedies": [
+        "PCB austauschen"
+      ],
+      "page": "148"
+    }
+  ]
+}

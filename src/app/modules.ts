@@ -79,7 +79,7 @@ export const modules = {
   },
   expert: {
     path: '/fachmann',
-    title: 'Fachmann',
+    title: 'Zugriffscodes',
     description: 'Codes für die Fachmann-Ebenen',
     icon: KeyIcon,
   },
@@ -110,22 +110,6 @@ export const workHoursNavItem: AppModule = {
   navTitle: 'Arbeitszeit',
   description: 'Arbeitsstunden je Bauvorhaben notieren',
   icon: ClockIcon,
-}
-
-/** Untere Navigationsleiste (neben "Start") */
-export const bottomNavModules: AppModule[] = [
-  workHoursNavItem,
-  modules.tools,
-  modules.formulas,
-  modules.converter,
-  modules.calculator,
-  modules.lexicon,
-  modules.favorites,
-]
-
-/** Sichtbare Module der unteren Leiste: Favoriten erst, wenn etwas gemerkt ist */
-export function visibleBottomNavModules(hasFavorites: boolean): AppModule[] {
-  return hasFavorites ? bottomNavModules : bottomNavModules.filter((module) => module !== modules.favorites)
 }
 
 /** Kacheln auf der Startseite */

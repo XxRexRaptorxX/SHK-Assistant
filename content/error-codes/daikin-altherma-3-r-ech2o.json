@@ -1,0 +1,720 @@
+{
+  "id": "error-codes.daikin-altherma-3-r-ech2o",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Referenzhandbuch für den Monteur Daikin Altherma 3 R ECH₂O ERLA11~16D + EBSH/X(B)11+16P30+50DG (4P759879-1B, 2026.08), Kap. 15.4.2, S. 288–292",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Daikin",
+  "deviceType": "Luft/Wasser-Wärmepumpe mit Speicherinneneinheit",
+  "series": [
+    "Daikin Altherma 3 R ECH₂O, Außengerät ERLA11D, ERLA14D, ERLA16D (V3, W1)",
+    "Inneneinheit EBSH/EBSX(B) 11P30D, 11P50D, 16P30D, 16P50D"
+  ],
+  "controller": "Bedieneinheit MMI (Fehlercode mit Kurz- und Langtext im Menü Fehler)",
+  "validity": "Referenzhandbuch für den Monteur 4P759879-1B, Stand 2026.08, Kap. 15.4.2 Fehlercodes: Übersicht. Laut Handbuch nur die wahrscheinlichsten Fehlercodes, die vollständige Liste und ausführliche Abhilfemaßnahmen stehen im Wartungshandbuch. „Außengerät:“ steht in der Anleitung als „OU:“ bzw. „AG:“.",
+  "documents": [
+    {
+      "title": "Referenzhandbuch für den Monteur Daikin Altherma 3 R ECH₂O",
+      "number": "4P759879-1B",
+      "edition": "2026.08",
+      "url": "https://www.daikin.eu/content/dam/document-library/Installer-reference-guide/heat/air-to-water-heat-pump-low-temperature/erla11-14d/ERLA11-14D(V3.W1).ERLA-D(V3.W1)7.EBS(H.X)(B)11P50D.EBS(H.X)(B)16P50D_Installer%20reference%20guide_4PDE759879-1B_German.pdf",
+      "pages": "288–292"
+    }
+  ],
+  "codes": [
+    {
+      "code": "7H-01",
+      "meaning": "Wasserdurchfluss-Problem",
+      "behavior": "Ist der Wasserdurchfluss geringer als der Mindestdurchfluss (Kühlen 16 l/min, Heizen/Abtauen 22 l/min), stoppt das Gerät vorübergehend. Der Fehler wird nach einiger Zeit automatisch zurückgesetzt und das Gerät nimmt den Betrieb wieder auf",
+      "causes": [],
+      "remedies": [],
+      "page": "288"
+    },
+    {
+      "code": "7H-04",
+      "meaning": "Wasserdurchfluss-Problem während Brauchwasserbereitung",
+      "causes": [],
+      "remedies": [],
+      "page": "288"
+    },
+    {
+      "code": "7H-05",
+      "meaning": "Wasserdurchfluss-Problem im Heiz-/Abfragebetrieb",
+      "causes": [],
+      "remedies": [],
+      "page": "288"
+    },
+    {
+      "code": "7H-06",
+      "meaning": "Wasserdurchfluss-Problem während Kühlen/Abtauen",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "7H-07",
+      "meaning": "Wasserdurchfluss-Problem. Pumpe im Antiblockiermodus",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "7H-08",
+      "meaning": "Pumpen-Unregelmäßigkeit während des Betriebs (Pumpen-Rückmeldung)",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "80-00",
+      "meaning": "Fehler Rücklauftemperaturfühler",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "81-00",
+      "meaning": "Fehler Vorlauftemperaturfühler",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "81-01",
+      "meaning": "Fehler Mischwassertemperaturfühler",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "81-06",
+      "meaning": "Fehler Wassereintrittstemperaturfühler (Innengerät)",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "81-07",
+      "meaning": "Fehler Misch-Vorlauftemperatur nach Speicherfühler (DLWA2)",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "89-01",
+      "meaning": "Wärmetauscher-Frostschutz beim Abtauen aktiviert (Fehler)",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "89-02",
+      "meaning": "Wärmetauscher-Frostschutz beim Heizen/Brauchwasser aktiviert. (Warnung)",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "89-03",
+      "meaning": "Wärmetauscher-Frostschutz beim Abtauen aktiviert (Warnung)",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "89-05",
+      "meaning": "Wärmetauscher-Frostschutz beim Kühlbetrieb aktiviert. (Fehler)",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "89-06",
+      "meaning": "Wärmetauscher-Frostschutz beim Kühlbetrieb aktiviert. (Warnung)",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "8F-00",
+      "meaning": "Abnormaler Anstieg der Wasser-Austrittstemperatur (Brauchwasser)",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "8H-00",
+      "meaning": "Abnormaler Anstieg der Wasser-Austrittstemperatur",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "8H-01",
+      "meaning": "Überhitzung/Unterkühlung Mischwasserkreislauf",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "8H-02",
+      "meaning": "Überhitzung Mischwasserkreis (Thermostat)",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "8H-03",
+      "meaning": "Überhitzung Wasserkreis (Thermostat)",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "8H-08",
+      "meaning": "Überhitzung Wasserkreis",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "A1-00",
+      "meaning": "Nulldurchgang nicht erkannt",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "A5-00",
+      "meaning": "Außengerät: Problem Hochdruck-Peak-Cut/Frostschutz",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "AA-01",
+      "meaning": "Reserveheizung überhitzt oder RH-Netzkabel nicht verbunden",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "AH-00",
+      "meaning": "Speicherdesinfektionsfunktion nicht richtig abgeschlossen",
+      "causes": [],
+      "remedies": [
+        "Wenn die Desinfektionsfunktion nicht durch Brauchwassernutzung unterbrochen wurde: Start der Desinfektionsfunktion in den Monteureinstellungen mindestens 4 Stunden nach der letzten erwarteten großen Brauchwasserentnahme programmieren"
+      ],
+      "page": "289"
+    },
+    {
+      "code": "AJ-03",
+      "meaning": "Zu lange Brauchwasser-Aufheizzeit erforderlich",
+      "behavior": "Wird automatisch zurückgesetzt, sobald eine normale Aufwärmung des Speichers erfolgt",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "C0-00",
+      "meaning": "Fehler Durchfluss-Sensor",
+      "causes": [],
+      "remedies": [],
+      "page": "289"
+    },
+    {
+      "code": "C4-00",
+      "meaning": "Fehler Wärmetauscher-Temperaturfühler",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "C5-00",
+      "meaning": "Fehler Wärmetauscherfühler",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "CJ-02",
+      "meaning": "Fehler Raumtemperaturfühler",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "E1-00",
+      "meaning": "Außengerät: Platine defekt",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "E2-00",
+      "meaning": "Kriechstrom-Erkennungsfehler",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "E3-00",
+      "meaning": "Außengerät: Aktivierung des Hochdruckschalters (HPS)",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "E3-24",
+      "meaning": "Unregelmäßigkeit Hochdrucksensor",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "E4-00",
+      "meaning": "Fehler Saugdruck",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "E5-00",
+      "meaning": "Außengerät: Überhitzen des Inverter-Verdichtermotors",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "E6-00",
+      "meaning": "Außengerät: Fehler Verdichter-Anlauf",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "E7-00",
+      "meaning": "Außengerät: Fehler Außengerät-Lüftermotor",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "E8-00",
+      "meaning": "Außengerät: Überspannung Leistungsaufnahme",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "E9-00",
+      "meaning": "Fehler elektronisch geregeltes Expansionsventil",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "EA-00",
+      "meaning": "Außengerät: Problem Kühlen/Heizen-Umschaltung",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "EC-00",
+      "meaning": "Abnormales Ansteigen der Speichertemperatur",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "EC-04",
+      "meaning": "Speichervorwärmung",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "F3-00",
+      "meaning": "Außengerät: Fehler Auslassleitungstemperatur",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "F6-00",
+      "meaning": "Außengerät: Abnormal hoher Druck beim Kühlen",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "FA-00",
+      "meaning": "Außengerät: Abnormal hoher Druck, Aktivierung des HPS",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "H0-00",
+      "meaning": "Außengerät: Fehler Spannungs-/Stromsensor",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "H1-00",
+      "meaning": "Fehler externer Temperaturfühler",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "H3-00",
+      "meaning": "Außengerät: Fehler Hochdruckschalter (HPS)",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "H4-00",
+      "meaning": "Fehler Niederdruckschalter",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "H5-00",
+      "meaning": "Fehler Verdichterüberlastschutz",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "H6-00",
+      "meaning": "Außengerät: Fehler Positionserfassungssensor",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "H8-00",
+      "meaning": "Außengerät: Fehler Verdichtereingang (CT)-System",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "H9-00",
+      "meaning": "Außengerät: Fehler Außentemperaturfühler",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "HC-00",
+      "meaning": "Fehler Speichertemperaturfühler",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "HC-01",
+      "meaning": "Fehler zweiter Speichertemperaturfühler",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "HJ-10",
+      "meaning": "Fehler Wasserdruckfühler",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "J3-00",
+      "meaning": "Außengerät: Fehler Auslassleitungsfühler",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "J3-10",
+      "meaning": "Fehler Temperaturfühler Verdichteranschluss",
+      "causes": [],
+      "remedies": [],
+      "page": "290"
+    },
+    {
+      "code": "J5-00",
+      "meaning": "Fehler Temperaturfühler Ansaugrohr",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "J6-00",
+      "meaning": "Außengerät: Fehler Wärmetauscherfühler",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "J6-07",
+      "meaning": "Außengerät: Fehler Wärmetauscherfühler",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "J8-00",
+      "meaning": "Fehler Temperaturfühler flüssiges Kältemittel",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "JA-00",
+      "meaning": "Außengerät: Fehler Hochdrucksensor",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "JC-00",
+      "meaning": "Fehler Niederdrucksensor",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "JC-01",
+      "meaning": "Unregelmäßigkeit Verdampferdruck",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "L1-00",
+      "meaning": "Fehler Inverter-Platine",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "L3-00",
+      "meaning": "Außengerät: Fehler Temperaturanstieg im Schaltkasten",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "L4-00",
+      "meaning": "Außengerät: Fehler Temperaturanstieg an Inverter-Kühlrippen",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "L5-00",
+      "meaning": "Außengerät: Inverter Überstrom detektiert (DC)",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "L8-00",
+      "meaning": "Fehlfunktion ausgelöst durch Thermoschutz in der Inverter-Platine",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "L9-00",
+      "meaning": "Schutz durch Verdichtersperre",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "LC-00",
+      "meaning": "Fehler Kommunikationssystem des Außengeräts",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "P1-00",
+      "meaning": "Ungleichgewicht offene Phase Stromversorgung",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "P3-00",
+      "meaning": "Abnormaler Gleichstrom",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "P4-00",
+      "meaning": "Außengerät: Fehler Kühlrippen-Temperaturfühler",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "PJ-00",
+      "meaning": "Nichtübereinstimmung Leistungseinstellung",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "U0-00",
+      "meaning": "Außengerät: Kältemittelmangel",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "U1-00",
+      "meaning": "Fehlfunktion durch Umkehrphase/offene Phase",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "U2-00",
+      "meaning": "Außengerät: Defekt der Netzanschluss-Spannung",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "U3-00",
+      "meaning": "Fußbodenheizung Estrich-Austrocknungsfunktion nicht korrekt abgeschlossen",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "U4-00",
+      "meaning": "Kommunikationsproblem Innen-/Außengerät",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "U5-00",
+      "meaning": "Kommunikationsproblem Bedieneinheit",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "U7-00",
+      "meaning": "Außengerät: Störung der Übertragung zwischen Haupt-CPU und INV-CPU",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "U8-02",
+      "meaning": "Verbindung zum Raumthermostat unterbrochen",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "U8-03",
+      "meaning": "Keine Verbindung zum Raumthermostat",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "U8-04",
+      "meaning": "Unbekanntes USB-Gerät",
+      "causes": [],
+      "remedies": [
+        "Software aktualisieren, nach erfolgreicher Aktualisierung lässt sich der Fehler zurücksetzen",
+        "Wenn die Aktualisierung nicht gelingt: sicherstellen, dass das USB-Gerät als FAT32 formatiert ist"
+      ],
+      "page": "291"
+    },
+    {
+      "code": "U8-05",
+      "meaning": "Dateifehler",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "U8-06",
+      "meaning": "Kommunikationsproblem MMI/Mischstation",
+      "causes": [],
+      "remedies": [],
+      "page": "291"
+    },
+    {
+      "code": "U8-07",
+      "meaning": "P1P2-Kommunikationsfehler",
+      "causes": [],
+      "remedies": [],
+      "page": "292"
+    },
+    {
+      "code": "U8-09",
+      "meaning": "MMI-Softwareversion … / Kompatibilitätsfehler Innengerät",
+      "causes": [],
+      "remedies": [],
+      "page": "292"
+    },
+    {
+      "code": "U8-11",
+      "meaning": "Verbindung mit dem Drahtlos-Gateway unterbrochen",
+      "causes": [],
+      "remedies": [],
+      "page": "292"
+    },
+    {
+      "code": "UA-00",
+      "meaning": "Unzulässige Kombination Innengerät, Außengerät",
+      "causes": [],
+      "remedies": [],
+      "page": "292"
+    },
+    {
+      "code": "UA-16",
+      "meaning": "Kommunikationsproblem Erweiterung/Hydro",
+      "causes": [],
+      "remedies": [],
+      "page": "292"
+    },
+    {
+      "code": "UA-17",
+      "meaning": "Problem Speichertyp",
+      "causes": [],
+      "remedies": [],
+      "page": "292"
+    },
+    {
+      "code": "UA-59",
+      "meaning": "Fehler Kombination HPSU/Hydro",
+      "causes": [],
+      "remedies": [],
+      "page": "292"
+    },
+    {
+      "code": "UF-00",
+      "meaning": "Erkennung umgekehrte Rohre oder fehlerhafte Kommunikationsverkabelung",
+      "causes": [],
+      "remedies": [],
+      "page": "292"
+    }
+  ]
+}

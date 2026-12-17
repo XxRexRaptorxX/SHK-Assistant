@@ -6,6 +6,8 @@ import { detectBrowser, detectGuide, detectPlatform } from './install'
 import { INSTALL_GUIDES } from './InstallGuide'
 import { parseSettings, DEFAULT_SETTINGS } from './settings'
 import { SettingsPage, Switch } from './SettingsPage'
+import { BottomNavSettings } from './BottomNavSettings'
+import { DEFAULT_BOTTOM_NAV } from '../app/bottomNav'
 
 describe('Einstellungen', () => {
   it('nutzt Standardwerte bei fehlenden oder kaputten Daten', () => {
@@ -17,6 +19,8 @@ describe('Einstellungen', () => {
     expect(parseSettings('{"shakeToReport":false}')).toEqual({ ...DEFAULT_SETTINGS, shakeToReport: false })
     expect(parseSettings('{"fractionStyle":"ascii"}')).toEqual({ ...DEFAULT_SETTINGS, fractionStyle: 'ascii' })
     expect(parseSettings('{"fractionStyle":"quer"}')).toEqual(DEFAULT_SETTINGS)
+    expect(parseSettings('{"bottomNav":"tools"}')).toEqual(DEFAULT_SETTINGS)
+    expect(parseSettings('{"bottomNav":["tools",3,"start","tools"]}')).toEqual({ ...DEFAULT_SETTINGS, bottomNav: ['tools', 'start'] })
   })
 
   it('schreibt Brüche standardmäßig mit Bruchzeichen und bietet beide Schreibweisen an', () => {
@@ -181,6 +185,30 @@ describe('Einstellungen-Seite', () => {
   it('verlinkt Impressum und Datenschutzerklärung', () => {
     expect(html).toMatch(/href="\/impressum"[^>]*>Impressum</)
     expect(html).toMatch(/href="\/datenschutz"[^>]*>Datenschutzerklärung</)
+  })
+
+  it('bietet die Fußleiste mit Standardauswahl zum Sortieren an', () => {
+    expect(html).toContain('>Fußleiste</h2>')
+    const inBar = html.split('aria-label="In der Fußleiste"')[1]!.split('</ol>')[0]!
+    expect(inBar.match(/<li/g)).toHaveLength(DEFAULT_BOTTOM_NAV.length)
+    // Ganz oben geht es nicht weiter hoch, ganz unten nicht weiter runter
+    expect(inBar).toMatch(/aria-label="Start nach oben" disabled=""/)
+    expect(inBar).toMatch(/aria-label="Favoriten nach unten" disabled=""/)
+    expect(inBar).toContain('Erscheint erst, wenn etwas gemerkt ist.')
+    const others = html.split('aria-label="Nicht in der Fußleiste"')[1]!.split('</ul>')[0]!
+    expect(others).toContain('aria-label="Checklisten zur Leiste hinzufügen" disabled=""')
+    expect(html).toMatch(/disabled="">Standard wiederherstellen/)
+  })
+
+  it('zeigt eine eigene Auswahl in ihrer Reihenfolge und erlaubt Ergänzen', () => {
+    const custom = renderToStaticMarkup(<BottomNavSettings stored={['lexicon', 'start']} onChange={() => {}} />)
+    const inBar = custom.split('aria-label="In der Fußleiste"')[1]!.split('</ol>')[0]!
+    expect(inBar.indexOf('Lexikon')).toBeLessThan(inBar.indexOf('Start'))
+    expect(custom).toMatch(/aria-label="Checklisten zur Leiste hinzufügen" class=/)
+    expect(custom).not.toMatch(/disabled="">Standard wiederherstellen/)
+    // Der letzte Bereich lässt sich nicht herausnehmen
+    const single = renderToStaticMarkup(<BottomNavSettings stored={['tools']} onChange={() => {}} />)
+    expect(single).toContain('aria-label="Tools aus der Leiste nehmen" disabled=""')
   })
 
   it('zeigt den Schalter eingeschaltet an', () => {

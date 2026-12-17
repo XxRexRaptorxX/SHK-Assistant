@@ -1,0 +1,2595 @@
+{
+  "id": "error-codes.oekofen-pellematic-pelletronic-touch",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "ÖkoFEN Übersicht der Warn- und Störungsmeldungen PELLETRONIC Touch (PE781DE, gültig ab 10/2026), S. 4–33",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "ÖkoFEN",
+  "deviceType": "Pelletskessel",
+  "series": [
+    "Pellematic mit Pelletronic Touch (z. B. PES, PESK, PEB, Smart, Smart XS, Compact, Condens)"
+  ],
+  "controller": "Pelletronic Touch, vierstellige Fehlercodes. FB = Fühlerbruch, KS = Kurzschluss",
+  "validity": "Übersicht der Warn- und Störungsmeldungen PE781DE, gültig ab 10/2026, auf die die ÖkoFEN-Betriebsanleitungen per QR-Code verweisen. Codes ohne eigene Lösungstabelle haben nur den Anzeigetext. Einzelne Lösungstabellen gelten laut Anleitung nur für bestimmte Kessel (z. B. Kugelschleuse nur bei Smart, Smart XS, Condens und Compact). Die Datei stammt von download.oekofen.info.",
+  "documents": [
+    {
+      "title": "Übersicht der Warn- und Störungsmeldungen PELLETRONIC Touch",
+      "number": "PE781DE",
+      "edition": "gültig ab 10/2026",
+      "url": "https://download.oekofen.info/manuals//Energiemanagement/Fachmann/Deutsch/PL_BA_DE_Touch_St%C3%B6rungsmeldungen_aktuell.pdf",
+      "pages": "4–33"
+    }
+  ],
+  "codes": [
+    {
+      "code": "1001",
+      "meaning": "HK1 Vorlauf FB",
+      "behavior": "Der Messkreis des Fühlers ist offen. Anschluss: X4 oder X5",
+      "causes": [
+        {
+          "text": "Fühler nicht angesteckt",
+          "remedy": "Fühler anstecken, Stecker prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur oberhalb Messbereich (> 130 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "4, 9"
+    },
+    {
+      "code": "1002",
+      "meaning": "WW1 Ein Fühler FB",
+      "behavior": "Der Messkreis des Fühlers ist offen. Anschluss: X6",
+      "causes": [
+        {
+          "text": "Fühler nicht angesteckt",
+          "remedy": "Fühler anstecken, Stecker prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur oberhalb Messbereich (> 130 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "4, 9"
+    },
+    {
+      "code": "1003",
+      "meaning": "Außenfühler FB",
+      "behavior": "Der Messkreis des Fühlers ist offen. Anschluss: X2",
+      "causes": [
+        {
+          "text": "Fühler nicht angesteckt",
+          "remedy": "Fühler anstecken, Stecker prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur oberhalb Messbereich (> 130 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "4, 9"
+    },
+    {
+      "code": "1004",
+      "meaning": "Kesselfühler FB",
+      "behavior": "Der Messkreis des Fühlers ist offen. Anschluss: X3",
+      "causes": [
+        {
+          "text": "Fühler nicht angesteckt",
+          "remedy": "Fühler anstecken, Stecker prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur oberhalb Messbereich (> 130 °C)"
+        },
+        {
+          "text": "Netzspannung fällt unter 195V",
+          "remedy": "Elektroinstallation prüfen"
+        },
+        {
+          "text": "Sicherung F2 defekt",
+          "remedy": "Sicherung tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "4, 10"
+    },
+    {
+      "code": "1008",
+      "meaning": "TPO1 FB",
+      "behavior": "Der Messkreis des Fühlers ist offen. Anschluss: X7",
+      "causes": [
+        {
+          "text": "Fühler nicht angesteckt",
+          "remedy": "Fühler anstecken, Stecker prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur oberhalb Messbereich (> 130 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "4, 9"
+    },
+    {
+      "code": "1009",
+      "meaning": "TPM1 FB",
+      "behavior": "Der Messkreis des Fühlers ist offen. Anschluss: X8",
+      "causes": [
+        {
+          "text": "Fühler nicht angesteckt",
+          "remedy": "Fühler anstecken, Stecker prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur oberhalb Messbereich (> 130 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "4, 9"
+    },
+    {
+      "code": "1010",
+      "meaning": "Kollektor1 FB",
+      "behavior": "Kollektorfühlerbruch, Messkreis Kollektorfühler (X15) ist offen. Anschluss: X15",
+      "causes": [
+        {
+          "text": "Fühler nicht angesteckt",
+          "remedy": "Verkabelung prüfen und bei Bedarf korrigieren"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (1k Ω bei 0 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur oberhalb Messbereich"
+        }
+      ],
+      "remedies": [],
+      "page": "4, 13"
+    },
+    {
+      "code": "1011",
+      "meaning": "Speicher Unten1 FB",
+      "behavior": "Der Messkreis des Fühlers ist offen. Anschluss: X9 oder X10",
+      "causes": [
+        {
+          "text": "Fühler nicht angesteckt",
+          "remedy": "Fühler anstecken, Stecker prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur oberhalb Messbereich (> 130 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "4, 9"
+    },
+    {
+      "code": "1012",
+      "meaning": "Vorlauf Ertrag1 FB",
+      "behavior": "Der Messkreis des Fühlers ist offen. Anschluss: X16",
+      "causes": [
+        {
+          "text": "Fühler nicht angesteckt",
+          "remedy": "Fühler anstecken, Stecker prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur oberhalb Messbereich (> 130 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "4, 9"
+    },
+    {
+      "code": "1013",
+      "meaning": "Ruecklauf Ertrag1 FB",
+      "behavior": "Der Messkreis des Fühlers ist offen. Anschluss: X17",
+      "causes": [
+        {
+          "text": "Fühler nicht angesteckt",
+          "remedy": "Fühler anstecken, Stecker prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur oberhalb Messbereich (> 130 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "4, 9"
+    },
+    {
+      "code": "1014",
+      "meaning": "Best Kesselfühler1 FB",
+      "behavior": "Der Messkreis des Fühlers ist offen. Anschluss: X13",
+      "causes": [
+        {
+          "text": "Fühler nicht angesteckt",
+          "remedy": "Fühler anstecken, Stecker prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur oberhalb Messbereich (> 130 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "4, 9"
+    },
+    {
+      "code": "1017",
+      "meaning": "Kaskade Ein Fühler FB",
+      "behavior": "Der Messkreis des Fühlers ist offen. Anschluss: X3 oder X7",
+      "causes": [
+        {
+          "text": "Fühler nicht angesteckt",
+          "remedy": "Fühler anstecken, Stecker prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur oberhalb Messbereich (> 130 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "4, 9"
+    },
+    {
+      "code": "1018",
+      "meaning": "Kaskade Aus Fühler FB",
+      "behavior": "Der Messkreis des Fühlers ist offen. Anschluss: X3 oder X8",
+      "causes": [
+        {
+          "text": "Fühler nicht angesteckt",
+          "remedy": "Fühler anstecken, Stecker prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur oberhalb Messbereich (> 130 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "4, 9"
+    },
+    {
+      "code": "1019",
+      "meaning": "Zirkulation RL1 FB",
+      "behavior": "Der Messkreis des Fühlers ist offen. Anschluss: X14",
+      "causes": [
+        {
+          "text": "Fühler nicht angesteckt",
+          "remedy": "Fühler anstecken, Stecker prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur oberhalb Messbereich (> 130 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "4, 9"
+    },
+    {
+      "code": "1020",
+      "meaning": "WW1 Aus Fühler FB",
+      "behavior": "Der Messkreis des Fühlers ist offen. Anschluss: X6 oder X7, X8, X9",
+      "causes": [
+        {
+          "text": "Fühler nicht angesteckt",
+          "remedy": "Fühler anstecken, Stecker prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur oberhalb Messbereich (> 130 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "4, 9"
+    },
+    {
+      "code": "2001",
+      "meaning": "HK1 Vorlauf KS",
+      "behavior": "Der Messkreis des Fühlers hat einen Kurzschluss. Anschluss: X4 oder X5",
+      "causes": [
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur unterhalb Messbereich (< -10 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "4, 11"
+    },
+    {
+      "code": "2002",
+      "meaning": "WW1 Ein Fühler KS",
+      "behavior": "Der Messkreis des Fühlers hat einen Kurzschluss. Anschluss: X6",
+      "causes": [
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur unterhalb Messbereich (< -10 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "4, 11"
+    },
+    {
+      "code": "2003",
+      "meaning": "Außenfühler KS",
+      "behavior": "Der Messkreis des Fühlers hat einen Kurzschluss. Anschluss: X2",
+      "causes": [
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur unterhalb Messbereich (< -10 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "4, 11"
+    },
+    {
+      "code": "2004",
+      "meaning": "Kesselfühler KS",
+      "behavior": "Der Messkreis des Fühlers hat einen Kurzschluss. Anschluss: X3",
+      "causes": [
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur unterhalb Messbereich (< -10 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "4, 11"
+    },
+    {
+      "code": "2008",
+      "meaning": "TPO1 KS",
+      "behavior": "Der Messkreis des Fühlers hat einen Kurzschluss. Anschluss: X7",
+      "causes": [
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur unterhalb Messbereich (< -10 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "4, 11"
+    },
+    {
+      "code": "2009",
+      "meaning": "TPM1 KS",
+      "behavior": "Der Messkreis des Fühlers hat einen Kurzschluss. Anschluss: X8",
+      "causes": [
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur unterhalb Messbereich (< -10 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "4, 11"
+    },
+    {
+      "code": "2010",
+      "meaning": "Kollektor1 KS",
+      "behavior": "Messkreis Kollektorfühler (X15) ist kurzgeschlossen. Anschluss: X15",
+      "causes": [
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (1k Ω bei 0 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "4, 13"
+    },
+    {
+      "code": "2011",
+      "meaning": "Speicher Unten1 KS",
+      "behavior": "Der Messkreis des Fühlers hat einen Kurzschluss. Anschluss: X9 oder X10",
+      "causes": [
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur unterhalb Messbereich (< -10 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 11"
+    },
+    {
+      "code": "2012",
+      "meaning": "Vorlauf Ertrag1 KS",
+      "behavior": "Der Messkreis des Fühlers hat einen Kurzschluss. Anschluss: X16",
+      "causes": [
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur unterhalb Messbereich (< -10 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 11"
+    },
+    {
+      "code": "2013",
+      "meaning": "Ruecklauf Ertrag 1 KS",
+      "behavior": "Der Messkreis des Fühlers hat einen Kurzschluss. Anschluss: X17",
+      "causes": [
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur unterhalb Messbereich (< -10 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 11"
+    },
+    {
+      "code": "2014",
+      "meaning": "Best Kesselfühler 1 KS",
+      "behavior": "Der Messkreis des Fühlers hat einen Kurzschluss. Anschluss: X13",
+      "causes": [
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur unterhalb Messbereich (< -10 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 11"
+    },
+    {
+      "code": "2017",
+      "meaning": "Kaskade Ein Fühler KS",
+      "behavior": "Der Messkreis des Fühlers hat einen Kurzschluss. Anschluss: X3 oder X7",
+      "causes": [
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur unterhalb Messbereich (< -10 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 11"
+    },
+    {
+      "code": "2018",
+      "meaning": "Kaskade Aus Fühler KS",
+      "behavior": "Der Messkreis des Fühlers hat einen Kurzschluss. Anschluss: X3 oder X8",
+      "causes": [
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur unterhalb Messbereich (< -10 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 11"
+    },
+    {
+      "code": "2019",
+      "meaning": "Ruecklauf Ertrag1 KS",
+      "behavior": "Der Messkreis des Fühlers hat einen Kurzschluss. Anschluss: X14",
+      "causes": [
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur unterhalb Messbereich (< -10 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 11"
+    },
+    {
+      "code": "2020",
+      "meaning": "WW1 Aus Fühler KS",
+      "behavior": "Der Messkreis des Fühlers hat einen Kurzschluss. Anschluss: X6 oder X7, X8, X9",
+      "causes": [
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur unterhalb Messbereich (< -10 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 11"
+    },
+    {
+      "code": "3001",
+      "meaning": "HK1 Vorlauf",
+      "behavior": "Eingang defekt. Anschluss: X4 oder X5",
+      "causes": [
+        {
+          "text": "Eingang am Heizkreisregler defekt",
+          "remedy": "Heizkreisregler tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 12"
+    },
+    {
+      "code": "3002",
+      "meaning": "WW1 Ein Fühler",
+      "behavior": "Eingang defekt. Anschluss: X6",
+      "causes": [
+        {
+          "text": "Eingang am Heizkreisregler defekt",
+          "remedy": "Heizkreisregler tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 12"
+    },
+    {
+      "code": "3003",
+      "meaning": "Außenfühler",
+      "behavior": "Eingang defekt. Anschluss: X2",
+      "causes": [
+        {
+          "text": "Eingang am Heizkreisregler defekt",
+          "remedy": "Heizkreisregler tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 12"
+    },
+    {
+      "code": "3004",
+      "meaning": "Kesselfühler",
+      "behavior": "Eingang defekt. Anschluss: X3",
+      "causes": [
+        {
+          "text": "Eingang am Heizkreisregler defekt",
+          "remedy": "Heizkreisregler tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 12"
+    },
+    {
+      "code": "3008",
+      "meaning": "TPO1",
+      "behavior": "Eingang defekt. Anschluss: X7",
+      "causes": [
+        {
+          "text": "Eingang am Heizkreisregler defekt",
+          "remedy": "Heizkreisregler tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 12"
+    },
+    {
+      "code": "3009",
+      "meaning": "TPM1",
+      "behavior": "Eingang defekt. Anschluss: X8",
+      "causes": [
+        {
+          "text": "Eingang am Heizkreisregler defekt",
+          "remedy": "Heizkreisregler tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 12"
+    },
+    {
+      "code": "3010",
+      "meaning": "Kollektor1",
+      "behavior": "Fühlereingang X15 am Heizkreisregler defekt. Anschluss: X15",
+      "causes": [
+        {
+          "text": "Eingang am Heizkreisregler defekt",
+          "remedy": "Eingang am Heizkreisregler tauschen, Heizkreisregler tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 13"
+    },
+    {
+      "code": "3011",
+      "meaning": "Speicher Unten1",
+      "behavior": "Eingang defekt. Anschluss: X9 oder X10",
+      "causes": [
+        {
+          "text": "Eingang am Heizkreisregler defekt",
+          "remedy": "Heizkreisregler tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 12"
+    },
+    {
+      "code": "3012",
+      "meaning": "Vorlauf Ertrag1",
+      "behavior": "Eingang defekt. Anschluss: X16",
+      "causes": [
+        {
+          "text": "Eingang am Heizkreisregler defekt",
+          "remedy": "Heizkreisregler tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 12"
+    },
+    {
+      "code": "3013",
+      "meaning": "Ruecklauf Ertrag1",
+      "behavior": "Eingang defekt. Anschluss: X17",
+      "causes": [
+        {
+          "text": "Eingang am Heizkreisregler defekt",
+          "remedy": "Heizkreisregler tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 12"
+    },
+    {
+      "code": "3014",
+      "meaning": "Best Kesselfühler1",
+      "behavior": "Eingang defekt. Anschluss: X13",
+      "causes": [
+        {
+          "text": "Eingang am Heizkreisregler defekt",
+          "remedy": "Heizkreisregler tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 12"
+    },
+    {
+      "code": "3017",
+      "meaning": "Kaskade Ein Fühler",
+      "behavior": "Eingang defekt. Anschluss: X3 oder X7",
+      "causes": [
+        {
+          "text": "Eingang am Heizkreisregler defekt",
+          "remedy": "Heizkreisregler tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 12"
+    },
+    {
+      "code": "3018",
+      "meaning": "Kaskade Aus Fühler",
+      "behavior": "Eingang defekt. Anschluss: X3 oder X8",
+      "causes": [
+        {
+          "text": "Eingang am Heizkreisregler defekt",
+          "remedy": "Heizkreisregler tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 12"
+    },
+    {
+      "code": "3019",
+      "meaning": "Zirkulation RL1",
+      "behavior": "Eingang defekt. Anschluss: X14",
+      "causes": [
+        {
+          "text": "Eingang am Heizkreisregler defekt",
+          "remedy": "Heizkreisregler tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 12"
+    },
+    {
+      "code": "3020",
+      "meaning": "WW1 Aus Fühler",
+      "behavior": "Eingang defekt. Anschluss: X6 oder X7, X8, X9",
+      "causes": [
+        {
+          "text": "Eingang am Heizkreisregler defekt",
+          "remedy": "Heizkreisregler tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 12"
+    },
+    {
+      "code": "4005",
+      "meaning": "Heizkreisregler1 BUS",
+      "behavior": "Fehler in der BUS-Verbindung zwischen Heizkreisregler und Bedienteil. Anschluss: X1A oder X1B",
+      "causes": [
+        {
+          "text": "Verdrahtungsfehler",
+          "remedy": "Verkabelung prüfen und korrigieren"
+        },
+        {
+          "text": "Keine Spannungsversorgung",
+          "remedy": "BUS-Verbindung am Heizkreisregler prüfen"
+        },
+        {
+          "text": "Unterschiedliche Software-Version",
+          "remedy": "Softwareupdate der einzelnen Komponenten durchführen"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 14"
+    },
+    {
+      "code": "4006",
+      "meaning": "PE1 BUS",
+      "behavior": "Fehler in der BUS-Verbindung zwischen Kesselsteuerung und Bedienteil. Anschluss: X1A oder X1B",
+      "causes": [
+        {
+          "text": "Verdrahtungsfehler",
+          "remedy": "Verkabelung prüfen und korrigieren"
+        },
+        {
+          "text": "Sicherung F2 defekt",
+          "remedy": "Sicherung F2 tauschen"
+        },
+        {
+          "text": "Netzspannung fällt unter 195V",
+          "remedy": "Elektroinstallation prüfen"
+        },
+        {
+          "text": "Ein Folgekessel hat keine Netz-Spannungsversorgung",
+          "remedy": "Netz-Spannungsversorgung prüfen und bei Bedarf herstellen"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 14"
+    },
+    {
+      "code": "4007",
+      "meaning": "Fernbedienung BUS",
+      "behavior": "Fehler in der BUS-Verbindung zwischen Heizkreisregler und Bedienteil. Anschluss: X1A oder X1B",
+      "causes": [
+        {
+          "text": "Verdrahtungsfehler",
+          "remedy": "Verkabelung prüfen und korrigieren"
+        },
+        {
+          "text": "Keine Spannungsversorgung",
+          "remedy": "Prüfen Sie die Software-Version des Bedienteils und der Kesselsteuerung"
+        },
+        {
+          "text": "Unterschiedliche Software-Version",
+          "remedy": "Softwareupdate der einzelnen Komponenten durchführen"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 15"
+    },
+    {
+      "code": "4015",
+      "meaning": "Fernbed Touch1 BUS",
+      "behavior": "Fehler in der BUS-Verbindung zwischen Bedienteil und Touch-Fernbedienung. Anschluss: X1A oder X1B",
+      "causes": [
+        {
+          "text": "Verdrahtungsfehler",
+          "remedy": "Verkabelung prüfen und korrigieren"
+        },
+        {
+          "text": "Nicht kompatible Sofware-Version",
+          "remedy": "Prüfen Sie die Software-Version des Bedienteils und der Kesselsteuerung"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 14"
+    },
+    {
+      "code": "4016",
+      "meaning": "Master BUS",
+      "behavior": "Fehler in der BUS-Verbindung zum Master-Bedienteil. Anschluss: X1A oder X1B",
+      "causes": [
+        {
+          "text": "Verdrahtungsfehler",
+          "remedy": "Verkabelung prüfen und korrigieren"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 14"
+    },
+    {
+      "code": "4021",
+      "meaning": "Funk-Fernbedienung, kein Signal",
+      "behavior": "Funk-Fernbedienung liefert kein Signal",
+      "causes": [
+        {
+          "text": "Akku leer",
+          "remedy": "Akku über USB-Anschluss aufladen"
+        },
+        {
+          "text": "Funk-Fernbedienung außerhalb Reichweite",
+          "remedy": "Funk-Fernbedienung näher zum Funk-Empfänger platzieren"
+        },
+        {
+          "text": "Funk-Fernbedienung defekt",
+          "remedy": "Funk-Fernbedienung tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 15"
+    },
+    {
+      "code": "4022",
+      "meaning": "Externer Fehler KS",
+      "behavior": "Der Messkreis des Fühlers hat einen Kurzschluss. Anschluss: X20",
+      "causes": [
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur unterhalb Messbereich (< -10 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "5, 11"
+    },
+    {
+      "code": "4023",
+      "meaning": "Funk-Fernbedienungsempfänger",
+      "behavior": "Funk-Fernbedienungsempfänger hat keine Kabelverbindung zum Touch-Bedienteil",
+      "causes": [
+        {
+          "text": "Funk-Fernbedienungsempfänger hat keine Kabelverbindung zum Touch-Bedienteil",
+          "remedy": "Verbindung kontrollieren / herstellen"
+        },
+        {
+          "text": "Funk-Fernbedienungsempfänger defekt",
+          "remedy": "Funk-Fernbedienungsempfänger tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 15"
+    },
+    {
+      "code": "4024",
+      "meaning": "Externer Sensor HK",
+      "behavior": "Funk-Fernbedienungsempfänger hat keine Kabelverbindung zum Touch-Bedienteil",
+      "causes": [
+        {
+          "text": "Fühler nicht angesteckt",
+          "remedy": "Fühler anstecken, Stecker prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Verdrahtungsfehler",
+          "remedy": "Verkabelung prüfen und korrigieren"
+        },
+        {
+          "text": "Eingang der Kesselsteuerung defekt",
+          "remedy": "Kesselsteuerung tauschen"
+        },
+        {
+          "text": "Eingang des Touch-Bedienteils defekt",
+          "remedy": "Touch-Bedienteil tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 15"
+    },
+    {
+      "code": "4025",
+      "meaning": "Funk-Fernbedienung, Batteriewarnung",
+      "behavior": "Der Ladestand des Akkus ist gering",
+      "causes": [
+        {
+          "text": "Der Ladestand des Akkus ist gering",
+          "remedy": "Akku über USB-Anschluss aufladen"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 15"
+    },
+    {
+      "code": "5000",
+      "meaning": "PE1 Reservefühler1 FB",
+      "behavior": "Der Messkreis des Fühlers ist offen. Anschluss: R1",
+      "causes": [
+        {
+          "text": "Fühler nicht angesteckt",
+          "remedy": "Fühler anstecken, Stecker prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur oberhalb Messbereich (> 130 °C) Die Eingänge R1 und R2 an der Kesselsteuerung können optional als Pufferfühler, Raumsensor, Vorlauffühler und Warmwasserfühler verwendet sein"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 10"
+    },
+    {
+      "code": "5001",
+      "meaning": "PE1 Reservefühler1 KS",
+      "behavior": "Der Messkreis des Fühlers hat einen Kurzschluss. Anschluss: R1",
+      "causes": [
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur unterhalb Messbereich (< -10 °C) Die Eingänge R1 und R2 an der Kesselsteuerung können optional als Pufferfühler, Raumsensor, Vorlauffühler und Warmwasserfühler verwendet sein"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 12"
+    },
+    {
+      "code": "5002",
+      "meaning": "PE1 Reservefühler2 FB",
+      "behavior": "Der Messkreis des Fühlers ist offen. Anschluss: R2",
+      "causes": [
+        {
+          "text": "Fühler nicht angesteckt",
+          "remedy": "Fühler anstecken, Stecker prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur oberhalb Messbereich (> 130 °C) Die Eingänge R1 und R2 an der Kesselsteuerung können optional als Pufferfühler, Raumsensor, Vorlauffühler und Warmwasserfühler verwendet sein"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 10"
+    },
+    {
+      "code": "5003",
+      "meaning": "PE1 Reservefühler2 KS",
+      "behavior": "Der Messkreis des Fühlers hat einen Kurzschluss. Anschluss: R2",
+      "causes": [
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur unterhalb Messbereich (< -10 °C) Die Eingänge R1 und R2 an der Kesselsteuerung können optional als Pufferfühler, Raumsensor, Vorlauffühler und Warmwasserfühler verwendet sein"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 12"
+    },
+    {
+      "code": "5004",
+      "meaning": "PE1 Außenfühler FB",
+      "behavior": "Der Messkreis des Fühlers ist offen. Anschluss: AF",
+      "causes": [
+        {
+          "text": "Fühler nicht angesteckt",
+          "remedy": "Fühler anstecken, Stecker prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur oberhalb Messbereich (> 130 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 9"
+    },
+    {
+      "code": "5005",
+      "meaning": "PE1 Außenfühler KS",
+      "behavior": "Der Messkreis des Fühlers hat einen Kurzschluss. Anschluss: AF",
+      "causes": [
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur unterhalb Messbereich (< -10 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 11"
+    },
+    {
+      "code": "5006",
+      "meaning": "PE1 Kesselfühler FB",
+      "behavior": "Der Messkreis des Fühlers ist offen. Anschluss: KF",
+      "causes": [
+        {
+          "text": "Fühler nicht angesteckt",
+          "remedy": "Fühler anstecken, Stecker prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur oberhalb Messbereich (> 130 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 9"
+    },
+    {
+      "code": "5007",
+      "meaning": "PE1 Kesselfühler KS",
+      "behavior": "Der Messkreis des Fühlers hat einen Kurzschluss. Anschluss: KF",
+      "causes": [
+        {
+          "text": "Fühler defekt",
+          "remedy": "Widerstandswert messen (2k Ω bei 25 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur unterhalb Messbereich (< -10 °C)"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 11"
+    },
+    {
+      "code": "5008",
+      "meaning": "PE1 Abgasfühler FB",
+      "behavior": "Abgasfühlerbruch, Messkreis Abgasfühler ist offen, Eingang RGF. Anschluss: RGF",
+      "causes": [
+        {
+          "text": "Fühler nicht angesteckt",
+          "remedy": "Fühler am Eingang anstecken"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler messen (ca. 5 mV bei 125 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur oberhalb Messbereich (max. 1100 °C)"
+        },
+        {
+          "text": "Messeingang defekt",
+          "remedy": "Kesselsteuerung tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 16"
+    },
+    {
+      "code": "5010",
+      "meaning": "PE1 Flammraumfühler FB",
+      "behavior": "Flammraumtemperaturfühlerbruch, Messkreis Flammraumtemperaturfühler ist offen, Eingang FRT. Anschluss: FRT",
+      "causes": [
+        {
+          "text": "Fühler nicht angesteckt",
+          "remedy": "Fühler am Eingang anstecken"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler messen (ca. 5 mV bei 125 °C) bei Bedarf tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlertemperatur außerhalb des Messbereichs (-10 °C bis 130 °C)",
+          "remedy": "Fühlertemperatur oberhalb Messbereich (max. 1100 °C)"
+        },
+        {
+          "text": "Eingang der Kesselsteuerung defekt",
+          "remedy": "Kesselsteuerung tauschen Speichern Sie die Logfiles mittels USB-Stick am Touch-Bedienteil für genauere Analysen"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 16"
+    },
+    {
+      "code": "5012",
+      "meaning": "PE1 Unterdruckmessdose FB",
+      "behavior": "Messkreis der Unterdruckmessung offen. Anschluss: UP",
+      "causes": [
+        {
+          "text": "Fühler defekt",
+          "remedy": "Unterdruckmessdose oder Signalkabel tauschen"
+        },
+        {
+          "text": "Kein Signal",
+          "remedy": "Unterdruckmessdose tauschen"
+        },
+        {
+          "text": "Falsches Signal",
+          "remedy": "Polarität und Signal am Eingang der Kesselsteuerung prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 17"
+    },
+    {
+      "code": "5013",
+      "meaning": "PE1 Unterdruckmessdose KS",
+      "behavior": "Messkreis der Unterdruckmessung hat einen Kurzschluss. Anschluss: UP",
+      "causes": [
+        {
+          "text": "Fühler defekt",
+          "remedy": "Unterdruckmessdose oder Signalkabel tauschen"
+        },
+        {
+          "text": "Signal zu hoch",
+          "remedy": "Signal über 10V"
+        },
+        {
+          "text": "Falsches Signal",
+          "remedy": "Polarität und Signal am Eingang der Kesselsteuerung prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 17"
+    },
+    {
+      "code": "5016",
+      "meaning": "PE1 Analogeingang2 FB",
+      "behavior": "Analoger Eingang 1 / 2 Fühlerbruch, Messkreis vom analogen Eingang offen, Eingang AE1/AE2. Anschluss: AE2",
+      "causes": [
+        {
+          "text": "Falsches Signal",
+          "remedy": "Polarität und Signal am Eingang der Kesselsteuerung prüfen"
+        },
+        {
+          "text": "Fühler defekt",
+          "remedy": "Unterdruckmessdose oder Signalkabel tauschen"
+        },
+        {
+          "text": "Wiegesystem ist aktiv (Eingang AE2)",
+          "remedy": "Einstellungen prüfen im Menü Pellematic, Füllstand"
+        },
+        {
+          "text": "Wiegesystem nicht angeschlossen",
+          "remedy": "Stecker vom Wiegesystem anschließen und Lernen durchführen"
+        },
+        {
+          "text": "Bei geschlossenem Messkreis am Eingang AK wurde Lernen durchgeführt (nur bei FA CP021D)",
+          "remedy": "Lernen nur durchführen wenn der Messkreis am Eingang AK offen ist"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 19"
+    },
+    {
+      "code": "5018",
+      "meaning": "PE1 Motor Turbine",
+      "behavior": "Störungen am Ausgang. Anschluss: VAK",
+      "causes": [
+        {
+          "text": "Motor/Pumpe/Gebläse defekt",
+          "remedy": "Motor/Pumpe/Gebläse tauschen"
+        },
+        {
+          "text": "Überhöhte Stromaufnahme",
+          "remedy": "Eingestellte Grenzwerte im Menü Ausgänge prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 20"
+    },
+    {
+      "code": "5019",
+      "meaning": "PE1 Glühstab",
+      "behavior": "Störungen am Ausgang. Anschluss: ZUEND",
+      "causes": [
+        {
+          "text": "Motor/Pumpe/Gebläse defekt",
+          "remedy": "Motor/Pumpe/Gebläse tauschen"
+        },
+        {
+          "text": "Überhöhte Stromaufnahme",
+          "remedy": "Eingestellte Grenzwerte im Menü Ausgänge prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 20"
+    },
+    {
+      "code": "5020",
+      "meaning": "PE1 Motor Aschebox",
+      "behavior": "Störungen am Ausgang. Anschluss: AV",
+      "causes": [
+        {
+          "text": "Motor/Pumpe/Gebläse defekt",
+          "remedy": "Motor/Pumpe/Gebläse tauschen"
+        },
+        {
+          "text": "Überhöhte Stromaufnahme",
+          "remedy": "Eingestellte Grenzwerte im Menü Ausgänge prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 20"
+    },
+    {
+      "code": "5021",
+      "meaning": "PE1 Motor Res1",
+      "behavior": "Störungen am Ausgang. Anschluss: RES1",
+      "causes": [
+        {
+          "text": "Motor/Pumpe/Gebläse defekt",
+          "remedy": "Motor/Pumpe/Gebläse tauschen"
+        },
+        {
+          "text": "Überhöhte Stromaufnahme",
+          "remedy": "Eingestellte Grenzwerte im Menü Ausgänge prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 20"
+    },
+    {
+      "code": "5022",
+      "meaning": "PE1 Magnetventil",
+      "behavior": "Störungen am Ausgang. Anschluss: MA",
+      "causes": [
+        {
+          "text": "Motor/Pumpe/Gebläse defekt",
+          "remedy": "Motor/Pumpe/Gebläse tauschen"
+        },
+        {
+          "text": "Überhöhte Stromaufnahme",
+          "remedy": "Eingestellte Grenzwerte im Menü Ausgänge prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 20"
+    },
+    {
+      "code": "5023",
+      "meaning": "PE1 Motor Reinigung",
+      "behavior": "Störungen am Ausgang. Anschluss: RM",
+      "causes": [
+        {
+          "text": "Motor/Pumpe/Gebläse defekt",
+          "remedy": "Motor/Pumpe/Gebläse tauschen"
+        },
+        {
+          "text": "Überhöhte Stromaufnahme",
+          "remedy": "Eingestellte Grenzwerte im Menü Ausgänge prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 20"
+    },
+    {
+      "code": "5024",
+      "meaning": "PE1 Abgasgebläse",
+      "behavior": "Störungen am Ausgang. Anschluss: SZ",
+      "causes": [
+        {
+          "text": "Motor/Pumpe/Gebläse defekt",
+          "remedy": "Motor/Pumpe/Gebläse tauschen"
+        },
+        {
+          "text": "Überhöhte Stromaufnahme",
+          "remedy": "Eingestellte Grenzwerte im Menü Ausgänge prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 20"
+    },
+    {
+      "code": "5025",
+      "meaning": "PE1 Umwaelzpumpe",
+      "behavior": "Störungen am Ausgang. Anschluss: UW",
+      "causes": [
+        {
+          "text": "Motor/Pumpe/Gebläse defekt",
+          "remedy": "Motor/Pumpe/Gebläse tauschen"
+        },
+        {
+          "text": "Überhöhte Stromaufnahme",
+          "remedy": "Eingestellte Grenzwerte im Menü Ausgänge prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 20"
+    },
+    {
+      "code": "5026",
+      "meaning": "PE1 Motor Raumentnahme",
+      "behavior": "Fehler am Motor Raumentnahme, Ausgang RA. Anschluss: RA",
+      "causes": [
+        {
+          "text": "Motor ausgesteckt",
+          "remedy": "Motor einstecken, Kabelverbindung prüfen"
+        },
+        {
+          "text": "Thermokontakt (Klixon) hat ausgelöst",
+          "remedy": "Motor abkühlen lassen"
+        },
+        {
+          "text": "Motor steckt fest",
+          "remedy": "Pellets und Staub aus Schnecke entfernen"
+        },
+        {
+          "text": "Motor defekt",
+          "remedy": "Motor tauschen"
+        },
+        {
+          "text": "Falsche Verkabelung Motor Raumentnahme",
+          "remedy": "Verkabelung prüfen (Thermokontakt Klixon)"
+        },
+        {
+          "text": "Überhöhte Stromaufnahme",
+          "remedy": "Eingestellte Grenzwerte prüfen System mit Saugsonde: Prüfen Sie, ob der Kurzschlussbügel am 5-poligen Stecker vom Motor Raumentahme zwischen Pin 15 & 16 angebracht ist. Beachten Sie: Die Störungsmeldung erscheint auch bei Schneckenanlagen, wenn 4 Minuten lang keine Pellets am KAP RA (Kapazitiver Sensor am Brenner) sichtbar sind"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 21"
+    },
+    {
+      "code": "5027",
+      "meaning": "PE1 Motor Res2",
+      "behavior": "Störungen am Ausgang. Anschluss: ZW",
+      "causes": [
+        {
+          "text": "Motor/Pumpe/Gebläse defekt",
+          "remedy": "Motor/Pumpe/Gebläse tauschen"
+        },
+        {
+          "text": "Überhöhte Stromaufnahme",
+          "remedy": "Eingestellte Grenzwerte im Menü Ausgänge prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 20"
+    },
+    {
+      "code": "5028",
+      "meaning": "PE1 Motor Zwischen",
+      "behavior": "Störungen am Ausgang. Anschluss: RES1",
+      "causes": [
+        {
+          "text": "Motor/Pumpe/Gebläse defekt",
+          "remedy": "Motor/Pumpe/Gebläse tauschen"
+        },
+        {
+          "text": "Überhöhte Stromaufnahme",
+          "remedy": "Eingestellte Grenzwerte im Menü Ausgänge prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 20"
+    },
+    {
+      "code": "5029",
+      "meaning": "PE1 Motor Einschub",
+      "behavior": "Störungen am Ausgang. Anschluss: ES",
+      "causes": [
+        {
+          "text": "Motor/Pumpe/Gebläse defekt",
+          "remedy": "Motor/Pumpe/Gebläse tauschen"
+        },
+        {
+          "text": "Überhöhte Stromaufnahme",
+          "remedy": "Eingestellte Grenzwerte im Menü Ausgänge prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 20"
+    },
+    {
+      "code": "5030",
+      "meaning": "PE1 Lueftergebläse",
+      "behavior": "Störungen am Ausgang. Anschluss: LUFT",
+      "causes": [
+        {
+          "text": "Motor/Pumpe/Gebläse defekt",
+          "remedy": "Motor/Pumpe/Gebläse tauschen"
+        },
+        {
+          "text": "Überhöhte Stromaufnahme",
+          "remedy": "Eingestellte Grenzwerte im Menü Ausgänge prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "6, 20"
+    },
+    {
+      "code": "5031",
+      "meaning": "PE Endschalter Kugelschleuse",
+      "behavior": "Die Endposition der Kugelschleuse wurde nach 2 Minuten nicht erkannt (Mikroschalter am Zwischenbehälter). Anschluss: DE1",
+      "causes": [
+        {
+          "text": "Position der Kugelschleuse am Zwischenbehälter nicht erreicht (Mikroschalter schaltet nicht)"
+        },
+        {
+          "text": "Pellets Blockade",
+          "remedy": "Pelletsblockade beseitigen"
+        },
+        {
+          "text": "Motor RES1 nicht aktiviert",
+          "remedy": "Motor RES1 aktivieren"
+        },
+        {
+          "text": "Endschalter defekt",
+          "remedy": "Verkabelung prüfen, Endschalter prüfen und bei Bedarf tauschen"
+        }
+      ],
+      "remedies": [
+        "Durch den Anlagenbetreiber: Prüfen Sie, ob im Pelletslagerraum Pellets vorhanden sind"
+      ],
+      "page": "6, 28"
+    },
+    {
+      "code": "5032",
+      "meaning": "PE1 Not-Aus",
+      "behavior": "Not-Aus Schalter wurde betätigt, Eingang NOT-AUS. Anschluss: NOT",
+      "causes": [
+        {
+          "text": "Stecker Not-Aus (41 43) an der Kesselsteuerung ausgesteckt",
+          "remedy": "Stecker Not-Aus an der Kesselsteuerung einstecken, Kabelverbindung prüfen"
+        },
+        {
+          "text": "NOT–AUS-Schalter defekt",
+          "remedy": "NOT–AUS-Schalter tauschen"
+        }
+      ],
+      "remedies": [
+        "Durch den Anlagenbetreiber: Prüfen Sie, ob der Not-Aus Schalter betätigt wurde. Der Not-Aus Schalter befindet sich meist beim Eingang zum Heizraum"
+      ],
+      "page": "7, 22"
+    },
+    {
+      "code": "5033",
+      "meaning": "PE1 Sicherheitsth",
+      "behavior": "Sicherheitstemperaturbegrenzer (STB) hat ausgelöst, Eingang STB. Anschluss: STB",
+      "causes": [
+        {
+          "text": "STB ausgesteckt",
+          "remedy": "STB einstecken, Kabelverbindung prüfen"
+        },
+        {
+          "text": "STB defekt",
+          "remedy": "STB tauschen"
+        },
+        {
+          "text": "Ein Kessel im Kaskadensystem hat die Netz-Spannungsversorgung verloren",
+          "remedy": "Prüfen Sie die Spannungsversorgung der Kesselsteuerung"
+        },
+        {
+          "text": "Ausgangsfehler",
+          "remedy": "Bei einem Ausgangsfehler wird auch der Fehler STB ausgelöst"
+        },
+        {
+          "text": "Ein 230V Ausgang ist defekt",
+          "remedy": "230V Ausgänge prüfen, Überprüfung mittels Strommessung durchführen"
+        },
+        {
+          "text": "Sicherung F2 defekt",
+          "remedy": "Sicherung tauschen Sollte ein Ausgang defekt sein, werden alle für Ausgänge möglichen Störungsmeldungen + Störung STB ausgegeben"
+        }
+      ],
+      "remedies": [
+        "Durch den Anlagenbetreiber: Der Sicherheitstemperaturbegrenzer hat ausgelöst. Nur nach Absprache mit Ihrem Servicetechniker darf dieser zurückgesetzt werden"
+      ],
+      "page": "7, 22"
+    },
+    {
+      "code": "5034",
+      "meaning": "PE1 Zuendung",
+      "behavior": "Zündkriterium wurde nach 3 Versuchen nicht erreicht",
+      "causes": [
+        {
+          "text": "Glühstab defekt",
+          "remedy": "Widerstandswert Glühstab prüfen (<250 Ω = OK / >250 Ω = tauschen)"
+        },
+        {
+          "text": "Zündrohr verschmutzt",
+          "remedy": "Zündrohr prüfen und bei Bedarf ausbauen und reinigen"
+        },
+        {
+          "text": "Unzureichende Luftzirkulation",
+          "remedy": "Lüfterklappe prüfen, Funktion Brennergebläse, Zugluft frei von Belag"
+        },
+        {
+          "text": "Flammraumtemperaturfühler/Abgasfühler verschmutzt",
+          "remedy": "Flammraumtemperaturfühler/Abgasfühler prüfen"
+        },
+        {
+          "text": "Das Zündkriterium (50 °C) bei Verwendung eines Rauchgasfühlers wurde nicht erreicht",
+          "remedy": "Rauchgasfühler prüfen und bei Bedarf tauschen"
+        },
+        {
+          "text": "Das Zündkriterium (120 °C) bei Verwendung eines Flammraumtemperaturfühlers wurde nicht erreicht",
+          "remedy": "Flammraumtemperaturfühler prüfen und bei Bedarf tauschen"
+        },
+        {
+          "text": "Keine Pellets am Brennteller vorhanden",
+          "remedy": "Austragungssystem vom Pelletslager bis zum Zwischenbehälter prüfen"
+        },
+        {
+          "text": "Pelletslagerraum leer",
+          "remedy": "Dauereinschub nach Befüllung des Lagerraums einmalig aktivieren Speichern Sie die Logfiles mittels USB-Stick am Touch-Bedienteil für genauere Analysen"
+        }
+      ],
+      "remedies": [
+        "Durch den Anlagenbetreiber: Prüfen Sie, ob im Pelletslagerraum Pellets vorhanden sind. Reinigen Sie das Zündrohr und das Brennteller im Brennraum. Prüfen Sie ob der Flammraumtemperaturfühler nach durchgeführter Kesselreinigung wieder korrekt platziert wurde"
+      ],
+      "page": "7, 23"
+    },
+    {
+      "code": "5035",
+      "meaning": "PE1 Zuendung",
+      "behavior": "Zündkriterium wurde nach 3 Versuchen nicht erreicht",
+      "causes": [
+        {
+          "text": "Glühstab defekt",
+          "remedy": "Glühstab prüfen (<250 Ω = OK / >250 Ω = tauschen)"
+        },
+        {
+          "text": "Zündrohr verschmutzt",
+          "remedy": "Zündrohr prüfen und bei Bedarf ausbauen und reinigen"
+        },
+        {
+          "text": "Unzureichende Luftzirkulation",
+          "remedy": "Lüfterklappe prüfen, Funktion Brennergebläse, Zugluft frei von Belag"
+        },
+        {
+          "text": "Flammraumtemperaturfühler/Abgasfühler verschmutzt",
+          "remedy": "Flammraumtemperaturfühler/Abgasfühler prüfen"
+        },
+        {
+          "text": "Das Zündkriterium (50 °C) bei Verwendung eines Rauchgasfühlers wurde nicht erreicht",
+          "remedy": "Rauchgasfühler prüfen und bei Bedarf tauschen"
+        },
+        {
+          "text": "Das Zündkriterium (120 °C) bei Verwendung eines Flammraumtemperaturfühlers wurde nicht erreicht",
+          "remedy": "Flammraumtemperaturfühler prüfen und bei Bedarf tauschen"
+        },
+        {
+          "text": "Keine Pellets am Brennteller vorhanden",
+          "remedy": "Austragungssystem vom Pelletslager bis zum Zwischenbehälter prüfen"
+        },
+        {
+          "text": "Pelletslagerraum leer",
+          "remedy": "Dauereinschub nach Befüllung des Lagerraums einmalig aktivieren Speichern Sie die Logfiles mittels USB-Stick am Touch-Bedienteil für genauere Analysen"
+        }
+      ],
+      "remedies": [
+        "Durch den Anlagenbetreiber: Prüfen Sie, ob im Pelletslagerraum Pellets vorhanden sind. Reinigen Sie das Zündrohr und das Brennteller im Brennraum. Prüfen Sie ob der Flammraumtemperaturfühler nach durchgeführter Kesselreinigung wieder korrekt platziert wurde"
+      ],
+      "page": "7, 24"
+    },
+    {
+      "code": "5036",
+      "meaning": "PE1 FlammÜberwachung",
+      "behavior": "Fällt die Flammraumtemperatur im Modus Leistungsbrand unter 120 °C, wird ein Überwachungszeitraum von 12 Minuten gestartet (Glühstab aktiv + erhöhter Einschub + Abgasgebläse + Luft). Steigt die Temperatur in diesem Zeitraum nicht an, wird die Störungsmeldung ausgegeben, welche 2x automatisch quittiert wird. Steigt die Temperatur nach dem dritten Versuch nicht an, erscheint die Störungsmeldung [5037]",
+      "causes": [
+        {
+          "text": "Brückenbildung im Zwischenbehälter",
+          "remedy": "Brückenbildung beseitigen"
+        },
+        {
+          "text": "Saugintervall zu hoch",
+          "remedy": "Saugintervall verringern"
+        }
+      ],
+      "remedies": [
+        "Durch den Anlagenbetreiber: Prüfen Sie, ob im Pelletslagerraum Pellets vorhanden sind. Speichern Sie die Logfiles mittels USB-Stick am Touch-Bedienteil für genauere Analysen"
+      ],
+      "page": "7, 24"
+    },
+    {
+      "code": "5037",
+      "meaning": "PE1 FlammÜberwachung",
+      "causes": [],
+      "remedies": [],
+      "page": "7"
+    },
+    {
+      "code": "5038",
+      "meaning": "PE1 BSK offen",
+      "behavior": "Die Endlage Brandschutzklappe (BSK) Auf wurde nach 150 Sekunden nicht erreicht. Anschluss: BSK 1 2",
+      "causes": [
+        {
+          "text": "BSK ausgesteckt",
+          "remedy": "BSK einstecken, Kabelverbindung prüfen"
+        },
+        {
+          "text": "BSK erreicht den Endschalter AUF nicht",
+          "remedy": "Kugelhahn auf Leichtgängigkeit prüfen"
+        },
+        {
+          "text": "Kein Signal obwohl Kugelhahn offen ist",
+          "remedy": "Verkabelung prüfen, BSK prüfen Sicherheitstemperaturbegrenzer am Brenner hat aufgrund zu hoher Oberflächentemperatur ausgelöst"
+        },
+        {
+          "text": "Motor Brandschutzklappe defekt",
+          "remedy": "Motor Brandschutzklappe prüfen"
+        },
+        {
+          "text": "Kugelhahn defekt",
+          "remedy": "Kugelhahn prüfen"
+        },
+        {
+          "text": "Zusatztrelais VAK defekt",
+          "remedy": "Zusatzrelais VAK prüfen, 24 Volt Versorgung messen"
+        },
+        {
+          "text": "Saugturbine nicht angesteckt",
+          "remedy": "Saugturbine anstecken. 24 Volt Versorgung zu Zusatzrelais VAK messen"
+        }
+      ],
+      "remedies": [],
+      "page": "7, 25"
+    },
+    {
+      "code": "5039",
+      "meaning": "PE1 BSK geschlossen",
+      "behavior": "Die Endlage Brandschutzklappe Zu wurde nach 150 Sekunden nicht erreicht. Anschluss: BSK 3 4",
+      "causes": [
+        {
+          "text": "BSK ausgesteckt",
+          "remedy": "BSK einstecken, Kabelverbindung prüfen"
+        },
+        {
+          "text": "BSK erreicht den Endschalter ZU nicht",
+          "remedy": "Kugelhahn auf Leichtgängigkeit prüfen. Prüfen, ob Fremdteile das Schließen verhindern"
+        },
+        {
+          "text": "Kein Signal obwohl Kugelhahn geschlossen ist",
+          "remedy": "Verkabelung prüfen, BSK prüfen"
+        },
+        {
+          "text": "Sicherheitstemperaturbegrenzer am Brenner hat ausgelöst",
+          "remedy": "Der Kessel geht aufgrund zu hoher Oberflächentemperatur vom Brenner in Störungsbetrieb"
+        },
+        {
+          "text": "Motor Brandschutzklappe defekt",
+          "remedy": "Motor Brandschutzklappe prüfen"
+        },
+        {
+          "text": "Kugelhahn defekt",
+          "remedy": "Kugelhahn prüfen"
+        },
+        {
+          "text": "Zusatztrelais VAK defekt",
+          "remedy": "Zusatzrelais VAK prüfen , 24 Volt Versorgung messen"
+        },
+        {
+          "text": "Saugturbine nicht angesteckt",
+          "remedy": "Saugturbine anstecken. 24 Volt Versorgung zu Zusatzrelais VAK messen"
+        }
+      ],
+      "remedies": [],
+      "page": "7, 25"
+    },
+    {
+      "code": "5040",
+      "meaning": "PE1 BSK Endschalter",
+      "behavior": "Beide Endschalter (Eingang BSK 5–6 und Eingang BSK 3–4) der Brandschutzklappe (BSK) sind gleichzeitig geschlossen. Anschluss: BSK 1 2 3 4",
+      "causes": [
+        {
+          "text": "Beide Endschalter BSK aktiv",
+          "remedy": "BSK prüfen, Kabelverbindung prüfen, Stecker prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "7, 25"
+    },
+    {
+      "code": "5041",
+      "meaning": "PE1 Unterdruck",
+      "behavior": "Wird der Unterdruck im Kessel innerhalb der Fehlerzeit (60 sec.) nach 3 Versuchen nicht erreicht, erscheint die Störungsmeldung [5042]. Anschluss: UP, SZ, LUFT",
+      "causes": [
+        {
+          "text": "Schlauch der Unterdruckmessdose ist nicht verbunden",
+          "remedy": "Schlauch verbinden"
+        },
+        {
+          "text": "Schlauch der Unterdruckmessdose ist verstopft",
+          "remedy": "Schlauch lösen, Schlauch ausblasen"
+        },
+        {
+          "text": "Unterdruckmessdose defekt",
+          "remedy": "Ändert sich der Wert des Unterdrucks innerhalb von 7 Minuten nicht, ist"
+        },
+        {
+          "text": "Die Unterdruckmessdose defekt",
+          "remedy": "Unterdruckmessdose tauschen"
+        },
+        {
+          "text": "Verkabelung der Unterdruckmessdose falsch",
+          "remedy": "Verkabelung prüfen und bei Bedarf korrigieren"
+        },
+        {
+          "text": "Unterdruck zu gering",
+          "remedy": "Schlauch der Unterdruckmessdose prüfen ► Lufteinlass über der Aschetür"
+        },
+        {
+          "text": "Durchbürsten (nur bei PES 10–64)",
+          "remedy": "Kesseltür auf Dichtheit prüfen, Abgasabführung des Kessels auf Verunreinigung prüfen, bei Bedarf reinigen Brennwertwärmetauscher des Kessels auf Verunreinigung prüfen, bei Bedarf reinigen"
+        },
+        {
+          "text": "Bei Brennwertgeräten im Falle von Verunreinigungen",
+          "remedy": "Wasserzulauf bzw. Reinigungssystem prüfen"
+        },
+        {
+          "text": "Abgasgebläse des Kessels auf Verunreinigung prüfen und bei Bedarf reinigen",
+          "remedy": "Abgasgebläse des Kessels auf Funktion prüfen und bei Bedarf tauschen"
+        },
+        {
+          "text": "Falsche Kesseleinstellungen",
+          "remedy": "Einstellungen im Menü Unterdruck kontrollieren Funktion der Lüfterklappe prüfen und gegebenenfalls reinigen"
+        },
+        {
+          "text": "Zu wenig Verbrennungsluft",
+          "remedy": "Luftzufuhr zum Kessel prüfen Speichern Sie die Logfiles mittels USB-Stick am Touch-Bedienteil für genauere Analysen"
+        }
+      ],
+      "remedies": [
+        "Durch den Anlagenbetreiber: Die Kesseltür ist offen ► Kesseltür zur Gänze schließen. Der Kessel ist verunreinigt ► Führen Sie eine Kesselreinigung durch. Zu wenig Verbrennungsluft ► Stellen Sie sicher, dass der Kessel mit ausreichend Frischluft versorgt ist"
+      ],
+      "page": "7, 18"
+    },
+    {
+      "code": "5042",
+      "meaning": "PE1 Unterdruck",
+      "behavior": "Wird der Unterdruck im Kessel innerhalb der Fehlerzeit (60 sec.) nach 3 Versuchen nicht erreicht, erscheint die Störungsmeldung [5042]. Anschluss: UP, SZ, LUFT",
+      "causes": [
+        {
+          "text": "Schlauch der Unterdruckmessdose ist nicht verbunden",
+          "remedy": "Schlauch verbinden"
+        },
+        {
+          "text": "Schlauch der Unterdruckmessdose ist verstopft",
+          "remedy": "Schlauch lösen, Schlauch ausblasen"
+        },
+        {
+          "text": "Unterdruckmessdose defekt",
+          "remedy": "Ändert sich der Wert des Unterdrucks innerhalb von 7 Minuten nicht, ist"
+        },
+        {
+          "text": "Die Unterdruckmessdose defekt",
+          "remedy": "Unterdruckmessdose tauschen"
+        },
+        {
+          "text": "Verkabelung der Unterdruckmessdose falsch",
+          "remedy": "Verkabelung prüfen und bei Bedarf korrigieren"
+        },
+        {
+          "text": "Unterdruck zu gering",
+          "remedy": "Schlauch der Unterdruckmessdose prüfen ► Lufteinlass über der Aschetür"
+        },
+        {
+          "text": "Durchbürsten (nur bei PES 10–64)",
+          "remedy": "Kesseltür auf Dichtheit prüfen, Abgasabführung des Kessels auf Verunreinigung prüfen, bei Bedarf reinigen Brennwertwärmetauscher des Kessels auf Verunreinigung prüfen, bei Bedarf reinigen"
+        },
+        {
+          "text": "Bei Brennwertgeräten im Falle von Verunreinigungen",
+          "remedy": "Wasserzulauf bzw. Reinigungssystem prüfen"
+        },
+        {
+          "text": "Abgasgebläse des Kessels auf Verunreinigung prüfen und bei Bedarf reinigen",
+          "remedy": "Abgasgebläse des Kessels auf Funktion prüfen und bei Bedarf tauschen"
+        },
+        {
+          "text": "Falsche Kesseleinstellungen",
+          "remedy": "Einstellungen im Menü Unterdruck kontrollieren Funktion der Lüfterklappe prüfen und gegebenenfalls reinigen"
+        },
+        {
+          "text": "Zu wenig Verbrennungsluft",
+          "remedy": "Luftzufuhr zum Kessel prüfen Speichern Sie die Logfiles mittels USB-Stick am Touch-Bedienteil für genauere Analysen"
+        }
+      ],
+      "remedies": [
+        "Durch den Anlagenbetreiber: Die Kesseltür ist offen ► Kesseltür zur Gänze schließen. Der Kessel ist verunreinigt ► Führen Sie eine Kesselreinigung durch. Zu wenig Verbrennungsluft ► Stellen Sie sicher, dass der Kessel mit ausreichend Frischluft versorgt ist"
+      ],
+      "page": "7, 18"
+    },
+    {
+      "code": "5043",
+      "meaning": "PE1 Saugsystem Befuellung",
+      "behavior": "Behälter ist trotz 3 Saugzyklen zu je 14 Minuten nicht vollständig befüllt. Zwischen den einzelnen Saugzyklen ist eine Pausenzeit aktiv. Die Pausenzeit ist gleich der Saugzeit. Anschluss: KAPZW, RA",
+      "causes": [
+        {
+          "text": "Entnahmesystem stopft",
+          "remedy": "Entnahmesystem auf Leichtgängigkeit prüfen"
+        },
+        {
+          "text": "Entnahmesystem bringt keine Pellets",
+          "remedy": "Brückenbildung im Pelletslagerraum, Brückenbildung beseitigen"
+        },
+        {
+          "text": "Saugturbine ausgesteckt",
+          "remedy": "Saugturbine einstecken"
+        },
+        {
+          "text": "Kabelverbindung prüfen",
+          "remedy": "Motor Raumentnahme einstecken bzw. anschließen"
+        },
+        {
+          "text": "Saugschlauch defekt oder falsch montiert",
+          "remedy": "Saugschlauch tauschen oder korrekte Montage prüfen Speichern Sie die Logfiles mittels USB-Stick am Touch-Bedienteil für genauere Analysen"
+        }
+      ],
+      "remedies": [
+        "Durch den Anlagenbetreiber: Prüfen Sie, ob im Pelletslagerraum Pellets vorhanden sind"
+      ],
+      "page": "7, 26"
+    },
+    {
+      "code": "5044",
+      "meaning": "PE1 Aschebox entleeren",
+      "behavior": "Aschebehälter nahezu voll. Anschluss: ESAV, AV",
+      "causes": [],
+      "remedies": [
+        "Durch den Anlagenbetreiber: Entleeren Sie den vollen Aschebehälter und prüfen Sie den Ascheauslass am Kessel auf eventuelle Verstopfungen"
+      ],
+      "page": "7, 27"
+    },
+    {
+      "code": "5045",
+      "meaning": "PE1 Kugelschleuse",
+      "behavior": "Störungsmeldung erscheint, sobald am Eingang KAP RA für 2 Minuten keine Pellets vorhanden sind. Diese Störungsmeldung quittiert sich vier Mal bevor eine Störung ausgegeben wurde. Anschluss: DE1",
+      "causes": [
+        {
+          "text": "Brückenbildung im Zwischenbehälter",
+          "remedy": "Brückenbildung beseitigen"
+        },
+        {
+          "text": "Staub im Zwischenbehälter",
+          "remedy": "Zwischenbehälter prüfen, entleeren und bei Bedarf reinigen"
+        },
+        {
+          "text": "Saugintervall zu hoch",
+          "remedy": "Saugintervall verringern (Codeebene Menü Pellematic, Saugturbine, Saugintervall)"
+        },
+        {
+          "text": "Kapazitiver Sensor KAP RA defekt",
+          "remedy": "Kapazitiven Sensor KAP RA tauschen"
+        },
+        {
+          "text": "KAP ZW defekt",
+          "remedy": "KAP ZW tauschen"
+        },
+        {
+          "text": "Kugelschleuse defekt",
+          "remedy": "Kugelschleuse tauschen Speichern Sie die Logfiles mittels USB-Stick am Touch-Bedienteil für genauere Analysen"
+        }
+      ],
+      "remedies": [
+        "Durch den Anlagenbetreiber: Prüfen Sie, ob im Pelletslagerraum Pellets vorhanden sind"
+      ],
+      "page": "7, 28"
+    },
+    {
+      "code": "5046",
+      "meaning": "PE1 externer Fehler",
+      "behavior": "Der Messkreis vom Eingang AnalogIN hat einen Kurzschluss. Anschluss: AnalogIN",
+      "causes": [
+        {
+          "text": "Verdrahtungsfehler",
+          "remedy": "Verkabelung prüfen Der Eingang AnalogIN kann für externe Geräte mit potenzialfreiem Störmeldekontakt zur Visualisierung eines Gerätefehlers verwendet werden, z.B. Schmutzwasserpumpe bei Brennwertgeräten"
+        }
+      ],
+      "remedies": [
+        "Durch den Anlagenbetreiber: Prüfen Sie die Schmutzwasserpumpe (falls vorhanden) und führen Sie gegebenenfalls eine Reinigung durch"
+      ],
+      "page": "7, 19"
+    },
+    {
+      "code": "5047",
+      "meaning": "PE1 Motor Einschub / Asche voll",
+      "behavior": "Der Motorstrom der Brennerschnecke/Ascheschnecke übersteigt die werksseitig eingestellte Maximalschwelle (Standard 180mA). Anschluss: ES",
+      "causes": [
+        {
+          "text": "Brennerschnecke oder Ascheschnecke ist blockiert",
+          "remedy": "Leichtgängigkeit der Schnecken prüfen"
+        },
+        {
+          "text": "Überhöhte Stromaufnahme",
+          "remedy": "Eingestellte Grenzwerte prüfen"
+        }
+      ],
+      "remedies": [
+        "Durch den Anlagenbetreiber: Entleeren Sie den vollen Aschebehälter"
+      ],
+      "page": "7, 21"
+    },
+    {
+      "code": "5048",
+      "meaning": "PE1 Brenngasfühler FB",
+      "behavior": "Fehler im Messkreis, Störungsmeldung erscheint nur bei Pellematic Smart. Anschluss: RGF",
+      "causes": [
+        {
+          "text": "Fühler defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "7, 29"
+    },
+    {
+      "code": "5050",
+      "meaning": "PE1 Asche prüfen",
+      "behavior": "Aschebox ist voll. Anschluss: generiert",
+      "causes": [],
+      "remedies": [
+        "Durch den Anlagenbetreiber: Entleeren Sie den vollen Aschebehälter"
+      ],
+      "page": "7, 29"
+    },
+    {
+      "code": "5051",
+      "meaning": "Reserved",
+      "behavior": "Diese Störungsmeldung erscheint, sobald nach 20 Versuchen kein Signal am Eingang DE1 empfangen wird. Anschluss: DE1",
+      "causes": [
+        {
+          "text": "Brennteller prüfen",
+          "remedy": "Brennteller bei Bedarf reinigen und einstellen"
+        },
+        {
+          "text": "Reed- / Induktiver Sensor am Brennerteller keine Funktion",
+          "remedy": "Einstellung Reed- / Induktiver Sensor und Verkabelung prüfen"
+        },
+        {
+          "text": "Reed- / Induktiver Sensor am Brennteller defekt",
+          "remedy": "Reed- / Induktiven Sensor tauschen Speichern Sie die Logfiles mittels USB-Stick am Touch-Bedienteil für genauere Analysen"
+        }
+      ],
+      "remedies": [],
+      "page": "7, 29"
+    },
+    {
+      "code": "5052",
+      "meaning": "PE1 Deckel Behälteranlage offen",
+      "behavior": "Deckel Behälteranlage (bei PEB) offen, Eingang AK. Anschluss: AK",
+      "causes": [
+        {
+          "text": "Endschalter am Deckel defekt",
+          "remedy": "Schalter tauschen Sollte ein Ausgang defekt sein, werden alle für Ausgänge möglichen Störungsmeldungen + Störung STB ausgegeben. Wird an nicht aktiviertem Ausgang der Kesselsteuerung Spannung am Neutralleiter gemessen, werden die jeweiligen Störungsmeldungen ausgegeben"
+        }
+      ],
+      "remedies": [
+        "Durch den Anlagenbetreiber: Prüfen Sie ob der Deckel des Pellets-Vorratsbehälters ordnungsgemäß geschlossen ist"
+      ],
+      "page": "7, 30"
+    },
+    {
+      "code": "5053",
+      "meaning": "PE1 Asche Warnung",
+      "behavior": "Aschebehälter nahezu voll. Anschluss: ESAV, AV",
+      "causes": [
+        {
+          "text": "Endschalter defekt",
+          "remedy": "Endschalter tauschen"
+        },
+        {
+          "text": "Motor-Drehzahl zu gering",
+          "remedy": "Motor, Reed- / Induktiven Sensor und Mikroschalter prüfen"
+        }
+      ],
+      "remedies": [
+        "Durch den Anlagenbetreiber: Entleeren Sie den vollen Aschebehälter und prüfen Sie den Ascheauslass am Kessel auf eventuelle Verstopfungen. Stellen Sie sicher, dass die Aschebox korrekt verschlossen und eingerastet ist"
+      ],
+      "page": "7, 27"
+    },
+    {
+      "code": "5054",
+      "meaning": "PE1 Pellets Warnung",
+      "behavior": "Der Füllstand des Pelletslagerraums ist unter den eingestellten Schwellwert gefallen. Überprüfen Sie den Pelletslagerraum, ob Pellets vorhanden sind. Solange noch Pellets vorhanden sind, läuft die Anlage automatisch weiter. Sie können die Meldung am Touch-Display bestätigen. Die Warnung bleibt im Hintergrund aktiv, bis eine Befüllung eingegeben wird. Sie sollten jetzt bei Ihrem Lieferanten Pellets nachbestellen. Anschluss: AE2",
+      "causes": [
+        {
+          "text": "Fühler nicht angesteckt (AE2)",
+          "remedy": "Fühler anstecken"
+        },
+        {
+          "text": "Parameter falsch eingestellt",
+          "remedy": "Einstellungen im Menü Füllstand prüfen Im Menü FÜLLSTAND kann eine erfolgte Befüllung eingegeben werden. Sollte ein Ausgang defekt sein, werden alle für Ausgänge möglichen Störungsmeldungen + Störung STB ausgegeben. Wird bei nicht aktiviertem Ausgang der Kesselsteuerung Strom am Neutralleiter gemessen, werden die Störungsmeldungen ausgegeben"
+        }
+      ],
+      "remedies": [],
+      "page": "7, 30"
+    },
+    {
+      "code": "5055",
+      "meaning": "Fehler Ausgang VAK",
+      "behavior": "Die Mindestlast (60 W) vom Ausgang ist unterschritten. Anschluss: VAK",
+      "causes": [
+        {
+          "text": "Sicherung F1 defekt",
+          "remedy": "Sicherung tauschen und Anlage neu starten"
+        },
+        {
+          "text": "Anschluss Vakuumturbine",
+          "remedy": "Kontrolle Anschluss Vakuumturbine. Es muss eine Mindestlast von 60 W vorhanden sein"
+        },
+        {
+          "text": "Ausgang defekt",
+          "remedy": "Überprüfung mittels Strommessung, bei Bedarf Kesselsteuerung tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "7, 31"
+    },
+    {
+      "code": "5056",
+      "meaning": "Fehler Ausgang ZUEND",
+      "behavior": "Sollte ein Ausgang defekt sein, werden alle für die Ausgänge möglichen Störungsmeldungen + Störung STB ausgegeben. Wird an nicht aktiviertem Ausgang der Kesselsteuerung Spannung am Neutralleiter gemessen, werden die jeweiligen Störungsmeldungen ausgegeben. Anschluss: ZUEND",
+      "causes": [
+        {
+          "text": "Anschluss fehlerhaft",
+          "remedy": "Verkabelung prüfen"
+        },
+        {
+          "text": "Ausgang defekt",
+          "remedy": "Überprüfung mittels Strommessung, bei Bedarf Kesselsteuerung tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "8, 31"
+    },
+    {
+      "code": "5057",
+      "meaning": "Fehler Ausgang AV",
+      "behavior": "Sollte ein Ausgang defekt sein, werden alle für die Ausgänge möglichen Störungsmeldungen + Störung STB ausgegeben. Wird an nicht aktiviertem Ausgang der Kesselsteuerung Spannung am Neutralleiter gemessen, werden die jeweiligen Störungsmeldungen ausgegeben. Anschluss: AV",
+      "causes": [
+        {
+          "text": "Anschluss fehlerhaft",
+          "remedy": "Verkabelung prüfen"
+        },
+        {
+          "text": "Ausgang defekt",
+          "remedy": "Überprüfung mittels Strommessung, bei Bedarf Kesselsteuerung tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "8, 31"
+    },
+    {
+      "code": "5058",
+      "meaning": "Fehler Ausgang RES2",
+      "behavior": "Sollte ein Ausgang defekt sein, werden alle für die Ausgänge möglichen Störungsmeldungen + Störung STB ausgegeben. Wird an nicht aktiviertem Ausgang der Kesselsteuerung Spannung am Neutralleiter gemessen, werden die jeweiligen Störungsmeldungen ausgegeben. Anschluss: RES2",
+      "causes": [
+        {
+          "text": "Anschluss fehlerhaft",
+          "remedy": "Verkabelung prüfen"
+        },
+        {
+          "text": "Ausgang defekt",
+          "remedy": "Überprüfung mittels Strommessung, bei Bedarf Kesselsteuerung tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "8, 31"
+    },
+    {
+      "code": "5059",
+      "meaning": "Fehler Ausgang MA",
+      "behavior": "Sollte ein Ausgang defekt sein, werden alle für die Ausgänge möglichen Störungsmeldungen + Störung STB ausgegeben. Wird an nicht aktiviertem Ausgang der Kesselsteuerung Spannung am Neutralleiter gemessen, werden die jeweiligen Störungsmeldungen ausgegeben. Anschluss: MA",
+      "causes": [
+        {
+          "text": "Anschluss fehlerhaft",
+          "remedy": "Verkabelung prüfen"
+        },
+        {
+          "text": "Ausgang defekt",
+          "remedy": "Überprüfung mittels Strommessung, bei Bedarf Kesselsteuerung tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "8, 31"
+    },
+    {
+      "code": "5060",
+      "meaning": "Fehler Ausgang RA",
+      "behavior": "Sollte ein Ausgang defekt sein, werden alle für die Ausgänge möglichen Störungsmeldungen + Störung STB ausgegeben. Wird an nicht aktiviertem Ausgang der Kesselsteuerung Spannung am Neutralleiter gemessen, werden die jeweiligen Störungsmeldungen ausgegeben. Anschluss: RA",
+      "causes": [
+        {
+          "text": "Anschluss fehlerhaft",
+          "remedy": "Verkabelung prüfen"
+        },
+        {
+          "text": "Ausgang defekt",
+          "remedy": "Überprüfung mittels Strommessung, bei Bedarf Kesselsteuerung tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "8, 31"
+    },
+    {
+      "code": "5061",
+      "meaning": "Fehler Ausgang SM",
+      "behavior": "Sollte ein Ausgang defekt sein, werden alle für die Ausgänge möglichen Störungsmeldungen + Störung STB ausgegeben. Wird an nicht aktiviertem Ausgang der Kesselsteuerung Spannung am Neutralleiter gemessen, werden die jeweiligen Störungsmeldungen ausgegeben. Anschluss: SM",
+      "causes": [
+        {
+          "text": "Anschluss fehlerhaft",
+          "remedy": "Verkabelung prüfen"
+        },
+        {
+          "text": "Ausgang defekt",
+          "remedy": "Überprüfung mittels Strommessung, bei Bedarf Kesselsteuerung tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "8, 31"
+    },
+    {
+      "code": "5062",
+      "meaning": "Fehler Ausgang SZ",
+      "behavior": "Sollte ein Ausgang defekt sein, werden alle für die Ausgänge möglichen Störungsmeldungen + Störung STB ausgegeben. Wird an nicht aktiviertem Ausgang der Kesselsteuerung Spannung am Neutralleiter gemessen, werden die jeweiligen Störungsmeldungen ausgegeben. Anschluss: SZ",
+      "causes": [
+        {
+          "text": "Anschluss fehlerhaft",
+          "remedy": "Verkabelung prüfen"
+        },
+        {
+          "text": "Ausgang defekt",
+          "remedy": "Überprüfung mittels Strommessung, bei Bedarf Kesselsteuerung tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "8, 31"
+    },
+    {
+      "code": "5063",
+      "meaning": "Fehler Ausgang UW",
+      "behavior": "Sollte ein Ausgang defekt sein, werden alle für die Ausgänge möglichen Störungsmeldungen + Störung STB ausgegeben. Wird an nicht aktiviertem Ausgang der Kesselsteuerung Spannung am Neutralleiter gemessen, werden die jeweiligen Störungsmeldungen ausgegeben. Anschluss: UW",
+      "causes": [
+        {
+          "text": "Anschluss fehlerhaft",
+          "remedy": "Verkabelung prüfen"
+        },
+        {
+          "text": "Ausgang defekt",
+          "remedy": "Überprüfung mittels Strommessung, bei Bedarf Kesselsteuerung tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "8, 31"
+    },
+    {
+      "code": "5064",
+      "meaning": "Fehler Ausgang LUFT",
+      "behavior": "Sollte ein Ausgang defekt sein, werden alle für die Ausgänge möglichen Störungsmeldungen + Störung STB ausgegeben. Wird an nicht aktiviertem Ausgang der Kesselsteuerung Spannung am Neutralleiter gemessen, werden die jeweiligen Störungsmeldungen ausgegeben. Anschluss: LUFT",
+      "causes": [
+        {
+          "text": "Anschluss fehlerhaft",
+          "remedy": "Verkabelung prüfen"
+        },
+        {
+          "text": "Ausgang defekt",
+          "remedy": "Überprüfung mittels Strommessung, bei Bedarf Kesselsteuerung tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "8, 31"
+    },
+    {
+      "code": "5065",
+      "meaning": "Fehler Ausgang RA1",
+      "behavior": "Sollte ein Ausgang defekt sein, werden alle für die Ausgänge möglichen Störungsmeldungen + Störung STB ausgegeben. Wird an nicht aktiviertem Ausgang der Kesselsteuerung Spannung am Neutralleiter gemessen, werden die jeweiligen Störungsmeldungen ausgegeben. Anschluss: RA1",
+      "causes": [
+        {
+          "text": "Anschluss fehlerhaft",
+          "remedy": "Verkabelung prüfen"
+        },
+        {
+          "text": "Ausgang defekt",
+          "remedy": "Überprüfung mittels Strommessung, bei Bedarf Kesselsteuerung tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "8, 31"
+    },
+    {
+      "code": "5066",
+      "meaning": "Fehler Ausgang RES1",
+      "behavior": "Sollte ein Ausgang defekt sein, werden alle für die Ausgänge möglichen Störungsmeldungen + Störung STB ausgegeben. Wird an nicht aktiviertem Ausgang der Kesselsteuerung Spannung am Neutralleiter gemessen, werden die jeweiligen Störungsmeldungen ausgegeben. Anschluss: RES1",
+      "causes": [
+        {
+          "text": "Anschluss fehlerhaft",
+          "remedy": "Verkabelung prüfen"
+        },
+        {
+          "text": "Ausgang defekt",
+          "remedy": "Überprüfung mittels Strommessung, bei Bedarf Kesselsteuerung tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "8, 31"
+    },
+    {
+      "code": "5067",
+      "meaning": "Fehler Ausgang ZW",
+      "behavior": "Sollte ein Ausgang defekt sein, werden alle für die Ausgänge möglichen Störungsmeldungen + Störung STB ausgegeben. Wird an nicht aktiviertem Ausgang der Kesselsteuerung Spannung am Neutralleiter gemessen, werden die jeweiligen Störungsmeldungen ausgegeben. Anschluss: ZW",
+      "causes": [
+        {
+          "text": "Anschluss fehlerhaft",
+          "remedy": "Verkabelung prüfen"
+        },
+        {
+          "text": "Ausgang defekt",
+          "remedy": "Überprüfung mittels Strommessung, bei Bedarf Kesselsteuerung tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "8, 31"
+    },
+    {
+      "code": "5068",
+      "meaning": "Fehler Ausgang ES",
+      "behavior": "Sollte ein Ausgang defekt sein, werden alle für die Ausgänge möglichen Störungsmeldungen + Störung STB ausgegeben. Wird an nicht aktiviertem Ausgang der Kesselsteuerung Spannung am Neutralleiter gemessen, werden die jeweiligen Störungsmeldungen ausgegeben. Anschluss: ES",
+      "causes": [
+        {
+          "text": "Anschluss fehlerhaft",
+          "remedy": "Verkabelung prüfen"
+        },
+        {
+          "text": "Ausgang defekt",
+          "remedy": "Überprüfung mittels Strommessung, bei Bedarf Kesselsteuerung tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "8, 31"
+    },
+    {
+      "code": "5069",
+      "meaning": "Kurzschluss 24V",
+      "behavior": "Ein 24V Eingang/Ausgang hat einen Kurzschluss. Anschluss: 24V Eingänge/",
+      "causes": [
+        {
+          "text": "Ein Fühler oder Schalter vom Schwachstrombereich hat einen Kurzschluss",
+          "remedy": "Angeschlossene Fühler oder Schalter prüfen"
+        },
+        {
+          "text": "Eingang/Ausgang defekt",
+          "remedy": "Kesselsteuerung tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "8, 32"
+    },
+    {
+      "code": "5070",
+      "meaning": "PE1 Wasserdruck zu gering",
+      "behavior": "Der Wasserdruck ist unter 1 bar gefallen. Der Druckschalter hat ausgelöst. Anschluss: AK",
+      "causes": [],
+      "remedies": [
+        "Durch den Anlagenbetreiber: Anlagendruck prüfen und bei Bedarf Heizungswasser nachfüllen. Anlage auf mögliche Leckagen prüfen"
+      ],
+      "page": "8, 32"
+    },
+    {
+      "code": "5071",
+      "meaning": "PE1 Überhitzung Aschekanal",
+      "behavior": "Die Temperatur der Ascheschnecke hat beim Austragen wiederholt 80 °C überschritten. Nach dem dritten Auftreten der Störung wird der Kessel aus Sicherheitsgründen abgeschaltet. Anschluss: R1",
+      "causes": [
+        {
+          "text": "Verbrennung nicht optimal",
+          "remedy": "Brennraum und Verbrennung prüfen"
+        },
+        {
+          "text": "Brennteller prüfen",
+          "remedy": "Brennteller reinigen"
+        }
+      ],
+      "remedies": [],
+      "page": "8, 32"
+    },
+    {
+      "code": "5072",
+      "meaning": "PE1 Wärmetauscherreinigung klemmt",
+      "behavior": "Die Funktion der Wärmetauscherreinigung war für mehr als 60 Sekunden nicht gegeben. Der Anlage bleibt in Betrieb",
+      "causes": [
+        {
+          "text": "Anschluss fehlerhaft",
+          "remedy": "Verkabelung prüfen (DE2)"
+        },
+        {
+          "text": "Fühlerkabel defekt",
+          "remedy": "Fühler tauschen"
+        },
+        {
+          "text": "Wärmetauscherreinigung schwergängig oder blockiert",
+          "remedy": "Wärmetauscherreinigung auf Freigängigkeit kontrollieren (Ausgangstest)"
+        }
+      ],
+      "remedies": [],
+      "page": "8, 32"
+    },
+    {
+      "code": "5073",
+      "meaning": "PE1 kein Durchfluss bei Spülvorrichtung",
+      "behavior": "Es wurde keine Ordnungsgemäßige Spülfunktion erkannt. Die Anlage bleibt in Betrieb",
+      "causes": [
+        {
+          "text": "Anschluss fehlerhaft",
+          "remedy": "Verkabelung prüfen (R2)"
+        },
+        {
+          "text": "Sensor falsch positioniert",
+          "remedy": "Position des Sensors kontrollieren"
+        }
+      ],
+      "remedies": [
+        "Durch den Anlagenbetreiber: Wasserzufuhr und Wasserzuleitung auf einwandfreie Funktion und Dichtheit prüfen"
+      ],
+      "page": "8, 33"
+    }
+  ]
+}

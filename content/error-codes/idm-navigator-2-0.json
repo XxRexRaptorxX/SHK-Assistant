@@ -2,31 +2,2190 @@
   "id": "error-codes.idm-navigator-2-0",
   "visibility": "internal",
   "status": "draft",
-  "source": "TODO: Inhalt fehlt",
+  "source": "Bedienungsanleitung iDM Wärmepumpen mit Navigatorregelung 2.0 (812152 Rev.3), Kap. 4 Störungen, S. 68–77",
   "verifiedBy": "",
   "verifiedAt": "",
   "manufacturer": "iDM",
   "deviceType": "Wärmepumpe",
   "series": [
-    "TODO: Inhalt fehlt"
+    "iDM Wärmepumpen mit Navigatorregelung 2.0 (z. B. TERRA, AERO)"
   ],
-  "controller": "Navigator 2.0",
-  "validity": "TODO: Inhalt fehlt. Bedienungsanleitung der Navigator-Regelung mit Störungsliste wird benötigt",
+  "controller": "Navigator 2.0. Störungsnummer am Display über das Störungssymbol in der Befehlsleiste",
+  "validity": "Bedienungsanleitung 812152 Rev.3, Störungsliste S. 68–74 (Fühlerstörungen 100–197, Anlagenstörungen) und Tipps zur Störungsbehebung S. 75–77. Die Anleitung gilt für alle iDM-Wärmepumpen mit Navigator 2.0, nicht jede Störung kommt bei jedem Gerät vor. Verriegelnde Störungen: Kundendienst rufen. Nach Störung 023 höchstens 1x entriegeln. Die Datei stammt nicht von iDM selbst (Kopie auf assets.sta.io, gleiche Fassung liegt in der Loxone-Bibliothek). Eine neuere Revision kann abweichen.",
   "documents": [
     {
-      "title": "Technische Unterlage myiDM+energy, Navigator 2.0 (enthält keine Störungsliste)",
-      "number": "812184",
-      "edition": "Rev. 9",
-      "url": "https://www.idm-energie.at/wp-content/uploads/2021/04/tu_de_812184_myiDMenergy-Navigator-2.0-2.pdf",
-      "pages": ""
+      "title": "Bedienungsanleitung iDM Wärmepumpen mit Navigatorregelung 2.0",
+      "number": "812152",
+      "edition": "Rev.3",
+      "url": "https://assets.sta.io/site_media/u/files/2019/01/22/IDM_Navigator_2.0_Bedienungsanleitung.pdf",
+      "pages": "68–77"
     }
   ],
   "codes": [
     {
-      "code": "TODO",
-      "meaning": "TODO: Inhalt fehlt",
+      "code": "100",
+      "meaning": "Außenfühler (B32): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "101",
+      "meaning": "Außenfühler (B32): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "102",
+      "meaning": "Wärmepumpenvorlauffühler (B33): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "103",
+      "meaning": "Wärmepumpenvorlauffühler (B33): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "104",
+      "meaning": "HGL-Vorlauffühler (B35): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "105",
+      "meaning": "HGL-Vorlauffühler (B35): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "106",
+      "meaning": "Wärmequellenaustrittsfühler (B36): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "107",
+      "meaning": "Wärmequellenaustrittsfühler (B36): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "108",
+      "meaning": "Wärmespeicherfühler (B38): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "109",
+      "meaning": "Wärmespeicherfühler (B38): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "110",
+      "meaning": "Kältespeicherfühler (B40): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "111",
+      "meaning": "Kältespeicherfühler (B40): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "112",
+      "meaning": "Trinkwassererwärmerfühler unten (B41): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "113",
+      "meaning": "Trinkwassererwärmerfühler unten (B41): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "114",
+      "meaning": "Fühler Frischwasserstation (B42): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "115",
+      "meaning": "Fühler Frischwasserstation (B42): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "116",
+      "meaning": "Vorlauffühler HK A (B51): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "117",
+      "meaning": "Vorlauffühler HK A (B51): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "118",
+      "meaning": "Vorlauffühler HK B (B52): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "119",
+      "meaning": "Vorlauffühler HK B (B52): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "120",
+      "meaning": "Raumfühler HK A (B61): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "121",
+      "meaning": "Raumfühler HK A (B61): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "122",
+      "meaning": "Raumfühler HK B (B62): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "123",
+      "meaning": "Raumfühler HK B (B62): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "124",
+      "meaning": "Heißgasfühler (B71): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "125",
+      "meaning": "Heißgasfühler (B71): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "126",
+      "meaning": "Raum-Feuchtesensor (B31): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "127",
+      "meaning": "Raum-Feuchtesensor (B31): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "128",
+      "meaning": "Niederdrucksensor: Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "129",
+      "meaning": "Niederdrucksensor: Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "130",
+      "meaning": "Vorlauffühler HK C (B53): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "131",
+      "meaning": "Vorlauffühler HK C (B53): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "132",
+      "meaning": "Vorlauffühler HK D (B54): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "133",
+      "meaning": "Vorlauffühler HK D (B54): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "68"
+    },
+    {
+      "code": "134",
+      "meaning": "Raumfühler HK C (B63): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "135",
+      "meaning": "Raumfühler HK C (B63): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "136",
+      "meaning": "Raumfühler HK D (B64): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "137",
+      "meaning": "Raumfühler HK D (B64): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "138",
+      "meaning": "Vorlauffühler HK E (B55): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "139",
+      "meaning": "Vorlauffühler HK E (B55): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "140",
+      "meaning": "Vorlauffühler HK F (B56): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "141",
+      "meaning": "Vorlauffühler HK F (B56): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "142",
+      "meaning": "Vorlauffühler HK G (B57): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "143",
+      "meaning": "Vorlauffühler HK G (B57): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "144",
+      "meaning": "Raumfühler HK E (B65): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "145",
+      "meaning": "Raumfühler HK E (B65): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "146",
+      "meaning": "Raumfühler HK F (B66): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "147",
+      "meaning": "Raumfühler HK F (B66): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "148",
+      "meaning": "Raumfühler HK G (B67): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "149",
+      "meaning": "Raumfühler HK G (B67): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "150",
+      "meaning": "Sauggasfühler Verdampferaustritt (B79): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "151",
+      "meaning": "Sauggasfühler Verdampferaustritt (B79): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "152",
+      "meaning": "Niederdrucktransmitter (B78): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "153",
+      "meaning": "Niederdrucktransmitter (B78): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "154",
+      "meaning": "Solarkollektor Fühler (B73): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "155",
+      "meaning": "Solarkollektor Fühler (B73): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "156",
+      "meaning": "Solarladefühler (B74): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "157",
+      "meaning": "Solarladefühler (B74): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "158",
+      "meaning": "Solarkollektorrücklauffühler (B75): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "159",
+      "meaning": "Solarkollektorrücklauffühler (B75): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "160",
+      "meaning": "Solar-Wärmequellenreferenzfühler (B76): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "161",
+      "meaning": "Solar-Wärmequellenreferenzfühler (B76): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "162",
+      "meaning": "Ansaugluftfühler (B37): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "163",
+      "meaning": "Ansaugluftfühler (B37): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "164",
+      "meaning": "Luftwärmetauscherfühler (B72): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "165",
+      "meaning": "Luftwärmetauscherfühler (B72): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "166",
+      "meaning": "Hochdrucktransmitter (B86): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "167",
+      "meaning": "Hochdrucktransmitter (B86): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "168",
+      "meaning": "Flüssigkeitsleitungsfühler (B87): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "169",
+      "meaning": "Flüssigkeitsleitungsfühler (B87): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "170",
+      "meaning": "Wärmepumpenrücklauffühler (B34): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "171",
+      "meaning": "Wärmepumpenrücklauffühler (B34): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "172",
+      "meaning": "Wärmequelleneintrittsfühler (B43): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "173",
+      "meaning": "Wärmequelleneintrittsfühler (B43): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "178",
+      "meaning": "Ladefühler (B45): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "179",
+      "meaning": "Ladefühler (B45): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "196",
+      "meaning": "Trinkwassererwärmerfühler oben (B48): Kurzschluss",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "197",
+      "meaning": "Trinkwassererwärmerfühler oben (B48): Unterbrechung",
+      "causes": [
+        {
+          "text": "Fühler unterbrochen oder defekt",
+          "remedy": "Widerstandswert überprüfen/Fühler tauschen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "69"
+    },
+    {
+      "code": "020",
+      "meaning": "Wärmepumpenvorlauf Maximaltemperatur",
+      "behavior": "Wärmepumpenvorlauftemperatur liegt oberhalb der eingestellten Maximaltemperatur",
+      "causes": [
+        {
+          "text": "Schaltpunkt zu nieder eingestellt",
+          "remedy": "Kontaktieren Sie Ihren Servicetechniker"
+        },
+        {
+          "text": "Zu Hohe Soll-Temperatur",
+          "remedy": "Heizkurve anpassen Kontaktieren Sie ihren Servicetechniker"
+        },
+        {
+          "text": "Durchfluss zu gering",
+          "remedy": "Temperaturspreizung messen, Pumpe kontrollieren"
+        },
+        {
+          "text": "Fühlerwert stimmt nicht",
+          "remedy": "Fühlerwert prüfen (Widerstand messen)"
+        },
+        {
+          "text": "Schwerkraftzirkulation durch höhere Temperaturen (Solaranlage, Feststoffkessel)",
+          "remedy": "Rückschlagventil einbauen"
+        }
+      ],
+      "remedies": [],
+      "page": "70"
+    },
+    {
+      "code": "021",
+      "meaning": "Wärmepumpenvorlauf Minimaltemperatur",
+      "behavior": "Wärmepumpenvorlauftemperatur liegt unterhalb der eingestellten Minimaltemperatur",
+      "causes": [
+        {
+          "text": "Schaltpunkt zu hoch eingestellt",
+          "remedy": "Kontaktieren Sie Ihren Servicetechniker"
+        },
+        {
+          "text": "Fühlerwert stimmt nicht",
+          "remedy": "Fühlerwert prüfen (Widerstand messen)"
+        },
+        {
+          "text": "Wärmespeicher zu kalt",
+          "remedy": "Wärmespeicher mit Heizstab bzw. zweiten Wärmeerzeuger aufheizen (über Relaistest)"
+        }
+      ],
+      "remedies": [],
+      "page": "70"
+    },
+    {
+      "code": "022",
+      "meaning": "Niederdruckstörung",
+      "behavior": "Die Niederdrucküberwachung hat die Wärmepumpe abgeschaltet (< 3mal in 24h)",
+      "causes": [
+        {
+          "text": "Luft im Solekreislauf",
+          "remedy": "Solekreislauf entlüften. HINWEIS: das Ausdehnungsgefäss muss auch angefüllt sein"
+        },
+        {
+          "text": "Kein oder nicht ausreichender Durchfluss auf der Soleseite",
+          "remedy": "Kontrollieren Sie die Funktion der Solepumpe. Kontrollieren Sie ob alle Absperrschieber geöffnet sind. Frostschutzkonzentration überprüfen. Spreizung im Solekreislauf überprüfen. Kontaktieren Sie Ihren Servicetechniker"
+        },
+        {
+          "text": "Wärmequellentemperatur zu kalt",
+          "remedy": "Wärmequelleneintritts- und -austrittstemperatur kontrollieren. Durchflussmenge und Drehrichtung der Pumpe kontrollieren. Kontrollieren Sie ob evt. der Filter verschmutzt ist"
+        },
+        {
+          "text": "Luft-Verdampfer vereist",
+          "remedy": "Kontaktieren Sie Ihren Servicetechniker"
+        },
+        {
+          "text": "Lüfter-Ventilator ausgefallen",
+          "remedy": "Elektrischen Anschluss überprüfen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "70"
+    },
+    {
+      "code": "023",
+      "meaning": "Niederdruckstörung (Verriegelung)",
+      "behavior": "Verriegelnde Störung. Die Niederdrucküberwachung hat die Wärmepumpe abgeschaltet (> 3 mal in 24h). Die Wärmepumpe wird nicht mehr angesteuert. Nach Auftreten der Störung 023 darf max. 1x entriegelt werden!",
+      "causes": [
+        {
+          "text": "Luft im Solekreislauf",
+          "remedy": "Solekreislauf entlüften. HINWEIS: das Ausdehnungsgefäss muss auch angefüllt sein"
+        },
+        {
+          "text": "Kein oder nicht ausreichender Durchfluss auf der Soleseite",
+          "remedy": "Kontrollieren Sie die Funktion der Solepumpe. Kontrollieren Sie ob alle Absperrschieber geöffnet sind. Frostschutzkonzentration überprüfen. Spreizung im Solekreislauf überprüfen. Kontaktieren Sie Ihren Servicetechniker"
+        },
+        {
+          "text": "Wärmequellentemperatur zu kalt",
+          "remedy": "Wärmequelleneintritts- und -austrittstemperatur kontrollieren. Durchflussmenge und Drehrichtung der Pumpe kontrollieren. Kontrollieren Sie ob evt. der Filter verschmutzt ist"
+        },
+        {
+          "text": "Luft-Verdampfer vereist",
+          "remedy": "Kontaktieren Sie Ihren Servicetechniker"
+        },
+        {
+          "text": "Lüfter-Ventilator ausgefallen",
+          "remedy": "Elektrischen Anschluss überprüfen. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [
+        "Nach Störung 023 darf die Wärmepumpe höchstens 1x entriegelt werden"
+      ],
+      "page": "70"
+    },
+    {
+      "code": "024",
+      "meaning": "Hochdruckstörung",
+      "behavior": "Die Hochdrucküberwachung hat die Wärmepumpe abgeschaltet (< 3 mal in 24h)",
+      "causes": [
+        {
+          "text": "Kein oder nicht ausreichender Durchfluss auf der Heizungsseite",
+          "remedy": "Funktion der Ladepumpe überprüfen. Überprüfen ob Kreislauf gedrosselt (Zonenventile). Spreizung zwischen Vor- und Rücklauf überprüfen. Luft im Heizsystem, entlüften und Anlagendruck auf der Heizungsseite überprüfen"
+        },
+        {
+          "text": "Maximaltemperaturbegrenzung zu hoch eingestellt",
+          "remedy": "Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "70"
+    },
+    {
+      "code": "025",
+      "meaning": "Hochdruckstörung (Verriegelung)",
+      "behavior": "Verriegelnde Störung. Die Hochdrucküberwachung hat die Wärmepumpe abgeschaltet (> 3 mal in 24h). Die Wärmepumpe wird nicht mehr angesteuert",
+      "causes": [
+        {
+          "text": "Kein oder nicht ausreichender Durchfluss auf der Heizungsseite",
+          "remedy": "Funktion der Ladepumpe überprüfen. Überprüfen ob Kreislauf gedrosselt (Zonenventile). Spreizung zwischen Vor- und Rücklauf überprüfen. Luft im Heizsystem, entlüften und Anlagendruck auf der Heizungsseite überprüfen"
+        },
+        {
+          "text": "Maximaltemperaturbegrenzung zu hoch eingestellt",
+          "remedy": "Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "70"
+    },
+    {
+      "code": "026",
+      "meaning": "Strömungsüberwachung / Drucküberwachung",
+      "behavior": "Der Strömungsschalter bei Grundwasseranlagen hat die Wärmepumpe ausgeschaltet (< 3 mal in 24h)",
+      "causes": [
+        {
+          "text": "Kein oder nicht ausreichender Durchfluss auf der Wärmequellenseite",
+          "remedy": "Kontrollieren Sie die Funktion der Wärmequellenpumpe. Kontrollieren Sie, ob alle Absperrschieber geöffnet sind. Filter verschmutzt/verstopft"
+        },
+        {
+          "text": "Strömungswächter defekt",
+          "remedy": "Überprüfung Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "70"
+    },
+    {
+      "code": "027",
+      "meaning": "Strömungsverriegelung / Drucküberwachung (Verriegelung)",
+      "behavior": "Verriegelnde Störung. Der Strömungsschalter bei Grundwasseranlagen hat die Wärmepumpe ausgeschaltet (> 3 mal in 24h). Die Wärmepumpe wird nicht mehr angesteuert",
+      "causes": [
+        {
+          "text": "Kein oder nicht ausreichender Durchfluss auf der Wärmequellenseite",
+          "remedy": "Kontrollieren Sie die Funktion der Wärmequellenpumpe. Kontrollieren Sie, ob alle Absperrschieber geöffnet sind. Filter verschmutzt/verstopft"
+        },
+        {
+          "text": "Strömungswächter defekt",
+          "remedy": "Überprüfung Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "70"
+    },
+    {
+      "code": "028",
+      "meaning": "Anlaufstrombegrenzer 1 (siehe LED)",
+      "behavior": "Störung Anlaufstrombegrenzer (< 5 mal in 24h). Die Art der Störung wird am Anlaufstrombegrenzer angezeigt. Bedeutung der LED am Anlaufstrombegrenzer (Anzahl Blinkzeichen): 1 Überlast, 2 Übertemperatur, 3 Phasenumkehr, 4 Phasenausfall oder Motor nicht angeschlossen, 5 Phasenasymmetrie, 6 Kurzgeschlossener Thyristor",
       "causes": [],
-      "remedies": []
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker bzw. Elektriker",
+        "Sicherungen im Sicherungskasten überprüfen"
+      ],
+      "page": "70"
+    },
+    {
+      "code": "029",
+      "meaning": "Anlaufstrombegrenzer 1 (Verriegelung)",
+      "behavior": "Verriegelnde Störung. Störung Anlaufstrombegrenzer (> 5 mal in 24h). Die Wärmepumpe wird nicht mehr angesteuert. Bedeutung der LED am Anlaufstrombegrenzer (Anzahl Blinkzeichen): 1 Überlast, 2 Übertemperatur, 3 Phasenumkehr, 4 Phasenausfall oder Motor nicht angeschlossen, 5 Phasenasymmetrie, 6 Kurzgeschlossener Thyristor",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker bzw. Elektriker",
+        "Sicherungen im Sicherungskasten überprüfen"
+      ],
+      "page": "70"
+    },
+    {
+      "code": "030",
+      "meaning": "Motorschutz Wärmequellenpumpe",
+      "behavior": "Der Motorschutz für die Wärmequellenpumpe hat ausgelöst (< 5 mal in 24h)",
+      "causes": [
+        {
+          "text": "Pumpe defekt",
+          "remedy": "Kontaktieren Sie Ihren Servicetechniker"
+        },
+        {
+          "text": "Pumpe verschmutzt bzw. blockiert",
+          "remedy": "Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "70"
+    },
+    {
+      "code": "031",
+      "meaning": "Motorschutz Wärmequellenpumpe (Verriegelung)",
+      "behavior": "Verriegelnde Störung. Der Motorschutz für die Wärmequellenpumpe hat ausgelöst (> 5 mal in 24h). Die Wärmepumpe wird nicht mehr angesteuert",
+      "causes": [
+        {
+          "text": "Pumpe defekt",
+          "remedy": "Kontaktieren Sie Ihren Servicetechniker"
+        },
+        {
+          "text": "Pumpe verschmutzt bzw. blockiert",
+          "remedy": "Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "70"
+    },
+    {
+      "code": "032",
+      "meaning": "Maximale Abtauzeit überschritten",
+      "behavior": "Die maximale Abtauzeit wurde überschritten",
+      "causes": [
+        {
+          "text": "Abtauzeit zu niedrig eingestellt",
+          "remedy": "Abtauzeit erhöhen, Standard 15min. Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "70"
+    },
+    {
+      "code": "033",
+      "meaning": "Minimale Kondensatortemperatur unterschritten",
+      "behavior": "Die Wärmepumpe wurde aufgrund einer Unterschreitung der minimalen Kondensatortemperatur abgeschalten",
+      "causes": [
+        {
+          "text": "Durchfluß zu gering",
+          "remedy": "Pumpe kontrollieren"
+        },
+        {
+          "text": "Wärmespeicher zu kalt",
+          "remedy": "Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "70"
+    },
+    {
+      "code": "034",
+      "meaning": "Störung Ventilator",
+      "behavior": "Störmeldekontakt der Ventilatorelektronik hat angesprochen (< 3 mal in 24h)",
+      "causes": [
+        {
+          "text": "Sicherung defekt",
+          "remedy": "Sicherung wechseln"
+        },
+        {
+          "text": "Phasenausfall",
+          "remedy": "Kontaktieren Sie Ihren Servicetechniker bzw. Elektriker"
+        },
+        {
+          "text": "Ventilator blockiert",
+          "remedy": "Auf freien Lauf prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "70"
+    },
+    {
+      "code": "035",
+      "meaning": "Minimale Wärmespeichertemperatur unterschritten",
+      "behavior": "Erforderliche Wärmespeichertemperatur für die Abtauung wurde unterschritten",
+      "causes": [],
+      "remedies": [],
+      "page": "70"
+    },
+    {
+      "code": "036",
+      "meaning": "E-Heizstab Überhitzung",
+      "behavior": "Auslösen des STB der Heizung",
+      "causes": [
+        {
+          "text": "Unzureichender Durchfluss",
+          "remedy": "Durchfluss kontrollieren. Widerstandsmessung Heizstab. Sicherheitstemperaturbegrenzer kontrollieren"
+        }
+      ],
+      "remedies": [],
+      "page": "70"
+    },
+    {
+      "code": "037",
+      "meaning": "Störung Ladepumpe",
+      "behavior": "Störmeldekontakt der Ladepumpe hat ausgelöst",
+      "causes": [
+        {
+          "text": "Störmeldekontakt Ladepumpe hat ausgelöst",
+          "remedy": "Ladepumpe überprüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "70"
+    },
+    {
+      "code": "038",
+      "meaning": "Störung Ventilator (Verriegelung)",
+      "behavior": "Verriegelnde Störung. Störmeldekontakt der Ventilatorelektronik hat ausgelöst (> 3 mal in 24h). Die Wärmepumpe wird nicht mehr angesteuert",
+      "causes": [
+        {
+          "text": "Sicherung defekt",
+          "remedy": "Sicherung wechseln"
+        },
+        {
+          "text": "Phasenausfall",
+          "remedy": "Kontaktieren Sie Ihren Servicetechniker bzw. Elektriker"
+        },
+        {
+          "text": "Ventilator blockiert",
+          "remedy": "Auf freien Lauf prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "70"
+    },
+    {
+      "code": "042",
+      "meaning": "Heißgastemperatur zu niedrig",
+      "behavior": "Die Heißgastemperatur ist niedriger als die Kondensationstemperatur + 10°C. Verzögerung 7 min",
+      "causes": [
+        {
+          "text": "Heißgastemperatur ist zu nahe an der Kondensationstemperatur",
+          "remedy": "Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "70"
+    },
+    {
+      "code": "043",
+      "meaning": "Heißgastemperatur zu niedrig (Verriegelung)",
+      "behavior": "Verriegelnde Störung. Die Wärmepumpe wurde wegen zu niedriger Heißgastemperatur abgeschalten (> 5 mal in 24h)",
+      "causes": [
+        {
+          "text": "Heißgastemperatur ist zu nahe an der Kondensationstemperatur",
+          "remedy": "Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "70"
+    },
+    {
+      "code": "044",
+      "meaning": "Durchflussüberwachung Heizungsseite",
+      "behavior": "Der Durchflusswächter auf der Heizungsseite hat angesprochen. Der Durchfluss wird im Heiz-, Kühl- und Abtaubetrieb überwacht",
+      "causes": [
+        {
+          "text": "Der Durchflusswächter auf der Heizungsseite hat angesprochen",
+          "remedy": "Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "70"
+    },
+    {
+      "code": "046",
+      "meaning": "Heißgastemperatur zu hoch",
+      "behavior": "Die Heißgastemperatur ist höher als 135°C (< 5 mal in 24h)",
+      "causes": [
+        {
+          "text": "Heißgastemperatur ist zu hoch",
+          "remedy": "Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "70"
+    },
+    {
+      "code": "047",
+      "meaning": "Heißgastemperatur zu hoch (Verriegelung)",
+      "behavior": "Verriegelnde Störung. Die Wärmepumpe wurde wegen zu hoher Heißgastemperatur abgeschalten (> 5 mal in 24h). Die Wärmepumpe wird nicht mehr angesteuert",
+      "causes": [
+        {
+          "text": "Heißgastemperatur ist zu hoch",
+          "remedy": "Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "71"
+    },
+    {
+      "code": "050",
+      "meaning": "Taupunktwächter angesprochen",
+      "behavior": "Taupunktwächter hat angesprochen (Vorlauftemperaturanpassung)",
+      "causes": [
+        {
+          "text": "Vorlauftemperatur zu gering",
+          "remedy": "Vorlauftemperatur erhöhen"
+        }
+      ],
+      "remedies": [],
+      "page": "71"
+    },
+    {
+      "code": "051",
+      "meaning": "Taupunktwächter permanent angesprochen",
+      "behavior": "Taupunktwächter permanent angesprochen, Kühlfunktion wird gesperrt",
+      "causes": [
+        {
+          "text": "Vorlauftemperatur zu gering",
+          "remedy": "Vorlauftemperatur erhöhen"
+        }
+      ],
+      "remedies": [],
+      "page": "71"
+    },
+    {
+      "code": "060",
+      "meaning": "Wärmequellentemperatur",
+      "behavior": "Die gemessene Wärmequellenaustrittstemperatur unterschreitet die minimale Wärmequellentemperatur",
+      "causes": [
+        {
+          "text": "Kein oder nicht ausreichender Durchfluss auf der Wärmequellenseite",
+          "remedy": "Kontrollieren Sie die Funktion der Solepumpe. Sind alle Absperrschieber geöffnet. Frostschutzkonzentration überprüfen. Spreizung im Solekreislauf überprüfen. Kontaktieren Sie Ihren Servicetechniker"
+        },
+        {
+          "text": "Grundwassertemperatur zu kalt",
+          "remedy": "Grundwassereintritts- und -austrittstemperatur kontrollieren. Durchflussmenge kontrollieren"
+        },
+        {
+          "text": "Minimaltemperatur zu hoch",
+          "remedy": "Kontaktieren Sie Ihren Servicetechniker"
+        },
+        {
+          "text": "Fühlerwert stimmt nicht",
+          "remedy": "Fühlerwert prüfen (Widerstand messen) anderen Fühler anschließen"
+        },
+        {
+          "text": "Einsatzgrenze Wärmepumpe",
+          "remedy": "Auf alternativ Betrieb umstellen"
+        }
+      ],
+      "remedies": [],
+      "page": "71"
+    },
+    {
+      "code": "061",
+      "meaning": "Wärmequellentemperatur nähert sich kritischem Wert",
+      "behavior": "Die Wärmequellenaustrittstemperatur erreicht einen kritischen Wert. min. Wärmequellentemperatur + 2 K",
+      "causes": [
+        {
+          "text": "Kein oder nicht ausreichender Durchfluss auf der Wärmequellenseite",
+          "remedy": "Kontrollieren Sie die Funktion der Solepumpe. Sind alle Absperrschieber geöffnet. Frostschutzkonzentration überprüfen. Spreizung im Solekreislauf überprüfen. Kontaktieren Sie Ihren Servicetechniker"
+        },
+        {
+          "text": "Grundwassertemperatur zu kalt",
+          "remedy": "Grundwassereintritts- und -austrittstemperatur kontrollieren. Durchflussmenge kontrollieren"
+        },
+        {
+          "text": "Minimaltemperatur zu hoch",
+          "remedy": "Kontaktieren Sie Ihren Servicetechniker"
+        },
+        {
+          "text": "Fühlerwert stimmt nicht",
+          "remedy": "Fühlerwert prüfen (Widerstand messen) anderen Fühler anschließen"
+        },
+        {
+          "text": "Einsatzgrenze Wärmepumpe",
+          "remedy": "Auf alternativ Betrieb umstellen"
+        }
+      ],
+      "remedies": [],
+      "page": "71"
+    },
+    {
+      "code": "062",
+      "meaning": "Wicklungsschutz",
+      "behavior": "Der Wicklungsschutz des Verdichters hat ausgelöst (< 3 mal in 24h)",
+      "causes": [
+        {
+          "text": "Einsatzgrenze Wärmepumpe",
+          "remedy": "Alternativ Betrieb. Kontaktieren Sie Ihren Servicetechniker"
+        },
+        {
+          "text": "Verdichter überlastet",
+          "remedy": "Verdichter abkühlen lassen Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "71"
+    },
+    {
+      "code": "063",
+      "meaning": "Wicklungsschutz (Verriegelung)",
+      "behavior": "Verriegelnde Störung. Der Wicklungsschutz des Verdichters hat ausgelöst (> 3 mal in 24h). Die Wärmepumpe wird nicht mehr angesteuert",
+      "causes": [
+        {
+          "text": "Einsatzgrenze Wärmepumpe",
+          "remedy": "Alternativ Betrieb. Kontaktieren Sie Ihren Servicetechniker"
+        },
+        {
+          "text": "Verdichter überlastet",
+          "remedy": "Verdichter abkühlen lassen Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "71"
+    },
+    {
+      "code": "067",
+      "meaning": "Wärmequellentemperatur (Verriegelung)",
+      "behavior": "Verriegelnde Störung. Die minimale Wärmequellenaustrittstemperatur wurde unterschritten (> 5 mal in 24h). Die Wärmepumpe wird nicht mehr angesteuert",
+      "causes": [
+        {
+          "text": "Kein oder nicht ausreichender Durchfluss auf der Wärmequellenseite",
+          "remedy": "Kontrollieren Sie die Funktion der Solepumpe. Sind alle Absperrschieber geöffnet. Frostschutzkonzentration überprüfen. Spreizung im Solekreislauf überprüfen. Kontaktieren Sie Ihren Servicetechniker"
+        },
+        {
+          "text": "Grundwassertemperatur zu kalt",
+          "remedy": "Grundwassereintritts- und -austrittstemperatur kontrollieren. Durchflussmenge kontrollieren"
+        },
+        {
+          "text": "Minimaltemperatur zu hoch",
+          "remedy": "Kontaktieren Sie Ihren Servicetechniker"
+        },
+        {
+          "text": "Fühlerwert stimmt nicht",
+          "remedy": "Fühlerwert prüfen (Widerstand messen) anderen Fühler anschließen"
+        },
+        {
+          "text": "Einsatzgrenze Wärmepumpe",
+          "remedy": "Auf alternativ Betrieb umstellen"
+        }
+      ],
+      "remedies": [],
+      "page": "71"
+    },
+    {
+      "code": "070",
+      "meaning": "Störung EIB/KNX Modul",
+      "behavior": "Es ist kein EIB-KNX Modul an die Navigator Hauptplatine angeschlossen oder das EIB-KNX Modul ist nicht programmiert. Die Störmeldung wird 30 sec. zeitverzögert nach Parametrierung des EIB-KNX Moduls angezeigt. (Initialisierungszeit)",
+      "causes": [
+        {
+          "text": "Kein EIB/KNX Modul angeschlossen oder nicht programmiert",
+          "remedy": "EIB/KNX Modul mittels Verbindungskabel RJ45 mit Navigator Hauptplatine (Anschlussbuchse RS232X36) verbinden. EIB/KNX Modul über ETS-Software programmieren (ETS-Projekt auf Homepage)"
+        }
+      ],
+      "remedies": [],
+      "page": "71"
+    },
+    {
+      "code": "074",
+      "meaning": "Anlaufstrombegrenzer 2 (siehe LED)",
+      "behavior": "Störung Anlaufstrombegrenzer vom zweiten Kompressor (> 5 mal in 24h). Die Art der Störung wird am Anlaufstrombegrenzer angezeigt. Bedeutung der LED am Anlaufstrombegrenzer (Anzahl Blinkzeichen): 1 Überlast, 2 Übertemperatur, 3 Phasenumkehr, 4 Phasenausfall oder Motor nicht angeschlossen, 5 Phasenasymmetrie, 6 Kurzgeschlossener Thyristor. Bei TWIN-Wärmepumpen",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker bzw. Elektriker",
+        "Sicherungen im Sicherungskasten überprüfen"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "075",
+      "meaning": "Anlaufstrombegrenzer 2 (Verriegelung)",
+      "behavior": "Verriegelnde Störung. Störung Anlaufstrombegrenzer vom zweiten Kompressor (> 5 mal in 24h). Die Wärmepumpe wird nicht mehr angesteuert. Bedeutung der LED am Anlaufstrombegrenzer (Anzahl Blinkzeichen): 1 Überlast, 2 Übertemperatur, 3 Phasenumkehr, 4 Phasenausfall oder Motor nicht angeschlossen, 5 Phasenasymmetrie, 6 Kurzgeschlossener Thyristor. Bei TWIN-Wärmepumpen",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker bzw. Elektriker",
+        "Sicherungen im Sicherungskasten überprüfen"
+      ],
+      "page": "71"
+    },
+    {
+      "code": "080",
+      "meaning": "Summenstörung Stufe 1",
+      "behavior": "Kompressor 1 wird abgeschalten, Anlaufstrombegrenzer überprüfen",
+      "causes": [],
+      "remedies": [],
+      "page": "71"
+    },
+    {
+      "code": "081",
+      "meaning": "Summenstörung Stufe 1 (Verriegelung)",
+      "behavior": "Verriegelnde Störung. Kompressor 1 wird nicht mehr angesteuert",
+      "causes": [],
+      "remedies": [],
+      "page": "71"
+    },
+    {
+      "code": "082",
+      "meaning": "Summenstörung Stufe 2",
+      "behavior": "Kompressor 2 wird abgeschalten, Anlaufstrombegrenzer überprüfen",
+      "causes": [],
+      "remedies": [],
+      "page": "71"
+    },
+    {
+      "code": "083",
+      "meaning": "Summenstörung Stufe 2 (Verriegelung)",
+      "behavior": "Verriegelnde Störung. Kompressor 2 wird nicht mehr angesteuert",
+      "causes": [],
+      "remedies": [],
+      "page": "71"
+    },
+    {
+      "code": "084",
+      "meaning": "Summenstörung Stufe 3",
+      "behavior": "Kompressor 3 wird abgeschalten, Anlaufstrombegrenzer überprüfen",
+      "causes": [],
+      "remedies": [],
+      "page": "71"
+    },
+    {
+      "code": "085",
+      "meaning": "Summenstörung Stufe 3 (Verriegelung)",
+      "behavior": "Verriegelnde Störung. Kompressor 3 wird nicht mehr angesteuert",
+      "causes": [],
+      "remedies": [],
+      "page": "71"
+    },
+    {
+      "code": "086",
+      "meaning": "Summenstörung Stufe 4",
+      "behavior": "Kompressor 4 wird abgeschalten, Anlaufstrombegrenzer überprüfen",
+      "causes": [],
+      "remedies": [],
+      "page": "71"
+    },
+    {
+      "code": "087",
+      "meaning": "Summenstörung Stufe 4 (Verriegelung)",
+      "behavior": "Verriegelnde Störung. Kompressor 4 wird nicht mehr angesteuert",
+      "causes": [],
+      "remedies": [],
+      "page": "71"
+    },
+    {
+      "code": "088",
+      "meaning": "Expansionsventil 1",
+      "behavior": "Expansionsventiltreiber Kältekreis 1",
+      "causes": [],
+      "remedies": [],
+      "page": "71"
+    },
+    {
+      "code": "089",
+      "meaning": "Expansionsventil 2",
+      "behavior": "Expansionsventiltreiber Kältekreis 2",
+      "causes": [],
+      "remedies": [],
+      "page": "71"
+    },
+    {
+      "code": "090",
+      "meaning": "Zentraleinheit 1 nicht online",
+      "behavior": "Kommunikationsproblem Master-Platine A1 wird nicht gefunden",
+      "causes": [],
+      "remedies": [],
+      "page": "71"
+    },
+    {
+      "code": "091",
+      "meaning": "Zentraleinheit 2 nicht online",
+      "behavior": "Kommunikationsproblem Slave-Platine A7 wird nicht gefunden",
+      "causes": [],
+      "remedies": [],
+      "page": "71"
+    },
+    {
+      "code": "095",
+      "meaning": "Einsatzgrenze überschritten",
+      "behavior": "Betrieb außerhalb (oberhalb) des Kompressorkennfeldes. Bei der aktuellen Verdampfungstemperatur liegt die Kondensationstemperatur außerhalb des Einsatzbereiches",
+      "causes": [],
+      "remedies": [],
+      "page": "72"
+    },
+    {
+      "code": "096",
+      "meaning": "Einsatzgrenze MOP",
+      "behavior": "Betrieb außerhalb des Kompressorkennfeldes. Bei der aktuellen Kondensationstemperatur liegt die Verdampfungstemperatur außerhalb des Einsatzbereiches",
+      "causes": [],
+      "remedies": [],
+      "page": "72"
+    },
+    {
+      "code": "200",
+      "meaning": "Einsatzgrenze erreicht",
+      "behavior": "Betrieb außerhalb des Einsatzbereiches bei Luft-Wärmepumpen",
+      "causes": [
+        {
+          "text": "Betrieb ausserhalb der Einsatzgrenzen",
+          "remedy": "Alternativ Betrieb"
+        }
+      ],
+      "remedies": [],
+      "page": "72"
+    },
+    {
+      "code": "221",
+      "meaning": "Niederdruckstörung 2 (zweiter Kältekreis)",
+      "behavior": "Der Niederdruckschalter hat die Wärmepumpe abgeschaltet (< 3 mal in 24h)",
+      "causes": [
+        {
+          "text": "Der Niederdruckschalter hat die Wärmepumpe abgeschaltet (zweiter Verdichter bzw. Kältekreis)",
+          "remedy": "Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "72"
+    },
+    {
+      "code": "231",
+      "meaning": "Niederdruckstörung 2 (Verriegelung) (zweiter Kältekreis)",
+      "behavior": "Verriegelnde Störung. Der Niederdruckschalter hat die Wärmepumpe abgeschaltet (> 3 mal in 24h). Die Wärmepumpe wird nicht mehr angesteuert",
+      "causes": [
+        {
+          "text": "Der Niederdruckschalter hat die Wärmepumpe abgeschaltet (zweiter Verdichter bzw. Kältekreis)",
+          "remedy": "Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "72"
+    },
+    {
+      "code": "236",
+      "meaning": "Sicherheitsabtauintervall 0,1–0,5 eingestellt",
+      "behavior": "Der Sicherheitsabtauintervall ist auf 0,1–0,5 h eingestellt",
+      "causes": [],
+      "remedies": [],
+      "page": "72"
+    },
+    {
+      "code": "237",
+      "meaning": "Ladepumpe Störung bei Bivalenzbetrieb",
+      "behavior": "Störmeldekontakt der Ladepumpe hat während des Betriebs der Bivalenz ausgelöst",
+      "causes": [],
+      "remedies": [],
+      "page": "72"
+    },
+    {
+      "code": "241",
+      "meaning": "Hochdruckstörung 2 (zweiter Kältekreis)",
+      "behavior": "Der Hochdruckschalter hat die Wärmepumpe abgeschaltet",
+      "causes": [
+        {
+          "text": "Der Hochdruckschalter hat die Wärmepumpe abgeschaltet (zweiter Verdichter bzw. Kältekreis)",
+          "remedy": "Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "72"
+    },
+    {
+      "code": "244",
+      "meaning": "Durchflussüberwachung Heizungsseite im Bivalenzbetrieb",
+      "behavior": "Diese Störung funktioniert wie Störung 44 (für Verdichter) wirkt aber auf die Bivalenz, wenn Ladepumpe mit „JA“ konfiguriert ist. Der Durchflusswächter auf der Heizungsseite hat angesprochen. Der Durchfluss wird im Heiz-, Kühl- und Abtaubetrieb überwacht",
+      "causes": [],
+      "remedies": [],
+      "page": "72"
+    },
+    {
+      "code": "251",
+      "meaning": "Hochdruckstörung 2 (Verriegelung) (zweiter Kältekreis)",
+      "behavior": "Verriegelnde Störung. Der Hochdruckschalter hat die Wärmepumpe abgeschaltet (> 3 mal in 24h). Die Wärmepumpe wird nicht mehr angesteuert",
+      "causes": [
+        {
+          "text": "Der Hochdruckschalter hat die Wärmepumpe abgeschaltet (zweiter Verdichter bzw. Kältekreis)",
+          "remedy": "Kontaktieren Sie Ihren Servicetechniker"
+        }
+      ],
+      "remedies": [],
+      "page": "72"
+    },
+    {
+      "code": "270",
+      "meaning": "Stufen längerfristig blockiert",
+      "behavior": "Dieser Fehler wird ausgelöst wenn alle Verdichterstufen für mehr als 10 Stunden blockiert sind. Dies löst in weiterer Folge eine Summenstörung aus, die dadurch zu einer Aushebelung des Bivalenzpunktes führt. Damit wird erreicht, das auch wenn alle Verdichterstufen für längere Zeit blockiert sind und keine Summenstörung anliegt, auch oberhalb des Bivalenzpunktes die Bivalenz zur Verfügung steht",
+      "causes": [],
+      "remedies": [],
+      "page": "72"
+    },
+    {
+      "code": "271",
+      "meaning": "Bivalenz manuell aktiviert",
+      "behavior": "Diese Fehlermeldung dient der Information wenn die Bivalenz manuell aktiviert wurde. Dies soll verhindern, das es vergessen wird, die manuelle Aktivierung die Bivalenz wieder auszuschalten und dadurch unnötig hohe Stromkosten anfallen",
+      "causes": [],
+      "remedies": [],
+      "page": "72"
+    },
+    {
+      "code": "272",
+      "meaning": "Bivalenz mit reduzierter Temperatur",
+      "behavior": "Ist die Bivalenz aufgrund einer Summenstörung aktiv, werden die Temperaturniveaus reduziert (ECO) und zusätzlich keine Brauchwasserbereitung mehr durchgeführt. Am Display wird im Fehlerfall folgender Hinweistext angezeigt: Aufgrund einer Störung wird momentan nur mit der Bivalenz geheizt. Deshalb wurden die Temperaturniveaus reduziert. Zur Wiederherstellung der normalen Temperaturniveaus setzen sie bitte die Betriebsart der Anlage auf „Nur Bivalenz“ im Menü unter „Allgemeine Einstellungen“. Bis zur Behebung des Problems mit Service oder Heizungsbauer wird das Gebäude mit der Bivalenz beheizt: ACHTUNG erhöhte Heizkosten! Erst wenn „Nur Bivalenz“ aktiviert wird, werden die normalen Temperaturniveaus wieder hergestellt und auch die Brauchwasserbereitung wieder durchgeführt!",
+      "causes": [],
+      "remedies": [],
+      "page": "72"
+    },
+    {
+      "code": "280",
+      "meaning": "Kollektor Maximaltemperatur",
+      "behavior": "Die Kollektor max. Temperatur wurde überschritten. Störung wird beim Unterschreiten wieder automatisch resetiert",
+      "causes": [
+        {
+          "text": "Die Kollektor max. Temperatur 170°C) wurde überschritten",
+          "remedy": "Störung wird beim Unterschreiten automatisch resetiert"
+        }
+      ],
+      "remedies": [],
+      "page": "73"
+    },
+    {
+      "code": "281",
+      "meaning": "Trinkwassererwärmer Maximaltemperatur",
+      "behavior": "Die TW-Erwärmer Maximaltemperatur wurde überschritten. Störung wird beim Unterschreiten wieder automatisch resetiert",
+      "causes": [
+        {
+          "text": "Die Hygienik max. Temperatur (80°C) wurde überschritten",
+          "remedy": "Störung wird beim Unterschreiten automatisch resetiert"
+        }
+      ],
+      "remedies": [],
+      "page": "73"
+    },
+    {
+      "code": "282",
+      "meaning": "Wärmespeicher Maximaltemperatur",
+      "behavior": "Die max. Wärmespeichertemperatur wurde überschritten. Störung wird beim Unterschreiten wieder automatisch resetiert",
+      "causes": [
+        {
+          "text": "Die max. Puffertemperatur (80°C) wurde überschritten",
+          "remedy": "Störung wird beim Unterschreiten automatisch resetiert"
+        }
+      ],
+      "remedies": [],
+      "page": "73"
+    },
+    {
+      "code": "283",
+      "meaning": "Wärmequellen Maximaltemperatur",
+      "behavior": "Die max. Wärmequellentemperatur wurde überschritten. Störung wird beim Unterschreiten wieder automatisch resetiert",
+      "causes": [
+        {
+          "text": "Die max. Wärmequellentemperatur (20°C) wurde überschritten",
+          "remedy": "Störung wird beim Unterschreiten automatisch resetiert"
+        }
+      ],
+      "remedies": [],
+      "page": "73"
+    },
+    {
+      "code": "284",
+      "meaning": "Solarmodul nicht vorhanden",
+      "behavior": "Wird ausgegeben, wenn bei konfigurierter Solarregelung keine Kommunikation zum Solarmodul über den CAN Bus möglich ist",
+      "causes": [
+        {
+          "text": "Solarregelung konfiguriert",
+          "remedy": "CAN Bus Kabel (Steckverbindung) kontrollieren bei Bedarf"
+        },
+        {
+          "text": "CAN Bus Verbindung gestört",
+          "remedy": "CAN Bus Kabel tauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "73"
+    },
+    {
+      "code": "301",
+      "meaning": "Boostfunktion, Temperatur nicht erreicht",
+      "behavior": "Die Boosttemperatur wurde nicht erreicht bzw. die TWW-Erwärmertemperatur ist höher als 85°C",
+      "causes": [],
+      "remedies": [],
+      "page": "73"
+    },
+    {
+      "code": "302",
+      "meaning": "Legionellenfunktion, Temperatur nicht erreicht",
+      "behavior": "Die Legionellentemperatur wurde nicht erreicht bzw. die TWW-Erwärmertemperatur ist höher als 85°C",
+      "causes": [],
+      "remedies": [],
+      "page": "73"
+    },
+    {
+      "code": "500",
+      "meaning": "Außengerät Ansaugfühler defekt",
+      "behavior": "Ansaugfühler im Außengerät defekt",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "501",
+      "meaning": "Außengerät Sauggasfühler defekt",
+      "behavior": "Sauggasfühler im Außengerät defekt",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "502",
+      "meaning": "Außengerät Heißgasfühler defekt",
+      "behavior": "Heißgasfühler im Außengerät defekt",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "503",
+      "meaning": "Außengerät Niederdrucksensor defekt",
+      "behavior": "Niederdrucksensor im Außengerät defekt",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "504",
+      "meaning": "Außengerät Hochdrucksensor defekt",
+      "behavior": "Hochdrucksensor im Außengerät defekt",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "505",
+      "meaning": "Außengerät Hochdruck",
+      "behavior": "Außengerät Hochdruckstörung",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "506",
+      "meaning": "Außengerät Niederdruck",
+      "behavior": "Außengerät Niederdruckstörung",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "507",
+      "meaning": "Heißgastemperatur",
+      "behavior": "Außerhalb der Einsatzgrenzen",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "508",
+      "meaning": "Differenzdruck zu klein",
+      "behavior": "Differenzdruck zwischen Niederdruck- und Hochdruckseite zu klein",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "509",
+      "meaning": "Außengerät, Start-up error",
+      "behavior": "5 erfolglose Startversuche",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "510",
+      "meaning": "Einsatzgrenze überschritten",
+      "behavior": "Länger als 5 Minuten außerhalb der Einsatzbereiches",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "511",
+      "meaning": "Überhitzung zu gering",
+      "behavior": "Zu kleine bzw. negative Überhitzung",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "512",
+      "meaning": "Störung MOP",
+      "behavior": "Maximaler Betriebsdruck überschritten",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "513",
+      "meaning": "Sauggastemperatur zu gering",
+      "behavior": "Die Sauggastemperatur ist zu gering",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "514",
+      "meaning": "EEV-Regelung",
+      "behavior": "Regelproblem mit elektronischem Expansionsventil",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "515",
+      "meaning": "Störung Inverterkommunikation",
+      "behavior": "Störung zwischen Außenplatine und Inverter",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "516",
+      "meaning": "Kommunikation Außengerät",
+      "behavior": "Kommunikationsstörung der Modbusverbindung zwischen Inneneinheit und Außengerät",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "517",
+      "meaning": "Inverterstörung",
+      "behavior": "Der Inverter hat eine Störung",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "520",
+      "meaning": "Software Außengerät",
+      "behavior": "Auf dem Außengerät ist die falsche Software drauf bzw. es wurde die falsche Software aufgespielt",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "521",
+      "meaning": "Zeitüberschreitung Ein- und Ausgänge",
+      "behavior": "Carelplatine kann keine Busverbindung aufbauen",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "522",
+      "meaning": "Zeitüberschreitung Umrichter",
+      "behavior": "Umrichter/Inverter kann keine Busverbindung aufbauen",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "523",
+      "meaning": "Zeitüberschreitung Ventilator",
+      "behavior": "Ventilator kann keine Busverbindung aufbauen",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "524",
+      "meaning": "Außengerät Notstop K1",
+      "behavior": "Außengerät Notstop Kältekreis 1",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "525",
+      "meaning": "Außengerät Notstop K2",
+      "behavior": "Außengerät Notstop Kältekreis 2",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "526",
+      "meaning": "Außengerät Notstop K1 (Verriegelung)",
+      "behavior": "Verriegelnde Störung. Außengerät Notstop Kältekreis 1 (Verriegelung)",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "527",
+      "meaning": "Außengerät Notstop K2 (Verriegelung)",
+      "behavior": "Verriegelnde Störung. Außengerät Notstop Kältekreis 2 (Verriegelung)",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "530",
+      "meaning": "Inverterstörung (Verriegelung)",
+      "behavior": "Verriegelnde Störung. Der Inverter wird nicht mehr angesteuert (> 10 mal in 24h). Die Wärmepumpe wird nicht mehr angesteuert",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "73"
+    },
+    {
+      "code": "550",
+      "meaning": "Differenzdruck zu hoch",
+      "behavior": "Zu hoher Differenzdruck beim Startvorgang",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "74"
+    },
+    {
+      "code": "551",
+      "meaning": "Expansionsventil Kühlen",
+      "behavior": "Das Expansionsventil für Kühlen wurde nicht konfiguriert",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "74"
+    },
+    {
+      "code": "552",
+      "meaning": "Expansionsventil Heizen",
+      "behavior": "Das Expansionsventil für Heizen wurde nicht konfiguriert",
+      "causes": [],
+      "remedies": [
+        "Kontaktieren Sie Ihren Servicetechniker"
+      ],
+      "page": "74"
+    },
+    {
+      "code": "996",
+      "meaning": "Regelung vom Benutzer ausgeschaltet",
+      "behavior": "Ereignismeldung im Fehlerprotokoll, keine Störmeldung",
+      "causes": [],
+      "remedies": [],
+      "page": "74"
+    },
+    {
+      "code": "997",
+      "meaning": "Neustart",
+      "behavior": "Ereignismeldung im Fehlerprotokoll, keine Störmeldung",
+      "causes": [],
+      "remedies": [],
+      "page": "74"
+    },
+    {
+      "code": "998",
+      "meaning": "Fehlerprotokoll wurde gelöscht",
+      "behavior": "Ereignismeldung im Fehlerprotokoll, keine Störmeldung",
+      "causes": [],
+      "remedies": [],
+      "page": "74"
+    },
+    {
+      "code": "999",
+      "meaning": "Störung wurde quittiert",
+      "behavior": "Ereignismeldung im Fehlerprotokoll, keine Störmeldung",
+      "causes": [],
+      "remedies": [],
+      "page": "74"
     }
   ]
 }

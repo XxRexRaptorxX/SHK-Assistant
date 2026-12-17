@@ -1,0 +1,718 @@
+{
+  "id": "error-codes.junkers-cerapur-zsb-zwb-4c",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Installations- und Wartungsanleitung für den Fachmann Gas-Brennwertgerät Cerapur ZSB 14-4C, ZSB 24-4C, ZWB 30-4C (6720830597), 2015/01, Tab. 37, S. 44–47",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Junkers (Bosch)",
+  "deviceType": "Gas-Brennwertgerät (wandhängend)",
+  "series": [
+    "Cerapur ZSB 14-4C, ZSB 24-4C (Heizgerät)",
+    "Cerapur ZWB 30-4C (Kombigerät)"
+  ],
+  "controller": "Geräteelektronik mit Störungs-Code und Zusatz-Code. „--“ = Betriebsanzeige ohne Störungs-Code, nur Zusatz-Code",
+  "validity": "Installations- und Wartungsanleitung 6720830597 (2015/01), Ausgabe DE/AT/CH, Tab. 37 Betriebs- und Störungsanzeigen. Störungsklasse O = Betriebsanzeige, R = nicht blockierend, B = blockierend, V = verriegelnd. Zeilen mit verbundenen Tabellenzellen teilen sich Beschreibung und Beseitigung. Seitenverweise der Anleitung sind weggelassen. Die Datei stammt von einem Händler-Server (kesselheld.de), nicht direkt von Bosch.",
+  "documents": [
+    {
+      "title": "Installations- und Wartungsanleitung für den Fachmann Gas-Brennwertgerät Cerapur",
+      "number": "6720830597",
+      "edition": "2015/01",
+      "url": "https://www.kesselheld.de/content/uploads/2017/12/wartungsanleitung-junkers-cerapur.pdf",
+      "pages": "44–47"
+    }
+  ],
+  "codes": [
+    {
+      "code": "--",
+      "subCode": "200",
+      "meaning": "Das Gerät befindet sich im Heizbetrieb",
+      "causes": [],
+      "behavior": "Betriebsanzeige (Störungsklasse O)",
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "--",
+      "subCode": "201",
+      "meaning": "Das Gerät befindet sich im Warmwasserbetrieb",
+      "causes": [],
+      "behavior": "Betriebsanzeige (Störungsklasse O)",
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "--",
+      "subCode": "202",
+      "meaning": "Taktsperre aktiv: Das Zeitintervall für das Wiedereinschalten des Brenners ist noch nicht erreicht",
+      "causes": [],
+      "behavior": "Betriebsanzeige (Störungsklasse O)",
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "--",
+      "subCode": "203",
+      "meaning": "Das Gerät befindet sich in Betriebsbereitschaft, kein Wärmebedarf vorhanden",
+      "causes": [],
+      "behavior": "Betriebsanzeige (Störungsklasse O)",
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "--",
+      "subCode": "204",
+      "meaning": "Die aktuelle Vorlauftemperatur ist höher als die Vorlaufsolltemperatur. Das Gerät wurde abgeschaltet",
+      "causes": [],
+      "behavior": "Betriebsanzeige (Störungsklasse O)",
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "--",
+      "subCode": "208",
+      "meaning": "Das Gerät befindet sich im Schornsteinfegerbetrieb. Nach 15 Minuten wird der Schornsteinfegerbetrieb automatisch deaktiviert",
+      "causes": [],
+      "behavior": "Betriebsanzeige (Störungsklasse O)",
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "--",
+      "subCode": "265",
+      "meaning": "Der Wärmebedarf ist geringer als die minimale Wärmeleistung des Geräts. Das Gerät arbeitet im Ein-/Aus-Betrieb",
+      "causes": [],
+      "behavior": "Betriebsanzeige (Störungsklasse O)",
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "--",
+      "subCode": "268",
+      "meaning": "Das Gerät befindet sich im Testmodus",
+      "causes": [],
+      "behavior": "Betriebsanzeige (Störungsklasse O)",
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "--",
+      "subCode": "270",
+      "meaning": "Das Gerät wird hochgefahren",
+      "causes": [],
+      "behavior": "Betriebsanzeige (Störungsklasse O)",
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "--",
+      "subCode": "275",
+      "meaning": "Das Gerät befindet sich im Testmodus",
+      "causes": [],
+      "behavior": "Betriebsanzeige (Störungsklasse O)",
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "--",
+      "subCode": "282",
+      "meaning": "Keine Drehzahlrückmeldung der Heizungspumpe",
+      "causes": [],
+      "behavior": "Betriebsanzeige (Störungsklasse O)",
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "--",
+      "subCode": "283",
+      "meaning": "Der Brenner wird gestartet",
+      "causes": [],
+      "behavior": "Betriebsanzeige (Störungsklasse O)",
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "--",
+      "subCode": "284",
+      "meaning": "Die Gasarmatur wird geöffnet, erste Sicherheitszeit",
+      "causes": [],
+      "behavior": "Betriebsanzeige (Störungsklasse O)",
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "--",
+      "subCode": "305",
+      "meaning": "Dauer Warmhaltung: Das Zeitintervall für die Wasser-Warmhaltung ist noch nicht erreicht",
+      "causes": [],
+      "behavior": "Betriebsanzeige (Störungsklasse O)",
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "--",
+      "subCode": "341",
+      "meaning": "Gradientenbegrenzung: Zu schneller Temperaturanstieg im Heizbetrieb",
+      "causes": [],
+      "behavior": "Betriebsanzeige (Störungsklasse O)",
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "--",
+      "subCode": "342",
+      "meaning": "Gradientenbegrenzung: Zu schneller Temperaturanstieg im Warmwasserbetrieb",
+      "causes": [],
+      "behavior": "Betriebsanzeige (Störungsklasse O)",
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "--",
+      "subCode": "357",
+      "meaning": "Entlüftungsfunktion aktiv",
+      "causes": [],
+      "behavior": "Betriebsanzeige (Störungsklasse O)",
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "--",
+      "subCode": "358",
+      "meaning": "Blockierschutz für 3-Wege-Ventil aktiv",
+      "causes": [],
+      "behavior": "Betriebsanzeige (Störungsklasse O)",
+      "remedies": [],
+      "page": "44"
+    },
+    {
+      "code": "0Y",
+      "subCode": "276",
+      "meaning": "Die Temperatur am Vorlauftemperaturfühler ist > 95 °C",
+      "causes": [],
+      "behavior": "Blockierende Störung (Störungsklasse B): zeitlich begrenzte Abschaltung, läuft selbstständig wieder an",
+      "remedies": [
+        "Diese Störungsanzeige kann auftreten, ohne dass eine Störung vorliegt, wenn plötzlich alle Heizkörperventile geschlossen werden",
+        "Betriebsdruck der Heizungsanlage prüfen",
+        "Wartungshähne öffnen",
+        "Heizungspumpe mit Servicefunktion t3 prüfen",
+        "Anschlusskabel zur Heizungspumpe prüfen",
+        "Heizungspumpe andrehen, bei Bedarf tauschen",
+        "Pumpenleistung oder Pumpenkennfeld korrekt einstellen und auf maximale Leistung anpassen"
+      ],
+      "page": "44"
+    },
+    {
+      "code": "9A",
+      "subCode": "235",
+      "meaning": "Falscher Kodierstecker",
+      "causes": [],
+      "behavior": "Verriegelnde Störung (Störungsklasse V): Abschaltung, läuft erst nach einem Reset wieder an",
+      "remedies": [
+        "Kodierstecker prüfen"
+      ],
+      "page": "44"
+    },
+    {
+      "code": "9A",
+      "subCode": "360",
+      "meaning": "Falscher Kodierstecker",
+      "causes": [],
+      "behavior": "Verriegelnde Störung (Störungsklasse V): Abschaltung, läuft erst nach einem Reset wieder an",
+      "remedies": [
+        "Kodierstecker prüfen"
+      ],
+      "page": "44"
+    },
+    {
+      "code": "9A",
+      "subCode": "361",
+      "meaning": "Falscher Kodierstecker",
+      "causes": [],
+      "behavior": "Verriegelnde Störung (Störungsklasse V): Abschaltung, läuft erst nach einem Reset wieder an",
+      "remedies": [
+        "Kodierstecker prüfen"
+      ],
+      "page": "44"
+    },
+    {
+      "code": "9A",
+      "subCode": "362",
+      "meaning": "Falscher Kodierstecker",
+      "causes": [],
+      "behavior": "Verriegelnde Störung (Störungsklasse V): Abschaltung, läuft erst nach einem Reset wieder an",
+      "remedies": [
+        "Kodierstecker prüfen"
+      ],
+      "page": "44"
+    },
+    {
+      "code": "9U",
+      "subCode": "233",
+      "meaning": "Kodierstecker nicht erkannt",
+      "causes": [],
+      "behavior": "Verriegelnde Störung (Störungsklasse V): Abschaltung, läuft erst nach einem Reset wieder an",
+      "remedies": [
+        "Kodierstecker richtig aufstecken, bei Bedarf tauschen"
+      ],
+      "page": "44"
+    },
+    {
+      "code": "A1",
+      "subCode": "281",
+      "meaning": "Die Heizungspumpe erzeugt keinen Druck",
+      "causes": [],
+      "behavior": "Blockierende Störung (Störungsklasse B): zeitlich begrenzte Abschaltung, läuft selbstständig wieder an",
+      "remedies": [
+        "Betriebsdruck der Heizungsanlage prüfen",
+        "Wartungshähne öffnen",
+        "Gerät mit Servicefunktion 2.2C entlüften",
+        "Heizungspumpe andrehen, bei Bedarf tauschen"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "A8",
+      "subCode": "323",
+      "meaning": "BUS-Kommunikation unterbrochen",
+      "causes": [],
+      "behavior": "Blockierende Störung (Störungsklasse B): zeitlich begrenzte Abschaltung, läuft selbstständig wieder an",
+      "remedies": [
+        "Anschlusskabel BUS-Teilnehmer prüfen, bei Bedarf tauschen"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "C1",
+      "subCode": "264",
+      "meaning": "Gebläse ausgefallen",
+      "causes": [],
+      "behavior": "Blockierende Störung (Störungsklasse B): zeitlich begrenzte Abschaltung, läuft selbstständig wieder an",
+      "remedies": [
+        "Gebläsekabel mit Stecker prüfen, bei Bedarf tauschen",
+        "Gebläse auf Verschmutzung und Blockierung prüfen, bei Bedarf tauschen"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "C4",
+      "subCode": "273",
+      "meaning": "Der Brenner und das Gebläse waren 24 Std. ununterbrochen in Betrieb und werden zur Sicherheitskontrolle für kurze Zeit außer Betrieb genommen",
+      "causes": [],
+      "behavior": "Blockierende Störung (Störungsklasse B): zeitlich begrenzte Abschaltung, läuft selbstständig wieder an",
+      "remedies": [],
+      "page": "45"
+    },
+    {
+      "code": "C6",
+      "subCode": "215",
+      "meaning": "Gebläse zu schnell",
+      "causes": [],
+      "behavior": "Verriegelnde Störung (Störungsklasse V): Abschaltung, läuft erst nach einem Reset wieder an",
+      "remedies": [
+        "Abgasanlage prüfen, bei Bedarf reinigen oder instandsetzen"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "C6",
+      "subCode": "216",
+      "meaning": "Gebläse zu langsam",
+      "causes": [],
+      "behavior": "Verriegelnde Störung (Störungsklasse V): Abschaltung, läuft erst nach einem Reset wieder an",
+      "remedies": [
+        "Gebläsekabel mit Stecker prüfen, bei Bedarf tauschen",
+        "Gebläse auf Verschmutzung und Blockierung prüfen, bei Bedarf tauschen"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "C7",
+      "subCode": "214",
+      "meaning": "Das Gebläse wird während der Sicherheitszeit abgeschaltet",
+      "causes": [],
+      "behavior": "Verriegelnde Störung (Störungsklasse V): Abschaltung, läuft erst nach einem Reset wieder an",
+      "remedies": [
+        "Gebläsekabel mit Stecker prüfen, bei Bedarf tauschen",
+        "Gebläse auf Verschmutzung und Blockierung prüfen, bei Bedarf tauschen"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "C7",
+      "subCode": "217",
+      "meaning": "Gebläse läuft nicht",
+      "causes": [],
+      "behavior": "Verriegelnde Störung (Störungsklasse V): Abschaltung, läuft erst nach einem Reset wieder an",
+      "remedies": [
+        "Gebläsekabel mit Stecker prüfen, bei Bedarf tauschen",
+        "Gebläse auf Verschmutzung und Blockierung prüfen, bei Bedarf tauschen"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "D3",
+      "subCode": "232",
+      "meaning": "Mehrere Bedeutungen, siehe Ursachen",
+      "causes": [
+        {
+          "text": "Temperaturwächter TB 1 hat ausgelöst",
+          "remedy": "Einstellung des Temperaturwächters TB 1 prüfen. Einstellung der Heizungsregelung prüfen"
+        },
+        {
+          "text": "Temperaturwächter TB 1 defekt",
+          "remedy": "Temperaturfühler und Anschlusskabel auf Unterbrechung oder Kurzschluss prüfen, bei Bedarf tauschen"
+        },
+        {
+          "text": "Brücke an den Anschlussklemmen für externen Temperaturwächter TB 1 fehlt",
+          "remedy": "Brücke am Anschluss für externen Schaltkontakt einbauen"
+        },
+        {
+          "text": "Temperaturwächter verriegelt",
+          "remedy": "Temperaturwächter entriegeln"
+        },
+        {
+          "text": "Kondensatpumpe ausgefallen",
+          "remedy": "Kondensatableitung prüfen. Kondensatpumpe tauschen"
+        }
+      ],
+      "behavior": "Blockierende Störung (Störungsklasse B): zeitlich begrenzte Abschaltung, läuft selbstständig wieder an",
+      "remedies": [],
+      "page": "45"
+    },
+    {
+      "code": "D4",
+      "subCode": "341",
+      "meaning": "Gradientenbegrenzung: zu schneller Temperaturanstieg im Heizbetrieb",
+      "causes": [],
+      "behavior": "Blockierende Störung (Störungsklasse B): zeitlich begrenzte Abschaltung, läuft selbstständig wieder an",
+      "remedies": [
+        "Betriebsdruck der Heizungsanlage prüfen",
+        "Wartungshähne öffnen",
+        "Heizungspumpe mit Servicefunktion t3 prüfen",
+        "Anschlusskabel zur Heizungspumpe prüfen",
+        "Heizungspumpe andrehen, bei Bedarf tauschen",
+        "Pumpenleistung oder Pumpenkennfeld korrekt einstellen und auf maximale Leistung anpassen"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "D5",
+      "subCode": "330",
+      "meaning": "Externer Vorlauftemperaturfühler defekt (hydraulische Weiche)",
+      "causes": [],
+      "behavior": "Blockierende Störung (Störungsklasse B): zeitlich begrenzte Abschaltung, läuft selbstständig wieder an",
+      "remedies": [
+        "Temperaturfühler und Anschlusskabel auf Kurzschluss prüfen, bei Bedarf tauschen"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "D5",
+      "subCode": "331",
+      "meaning": "Externer Vorlauftemperaturfühler defekt (hydraulische Weiche)",
+      "causes": [],
+      "behavior": "Blockierende Störung (Störungsklasse B): zeitlich begrenzte Abschaltung, läuft selbstständig wieder an",
+      "remedies": [
+        "Temperaturfühler und Anschlusskabel auf Unterbrechung prüfen, bei Bedarf tauschen"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "E2",
+      "subCode": "350",
+      "meaning": "Vorlauftemperaturfühler defekt (Kurzschluss)",
+      "causes": [],
+      "behavior": "Blockierende Störung (Störungsklasse B): zeitlich begrenzte Abschaltung, läuft selbstständig wieder an",
+      "remedies": [
+        "Wenn die blockierende Störung längere Zeit bestehen bleibt, wird aus der blockierenden Störung eine verriegelnde Störung",
+        "Temperaturfühler und Anschlusskabel auf Kurzschluss prüfen, bei Bedarf tauschen"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "E2",
+      "subCode": "222",
+      "meaning": "Vorlauftemperaturfühler defekt (Kurzschluss)",
+      "causes": [],
+      "behavior": "Verriegelnde Störung (Störungsklasse V): Abschaltung, läuft erst nach einem Reset wieder an",
+      "remedies": [
+        "Wenn die blockierende Störung längere Zeit bestehen bleibt, wird aus der blockierenden Störung eine verriegelnde Störung",
+        "Temperaturfühler und Anschlusskabel auf Kurzschluss prüfen, bei Bedarf tauschen"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "E2",
+      "subCode": "351",
+      "meaning": "Vorlauftemperaturfühler defekt (Unterbrechung)",
+      "causes": [],
+      "behavior": "Blockierende Störung (Störungsklasse B): zeitlich begrenzte Abschaltung, läuft selbstständig wieder an",
+      "remedies": [
+        "Wenn die blockierende Störung längere Zeit bestehen bleibt, wird aus der blockierenden Störung eine verriegelnde Störung",
+        "Temperaturfühler und Anschlusskabel auf Unterbrechung prüfen, bei Bedarf tauschen"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "E2",
+      "subCode": "223",
+      "meaning": "Vorlauftemperaturfühler defekt (Unterbrechung)",
+      "causes": [],
+      "behavior": "Verriegelnde Störung (Störungsklasse V): Abschaltung, läuft erst nach einem Reset wieder an",
+      "remedies": [
+        "Wenn die blockierende Störung längere Zeit bestehen bleibt, wird aus der blockierenden Störung eine verriegelnde Störung",
+        "Temperaturfühler und Anschlusskabel auf Unterbrechung prüfen, bei Bedarf tauschen"
+      ],
+      "page": "45"
+    },
+    {
+      "code": "E9",
+      "subCode": "224",
+      "meaning": "Wärmeblock-Temperaturbegrenzer oder Abgastemperaturbegrenzer hat ausgelöst",
+      "causes": [],
+      "behavior": "Blockierende Störung (Störungsklasse B): zeitlich begrenzte Abschaltung, läuft selbstständig wieder an bzw. Verriegelnde Störung (Störungsklasse V): Abschaltung, läuft erst nach einem Reset wieder an",
+      "remedies": [
+        "Wenn die blockierende Störung längere Zeit bestehen bleibt, wird aus der blockierenden Störung eine verriegelnde Störung",
+        "Wärmeblock-Temperaturbegrenzer und Anschlusskabel auf Unterbrechung prüfen, bei Bedarf tauschen",
+        "Abgastemperaturbegrenzer und Anschlusskabel auf Unterbrechung prüfen, bei Bedarf tauschen",
+        "Betriebsdruck der Heizungsanlage prüfen",
+        "Gerät mit Servicefunktion 2.2C entlüften",
+        "Pumpenleistung oder Pumpenkennfeld korrekt einstellen und auf maximale Leistung anpassen",
+        "Heizungspumpe mit Servicefunktion t3 prüfen",
+        "Heizungspumpe andrehen, bei Bedarf tauschen",
+        "Prüfen, ob Verdrängungskörper im Wärmeblock eingebaut sind",
+        "Wärmeblock wasserseitig prüfen, bei Bedarf tauschen"
+      ],
+      "page": "46"
+    },
+    {
+      "code": "EA",
+      "subCode": "227",
+      "meaning": "Flamme wird nicht erkannt",
+      "causes": [],
+      "behavior": "Blockierende Störung (Störungsklasse B): zeitlich begrenzte Abschaltung, läuft selbstständig wieder an bzw. Verriegelnde Störung (Störungsklasse V): Abschaltung, läuft erst nach einem Reset wieder an",
+      "remedies": [
+        "Nach dem 4. Zündversuch wird aus der blockierenden Störung eine verriegelnde Störung",
+        "Prüfen, ob Gashahn geöffnet",
+        "Gas-Anschlussdruck prüfen",
+        "Netzanschluss prüfen",
+        "Elektroden mit Kabel prüfen, bei Bedarf tauschen",
+        "Abgasanlage prüfen, bei Bedarf reinigen oder instandsetzen",
+        "Gas-Luft-Verhältnis prüfen, bei Bedarf korrigieren",
+        "Bei Erdgas: Externen Gas-Strömungswächter prüfen, bei Bedarf tauschen",
+        "Abfluss des Kondensatsiphons reinigen",
+        "Membran in der Mischeinrichtung des Gebläses ausbauen und auf Risse oder Verschmutzung prüfen",
+        "Wärmeblock reinigen",
+        "Gasarmatur prüfen, bei Bedarf tauschen",
+        "Bei raumluftabhängiger Betriebsweise den Verbrennungsluftverbund oder die Lüftungsöffnungen überprüfen"
+      ],
+      "page": "46"
+    },
+    {
+      "code": "EA",
+      "subCode": "229",
+      "meaning": "Kein Ionisationssignal während des Brennerbetriebs",
+      "causes": [],
+      "behavior": "Blockierende Störung (Störungsklasse B): zeitlich begrenzte Abschaltung, läuft selbstständig wieder an",
+      "remedies": [
+        "Der Brenner startet neu. Misslingt der Zündversuch, wird die blockierende Störung EA 227 angezeigt"
+      ],
+      "page": "46"
+    },
+    {
+      "code": "EA",
+      "subCode": "261",
+      "meaning": "Zeitfehler bei erster Sicherheitszeit",
+      "causes": [],
+      "behavior": "Verriegelnde Störung (Störungsklasse V): Abschaltung, läuft erst nach einem Reset wieder an",
+      "remedies": [
+        "Elektrische Steckkontakte und Verkabelung zum Steuergerät prüfen, bei Bedarf tauschen",
+        "Steuergerät tauschen"
+      ],
+      "page": "46"
+    },
+    {
+      "code": "F0",
+      "subCode": "238",
+      "meaning": "Anschlusskabel der Gasarmatur, Gasarmatur oder Steuergerät defekt",
+      "causes": [],
+      "behavior": "Verriegelnde Störung (Störungsklasse V): Abschaltung, läuft erst nach einem Reset wieder an",
+      "remedies": [
+        "Verkabelung prüfen, bei Bedarf tauschen",
+        "Gasarmatur prüfen, bei Bedarf tauschen",
+        "Steuergerät tauschen"
+      ],
+      "page": "46"
+    },
+    {
+      "code": "F0",
+      "subCode": "239",
+      "meaning": "Interne Störung",
+      "causes": [],
+      "behavior": "Verriegelnde Störung (Störungsklasse V): Abschaltung, läuft erst nach einem Reset wieder an",
+      "remedies": [
+        "Kodierstecker tauschen",
+        "Steuergerät tauschen"
+      ],
+      "page": "46"
+    },
+    {
+      "code": "F0",
+      "subCode": "259",
+      "meaning": "Interne Störung",
+      "causes": [],
+      "behavior": "Verriegelnde Störung (Störungsklasse V): Abschaltung, läuft erst nach einem Reset wieder an",
+      "remedies": [
+        "Kodierstecker tauschen",
+        "Steuergerät tauschen"
+      ],
+      "page": "46"
+    },
+    {
+      "code": "F0",
+      "subCode": "280",
+      "meaning": "Zeitfehler bei Wiederanlaufversuch",
+      "causes": [],
+      "behavior": "Verriegelnde Störung (Störungsklasse V): Abschaltung, läuft erst nach einem Reset wieder an",
+      "remedies": [
+        "Elektrische Steckkontakte und Verkabelung zum Steuergerät prüfen, bei Bedarf tauschen",
+        "Steuergerät tauschen"
+      ],
+      "page": "46"
+    },
+    {
+      "code": "F0",
+      "subCode": "290",
+      "meaning": "Interne Störung",
+      "causes": [],
+      "behavior": "Blockierende Störung (Störungsklasse B): zeitlich begrenzte Abschaltung, läuft selbstständig wieder an",
+      "remedies": [
+        "Reset-Taste so lange drücken, bis die Textzeile Reset anzeigt. Das Gerät geht wieder in Betrieb und die Vorlauftemperatur wird angezeigt",
+        "Elektrische Steckkontakte, Verkabelung und Zündleitungen prüfen",
+        "Gas-Luft-Verhältnis prüfen, bei Bedarf korrigieren",
+        "Steuergerät tauschen"
+      ],
+      "page": "46"
+    },
+    {
+      "code": "F0",
+      "subCode": "356",
+      "meaning": "Netzspannung unterbrochen",
+      "causes": [],
+      "behavior": "Blockierende Störung (Störungsklasse B): zeitlich begrenzte Abschaltung, läuft selbstständig wieder an",
+      "remedies": [],
+      "page": "46"
+    },
+    {
+      "code": "F7",
+      "subCode": "328",
+      "meaning": "Netzspannung unterbrochen",
+      "causes": [],
+      "behavior": "Blockierende Störung (Störungsklasse B): zeitlich begrenzte Abschaltung, läuft selbstständig wieder an",
+      "remedies": [],
+      "page": "46"
+    },
+    {
+      "code": "Fd",
+      "subCode": "231",
+      "meaning": "Netzspannung unterbrochen",
+      "causes": [],
+      "behavior": "Blockierende Störung (Störungsklasse B): zeitlich begrenzte Abschaltung, läuft selbstständig wieder an",
+      "remedies": [],
+      "page": "46"
+    },
+    {
+      "code": "F7",
+      "subCode": "228",
+      "meaning": "Obwohl Brenner abgeschaltet ist, wird Flamme erkannt",
+      "causes": [],
+      "behavior": "Verriegelnde Störung (Störungsklasse V): Abschaltung, läuft erst nach einem Reset wieder an",
+      "remedies": [
+        "Elektroden auf Verschmutzung prüfen, bei Bedarf tauschen",
+        "Abgasanlage prüfen, bei Bedarf reinigen oder instandsetzen",
+        "Leiterplatte auf Feuchtigkeit prüfen, bei Bedarf trocknen"
+      ],
+      "page": "46"
+    },
+    {
+      "code": "FA",
+      "subCode": "306",
+      "meaning": "Nach Gasabschaltung: Flamme wird erkannt",
+      "causes": [],
+      "behavior": "Verriegelnde Störung (Störungsklasse V): Abschaltung, läuft erst nach einem Reset wieder an",
+      "remedies": [
+        "Gasarmatur prüfen, bei Bedarf tauschen",
+        "Abfluss des Kondensatsiphons reinigen",
+        "Elektroden und Anschlusskabel prüfen, bei Bedarf tauschen",
+        "Abgasanlage prüfen, bei Bedarf reinigen oder instandsetzen"
+      ],
+      "page": "47"
+    },
+    {
+      "code": "FA",
+      "subCode": "364",
+      "meaning": "Nach Gasabschaltung: Flamme wird erkannt",
+      "causes": [],
+      "behavior": "Verriegelnde Störung (Störungsklasse V): Abschaltung, läuft erst nach einem Reset wieder an",
+      "remedies": [
+        "Gasarmatur prüfen, bei Bedarf tauschen",
+        "Abfluss des Kondensatsiphons reinigen",
+        "Elektroden auf Verschmutzung prüfen, bei Bedarf tauschen",
+        "Anschlusskabel der Elektroden prüfen, bei Bedarf tauschen",
+        "Abgasanlage prüfen, bei Bedarf reinigen oder instandsetzen"
+      ],
+      "page": "47"
+    },
+    {
+      "code": "Fb",
+      "subCode": "365",
+      "meaning": "Nach Gasabschaltung: Flamme wird erkannt",
+      "causes": [],
+      "behavior": "Verriegelnde Störung (Störungsklasse V): Abschaltung, läuft erst nach einem Reset wieder an",
+      "remedies": [
+        "Gasarmatur prüfen, bei Bedarf tauschen",
+        "Abfluss des Kondensatsiphons reinigen",
+        "Elektroden auf Verschmutzung prüfen, bei Bedarf tauschen",
+        "Anschlusskabel der Elektroden prüfen, bei Bedarf tauschen",
+        "Abgasanlage prüfen, bei Bedarf reinigen oder instandsetzen"
+      ],
+      "page": "47"
+    },
+    {
+      "code": "H11",
+      "meaning": "Warmwasser-Temperaturfühler defekt",
+      "causes": [],
+      "behavior": "Nicht blockierende Störung (Störungsklasse R): Heizungsanlage bleibt in Betrieb",
+      "remedies": [
+        "Kabel am Temperaturfühler abziehen",
+        "Temperaturfühler prüfen, bei Bedarf tauschen",
+        "Anschlusskabel auf Unterbrechung oder Kurzschluss prüfen, bei Bedarf tauschen"
+      ],
+      "page": "47"
+    },
+    {
+      "code": "H12",
+      "meaning": "Speichertemperaturfühler defekt",
+      "causes": [],
+      "behavior": "Nicht blockierende Störung (Störungsklasse R): Heizungsanlage bleibt in Betrieb",
+      "remedies": [
+        "Kabel am Temperaturfühler abziehen",
+        "Temperaturfühler prüfen, bei Bedarf tauschen",
+        "Anschlusskabel auf Unterbrechung oder Kurzschluss prüfen, bei Bedarf tauschen"
+      ],
+      "page": "47"
+    },
+    {
+      "code": "H13",
+      "meaning": "Inspektionsintervall erreicht",
+      "causes": [],
+      "behavior": "Nicht blockierende Störung (Störungsklasse R): Heizungsanlage bleibt in Betrieb",
+      "remedies": [
+        "Inspektion durchführen",
+        "Nicht blockierende Störung zurücksetzen (erforderlich)"
+      ],
+      "page": "47"
+    }
+  ]
+}

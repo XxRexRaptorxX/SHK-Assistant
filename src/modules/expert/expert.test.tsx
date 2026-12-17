@@ -85,7 +85,7 @@ describe('Fachmann-Codes: Daten', () => {
 describe('Fachmann-Seite', () => {
   it('fragt ohne Freischaltung nur die PIN ab und zeigt keine Codes', () => {
     const html = render(false)
-    expect(html).toContain('Fachmann</h1>')
+    expect(html).toContain('Zugriffscodes</h1>')
     expect(html).toContain('>PIN eingeben</label>')
     expect(html).toContain('inputMode="numeric"')
     expect(html).not.toContain('Testregler')

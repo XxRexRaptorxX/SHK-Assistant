@@ -1,0 +1,1205 @@
+{
+  "id": "error-codes.weishaupt-wtc-gw-b",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Montage- und Betriebsanleitungen Weishaupt WTC-GW 15 … 32-B (83307201) und WTC-GW 45-B/60-B (83321401), beide 1/2025-01, Kap. 10.2 und 10.3, S. 138–147 (15 … 32-B)",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Weishaupt",
+  "deviceType": "Gas-Brennwertgerät (wandhängend)",
+  "series": [
+    "WTC-GW 15-B, WTC-GW 25-B, WTC-GW 32-B",
+    "WTC-GW 45-B, WTC-GW 60-B"
+  ],
+  "controller": "Geräteelektronik WEM-FA-G mit Systemgerät. W = Warnung, F = Fehler",
+  "validity": "Montage- und Betriebsanleitungen 83307201 und 83321401, beide 1/2025-01. Warnungen und Fehler sind in beiden Anleitungen gleich, nur F 29 und F 37 (Ausführung C) stehen allein in der Anleitung WTC-GW 15 … 32-B. Seitenangaben nach der Anleitung 15 … 32-B. Kapitelverweise der Anleitungen sind weggelassen. Warnungen und Fehler dürfen laut Anleitung nur von qualifiziertem Fachpersonal behoben werden.",
+  "documents": [
+    {
+      "title": "Montage- und Betriebsanleitung Gas-Brennwertgerät WTC-GW 15 … 32-B",
+      "number": "83307201",
+      "edition": "1/2025-01",
+      "url": "https://www.weishaupt.de/uploads/tx_weishaupt_documents/documents/83307201.pdf",
+      "pages": "138–147"
+    },
+    {
+      "title": "Montage- und Betriebsanleitung Gas-Brennwertgerät WTC-GW 45-B und WTC-GW 60-B",
+      "number": "83321401",
+      "edition": "1/2025-01",
+      "url": "https://www.weishaupt.de/uploads/tx_weishaupt_documents/documents/83321401.pdf",
+      "pages": "130–139"
+    }
+  ],
+  "codes": [
+    {
+      "code": "W 1",
+      "meaning": "Raumfeuchte zu hoch",
+      "causes": [],
+      "remedies": [
+        "Aktuelle Raumfeuchte am Raumgerät prüfen",
+        "Parameter Raumfeuchte am Raumgerät prüfen, bei Bedarf einstellen"
+      ],
+      "page": "138"
+    },
+    {
+      "code": "W 2",
+      "meaning": "Raumfeuchte zu gering",
+      "causes": [],
+      "remedies": [
+        "Aktuelle Raumfeuchte am Raumgerät prüfen",
+        "Parameter Raumfeuchte am Raumgerät prüfen, bei Bedarf einstellen"
+      ],
+      "page": "138"
+    },
+    {
+      "code": "W 3",
+      "meaning": "Keine SD-Karte vorhanden",
+      "causes": [],
+      "remedies": [
+        "Richtigen Sitz der SD-Karte prüfen",
+        "SD-Karte an der Anzeige- und Bedieneinheit (Systemgerät) einsetzen",
+        "Ggf. SD-Karte austauschen",
+        "Die SD-Karte befindet sich an der Unterseite vom Systemgerät"
+      ],
+      "page": "138"
+    },
+    {
+      "code": "W 7",
+      "meaning": "Zirkulationsfühler nicht aktiv",
+      "behavior": "Nur mit EM Warmwasser",
+      "causes": [],
+      "remedies": [
+        "Zirkulationsfühler prüfen. Parameter 10.5.2 Fühler T1 prüfen"
+      ],
+      "page": "138"
+    },
+    {
+      "code": "W 8",
+      "meaning": "Quellenfühler defekt",
+      "behavior": "Nur mit EM Warmwasser",
+      "causes": [],
+      "remedies": [
+        "Fühler und Leitung prüfen, bei Bedarf austauschen"
+      ],
+      "page": "138"
+    },
+    {
+      "code": "W 10",
+      "meaning": "Volumenstrom zu niedrig",
+      "causes": [],
+      "remedies": [
+        "Wasserdurchfluss sicherstellen",
+        "Wasserdurchfluss erhöhen",
+        "Gerät wasserseitig entlüften, Programm Automatische Entlüftung ausführen"
+      ],
+      "page": "138"
+    },
+    {
+      "code": "W 11",
+      "meaning": "Not-Aus",
+      "causes": [],
+      "remedies": [
+        "Angeschlossene Komponenten am Eingang H1 vom EM Heizkreis prüfen"
+      ],
+      "page": "138"
+    },
+    {
+      "code": "W 12",
+      "meaning": "Temperatur am Vorlauffühler > 95 °C",
+      "behavior": "Die Temperatur wird am Vorlauffühler eSTB gemessen",
+      "causes": [],
+      "remedies": [
+        "Wasserdurchfluss sicherstellen",
+        "Wasserdurchfluss erhöhen",
+        "Gerät wasserseitig entlüften, Programm Automatische Entlüftung ausführen",
+        "Wärmetauscher wasserseitig auf Verschmutzung oder Verkalkung prüfen"
+      ],
+      "page": "138"
+    },
+    {
+      "code": "W 14",
+      "meaning": "Vorlauftemperatur steigt zu schnell an (Gradient)",
+      "behavior": "Die Temperatur wird am Vorlauffühler eSTB gemessen",
+      "causes": [],
+      "remedies": [
+        "Wasserdurchfluss sicherstellen",
+        "Wasserdurchfluss erhöhen",
+        "Gerät wasserseitig entlüften, Programm Automatische Entlüftung ausführen"
+      ],
+      "page": "138"
+    },
+    {
+      "code": "W 15",
+      "meaning": "Differenz Vorlauf- und Abgastemperatur zu groß",
+      "behavior": "Die Vorlauftemperatur wird am Vorlauffühler eSTB gemessen",
+      "causes": [],
+      "remedies": [
+        "Wasserdurchfluss sicherstellen",
+        "Wasserdurchfluss erhöhen",
+        "Wärmeanforderung (z. B. Heizkurve) prüfen, bei Bedarf reduzieren",
+        "Heizleistung zu hoch, Parameter 2.1.2 Leistung maximal Heizbetrieb reduzieren"
+      ],
+      "page": "138"
+    },
+    {
+      "code": "W 16",
+      "meaning": "Abgastemperatur zu hoch",
+      "causes": [],
+      "remedies": [
+        "Wärmetauscher prüfen"
+      ],
+      "page": "138"
+    },
+    {
+      "code": "W 17",
+      "meaning": "Differenz Vorlauf- und Rücklauftemperatur zu groß",
+      "behavior": "Die Vorlauftemperatur wird am Multifunktionssensor VPT gemessen",
+      "causes": [],
+      "remedies": [
+        "Wasserdurchfluss sicherstellen",
+        "Wasserdurchfluss erhöhen",
+        "Wärmeanforderung (z. B. Heizkurve) prüfen, bei Bedarf reduzieren",
+        "Heizleistung zu hoch, Parameter 2.1.2 Leistung maximal Heizbetrieb reduzieren"
+      ],
+      "page": "138"
+    },
+    {
+      "code": "W 18",
+      "meaning": "Differenz Vorlauf-(eSTB) und Vorlauftemperatur(VPT) zu groß",
+      "causes": [],
+      "remedies": [
+        "Wasserdurchfluss sicherstellen",
+        "Wasserdurchfluss erhöhen",
+        "Wärmetauscher wasserseitig auf Verschmutzung oder Verkalkung prüfen",
+        "1.2.1.7 Vorlauftemperatur VPT auf plausiblen Wert prüfen"
+      ],
+      "page": "139"
+    },
+    {
+      "code": "W 19",
+      "meaning": "Vorlauftemperatur (VPT) steigt zu schnell an (Gradient)",
+      "behavior": "Die Temperatur wird am Vorlauffühler vom Multifunktionssensor VPT gemessen",
+      "causes": [],
+      "remedies": [
+        "Wärmetauscher-Schutzfunktion: Keine Maßnahme erforderlich"
+      ],
+      "page": "139"
+    },
+    {
+      "code": "W 20",
+      "meaning": "Flammenausfall in Sicherheitszeit",
+      "causes": [],
+      "remedies": [
+        "Gasanschlussdruck prüfen (Strömungssicherung)",
+        "Ionisationselektrode prüfen, bei Bedarf austauschen",
+        "Brenneroberfläche reinigen, bei Bedarf austauschen",
+        "Verbrennungsluft auf Verunreinigung prüfen",
+        "Bei raumluftunabhängigem Betrieb, Abgassystem auf Dichtheit prüfen",
+        "Flammenbildungszeit zu lang, Parameter 2.3.5 Korrektur Gaskick beim Start schrittweise erhöhen, dabei CO-Gehalt beachten",
+        "Flammenbildungszeit zu lang, Parameter 2.3.1 Korrektur Gasmenge beim Start schrittweise erhöhen, dabei CO-Gehalt beachten",
+        "Sicherstellen, dass die Abgaswege frei sind",
+        "Kondensatablauf prüfen",
+        "Abgas-Absperreinrichtung prüfen, bei Bedarf austauschen",
+        "Gaskombiventil prüfen, bei Bedarf austauschen"
+      ],
+      "page": "139"
+    },
+    {
+      "code": "W 21",
+      "meaning": "Keine Flammenbildung beim Brennerstart",
+      "causes": [],
+      "remedies": [
+        "Es erfolgt ein Wiederanlauf",
+        "Keine Maßnahme erforderlich"
+      ],
+      "page": "139"
+    },
+    {
+      "code": "W 22",
+      "meaning": "Flammenausfall im Betrieb",
+      "causes": [],
+      "remedies": [
+        "Bei gelegentlichem Auftreten (z. B. durch starken Wind am Abgassystem): Keine Maßnahme erforderlich",
+        "Bei mehrmaligem Auftreten: Gasanschlussdruck prüfen (Strömungssicherung). Ionisationselektrode prüfen, bei Bedarf austauschen. Brenneroberfläche reinigen, bei Bedarf austauschen. Verbrennungsluft auf Verunreinigung prüfen. Bei raumluftunabhängigem Betrieb, Abgassystem auf Dichtheit prüfen. Sicherstellen, dass die Abgaswege frei sind. Kondensatablauf prüfen. Abgas-Absperreinrichtung prüfen, bei Bedarf austauschen"
+      ],
+      "page": "139"
+    },
+    {
+      "code": "W 25",
+      "meaning": "Flammenausfall in Stabilisierungszeit",
+      "causes": [],
+      "remedies": [
+        "Bei gelegentlichem Auftreten (z. B. durch starken Wind am Abgassystem): Keine Maßnahme erforderlich",
+        "Bei mehrmaligem Auftreten: Gasanschlussdruck prüfen (Strömungssicherung). Ionisationselektrode prüfen, bei Bedarf austauschen. Brenneroberfläche reinigen, bei Bedarf austauschen. Verbrennungsluft auf Verunreinigung prüfen. Bei raumluftunabhängigem Betrieb, Abgassystem auf Dichtheit prüfen. Kondensatablauf prüfen. Abgas-Absperreinrichtung prüfen, bei Bedarf austauschen"
+      ],
+      "page": "140"
+    },
+    {
+      "code": "W 27",
+      "meaning": "Gasdruck zu niedrig",
+      "behavior": "Nach 5 Brennerabschaltungen hintereinander ist die Anlage für ca. 15 Minuten gesperrt. Hinweis: Nur in Verbindung mit eingebautem Gasdruckwächter (Zubehör)",
+      "causes": [],
+      "remedies": [
+        "Gasanschlussdruck prüfen (Strömungssicherung)"
+      ],
+      "page": "140"
+    },
+    {
+      "code": "W 36",
+      "meaning": "Anlagendruck zu niedrig",
+      "causes": [],
+      "remedies": [
+        "Anlagendruck prüfen, bei Bedarf Heizwasser nachfüllen",
+        "Bei Dachheizzentrale bei Bedarf Parameter 2.2.7 Anlagendruck minimal Warnmeldung reduzieren"
+      ],
+      "page": "140"
+    },
+    {
+      "code": "W 40",
+      "meaning": "Pumpe intern meldet Warnung",
+      "causes": [],
+      "remedies": [
+        "Umwälzpumpe prüfen, bei Bedarf austauschen"
+      ],
+      "page": "140"
+    },
+    {
+      "code": "W 42",
+      "meaning": "Pumpe intern Rückmeldesignal fehlerhaft",
+      "causes": [],
+      "remedies": [
+        "Steckerkabel PWM-Signal prüfen",
+        "Umwälzpumpe prüfen"
+      ],
+      "page": "140"
+    },
+    {
+      "code": "W 43",
+      "meaning": "Gebläsedrehzahl außerhalb Bereich",
+      "causes": [],
+      "remedies": [
+        "Gebläse und Leitung prüfen, bei Bedarf austauschen"
+      ],
+      "page": "140"
+    },
+    {
+      "code": "W 48",
+      "meaning": "Luft im System",
+      "causes": [],
+      "remedies": [
+        "Anlage entlüften (Heizkreis und Warmwasserkreis)",
+        "Gerät wasserseitig entlüften, Programm Automatische Entlüftung ausführen",
+        "Anlagendruck erhöhen",
+        "Mikroluftblasen-Abscheider bauseits einbauen"
+      ],
+      "page": "140"
+    },
+    {
+      "code": "W 61",
+      "meaning": "Ionisationssignal außerhalb Toleranz",
+      "causes": [],
+      "remedies": [
+        "Ionisationselektrode prüfen, bei Bedarf austauschen",
+        "Einstellung Gasart prüfen"
+      ],
+      "page": "140"
+    },
+    {
+      "code": "W 62",
+      "meaning": "Stellsignal vom Gasstellglied oder Gebläse außerhalb Toleranz",
+      "causes": [],
+      "remedies": [
+        "Ionisationselektrode prüfen, bei Bedarf austauschen",
+        "Bei raumluftunabhängigem Betrieb, Abgassystem auf Dichtheit prüfen",
+        "Kondensatablauf prüfen",
+        "Gasanschlussdruck prüfen",
+        "Einstellung Gasart prüfen",
+        "Gebläse prüfen, bei Bedarf austauschen"
+      ],
+      "page": "140"
+    },
+    {
+      "code": "W 63",
+      "meaning": "SCOT-Systemfehler",
+      "causes": [],
+      "remedies": [
+        "Kalibrierung über Ausgangsmessung durchführen"
+      ],
+      "page": "140"
+    },
+    {
+      "code": "W 66",
+      "meaning": "Kalibrierung nicht erfolgreich",
+      "causes": [],
+      "remedies": [
+        "Kalibrierung über Ausgangsmessung durchführen"
+      ],
+      "page": "140"
+    },
+    {
+      "code": "W 69",
+      "meaning": "Teillast: Stabiler Zustand nicht erreicht",
+      "causes": [],
+      "remedies": [
+        "Ionisationselektrode prüfen, bei Bedarf austauschen",
+        "Brenneroberfläche reinigen, bei Bedarf austauschen",
+        "Windverhältnisse am Abgassystem prüfen"
+      ],
+      "page": "141"
+    },
+    {
+      "code": "W 1101–1112",
+      "meaning": "Kommunikationsfehler: SG#…",
+      "causes": [],
+      "remedies": [
+        "CAN-Bus-Verbindung zum Systemgerät prüfen"
+      ],
+      "page": "141"
+    },
+    {
+      "code": "W 1201–1212",
+      "meaning": "Kommunikationsfehler: FA#…",
+      "causes": [],
+      "remedies": [
+        "CAN-Bus-Verbindung zum Feuerungsautomat (WTC) prüfen"
+      ],
+      "page": "141"
+    },
+    {
+      "code": "W 1302–1325",
+      "meaning": "Kommunikationsfehler: EM-HK#…",
+      "causes": [],
+      "remedies": [
+        "CAN-Bus-Verbindung zum EM Heizkreis prüfen"
+      ],
+      "page": "141"
+    },
+    {
+      "code": "W 1401",
+      "meaning": "Kommunikationsfehler: SOL#1",
+      "causes": [],
+      "remedies": [
+        "CAN-Bus-Verbindung zum EM Solar prüfen"
+      ],
+      "page": "141"
+    },
+    {
+      "code": "W 1501–1532",
+      "meaning": "Kommunikationsfehler: RG2#…",
+      "causes": [],
+      "remedies": [
+        "CAN-Bus-Verbindung zum Raumgerät 2 prüfen"
+      ],
+      "page": "141"
+    },
+    {
+      "code": "W 1601–1632",
+      "meaning": "Kommunikationsfehler: RF#…",
+      "causes": [],
+      "remedies": [
+        "CAN-Bus-Verbindung zum Raumfühler prüfen"
+      ],
+      "page": "141"
+    },
+    {
+      "code": "W 1701–1732",
+      "meaning": "Kommunikationsfehler: RG1#…",
+      "causes": [],
+      "remedies": [
+        "CAN-Bus-Verbindung zum Raumgerät 1 prüfen"
+      ],
+      "page": "141"
+    },
+    {
+      "code": "W 1800",
+      "meaning": "Kommunikationsfehler EM-KA#0",
+      "causes": [],
+      "remedies": [
+        "CAN-Bus-Verbindung zum EM Kaskade prüfen"
+      ],
+      "page": "141"
+    },
+    {
+      "code": "W 1902–1925",
+      "meaning": "Kommunikationsfehler: EM-WW#…",
+      "causes": [],
+      "remedies": [
+        "CAN-Bus-Verbindung zum EM Warmwasser prüfen"
+      ],
+      "page": "141"
+    },
+    {
+      "code": "F 1",
+      "meaning": "Bedeutung abhängig vom Modul: EM Heizkreis, EM Solar, Kaskadenregler",
+      "causes": [
+        {
+          "text": "EM Heizkreis: Kommunikationsfehler EM Heizkreis",
+          "remedy": "CAN-Bus-Verbindung prüfen"
+        },
+        {
+          "text": "EM Solar: Kollektorfühler (T1) defekt",
+          "remedy": "Fühler und Leitung prüfen, bei Bedarf austauschen"
+        },
+        {
+          "text": "Kaskadenregler: Fühler T1 defekt",
+          "remedy": "Fühler und Leitung prüfen, bei Bedarf austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "142"
+    },
+    {
+      "code": "F 2",
+      "meaning": "Bedeutung abhängig vom Modul: EM Heizkreis, EM Solar, Kaskadenregler",
+      "causes": [
+        {
+          "text": "EM Heizkreis: Außenfühler (T1) vom EM Heizkreis defekt",
+          "remedy": "Fühler und Leitung prüfen, bei Bedarf austauschen"
+        },
+        {
+          "text": "EM Solar: Speicherfühler unten (T2) defekt",
+          "remedy": "Fühler und Leitung prüfen, bei Bedarf austauschen"
+        },
+        {
+          "text": "Kaskadenregler: Fühler T2 defekt",
+          "remedy": "Fühler und Leitung prüfen, bei Bedarf austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "142"
+    },
+    {
+      "code": "F 3",
+      "meaning": "Bedeutung abhängig vom Modul: EM Heizkreis, EM Solar",
+      "causes": [
+        {
+          "text": "EM Heizkreis: Vorlauffühler (B6) vom EM Heizkreis defekt",
+          "remedy": "Fühler und Leitung prüfen, bei Bedarf austauschen"
+        },
+        {
+          "text": "EM Solar: Vorlauffühler Solar (T3) defekt",
+          "remedy": "Fühler und Leitung prüfen, bei Bedarf austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "142"
+    },
+    {
+      "code": "F 4",
+      "meaning": "Rücklauffühler Solar (T4) defekt",
+      "causes": [],
+      "remedies": [
+        "Fühler und Leitung prüfen, bei Bedarf austauschen"
+      ],
+      "page": "142"
+    },
+    {
+      "code": "F 5",
+      "meaning": "Pufferfühler oben (B10) defekt. Mit EM Warmwasser abweichende Bedeutung",
+      "causes": [
+        {
+          "text": "Pufferfühler oben (B10) defekt",
+          "remedy": "Fühler und Leitung prüfen, bei Bedarf austauschen"
+        },
+        {
+          "text": "EM Warmwasser: Zirkulationsfühler (T1) vom EM Warmwasser defekt",
+          "remedy": "Fühler und Leitung prüfen, bei Bedarf austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "142"
+    },
+    {
+      "code": "F 6",
+      "meaning": "Pufferfühler unten (B11) defekt. Mit EM Warmwasser abweichende Bedeutung",
+      "causes": [
+        {
+          "text": "Pufferfühler unten (B11) defekt",
+          "remedy": "Fühler und Leitung prüfen, bei Bedarf austauschen"
+        },
+        {
+          "text": "EM Warmwasser: Warmwasserfühler (B6) vom EM Warmwasser defekt",
+          "remedy": "Fühler und Leitung prüfen, bei Bedarf austauschen"
+        }
+      ],
+      "remedies": [],
+      "page": "142"
+    },
+    {
+      "code": "F 10",
+      "meaning": "Bedeutung abhängig vom Modul: EM Solar, Kaskadenregler, EM Warmwasser",
+      "causes": [
+        {
+          "text": "EM Solar: Kommunikationsfehler EM Solar",
+          "remedy": "Spannungsversorgung kurzzeitig unterbrechen. CAN-Bus-Verbindung prüfen"
+        },
+        {
+          "text": "Kaskadenregler: Fehler Kommunikation",
+          "remedy": "Spannungsversorgung kurzzeitig unterbrechen. CAN-Bus-Verbindung prüfen"
+        },
+        {
+          "text": "EM Warmwasser: Kommunikationsfehler EM Warmwasser",
+          "remedy": "Spannungsversorgung kurzzeitig unterbrechen. CAN-Bus-Verbindung prüfen"
+        }
+      ],
+      "remedies": [],
+      "page": "142"
+    },
+    {
+      "code": "F 11",
+      "meaning": "Temperatur am Vorlauffühler > 105 °C",
+      "behavior": "Die Temperatur wird am Vorlauffühler eSTB gemessen",
+      "causes": [],
+      "remedies": [
+        "Wasserdurchfluss sicherstellen",
+        "Wasserdurchfluss erhöhen",
+        "Gerät wasserseitig entlüften, Programm Automatische Entlüftung ausführen",
+        "Wärmetauscher wasserseitig auf Verschmutzung oder Verkalkung prüfen"
+      ],
+      "page": "142"
+    },
+    {
+      "code": "F 13",
+      "meaning": "Abgastemperatur zu hoch",
+      "causes": [],
+      "remedies": [
+        "Wärmetauscher prüfen"
+      ],
+      "page": "142"
+    },
+    {
+      "code": "F 14",
+      "meaning": "Vorlauftemperatur steigt zu schnell an (Gradient)",
+      "behavior": "Die Temperatur wird am Vorlauffühler eSTB gemessen",
+      "causes": [],
+      "remedies": [
+        "Wasserdurchfluss sicherstellen",
+        "Wasserdurchfluss erhöhen",
+        "Gerät wasserseitig entlüften, Programm Automatische Entlüftung ausführen"
+      ],
+      "page": "142"
+    },
+    {
+      "code": "F 15",
+      "meaning": "Differenz Vorlauf- und Abgastemperatur zu groß",
+      "behavior": "Die Vorlauftemperatur wird am Vorlauffühler eSTB gemessen",
+      "causes": [],
+      "remedies": [
+        "Wasserdurchfluss sicherstellen",
+        "Wasserdurchfluss erhöhen",
+        "Wärmeanforderung (z. B. Heizkurve) prüfen, bei Bedarf reduzieren",
+        "Heizleistung zu hoch, Parameter 2.1.2 Leistung maximal Heizbetrieb reduzieren"
+      ],
+      "page": "143"
+    },
+    {
+      "code": "F 19",
+      "meaning": "Vorlauftemperatur (VPT) steigt zu schnell an (Gradient)",
+      "behavior": "Die Temperatur wird am Vorlauffühler vom Multifunktionssensor VPT gemessen",
+      "causes": [],
+      "remedies": [
+        "Wasserdurchfluss sicherstellen",
+        "Wasserdurchfluss erhöhen",
+        "Funktion / Einstellung der Pumpe prüfen",
+        "Gerät wasserseitig entlüften, Programm Automatische Entlüftung ausführen",
+        "Parameter anpassen, bei Bedarf Rücksprache mit Weishaupt"
+      ],
+      "page": "143"
+    },
+    {
+      "code": "F 20",
+      "meaning": "Bedeutung abhängig vom Modul: Feuerungsautomat, EM Solar",
+      "causes": [
+        {
+          "text": "Feuerungsautomat: Flammenausfall in Sicherheitszeit",
+          "remedy": "Gasanschlussdruck prüfen (Strömungssicherung). Ionisationselektrode prüfen, bei Bedarf austauschen. Brenneroberfläche reinigen, bei Bedarf austauschen. Verbrennungsluft auf Verunreinigung prüfen. Bei raumluftunabhängigem Betrieb, Abgassystem auf Dichtheit prüfen. Flammenbildungszeit zu lang, Parameter 2.3.5 Korrektur Gaskick beim Start schrittweise erhöhen, dabei CO-Gehalt beachten. Flammenbildungszeit zu lang, Parameter 2.3.1 Korrektur Gasmenge beim Start schrittweise erhöhen, dabei CO-Gehalt beachten. Sicherstellen, dass die Abgaswege frei sind. Kondensatablauf prüfen. Abgas-Absperreinrichtung prüfen, bei Bedarf austauschen. Gaskombiventil prüfen, bei Bedarf austauschen"
+        },
+        {
+          "text": "EM Solar: Kein Volumenstrom",
+          "remedy": "Solarpumpe prüfen. Volumenstromsensor prüfen. Kollektorkreis entlüften. Pumpenleistung erhöhen"
+        }
+      ],
+      "remedies": [],
+      "page": "143"
+    },
+    {
+      "code": "F 21",
+      "meaning": "Bedeutung abhängig vom Modul: Feuerungsautomat, EM Solar",
+      "causes": [
+        {
+          "text": "Feuerungsautomat: Keine Flammenbildung beim Brennerstart",
+          "remedy": "Gasanschlussdruck prüfen (Strömungssicherung). Ionisationselektrode prüfen, bei Bedarf austauschen. Brenneroberfläche reinigen bei Bedarf austauschen. Verbrennungsluft auf Verunreinigung prüfen. Zündeinrichtung prüfen, bei Bedarf austauschen. Flammenbildungszeit zu lang, Parameter 2.3.1 Korrektur Gasmenge beim Start schrittweise erhöhen, dabei CO-Gehalt beachten. Bei raumluftunabhängigem Betrieb, Abgassystem auf Dichtheit prüfen. Sicherstellen, dass die Abgaswege frei sind. Kondensatablauf prüfen. Abgas-Absperreinrichtung prüfen, bei Bedarf austauschen. Gaskombiventil und Leitung prüfen, bei Bedarf austauschen"
+        },
+        {
+          "text": "EM Solar: Fehler im DTR (Differenztemperatur-Regler)",
+          "remedy": "Abwarten bis Regeldifferenz zwischen Fühler T2 und T3 erreicht wird. Bei wiederholtem Auftreten Parameter 3.2.5 Regeldifferenz und/oder Parameter 3.1.5 Volumenstrom minimal reduzieren"
+        }
+      ],
+      "remedies": [],
+      "page": "144"
+    },
+    {
+      "code": "F 23",
+      "meaning": "Flammenvortäuschung",
+      "causes": [],
+      "remedies": [
+        "Phasenlage und Schutzleiter prüfen",
+        "EMV-Maßnahmen optimieren",
+        "Gerät entriegeln, bei wiederholtem Auftreten Geräteelektronik WEM-FA-G austauschen"
+      ],
+      "page": "144"
+    },
+    {
+      "code": "F 24",
+      "meaning": "Brennersperr-Funktion aktiv",
+      "causes": [],
+      "remedies": [
+        "Angeschlossene Komponenten am Eingang H1 und/oder H2 vom WTC prüfen"
+      ],
+      "page": "144"
+    },
+    {
+      "code": "F 29",
+      "meaning": "Warmwasser-Auslauffühler defekt (Ausführung C)",
+      "behavior": "Nur in der Anleitung WTC-GW 15 … 32-B aufgeführt",
+      "causes": [],
+      "remedies": [
+        "Fühler und Leitung prüfen, bei Bedarf austauschen"
+      ],
+      "page": "144"
+    },
+    {
+      "code": "F 30",
+      "meaning": "Vorlauffühler (eSTB) defekt",
+      "causes": [],
+      "remedies": [
+        "Fühler und Leitung prüfen, bei Bedarf austauschen"
+      ],
+      "page": "144"
+    },
+    {
+      "code": "F 31",
+      "meaning": "Abgasfühler defekt",
+      "causes": [],
+      "remedies": [
+        "Fühler und Leitung prüfen, bei Bedarf austauschen"
+      ],
+      "page": "144"
+    },
+    {
+      "code": "F 32",
+      "meaning": "Weichenfühler (B2) defekt",
+      "causes": [],
+      "remedies": [
+        "Fühler und Leitung prüfen, bei Bedarf austauschen"
+      ],
+      "page": "144"
+    },
+    {
+      "code": "F 33",
+      "meaning": "Außenfühler (B1) defekt",
+      "causes": [],
+      "remedies": [
+        "Fühler und Leitung prüfen, bei Bedarf austauschen"
+      ],
+      "page": "144"
+    },
+    {
+      "code": "F 34",
+      "meaning": "Warmwasserfühler (B3) defekt",
+      "causes": [],
+      "remedies": [
+        "Fühler und Leitung prüfen, bei Bedarf austauschen"
+      ],
+      "page": "144"
+    },
+    {
+      "code": "F 36",
+      "meaning": "Anlagendruck außerhalb Bereich",
+      "causes": [],
+      "remedies": [
+        "Anlagendruck prüfen, bei Bedarf Heizwasser nachfüllen oder ablassen"
+      ],
+      "page": "144"
+    },
+    {
+      "code": "F 37",
+      "meaning": "Wasserströmungssensor defekt (Ausführung C)",
+      "behavior": "Nur in der Anleitung WTC-GW 15 … 32-B aufgeführt",
+      "causes": [],
+      "remedies": [
+        "Wasserströmungssensor und Leitung prüfen, bei Bedarf austauschen"
+      ],
+      "page": "144"
+    },
+    {
+      "code": "F 38",
+      "meaning": "T1-Fühler am Zusatzmodul defekt",
+      "causes": [],
+      "remedies": [
+        "Fühler und Leitung prüfen, bei Bedarf austauschen"
+      ],
+      "page": "144"
+    },
+    {
+      "code": "F 39",
+      "meaning": "T2-Fühler am Zusatzmodul defekt",
+      "causes": [],
+      "remedies": [
+        "Fühler und Leitung prüfen, bei Bedarf austauschen"
+      ],
+      "page": "144"
+    },
+    {
+      "code": "F 40",
+      "meaning": "Pumpe intern meldet Elektronikfehler",
+      "causes": [],
+      "remedies": [
+        "Umwälzpumpe prüfen, bei Bedarf austauschen"
+      ],
+      "page": "144"
+    },
+    {
+      "code": "F 41",
+      "meaning": "Gasventilkontrolle fehlerhaft",
+      "causes": [],
+      "remedies": [
+        "Gaskombiventil und Leitung prüfen, bei Bedarf austauschen"
+      ],
+      "page": "144"
+    },
+    {
+      "code": "F 42",
+      "meaning": "Pumpe intern meldet Blockadefehler",
+      "causes": [],
+      "remedies": [
+        "Neustart der Umwälzpumpe abwarten",
+        "Spannungsversorgung unterbrechen",
+        "Blockierung beseitigen, dabei Deblockierschraube mit Kreuzschlitzschraubendreher (Größe 2) ca. 5 mm eindrücken, dann links und rechts drehen, bei Bedarf vorsichtig lösen",
+        "Umwälzpumpe prüfen, bei Bedarf austauschen"
+      ],
+      "page": "145"
+    },
+    {
+      "code": "F 43",
+      "meaning": "Gebläsedrehzahl wird nicht erreicht",
+      "causes": [],
+      "remedies": [
+        "Gebläse und Leitung prüfen, bei Bedarf austauschen"
+      ],
+      "page": "145"
+    },
+    {
+      "code": "F 44",
+      "meaning": "Gebläsestillstand fehlerhaft",
+      "causes": [],
+      "remedies": [
+        "Gebläse und Leitung prüfen, bei Bedarf austauschen"
+      ],
+      "page": "145"
+    },
+    {
+      "code": "F 45",
+      "meaning": "Ventilströme außerhalb Toleranz",
+      "causes": [],
+      "remedies": [
+        "Gaskombiventil und Leitung prüfen, bei Bedarf austauschen"
+      ],
+      "page": "145"
+    },
+    {
+      "code": "F 46",
+      "meaning": "Fehler Multifunktionssensor VPT",
+      "causes": [],
+      "remedies": [
+        "Anlage entlüften (Heizkreis und Warmwasserkreis)",
+        "Gerät wasserseitig entlüften, Programm Automatische Entlüftung ausführen",
+        "Anlagendruck erhöhen",
+        "Mikroluftblasen-Abscheider bauseits einbauen",
+        "Multifunktionssensor VPT und Leitung prüfen, bei Bedarf austauschen"
+      ],
+      "page": "145"
+    },
+    {
+      "code": "F 47",
+      "meaning": "Multifunktionssensor VPT Versionsfehler",
+      "behavior": "Version Multifunktionssensor VPT nicht kompatibel zu Geräteelektronik WEM-FA-G",
+      "causes": [],
+      "remedies": [
+        "Multifunktionssensor austauschen"
+      ],
+      "page": "145"
+    },
+    {
+      "code": "F 49",
+      "meaning": "Datensatz-Fehler Feuerungsautomat",
+      "causes": [],
+      "remedies": [
+        "Spannungsversorgung kurzzeitig unterbrechen",
+        "BCC-Update durchführen",
+        "Bei wiederholtem Auftreten Geräteelektronik WEM-FA-G austauschen"
+      ],
+      "page": "145"
+    },
+    {
+      "code": "F 50",
+      "meaning": "Interner Fehler",
+      "causes": [],
+      "remedies": [
+        "Spannungsversorgung kurzzeitig unterbrechen",
+        "Gerät entriegeln, bei wiederholtem Auftreten Geräteelektronik WEM-FA-G austauschen"
+      ],
+      "page": "145"
+    },
+    {
+      "code": "F 51",
+      "meaning": "Datensatz-Fehler Kessel",
+      "causes": [],
+      "remedies": [
+        "Spannungsversorgung kurzzeitig unterbrechen",
+        "BCC-Update durchführen",
+        "Bei wiederholtem Auftreten Geräteelektronik WEM-FA-G austauschen"
+      ],
+      "page": "145"
+    },
+    {
+      "code": "F 52",
+      "meaning": "Datensatz-Fehler Brenner",
+      "causes": [],
+      "remedies": [
+        "Spannungsversorgung kurzzeitig unterbrechen",
+        "BCC-Update durchführen",
+        "Bei wiederholtem Auftreten Geräteelektronik WEM-FA-G austauschen"
+      ],
+      "page": "145"
+    },
+    {
+      "code": "F 53",
+      "meaning": "Spannungsversorgung außerhalb Toleranz",
+      "causes": [],
+      "remedies": [
+        "Spannungsversorgung prüfen"
+      ],
+      "page": "145"
+    },
+    {
+      "code": "F 54",
+      "meaning": "Elektronikfehler",
+      "causes": [],
+      "remedies": [
+        "Spannungsversorgung kurzzeitig unterbrechen",
+        "Gerät entriegeln, bei wiederholtem Auftreten Geräteelektronik WEM-FA-G austauschen"
+      ],
+      "page": "145"
+    },
+    {
+      "code": "F 55",
+      "meaning": "Speicherfehler",
+      "causes": [],
+      "remedies": [
+        "Spannungsversorgung kurzzeitig unterbrechen",
+        "Gerät entriegeln, bei wiederholtem Auftreten Geräteelektronik WEM-FA-G austauschen"
+      ],
+      "page": "145"
+    },
+    {
+      "code": "F 56",
+      "meaning": "Ionisationsmessung fehlerhaft",
+      "causes": [],
+      "remedies": [
+        "Spannungsversorgung kurzzeitig unterbrechen",
+        "Gerät entriegeln, bei wiederholtem Auftreten Geräteelektronik WEM-FA-G austauschen"
+      ],
+      "page": "145"
+    },
+    {
+      "code": "F 57",
+      "meaning": "Zusatzmodul nicht mehr vorhanden",
+      "causes": [],
+      "remedies": [
+        "Zusatzmodul an der Geräteelektronik WEM-FA-G und Leitung prüfen",
+        "Auf Werkseinstellung zurücksetzen",
+        "Zusatzmodul an der Geräteelektronik WEM-FA-G austauschen"
+      ],
+      "page": "146"
+    },
+    {
+      "code": "F 58",
+      "meaning": "Zu viele Entriegelungen innerhalb kurzer Zeit",
+      "causes": [],
+      "remedies": [
+        "Spannungsversorgung kurzzeitig unterbrechen",
+        "Gerät entriegeln"
+      ],
+      "page": "146"
+    },
+    {
+      "code": "F 59",
+      "meaning": "Kein Datensatz vorhanden",
+      "causes": [],
+      "remedies": [
+        "Spannungsversorgung kurzzeitig unterbrechen",
+        "Bei wiederholtem Auftreten Geräteelektronik WEM-FA-G austauschen"
+      ],
+      "page": "146"
+    },
+    {
+      "code": "F 60",
+      "meaning": "Kalibrierung: SCOT-Basiswert zu gering",
+      "causes": [],
+      "remedies": [
+        "Kalibrierung über Ausgangsmessung durchführen",
+        "Ionisationselektrode und Leitung prüfen, bei Bedarf austauschen"
+      ],
+      "page": "146"
+    },
+    {
+      "code": "F 61",
+      "meaning": "Ionisationssignal außerhalb Toleranz",
+      "causes": [],
+      "remedies": [
+        "Ionisationselektrode und Leitung prüfen, bei Bedarf austauschen",
+        "Gerät entriegeln, bei wiederholtem Auftreten Geräteelektronik WEM-FA-G austauschen",
+        "Einstellung Gasart prüfen"
+      ],
+      "page": "146"
+    },
+    {
+      "code": "F 62",
+      "meaning": "Stellsignal vom Gasstellglied oder Gebläse außerhalb Toleranz",
+      "causes": [],
+      "remedies": [
+        "Ionisationselektrode prüfen, bei Bedarf austauschen",
+        "Bei raumluftunabhängigem Betrieb, Abgassystem auf Dichtheit prüfen",
+        "Kondensatablauf prüfen",
+        "Gasanschlussdruck prüfen",
+        "Einstellung Gasart prüfen",
+        "Gebläse prüfen, bei Bedarf austauschen"
+      ],
+      "page": "146"
+    },
+    {
+      "code": "F 63",
+      "meaning": "SCOT-Systemfehler",
+      "causes": [],
+      "remedies": [
+        "Kalibrierung über Ausgangsmessung durchführen",
+        "Gerät entriegeln, bei wiederholtem Auftreten Geräteelektronik WEM-FA-G austauschen"
+      ],
+      "page": "146"
+    },
+    {
+      "code": "F 64",
+      "meaning": "Kalibrierung: SCOT-Basiswert zu hoch",
+      "causes": [],
+      "remedies": [
+        "Ionisationselektrode und Leitung prüfen, bei Bedarf austauschen",
+        "Brenneroberfläche reinigen, bei Bedarf austauschen",
+        "Verbrennungsluft auf Verunreinigung prüfen",
+        "Bei raumluftunabhängigem Betrieb, Abgassystem auf Dichtheit prüfen"
+      ],
+      "page": "146"
+    },
+    {
+      "code": "F 65",
+      "meaning": "SCOT-Basiswert weicht zu stark vom Vorgängerwert ab",
+      "causes": [],
+      "remedies": [
+        "Kalibrierung über Ausgangsmessung durchführen",
+        "Ionisationselektrode prüfen, bei Bedarf austauschen",
+        "Brenneroberfläche reinigen, bei Bedarf austauschen",
+        "Verbrennungsluft auf Verunreinigung prüfen"
+      ],
+      "page": "146"
+    },
+    {
+      "code": "F 66",
+      "meaning": "Kalibrierung konnte nicht durchgeführt werden",
+      "causes": [],
+      "remedies": [
+        "Wärmeabnahme sicherstellen",
+        "Folgefehler von W 22",
+        "Ionisationselektrode und Leitung prüfen, bei Bedarf austauschen",
+        "Brenneroberfläche reinigen, bei Bedarf austauschen",
+        "Flammenbildungszeit zu lang, Parameter 2.3.1 Korrektur Gasmenge beim Start schrittweise erhöhen, dabei CO-Gehalt beachten"
+      ],
+      "page": "146"
+    },
+    {
+      "code": "F 67",
+      "meaning": "SCOT-Basiswert fehlerhaft gespeichert",
+      "causes": [],
+      "remedies": [
+        "Gasanschlussdruck prüfen",
+        "Einstellung Gasart prüfen",
+        "Kalibrierung über Ausgangsmessung durchführen",
+        "Gerät entriegeln, bei wiederholtem Auftreten Geräteelektronik WEM-FA-G austauschen"
+      ],
+      "page": "147"
+    },
+    {
+      "code": "F 68",
+      "meaning": "Gasventil: Offset außerhalb Bereich",
+      "causes": [],
+      "remedies": [
+        "Kalibrierung über Ausgangsmessung durchführen",
+        "Ionisationselektrode prüfen, bei Bedarf austauschen",
+        "Brenneroberfläche reinigen, bei Bedarf austauschen",
+        "Verbrennungsluft auf Verunreinigung prüfen",
+        "Gaskombiventil prüfen, bei Bedarf austauschen"
+      ],
+      "page": "147"
+    },
+    {
+      "code": "F 70",
+      "meaning": "Datensatz-Fehler BCC",
+      "causes": [],
+      "remedies": [
+        "BCC-Update durchführen"
+      ],
+      "page": "147"
+    },
+    {
+      "code": "F 71",
+      "meaning": "Datensatz-Fehler BCC fehlt",
+      "causes": [],
+      "remedies": [
+        "Kodierstecker aufstecken"
+      ],
+      "page": "147"
+    },
+    {
+      "code": "F 72",
+      "meaning": "Datensatz-Fehler BCC",
+      "causes": [],
+      "remedies": [
+        "Kodierstecker austauschen",
+        "BCC-Update durchführen"
+      ],
+      "page": "147"
+    },
+    {
+      "code": "F 73",
+      "meaning": "Datensatz-Fehler: BCC nicht kompatibel",
+      "causes": [],
+      "remedies": [
+        "Kodierstecker prüfen, bei Bedarf austauschen",
+        "BCC-Update durchführen"
+      ],
+      "page": "147"
+    },
+    {
+      "code": "F 74",
+      "meaning": "BCC-Update angefordert: Neustart erforderlich",
+      "causes": [],
+      "remedies": [
+        "BCC-Update durchführen"
+      ],
+      "page": "147"
+    },
+    {
+      "code": "F 75",
+      "meaning": "Datensatz-Fehler BCC",
+      "causes": [],
+      "remedies": [
+        "Kodierstecker prüfen, bei Bedarf austauschen",
+        "BCC-Update durchführen"
+      ],
+      "page": "147"
+    },
+    {
+      "code": "F 80",
+      "meaning": "Fernsteuersignal (N1) zu klein",
+      "causes": [],
+      "remedies": [
+        "Signal prüfen"
+      ],
+      "page": "147"
+    },
+    {
+      "code": "F 81",
+      "meaning": "Fernsteuersignal (N1) zu groß",
+      "causes": [],
+      "remedies": [
+        "Signal prüfen"
+      ],
+      "page": "147"
+    },
+    {
+      "code": "F 88",
+      "meaning": "Interner Fehler",
+      "causes": [],
+      "remedies": [
+        "Spannungsversorgung kurzzeitig unterbrechen",
+        "Gerät entriegeln, bei wiederholtem Auftreten Geräteelektronik WEM-FA-G austauschen"
+      ],
+      "page": "147"
+    },
+    {
+      "code": "F 90",
+      "meaning": "Kommunikationsfehler ChipCom",
+      "causes": [],
+      "remedies": [
+        "CAN-Bus-Verbindung prüfen"
+      ],
+      "page": "147"
+    },
+    {
+      "code": "F 91",
+      "meaning": "Kommunikationsfehler Systemgerät / Feuerungsautomat",
+      "causes": [],
+      "remedies": [
+        "CAN-Bus-Verbindung prüfen"
+      ],
+      "page": "147"
+    },
+    {
+      "code": "F 92",
+      "meaning": "Kommunikationsfehler CAN",
+      "causes": [],
+      "remedies": [
+        "CAN-Bus-Verbindung prüfen"
+      ],
+      "page": "147"
+    },
+    {
+      "code": "F 93",
+      "meaning": "Kommunikationsfehler Serial Flash",
+      "causes": [],
+      "remedies": [
+        "Spannungsversorgung kurzzeitig unterbrechen",
+        "Bei wiederholtem Auftreten Geräteelektronik WEM-FA-G austauschen"
+      ],
+      "page": "147"
+    },
+    {
+      "code": "F 94",
+      "meaning": "Kommunikationsfehler VPT Modbus",
+      "causes": [],
+      "remedies": [
+        "Bei gelegentlichem Auftreten: Keine Maßnahme erforderlich",
+        "Bei mehrmaligem Auftreten: Spannungsversorgung kurzzeitig unterbrechen. Multifunktionssensor VPT und Leitung prüfen, bei Bedarf austauschen"
+      ],
+      "page": "147"
+    },
+    {
+      "code": "F 95",
+      "meaning": "Interner Fehler",
+      "causes": [],
+      "remedies": [
+        "Spannungsversorgung kurzzeitig unterbrechen",
+        "Bei wiederholtem Auftreten Geräteelektronik WEM-FA-G austauschen"
+      ],
+      "page": "147"
+    },
+    {
+      "code": "F 96",
+      "meaning": "Kommunikationsfehler VPT Daten",
+      "causes": [],
+      "remedies": [
+        "Bei gelegentlichem Auftreten: Keine Maßnahme erforderlich",
+        "Bei mehrmaligem Auftreten: Spannungsversorgung kurzzeitig unterbrechen. Multifunktionssensor VPT prüfen, bei Bedarf austauschen"
+      ],
+      "page": "147"
+    }
+  ]
+}

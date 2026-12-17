@@ -1,0 +1,487 @@
+{
+  "id": "error-codes.solarfocus-therminator-ii-touch",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Betriebsanleitung therminator II touch (Kombikessel) (DR-6018-DE / v19-201610), Kap. Störungsbehebung, S. 47–49",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Solarfocus",
+  "deviceType": "Kombikessel (Stückholz und Pellets)",
+  "series": [
+    "therminator II touch"
+  ],
+  "controller": "Kesselregelung mit Touch-Display, Meldungsnummer und Meldungstext im Hinweisfenster und Nachrichtenprotokoll",
+  "validity": "Betriebsanleitung therminator II touch (Kombikessel), DR-6018-DE v19-201610. Die Liste nennt, ob Anlagenbetreiber (AB) oder Fachpersonal (FP) die Maßnahmen durchführen darf. Erläuterungen stehen in der Anleitung als eigene Abschnitte und sind hier als Maßnahmen übernommen. Die Datei stammt von solarfocus.com bzw. solarfocus.at.",
+  "documents": [
+    {
+      "title": "Betriebsanleitung therminator II touch (Kombikessel)",
+      "number": "DR-6018-DE",
+      "edition": "v19-201610",
+      "url": "https://Solarfocus.at/bedienungsanleitungen/therminator-ii-touch_kombi_betriebsanleitung_v15-201606_de.pdf",
+      "pages": "47–49"
+    }
+  ],
+  "codes": [
+    {
+      "code": "1",
+      "meaning": "Bus Unterbrechung",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "2",
+      "meaning": "Netzsicherung defekt",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "3",
+      "meaning": "Triac-Sicherung defekt",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "4",
+      "meaning": "Fehler 24 V DC Versorgung",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "5",
+      "meaning": "Sicherheitstemperaturbegrenzer hat ausgelöst",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Durch zu geringe Energieabnahme kann die Kesseltemperatur über ~90°C ansteigen",
+        "In diesem Fall löst der eingebaute Sicherheits-Temperaturbegrenzer (STB) eine Abschaltung des Brenners aus",
+        "Information zum STB (Entriegelung bei Auslösung) > 5 Zuführung von zu viel Brennstoff (Stückholz), der Kessel konnte zu wenig Energie abgeben., Kontrolle der Pufferspeichertemperatur vor dem Nachlegen, nur soviel Brennstoff zuführen wie benötigt",
+        "Stromausfall während des Betriebes, Wenn häufig auftritt: Fachpersonal kontaktieren (Ursache kann ein Defekt in elektrischer Zuleitung/Verteiler sein)",
+        "Betriebsdruck in der Heizungsanlage zu gering, Zu geringer Druck (eventuell Luft im Leitungssystem) kann die Ursache für schlechten Abtransport der Wärmeenergie sein",
+        "Druck kontrollieren, Anlage entlüften. 21 Pelletslager befüllen"
+      ],
+      "page": "47"
+    },
+    {
+      "code": "6",
+      "meaning": "Blockade Rückbrandschieber",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "11",
+      "meaning": "Sicherheitskette hat ausgelöst",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "12",
+      "meaning": "Fehler Kesselfühler",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "13",
+      "meaning": "Fehler Einschubfühler",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "14",
+      "meaning": "Fehler Abgasfühler",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "15",
+      "meaning": "Abgastemperatur zu niedrig",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Die erforderliche Abgastemperatur wurde im Automatikbetrieb (Pellets, Hackgut) nicht erreicht, bzw. längere Zeit unterschritten",
+        "Die Temperatur wird am Abgasfühler gemessen, dieser ist auf der Kesselrückseite im Abgasrohr (zwischen Kessel und Kamin) positioniert. 21 Abgasfühler ist verschmutzt, Den Temperaturfühler aus dem Abgasrohr ziehen, reinigen, wieder in korrekter Position anbringen",
+        "Abgasfühler ist nicht in seiner korrekten Position, Sichtkontrolle, prüfen",
+        "Brennrost ist verschmutzt, Brennrost reinigen, siehe Kapitel Wartung und Reinigung > 42 Brennstoff fällt durch den Brennrost, Brennrost verschlissen (gilt nur für Kombikessel), Brennrost austauschen > 44 Der Brennstoff entspricht nicht den Vorgaben, siehe Kapitel Brennstoff > 4 Mangelhafte Kesselreinigung, siehe Kapitel Wartung und Reinigung > 42 Abgasfühler ist defekt, Fachpersonal kontaktieren",
+        "Abgasrohr ist voll mit Asche, siehe Kapitel Wartung und Reinigung > 44"
+      ],
+      "page": "47"
+    },
+    {
+      "code": "16",
+      "meaning": "Fehler Saugzuggebläse",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "17",
+      "meaning": "Fehler Motorschutz X22",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "18",
+      "meaning": "Verbrennung gestoppt",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Diese Meldung erscheint, wenn in der Betriebsart Stückholz der Abbrand-Prozess aufgrund mehrmaliger Temperaturüberschreitung gestoppt werden musste",
+        "Zuführung von zu viel Brennstoff (Stückholz), obwohl keine Energieabnahme gegeben war, Kontrolle der Pufferspeichertemperaturen vor dem Anheizen, nur soviel Brennstoff zuführen wie benötigt",
+        "Fehler bei Umwälzpumpe (Rücklaufanhebungspumpe, Pufferspeicher-Ladepumpe) oder Heizkreismischer, Kontrolle der Pumpen/ Mischer mittels Maske Ausgangtest, Pumpen /Mischer ist elektrisch nicht angeschlossen, Luft in der Pumpe/ Leitung, entlüften Betriebsdruck in der Heizungsanlage zu gering, Zu geringer Druck (eventuell Luft im Leitungssystem) kann die Ursache für schlechten Abtransport der Wärmeenergie sein",
+        "Druck kontrollieren, Anlage entlüften., Zündstörung Stückholz-Automatik Die automatische Zündung mittels Zündgebläse war nicht erfolgreich. (Das Zündgebläse befindet sich auf der Außenseite der linken oder rechten Kesselverkleidung.Die heiße Zündluft wird durch ein Zündrohr auf den Brennstoff übertragen",
+        "Das Zündrohr mündet knapp oberhalb des Brennrostes in den Füllraum.) Mangelhafte Brennstoff-Befüllung, siehe Beschreibung der Betriebsart > 7 Betriebsart: Stückholz-Automatik > 21 Füllraum- oder Brennraumtür nicht korrekt verschlossen., Kontrolle",
+        "Ablagerungen in der Zündrohr-Mündung (im Füllraum), Sichtkontrolle, Reinigen",
+        "Mangelhafte Kesselreinigung, siehe Kapitel Wartung und Reinigung > 42 Der Brennstoff entspricht nicht den Vorgaben, siehe Kapitel Brennstoff > 4 Zündgebläse defekt, Hörkontrolle ob Gebläse startet, Fachpersonal kontaktieren",
+        "Abgastemperaturfühler ist nicht in korrekter Position(z.B. durch Reinigung), Sichtkontrolle (der Fühler ist im Abgasrohr positioniert, zwischen Kessel und Kamin., Blockade Einschub Die Brennstoff-Einschubschnecke (auf linker oder rechter Kesselseite möglich) in den Füllraum ist blockiert oder überlastet",
+        "Kontrolle der Pendelklappe im Füllraum, eventuell verschlossen, siehe Beschreibung der Betriebsart",
+        "Überfüllung im Füllraum Nach Ende des aktuellen Abbrandes kontrollieren:, Ist der Brennrost mit Ablagerungen belegt, Reinigen., Primärluft-Öffungen verschmutzt, Reinigen., Brennraum voll mit Asche, Entleeren/Reinigen., Rauchrohr voll, Reinigen., Füllraumtür oder Brennraumtür nicht korrekt geschlossen ?, Kontrolle",
+        "Fremdkörper im Schneckenkanal, Fachpersonal kontaktieren",
+        "Einschub defekt, Fachpersonal kontaktieren"
+      ],
+      "page": "47"
+    },
+    {
+      "code": "19",
+      "meaning": "Zündstörung Pellets / Pelletsmangel?",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "21",
+      "meaning": "Zündstörung Stückholz-Automatik",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "22",
+      "meaning": "Blockade Einschub",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "23",
+      "meaning": "Kein Stromfluss Einschubmotor",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "24",
+      "meaning": "Fehler Lambdasondenmessung",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "25",
+      "meaning": "Max.Saugzeit/ Pelletsmangel?",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Zeitüberschreitung bei der Saug-Befüllung des Pellets-Vorratsbehälters",
+        "Keine Pellets im Lagerraum, Prüfen",
+        "Verstopfung im Pellet-Saugschlauch, optische Kontrolle (eventuell Risse im Pellet-Saugschlauch, Falschluft wird angesaugt)",
+        "Schlechte Pellets-Qualität, zu hoher Staubanteil, Hoher Staubanteil, zerbrochene Pellets können zu Verstopfungen, z.B. im Pellets-Vorratsbehälter führen., siehe Kapitel Brennstoff > 4 Pellets-Vorratsbehälter ist nicht luftdicht, Beim Kessel montierter Pellets-Vorratsbehälter (110 oder 250 Liter): Kontrolle (Deckel, Revisionsdeckel) auf Dichtheit"
+      ],
+      "page": "47"
+    },
+    {
+      "code": "26",
+      "meaning": "Fehler Motorschutz X14",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "27",
+      "meaning": "Alarm, Blockade Wärmetauscher",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "28",
+      "meaning": "Alarm, Kein Stromfluss Wärmetauscher",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "29",
+      "meaning": "Warnung, Blockade Wärmetauscher",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Am Motor der Wärmetauscher-Reinigung wurde erhöhte Stromaufnahme gemessen, d.h. eine vorübergehende Schwergängigkeit der Wärmetauscher-Reinigung ist aufgetreten",
+        "Der Kessel ist weiterhin betriebsbereit",
+        "Mangelhafte Kesselreinigung z.B",
+        "Asche-Anlagerung unterhalb der Wärmetauscher-Reibahlen., Asche bis ganz zur Rückseite aus dem Brennraum entfernen",
+        "Der Brennstoff entspricht nicht den Vorgaben z.B",
+        "Ablagerungen an den Wärmetauschern möglich., siehe Kapitel Brennstoff > 4 21 Pelletslager befüllen Kessel arbeitet oft im Teillastbetrieb, der Sicherheitstemperaturbegrenzer (STB) löst häufig aus Ein Indiz für dieses Problem ist auch, wenn Meldung Nr.18 (Verbrennung gestoppt) häufig auftritt., Kontrolle der Pufferspeichertemperatur vor dem Nachlegen, nur soviel Brennstoff zuführen wie benötigt"
+      ],
+      "page": "47"
+    },
+    {
+      "code": "30",
+      "meaning": "Fehler Saugsonden-Umschalteinheit",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "31",
+      "meaning": "Warnung, Saugsonden leer",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Diese Meldung dient zur Information des Anlagenbetreibers, dass nur mehr eine Saugsonde als voll markiert ist > 14, d.h. der Lagerraum geringen Füllstand aufweist",
+        "Geringer Füllstand im Pellets-Lagerraum, Füllstand kontrollieren, Saugsonden mit Pellets bedecken, Lagerraum befüllen"
+      ],
+      "page": "47"
+    },
+    {
+      "code": "32",
+      "meaning": "Frischwassermodul Sicherung(en) defekt",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "33",
+      "meaning": "Solarmodul Sicherung(en) defekt",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "34",
+      "meaning": "Differenzmodul Sicherung(en) defekt",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "35",
+      "meaning": "Netzwerkfehler RS485",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "36",
+      "meaning": "Netzwerkfehler Kaskade",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "38",
+      "meaning": "Werkeinstellungen wurden geladen",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "39",
+      "meaning": "Lesefehler Einstelldaten",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "40",
+      "meaning": "Warnung, Kein Stromfluss Wärmetauscher",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "41",
+      "meaning": "Rückbrandschieber offen",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "42",
+      "meaning": "Fehler Füllstandsensor",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "44",
+      "meaning": "Fehler Kommunikation HK-Modul",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "45",
+      "meaning": "Fehler Kommunikation SOL-Modul",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "46",
+      "meaning": "Fehler Kommunikation FW-Modul",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "47",
+      "meaning": "Fehler Kommunikation SSUE-Modul",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "48",
+      "meaning": "Fehler Kommunikation DIFF-Modul",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "49",
+      "meaning": "Fehler Kommunikation HKXL-Modul",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "51",
+      "meaning": "Tür offen",
+      "behavior": "Maßnahmen durch: Anlagenbetreiber",
+      "causes": [],
+      "remedies": [
+        "Die Verkleidungstür ist offen, bei Zeitüberschreitung (Restzeit wird am Display angezeigt) stoppt der Brenner den Abbrand-Prozess"
+      ],
+      "page": "47"
+    },
+    {
+      "code": "52",
+      "meaning": "Tür offen",
+      "behavior": "Maßnahmen durch: Anlagenbetreiber",
+      "causes": [],
+      "remedies": [
+        "Eine Heizanforderung liegt vor, der Brenner darf wegen geöffneter Verkleidungstür nicht starten"
+      ],
+      "page": "47"
+    },
+    {
+      "code": "53",
+      "meaning": "Einschubtemperatur hoch",
+      "behavior": "Maßnahmen durch: Anlagenbetreiber und Fachpersonal",
+      "causes": [],
+      "remedies": [
+        "Der Temperaturwächter im Einschub hat eine Übertemperatur gemessen",
+        "Der Lüfternachlauf wird aktiviert und der Einschub wird entleert",
+        "Der Lüfternachlauf wird vollständig beendet, auch wenn die Einschubtemperatur wieder gefallen ist",
+        "Stückholz wurde während Pellets-/ Hackgutbetrieb eingelegt, ohne dass zuvor die Kesselbetriebsart auf Stückholz geändert wurde, Die Lüfter-Nachlaufphase abwarten, Brennrost, Rutsche und Pendelklappe kontrollieren",
+        "Kesselbetriebsart auf Stückholz ändern und den Brennstoff vollständig abbrennen lassen. 55, 56, 57, 58- Keine Umschaltung auf Pellets Diese Meldung ist nur in der Betriebsart Stückholz-Automatik & Pellets möglich",
+        "Für das Erreichen der Umschaltbedingungen vom Stückholz-Abbrand zum Pellets-Betrieb ist wichtig, dass das Stückholz vollständig verbrennt",
+        "Ein Prüfwert dafür ist, dass der Restsauerstoffgehalt ( O2) über eine Dauer von 30 min durchgehend unter 9% liegen muss"
+      ],
+      "page": "47"
+    },
+    {
+      "code": "54",
+      "meaning": "SSUE Sicherung(en) defekt",
+      "behavior": "Maßnahmen durch: Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "55",
+      "meaning": "Keine Umschaltung auf Pellets",
+      "behavior": "Maßnahmen durch: Anlagenbetreiber und Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "56",
+      "meaning": "Keine Umschaltung auf Pellets",
+      "behavior": "Maßnahmen durch: Anlagenbetreiber und Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "57",
+      "meaning": "Keine Umschaltung auf Pellets",
+      "behavior": "Maßnahmen durch: Anlagenbetreiber und Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "58",
+      "meaning": "Keine Umschaltung auf Pellets",
+      "behavior": "Maßnahmen durch: Anlagenbetreiber und Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    },
+    {
+      "code": "59",
+      "meaning": "Zündstörung Stückholz-Automatik & Pellets",
+      "behavior": "Maßnahmen durch: Anlagenbetreiber und Fachpersonal",
+      "causes": [],
+      "remedies": [],
+      "page": "47"
+    }
+  ]
+}

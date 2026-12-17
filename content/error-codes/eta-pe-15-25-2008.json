@@ -1,0 +1,718 @@
+{
+  "id": "error-codes.eta-pe-15-25-2008",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Bedienungsanleitung ETA Pelletskessel 15 und 25 kW, 2008-12, Anzeigen Alarm, Fehler, Warnung, Info, S. 30–33",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "ETA",
+  "deviceType": "Pelletskessel",
+  "series": [
+    "ETA Pelletskessel PE 15 und 25 kW (ältere Generation vor ETAtouch)",
+    "Stückholzkessel mit Pelletsbrenner (TWIN), soweit in der Liste genannt"
+  ],
+  "controller": "Kesselsteuerung mit Textdisplay (Pellets- und Heizungssteuerung). „code“ ist der Displaytext der Meldung",
+  "validity": "Bedienungsanleitung 2008-12 für die ältere PE-Generation, nicht für ePE, PelletsUnit oder Geräte mit ETAtouch. Die Anleitung kennzeichnet grau unterlegte Meldungen, die meist nur bei Inbetriebnahme und Servicearbeiten erscheinen. Diese Kennzeichnung ist hier nicht übernommen. Die Datei stammt aus einem Anhang im Holzheizer-Forum, nicht direkt von ETA.",
+  "documents": [
+    {
+      "title": "Bedienungsanleitung Pelletskessel 15 und 25 kW",
+      "number": "ETA PE 15 u 25 DE 006",
+      "edition": "2008-12",
+      "url": "https://www.holzheizer-forum.de/attachment/39214-eta-pe-15-u-25-de-006-pdf/",
+      "pages": "30–33"
+    }
+  ],
+  "codes": [
+    {
+      "code": "Gesamter Kessel ohne Spannung",
+      "meaning": "Netz und Glasrohrsicherung F1 (6,3 A träge auf der Platine unter Transformator) prüfen",
+      "behavior": "Alarm: nach Beheben mit der Ein/Aus-Taste Kessel neu starten. Gemeldet von: Heizungs- und Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "30"
+    },
+    {
+      "code": "SicherhTempBegrenzer hat ausgelöst!",
+      "meaning": "Warten bis Kesseltemperatur unter 90° sinkt und anschließend STB entriegeln (vorne hinter Isoliertür)",
+      "behavior": "Alarm: nach Beheben mit der Ein/Aus-Taste Kessel neu starten. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Tritt dieser Fehler öfter als 2 x pro Jahr auf, Kundendienst verständigen!"
+      ],
+      "page": "30"
+    },
+    {
+      "code": "Wassermangel",
+      "meaning": "Kessel auskühlen lassen und Heizungswasser nachfüllen",
+      "behavior": "Alarm: nach Beheben mit der Ein/Aus-Taste Kessel neu starten. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Tritt dieser Fehler öfter als 2 x pro Jahr auf, ist der Installateur zu verständigen (eventuell Leck in der Heizungsanlage)"
+      ],
+      "page": "30"
+    },
+    {
+      "code": "230V Netzspannung nicht vorhanden!",
+      "meaning": "230 V Spannungsversorgung für die Heizungserweiterung unterbrochen oder Sicherung im Wandgehäuse defekt",
+      "behavior": "Alarm: nach Beheben mit der Ein/Aus-Taste Kessel neu starten. Gemeldet von: Heizungssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "30"
+    },
+    {
+      "code": "Abgasgebläse blockiert!",
+      "meaning": "Abgasgebläse ist blockiert oder defekt oder die Leitung ist unterbrochen",
+      "behavior": "Fehler. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "30"
+    },
+    {
+      "code": "Austragung Strom zu gering",
+      "meaning": "Glasrohrsicherung F5 (3,15 A träge bzw. für Sacksilo 1,6 A träge, rechts unten auf der Platine) oder Pelletsaustragung nicht angeschlossen oder Leitung unterbrochen oder Motor defekt",
+      "behavior": "Fehler. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "30"
+    },
+    {
+      "code": "Austragsschnecke: zu hohe Stromaufn.",
+      "meaning": "Austragschnecke blockiert",
+      "behavior": "Fehler. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Mit Aus- und wieder Einschalten mittels der Ein/Aus-Taste wird, sofern die Erwärmung auf 80% gesunken ist, die Austragschnecke wieder freigegeben",
+        "Erscheint die Fehlermeldung neuerlich, ist die mechanische Ursache der Blockade zu suchen (NETZSCHALTER ausschalten, bevor die Austragschnecke geöffnet wird)"
+      ],
+      "page": "30"
+    },
+    {
+      "code": "Falsche Netzfrequenz",
+      "meaning": "Hauptschalter aus- und einschalten",
+      "behavior": "Fehler. Gemeldet von: Heizungs- und Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Wenn diese Meldung wieder erscheint, stimmt die Software-Version (EPROM) nicht mit der Netzfrequenz überein"
+      ],
+      "page": "30"
+    },
+    {
+      "code": "Fehlzündung! Abgastemp. zu tief! O2-OK",
+      "meaning": "Fehlzündung, die Abgastemperatur war nach Ablauf der max. Zündzeit immer noch zu tief!",
+      "behavior": "Fehler. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Abgastemperaturfühler nicht in Position oder defekt"
+      ],
+      "page": "30"
+    },
+    {
+      "code": "Fehlzündung! O2hoch Glutbettsens.NichtOK",
+      "meaning": "Nach Ablauf der „Zündzeit MAX“ war O2-Wert noch zu hoch und der Glutbettniveausensor spricht an",
+      "behavior": "Fehler. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Prüfe: Glutbettniveauschalter hängen geblieben oder defekt oder Leitung unterbrochen oder Zündeinrichtung (Sicherung F2 8,0 A träge) defekt"
+      ],
+      "page": "30"
+    },
+    {
+      "code": "Fehlzündung! O2hoch Glutbettsensor OK",
+      "meaning": "(nur bei Pelletsbrenner) Nach Ablauf der „Zündzeit MAX“ war O2-Wert immer noch zu hoch",
+      "behavior": "Fehler. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Kein Brennstoff im Behälter oder Einschub läuft nicht oder Kessel undicht (Wärmetauscherdeckel, Flammraumdeckel, Aschekübeldeckel, Lambdasonde) oder Aschekübel nicht dicht angekoppelt"
+      ],
+      "page": "30"
+    },
+    {
+      "code": "Fehlzündung! O2hoch Lichtschranke OK",
+      "meaning": "(nur bei Pelletskessel) Nach Ablauf der „Zündzeit MAX“ war O2-Wert immer noch zu hoch",
+      "behavior": "Fehler. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Kein Brennstoff im Behälter oder Einschub läuft nicht oder Kessel undicht (Wärmetauscherdeckel, Flammraumdeckel, Aschekübeldeckel, Lambdasonde) oder Aschekübel nicht dicht angekoppelt"
+      ],
+      "page": "30"
+    },
+    {
+      "code": "Fehlzündung! O2hoch LichtschrankeNichtOK",
+      "meaning": "(nur bei Pelletskessel) Nach Ablauf der „Zündzeit MAX“ war O2-Wert noch zu hoch und die Lichtschranke sieht nicht durch den Brennraum",
+      "behavior": "Fehler. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Lichtschranke verschmutzt (am Kessel beidseitig Lichtschranke und Rohr reinigen) oder Lichtschranke defekt oder nicht in Position oder Leitung unterbrochen oder Zündeinrichtung (Sicherung F2 8,0 A träge) defekt"
+      ],
+      "page": "30"
+    },
+    {
+      "code": "FEUER AUS! Abgastemp. zu tief! O2-OK",
+      "meaning": "Während des Heizbetriebs ging das Feuer aus, die Abgastemperatur war zu tief!",
+      "behavior": "Fehler. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Der O2-Wert in Ordnung",
+        "Abgastemperaturfühler nicht in Position oder defekt"
+      ],
+      "page": "30"
+    },
+    {
+      "code": "FEUER AUS! O2 hoch! Glutbettsens.NichtOK",
+      "meaning": "(nur bei Pelletsbrenner) Während des Heizbetriebs ging das Feuer aus, der O2-Wert war zu hoch und der Glutbettniveausensor spricht an",
+      "behavior": "Fehler. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Glutbettniveauschalter hängen geblieben oder defekt oder Leitung unterbrochen"
+      ],
+      "page": "30"
+    },
+    {
+      "code": "FEUER AUS! O2 hoch! Glutbettsensor OK",
+      "meaning": "(nur bei Pelletsbrenner) Während des Heizbetriebs ging das Feuer aus, der O2-Wert war zu hoch",
+      "behavior": "Fehler. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Kein Brennstoff im Behälter oder Einschub läuft nicht oder Kessel undicht (Wärmetauscherdeckel, Flammraumdeckel, Aschekübeldeckel, Lambdasonde) oder Aschekübel nicht dicht angekoppelt"
+      ],
+      "page": "30"
+    },
+    {
+      "code": "FEUER AUS! O2 hoch! Lichtschranke OK",
+      "meaning": "(nur bei Pelletskessel) Während des Heizbetriebs ging das Feuer aus, der O2-Wert war zu hoch",
+      "behavior": "Fehler. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Kein Brennstoff im Behälter oder Einschub läuft nicht oder Kessel undicht (Wärmetauscherdeckel, Flammraumdeckel, Aschekübeldeckel, Lambdasonde) oder Aschekübel nicht dicht angekoppelt"
+      ],
+      "page": "30"
+    },
+    {
+      "code": "FEUER AUS! O2 hoch! LichtschrankeNichtOK",
+      "meaning": "(nur bei Pelletskessel) Während des Heizbetriebes ging das Feuer aus, der O2-Wert war zu hoch und der Glutbettniveausensor spricht an",
+      "behavior": "Fehler. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Lichtschranke verschmutzt (am Kessel beidseitig Lichtschranke und Rohr reinigen) oder Lichtschranke defekt oder nicht in Position oder Leitung unterbrochen"
+      ],
+      "page": "31"
+    },
+    {
+      "code": "Fühlerbruch! ......",
+      "meaning": "Der Temperaturfühler im Messpunkt, welcher in der Fehlermeldung angegeben wird, ist defekt beziehungsweise nicht angeschlossen, oder die Leitung ist unterbrochen",
+      "behavior": "Fehler. Gemeldet von: Heizungs- und Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Wird ohne Fehlermeldung eine Temperatur mit O° angezeigt, dann sind dem zugehörigen analogen Eingang keine Klemmen zugewiesen"
+      ],
+      "page": "31"
+    },
+    {
+      "code": "Fühler-Kurzschluss! ......",
+      "meaning": "Der Temperaturfühler im Messpunkt, welcher in der Fehlermeldung angegeben wird, ist defekt oder die Leitung zum Fühler ist kurzgeschlossen",
+      "behavior": "Fehler. Gemeldet von: Heizungs- und Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "31"
+    },
+    {
+      "code": "Glutbett-Niveausensor spricht an !",
+      "meaning": "(nur bei Pelletsbrenner) Niveausensor hat länger als 15 Min. angesprochen, Niveausensor reinigen, oder Niveausensor defekt",
+      "behavior": "Fehler. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "31"
+    },
+    {
+      "code": "Lichtschranke verschmutzt: REINIGEN!",
+      "meaning": "(nur bei Pelletskessel) Lichtschranke sieht nicht durch denn Brennraum oder ist defekt, Lichtschranke beziehungsweise Halterohr reinigen",
+      "behavior": "Fehler. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "31"
+    },
+    {
+      "code": "NOT-AUS-SCHALTER wurde betätigt!",
+      "meaning": "„Not-Aus“-Schalter muss manuell entriegelt werden",
+      "behavior": "Fehler. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "31"
+    },
+    {
+      "code": "Pelletsbrennerpos. nicht eingestellt!",
+      "meaning": "Es ist nicht eingestellt ob der Pelletsbrenner rechts oder links angeordnet ist (von vorne gesehen)",
+      "behavior": "Fehler. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "31"
+    },
+    {
+      "code": "Rostklappe kann Pos. AUF nicht erreichen!",
+      "meaning": "Rostklappe blockiert beim Öffnen",
+      "behavior": "Fehler. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "31"
+    },
+    {
+      "code": "Rostklappe kann Pos. ZU nicht erreichen!",
+      "meaning": "Rostklappe blockiert beim Schließen",
+      "behavior": "Fehler. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "31"
+    },
+    {
+      "code": "Sicherung 24 VAC defekt!",
+      "meaning": "Glasrohrsicherung F3 (250 mA träge auf der Kesselplatine rechts neben dem Transformators) tauschen",
+      "behavior": "Fehler. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "31"
+    },
+    {
+      "code": "Stecker S99 fehlt oder falsche Version",
+      "meaning": "Codierstecker S99 für Sicherheitskette fehlt oder stimmt nicht mit Software überein",
+      "behavior": "Fehler. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Nach dem Wechsel Netzschalter aus- und einschalten"
+      ],
+      "page": "31"
+    },
+    {
+      "code": "Stokerschnecke: zu hohe Stromaufn.",
+      "meaning": "Kessel-Einschub ist blockiert",
+      "behavior": "Fehler. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Mit Wiedereinschalten des Kessels mittels der Ein/Aus-Taste wird dieser Fehler quittiert und der Einschubmotor frei gegeben",
+        "Erscheint die Fehlermeldung neuerlich, ist die mechanische Ursache der Blockade zu suchen (bevor der Wartungsdeckel am Einschubs geöffnet wird, NETZSCHALTER ausschalten)"
+      ],
+      "page": "31"
+    },
+    {
+      "code": "Zuluftklap. Kann Pos. AUF nicht err.",
+      "meaning": "Die Zuluftklappe kann die offene Position nicht erreichen, klemmt entweder mechanisch oder defekt oder Leitungen unterbrochen",
+      "behavior": "Fehler. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "31"
+    },
+    {
+      "code": "Ascheabsetzkammer u. Lambdasonde reinigen / Reinigung n. 6000 kg Siehe Bedienungsanl.",
+      "meaning": "Diese Meldung kommt nach 6.000 kg (Zähler „Wartung“ in ZÄHLERSTÄNDE)",
+      "behavior": "Warnung. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Sie erinnert die Ascheabsetzkammer (Wärmetauscher oben) und die Lambdasonde zu reinigen",
+        "Wenn dies kurz zuvor erfolgt ist, dann ist keine neuerliche Reinigung erforderlich",
+        "Siehe hierzu in der Bedienungsanleitung den Abschnitt „Reinigung nach 6.000 kg Pellets“"
+      ],
+      "page": "31"
+    },
+    {
+      "code": "Aschebox leeren und ... / Flammraum & Lichtschranke reinigen / Reinigung n. 1500 kg Siehe Bedienungsanl.",
+      "meaning": "Diese Meldung kommt bei 1.500 kg Pelletsverbrauch nach der letzten Abkoppelung der Aschebox vom Kessel",
+      "behavior": "Warnung. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Sie erinnert den Flammraum zu entaschen, die Lichtschrankenkanäle zu reinigen und den Aschekübel zu leeren",
+        "Bei einem Scheitholzkessel mit Pelletsbrenner (TWIN) ist das Brennerrohr und anstelle des Lichtschrankens der Niveauschalterhebel im Brennraum zu reinigen",
+        "Wenn dies kurz zuvor erfolgt ist, dann ist keine neuerliche Reinigung erforderlich",
+        "Siehe hierzu in der Bedienungsanleitung den Abschnitt „Reinigung nach 1.500 kg Pellets“"
+      ],
+      "page": "31"
+    },
+    {
+      "code": "Die CAN-Busknotennummer wurde geändert!",
+      "meaning": "Erscheint nach Neustart, wenn die Postion des Codierschalters (auf der Platine) für die CAN-Bus-Knotennummer geändert wurde",
+      "behavior": "Warnung. Gemeldet von: Heizungs- und Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Bei zwei gleichen Kesseln oder Platinen müssen unterschiedliche Knoten eingestellt werden (Standardstellung = O)"
+      ],
+      "page": "31"
+    },
+    {
+      "code": "Abgasgebl. Erreicht Solldrehzahl nicht!",
+      "meaning": "Während der Zündphase hat das Abgasgebläse die Solldrehzahl nicht erreicht",
+      "behavior": "Warnung. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Prüfe das Abgasgebläse"
+      ],
+      "page": "31"
+    },
+    {
+      "code": "Austragung Laufzeitfehler",
+      "meaning": "Automatische Umschalteinheit (Saugsonden) erreicht Sollposition nicht",
+      "behavior": "Warnung. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "31"
+    },
+    {
+      "code": "Behälter: Max.Sensor verschmutzt od. def.",
+      "meaning": "Der Sensor im Pelletsbehälter oben meldet voll, Sensor verschmutzt oder Leitung unterbrochen",
+      "behavior": "Warnung. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "31"
+    },
+    {
+      "code": "EE-Lesefehler bei Fehlerpuffer",
+      "meaning": "Systemwarnung beim Lesen des Fehlerpuffers",
+      "behavior": "Warnung. Gemeldet von: Heizungs- und Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Die Auflistung der vergangenen Fehlerereignisse ist nicht mehr verfügbar"
+      ],
+      "page": "32"
+    },
+    {
+      "code": "EE-Lesefehler bei Inputreferenzliste",
+      "meaning": "Systemwarnung beim EEPROM lesen, manuell umgelegte Eingänge müssen neu zugewiesen werden",
+      "behavior": "Warnung. Gemeldet von: Heizungs- und Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "EE-Lesefehler bei Outputreferenzliste",
+      "meaning": "Systemwarnung beim EEPROM lesen, manuell umgelegte Ausgänge müssen neu zugewiesen werden",
+      "behavior": "Warnung. Gemeldet von: Heizungs- und Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "EE-Lesefehler bei Parameterliste",
+      "meaning": "Systemwarnung beim EEPROM lesen, manuell geänderte Parameter wurden auf Werkseinstellung zurück gesetzt",
+      "behavior": "Warnung. Gemeldet von: Heizungs- und Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "EE_SYSTEM_ERROR Fehler bei EE-lesen",
+      "meaning": "Systemfehler beim EEPROM lesen",
+      "behavior": "Warnung. Gemeldet von: Heizungs- und Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Einstellungen müssen neu vorgenommen werden"
+      ],
+      "page": "32"
+    },
+    {
+      "code": "EEPROM mit Standardwerten beschrieben",
+      "meaning": "Anlage wurde auf Werkseinstellung zurück gesetzt, z.B. wenn eine niedrigere Software-Version eingesetzt wurde",
+      "behavior": "Warnung. Gemeldet von: Heizungs- und Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Alle Einstellungen müssen neu vorgenommen werden!"
+      ],
+      "page": "32"
+    },
+    {
+      "code": "Es wurde ein anderes EPROM eingesetzt",
+      "meaning": "Systemwarnung beim Programmwechsel: Es wurde das EPROM einer anderen Steuerung eingesetzt",
+      "behavior": "Warnung. Gemeldet von: Heizungs- und Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Alle Einstellungen wurden gelöscht!"
+      ],
+      "page": "32"
+    },
+    {
+      "code": "Estrich MK.. erreicht Solltemperatur nicht",
+      "meaning": "Beim Estrichtrocknen konnte über längere Zeit die Solltemperatur nicht gehalten werden",
+      "behavior": "Warnung. Gemeldet von: Heizungs- und Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Zu hohe Leistungsabnahme",
+        "Das Estrichprogramm schaltet erst weiter, wenn die Solltemperatur wieder erreicht wurde"
+      ],
+      "page": "32"
+    },
+    {
+      "code": "Fehlzirkulation der Solaranlage",
+      "meaning": "Die Differenz zwischen Kollektortemperatur und Außentemperatur hat zwischen 00:00 und 05:00 die Warngrenze (einstellbar im Menü „Kollektor“) überschritten",
+      "behavior": "Warnung. Gemeldet von: Heizungssteuerung",
+      "causes": [],
+      "remedies": [
+        "Möglicherweise undichte Rückschlagventile"
+      ],
+      "page": "32"
+    },
+    {
+      "code": "Jumper ...... entfernen!",
+      "meaning": "Die aktuelle Konfiguration verlangt ein Entfernen des Jumpers auf der Heizkreisplatine, um Ausgänge für einen Mischerantrieb gegeneinander zu verriegeln",
+      "behavior": "Warnung. Gemeldet von: Heizungssteuerung",
+      "causes": [],
+      "remedies": [
+        "Jumper MI1_U für L1 und L2 am Stecker S7 Jumper MI2_U für L3 und L4 am Stecker S8 Jumper VEN_U für L5 und L6 am Stecker S9"
+      ],
+      "page": "32"
+    },
+    {
+      "code": "Jumper ...... setzen!",
+      "meaning": "Die aktuelle Konfiguration verlangt ein Setzen des Jumpers auf der Heizkreisplatine, um eine Verriegelung zwischen den Ausgängen aufzuheben",
+      "behavior": "Warnung. Gemeldet von: Heizungssteuerung",
+      "causes": [],
+      "remedies": [
+        "Jumper J6-MIX2U für L7 und L8 am Stecker S60 Jumper J7-MIX1U für L9 und L10 am Stecker S59 Jumper J8-PUX_L für L11 und L12 am Stecker S58"
+      ],
+      "page": "32"
+    },
+    {
+      "code": "Konf.geändert! Prüfe Ausgangszuordnung!",
+      "meaning": "Bei mindestens einem Ausgang wurde die Standardbelegung geändert",
+      "behavior": "Warnung. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Bei Neuinbetriebnahme ist diese Warnung bedeutungslos, bei Software-Update sind alle Ausgänge zu prüfen und gegebenenfalls manuell umzulegen"
+      ],
+      "page": "32"
+    },
+    {
+      "code": "Konf.geändert! Prüfe Eingangszuordnung!",
+      "meaning": "Bei mindestens einem Eingang wurde die Standardbelegung geändert",
+      "behavior": "Warnung. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Bei Neuinbetriebnahme ist diese Warnung bedeutungslos",
+        "Bei Software-Update sind alle Eingänge zu prüfen und gegebenenfalls manuell umzulegen"
+      ],
+      "page": "32"
+    },
+    {
+      "code": "Konfig. erfordert weitere Hardware",
+      "meaning": "Die für diese Konfiguration erforderliche Hardware ist nicht am Bus angemeldet",
+      "behavior": "Warnung. Gemeldet von: Heizungs- und Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Busleitung, Stromversorgung oder Platine defekt"
+      ],
+      "page": "32"
+    },
+    {
+      "code": "Lambdasonde kurzgeschlossen!",
+      "meaning": "Lambdasonde defekt oder Leitung kurzgeschlossen",
+      "behavior": "Warnung. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "Lambdasonde nicht angeschlossen!",
+      "meaning": "Lambdasonde nicht angeschlossen, oder Leitungen für Versorgungsspannung der Lambdasonde unterbrochen (2 weiße Litzen), oder Lambdasonde defekt",
+      "behavior": "Warnung. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "Lambdasonde wird nicht heiß genug",
+      "meaning": "Lambdasonde wird nicht heiß genug, Stromaufnahme der Sondenheizung zu hoch",
+      "behavior": "Warnung. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "Luftsch. kann Sollstellung nicht err.!",
+      "meaning": "Stellmotor klemmt mechanisch (Entriegelung am Motor drücken und händisch bewegen, Drehschiebergleitfläche reinigen und mit Trockenschmiermittel (Teflonspray) schmieren) oder Stellmotor defekt oder Kabel unterbrochen oder falsch montiert (wenn der Fehler bei der Inbetriebnahme auftritt)",
+      "behavior": "Warnung. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "Luftschieb.kann Endlage nicht erreichen",
+      "meaning": "Stellmotor klemmt mechanisch (Entriegelung am Motor drücken und händisch bewegen, Drehschiebergleitfläche reinigen und mit Trockenschmiermittel (Teflonspray) schmieren) oder Stellmotor defekt oder Kabel unterbrochen oder falsch montiert (wenn der Fehler bei der Inbetriebnahme auftritt)",
+      "behavior": "Warnung. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "32"
+    },
+    {
+      "code": "Maximale Saugzeit überschritten",
+      "meaning": "Pelletszwischenbehälter konnte in der maximal zulässigen Saugzeit nicht befüllt werden",
+      "behavior": "Warnung. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Keine Pellets mehr im Lager oder Übergabe von Schnecke auf Schlauch verstopft oder Saugschlauch verstopft Saugturbine (Sicherung F2 8,0 A träge) defekt"
+      ],
+      "page": "33"
+    },
+    {
+      "code": "Neue Softwareversion",
+      "meaning": "Hinweis, dass eine neue Software-Version eingesetzt wurde",
+      "behavior": "Warnung. Gemeldet von: Heizungs- und Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "Prüfe Drehrichtung Rostklappe !",
+      "meaning": "Wenn ein Rostklappenantrieb mit internem Drehrichtungsschalter (bei Belimo, nicht bei Siemens) eingesetzt ist, muss eventuell im Stellmotor umgeschaltet werden",
+      "behavior": "Warnung. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "Prüfe: Lambdasonde richtig verdrahtet?",
+      "meaning": "Unzulässiges Lambdasondensignal",
+      "behavior": "Warnung. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Entweder Lambdasonde falsch verdrahtet oder defekt oder es war beim Inbetriebnahmetest der Brennraum nicht kalt!"
+      ],
+      "page": "33"
+    },
+    {
+      "code": "Raumfühler .. defekt!",
+      "meaning": "Raumfühler direkter Heizkreis defekt oder nicht angeschlossen oder Leitung unterbrochen",
+      "behavior": "Warnung. Gemeldet von: Heizungs- und Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "Wartung u. Reinigung durch Fachmann / Wartung nach 9000 kg Siehe Bedienungsanl.",
+      "meaning": "Dieser Text erinnert an die „Wartung durch den Fachmann“",
+      "behavior": "Warnung. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Die Meldung ist zeitlich auf das Sommerhalbjahr eingeschränkt und erscheint nach zirka 9.000 bis 15.000 kg Pelletsverbrauch (Zähler „Wartung“ in ZÄHLERSTÄNDE)",
+        "Wenn diese Wartung kurz zuvor erfolgt ist, ist keine neuerliche Wartung und Reinigung erforderlich",
+        "Siehe hierzu in der Bedienungsanleitung den Abschnitt „Wartung durch den Fachmann“"
+      ],
+      "page": "33"
+    },
+    {
+      "code": "Zu wenig Unterdruck im Brennraum!",
+      "meaning": "Die Zündeinrichtung wird durch den Druckschalter verriegelt, wenn der Unterdruck im Brennraum nicht ausreicht",
+      "behavior": "Warnung. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Entweder Abgasweg verstopft (siehe auch Reinigung Seite 8) oder Abgasgebläse zu langsam oder Brennraum undicht"
+      ],
+      "page": "33"
+    },
+    {
+      "code": "Antiblockierschutz ..................",
+      "meaning": "Im bezeichneten Bereich der Heizanlage laufen die Pumpen 10 Sekunden und die Mischer 3 Minuten lang, um ein Festsitzen zu verhindern, einmal wöchentlich am Samstag mittag, wenn die Pumpen beziehungsweise Mischer die Woche vorher nicht in Betrieb waren",
+      "behavior": "Info. Gemeldet von: Heizungs- und Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "Aschenkübel nicht in Position!",
+      "meaning": "Aschebehälter nicht richtig angebracht",
+      "behavior": "Info. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "Boilerladung wurde per SMS gestartet",
+      "meaning": "Eine Boilerladung wurde außerhalb der festgelegten Ladezeiten per SMS über Handy gestartet",
+      "behavior": "Info. Gemeldet von: Heizungs- und Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "Emissionsmessung Dauer: 30 min.",
+      "meaning": "Wenn die Ein/Aus-Taste 5 Sekunden lang gedrückt wird, sorgen alle Wärmeverbraucher 30 Minuten lang für volle Wärmeabnahme, um eine Emissionsmessung zu ermöglichen",
+      "behavior": "Info. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "Entaschen für Lambdasondenkalibrierung",
+      "meaning": "Damit die Lambdasondenkalibrierung korrekt abläuft, muss die Glut restlos aus dem Feuerraum entfernt sein",
+      "behavior": "Info. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "Entaschen, weil Überf.ZählMAX übers.",
+      "meaning": "Entaschen, weil Überfüllzähler den Maximalwert erreicht hat",
+      "behavior": "Info. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Die Anlage macht einen automatischen Entaschungsvorgang, da über längere Zeit mit erhöhter Rostbedeckung gefeuert wurde"
+      ],
+      "page": "33"
+    },
+    {
+      "code": "Heizkreise wurden per SMS rückgesetzt",
+      "meaning": "Die Betriebsart „Tag/Uhr/Nacht“ wurde auf die an der Fernbedienung/Raumfühler eingestellte Betriebsart zurückgesetzt (auf die Einstellung „Tag/Auto/Nacht“ im Menü „MK“ => „Betrieb“, wenn kein(e) Fernbedienung/Raumfühler vorhanden ist)",
+      "behavior": "Info. Gemeldet von: Heizungs- und Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "Heizkreise wurden per SMS umgeschaltet",
+      "meaning": "Die Betriebsart „Tag/Uhr/Nacht“ wurde per SMS über Handy verstellt",
+      "behavior": "Info. Gemeldet von: Heizungs- und Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Die an der Fernbedienung/Raumfühler oder im Menü „MK“ => „Betrieb“ eingestellte Betriebsart ist außer Funktion",
+        "Mit einem Umschalten an Fernbedienung/Raumfühler wird der SMS-Befehl zurück gesetzt und es gilt wieder die Einstellung von Fernbedienung/Raumfühler"
+      ],
+      "page": "33"
+    },
+    {
+      "code": "Heizkurve auf Fussbodenhz eingestellt?",
+      "meaning": "Damit die Endtemperatur für das Ende des Ausheizprogrammes richtig berechnet wird, muss unter „MK(DK)“ => „HEIZKURVE“ => „Vorlauf bei -10°C Außentmp.“ und „+10°C Außentmp.“ die Heizkurve für Fußbodenheizung eingestellt werden!",
+      "behavior": "Info. Gemeldet von: Heizungs- und Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "Kessel wurde per SMS AUS geschaltet",
+      "meaning": "Der Kessel wurde per SMS über Handy ausgeschaltet (entspricht einem Ausschalten mit der Ein/Aus-Taste am Bedientableau)",
+      "behavior": "Info. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "Kessel wurde per SMS EIN geschaltet",
+      "meaning": "Der Kessel wurde per SMS über Handy eingeschaltet (entspricht einem Einschalten mit der Ein/Aus-Taste am Bedientableau)",
+      "behavior": "Info. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "Kollektortemp.>128ºC Messbereich überschr",
+      "meaning": "Kollektortemperatur außerhalb Messbereich oder Fühlerbruch",
+      "behavior": "Info. Gemeldet von: Heizungssteuerung",
+      "causes": [],
+      "remedies": [],
+      "page": "33"
+    },
+    {
+      "code": "Wurde Flammraum gereinigt ??",
+      "meaning": "Erinnerungstext, der bei abgekoppelter Aschebox erscheint",
+      "behavior": "Info. Gemeldet von: Pelletssteuerung",
+      "causes": [],
+      "remedies": [
+        "Für den sicheren Betrieb ist es notwendig den Flammraum regelmäßig zu reinigen"
+      ],
+      "page": "33"
+    }
+  ]
+}

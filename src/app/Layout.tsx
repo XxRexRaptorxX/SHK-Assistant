@@ -1,7 +1,6 @@
 import { useLayoutEffect } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router'
 import { CompanyLogoLink } from '../components/CompanyLogo'
-import { HomeIcon } from '../components/icons'
 import { ShareButton } from '../components/ShareButton'
 import { TechBackdrop } from '../components/TechBackdrop'
 import { isInternalEdition } from '../config/edition'
@@ -12,7 +11,8 @@ import { observeFractionNotation } from '../lib/fractionNotation'
 import { InstallHint } from '../settings/InstallHint'
 import { useSettings } from '../settings/settings'
 import { useApplyTheme } from '../theme/useTheme'
-import { modules, visibleBottomNavModules, type AppModule } from './modules'
+import { visibleBottomNavModules } from './bottomNav'
+import { modules, type AppModule } from './modules'
 import { ScrollMemory } from './ScrollMemory'
 
 const iconButton =
@@ -73,18 +73,20 @@ function Header() {
   )
 }
 
-const startItem: AppModule = { path: '/', title: 'Start', description: '', icon: HomeIcon }
-
 /** Schwebende Leiste mit runden Ecken; der aktive Reiter ist als Fläche in Akzentfarbe hervorgehoben */
 function BottomNav() {
   const hasFavorites = useFavoriteIds().size > 0
-  const bottomItems = [startItem, ...visibleBottomNavModules(hasFavorites)]
+  // Inhalt und Reihenfolge aus den Einstellungen
+  const { bottomNav } = useSettings()
+  const bottomItems = visibleBottomNavModules(hasFavorites, bottomNav)
   // Nur der genaueste Reiter leuchtet: Auf dem Stundenzettel also nicht zusätzlich „Tools“
   const { pathname } = useLocation()
   const activePath = bottomItems
     .map((item) => item.path)
     .filter((path) => pathname === path || (path !== '/' && pathname.startsWith(`${path}/`)))
     .sort((a, b) => b.length - a.length)[0]
+  // Nur „Favoriten“ gewählt und noch nichts gemerkt: keine leere Leiste
+  if (bottomItems.length === 0) return null
   return (
     <nav
       aria-label="Module"

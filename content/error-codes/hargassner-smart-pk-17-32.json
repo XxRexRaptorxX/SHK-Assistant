@@ -1,0 +1,867 @@
+{
+  "id": "error-codes.hargassner-smart-pk-17-32",
+  "visibility": "internal",
+  "status": "draft",
+  "source": "Servicehandbuch Smart-PK 17-32, Liste der Informations- und Störungsmeldungen, S. 9–12",
+  "verifiedBy": "",
+  "verifiedAt": "",
+  "manufacturer": "Hargassner",
+  "deviceType": "Pelletskessel",
+  "series": [
+    "Smart-PK 17, 22, 26, 32"
+  ],
+  "controller": "Kesselsteuerung mit Touch-Display, Meldungsnummer und Meldungstext",
+  "validity": "Servicehandbuch Smart-PK 17-32, Liste der Informations- und Störungsmeldungen. Zeilen mit mehreren Nummern teilen sich in der Anleitung Ursache und Behebung. Die Datei stammt von hargassner.com.",
+  "documents": [
+    {
+      "title": "Servicehandbuch Smart-PK 17-32",
+      "number": "",
+      "edition": "",
+      "url": "https://www.hargassner.com/wp-content/uploads/2022/08/shb-smart-pk-17-32-de.pdf",
+      "pages": "9–12"
+    }
+  ],
+  "codes": [
+    {
+      "code": "1",
+      "meaning": "Spannung Netzteil kontrollieren bzw. justieren",
+      "causes": [],
+      "remedies": [
+        "Spannung zu gering",
+        "Drehschalter am Netzteil auf 24V einstellen",
+        "Elektriker oder Service verständigen"
+      ],
+      "page": "9"
+    },
+    {
+      "code": "2",
+      "meaning": "Maximale Platinentemperatur überschritten",
+      "causes": [],
+      "remedies": [
+        "Umgebungstemperatur senken",
+        "Temperatur im Heizraum max. 40°C",
+        "Türdichtungen kontrollieren"
+      ],
+      "page": "9"
+    },
+    {
+      "code": "5",
+      "meaning": "Batterie leer, Datum wurde zurückgesetzt!",
+      "causes": [],
+      "remedies": [
+        "Knopfbatterie auf der Hauptplatine austauschen",
+        "Bei Bedarf Elektriker verständigen"
+      ],
+      "page": "9"
+    },
+    {
+      "code": "6",
+      "meaning": "Uhrenmodul nicht gefunden Verkabelung Uhrenmodul überprüfen Zeit manuell einstellen und Update erneut durchführen",
+      "causes": [],
+      "remedies": [
+        "Verkabelung Uhrenmodul überprüfen",
+        "Zeit manuell einstellen und Update erneut durchführen",
+        "Bei Bedarf Kundendienst informieren"
+      ],
+      "page": "9"
+    },
+    {
+      "code": "8",
+      "meaning": "Alte Micro-SD Karte!",
+      "causes": [],
+      "remedies": [
+        "Sicherung SI1 auf der Hauptplatine durch Elektriker austauschen (schwarze Sicherungsabdeckung entfernen)"
+      ],
+      "page": "9"
+    },
+    {
+      "code": "10",
+      "meaning": "Hauptsicherung defekt",
+      "causes": [],
+      "remedies": [
+        "Heizungsnotschalter und Stecker Safety SW durch Elektriker überprüfen lassen",
+        "Platine defekt, falls alles richtig angeschlossen ist"
+      ],
+      "page": "9"
+    },
+    {
+      "code": "100",
+      "meaning": "Heizungsnotschalter ein bzw. Sicherheitskette aktiv",
+      "causes": [],
+      "remedies": [
+        "Heizungsnotschalter und Stecker Safety SW durch Elektriker überprüfen lassen",
+        "Platine defekt, falls alles richtig angeschlossen ist"
+      ],
+      "page": "9"
+    },
+    {
+      "code": "101",
+      "meaning": "Achtung! Übertemperatur. STB ausgelöst",
+      "causes": [],
+      "remedies": [
+        "Kessel abkühlen lassen und STB quittieren, um die Funktion der RL-/Pufferpumpe und der Mischer im Handbetrieb zu überprüfen",
+        "Installateur oder Service verständigen"
+      ],
+      "page": "9"
+    },
+    {
+      "code": "102",
+      "meaning": "Achtung, Übertemperatur! STB, Wassermangelsicherung oder Überdruckventil ausgelöst",
+      "causes": [],
+      "remedies": [
+        "Kessel abkühlen lassen und STB quittieren, um die Funktion der RL-/Pufferpumpe und der Mischer im Handbetrieb zu überprüfen",
+        "Installateur oder Service verständigen"
+      ],
+      "page": "9"
+    },
+    {
+      "code": "200",
+      "meaning": "Rauchgastemperatur-Fühler unterbrochen",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "9"
+    },
+    {
+      "code": "201",
+      "meaning": "Rauchgastemperatur-Fühler Kurzschluss",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "9"
+    },
+    {
+      "code": "205",
+      "meaning": "Pt1000-Fühler nicht kalibriert",
+      "causes": [],
+      "remedies": [
+        "Service verständigen",
+        "Entsprechende Platine tauschen"
+      ],
+      "page": "9"
+    },
+    {
+      "code": "206",
+      "meaning": "Kesselfühler unterbrochen",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "9"
+    },
+    {
+      "code": "207",
+      "meaning": "Kesselfühler Kurzschluss",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "9"
+    },
+    {
+      "code": "210",
+      "meaning": "Rücklauffühler nicht kalibriert",
+      "causes": [],
+      "remedies": [
+        "Service verständigen",
+        "Entsprechende Platine tauschen"
+      ],
+      "page": "9"
+    },
+    {
+      "code": "211",
+      "meaning": "Rücklauffühler unterbrochen",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "9"
+    },
+    {
+      "code": "212",
+      "meaning": "Rücklauffühler Kurzschluss",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "9"
+    },
+    {
+      "code": "213",
+      "meaning": "PWM Referenz-Fühler unterbrochen Stecker bzw. Klemmschrauben prüfen",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "9"
+    },
+    {
+      "code": "214",
+      "meaning": "PWM Referenz-Fühler Kurzschluss Stecker und Sensor prüfen",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "9"
+    },
+    {
+      "code": "215",
+      "meaning": "Außentemperaturfühler nicht kalibriert",
+      "causes": [],
+      "remedies": [
+        "Service verständigen",
+        "Entsprechende Platine tauschen"
+      ],
+      "page": "9"
+    },
+    {
+      "code": "216",
+      "meaning": "Außentemperaturfühler unterbrochen",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "9"
+    },
+    {
+      "code": "217",
+      "meaning": "Außentemperaturfühler Kurzschluss",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "10"
+    },
+    {
+      "code": "220",
+      "meaning": "Pufferfühler unten nicht kalibriert",
+      "causes": [],
+      "remedies": [
+        "Service verständigen",
+        "Entsprechende Platine tauschen"
+      ],
+      "page": "10"
+    },
+    {
+      "code": "221",
+      "meaning": "Pufferfühler unten unterbrochen",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "10"
+    },
+    {
+      "code": "222",
+      "meaning": "Pufferfühler unten Kurzschluss",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "10"
+    },
+    {
+      "code": "225",
+      "meaning": "Pufferfühler Mitte nicht kalibriert",
+      "causes": [],
+      "remedies": [
+        "Service verständigen",
+        "Entsprechende Platine tauschen"
+      ],
+      "page": "10"
+    },
+    {
+      "code": "226",
+      "meaning": "Pufferfühler Mitte unterbrochen",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "10"
+    },
+    {
+      "code": "227",
+      "meaning": "Pufferfühler Mitte Kurzschluss",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "10"
+    },
+    {
+      "code": "230",
+      "meaning": "Pufferfühler oben nicht kalibriert",
+      "causes": [],
+      "remedies": [
+        "Service verständigen",
+        "Entsprechende Platine tauschen"
+      ],
+      "page": "10"
+    },
+    {
+      "code": "231",
+      "meaning": "Pufferfühler oben unterbrochen",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "10"
+    },
+    {
+      "code": "232",
+      "meaning": "Pufferfühler oben Kurzschluss",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "10"
+    },
+    {
+      "code": "300",
+      "meaning": "Saugzug Störung",
+      "causes": [],
+      "remedies": [
+        "Saugzug im Handbetrieb testen",
+        "Stecker und Verdrahtung durch Elektriker überprüfen lassen",
+        "Saugzug auf Leichtgängigkeit überprüfen",
+        "Netzteilspannung (24V) einstellen"
+      ],
+      "page": "10"
+    },
+    {
+      "code": "400",
+      "meaning": "Lambdasonde nicht angeschlossen oder defekt",
+      "causes": [],
+      "remedies": [
+        "Klemmstellen durch Elektriker überprüfen lassen",
+        "Lambdasonde oder Platine defekt",
+        "Service verständigen"
+      ],
+      "page": "10"
+    },
+    {
+      "code": "401",
+      "meaning": "Lambdasonde nicht korrekt angeschlossen",
+      "causes": [],
+      "remedies": [
+        "Klemmstellen durch Elektriker überprüfen lassen",
+        "Lambdasonde oder Platine defekt",
+        "Service verständigen"
+      ],
+      "page": "10"
+    },
+    {
+      "code": "500",
+      "meaning": "Schieberost nicht angeschlossen",
+      "causes": [],
+      "remedies": [
+        "Schieberost richtig anschließen",
+        "Platine oder Motor defekt, falls der Schieberost richtig angeschlossen ist",
+        "Service verständigen"
+      ],
+      "page": "10"
+    },
+    {
+      "code": "501",
+      "meaning": "Schieberost öffnet nicht",
+      "causes": [],
+      "remedies": [
+        "Schieberost im Handbetrieb mit der Auf- oder Zu-Taste überprüfen ob er vollständig öffnet und schließt",
+        "Service verständigen"
+      ],
+      "page": "10"
+    },
+    {
+      "code": "502",
+      "meaning": "Schieberost schließt nicht korrekt",
+      "causes": [],
+      "remedies": [
+        "Schieberost im Handbetrieb mit der Auf- oder Zu-Taste überprüfen ob er vollständig öffnet und schließt",
+        "Service verständigen"
+      ],
+      "page": "10"
+    },
+    {
+      "code": "600",
+      "meaning": "Überlastung Einschub",
+      "causes": [],
+      "remedies": [
+        "Einschubschnecke im Handbetrieb vor- und zurückfahren",
+        "Service verständigen, falls Blockade durch mehrmaliges Vor- und Zurückfahren nicht gelöst werden kann"
+      ],
+      "page": "10"
+    },
+    {
+      "code": "1000",
+      "meaning": "Fehler in Parametern, Werkseinstellungen wurden geladen",
+      "causes": [],
+      "remedies": [
+        "Interner Fehler",
+        "Parameter kontrollieren"
+      ],
+      "page": "10"
+    },
+    {
+      "code": "1100",
+      "meaning": "Aschelade offen",
+      "causes": [],
+      "remedies": [
+        "Aschelade am Kessel fixieren und Verriegelung fest verschließen",
+        "Sicherheitsschalter, Kabel, Klemmstellen und Stecker durch Elektriker überprüfen lassen"
+      ],
+      "page": "10"
+    },
+    {
+      "code": "1101",
+      "meaning": "Aschelade fast voll, bitte jetzt entleeren",
+      "causes": [],
+      "remedies": [
+        "Aschelade entleeren",
+        "Ist die Aschelade nicht voll, den Schieberost im Handbetrieb mit der Auf- oder Zu-Taste auf Leichtgängigkeit überprüfen"
+      ],
+      "page": "10"
+    },
+    {
+      "code": "1102",
+      "meaning": "Aschelade voll, bitte jetzt entleeren",
+      "causes": [],
+      "remedies": [
+        "Aschelade entleeren",
+        "Ist die Aschelade nicht voll, den Schieberost im Handbetrieb mit der Auf- oder Zu-Taste auf Leichtgängigkeit überprüfen"
+      ],
+      "page": "10"
+    },
+    {
+      "code": "1110",
+      "meaning": "Pelletsbehälter fast leer",
+      "causes": [],
+      "remedies": [
+        "Pellets nachfüllen",
+        "Füllstandsmelder reinigen",
+        "Füllstandsmelder oder Platine defekt, falls der Pelletsbehälter voll ist"
+      ],
+      "page": "10"
+    },
+    {
+      "code": "1200",
+      "meaning": "Heizflächen reinigen",
+      "causes": [],
+      "remedies": [
+        "Reinigungs-Erinnerung",
+        "Nachdem der Kessel gereinigt wurde, kann diese Meldung quittiert werden"
+      ],
+      "page": "10"
+    },
+    {
+      "code": "2000",
+      "meaning": "Zündzeit überschritten",
+      "causes": [],
+      "remedies": [
+        "Einschubschnecke im Handbetrieb überprüfen, ob Pellets gefördert werden",
+        "Zündung überprüfen",
+        "Schieberost überprüfen, ob dieser vollständig öffnet und schließt",
+        "Brennkammer auf Verschlackung überprüfen",
+        "Montage des Rauchgasfühlers überprüfen",
+        "Service verständigen"
+      ],
+      "page": "11"
+    },
+    {
+      "code": "2001",
+      "meaning": "Verbrennungsstörung: Start nicht möglich",
+      "causes": [],
+      "remedies": [
+        "Einschubschnecke im Handbetrieb überprüfen, ob Pellets gefördert werden",
+        "Zündung überprüfen",
+        "Schieberost überprüfen, ob dieser vollständig öffnet und schließt",
+        "Brennkammer auf Verschlackung überprüfen",
+        "Montage des Rauchgasfühlers überprüfen",
+        "Service verständigen"
+      ],
+      "page": "11"
+    },
+    {
+      "code": "2002",
+      "meaning": "Anlage zu lange auf O2-Stopp",
+      "causes": [],
+      "remedies": [
+        "Lambdasonde stark verschmutzt",
+        "Reinigung durchführen",
+        "Klemmstellen und Stecker kontrollieren",
+        "Lambdasonde tauschen",
+        "Kessel kann vorübergehend ohne Lambdasonde betrieben werden",
+        "Service verständigen"
+      ],
+      "page": "11"
+    },
+    {
+      "code": "2003",
+      "meaning": "Verbrennung überprüfen, O2-Sollwert nicht erreicht",
+      "causes": [],
+      "remedies": [
+        "Kessel und Lambdasonde reinigen",
+        "Lambdasonde neu kalibrieren",
+        "Service verständigen"
+      ],
+      "page": "11"
+    },
+    {
+      "code": "2004",
+      "meaning": "Ausbrandzeit überschritten, O2 nicht erreicht",
+      "causes": [],
+      "remedies": [
+        "Kessel und Lambdasonde reinigen",
+        "Lambdasonde neu kalibrieren",
+        "Service verständigen"
+      ],
+      "page": "11"
+    },
+    {
+      "code": "2006",
+      "meaning": "Achtung! Putzhebel regelmäßig betätigen um Verschmutzungen zu lösen (maximale Abgastemperatur überschritten) bzw. Putzhebel 5x betätigen um Verschmutzungen zu lösen (maximales Reinigungsintervall)",
+      "causes": [],
+      "remedies": [
+        "Kesselputzeinrichtung verwenden, um die Wärmetauscherzüge von Ablagerungen zu befreien.Regelmäßiges Betätigen des Putzhebels erhöht die Lebensdauer und den Wirkungsgrad Ihres Kessels"
+      ],
+      "page": "11"
+    },
+    {
+      "code": "2007",
+      "meaning": "Info: Kesselsperre ist aktiv, zu wenig Wärmeabnahme. Aktuell werden keine Anforderungen angenommen",
+      "causes": [],
+      "remedies": [
+        "Außentemperaturabschaltung und Heizzeiten anpassen"
+      ],
+      "page": "11"
+    },
+    {
+      "code": "3000",
+      "meaning": "Rücklaufanhebung, Temperatur nicht erreicht!",
+      "causes": [],
+      "remedies": [
+        "Richtige Rücklauffühler-Position überprüfen",
+        "Pumpe tauschen, größere Pumpe verwenden bzw. auf höhere Stufe schalten",
+        "Funktion des Mischers überprüfen (wenn Mischer vorhanden)",
+        "Installateur verständigen",
+        "Achtung: Beeinträchtigt die Kessellebensdauer"
+      ],
+      "page": "11"
+    },
+    {
+      "code": "3010",
+      "meaning": "Heizkreisfühler A nicht angeschlossen",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "11"
+    },
+    {
+      "code": "3011",
+      "meaning": "Heizkreisfühler A Kurzschluss",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "11"
+    },
+    {
+      "code": "3012",
+      "meaning": "Heizkreisfühler 1 nicht angeschlossen",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "11"
+    },
+    {
+      "code": "3013",
+      "meaning": "Heizkreisfühler 1 Kurzschluss",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "11"
+    },
+    {
+      "code": "3014",
+      "meaning": "Heizkreisfühler 2 nicht angeschlossen",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "11"
+    },
+    {
+      "code": "3015",
+      "meaning": "Heizkreisfühler 2 Kurzschluss",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "11"
+    },
+    {
+      "code": "3020",
+      "meaning": "Boilerfühler A nicht angeschlossen",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "11"
+    },
+    {
+      "code": "3021",
+      "meaning": "Boilerfühler A Kurzschluss",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "11"
+    },
+    {
+      "code": "3022",
+      "meaning": "Boilerfühler 1 nicht angeschlossen",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "11"
+    },
+    {
+      "code": "3023",
+      "meaning": "Boilerfühler 1 Kurzschluss",
+      "causes": [],
+      "remedies": [
+        "Fühler und Kabel überprüfen",
+        "Fühler mit einem anderen Fühler tauschen",
+        "Kommt eine andere Störung, Fühler erneuern",
+        "Kommt dieselbe Störung, entsprechende Platine tauschen",
+        "Elektriker verständigen"
+      ],
+      "page": "12"
+    },
+    {
+      "code": "3030",
+      "meaning": "Nur ein Boiler als intern möglich",
+      "causes": [],
+      "remedies": [
+        "Externen Boiler auf \"extern\" parametrieren"
+      ],
+      "page": "12"
+    },
+    {
+      "code": "3031",
+      "meaning": "\"Boiler intern\" nicht ohne Puffer möglich",
+      "causes": [],
+      "remedies": [
+        "Ist kein Puffer vorhanden, \"Boiler extern\" parametrieren"
+      ],
+      "page": "12"
+    },
+    {
+      "code": "9000",
+      "meaning": "Keine Verbindung zum HKM",
+      "causes": [],
+      "remedies": [
+        "Adresswahlschalter am Heizkreismodul überprüfen",
+        "Busverdrahtung, Netzanschluss und Sicherung F1 am HKM durch Elektriker überprüfen lassen",
+        "Heizkreismodul tauschen"
+      ],
+      "page": "12"
+    },
+    {
+      "code": "9050",
+      "meaning": "Keine Verbindung zur HKA-Platine",
+      "causes": [],
+      "remedies": [
+        "Adresswahlschalter an der HKA-Platine überprüfen",
+        "Busverdrahtung, Netzanschluss und Sicherung F1 an der HKA-Platine durch Elektriker überprüfen lassen",
+        "HKA-Platine tauschen"
+      ],
+      "page": "12"
+    },
+    {
+      "code": "9100",
+      "meaning": "Keine Verbindung zum Kombi-Kessel!",
+      "causes": [],
+      "remedies": [
+        "Busverdrahtung und Netzanschluss überprüfen",
+        "Service verständigen",
+        "Entsprechende Platine tauschen"
+      ],
+      "page": "12"
+    },
+    {
+      "code": "9101",
+      "meaning": "Kombi-Kessel sendet falsche Daten!",
+      "causes": [],
+      "remedies": [
+        "Interner Fehler",
+        "Service verständigen"
+      ],
+      "page": "12"
+    },
+    {
+      "code": "9102",
+      "meaning": "Beide Kessel in der Kombi sind als Master parametriert!",
+      "causes": [],
+      "remedies": [
+        "Slave-Kessel in den Serviceparametern als Slave parametrieren",
+        "Service verständigen"
+      ],
+      "page": "12"
+    },
+    {
+      "code": "9103",
+      "meaning": "Beide Kessel in der Kombi sind als Slave parametriert!",
+      "causes": [],
+      "remedies": [
+        "Master-Kessel in den Serviceparametern als Master parametrieren",
+        "Service verständigen"
+      ],
+      "page": "12"
+    },
+    {
+      "code": "9104",
+      "meaning": "Falscher Kombi-Kessel Typ (Nur HV-PK möglich)!",
+      "causes": [],
+      "remedies": [
+        "Kombi-Parameter überprüfen",
+        "Service verständigen"
+      ],
+      "page": "12"
+    },
+    {
+      "code": "9105",
+      "meaning": "Fehler am Kombi-Kessel!",
+      "causes": [],
+      "remedies": [
+        "Störung/Info am Kombi-Kessel quittieren"
+      ],
+      "page": "12"
+    },
+    {
+      "code": "9110",
+      "meaning": "Kombi-Kessel bestätigt Anforderung nicht!",
+      "causes": [],
+      "remedies": [
+        "Interner Fehler",
+        "Service verständigen"
+      ],
+      "page": "12"
+    },
+    {
+      "code": "9111",
+      "meaning": "Kombi-Kessel bestätigt Fehler nicht!",
+      "causes": [],
+      "remedies": [
+        "Interner Fehler",
+        "Service verständigen"
+      ],
+      "page": "12"
+    }
+  ]
+}

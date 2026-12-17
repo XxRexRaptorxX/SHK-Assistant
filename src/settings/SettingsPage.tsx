@@ -29,6 +29,7 @@ import { useTheme } from '../theme/useTheme'
 import { promptInstall, useInstallState, type GuideId } from './install'
 import { currentGuide, INSTALL_GUIDES, InstallGuide, InstallGuideTitle } from './InstallGuide'
 import { updateSettings, useSettings } from './settings'
+import { BottomNavSettings } from './BottomNavSettings'
 import { CompanyLogoLink } from '../components/CompanyLogo'
 import { pageTitle } from '../components/headings'
 import { Slogan } from '../components/Slogan'
@@ -461,6 +462,9 @@ export function SettingsPage() {
               }}
             />
           </SettingsGroup>
+        </Section>
+        <Section title="Fußleiste">
+          <BottomNavSettings stored={settings.bottomNav} onChange={(bottomNav) => updateSettings({ bottomNav })} />
         </Section>
         <Section title="Modus und Ausblenden">
           <VisibilitySettings />
