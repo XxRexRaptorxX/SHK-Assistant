@@ -16,14 +16,14 @@ function renderAt(path: string): string {
 }
 
 describe('App-Routen', () => {
-  // Fachmann wird nachgeladen (entfällt im public-Build), siehe eigener Test
+  // Zugriffscodes werden nachgeladen (entfällt im public-Build), siehe eigener Test
   const directModules = Object.values(modules).filter((module) => module !== modules.expert)
 
   it.each(directModules)('zeigt die Seite $title unter $path', (module) => {
     expect(renderAt(module.path)).toContain(`<h1 class="${pageTitle}">${module.title}</h1>`)
   })
 
-  it('kennt in der internen Edition den Bereich Fachmann mit Kachel auf der Startseite', () => {
+  it('kennt in der internen Edition den Bereich Zugriffscodes mit Kachel auf der Startseite', () => {
     const html = renderAt(modules.expert.path)
     expect(html).not.toContain('Seite nicht gefunden')
     expect(html).toContain('Wird geladen')

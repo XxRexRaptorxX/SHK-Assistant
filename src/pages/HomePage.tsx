@@ -41,7 +41,7 @@ function Tile({ module, chipText }: { module: AppModule; chipText?: string }) {
   return (
     <Link
       to={module.path}
-      className={`${featureCard} flex min-h-36 flex-col justify-between gap-3 p-5 pl-6`}
+      className={`${featureCard} flex h-full min-h-36 flex-col justify-between gap-3 p-5 pl-6`}
     >
       {/* Farbleiste links als Blickfang */}
       <span aria-hidden="true" className="absolute inset-y-6 left-0 w-1.5 rounded-r-full bg-accent" />
@@ -124,7 +124,8 @@ export function HomePage() {
           Suchen
         </button>
       </form>
-      <ul className="grid gap-3 sm:grid-cols-2">
+      {/* auto-rows-fr: alle Zeilen so hoch wie die höchste, damit jede Kachel gleich hoch ist */}
+      <ul className="grid auto-rows-fr gap-3 sm:grid-cols-2">
         {homeTileModules.map((module) => (
           // Bleibt in der zweispaltigen Ansicht eine einzelne Kachel in der letzten Zeile übrig,
           // wird sie über beide Spalten gelegt und mittig in Spaltenbreite (50 % minus halbe Lücke) gesetzt.

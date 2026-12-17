@@ -79,7 +79,7 @@ export const modules = {
   },
   expert: {
     path: '/fachmann',
-    title: 'Fachmann',
+    title: 'Zugriffscodes',
     description: 'Codes für die Fachmann-Ebenen',
     icon: KeyIcon,
   },
