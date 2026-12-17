@@ -24,6 +24,8 @@ export interface Settings {
   fractionStyle: FractionStyle
   /** Gewählte Modi (ids aus content/modes); leer = „Alles“ (Standard) */
   modes: string[]
+  /** Untere Leiste: ids aus BOTTOM_NAV_OPTIONS in Reihenfolge; leer = Standardauswahl */
+  bottomNav: string[]
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -36,6 +38,12 @@ export const DEFAULT_SETTINGS: Settings = {
   collapseToolCategories: false,
   fractionStyle: 'unicode',
   modes: [],
+  bottomNav: [],
+}
+
+/** Liste von ids ohne Doppelte; alles andere als ein Array fällt auf den Standard zurück */
+function idList(value: unknown, fallback: string[]): string[] {
+  return Array.isArray(value) ? [...new Set(value.filter((id): id is string => typeof id === 'string'))] : fallback
 }
 
 type FlagKey = { [K in keyof Settings]: Settings[K] extends boolean ? K : never }[keyof Settings]
@@ -46,9 +54,6 @@ export function parseSettings(raw: string | null): Settings {
     const data: unknown = raw ? JSON.parse(raw) : {}
     const record = typeof data === 'object' && data !== null ? (data as Record<string, unknown>) : {}
     const flag = (key: FlagKey): boolean => (typeof record[key] === 'boolean' ? record[key] : DEFAULT_SETTINGS[key])
-    const modes = Array.isArray(record.modes)
-      ? [...new Set(record.modes.filter((id): id is string => typeof id === 'string'))]
-      : DEFAULT_SETTINGS.modes
     return {
       hideRareUnits: flag('hideRareUnits'),
       showUnitNames: flag('showUnitNames'),
@@ -58,7 +63,8 @@ export function parseSettings(raw: string | null): Settings {
       collapseFormulaCategories: flag('collapseFormulaCategories'),
       collapseToolCategories: flag('collapseToolCategories'),
       fractionStyle: FRACTION_STYLES.find((style) => style === record.fractionStyle) ?? DEFAULT_SETTINGS.fractionStyle,
-      modes,
+      modes: idList(record.modes, DEFAULT_SETTINGS.modes),
+      bottomNav: idList(record.bottomNav, DEFAULT_SETTINGS.bottomNav),
     }
   } catch {
     return DEFAULT_SETTINGS
